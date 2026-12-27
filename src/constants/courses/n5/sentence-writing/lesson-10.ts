@@ -169,7 +169,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
         {
           prompt:
             'Nhà vệ sinh ở đâu ạ? ...Nhà vệ sinh à? Ở tầng 2. (dùng トイレ, câu hỏi dùng どこですか, câu trả lời dùng あります)',
-          ja: 'トイレはどこですか？……トイレですか。{2|に}{階|かい}にあります。'
+          ja: 'トイレはどこですか？……トイレですか。{２|に}{階|かい}にあります。'
         },
         {
           prompt:

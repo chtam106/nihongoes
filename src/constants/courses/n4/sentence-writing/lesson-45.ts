@@ -20,7 +20,7 @@ export const n4Lesson45SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Trường hợp hỏa hoạn, hãy gọi số 119.',
-          ja: '{火|か}{事|じ}の {場|ば}{合|あい}は、119{番|ばん}に {電|でん}{話|わ}して ください。'
+          ja: '{火|か}{事|じ}の {場|ば}{合|あい}は、１１９{番|ばん}に {電|でん}{話|わ}して ください。'
         },
         {
           prompt: 'Trường hợp đột nhiên thấy khó chịu, hãy nghỉ ngay.',
@@ -42,7 +42,7 @@ export const n4Lesson45SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Xuất phát tốt vậy mà không giành được hạng nhất.',
-          ja: 'スタートは よかった のに、1{位|い}に なれませんでした。'
+          ja: 'スタートは よかった のに、１{位|い}に なれませんでした。'
         },
         {
           prompt: 'Đã mong chờ vậy mà chuyến du lịch bị hủy.',

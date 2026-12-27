@@ -97,15 +97,15 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Công việc này ít nhất cũng mất ba ngày.',
-          ja: 'この {仕|し}{事|ごと}は {少|すく}なくとも {3日|みっか}は かかります。'
+          ja: 'この {仕|し}{事|ごと}は {少|すく}なくとも {３日|みっか}は かかります。'
         },
         {
           prompt: 'Đi bộ ra ga mất tận 30 phút.',
-          ja: '{駅|えき}まで {歩|ある}いて 30{分|ぷん}も かかりました。'
+          ja: '{駅|えき}まで {歩|ある}いて {３０分|さんじゅっぷん}も かかりました。'
         },
         {
           prompt: 'Trước quán ramen đó có tới 50 người đang xếp hàng.',
-          ja: 'あの ラーメン{屋|や}の {前|まえ}に 50{人|にん}も {並|なら}んでいます。'
+          ja: 'あの ラーメン{屋|や}の {前|まえ}に ５０{人|にん}も {並|なら}んでいます。'
         }
       ]
     },

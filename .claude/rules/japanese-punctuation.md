@@ -12,7 +12,7 @@ paths:
 
 ## Dấu câu
 
-- Chỉ dùng dấu toàn chiều: `、` `。` `？` `！` `・` `「」`. Không dùng `,` `.` `?` `!` trong câu Nhật, trừ dấu phẩy hàng nghìn (`{1,200|せんにひゃく}`) và số thập phân.
+- Chỉ dùng dấu toàn chiều: `、` `。` `？` `！` `・` `「」`. Không dùng `,` `.` `?` `!` trong câu Nhật, trừ dấu phẩy hàng nghìn (`{１,２００|せんにひゃく}`) và số thập phân.
 - Câu hỏi kết thúc bằng `か？`, câu hỏi ngữ điệu cũng có `？` (người dùng chọn). Dấu `？` sau か chỉ để engine lên giọng: trang hiện `か。` (`shownJapanese` trong `src/utils/japanese-display.ts`, người dùng chọn), câu hỏi không có か (`お名前は？`) vẫn hiện `？`. `そうですか。` nghĩa là "ra vậy" thì giữ `。` vì giọng đi xuống. Câu nhắc lại thông tin mới nghe (`{京|きょう}{都|と}ですか。いいですね。`, mẫu `N ですか` ở bài 6) cũng giữ `。` như vậy: thêm danh từ vào `ECHO` trong `spoken-text.test.ts`.
 - Ngập ngừng viết `……`, không viết `...`.
 - `、` đặt sau trạng ngữ hoặc chủ đề dài, giữa hai mệnh đề, và sau `はい` `いいえ` `じゃ` `ええと` `あのう`. Sau từ chỉ thời gian: chỉ có một cụm thì không chèn (`{毎|まい}{朝|あさ}パンを{食|た}べます。`), từ hai cụm trở lên thì chèn (`きのう、{京|きょう}{都|と}で{写|しゃ}{真|しん}を{撮|と}りました。`), hai từ kanji dính nhau khó đọc thì được chèn (`{月|げつ}{曜|よう}{日|び}、{何|なに}をしますか？`).
@@ -29,13 +29,34 @@ paths:
 ## Furigana và số
 
 - Mỗi kanji một cặp ngoặc: `{学|がく}{生|せい}`. Okurigana và dấu câu nằm ngoài ngoặc. Từ có cách đọc nguyên khối thì gộp: `{今日|きょう}`.
-- Trang KHÔNG hiện furigana trên chữ số (người dùng chọn): `{2|に}{階|かい}` chỉ hiện かい trên 階, `{3階|さんがい}` chỉ hiện がい trên 階 (`shownRuby` trong `src/utils/number-ruby.ts`, thêm đơn vị mới vào `UNIT_READINGS`). Ngày có cách đọc nguyên khối (`{1日|ついたち}`) vẫn hiện. Dữ liệu vẫn ghi cách đọc của số để engine đọc đúng.
-- Trong dữ liệu, mọi chữ số đều nằm trong ngoặc (người dùng chọn). Đọc bình thường thì tách số và đơn vị: `{2|に}{月|がつ}`, `{1,200|せんにひゃく}{円|えん}`. Số hoặc đơn vị bị biến âm thì gộp: `{4時|よじ}`, `{1分|いっぷん}`, `{20日|はつか}`.
-- Số điện thoại đọc từng chữ số nên mỗi chữ số một cặp ngoặc, `0` đọc `ゼロ`: `{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}` (người dùng chọn).
+- **Số trong tiếng Nhật luôn là chữ số toàn chiều** `０` đến `９` (người dùng chọn), kể cả trong ngoặc furigana, địa chỉ, ngày lễ và tiếng Nhật trích trong lời giải thích: `{６|ろく}{月|がつ}`, `１,６８０円`. Dấu phẩy hàng nghìn giữ nửa chiều. Số trong câu tiếng Việt (`bài 5`, `3 lần`) và ký hiệu mẫu câu (`N1`, `V2`) vẫn nửa chiều. Áp dụng cho cả khóa học, đề thi thử, luyện nghe, luyện trợ từ và Kanji N5.
+- Trong dữ liệu, mọi chữ số được đọc thành tiếng đều nằm trong ngoặc (người dùng chọn). Có hai cách viết, chọn theo cách đọc:
+  - **Đọc bình thường: tách** số và đơn vị, trang KHÔNG hiện furigana trên số. `{２|に}{月|がつ}`, `{１,２００|せんにひゃく}{円|えん}`.
+  - **Đọc đặc biệt hoặc biến âm: gộp** số với đơn vị, trang hiện CẢ cụm. `{２日|ふつか}`, `{４時|よじ}`, `{１人|ひとり}`, `{１０分|じゅっぷん}`. Đơn vị viết bằng kana thì để ngoài: `{１|いっ}か{月|げつ}`, `{４|よっ}つ`.
+- KHÔNG viết `３{日|か}`, `３{日|みっか}` hay `{４|よん}{時|じ}`: trang sẽ chỉ hiện か hoặc じ, người học không đoán được cách đọc. Các trường hợp phải gộp:
+
+  | Đơn vị         | Số phải gộp                            |
+  | -------------- | -------------------------------------- |
+  | 日             | １ đến １０, １４, ２０, ２４          |
+  | 時             | ４, ７, ９ (cả １４, １７, １９, ２４) |
+  | 月             | ４, ７, ９                             |
+  | 人             | １, ２, và số tận cùng ４              |
+  | 年             | số dưới 100 tận cùng ４                |
+  | 分             | tận cùng ０, １, ３, ４, ６, ８ (ぷん) |
+  | 回, 個         | tận cùng ０, １, ６, ８                |
+  | 階, 本, 杯, 匹 | tận cùng ０, １, ３, ６, ８            |
+  | 週, 歳, 冊     | tận cùng ０, １, ８                    |
+
+  Không gộp: `{２|に}、{３|さん}{日|にち}` (hai, ba ngày) và phân số `４{分|ぶん}の１`. Đề thi thử giữ cách in của đề thật (`３{日|か}`).
+
+- `src/utils/half-width-numbers.test.ts` (chạy cả trên CI) báo lỗi khi số tiếng Nhật còn nửa chiều: số nằm sát chữ Nhật, số cách chữ Nhật một dấu cách, và mọi số trong câu không có tiếng Việt (`〒６５０-００２１`, `（１）から（４）`), vì chỉ xét số nằm sát thì bỏ sót.
+- `scripts/audit-ruby.mjs` báo lỗi `split-number` khi quên gộp (bảng `IRREGULAR`). Gặp đơn vị biến âm mới thì thêm vào cả bảng đó và bảng trên. Trang lọc furigana bằng `shownRuby` (`src/utils/number-ruby.ts`).
+- Code so chữ, đặt tên file audio hoặc tạo ID từ tiếng Nhật phải đổi số về nửa chiều trước bằng `halfwidthDigits` (`src/utils/japanese-digits.ts`), để đổi độ rộng của số không làm mất audio hay card đã lưu.
+- Số điện thoại đọc từng chữ số nên mỗi chữ số một cặp ngoặc, `0` đọc `ゼロ`: `{８|はち}{７|なな}{１|いち}の{６|ろく}{８|はち}{１|いち}{３|さん}` (người dùng chọn).
 - Số mà web chỉ hiện, không đọc (khối `address`, `number` của khối `list`) để số trần.
 - Không có field `tts`: cách đọc lấy từ furigana (`voicevox-tts-pipeline.md`), nên mọi chữ được đọc thành tiếng, cả chữ Latin (`CD`), đều phải có furigana hoặc `speech`. Trang vẫn hiện furigana trên chữ Latin (`{JL|ジェーエル}`), không ẩn như chữ số (người dùng chọn).
 - Chạy `node scripts/audit-ruby.mjs` sau khi sửa.
 
 ## Khi sửa câu đã đăng
 
-ID flashcard tính từ chữ của từ hoặc câu, đã bỏ furigana và khoảng trắng. Bỏ khoảng trắng hay bọc số không đổi ID. Đổi `か。` thành `か？` hoặc `、` thành `／` thì đổi ID: thêm ID cũ -> mới vào `RENAMED_CARD_IDS` (`src/constants/flashcards/card-ids.ts`).
+ID flashcard tính từ chữ của từ hoặc câu, đã bỏ furigana và khoảng trắng. Bỏ khoảng trắng, bọc số hay đổi độ rộng của số không đổi ID. Đổi `か。` thành `か？` hoặc `、` thành `／` thì đổi ID: thêm ID cũ -> mới vào `RENAMED_CARD_IDS` (`src/constants/flashcards/card-ids.ts`).

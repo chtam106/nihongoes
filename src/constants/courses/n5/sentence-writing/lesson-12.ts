@@ -116,7 +116,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Trong một năm, bạn thích lúc nào nhất?',
-          ja: '{1|いち}{年|ねん}の{中|なか}でいつがいちばん{好|す}きですか？'
+          ja: '{１|いち}{年|ねん}の{中|なか}でいつがいちばん{好|す}きですか？'
         },
         {
           prompt: 'Trong gia đình bạn, ai bận nhất? ...Bố tôi bận nhất.',
@@ -132,7 +132,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Trong một năm, lúc nào nóng nhất? ...Tháng 8 nóng nhất.',
-          ja: '{1|いち}{年|ねん}の{中|なか}でいつがいちばん{暑|あつ}いですか？……{8|はち}{月|がつ}がいちばん{暑|あつ}いです。'
+          ja: '{１|いち}{年|ねん}の{中|なか}でいつがいちばん{暑|あつ}いですか？……{８|はち}{月|がつ}がいちばん{暑|あつ}いです。'
         }
       ]
     },

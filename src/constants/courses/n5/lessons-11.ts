@@ -373,17 +373,17 @@ export const n5Lesson11: Lesson = {
         },
         {
           speakerId: 'clerk',
-          ja: '{1|いっ}か{月|げつ}ぐらいです。{航|こう}{空|くう}{便|びん}は{4日|よっか}ぐらいです。',
+          ja: '{１|いっ}か{月|げつ}ぐらいです。{航|こう}{空|くう}{便|びん}は{４日|よっか}ぐらいです。',
           meaning: 'Khoảng 1 tháng ạ. Đường hàng không khoảng 4 ngày.'
         },
         {
           speakerId: 'mai',
-          ja: 'じゃ、{航|こう}{空|くう}{便|びん}でお{願|ねが}いします。{80|はちじゅう}{円|えん}の{切|きっ}{手|て}も{5|ご}{枚|まい}ください。',
+          ja: 'じゃ、{航|こう}{空|くう}{便|びん}でお{願|ねが}いします。{８０|はちじゅう}{円|えん}の{切|きっ}{手|て}も{５|ご}{枚|まい}ください。',
           meaning: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yên nữa.'
         },
         {
           speakerId: 'clerk',
-          ja: 'かしこまりました。{全|ぜん}{部|ぶ}で{4,400|よんせんよんひゃく}{円|えん}です。',
+          ja: 'かしこまりました。{全|ぜん}{部|ぶ}で{４,４００|よんせんよんひゃく}{円|えん}です。',
           meaning: 'Vâng ạ. Tổng cộng 4.400 yên.'
         }
       ]
@@ -403,7 +403,7 @@ export const n5Lesson11: Lesson = {
         },
         {
           speakerId: 'tom',
-          ja: '{2人|ふたり}います。{姉|あね}と{弟|おとうと}です。',
+          ja: '{２人|ふたり}います。{姉|あね}と{弟|おとうと}です。',
           meaning: 'Tôi có 2 người. Chị gái và em trai.'
         },
         {
@@ -423,7 +423,7 @@ export const n5Lesson11: Lesson = {
         },
         {
           speakerId: 'tom',
-          ja: 'いいえ、{1|いち}{年|ねん}に{1回|いっかい}だけ{会|あ}います。',
+          ja: 'いいえ、{１|いち}{年|ねん}に{１回|いっかい}だけ{会|あ}います。',
           meaning: 'Không, mỗi năm tôi chỉ gặp một lần.'
         },
         {
@@ -438,14 +438,14 @@ export const n5Lesson11: Lesson = {
     {
       pattern: 'ひとつ … とお / 〜にん / 〜だい / 〜まい / 〜かい',
       flashcardSentences: [
-        { ja: 'みかんを{3|みっ}つください。', meaning: 'Cho tôi 3 quả quýt.' },
+        { ja: 'みかんを{３|みっ}つください。', meaning: 'Cho tôi 3 quả quýt.' },
         {
-          ja: 'シャツを{2|に}{枚|まい}{買|か}いました。',
+          ja: 'シャツを{２|に}{枚|まい}{買|か}いました。',
           meaning: 'Tôi đã mua 2 chiếc áo sơ mi.'
         },
-        { ja: '{車|くるま}が{2|に}{台|だい}あります。', meaning: 'Tôi có 2 chiếc ô tô.' },
+        { ja: '{車|くるま}が{２|に}{台|だい}あります。', meaning: 'Tôi có 2 chiếc ô tô.' },
         {
-          ja: '{教|きょう}{室|しつ}に{学|がく}{生|せい}が{8|はち}{人|にん}います。',
+          ja: '{教|きょう}{室|しつ}に{学|がく}{生|せい}が{８|はち}{人|にん}います。',
           meaning: 'Trong lớp học có 8 sinh viên.'
         }
       ],
@@ -453,20 +453,20 @@ export const n5Lesson11: Lesson = {
       clozes: [
         {
           before: 'りんごを',
-          answer: '{4|よっ}つ',
+          answer: '{４|よっ}つ',
           after: '{買|か}いました。',
-          distractors: ['{4|よん}{枚|まい}', '{4人|よにん}', '{4|よん}{台|だい}'],
+          distractors: ['{４|よん}{枚|まい}', '{４人|よにん}', '{４|よん}{台|だい}'],
           meaning: 'Tôi đã mua 4 quả táo.'
         },
         {
-          before: '{切|きっ}{手|て}を{5|ご}',
+          before: '{切|きっ}{手|て}を{５|ご}',
           answer: '{枚|まい}',
           after: 'ください。',
           distractors: ['つ', '{台|だい}', '{回|かい}'],
           meaning: 'Cho tôi 5 con tem.'
         },
         {
-          before: '{家|うち}に{車|くるま}が{2|に}',
+          before: '{家|うち}に{車|くるま}が{２|に}',
           answer: '{台|だい}',
           after: 'あります。',
           distractors: ['{枚|まい}', '{人|にん}', 'つ'],
@@ -475,18 +475,18 @@ export const n5Lesson11: Lesson = {
       ],
       title: 'Cách đếm tiếng Nhật',
       explanation:
-        'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng (giấy, tem, áo sơ mi) bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを 4つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: 2{回|かい} {映|えい}{画|が}を {見|み}ます.\n4つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: 1{人|り} ひとり, 2{人|り} ふたり, 4{人|にん} よにん. 1{回|かい} いっかい, 6{回|かい} ろっかい, 8{回|かい} はっかい, 10{回|かい} じゅっかい. 4{年|ねん} よねん, 4{時|じ}{間|かん} よじかん, 9{時|じ}{間|かん} くじかん. 1{週|しゅう}{間|かん} いっしゅうかん, 8{週|しゅう}{間|かん} はっしゅうかん, 10{週|しゅう}{間|かん} じゅっしゅうかん. 1か{月|げつ} いっかげつ, 6か{月|げつ} ろっかげつ, 8か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), 10か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {2日|ふつか} ふつか, {3日|みっか} みっか, {7日|なのか} なのか. Riêng một ngày là {1日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
+        'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng (giấy, tem, áo sơ mi) bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
       examples: [
-        { ja: 'りんごを{4|よっ}つ{買|か}いました。', meaning: 'Tôi đã mua 4 quả táo.' },
+        { ja: 'りんごを{４|よっ}つ{買|か}いました。', meaning: 'Tôi đã mua 4 quả táo.' },
         {
-          ja: '{切|きっ}{手|て}を{5|ご}{枚|まい}と、はがきを{2|に}{枚|まい}ください。',
+          ja: '{切|きっ}{手|て}を{５|ご}{枚|まい}と、はがきを{２|に}{枚|まい}ください。',
           meaning: 'Cho tôi 5 con tem và 2 tấm bưu thiếp.'
         },
         {
-          ja: '{外|がい}{国|こく}{人|じん}の{学|がく}{生|せい}が{2人|ふたり}います。',
+          ja: '{外|がい}{国|こく}{人|じん}の{学|がく}{生|せい}が{２人|ふたり}います。',
           meaning: 'Có 2 sinh viên người nước ngoài.'
         },
-        { ja: '{子|こ}どもが{2人|ふたり}います。', meaning: 'Tôi có 2 con.' }
+        { ja: '{子|こ}どもが{２人|ふたり}います。', meaning: 'Tôi có 2 con.' }
       ]
     },
     {
@@ -501,11 +501,11 @@ export const n5Lesson11: Lesson = {
           meaning: 'Bạn đã mua mấy quả trứng?'
         },
         {
-          ja: '{2人|ふたり}います。',
+          ja: '{２人|ふたり}います。',
           meaning: 'Tôi có 2 con. (trả lời câu "Anh/Chị có mấy con?")'
         },
         {
-          ja: '{5|いつ}つ{買|か}いました。',
+          ja: '{５|いつ}つ{買|か}いました。',
           meaning: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả trứng?")'
         }
       ],
@@ -548,7 +548,7 @@ export const n5Lesson11: Lesson = {
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: '{8|やっ}つ{買|か}いました。',
+            ja: '{８|やっ}つ{買|か}いました。',
             meaning: 'Tôi đã mua 8 quả.',
 
             dialogueGroup: 'qa-11-2-1',
@@ -562,7 +562,7 @@ export const n5Lesson11: Lesson = {
             speaker: { name: 'マリア', gender: 'female' }
           },
           {
-            ja: '{5|ご}{人|にん}います。',
+            ja: '{５|ご}{人|にん}います。',
             meaning: 'Có 5 người.',
 
             dialogueGroup: 'qa-11-2-2',
@@ -575,7 +575,7 @@ export const n5Lesson11: Lesson = {
       pattern: 'どのくらい / 〜ぐらい / かかります',
       flashcardSentences: [
         {
-          ja: '{家|うち}から{駅|えき}まで{10分|じゅっぷん}ぐらいかかります。',
+          ja: '{家|うち}から{駅|えき}まで{１０分|じゅっぷん}ぐらいかかります。',
           meaning: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.'
         },
         {
@@ -583,7 +583,7 @@ export const n5Lesson11: Lesson = {
           meaning: 'Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?'
         },
         {
-          ja: '{2|に}{時|じ}{間|かん}{半|はん}ぐらいかかります。',
+          ja: '{２|に}{時|じ}{間|かん}{半|はん}ぐらいかかります。',
           meaning:
             'Mất khoảng 2 tiếng rưỡi. (trả lời câu "Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?")'
         }
@@ -597,14 +597,14 @@ export const n5Lesson11: Lesson = {
           meaning: 'Từ Osaka đến Tokyo mất bao lâu?'
         },
         {
-          before: '{15|じゅうご}{分|ふん}',
+          before: '{１５|じゅうご}{分|ふん}',
           answer: 'ぐらい',
           after: 'かかります。',
           distractors: ['だけ', 'から', 'まで'],
           meaning: 'Mất khoảng 15 phút.'
         },
         {
-          before: '{新|しん}{幹|かん}{線|せん}で{2|に}{時|じ}{間|かん}{半|はん}',
+          before: '{新|しん}{幹|かん}{線|せん}で{２|に}{時|じ}{間|かん}{半|はん}',
           answer: 'かかります',
           after: '。',
           distractors: ['あります', 'かかりません', 'かかりませんでした'],
@@ -613,11 +613,11 @@ export const n5Lesson11: Lesson = {
       ],
       title: 'Thời gian và chi phí (どのくらい)',
       explanation:
-        'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります. Hỏi giá một món đồ thì dùng いくら. Khoảng thời gian không cần trợ từ: 3{年|ねん} {勉|べん}{強|きょう}しました. Có thể đặt trước cả cụm danh từ + を: 2{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.',
+        'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります. Hỏi giá một món đồ thì dùng いくら. Khoảng thời gian không cần trợ từ: ３{年|ねん} {勉|べん}{強|きょう}しました. Có thể đặt trước cả cụm danh từ + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.',
       examples: [
-        { ja: '{15|じゅうご}{分|ふん}ぐらいかかります。', meaning: 'Mất khoảng 15 phút.' },
+        { ja: '{１５|じゅうご}{分|ふん}ぐらいかかります。', meaning: 'Mất khoảng 15 phút.' },
         {
-          ja: '{私|わたし}は{日|に}{本|ほん}に{1|いち}{年|ねん}います。',
+          ja: '{私|わたし}は{日|に}{本|ほん}に{１|いち}{年|ねん}います。',
           meaning: 'Tôi ở Nhật 1 năm.'
         }
       ],
@@ -631,7 +631,7 @@ export const n5Lesson11: Lesson = {
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: '{3|さん}{年|ねん}{勉|べん}{強|きょう}しました。',
+            ja: '{３|さん}{年|ねん}{勉|べん}{強|きょう}しました。',
             meaning: 'Tôi đã học 3 năm.',
 
             dialogueGroup: 'qa-11-3-1',
@@ -645,7 +645,7 @@ export const n5Lesson11: Lesson = {
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: '{新|しん}{幹|かん}{線|せん}で{2|に}{時|じ}{間|かん}{半|はん}かかります。',
+            ja: '{新|しん}{幹|かん}{線|せん}で{２|に}{時|じ}{間|かん}{半|はん}かかります。',
             meaning: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.',
 
             dialogueGroup: 'qa-11-3-2',
@@ -658,28 +658,28 @@ export const n5Lesson11: Lesson = {
       pattern: 'Period に Number {回|かい}',
       flashcardSentences: [
         {
-          ja: '{1週|いっしゅう}{間|かん}に{2|に}{回|かい}スーパーへ{行|い}きます。',
+          ja: '{１週|いっしゅう}{間|かん}に{２|に}{回|かい}スーパーへ{行|い}きます。',
           meaning: 'Mỗi tuần tôi đi siêu thị 2 lần.'
         }
       ],
 
       clozes: [
         {
-          before: '{1|いっ}か{月|げつ}',
+          before: '{１|いっ}か{月|げつ}',
           answer: 'に',
-          after: '{2|に}{回|かい}{映|えい}{画|が}を{見|み}ます。',
+          after: '{２|に}{回|かい}{映|えい}{画|が}を{見|み}ます。',
           distractors: ['へ', 'を', 'が'],
           meaning: 'Mỗi tháng tôi xem phim 2 lần.'
         },
         {
-          before: '{1週|いっしゅう}{間|かん}に{3|さん}',
+          before: '{１週|いっしゅう}{間|かん}に{３|さん}',
           answer: '{回|かい}',
           after: 'テニスをします。',
           distractors: ['{枚|まい}', '{台|だい}', '{人|にん}'],
           meaning: 'Mỗi tuần tôi chơi quần vợt 3 lần.'
         },
         {
-          before: '{1|いち}{年|ねん}に',
+          before: '{１|いち}{年|ねん}に',
           answer: '{何|なん}{回|かい}',
           after: '{国|くに}へ{帰|かえ}りますか？',
           distractors: ['{何|なん}{人|にん}', '{何|なん}{台|だい}', 'いくつ'],
@@ -688,15 +688,15 @@ export const n5Lesson11: Lesson = {
       ],
       title: 'Tần suất (に ... {回|かい})',
       explanation:
-        'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, vd. 1か{月|げつ}に 2{回|かい} (một tháng 2 lần).',
+        'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, vd. １か{月|げつ}に ２{回|かい} (một tháng 2 lần).',
 
       examples: [
         {
-          ja: '{1|いっ}か{月|げつ}に{2|に}{回|かい}{映|えい}{画|が}を{見|み}ます。',
+          ja: '{１|いっ}か{月|げつ}に{２|に}{回|かい}{映|えい}{画|が}を{見|み}ます。',
           meaning: 'Mỗi tháng tôi xem phim 2 lần.'
         },
         {
-          ja: '{1週|いっしゅう}{間|かん}に{3|さん}{回|かい}テニスをします。',
+          ja: '{１週|いっしゅう}{間|かん}に{３|さん}{回|かい}テニスをします。',
           meaning: 'Mỗi tuần tôi chơi quần vợt 3 lần.'
         }
       ],
@@ -704,13 +704,13 @@ export const n5Lesson11: Lesson = {
         explanation: 'Hỏi số lần bằng {何|なん}{回|かい}.',
         examples: [
           {
-            ja: '{1週|いっしゅう}{間|かん}に{何|なん}{回|かい}テニスをしますか？',
+            ja: '{１週|いっしゅう}{間|かん}に{何|なん}{回|かい}テニスをしますか？',
             meaning: 'Mỗi tuần anh chơi quần vợt mấy lần?',
             dialogueGroup: 'qa-11-4-1',
             speaker: { name: 'マリア', gender: 'female' }
           },
           {
-            ja: '{2|に}{回|かい}ぐらいします。',
+            ja: '{２|に}{回|かい}ぐらいします。',
             meaning: 'Tôi chơi khoảng 2 lần.',
             dialogueGroup: 'qa-11-4-1',
             speaker: { name: 'ケン', gender: 'male' }
@@ -728,7 +728,7 @@ export const n5Lesson11: Lesson = {
       ],
       clozes: [
         {
-          before: '{外|がい}{国|こく}{人|じん}の{社|しゃ}{員|いん}が{1人|ひとり}',
+          before: '{外|がい}{国|こく}{人|じん}の{社|しゃ}{員|いん}が{１人|ひとり}',
           answer: 'だけ',
           after: 'います。',
           distractors: ['ぐらい', 'も', 'まで'],
@@ -742,7 +742,7 @@ export const n5Lesson11: Lesson = {
           meaning: 'Ngày nghỉ chỉ có chủ nhật.'
         },
         {
-          before: '{冷|れい}{蔵|ぞう}{庫|こ}に{卵|たまご}が{1|ひと}つ',
+          before: '{冷|れい}{蔵|ぞう}{庫|こ}に{卵|たまご}が{１|ひと}つ',
           answer: 'だけ',
           after: 'あります。',
           distractors: ['ぐらい', 'も', 'まで'],
@@ -751,11 +751,11 @@ export const n5Lesson11: Lesson = {
       ],
       title: 'Chỉ (だけ)',
       explanation:
-        'N / số lượng + だけ: chỉ chừng đó, không hơn (số lượng), hoặc chỉ N, ngoài ra không có gì khác (danh từ). だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: 1つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). Động từ vẫn ở dạng khẳng định.',
+        'N / số lượng + だけ: chỉ chừng đó, không hơn (số lượng), hoặc chỉ N, ngoài ra không có gì khác (danh từ). だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: １つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). Động từ vẫn ở dạng khẳng định.',
 
       examples: [
         {
-          ja: '{外|がい}{国|こく}{人|じん}の{社|しゃ}{員|いん}が{1人|ひとり}だけいます。',
+          ja: '{外|がい}{国|こく}{人|じん}の{社|しゃ}{員|いん}が{１人|ひとり}だけいます。',
           meaning: 'Chỉ có một nhân viên người nước ngoài.'
         },
         {

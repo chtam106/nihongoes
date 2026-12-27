@@ -14,14 +14,13 @@ import { GrammarFormTables } from '@/components/grammar-form-table';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
 import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-pattern.ts';
-import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
+import { ExampleBlock } from '@/components/example-block';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-button';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
-import { useTranslation } from '@/i18n/use-translation.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
-import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
+import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
 type ExampleSegment =
   | { kind: 'single'; example: GrammarExample }
@@ -61,7 +60,6 @@ type DialogueExampleGroupProps = {
 };
 
 function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
-  const { t } = useTranslation();
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const names = examples.map((example) => example.speaker?.name ?? '');
@@ -77,24 +75,14 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   );
 
   return (
-    <Box
+    <ExampleBlock
       key={String(preferences.showTranslationsByDefault)}
-      sx={[subtleSurfaceSx, { px: 1.5, py: 1.5 }]}
+      showTranslation={showTranslation}
+      onToggle={
+        preferences.showTranslation ? () => setShowTranslation((previous) => !previous) : undefined
+      }
+      action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
     >
-      <SectionHeaderWithTranslationToggle
-        showTranslation={showTranslation}
-        onToggle={
-          preferences.showTranslation
-            ? () => setShowTranslation((previous) => !previous)
-            : undefined
-        }
-        action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
-        title={
-          <Typography variant="body2" color="text.secondary" sx={{ fontWeight: 600 }}>
-            {t('course.grammarMiniDialogue')}
-          </Typography>
-        }
-      />
       <Stack spacing={1.5}>
         {examples.map((example, lineIndex) => {
           const speakerIndex = speakerNames.indexOf(names[lineIndex]);
@@ -146,7 +134,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
           );
         })}
       </Stack>
-    </Box>
+    </ExampleBlock>
   );
 }
 

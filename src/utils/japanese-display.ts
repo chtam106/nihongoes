@@ -1,3 +1,5 @@
+import { halfwidthDigits } from './japanese-digits.ts';
+
 const JAPANESE_CHAR = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
 
 /** Learner spacing: a run of spaces with the character before it and the one after it (if any). */
@@ -53,7 +55,10 @@ export function withoutBracketNotes(text: string): string {
   return text.replace(BRACKET_NOTE, '').trim();
 }
 
-/** Japanese text for TTS. Square-bracket notes stay on screen but are not spoken. */
+/**
+ * Japanese text for TTS. Square-bracket notes stay on screen but are not spoken, and digits are
+ * half-width: clips are named from this text, so their names do not change with the digit width.
+ */
 export function spokenJapanese(text: string): string {
-  return withoutBracketNotes(formatJapaneseDisplay(text));
+  return halfwidthDigits(withoutBracketNotes(formatJapaneseDisplay(text)));
 }

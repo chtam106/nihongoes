@@ -121,7 +121,7 @@ describe('spoken text', () => {
     });
 
     it('gives every digit its reading', () => {
-      expect(texts.filter((text) => /\d/.test(text.replace(/\{[^{}]*\}/g, '')))).toEqual([]);
+      expect(texts.filter((text) => /[\d０-９]/.test(text.replace(/\{[^{}]*\}/g, '')))).toEqual([]);
     });
   });
 });

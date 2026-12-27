@@ -348,7 +348,7 @@ export const n4Lesson32: Lesson = {
         },
         {
           speakerId: 'takahashi',
-          ja: '{資|し}{料|りょう}は{私|わたし}が{作|つく}りましょう。{1|いち}{時|じ}{間|かん}でできますから。{無|む}{理|り}をしないほうがいいですよ。',
+          ja: '{資|し}{料|りょう}は{私|わたし}が{作|つく}りましょう。{１|いち}{時|じ}{間|かん}でできますから。{無|む}{理|り}をしないほうがいいですよ。',
           meaning: 'Tài liệu để tôi làm cho. Một tiếng là xong thôi. Chị đừng gắng sức quá.'
         },
         {
@@ -596,13 +596,13 @@ export const n4Lesson32: Lesson = {
       pattern: 'Quantifier + で',
       flashcardSentences: [
         {
-          ja: 'この{仕|し}{事|ごと}は{1|いち}{時|じ}{間|かん}で{終|お}わります。',
+          ja: 'この{仕|し}{事|ごと}は{１|いち}{時|じ}{間|かん}で{終|お}わります。',
           meaning: 'Công việc này một tiếng là xong.'
         }
       ],
       clozes: [
         {
-          before: '{駅|えき}まで{30分|さんじゅっぷん}',
+          before: '{駅|えき}まで{３０分|さんじゅっぷん}',
           answer: 'で',
           after: '{行|い}けますか？',
           distractors: ['に', 'を', 'が'],
@@ -610,17 +610,17 @@ export const n4Lesson32: Lesson = {
         },
         {
           before: 'この{仕|し}{事|ごと}は',
-          answer: '{1|いち}{時|じ}{間|かん}で',
+          answer: '{１|いち}{時|じ}{間|かん}で',
           after: '{終|お}わります。',
           distractors: [
-            '{1|いち}{時|じ}{間|かん}に',
-            '{1|いち}{時|じ}で',
-            '{1|いち}{時|じ}{間|かん}を'
+            '{１|いち}{時|じ}{間|かん}に',
+            '{１|いち}{時|じ}で',
+            '{１|いち}{時|じ}{間|かん}を'
           ],
           meaning: 'Công việc này một tiếng là xong.'
         },
         {
-          before: 'この{店|みせ}では{500|ごひゃく}{円|えん}',
+          before: 'この{店|みせ}では{５００|ごひゃく}{円|えん}',
           answer: 'で',
           after: '{昼|ひる}ごはんが{食|た}べられます。',
           distractors: ['に', 'を', 'と'],
@@ -629,23 +629,23 @@ export const n4Lesson32: Lesson = {
       ],
       title: 'Giới hạn (lượng từ + で)',
       explanation:
-        'Lượng từ + で cho biết chỉ cần bấy nhiêu thời gian, tiền hay người là đủ để làm việc phía sau: "một tiếng là xong", "500 yên là mua được". Khác với giờ + に: {1|いち}{時|じ}{間|かん}で là trong vòng một tiếng, còn {1|いち}{時|じ}に là lúc 1 giờ.',
+        'Lượng từ + で cho biết chỉ cần bấy nhiêu thời gian, tiền hay người là đủ để làm việc phía sau: "một tiếng là xong", "500 yên là mua được". Khác với giờ + に: {１|いち}{時|じ}{間|かん}で là trong vòng một tiếng, còn {１|いち}{時|じ}に là lúc 1 giờ.',
       examples: [
         {
-          ja: 'この{仕|し}{事|ごと}は{1|いち}{時|じ}{間|かん}で{終|お}わります。',
+          ja: 'この{仕|し}{事|ごと}は{１|いち}{時|じ}{間|かん}で{終|お}わります。',
           meaning: 'Công việc này một tiếng là xong.'
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{駅|えき}まで{30分|さんじゅっぷん}で{行|い}けますか？',
+            ja: '{駅|えき}まで{３０分|さんじゅっぷん}で{行|い}けますか？',
             meaning: '30 phút có đến được ga không?',
             dialogueGroup: 'qa-32-5-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: 'ええ、{20分|にじゅっぷん}で{行|い}けますよ。',
+            ja: 'ええ、{２０分|にじゅっぷん}で{行|い}けますよ。',
             meaning: 'Được chứ, 20 phút là đến được.',
             dialogueGroup: 'qa-32-5-1',
             speaker: { name: '店員', gender: 'female' }

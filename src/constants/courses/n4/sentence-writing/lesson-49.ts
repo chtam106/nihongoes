@@ -7,7 +7,7 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Giáo sư đến buổi nói chuyện lúc 7 giờ.',
-          ja: '{先|せん}{生|せい}は 7{時|じ}に {講|こう}{演|えん}{会|かい}へ {来|こ}られます。'
+          ja: '{先|せん}{生|せい}は {７時|しちじ}に {講|こう}{演|えん}{会|かい}へ {来|こ}られます。'
         },
         {
           prompt: 'Trưởng phòng làm ở công ty này bao nhiêu năm rồi ạ?',

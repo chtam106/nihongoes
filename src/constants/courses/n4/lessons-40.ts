@@ -230,7 +230,7 @@ export const n4Lesson40: Lesson = {
   ],
   phrases: [
     {
-      word: '{JL|ジェーエル}{107|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
+      word: '{JL|ジェーエル}{１０７|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
       partOfSpeech: 'expression',
       meaning: 'Anh/chị hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.'
     },
@@ -298,7 +298,7 @@ export const n4Lesson40: Lesson = {
       ],
       clozes: [
         {
-          before: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}く',
+          before: 'JL１０７{便|びん}が {何|なん}{時|じ}に {着|つ}く',
           answer: 'か',
           after: '、{調|しら}べて ください。',
           distractors: ['かどうか', 'のを', 'と'],
@@ -324,11 +324,11 @@ export const n4Lesson40: Lesson = {
         'Đưa một câu hỏi vào trong câu: từ để hỏi + thể thường + か. Câu hỏi có/không thì dùng かどうか.',
       examples: [
         {
-          ja: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
+          ja: 'JL１０７{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
           meaning: 'Hãy kiểm tra chuyến JL107 đến lúc mấy giờ.'
         },
         {
-          ja: '9{号|ごう}{台|たい}{風|ふう}が {東|とう}{京|きょう}に {来|く}るかどうか、まだ わかりません。',
+          ja: '９{号|ごう}{台|たい}{風|ふう}が {東|とう}{京|きょう}に {来|く}るかどうか、まだ わかりません。',
           meaning: 'Chưa biết bão số 9 có đến Tokyo hay không.'
         }
       ]
@@ -397,7 +397,7 @@ export const n4Lesson40: Lesson = {
         {
           before: '{新|あたら}しい {橋|はし}の ',
           answer: '{長|なが}さ',
-          after: 'は 3,911メートルです。',
+          after: 'は ３,９１１メートルです。',
           distractors: ['{長|なが}い', '{長|なが}く', '{長|なが}いさ'],
           meaning: 'Chiều dài của cây cầu mới là 3.911 mét.'
         },
@@ -419,7 +419,7 @@ export const n4Lesson40: Lesson = {
           meaning: 'Anh/chị có biết người ta đo chiều cao núi như thế nào không?'
         },
         {
-          ja: '{新|あたら}しい {橋|はし}の {長|なが}さは 3,911メートルです。',
+          ja: '{新|あたら}しい {橋|はし}の {長|なが}さは ３,９１１メートルです。',
           meaning: 'Chiều dài cây cầu mới là 3.911 mét.'
         }
       ]

@@ -94,7 +94,7 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Tôi sẽ tăng lượng thức ăn lên gấp đôi.',
-          ja: 'おかずの {量|りょう}を 2{倍|ばい}に します。'
+          ja: 'おかずの {量|りょう}を ２{倍|ばい}に します。'
         },
         {
           prompt: 'Pha cà phê loãng hơn một chút giúp tôi.',

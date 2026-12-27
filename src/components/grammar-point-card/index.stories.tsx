@@ -50,7 +50,7 @@ export const MiniDialogue: Story = {
         'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại — giống "nhỉ", "đúng không" trong tiếng Việt.',
       examples: [
         {
-          ja: '毎日 10時まで 勉強します。',
+          ja: '毎日 １０時まで 勉強します。',
           meaning: 'Hàng ngày tôi học đến 10 giờ.',
           dialogueGroup: 'sympathy'
         },
@@ -60,12 +60,12 @@ export const MiniDialogue: Story = {
           dialogueGroup: 'sympathy'
         },
         {
-          ja: '山田さんの 電話番号は 871 の 6813 です。',
+          ja: '山田さんの 電話番号は ８７１ の ６８１３ です。',
           meaning: 'Số điện thoại của anh Yamada là 871-6813.',
           dialogueGroup: 'confirm'
         },
         {
-          ja: '871 の 6813 ですね。',
+          ja: '８７１ の ６８１３ ですね。',
           meaning: '871-6813, đúng không ạ.',
           dialogueGroup: 'confirm'
         }

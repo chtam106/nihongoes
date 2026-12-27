@@ -53,6 +53,10 @@ export const seo = {
     title: 'Ôn ngữ pháp',
     description: 'Nhớ lại các mẫu ngữ pháp đến hạn hôm nay qua câu ví dụ.'
   },
+  kanjiN5: {
+    title: 'Kanji N5 theo bài học',
+    description: 'Học kanji N5 qua từ và mẫu câu đã gặp: cách đọc, cách viết, câu ví dụ và bài tập.'
+  },
   kanji: {
     title: 'Học Kanji thông dụng (Jōyō) từng bước',
     description: 'Kanji thông dụng (Jōyō) theo lớp tiểu học và cấp Kanken.'

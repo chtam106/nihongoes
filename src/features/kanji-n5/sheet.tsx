@@ -1,0 +1,258 @@
+'use client';
+
+import { useState, type ReactNode } from 'react';
+import { Box, Link, Typography } from '@mui/material';
+import { FuriganaText } from '@/components/furigana-text';
+import { HintText } from '@/components/hint-text';
+import { DetailsDialog, DetailsTrigger } from '@/components/kanji-gloss';
+import { useTranslation } from '@/i18n/use-translation.ts';
+import { rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+
+/** Textbook handwriting-style fonts where the device has one, else the site's font. */
+const TEXTBOOK_FONT =
+  '"UD Digi Kyokasho N-R", "UD Digi Kyokasho NK-R", "YuKyokasho", "Klee", "Noto Sans JP Variable", "Noto Sans JP", sans-serif';
+
+type SheetProps = {
+  /** Target of the section menu and of links to this part. */
+  id: string;
+  children: ReactNode;
+};
+
+/** One part of the unit, straight on the page: no card around it (per the user's choice). */
+export function Sheet({ id, children }: SheetProps) {
+  return (
+    <Box
+      component="section"
+      id={id}
+      sx={{ scrollMarginTop: { xs: 72, md: 88 }, '& [lang="ja"]': { fontFamily: TEXTBOOK_FONT } }}
+    >
+      {children}
+    </Box>
+  );
+}
+
+type SheetLinkProps = {
+  /** The `id` of a `Sheet`. */
+  to: string;
+  children: ReactNode;
+};
+
+/** A link inside a note to another part of the unit; Back returns to where the learner was. */
+export function SheetLink({ to, children }: SheetLinkProps) {
+  return <Link href={`#${to}`}>{children}</Link>;
+}
+
+type SheetKanjiBoxProps = {
+  kanji: string;
+};
+
+/** The framed row with every kanji of the unit, at the top of its first page. */
+export function SheetKanjiBox({ kanji }: SheetKanjiBoxProps) {
+  return (
+    <Box
+      lang="ja"
+      sx={{
+        border: 1,
+        borderColor: 'text.primary',
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'center',
+        columnGap: { xs: 0.5, sm: 2.5 },
+        px: 1,
+        py: 0.75,
+        fontSize: { xs: '1.375rem', sm: '1.875rem' },
+        lineHeight: 1.4
+      }}
+    >
+      {[...kanji].map((char) => (
+        <span key={char}>{char}</span>
+      ))}
+    </Box>
+  );
+}
+
+type HeaderKanji = {
+  char: string;
+  hanViet: string;
+  meanings: readonly string[];
+};
+
+type HeaderKanjiDetailsProps = {
+  kanji: HeaderKanji;
+};
+
+/** What the tooltip and the modal of a Hán-Việt name show. */
+function HeaderKanjiDetails({ kanji }: HeaderKanjiDetailsProps) {
+  return (
+    <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+      <Box lang="ja" sx={{ fontSize: '2.5rem', lineHeight: 1.1 }}>
+        {kanji.char}
+      </Box>
+      <Box>
+        <Typography sx={{ fontWeight: 600 }}>{kanji.hanViet}</Typography>
+        <Typography>{kanji.meanings.join(', ')}</Typography>
+      </Box>
+    </Box>
+  );
+}
+
+type SheetHeaderProps = {
+  /** Kept apart from the label by a gap: the `1` of `1 漢字博士`. */
+  labelPrefix?: string;
+  /** Black label on the left: `1-A`, `漢字博士`. */
+  label: RubyText;
+  /** Vietnamese name of the page, for a page with no kanji row. */
+  title?: string;
+  kanji?: readonly HeaderKanji[];
+  firstNumber?: number;
+};
+
+/** The header band of a page: black label, then each kanji taught with its Hán-Việt name, which opens the meaning. */
+export function SheetHeader({
+  labelPrefix,
+  label,
+  title,
+  kanji = [],
+  firstNumber = 1
+}: SheetHeaderProps) {
+  const { t } = useTranslation();
+  const [open, setOpen] = useState<HeaderKanji | null>(null);
+
+  return (
+    <Box sx={{ mb: 3 }}>
+      <Box sx={{ display: 'flex', border: 2, borderColor: 'grey.800' }}>
+        <Typography
+          component="h2"
+          lang="ja"
+          sx={{
+            bgcolor: 'grey.800',
+            color: 'common.white',
+            display: 'flex',
+            alignItems: 'center',
+            px: { xs: 1.5, sm: 2 },
+            py: 1,
+            fontSize: '1.375rem',
+            fontWeight: 700,
+            lineHeight: 1.3,
+            whiteSpace: 'nowrap',
+            '& ruby rt': { color: 'inherit !important' }
+          }}
+        >
+          <span>
+            {labelPrefix && (
+              <Box component="span" sx={{ mr: '0.4em' }}>
+                {labelPrefix}
+              </Box>
+            )}
+            <FuriganaText {...rubyTextParts(label)} />
+          </span>
+        </Typography>
+        <Box
+          sx={{
+            flex: 1,
+            minWidth: 0,
+            display: 'grid',
+            gridTemplateColumns: title ? '1fr' : { xs: 'repeat(3, 1fr)', sm: 'repeat(5, 1fr)' },
+            alignItems: title ? 'center' : 'start',
+            textAlign: 'center',
+            columnGap: 0.5,
+            rowGap: 1.5,
+            px: 0.5,
+            py: 1
+          }}
+        >
+          {title && <Typography sx={{ fontWeight: 600 }}>{title}</Typography>}
+          {kanji.map((item, index) => (
+            <DetailsTrigger
+              key={item.char}
+              title={<HeaderKanjiDetails kanji={item} />}
+              onOpen={() => setOpen(item)}
+              sx={{ display: 'block', minWidth: 0, borderRadius: 1 }}
+            >
+              <Box
+                component="span"
+                aria-hidden
+                sx={{
+                  display: 'block',
+                  fontSize: '0.75rem',
+                  lineHeight: 1.1,
+                  color: 'text.secondary'
+                }}
+              >
+                {firstNumber + index}
+              </Box>
+              <Box
+                component="span"
+                lang="ja"
+                sx={{ display: 'block', fontSize: '1.75rem', lineHeight: 1.3 }}
+              >
+                {item.char}
+              </Box>
+              <Box component="span" sx={{ display: 'block', fontWeight: 600 }}>
+                {item.hanViet}
+              </Box>
+            </DetailsTrigger>
+          ))}
+        </Box>
+      </Box>
+      {kanji.length > 0 && <HintText sx={{ mt: 1 }}>{t('kanjiN5.meaningHint')}</HintText>}
+      <DetailsDialog open={open !== null} onClose={() => setOpen(null)} label={open?.hanViet}>
+        {open && <HeaderKanjiDetails kanji={open} />}
+      </DetailsDialog>
+    </Box>
+  );
+}
+
+type SheetNoteProps = {
+  lines: readonly ReactNode[];
+};
+
+/** What a teacher would add to the page: a short explanation, straight on the sheet. */
+export function SheetNote({ lines }: SheetNoteProps) {
+  return (
+    <Box sx={{ my: 2 }}>
+      {lines.map((line, index) => (
+        <Typography key={index} sx={{ '& + &': { mt: 0.5 } }}>
+          {line}
+        </Typography>
+      ))}
+    </Box>
+  );
+}
+
+type SheetSectionProps = {
+  numeral: string;
+  title: RubyText;
+  /** What the Japanese heading means. */
+  meaning: string;
+  action?: ReactNode;
+  children: ReactNode;
+};
+
+/** A numbered part of a page: `Ⅰ. 読み方`. */
+export function SheetSection({ numeral, title, meaning, action, children }: SheetSectionProps) {
+  return (
+    <Box sx={{ '& + &': { mt: 4 } }}>
+      <Box
+        sx={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          alignItems: 'baseline',
+          columnGap: 1.5,
+          mb: 1.5
+        }}
+      >
+        <Typography
+          component="h3"
+          lang="ja"
+          sx={{ fontSize: '1.125rem', fontWeight: 700, lineHeight: 1.8 }}
+        >
+          {numeral}. <FuriganaText {...rubyTextParts(title)} />
+        </Typography>
+        <Typography color="text.secondary">{meaning}</Typography>
+        {action && <Box sx={{ ml: 'auto', display: 'flex', gap: 2 }}>{action}</Box>}
+      </Box>
+      {children}
+    </Box>
+  );
+}

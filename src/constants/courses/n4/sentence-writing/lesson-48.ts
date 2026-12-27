@@ -61,7 +61,7 @@ export const n4Lesson48SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Mẹ tôi nằm viện, cho phép tôi nghỉ ba ngày được không ạ?',
-          ja: '{母|はは}が {入|にゅう}{院|いん}したので、3{日|みっか}{間|かん} {休|やす}ませて いただけませんか。'
+          ja: '{母|はは}が {入|にゅう}{院|いん}したので、{３日|みっか}{間|かん} {休|やす}ませて いただけませんか。'
         },
         {
           prompt: 'Cho tôi ghi âm cuộc họp này được không?',

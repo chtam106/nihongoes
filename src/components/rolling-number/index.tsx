@@ -1,18 +1,6 @@
 import { useState } from 'react';
 import Box from '@mui/material/Box';
-
-/** Read by screen readers, not shown: the wheels themselves are aria-hidden. */
-const visuallyHidden = {
-  position: 'absolute',
-  width: 1,
-  height: 1,
-  p: 0,
-  m: -1,
-  overflow: 'hidden',
-  clip: 'rect(0 0 0 0)',
-  whiteSpace: 'nowrap',
-  border: 0
-} as const;
+import { visuallyHidden } from '@/theme/visually-hidden.ts';
 
 /** Each wheel is 0-9 three times over, so it can keep turning the same way past 9 or 0. */
 const STRIP = Array.from({ length: 30 }, (_, index) => String(index % 10));

@@ -34,7 +34,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: '10 giờ rồi đấy. Con mau đi ngủ đi.',
-          ja: 'もう{10|じゅう}{時|じ}ですよ。{早|はや}く{寝|ね}なさい。'
+          ja: 'もう{１０|じゅう}{時|じ}ですよ。{早|はや}く{寝|ね}なさい。'
         },
         {
           prompt: 'Trước khi đi chơi, con làm bài tập đi.',
@@ -99,7 +99,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh Miller nói là buổi lễ bắt đầu lúc 10 giờ.',
-          ja: 'ミラーさんは、{式|しき}は{10|じゅう}{時|じ}に{始|はじ}まると{言|い}っていました。'
+          ja: 'ミラーさんは、{式|しき}は{１０|じゅう}{時|じ}に{始|はじ}まると{言|い}っていました。'
         },
         {
           prompt: 'Thầy giáo nói hạn chót nộp báo cáo là thứ sáu.',
@@ -111,7 +111,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh Suzuki nói khoảng 30 phút nữa sẽ quay lại.',
-          ja: '{鈴|すず}{木|き}さんは{30分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。'
+          ja: '{鈴|すず}{木|き}さんは{３０分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。'
         }
       ]
     },
@@ -120,11 +120,11 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Anh nhắn giúp anh Tanaka là cuộc họp từ 3 giờ được không ạ?',
-          ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{3|さん}{時|じ}からだと{伝|つた}えていただけませんか？'
+          ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{３|さん}{時|じ}からだと{伝|つた}えていただけませんか？'
         },
         {
           prompt: 'Chị nhắn giúp trưởng phòng là tôi sẽ đến muộn khoảng 10 phút được không ạ?',
-          ja: '{部|ぶ}{長|ちょう}に{10分|じゅっぷん}ほど{遅|おく}れると{伝|つた}えていただけませんか？'
+          ja: '{部|ぶ}{長|ちょう}に{１０分|じゅっぷん}ほど{遅|おく}れると{伝|つた}えていただけませんか？'
         },
         {
           prompt: 'Anh nhắn giúp chị Watanabe hạn chót là ngày kia được không ạ?',
@@ -136,7 +136,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh nhắn giúp chị Maria là buổi lễ ngày mai bắt đầu lúc 10 giờ được không ạ?',
-          ja: 'マリアさんにあしたの{式|しき}は{10|じゅう}{時|じ}に{始|はじ}まると{伝|つた}えていただけませんか？'
+          ja: 'マリアさんにあしたの{式|しき}は{１０|じゅう}{時|じ}に{始|はじ}まると{伝|つた}えていただけませんか？'
         }
       ]
     }

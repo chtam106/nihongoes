@@ -11,7 +11,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Tôi lên tàu điện, đổi xe ở Umeda, rồi lên xe buýt số 8.',
-          ja: '{電|でん}{車|しゃ}に{乗|の}って、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{8|はち}{番|ばん}のバスに{乗|の}ります。'
+          ja: '{電|でん}{車|しゃ}に{乗|の}って、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{８|はち}{番|ばん}のバスに{乗|の}ります。'
         },
         {
           prompt: 'Tôi đi ngân hàng, rút tiền, rồi đi siêu thị.',
@@ -140,7 +140,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Tôi ra khỏi nhà lúc 8 giờ.',
-          ja: '{8|はち}{時|じ}に{家|うち}を{出|で}ます。'
+          ja: '{８|はち}{時|じ}に{家|うち}を{出|で}ます。'
         },
         {
           prompt: 'Tôi xuống xe buýt ở trước ngân hàng.',
@@ -148,7 +148,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Tôi đã ra khỏi công ty lúc 6 giờ.',
-          ja: '{6|ろく}{時|じ}に{会|かい}{社|しゃ}を{出|で}ました。'
+          ja: '{６|ろく}{時|じ}に{会|かい}{社|しゃ}を{出|で}ました。'
         },
         {
           prompt: 'Hãy xuống tàu điện ở ga này.',

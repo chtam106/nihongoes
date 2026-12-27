@@ -457,7 +457,7 @@ export const n5Lesson10: Lesson = {
       ],
       title: 'Ở đâu có gì (に)',
       explanation:
-        'Đặt nơi chốn lên đầu câu rồi thêm に: nơi đó có cái gì, có ai. に này nghĩa là "ở", khác に sau giờ giấc (6{時|じ}に) ở bài 4. Còn làm việc gì ở một nơi thì dùng で (bài 6).',
+        'Đặt nơi chốn lên đầu câu rồi thêm に: nơi đó có cái gì, có ai. に này nghĩa là "ở", khác に sau giờ giấc (６{時|じ}に) ở bài 4. Còn làm việc gì ở một nơi thì dùng で (bài 6).',
       examples: [
         {
           ja: '{私|わたし}の{部|へ}{屋|や}に{机|つくえ}があります。',

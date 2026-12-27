@@ -62,26 +62,26 @@ export const KANJI_TRACK_META: KanjiTrackMeta[] = [
   },
   {
     slug: 'kanken-4',
-    name: 'Kanji Kanken 4級',
+    name: 'Kanji Kanken ４級',
     intro:
-      '313 chữ jōyō trung học đầu tiên (Kỳ thi năng lực Kanji cấp 4級, tương đương lớp 7), học sau 1026 chữ tiểu học. Vì Nhật không ấn định lớp cố định cho nhóm này, chúng theo lộ trình Kanken thông dụng: học tập, xã hội, cơ thể và các khái niệm trừu tượng.'
+      '313 chữ jōyō trung học đầu tiên (Kỳ thi năng lực Kanji cấp ４級, tương đương lớp 7), học sau 1026 chữ tiểu học. Vì Nhật không ấn định lớp cố định cho nhóm này, chúng theo lộ trình Kanken thông dụng: học tập, xã hội, cơ thể và các khái niệm trừu tượng.'
   },
   {
     slug: 'kanken-3',
-    name: 'Kanji Kanken 3級',
+    name: 'Kanji Kanken ３級',
     intro:
-      '284 chữ jōyō trung học của Kỳ thi năng lực Kanji cấp 3級 (tương đương tốt nghiệp THCS), học sau Kanken 4級.'
+      '284 chữ jōyō trung học của Kỳ thi năng lực Kanji cấp ３級 (tương đương tốt nghiệp THCS), học sau Kanken ４級.'
   },
   {
     slug: 'kanken-pre-2',
-    name: 'Kanji Kanken 準2級',
+    name: 'Kanji Kanken 準２級',
     intro:
-      '328 chữ jōyō của Kỳ thi năng lực Kanji cấp 準2級 (tương đương trình độ THPT), học sau Kanken 3級.'
+      '328 chữ jōyō của Kỳ thi năng lực Kanji cấp 準２級 (tương đương trình độ THPT), học sau Kanken ３級.'
   },
   {
     slug: 'kanken-2',
-    name: 'Kanji Kanken 2級',
+    name: 'Kanji Kanken ２級',
     intro:
-      '185 chữ jōyō cuối cùng của Kỳ thi năng lực Kanji cấp 2級 (trọn bộ 2136 chữ jōyō), học sau Kanken 準2級.'
+      '185 chữ jōyō cuối cùng của Kỳ thi năng lực Kanji cấp ２級 (trọn bộ 2136 chữ jōyō), học sau Kanken 準２級.'
   }
 ];

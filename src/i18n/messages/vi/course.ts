@@ -59,8 +59,6 @@ export const course = {
   grammar: 'Ngữ pháp',
   grammarPractice: 'Luyện ngữ pháp',
   examples: 'Ví dụ',
-  grammarMiniDialogue: 'Hội thoại mini',
-  grammarExampleSentence: 'Câu ví dụ',
   formTablePolite: 'Lịch sự',
   formTablePlain: 'Thân mật',
   previousLesson: 'Bài trước',

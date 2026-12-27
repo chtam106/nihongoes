@@ -184,7 +184,7 @@ export const n5Lesson13: Lesson = {
       word: '～でございます。',
       partOfSpeech: 'expression',
       meaning:
-        'Là ~ ạ. (nghĩa giống です, nhân viên dùng thay です để rất lịch sự với khách: 1,680円です → 1,680円で ございます)'
+        'Là ~ ạ. (nghĩa giống です, nhân viên dùng thay です để rất lịch sự với khách: １,６８０円です → １,６８０円で ございます)'
     }
   ],
   conversation: [
@@ -244,7 +244,7 @@ export const n5Lesson13: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: '{1,950|せんきゅうひゃくごじゅう}{円|えん}でございます。',
+          ja: '{１,９５０|せんきゅうひゃくごじゅう}{円|えん}でございます。',
           meaning: 'Hết 1.950 yên ạ.'
         },
         {
@@ -254,7 +254,7 @@ export const n5Lesson13: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: 'はい。すき{焼|や}き{定|てい}{食|しょく}は{1,200|せんにひゃく}{円|えん}、{牛|ぎゅう}どんは{750|ななひゃくごじゅう}{円|えん}です。',
+          ja: 'はい。すき{焼|や}き{定|てい}{食|しょく}は{１,２００|せんにひゃく}{円|えん}、{牛|ぎゅう}どんは{７５０|ななひゃくごじゅう}{円|えん}です。',
           meaning: 'Vâng. Suất sukiyaki 1.200 yên, cơm thịt bò 750 yên.'
         }
       ]

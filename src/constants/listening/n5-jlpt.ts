@@ -15,7 +15,7 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'taskListening',
     {
       id: 'jlpt-task',
-      title: 'もんだい1: Chọn việc cần làm',
+      title: 'もんだい１: Chọn việc cần làm',
       intro: 'Nghe câu hỏi trước rồi nghe hội thoại, tìm việc người nói sẽ làm.',
       instruction: [
         'もんだい{一|いち}では、はじめに しつもんを {聞|き}いて ください。それから {話|はなし}を {聞|き}いて、{一|いち}から {四|よん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
@@ -233,7 +233,7 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'pointListening',
     {
       id: 'jlpt-point',
-      title: 'もんだい2: Nghe bắt ý chính',
+      title: 'もんだい２: Nghe bắt ý chính',
       intro: 'Sau câu hỏi có 10 giây để đọc lựa chọn, rồi nghe hội thoại để bắt đúng ý được hỏi.',
       instruction: [
         'もんだい{二|に}では、はじめに しつもんを {聞|き}いて ください。それから {話|はなし}を {聞|き}いて、{一|いち}から {四|よん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
@@ -449,7 +449,7 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'utteranceListening',
     {
       id: 'jlpt-utterance',
-      title: 'もんだい3: Chọn câu nên nói',
+      title: 'もんだい３: Chọn câu nên nói',
       intro: 'Đọc tình huống rồi chọn câu nên nói. Ba lựa chọn chỉ được đọc, không in.',
       instruction: [
         'もんだい{三|さん}では、ばめんの せつめいを {読|よ}みながら しつもんを {聞|き}いて ください。{一|いち}から {三|さん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
@@ -539,7 +539,7 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'quickResponse',
     {
       id: 'jlpt-response',
-      title: 'もんだい4: Đáp lại nhanh',
+      title: 'もんだい４: Đáp lại nhanh',
       intro: 'Nghe một câu ngắn rồi chọn câu đáp lại phù hợp. Không có gì in trên đề.',
       instruction: [
         'もんだい{四|よん}は、えなどが ありません。{文|ぶん}を {聞|き}いて、{一|いち}から {三|さん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',

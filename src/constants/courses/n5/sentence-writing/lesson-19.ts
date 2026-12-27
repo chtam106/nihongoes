@@ -99,7 +99,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Em gái tôi tháng sau tròn 18 tuổi.',
-          ja: '{妹|いもうと}は{来|らい}{月|げつ}、{18歳|じゅうはっさい}になります。'
+          ja: '{妹|いもうと}は{来|らい}{月|げつ}、{１８歳|じゅうはっさい}になります。'
         },
         {
           prompt: 'Trời lạnh dần rồi.',

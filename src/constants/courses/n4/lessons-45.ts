@@ -56,12 +56,12 @@ export const n4Lesson45: Lesson = {
       meaning: 'hoa mơ, mơ'
     },
     {
-      word: '{110|ひゃくとお}{番|ばん}',
+      word: '{１１０|ひゃくとお}{番|ばん}',
       partOfSpeech: 'noun',
       meaning: '110 (số báo cảnh sát khẩn cấp)'
     },
     {
-      word: '{119|ひゃくじゅうきゅう}{番|ばん}',
+      word: '{１１９|ひゃくじゅうきゅう}{番|ばん}',
       partOfSpeech: 'noun',
       meaning: '119 (số báo cháy và cấp cứu khẩn cấp)'
     },
@@ -212,17 +212,17 @@ export const n4Lesson45: Lesson = {
         },
         {
           speakerId: 'miller',
-          ja: '2{位|い} でした。',
+          ja: '２{位|い} でした。',
           meaning: 'Tôi xếp thứ 2.'
         },
         {
           speakerId: 'suzuki',
-          ja: '2{位|い}ですか。すごいですね。',
+          ja: '２{位|い}ですか。すごいですね。',
           meaning: 'Thứ 2 ấy à? Anh giỏi quá nhỉ.'
         },
         {
           speakerId: 'miller',
-          ja: 'いいえ。たくさん {練|れん}{習|しゅう}した のに、1{位|い}に なれませんでした。',
+          ja: 'いいえ。たくさん {練|れん}{習|しゅう}した のに、１{位|い}に なれませんでした。',
           meaning: 'Không đâu. Tôi đã luyện tập nhiều, thế mà không thể về nhất.'
         },
         {

@@ -11,7 +11,7 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Hãy tra xem chuyến bay JL107 khởi hành lúc mấy giờ.',
-          ja: '{JL|ジェーエル}{107|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {出|しゅっ}{発|ぱつ}するか、{調|しら}べて ください。'
+          ja: '{JL|ジェーエル}{１０７|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {出|しゅっ}{発|ぱつ}するか、{調|しら}べて ください。'
         },
         {
           prompt: 'Vì tuyết nên vẫn chưa biết máy bay có cất cánh được không.',
@@ -65,11 +65,11 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Gói hàng này nặng 200 gam.',
-          ja: 'この {荷|に}{物|もつ}の {重|おも}さは 200グラムです。'
+          ja: 'この {荷|に}{物|もつ}の {重|おも}さは ２００グラムです。'
         },
         {
           prompt: 'Núi Phú Sĩ cao 3776 mét.',
-          ja: '{富|ふ}{士|じ}{山|さん}の {高|たか}さは 3776メートルです。'
+          ja: '{富|ふ}{士|じ}{山|さん}の {高|たか}さは ３７７６メートルです。'
         },
         {
           prompt: 'Hãy đo kích thước cái hộp này.',
@@ -114,7 +114,7 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: 'Hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.',
-      ja: '{JL|ジェーエル}{107|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。'
+      ja: '{JL|ジェーエル}{１０７|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。'
     },
     {
       prompt: 'Tôi mặc thử cái quần này được không?',

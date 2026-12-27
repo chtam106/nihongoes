@@ -297,12 +297,12 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: '{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}です。',
+          ja: '{３|さん}{８|はち}{６|ろく}{１|いち}の{４|よん}{９|きゅう}{２|に}{７|なな}です。',
           meaning: 'Số 3861-4927.'
         },
         {
           speakerId: 'alex',
-          ja: '{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}ですね。',
+          ja: '{３|さん}{８|はち}{６|ろく}{１|いち}の{４|よん}{９|きゅう}{２|に}{７|なな}ですね。',
           meaning: '3861-4927, đúng không ạ?'
         },
         {
@@ -337,17 +337,17 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: '{午|ご}{後|ご}{7時|しちじ}までです。',
+          ja: '{午|ご}{後|ご}{７時|しちじ}までです。',
           meaning: 'Đến 7 giờ tối.'
         },
         {
           speakerId: 'alex',
-          ja: '{土|ど}{曜|よう}{日|び}も{7時|しちじ}までですか？',
+          ja: '{土|ど}{曜|よう}{日|び}も{７時|しちじ}までですか？',
           meaning: 'Thứ bảy cũng đến 7 giờ ạ?'
         },
         {
           speakerId: 'staff',
-          ja: 'いいえ、{土|ど}{曜|よう}{日|び}は{5|ご}{時|じ}までです。{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
+          ja: 'いいえ、{土|ど}{曜|よう}{日|び}は{５|ご}{時|じ}までです。{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
           meaning: 'Không, thứ bảy đến 5 giờ. Ngày nghỉ là thứ hai.'
         },
         {
@@ -372,7 +372,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '{5|ご}{時|じ}{半|はん}に{起|お}きます。{8|はち}{時|じ}から{5|ご}{時|じ}まで{働|はたら}きます。',
+          ja: '{５|ご}{時|じ}{半|はん}に{起|お}きます。{８|はち}{時|じ}から{５|ご}{時|じ}まで{働|はたら}きます。',
           meaning: 'Tôi dậy lúc 5 giờ rưỡi. Tôi làm việc từ 8 giờ đến 5 giờ.'
         },
         {
@@ -392,7 +392,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'はい、{11|じゅういち}{時|じ}まで{勉|べん}{強|きょう}します。きのうは{12|じゅうに}{時|じ}に{寝|ね}ました。',
+          ja: 'はい、{１１|じゅういち}{時|じ}まで{勉|べん}{強|きょう}します。きのうは{１２|じゅうに}{時|じ}に{寝|ね}ました。',
           meaning: 'Vâng, tôi học đến 11 giờ. Hôm qua tôi ngủ lúc 12 giờ.'
         },
         {
@@ -408,7 +408,7 @@ export const n5Lesson4: Lesson = {
       pattern: 'N {時|じ} N {分|ふん} です',
       flashcardSentences: [
         {
-          ja: '{今|いま}{3|さん}{時|じ}{15|じゅうご}{分|ふん}です。',
+          ja: '{今|いま}{３|さん}{時|じ}{１５|じゅうご}{分|ふん}です。',
           meaning: 'Bây giờ là 3 giờ 15 phút.'
         },
         {
@@ -426,14 +426,14 @@ export const n5Lesson4: Lesson = {
           meaning: 'Bây giờ là mấy giờ?'
         },
         {
-          before: '{今|いま}{7|しち}',
+          before: '{今|いま}{７|しち}',
           answer: '{時|じ}',
-          after: '{10分|じゅっぷん}です。',
+          after: '{１０分|じゅっぷん}です。',
           distractors: ['{分|ふん}', '{歳|さい}', '{階|かい}'],
           meaning: 'Bây giờ là 7 giờ 10 phút.'
         },
         {
-          before: '{今|いま}{9時|くじ}',
+          before: '{今|いま}{９時|くじ}',
           answer: '{半|はん}',
           after: 'です。',
           distractors: ['{分|ふん}', '{時|じ}', '{歳|さい}'],
@@ -442,7 +442,7 @@ export const n5Lesson4: Lesson = {
       ],
       title: 'Nói giờ',
       explanation:
-        'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({1分|いっぷん} いっぷん, {6分|ろっぷん} ろっぷん, {8分|はっぷん} はっぷん, {10分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Số phút lớn hơn 10 đọc theo chữ số cuối: {15|じゅうご}{分|ふん} じゅうごふん (như 5 phút). Số tròn chục đọc như 10 phút: {20分|にじゅっぷん} にじゅっぷん, {30分|さんじゅっぷん} さんじゅっぷん. Có ba mốc giờ đọc đặc biệt: {4時|よじ} よじ, {7時|しちじ} しちじ, {9時|くじ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {3|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {8|はち}{時|じ}.',
+        'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({１分|いっぷん} いっぷん, {６分|ろっぷん} ろっぷん, {８分|はっぷん} はっぷん, {１０分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Số phút lớn hơn 10 đọc theo chữ số cuối: {１５|じゅうご}{分|ふん} じゅうごふん (như 5 phút). Số tròn chục đọc như 10 phút: {２０分|にじゅっぷん} にじゅっぷん, {３０分|さんじゅっぷん} さんじゅっぷん. Có ba mốc giờ đọc đặc biệt: {４時|よじ} よじ, {７時|しちじ} しちじ, {９時|くじ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {３|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {８|はち}{時|じ}.',
 
       examples: [],
       answers: {
@@ -458,7 +458,7 @@ export const n5Lesson4: Lesson = {
             speaker: { name: 'マイ', gender: 'female' }
           },
           {
-            ja: '{7時|しちじ}{10分|じゅっぷん}です。',
+            ja: '{７時|しちじ}{１０分|じゅっぷん}です。',
             meaning: '7 giờ 10 phút.',
 
             dialogueGroup: 'qa-4-1-1',
@@ -496,7 +496,7 @@ export const n5Lesson4: Lesson = {
           meaning: 'Tôi học hàng ngày.'
         },
         {
-          before: 'けさ{6|ろく}{時|じ}に{起|お}き',
+          before: 'けさ{６|ろく}{時|じ}に{起|お}き',
           answer: 'ました',
           after: '。',
           distractors: ['ます', 'ません', 'ませんでした'],
@@ -512,22 +512,22 @@ export const n5Lesson4: Lesson = {
       ],
       title: 'Động từ thể ます',
       explanation:
-        'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ ({6|ろく}{時|じ}に) được giải thích ở mục bên dưới.',
+        'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ ({６|ろく}{時|じ}に) được giải thích ở mục bên dưới.',
       examples: [
         {
           ja: '{私|わたし}は{毎|まい}{日|にち}{勉|べん}{強|きょう}します。',
           meaning: 'Tôi học hàng ngày.'
         },
         {
-          ja: '{毎|まい}{朝|あさ}{6|ろく}{時|じ}に{起|お}きます。',
+          ja: '{毎|まい}{朝|あさ}{６|ろく}{時|じ}に{起|お}きます。',
           meaning: 'Mỗi sáng tôi dậy lúc 6 giờ.'
         },
         {
-          ja: 'あした{6|ろく}{時|じ}に{起|お}きます。',
+          ja: 'あした{６|ろく}{時|じ}に{起|お}きます。',
           meaning: 'Ngày mai tôi sẽ dậy lúc 6 giờ.'
         },
         {
-          ja: 'けさ{6|ろく}{時|じ}に{起|お}きました。',
+          ja: 'けさ{６|ろく}{時|じ}に{起|お}きました。',
           meaning: 'Sáng nay tôi dậy lúc 6 giờ.'
         }
       ]
@@ -605,7 +605,7 @@ export const n5Lesson4: Lesson = {
             speaker: { name: '山田', gender: 'male' }
           },
           {
-            ja: '{12|じゅうに}{時|じ}に{寝|ね}ます。',
+            ja: '{１２|じゅうに}{時|じ}に{寝|ね}ます。',
             meaning: 'Tôi ngủ lúc 12 giờ.',
 
             dialogueGroup: 'qa-4-3-2',
@@ -618,13 +618,13 @@ export const n5Lesson4: Lesson = {
       pattern: 'N (time) に V',
       flashcardSentences: [
         {
-          ja: '{11|じゅういち}{時|じ}に{寝|ね}ます。',
+          ja: '{１１|じゅういち}{時|じ}に{寝|ね}ます。',
           meaning: 'Tôi đi ngủ lúc 11 giờ.'
         }
       ],
       clozes: [
         {
-          before: '{6|ろく}{時|じ}{半|はん}',
+          before: '{６|ろく}{時|じ}{半|はん}',
           answer: 'に',
           after: '{起|お}きます。',
           distractors: ['から', 'まで', 'と'],
@@ -638,7 +638,7 @@ export const n5Lesson4: Lesson = {
           meaning: 'Chủ nhật tôi nghỉ.'
         },
         {
-          before: '{毎|まい}{晩|ばん}{11|じゅういち}{時|じ}',
+          before: '{毎|まい}{晩|ばん}{１１|じゅういち}{時|じ}',
           answer: 'に',
           after: '{寝|ね}ます。',
           distractors: ['から', 'まで', 'と'],
@@ -647,11 +647,11 @@ export const n5Lesson4: Lesson = {
       ],
       title: 'Thời gian + に + động từ',
       explanation:
-        'Thêm に sau danh từ chỉ thời điểm ({6|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.',
+        'Thêm に sau danh từ chỉ thời điểm ({６|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.',
 
       examples: [
         {
-          ja: '{6|ろく}{時|じ}{半|はん}に{起|お}きます。',
+          ja: '{６|ろく}{時|じ}{半|はん}に{起|お}きます。',
           meaning: 'Tôi dậy lúc 6 giờ rưỡi.'
         },
         {
@@ -664,27 +664,27 @@ export const n5Lesson4: Lesson = {
       pattern: 'N1 から N2 まで',
       flashcardSentences: [
         {
-          ja: '{郵|ゆう}{便|びん}{局|きょく}は{9時|くじ}から{5|ご}{時|じ}までです。',
+          ja: '{郵|ゆう}{便|びん}{局|きょく}は{９時|くじ}から{５|ご}{時|じ}までです。',
           meaning: 'Bưu điện mở cửa từ 9 giờ đến 5 giờ.'
         }
       ],
       clozes: [
         {
-          before: '{9時|くじ}',
+          before: '{９時|くじ}',
           answer: 'から',
-          after: '{5|ご}{時|じ}まで{働|はたら}きます。',
+          after: '{５|ご}{時|じ}まで{働|はたら}きます。',
           distractors: ['まで', 'に', 'と'],
           meaning: 'Tôi làm việc từ 9 giờ đến 5 giờ.'
         },
         {
-          before: '{9時|くじ}から{5|ご}{時|じ}',
+          before: '{９時|くじ}から{５|ご}{時|じ}',
           answer: 'まで',
           after: '{勉|べん}{強|きょう}します。',
           distractors: ['から', 'に', 'と'],
           meaning: 'Tôi học từ 9 giờ đến 5 giờ.'
         },
         {
-          before: '{銀|ぎん}{行|こう}は{3|さん}{時|じ}',
+          before: '{銀|ぎん}{行|こう}は{３|さん}{時|じ}',
           answer: 'まで',
           after: 'です。',
           distractors: ['から', 'に', 'と'],
@@ -696,19 +696,19 @@ export const n5Lesson4: Lesson = {
         'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました (bài 1) cũng là から này: "từ Mỹ".',
       examples: [
         {
-          ja: '{9時|くじ}から{5|ご}{時|じ}まで{勉|べん}{強|きょう}します。',
+          ja: '{９時|くじ}から{５|ご}{時|じ}まで{勉|べん}{強|きょう}します。',
           meaning: 'Tôi học từ 9 giờ đến 5 giờ.'
         },
         {
-          ja: '{9時|くじ}から{働|はたら}きます。',
+          ja: '{９時|くじ}から{働|はたら}きます。',
           meaning: 'Tôi làm việc từ 9 giờ.'
         },
         {
-          ja: '{銀|ぎん}{行|こう}は{9時|くじ}から{3|さん}{時|じ}までです。',
+          ja: '{銀|ぎん}{行|こう}は{９時|くじ}から{３|さん}{時|じ}までです。',
           meaning: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.'
         },
         {
-          ja: '{昼|ひる}{休|やす}みは{12|じゅうに}{時|じ}からです。',
+          ja: '{昼|ひる}{休|やす}みは{１２|じゅうに}{時|じ}からです。',
           meaning: 'Giờ nghỉ trưa bắt đầu từ 12 giờ.'
         }
       ]
@@ -771,7 +771,7 @@ export const n5Lesson4: Lesson = {
           meaning: 'Vất vả quá nhỉ. (đồng cảm với người nghe)'
         },
         {
-          before: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}です',
+          before: '{８|はち}{７|なな}{１|いち}の{６|ろく}{８|はち}{１|いち}{３|さん}です',
           answer: 'ね',
           after: '。',
           distractors: ['と', 'は', 'も'],
@@ -790,7 +790,7 @@ export const n5Lesson4: Lesson = {
         'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại - giống "nhỉ", "đúng không" trong tiếng Việt.',
       examples: [
         {
-          ja: '{毎|まい}{日|にち}{10|じゅう}{時|じ}まで{勉|べん}{強|きょう}します。',
+          ja: '{毎|まい}{日|にち}{１０|じゅう}{時|じ}まで{勉|べん}{強|きょう}します。',
           meaning: 'Hàng ngày tôi học đến 10 giờ.',
           dialogueGroup: 'sympathy',
           speaker: { name: 'トム', gender: 'male' }
@@ -802,13 +802,13 @@ export const n5Lesson4: Lesson = {
           speaker: { name: '佐藤', gender: 'female' }
         },
         {
-          ja: '{山|やま}{田|だ}さんの{電|でん}{話|わ}{番|ばん}{号|ごう}は{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}です。',
+          ja: '{山|やま}{田|だ}さんの{電|でん}{話|わ}{番|ばん}{号|ごう}は{８|はち}{７|なな}{１|いち}の{６|ろく}{８|はち}{１|いち}{３|さん}です。',
           meaning: 'Số điện thoại của anh Yamada là 871-6813.',
           dialogueGroup: 'confirm',
           speaker: { name: '佐藤', gender: 'female' }
         },
         {
-          ja: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}ですね。',
+          ja: '{８|はち}{７|なな}{１|いち}の{６|ろく}{８|はち}{１|いち}{３|さん}ですね。',
           meaning: '871-6813, đúng không ạ?',
           dialogueGroup: 'confirm',
           speaker: { name: 'ミラー', gender: 'male' }
@@ -824,7 +824,7 @@ export const n5Lesson4: Lesson = {
         'Đọc từng chữ số một. 4 đọc よん, 7 đọc なな, 9 đọc きゅう, 0 đọc ゼロ hoặc れい. Dấu gạch nối đọc là の.',
       rows: [
         {
-          ja: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}',
+          ja: '{８|はち}{７|なな}{１|いち}の{６|ろく}{８|はち}{１|いち}{３|さん}',
           meaning: '871-6813',
           note: 'Đọc là: はち なな いち の ろく はち いち さん.'
         }
@@ -836,7 +836,7 @@ export const n5Lesson4: Lesson = {
       intro:
         'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà. 〒 là ký hiệu mã bưu điện, {県|けん} là tỉnh, {市|し} là thành phố, {区|く} là quận, {町|ちょう} là khu phố, {号|ごう} là số phòng. Số nhà như 1-23 thì dấu gạch nối đọc là の: いちの にじゅうさん.',
       sample: {
-        ja: '〒650-0021\n{兵|ひょう}{庫|ご}{県|けん}{神|こう}{戸|べ}{市|し}{中|ちゅう}{央|おう}{区|く}{三|さんの}{宮|みや}{町|ちょう}1-23\nコウベハイツ405{号|ごう}'
+        ja: '〒６５０-００２１\n{兵|ひょう}{庫|ご}{県|けん}{神|こう}{戸|べ}{市|し}{中|ちゅう}{央|おう}{区|く}{三|さんの}{宮|みや}{町|ちょう}１-２３\nコウベハイツ４０５{号|ごう}'
       }
     }
   ]

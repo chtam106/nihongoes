@@ -273,7 +273,7 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'clerk',
-          ja: 'それは{3,000|さんぜん}{円|えん}です。',
+          ja: 'それは{３,０００|さんぜん}{円|えん}です。',
           meaning: 'Cái đó 3.000 yên.'
         },
         {
@@ -328,7 +328,7 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'reception',
-          ja: '{会|かい}{議|ぎ}{室|しつ}は{3階|さんがい}です。エレベーターはそちらです。',
+          ja: '{会|かい}{議|ぎ}{室|しつ}は{３階|さんがい}です。エレベーターはそちらです。',
           meaning: 'Phòng họp ở tầng 3. Thang máy ở phía đó.'
         }
       ]
@@ -368,7 +368,7 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'maria',
-          ja: '{5|ご}{階|かい}です。',
+          ja: '{５|ご}{階|かい}です。',
           meaning: 'Ở tầng 5.'
         }
       ]
@@ -418,7 +418,7 @@ export const n5Lesson3: Lesson = {
     {
       pattern: 'N は 〜です',
       flashcardSentences: [
-        { ja: '{食|しょく}{堂|どう}は{2|に}{階|かい}です。', meaning: 'Nhà ăn ở tầng 2.' }
+        { ja: '{食|しょく}{堂|どう}は{２|に}{階|かい}です。', meaning: 'Nhà ăn ở tầng 2.' }
       ],
       clozes: [
         {
@@ -431,7 +431,7 @@ export const n5Lesson3: Lesson = {
         {
           before: '{電|でん}{話|わ}',
           answer: 'は',
-          after: '{2|に}{階|かい}です。',
+          after: '{２|に}{階|かい}です。',
           distractors: ['も', 'の', 'と'],
           meaning: 'Điện thoại ở tầng 2.'
         },
@@ -445,11 +445,11 @@ export const n5Lesson3: Lesson = {
       ],
       title: 'Danh từ は です (địa điểm)',
       explanation:
-        'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{1階|いっかい} (tầng hầm 1).',
+        'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{１階|いっかい} (tầng hầm 1).',
       examples: [
         { ja: 'お{手|て}{洗|あら}いはあそこです。', meaning: 'Nhà vệ sinh ở đằng kia.' },
         {
-          ja: '{電|でん}{話|わ}は{2|に}{階|かい}です。',
+          ja: '{電|でん}{話|わ}は{２|に}{階|かい}です。',
           meaning: 'Điện thoại ở tầng 2.'
         },
         {

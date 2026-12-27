@@ -217,7 +217,7 @@ export const n4Lesson36: Lesson = {
       lines: [
         {
           speakerId: 'host',
-          ja: '{今日|きょう}の お{客|きゃく}{様|さま}は {小|お}{川|がわ}{米|よね} さん、80{歳|さい}です。',
+          ja: '{今日|きょう}の お{客|きゃく}{様|さま}は {小|お}{川|がわ}{米|よね} さん、{８０歳|はちじゅっさい}です。',
           meaning: 'Khách mời hôm nay là bà Ogawa Yone, 80 tuổi.'
         },
         {
@@ -237,7 +237,7 @@ export const n4Lesson36: Lesson = {
         },
         {
           speakerId: 'host',
-          ja: '{最|さい}{近|きん} 500メートル {泳|およ}げる ように なりました。',
+          ja: '{最|さい}{近|きん} ５００メートル {泳|およ}げる ように なりました。',
           meaning: 'Gần đây bà đã có thể bơi xa được 500 mét.'
         },
         {

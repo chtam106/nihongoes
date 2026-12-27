@@ -474,7 +474,7 @@ export const n5Lesson21: Lesson = {
 
       clozes: [
         {
-          before: '{先|せん}{生|せい}は「あした{9時|くじ}に{来|き}てください」',
+          before: '{先|せん}{生|せい}は「あした{９時|くじ}に{来|き}てください」',
           answer: 'と',
           after: '{言|い}いました。',
           distractors: ['を', 'に', 'が'],
@@ -501,7 +501,7 @@ export const n5Lesson21: Lesson = {
 
       examples: [
         {
-          ja: '{先|せん}{生|せい}は「あした{9時|くじ}に{来|き}てください」と{言|い}いました。',
+          ja: '{先|せん}{生|せい}は「あした{９時|くじ}に{来|き}てください」と{言|い}いました。',
           meaning: 'Thầy giáo nói: "Ngày mai các em đến lúc 9 giờ nhé."'
         },
         {

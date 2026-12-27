@@ -1,5 +1,6 @@
 import { storageKey } from '@/constants/site.ts';
 import type { CourseLevel } from '@/types/course.ts';
+import { halfwidthDigits } from '@/utils/japanese-digits.ts';
 import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 
 export const FLASHCARD_COLLECTIONS_KEY = storageKey('FLASHCARD_COLLECTIONS');
@@ -170,7 +171,7 @@ export function clipPhrase(text: string) {
 
 /** Stable id for a highlighted phrase. The same phrase is the same card. */
 export function clipCardId(text: string) {
-  const phrase = clipPhrase(text);
+  const phrase = halfwidthDigits(clipPhrase(text));
 
   return `clip:${clipHash(phrase, 2166136261)}${clipHash(phrase, 2166136261 ^ phrase.length)}`;
 }
@@ -336,11 +337,11 @@ function readCardType(entry: unknown): FlashcardCardType | undefined {
  * A course word or phrase: its level, its lesson and the word itself, with no furigana and
  * no learner spaces (`n5:16:飲みます`), so neither its place in the lesson nor its
  * ruby changes the id. The lesson stays in it because a word taught in two
- * lessons can mean two things (開きます). Respelling a published word needs a line in
+ * lessons can mean two things (開きます). Digits are half-width in it, whatever the data writes. Respelling a published word needs a line in
  * `RENAMED_CARD_IDS`.
  */
 export function flashcardCardId(level: CourseLevel, lessonNumber: number, word: RubyText) {
-  return `${level}:${lessonNumber}:${rubyPlain(word).replace(/\s+/g, '')}`;
+  return `${level}:${lessonNumber}:${halfwidthDigits(rubyPlain(word)).replace(/\s+/g, '')}`;
 }
 
 /** A radical's variant form inside other kanji (`radical:9:亻`), its own card. */

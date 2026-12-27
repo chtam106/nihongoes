@@ -77,7 +77,7 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Đã 11 giờ rồi mà con tôi vẫn còn thức.',
-          ja: 'もう{11|じゅういち}{時|じ}ですが、{子|こ}どもはまだ{起|お}きています。'
+          ja: 'もう{１１|じゅういち}{時|じ}ですが、{子|こ}どもはまだ{起|お}きています。'
         },
         {
           prompt: 'Trời vẫn còn mưa.',

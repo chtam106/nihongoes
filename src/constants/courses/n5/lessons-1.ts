@@ -660,7 +660,7 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'yuki',
-          ja: '{9|きゅう}{歳|さい}です。',
+          ja: '{９|きゅう}{歳|さい}です。',
           meaning: 'Cháu 9 tuổi ạ.'
         }
       ]
@@ -1001,7 +1001,7 @@ export const n5Lesson1: Lesson = {
           ja: '{山|やま}{田|だ}さんはおいくつですか？',
           meaning: 'Anh Yamada bao nhiêu tuổi ạ? (lịch sự)'
         },
-        { ja: '{26|にじゅうろく}{歳|さい}です。', meaning: 'Tôi 26 tuổi.' },
+        { ja: '{２６|にじゅうろく}{歳|さい}です。', meaning: 'Tôi 26 tuổi.' },
         { ja: 'はたちです。', meaning: 'Tôi 20 tuổi.' }
       ],
 
@@ -1046,7 +1046,7 @@ export const n5Lesson1: Lesson = {
             speaker: { name: 'リン', gender: 'female' }
           },
           {
-            ja: '{26|にじゅうろく}{歳|さい}です。',
+            ja: '{２６|にじゅうろく}{歳|さい}です。',
             meaning: 'Anh ấy 26 tuổi.',
 
             dialogueGroup: 'qa-1-7-1',
@@ -1101,7 +1101,7 @@ export const n5Lesson1: Lesson = {
       examples: [
         { ja: 'あの{人|ひと}はアレックスさんです。', meaning: 'Người kia là anh Alex.' },
         { ja: '{私|わたし}はアレックスです。', meaning: 'Tôi là Alex.' },
-        { ja: 'ゆきちゃんは{9|きゅう}{歳|さい}です。', meaning: 'Bé Yuki 9 tuổi.' }
+        { ja: 'ゆきちゃんは{９|きゅう}{歳|さい}です。', meaning: 'Bé Yuki 9 tuổi.' }
       ]
     }
   ],

@@ -11,7 +11,7 @@ import {
 } from 'react';
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import { Box, Dialog, IconButton, Tooltip, Typography } from '@mui/material';
-import { type Theme } from '@mui/material/styles';
+import { type SxProps, type Theme } from '@mui/material/styles';
 import {
   capitalizeHanViet,
   formatKanjiMeaning,
@@ -43,6 +43,7 @@ type DetailsTriggerProps = {
   /** The hover tooltip's content (a mouse only; touch opens the modal instead). */
   title: ReactNode;
   onOpen: () => void;
+  sx?: SxProps<Theme>;
   children: ReactNode;
 };
 
@@ -51,7 +52,7 @@ type DetailsTriggerProps = {
  * modal on a click, tap, Enter or Space (no link). It stops the event so the
  * card around it does not speak or open its own menu.
  */
-export function DetailsTrigger({ title, onOpen, children }: DetailsTriggerProps) {
+export function DetailsTrigger({ title, onOpen, sx, children }: DetailsTriggerProps) {
   const open = (event: MouseEvent | KeyboardEvent) => {
     if ('key' in event && event.key !== 'Enter' && event.key !== ' ') {
       return;
@@ -80,7 +81,8 @@ export function DetailsTrigger({ title, onOpen, children }: DetailsTriggerProps)
           (theme: Theme) => ({
             cursor: 'pointer',
             '&:focus-visible': focusVisibleSx(theme)
-          })
+          }),
+          ...(Array.isArray(sx) ? sx : [sx])
         ]}
       >
         {children}

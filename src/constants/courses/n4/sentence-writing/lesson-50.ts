@@ -40,7 +40,7 @@ export const n4Lesson50SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Ngày mai 3 giờ tôi sẽ đến chỗ anh.',
-          ja: 'あした 3{時|じ}に そちらへ {伺|うかが}います。'
+          ja: 'あした ３{時|じ}に そちらへ {伺|うかが}います。'
         },
         {
           prompt: 'Tôi xem tài liệu này được không ạ?',

@@ -16,6 +16,8 @@ type ChoiceButtonProps = {
   dimmed: boolean;
   onClick: () => void;
   lang?: string;
+  /** Centers a short answer (one kanji or word) instead of the usual left alignment. */
+  centered?: boolean;
 };
 
 /**
@@ -24,7 +26,14 @@ type ChoiceButtonProps = {
  * shift caused by switching between outlined and contained variants.
  * Rendered as a div: a native button does not let a text selection start inside it.
  */
-export function ChoiceButton({ children, state, dimmed, onClick, lang }: ChoiceButtonProps) {
+export function ChoiceButton({
+  children,
+  state,
+  dimmed,
+  onClick,
+  lang,
+  centered = false
+}: ChoiceButtonProps) {
   const filled = state === 'correct' || state === 'wrong';
   const buttonRef = useRef<HTMLDivElement>(null);
   const wasDimmed = useRef(dimmed);
@@ -75,11 +84,11 @@ export function ChoiceButton({ children, state, dimmed, onClick, lang }: ChoiceB
         const feedbackText = state === 'correct' ? '#067a28' : pink[700];
 
         return {
-          // Left-aligned (per the user's choice); one min height so a choice with
+          // Left-aligned unless `centered` (per the user's choice); one min height so a choice with
           // furigana is not taller than its plain neighbours.
-          justifyContent: 'flex-start',
-          textAlign: 'left',
-          px: 2,
+          justifyContent: centered ? 'center' : 'flex-start',
+          textAlign: centered ? 'center' : 'left',
+          px: centered ? 1 : 2,
           minHeight: 56,
           // MUI Button sets user-select: none, which blocks highlighting the answer.
           userSelect: 'text',
