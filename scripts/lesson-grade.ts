@@ -1,6 +1,7 @@
 /**
- * Grades sentences with the same check as the sentence writing page, so lesson-qa (and the author,
- * for the learner agent) can try the sentences a learner is likely to write from the prompt alone.
+ * Grades sentences against the answers of the sentence writing page (which itself no longer checks
+ * typed answers), so lesson-qa (and the author, for the learner agent) can try the sentences a
+ * learner is likely to write from the prompt alone.
  *
  *   pnpm lesson:grade 26              (lists the prompts, without the answers)
  *   pnpm lesson:grade 26 --stdin      (reads lines of `number | sentence`, several per prompt)

@@ -6,7 +6,8 @@ import type {
 } from '@/types/course.ts';
 import { rubyPlain, rubyReading, vocabKana } from '@/utils/ruby-text.ts';
 
-const MIN_ITEMS_PER_GRAMMAR = 5;
+/** Every grammar pattern has exactly this many sentences (per the user's choice). */
+const ITEMS_PER_GRAMMAR = 2;
 
 function stripNeedle(value: string): string {
   return value.replace(/[〜～。、\s\u3000]/g, '').replace(/\[な\]/g, '');
@@ -24,7 +25,7 @@ export function isPhraseCovered(item: VocabItem, spelled: string): boolean {
 }
 
 export type SentenceWritingCoverageIssue = {
-  kind: 'missing-group' | 'extra-group' | 'too-few-items' | 'uncovered-phrase';
+  kind: 'missing-group' | 'extra-group' | 'wrong-item-count' | 'uncovered-phrase';
   detail: string;
 };
 
@@ -50,9 +51,9 @@ export function auditSentenceWriting(
       continue;
     }
 
-    if (group.items.length < MIN_ITEMS_PER_GRAMMAR) {
+    if (group.items.length !== ITEMS_PER_GRAMMAR) {
       issues.push({
-        kind: 'too-few-items',
+        kind: 'wrong-item-count',
         detail: `${pattern} (${group.items.length})`
       });
     }

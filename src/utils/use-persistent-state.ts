@@ -12,7 +12,6 @@ const LEGACY_STORAGE_KEYS: Record<string, string> = {
   NIHONGOES_VOCAB_FLASHCARD_FRONT: 'nihongoes-vocab-flashcard-front',
   NIHONGOES_VOCAB_FLASHCARD_GUIDE_SEEN: 'nihongoes-vocab-flashcard-guide-seen',
   NIHONGOES_VOCAB_INDEX: 'nihongoes-vocab-index',
-  NIHONGOES_SENTENCE_WRITING: 'nihongoes-sentence-writing',
   NIHONGOES_RADICAL_QUIZ_POOL: 'nihongoes-radical-quiz-pool',
   NIHONGOES_VOICE: 'nihongoes-voice',
   NIHONGOES_RATE: 'nihongoes-rate',

@@ -19,7 +19,6 @@ export const SYNCED_SETTING_KEYS = [
   storageKey('EXERCISE_WRITING'),
   storageKey('EXERCISE_SENTENCE'),
   storageKey('EXERCISE_VOCAB'),
-  storageKey('SENTENCE_WRITING'),
   storageKey('RADICAL_QUIZ_POOL'),
   storageKey('RADICAL_SORT'),
   storageKey('KANJI_QUIZ_DIRECTION'),
