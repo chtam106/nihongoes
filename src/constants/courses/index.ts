@@ -1,3 +1,5 @@
+import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
+import { perLocale, type Locale } from '@/i18n/locale.ts';
 import { n4Course } from './n4/index.ts';
 import { n5Course } from './n5/index.ts';
 import type { Course, CourseLevel, Lesson, ReferenceBlock, VocabItem } from './types.ts';
@@ -20,17 +22,20 @@ export * from './levels.ts';
 export * from './summaries.ts';
 export * from './seo.ts';
 
-const courses: Record<CourseLevel, Course> = {
+const courses: Record<CourseLevel, Course<Bilingual>> = {
   n5: n5Course,
   n4: n4Course
 };
 
-export function getCourse(level: CourseLevel): Course {
-  return courses[level];
+/** A course in one language, with every lesson. */
+export function getCourse(level: CourseLevel, locale: Locale): Course {
+  return inLocale(courses[level], locale);
 }
 
-export function getLesson(level: CourseLevel, id: string): Lesson | undefined {
-  return courses[level].lessons.find((lesson) => lesson.id === id);
+export function getLesson(level: CourseLevel, id: string, locale: Locale): Lesson | undefined {
+  const lesson = courses[level].lessons.find((item) => item.id === id);
+
+  return lesson && inLocale(lesson, locale);
 }
 
 export type CourseLessonRef = {
@@ -39,18 +44,23 @@ export type CourseLessonRef = {
 };
 
 /** Every lesson across JLPT courses, in course then lesson order (N5 1-25, N4 26-50, ...). */
-export function getAllCourseLessons(): CourseLessonRef[] {
-  return COURSE_LEVELS.flatMap((level) =>
-    getCourse(level).lessons.map((lesson) => ({ level, lesson }))
-  );
-}
+export const getAllCourseLessons = perLocale((locale): CourseLessonRef[] =>
+  COURSE_LEVELS.flatMap((level) =>
+    getCourse(level, locale).lessons.map((lesson) => ({
+      level,
+      lesson
+    }))
+  )
+);
 
 let levelByLesson: Map<number, CourseLevel> | null = null;
 
 /** The course of a lesson, by its number (unique across the JLPT courses). */
 export function courseLevelOf(lessonNumber: number): CourseLevel {
   levelByLesson ??= new Map(
-    getAllCourseLessons().map(({ level, lesson }) => [lesson.number, level])
+    COURSE_LEVELS.flatMap((level) =>
+      courses[level].lessons.map((lesson): [number, CourseLevel] => [lesson.number, level])
+    )
   );
 
   return levelByLesson.get(lessonNumber) ?? 'n5';
@@ -91,11 +101,11 @@ export function lessonHasReferenceQuizVocab(lesson: Lesson): boolean {
   return referenceVocabItems(lesson.reference, { quizOnly: true }).length > 0;
 }
 
-export function lessonHasReading(lesson: Lesson): boolean {
+export function lessonHasReading(lesson: Pick<Lesson<unknown>, 'reading'>): boolean {
   return Boolean(lesson.reading && lesson.reading.length > 0);
 }
 
-export function lessonHasGrammar(lesson: Lesson): boolean {
+export function lessonHasGrammar(lesson: Pick<Lesson<unknown>, 'grammar'>): boolean {
   return lesson.grammar.length > 0;
 }
 

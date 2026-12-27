@@ -88,7 +88,10 @@ export function markSettingChanged(key: string, at = Date.now()) {
     return;
   }
 
-  writeChangedTimes(local, { ...readChangedTimes(local), [key]: at });
+  writeChangedTimes(local, {
+    ...readChangedTimes(local),
+    [key]: at
+  });
 }
 
 /** This browser's synced settings: every key that has a value or a change time. */
@@ -112,7 +115,10 @@ export function readLocalSettings(): SyncedSettings {
     }
 
     if (value != null || times[key] != null) {
-      settings[key] = { value, at: times[key] ?? 0 };
+      settings[key] = {
+        value,
+        at: times[key] ?? 0
+      };
     }
   }
 
@@ -137,7 +143,10 @@ export function sanitizeSyncedSettings(value: unknown): SyncedSettings {
     const at = typeof record.at === 'number' && Number.isFinite(record.at) ? record.at : 0;
 
     if (raw === null || (typeof raw === 'string' && raw.length <= MAX_VALUE_LENGTH)) {
-      settings[key] = { value: raw as string | null, at };
+      settings[key] = {
+        value: raw as string | null,
+        at
+      };
     }
   }
 

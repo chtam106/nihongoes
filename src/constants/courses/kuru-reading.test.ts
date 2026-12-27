@@ -72,9 +72,9 @@ describe('来 furigana', () => {
     '%s uses the reading that matches each form of 来る',
     (level) => {
       const issues: string[] = [];
-      for (const lesson of getCourse(level).lessons) {
+      for (const lesson of getCourse(level, 'vi').lessons) {
         collectIssues(lesson, lesson.id, issues);
-        collectIssues(getSentenceWriting(level, lesson.id), `${lesson.id}/sentences`, issues);
+        collectIssues(getSentenceWriting(level, lesson.id, 'vi'), `${lesson.id}/sentences`, issues);
       }
       expect(issues).toEqual([]);
     }

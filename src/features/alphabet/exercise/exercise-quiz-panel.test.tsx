@@ -3,7 +3,7 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ReactElement } from 'react';
 import { NextIntlClientProvider } from 'next-intl';
-import { viMessages } from '@/i18n/messages/vi/index.ts';
+import { messagesIn } from '@/i18n/messages/index.ts';
 import { ExerciseQuizPanel } from '@/features/alphabet/exercise/exercise-quiz-panel.tsx';
 import type { QuizQuestion } from '@/features/alphabet/exercise/exercise-quiz.ts';
 
@@ -27,7 +27,7 @@ vi.mock('next/navigation', () => ({
 
 function renderWithI18n(ui: ReactElement) {
   return render(
-    <NextIntlClientProvider locale="vi" messages={viMessages}>
+    <NextIntlClientProvider locale="vi" messages={messagesIn('vi')}>
       {ui}
     </NextIntlClientProvider>
   );
@@ -35,8 +35,16 @@ function renderWithI18n(ui: ReactElement) {
 
 const shiQuestion: QuizQuestion = {
   mode: 'romaji',
-  correctItem: { char: 'し', romaji: 'shi' },
-  optionItems: [{ char: 'し', romaji: 'shi' }],
+  correctItem: {
+    char: 'し',
+    romaji: 'shi'
+  },
+  optionItems: [
+    {
+      char: 'し',
+      romaji: 'shi'
+    }
+  ],
   correctAnswers: ['shi']
 };
 

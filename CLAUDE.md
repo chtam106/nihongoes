@@ -1,10 +1,10 @@
 # Nihongoes
 
-A free, Vietnamese-only site for learning Japanese, from kana to JLPT courses. It is a Next.js App Router app deployed on Vercel. Site content and UI are written in Vietnamese only, never English (per the user's choice, to save tokens). See `README.md` for setup, CI and the release flow.
+A free site for learning Japanese, from kana to JLPT courses. It is a Next.js App Router app deployed on Vercel. Every page is in English and Vietnamese (`english-copy.md`): English at the root, Vietnamese under `/vi`, the texts written together as `{ vi, en }` with Vietnamese as the base (per the user's choice). See `README.md` for setup, CI and the release flow.
 
 Project rules live in `.claude/rules/`, one file per topic. Three are always loaded, the others load when a file they cover is opened:
 
-- `project-conventions.md`: Vietnamese only, Git and deploy, tooling, secrets, free tiers, lint, types (always loaded)
+- `project-conventions.md`: languages, Git and deploy, tooling, secrets, free tiers, lint, types (always loaded)
 - `remember-learnings.md`: how to save what the user teaches (always loaded)
 - `external-sources.md`: save the raw content of a PDF or web page once read, and where (always loaded)
 
@@ -13,6 +13,7 @@ Course content:
 - `course-lessons.md`: writing a lesson of any level (completeness, data, reference, reading)
 - `n5-course.md`, `n4-course.md`: only what is special to that level
 - `vietnamese-copy.md`: natural Vietnamese, word meanings, loanwords
+- `english-copy.md`: the English version, its addresses, tone, data and review (`trilingual-checker`)
 - `japanese-punctuation.md`: spaces, punctuation and numbers in lesson data
 - `ruby.md`: furigana markup and how Japanese words are shown
 - `characters.md`: who the people in the lessons are (job, family)

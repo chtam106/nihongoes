@@ -60,55 +60,213 @@ async function expectPageHealthy(page: Page, url: string) {
 // vocabulary/grammar/sentences, and grade-1/lesson-1 covers the
 // kanji lesson/quiz/writing pages. The "covers every sitemap type" test below
 // fails if a new route type appears without an example here.
-const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
-  { name: 'home', path: '/' },
+const VIETNAMESE_PAGES: { name: string; path: string }[] = [
+  {
+    name: 'home',
+    path: '/vi'
+  },
   // Course (N5)
-  { name: 'course overview', path: '/n5' },
-  { name: 'course intro', path: '/n5/intro' },
-  { name: 'course vocabulary', path: '/vocabulary' },
-  { name: 'flashcards', path: '/flashcards' },
-  { name: 'credits', path: '/credits' },
-  { name: 'review hub', path: '/review' },
-  { name: 'vocabulary review', path: '/review/vocabulary' },
-  { name: 'grammar review', path: '/review/grammar' },
-  { name: 'verb practice', path: '/practice/verbs/te' },
-  { name: 'particle practice', path: '/practice/particles' },
-  { name: 'course reference', path: '/n5/reference' },
-  { name: 'mock test hub', path: '/mock-test' },
-  { name: 'mock test', path: '/mock-test/n5/test-1' },
-  { name: 'listening hub', path: '/listening' },
-  { name: 'listening exercise', path: '/listening/n5/phone-call' },
-  { name: 'lesson detail', path: '/n5/lesson-1' },
-  { name: 'lesson vocabulary', path: '/n5/lesson-1/vocabulary' },
-  { name: 'lesson grammar', path: '/n5/lesson-1/grammar' },
-  { name: 'lesson sentences', path: '/n5/lesson-1/sentences' },
+  {
+    name: 'course overview',
+    path: '/vi/n5'
+  },
+  {
+    name: 'course intro',
+    path: '/vi/n5/intro'
+  },
+  {
+    name: 'course vocabulary',
+    path: '/vi/vocabulary'
+  },
+  {
+    name: 'flashcards',
+    path: '/vi/flashcards'
+  },
+  {
+    name: 'credits',
+    path: '/vi/credits'
+  },
+  {
+    name: 'privacy',
+    path: '/vi/privacy'
+  },
+  {
+    name: 'review hub',
+    path: '/vi/review'
+  },
+  {
+    name: 'vocabulary review',
+    path: '/vi/review/vocabulary'
+  },
+  {
+    name: 'grammar review',
+    path: '/vi/review/grammar'
+  },
+  {
+    name: 'kanji review',
+    path: '/vi/review/kanji'
+  },
+  {
+    name: 'radicals review',
+    path: '/vi/review/radicals'
+  },
+  {
+    name: 'hiragana review',
+    path: '/vi/review/hiragana'
+  },
+  {
+    name: 'katakana review',
+    path: '/vi/review/katakana'
+  },
+  {
+    name: 'verb te form',
+    path: '/vi/practice/verbs/te'
+  },
+  {
+    name: 'verb nai form',
+    path: '/vi/practice/verbs/nai'
+  },
+  {
+    name: 'verb dictionary form',
+    path: '/vi/practice/verbs/dictionary'
+  },
+  {
+    name: 'particle practice',
+    path: '/vi/practice/particles'
+  },
+  {
+    name: 'course reference',
+    path: '/vi/n5/reference'
+  },
+  {
+    name: 'mock test hub',
+    path: '/vi/mock-test'
+  },
+  {
+    name: 'mock test',
+    path: '/vi/mock-test/n5/test-1'
+  },
+  {
+    name: 'listening hub',
+    path: '/vi/listening'
+  },
+  {
+    name: 'listening exercise',
+    path: '/vi/listening/n5/phone-call'
+  },
+  {
+    name: 'lesson detail',
+    path: '/vi/n5/lesson-1'
+  },
+  {
+    name: 'lesson vocabulary',
+    path: '/vi/n5/lesson-1/vocabulary'
+  },
+  {
+    name: 'lesson grammar',
+    path: '/vi/n5/lesson-1/grammar'
+  },
+  {
+    name: 'lesson sentences',
+    path: '/vi/n5/lesson-1/sentences'
+  },
   // Alphabet
-  { name: 'alphabet hub', path: '/alphabet' },
-  { name: 'hiragana chart', path: '/alphabet/hiragana' },
-  { name: 'katakana chart', path: '/alphabet/katakana' },
-  { name: 'combined chart', path: '/alphabet/combined' },
-  { name: 'alphabet exercise hub', path: '/alphabet/exercise' },
-  { name: 'romaji exercise', path: '/alphabet/exercise/romaji' },
-  { name: 'character exercise', path: '/alphabet/exercise/character' },
-  { name: 'script-pair exercise', path: '/alphabet/exercise/script-pair' },
-  { name: 'writing exercise', path: '/alphabet/exercise/writing' },
-  { name: 'sentence exercise', path: '/alphabet/exercise/sentence' },
+  {
+    name: 'alphabet hub',
+    path: '/vi/alphabet'
+  },
+  {
+    name: 'hiragana chart',
+    path: '/vi/alphabet/hiragana'
+  },
+  {
+    name: 'katakana chart',
+    path: '/vi/alphabet/katakana'
+  },
+  {
+    name: 'combined chart',
+    path: '/vi/alphabet/combined'
+  },
+  {
+    name: 'alphabet exercise hub',
+    path: '/vi/alphabet/exercise'
+  },
+  {
+    name: 'romaji exercise',
+    path: '/vi/alphabet/exercise/romaji'
+  },
+  {
+    name: 'character exercise',
+    path: '/vi/alphabet/exercise/character'
+  },
+  {
+    name: 'script-pair exercise',
+    path: '/vi/alphabet/exercise/script-pair'
+  },
+  {
+    name: 'writing exercise',
+    path: '/vi/alphabet/exercise/writing'
+  },
+  {
+    name: 'sentence exercise',
+    path: '/vi/alphabet/exercise/sentence'
+  },
   // Kanji
-  { name: 'kanji hub', path: '/kanji' },
-  { name: 'kanji radicals', path: '/kanji/radicals' },
-  { name: 'kanji radical quiz', path: '/kanji/radicals/quiz' },
-  { name: 'kanji track overview', path: '/kanji/grade-1' },
-  { name: 'kanji lesson detail', path: '/kanji/grade-1/lesson-1' },
-  { name: 'kanji quiz', path: '/kanji/grade-1/lesson-1/quiz' },
-  { name: 'kanji writing', path: '/kanji/grade-1/lesson-1/writing' },
-  { name: 'kanji N5 hub', path: '/kanji-n5' },
-  { name: 'kanji N5 unit', path: '/kanji-n5/unit-1' }
+  {
+    name: 'kanji hub',
+    path: '/vi/kanji'
+  },
+  {
+    name: 'kanji radicals',
+    path: '/vi/kanji/radicals'
+  },
+  {
+    name: 'kanji radical quiz',
+    path: '/vi/kanji/radicals/quiz'
+  },
+  {
+    name: 'kanji track overview',
+    path: '/vi/kanji/grade-1'
+  },
+  {
+    name: 'kanji lesson detail',
+    path: '/vi/kanji/grade-1/lesson-1'
+  },
+  {
+    name: 'kanji quiz',
+    path: '/vi/kanji/grade-1/lesson-1/quiz'
+  },
+  {
+    name: 'kanji writing',
+    path: '/vi/kanji/grade-1/lesson-1/writing'
+  },
+  {
+    name: 'kanji N5 hub',
+    path: '/vi/kanji-n5'
+  },
+  {
+    name: 'kanji N5 unit',
+    path: '/vi/kanji-n5/unit-1'
+  }
+];
+
+/** Every type in both languages: Vietnamese under `/vi`, English at the root. */
+const REPRESENTATIVE_PAGES = [
+  ...VIETNAMESE_PAGES,
+  ...VIETNAMESE_PAGES.map(({ name, path }) => ({
+    name: `English ${name}`,
+    path: path.slice('/vi'.length) || '/'
+  }))
 ];
 
 /** Collapse a logical path to its route "type" (dynamic segments genericized). */
 function routeType(logicalPath: string): string {
   const segments = logicalPath.split('/').filter(Boolean);
-  const generic = segments.map((segment) => {
+  const generic = segments.map((segment, index) => {
+    if (segments[index - 2] === 'listening') {
+      return ':exercise';
+    }
+
     if (/^lesson-\d+$/.test(segment)) {
       return ':lesson';
     }
@@ -169,7 +327,7 @@ test.describe('coverage & fallbacks', () => {
   });
 
   test('unknown routes render the 404 page, not the error boundary', async ({ page }) => {
-    const response = await page.goto('/this-route-does-not-exist', {
+    const response = await page.goto('/vi/this-route-does-not-exist', {
       waitUntil: 'domcontentloaded'
     });
 
@@ -182,7 +340,7 @@ test.describe('coverage & fallbacks', () => {
   // "no error boundary" assertions above are meaningful, not false negatives).
   // /sentry-test has a button that throws; the app shows the fallback.
   test('the error boundary appears when a page throws an error', async ({ page }) => {
-    await page.goto('/sentry-test', { waitUntil: 'domcontentloaded' });
+    await page.goto('/vi/sentry-test', { waitUntil: 'domcontentloaded' });
 
     // The page is healthy before the error is triggered.
     await expect(page.getByTestId('error-boundary')).toHaveCount(0);

@@ -17,7 +17,10 @@ type FormCellProps = {
 
 const CELL_SX = {
   py: 1,
-  px: { xs: 0.75, md: 1.5 },
+  px: {
+    xs: 0.75,
+    md: 1.5
+  },
   verticalAlign: 'top',
   overflowWrap: 'break-word',
   '&:first-of-type': { pl: 0 },
@@ -48,7 +51,14 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
     >
       {tables.map((table) => (
         <Box key={table.title}>
-          <Typography component="h4" variant="body1" sx={{ fontWeight: 600, mb: 0.5 }}>
+          <Typography
+            component="h4"
+            variant="body1"
+            sx={{
+              fontWeight: 600,
+              mb: 0.5
+            }}
+          >
             {table.title}
           </Typography>
           {table.summary && (
@@ -58,7 +68,11 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
           )}
           <Box
             component="table"
-            sx={{ width: '100%', borderCollapse: 'collapse', tableLayout: 'fixed' }}
+            sx={{
+              width: '100%',
+              borderCollapse: 'collapse',
+              tableLayout: 'fixed'
+            }}
           >
             <colgroup>
               <Box component="col" sx={{ width: '26%' }} />
@@ -66,7 +80,13 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
               <Box component="col" sx={{ width: '34%' }} />
             </colgroup>
             <Box component="thead">
-              <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
+              <Box
+                component="tr"
+                sx={{
+                  borderBottom: 1,
+                  borderColor: 'divider'
+                }}
+              >
                 <Box component="td" sx={CELL_SX} />
                 {(table.columns ?? [t('course.formTablePolite'), t('course.formTablePlain')]).map(
                   (label) => (
@@ -74,7 +94,13 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
                       component="th"
                       key={label}
                       scope="col"
-                      sx={[CELL_SX, { textAlign: 'left', verticalAlign: 'bottom' }]}
+                      sx={[
+                        CELL_SX,
+                        {
+                          textAlign: 'left',
+                          verticalAlign: 'bottom'
+                        }
+                      ]}
                     >
                       <Typography variant="body1" component="span" color="text.secondary">
                         {label}
@@ -89,7 +115,10 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
                 <Box
                   component="tr"
                   key={row.label}
-                  sx={{ borderBottom: 1, borderColor: 'divider' }}
+                  sx={{
+                    borderBottom: 1,
+                    borderColor: 'divider'
+                  }}
                 >
                   <Box component="th" scope="row" sx={[CELL_SX, { textAlign: 'left' }]}>
                     <Typography variant="body1" component="span" color="text.secondary">

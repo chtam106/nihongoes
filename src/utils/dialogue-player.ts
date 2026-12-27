@@ -54,13 +54,20 @@ export function locateTime(
     starts.findLastIndex((start) => start <= seconds)
   );
 
-  return { index, offset: Math.max(0, seconds - (starts[index] ?? 0)) };
+  return {
+    index,
+    offset: Math.max(0, seconds - (starts[index] ?? 0))
+  };
 }
 
 /** The guessed length of a line with no clip length yet (or read by Web Speech). */
 const guessSeconds = (text: string) => 0.5 + text.length * 0.16;
 
-const IDLE: DialoguePlayerState = { status: 'idle', index: null, last: null };
+const IDLE: DialoguePlayerState = {
+  status: 'idle',
+  index: null,
+  last: null
+};
 
 /**
  * Reads a dialogue line by line with a pause between lines. Any other speech (a line's own speak
@@ -133,12 +140,24 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       total += clip + gapAfter(lineIndex) / 1000;
     });
 
-    timeline = { lines, version, starts, clips, total, exact };
+    timeline = {
+      lines,
+      version,
+      starts,
+      clips,
+      total,
+      exact
+    };
 
     return timeline;
   };
 
-  const publish = () => onChange({ status, index, last });
+  const publish = () =>
+    onChange({
+      status,
+      index,
+      last
+    });
 
   const clearTimer = () => {
     gapStartedAt = null;
@@ -232,13 +251,21 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     const { starts, clips, total, exact } = readTimeline();
 
     if (index === null) {
-      return { elapsed: last === null ? 0 : total, total, exact };
+      return {
+        elapsed: last === null ? 0 : total,
+        total,
+        exact
+      };
     }
 
     const line = lines[index];
 
     if (!line) {
-      return { elapsed: total, total, exact };
+      return {
+        elapsed: total,
+        total,
+        exact
+      };
     }
 
     if (gapStartedAt !== null) {
@@ -247,12 +274,20 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
         gapAfter(index) / 1000
       );
 
-      return { elapsed: starts[index] + clips[index] + gap, total, exact };
+      return {
+        elapsed: starts[index] + clips[index] + gap,
+        total,
+        exact
+      };
     }
 
     // Paused in the pause after the line: the line itself is over.
     if (status === 'paused' && resumeBy === 'next') {
-      return { elapsed: starts[index] + clips[index], total, exact };
+      return {
+        elapsed: starts[index] + clips[index],
+        total,
+        exact
+      };
     }
 
     const position =
@@ -261,7 +296,11 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     const clock = status === 'playing' ? (performance.now() - lineStartedAt) * rate : 0;
     const played = (position ?? clock) / 1000;
 
-    return { elapsed: starts[index] + Math.min(played, clips[index]), total, exact };
+    return {
+      elapsed: starts[index] + Math.min(played, clips[index]),
+      total,
+      exact
+    };
   };
 
   /** How much of the current line is over, 0 to 1 (1 in the pause after it). */

@@ -119,17 +119,29 @@ function buildDeck(
   mode: ExerciseMode
 ): QuizDeckItem[] {
   if (mode === 'script-pair') {
-    return entries.map((entry) => ({ entry, script: 'hiragana' }));
+    return entries.map((entry) => ({
+      entry,
+      script: 'hiragana'
+    }));
   }
 
   if (script === 'all') {
     return entries.flatMap((entry) => [
-      { entry, script: 'hiragana' as Script },
-      { entry, script: 'katakana' as Script }
+      {
+        entry,
+        script: 'hiragana' as Script
+      },
+      {
+        entry,
+        script: 'katakana' as Script
+      }
     ]);
   }
 
-  return entries.map((entry) => ({ entry, script }));
+  return entries.map((entry) => ({
+    entry,
+    script
+  }));
 }
 
 function buildQuestion(

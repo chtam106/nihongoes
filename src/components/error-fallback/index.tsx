@@ -52,7 +52,14 @@ export function ErrorFallbackContent() {
         </Box>
 
         <Box>
-          <Typography variant="h4" component="h1" sx={{ fontWeight: 600, mb: 1 }}>
+          <Typography
+            variant="h4"
+            component="h1"
+            sx={{
+              fontWeight: 600,
+              mb: 1
+            }}
+          >
             {t('errorBoundary.title')}
           </Typography>
           <Typography variant="body1" color="text.secondary">
@@ -64,7 +71,10 @@ export function ErrorFallbackContent() {
           direction="row"
           spacing={1.5}
           useFlexGap
-          sx={{ flexWrap: 'wrap', justifyContent: 'center' }}
+          sx={{
+            flexWrap: 'wrap',
+            justifyContent: 'center'
+          }}
         >
           <Button size="large" variant="contained" onClick={() => window.location.reload()}>
             {t('errorBoundary.reload')}

@@ -1,7 +1,13 @@
 import SvgIcon, { type SvgIconProps } from '@mui/material/SvgIcon';
 import { FOCUS_OUTLINE_WIDTH_PX } from './focus.ts';
 
-const BOX = { x: 5, y: 5, width: 14, height: 14, rx: 2 } as const;
+const BOX = {
+  x: 5,
+  y: 5,
+  width: 14,
+  height: 14,
+  rx: 2
+} as const;
 
 const stroke = {
   fill: 'none',
@@ -57,7 +63,11 @@ export function CheckboxIndeterminateIcon(props: CheckboxIndeterminateIconProps)
   );
 }
 
-const RING = { cx: 12, cy: 12, r: 7 } as const;
+const RING = {
+  cx: 12,
+  cy: 12,
+  r: 7
+} as const;
 
 type RadioUncheckedIconProps = SvgIconProps;
 

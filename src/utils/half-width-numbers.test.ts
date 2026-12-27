@@ -42,7 +42,10 @@ function filesOf(path: string): string[] {
     return [path];
   }
 
-  return readdirSync(path, { recursive: true, encoding: 'utf8' })
+  return readdirSync(path, {
+    recursive: true,
+    encoding: 'utf8'
+  })
     .filter((file) => /\.tsx?$/.test(file) && !SKIPPED.test(file))
     .map((file) => join(path, file));
 }

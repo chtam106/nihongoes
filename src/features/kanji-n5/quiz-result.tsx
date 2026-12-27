@@ -44,7 +44,10 @@ export function useQuizRound(ids: readonly string[]) {
     question: (id: string) => ({
       id,
       onSolved: (firstTry: boolean) =>
-        setFirstTries((previous) => ({ ...previous, [id]: firstTry }))
+        setFirstTries((previous) => ({
+          ...previous,
+          [id]: firstTry
+        }))
     }),
     questionKey: (id: string) => `${id}-${rounds[id] ?? 0}`,
     result: {
@@ -77,11 +80,25 @@ export function QuizResult({
   const finished = remaining === 0;
 
   return (
-    <Box sx={{ mt: 4, textAlign: 'center' }}>
+    <Box
+      sx={{
+        mt: 4,
+        textAlign: 'center'
+      }}
+    >
       <Box role="status">
         {finished && (
-          <Typography sx={{ fontSize: '1.125rem', fontWeight: 600, mb: 2 }}>
-            {t('kanjiN5.quizScore', { correct, total })}
+          <Typography
+            sx={{
+              fontSize: '1.125rem',
+              fontWeight: 600,
+              mb: 2
+            }}
+          >
+            {t('kanjiN5.quizScore', {
+              correct,
+              total
+            })}
           </Typography>
         )}
       </Box>
@@ -92,7 +109,10 @@ export function QuizResult({
             component="button"
             type="button"
             onClick={onNext}
-            sx={{ font: 'inherit', verticalAlign: 'baseline' }}
+            sx={{
+              font: 'inherit',
+              verticalAlign: 'baseline'
+            }}
           >
             {t('kanjiN5.quizNext')}
           </Link>

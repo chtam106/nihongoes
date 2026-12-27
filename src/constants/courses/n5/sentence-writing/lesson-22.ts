@@ -1,32 +1,51 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { LessonSentenceWriting } from '@/types/course.ts';
 
-export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
+export const n5Lesson22SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
       pattern: 'Plain form ＋ N',
       items: [
         {
-          prompt: 'Đây là cái áo khoác anh Miller hay mặc.',
+          prompt: {
+            vi: 'Đây là cái áo khoác anh Miller hay mặc.',
+            en: 'This is a coat Mr. Miller often wears.'
+          },
           ja: 'これはミラーさんがよく{着|き}るコートです。'
         },
         {
-          prompt: 'Tôi thích người tốt bụng.',
+          prompt: {
+            vi: 'Tôi thích người tốt bụng.',
+            en: 'I like kind people.'
+          },
           ja: '{親|しん}{切|せつ}な{人|ひと}が{好|す}きです。'
         },
         {
-          prompt: 'Cuốn sách anh Miller đang đọc rất khó.',
+          prompt: {
+            vi: 'Cuốn sách anh Miller đang đọc rất khó.',
+            en: 'The book Mr. Miller is reading is very difficult.'
+          },
           ja: 'ミラーさんが{読|よ}んでいる{本|ほん}はとても{難|むずか}しいです。'
         },
         {
-          prompt: 'Đây là cái bánh mẹ tôi làm.',
+          prompt: {
+            vi: 'Đây là cái bánh mẹ tôi làm.',
+            en: 'This is a cake my mother made.'
+          },
           ja: 'これは{母|はは}が{作|つく}ったケーキです。'
         },
         {
-          prompt: 'Tôi đang tìm căn hộ rộng.',
+          prompt: {
+            vi: 'Tôi đang tìm căn hộ rộng.',
+            en: "I'm looking for a big apartment. (use 広い)"
+          },
           ja: '{広|ひろ}いアパートを{探|さが}しています。'
         },
         {
-          prompt: 'Bộ chăn nệm mua hôm qua rất nhẹ.',
+          prompt: {
+            vi: 'Bộ chăn nệm mua hôm qua rất nhẹ.',
+            en: 'The futon I bought yesterday is very light.'
+          },
           ja: 'きのう{買|か}った{布|ふ}{団|とん}はとても{軽|かる}いです。'
         }
       ]
@@ -35,23 +54,38 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
       pattern: 'Relative clause (plain form ＋ N)',
       items: [
         {
-          prompt: 'Người đeo kính đen là anh Alex.',
+          prompt: {
+            vi: 'Người đeo kính đen là anh Alex.',
+            en: 'The person wearing black glasses is Alex.'
+          },
           ja: '{黒|くろ}い{眼|め}{鏡|がね}をかけている{人|ひと}はアレックスさんです。'
         },
         {
-          prompt: 'Người đội mũ là Yuki.',
+          prompt: {
+            vi: 'Người đội mũ là Yuki.',
+            en: 'The person wearing a hat is Yuki.'
+          },
           ja: '{帽|ぼう}{子|し}をかぶっている{人|ひと}はゆきさんです。'
         },
         {
-          prompt: 'Căn hộ anh trai tôi đang ở thì rộng.',
+          prompt: {
+            vi: 'Căn hộ anh trai tôi đang ở thì rộng.',
+            en: 'The apartment where my older brother lives is big. (use 広い)'
+          },
           ja: '{兄|あに}が{住|す}んでいるアパートは{広|ひろ}いです。'
         },
         {
-          prompt: 'Người sinh ở Paris là chị Karina.',
+          prompt: {
+            vi: 'Người sinh ở Paris là chị Karina.',
+            en: 'The person who was born in Paris is Karina.'
+          },
           ja: 'パリで{生|う}まれた{人|ひと}はカリナさんです。'
         },
         {
-          prompt: 'Đây là tấm thiệp anh trai tôi viết.',
+          prompt: {
+            vi: 'Đây là tấm thiệp anh trai tôi viết.',
+            en: 'This is a card my older brother wrote.'
+          },
           ja: 'これは{兄|あに}が{書|か}いたカードです。'
         }
       ]
@@ -61,23 +95,38 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: 'Tôi có thời gian đi mua com lê.',
+          prompt: {
+            vi: 'Tôi có thời gian đi mua com lê.',
+            en: 'I have time to go and buy a suit.'
+          },
           ja: 'スーツを{買|か}いに{行|い}く{時|じ}{間|かん}があります。'
         },
         {
-          prompt: 'Tôi đã hẹn với Yuki đi Kyoto.',
+          prompt: {
+            vi: 'Tôi đã hẹn với Yuki đi Kyoto.',
+            en: 'I made plans to go to Kyoto with Yuki.'
+          },
           ja: 'ゆきさんと{京|きょう}{都|と}へ{行|い}く{約|やく}{束|そく}をしました。'
         },
         {
-          prompt: 'Hôm nay tôi có việc phải ra ngân hàng.',
+          prompt: {
+            vi: 'Hôm nay tôi có việc phải ra ngân hàng.',
+            en: 'I have to go to the bank today. (use 用事)'
+          },
           ja: '{今日|きょう}は{銀|ぎん}{行|こう}へ{行|い}く{用|よう}{事|じ}があります。'
         },
         {
-          prompt: 'Tôi không có thời gian ăn sáng.',
+          prompt: {
+            vi: 'Tôi không có thời gian ăn sáng.',
+            en: "I don't have time to eat breakfast."
+          },
           ja: '{朝|あさ}ごはんを{食|た}べる{時|じ}{間|かん}がありません。'
         },
         {
-          prompt: 'Hôm nay tôi có hẹn xem phim với bạn bè.',
+          prompt: {
+            vi: 'Hôm nay tôi có hẹn xem phim với bạn bè.',
+            en: 'I have plans to see a movie with a friend today.'
+          },
           ja: '{今日|きょう}は{友|とも}{達|だち}と{映|えい}{画|が}を{見|み}る{約|やく}{束|そく}があります。'
         }
       ]
@@ -87,27 +136,45 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: 'Tôi mặc com lê rồi đi dự tiệc.',
+          prompt: {
+            vi: 'Tôi mặc com lê rồi đi dự tiệc.',
+            en: "I'll put on a suit and go to a party."
+          },
           ja: 'スーツを{着|き}て、パーティーへ{行|い}きます。'
         },
         {
-          prompt: 'Tôi đi đôi giày mới rồi ra ngoài.',
+          prompt: {
+            vi: 'Tôi đi đôi giày mới rồi ra ngoài.',
+            en: "I'll put on my new shoes and go out."
+          },
           ja: '{新|あたら}しい{靴|くつ}をはいて{出|で}かけます。'
         },
         {
-          prompt: 'Tôi đội mũ rồi đi dạo.',
+          prompt: {
+            vi: 'Tôi đội mũ rồi đi dạo.',
+            en: 'I put on a hat and take a walk.'
+          },
           ja: '{帽|ぼう}{子|し}をかぶって{散|さん}{歩|ぽ}します。'
         },
         {
-          prompt: 'Tôi đeo kính mỗi ngày.',
+          prompt: {
+            vi: 'Tôi đeo kính mỗi ngày.',
+            en: 'I wear glasses every day.'
+          },
           ja: '{毎|まい}{日|にち}、{眼|め}{鏡|がね}をかけます。'
         },
         {
-          prompt: 'Anh Miller đang mặc áo len đỏ.',
+          prompt: {
+            vi: 'Anh Miller đang mặc áo len đỏ.',
+            en: 'Mr. Miller is wearing a red sweater.'
+          },
           ja: 'ミラーさんは{赤|あか}いセーターを{着|き}ています。'
         },
         {
-          prompt: 'Anh Miller đang đeo cà vạt đen.',
+          prompt: {
+            vi: 'Anh Miller đang đeo cà vạt đen.',
+            en: 'Mr. Miller is wearing a black tie.'
+          },
           ja: 'ミラーさんは{黒|くろ}いネクタイをしています。'
         }
       ]
@@ -116,23 +183,38 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ましょうか (together)',
       items: [
         {
-          prompt: 'Mình về thôi nhỉ? (dùng そろそろ, ましょうか)',
+          prompt: {
+            vi: 'Mình về thôi nhỉ? (dùng そろそろ, ましょうか)',
+            en: 'Shall we head home? (use そろそろ, ましょうか)'
+          },
           ja: 'そろそろ{帰|かえ}りましょうか？'
         },
         {
-          prompt: 'Mình ngồi ở đây nhé? (dùng ましょうか)',
+          prompt: {
+            vi: 'Mình ngồi ở đây nhé? (dùng ましょうか)',
+            en: 'Shall we sit here? (use ましょうか)'
+          },
           ja: 'ここに{座|すわ}りましょうか？'
         },
         {
-          prompt: 'Mình đi bộ về nhé? (dùng ましょうか)',
+          prompt: {
+            vi: 'Mình đi bộ về nhé? (dùng ましょうか)',
+            en: 'Shall we walk home? (use ましょうか)'
+          },
           ja: '{歩|ある}いて{帰|かえ}りましょうか？'
         },
         {
-          prompt: 'Mình ăn trưa nhé? (dùng ましょうか)',
+          prompt: {
+            vi: 'Mình ăn trưa nhé? (dùng ましょうか)',
+            en: 'Shall we have lunch? (use ましょうか)'
+          },
           ja: '{昼|ひる}ごはんを{食|た}べましょうか？'
         },
         {
-          prompt: 'Mình đi xem phim nhé? (dùng ましょうか)',
+          prompt: {
+            vi: 'Mình đi xem phim nhé? (dùng ましょうか)',
+            en: 'Shall we go and see a movie? (use ましょうか)'
+          },
           ja: '{映|えい}{画|が}を{見|み}に{行|い}きましょうか？'
         }
       ]
@@ -140,15 +222,24 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: 'Chúc mừng.',
+      prompt: {
+        vi: 'Chúc mừng.',
+        en: 'Congratulations.'
+      },
       ja: 'おめでとうございます。'
     },
     {
-      prompt: 'Ừm, làm sao đây?',
+      prompt: {
+        vi: 'Ừm, làm sao đây?',
+        en: 'Hmm, what should I do?'
+      },
       ja: 'うーん、どうしよう。'
     },
     {
-      prompt: 'Anh đang tìm căn hộ phải không ạ? (nhân viên hỏi khách rất lịch sự)',
+      prompt: {
+        vi: 'Anh đang tìm căn hộ phải không ạ? (nhân viên hỏi khách rất lịch sự)',
+        en: 'Are you looking for an apartment? (staff to a customer, very polite)'
+      },
       ja: 'アパートをお{探|さが}しですか？'
     }
   ]

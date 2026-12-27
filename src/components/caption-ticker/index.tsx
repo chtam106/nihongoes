@@ -80,7 +80,14 @@ export function CaptionTicker({ text, progress }: AudioCaption) {
 
   return (
     // No width of its own, so a long text never stretches the player around it.
-    <Box ref={row} sx={{ overflow: 'hidden', width: 0, minWidth: '100%' }}>
+    <Box
+      ref={row}
+      sx={{
+        overflow: 'hidden',
+        width: 0,
+        minWidth: '100%'
+      }}
+    >
       <Typography
         ref={words}
         component="div"

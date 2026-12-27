@@ -1,3 +1,5 @@
+import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
+import { perLocale } from '@/i18n/locale.ts';
 import type { CourseLevel } from './types.ts';
 import { COURSE_LEVELS } from './levels.ts';
 
@@ -8,25 +10,37 @@ import { COURSE_LEVELS } from './levels.ts';
 // (heavy) lesson data into the main bundle and defeat code-splitting. Keep these
 // strings in sync with the matching `Course` objects.
 
-export type CourseSummary = {
+export type CourseSummary<T = string> = {
   level: CourseLevel;
-  name: string;
-  subtitle: string;
+  name: T;
+  subtitle: T;
 };
 
-const summaryByLevel: Record<CourseLevel, CourseSummary> = {
+const summaryByLevel: Record<CourseLevel, CourseSummary<Bilingual>> = {
   n5: {
     level: 'n5',
-    name: 'Khóa học JLPT N5',
-    subtitle: 'Xây nền tảng vững chắc, từng bài một.'
+    name: {
+      vi: 'Khóa học JLPT N5',
+      en: 'JLPT N5 Course'
+    },
+    subtitle: {
+      vi: 'Xây nền tảng vững chắc, từng bài một.',
+      en: 'Build a solid foundation, one lesson at a time.'
+    }
   },
   n4: {
     level: 'n4',
-    name: 'Khóa học JLPT N4',
-    subtitle: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.'
+    name: {
+      vi: 'Khóa học JLPT N4',
+      en: 'JLPT N4 Course'
+    },
+    subtitle: {
+      vi: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.',
+      en: 'Minna no Nihongo Elementary II - lessons 26 to 50.'
+    }
   }
 };
 
-export const COURSE_SUMMARIES: CourseSummary[] = COURSE_LEVELS.map(
-  (level) => summaryByLevel[level]
+export const courseSummariesIn = perLocale((locale) =>
+  COURSE_LEVELS.map((level) => inLocale(summaryByLevel[level], locale))
 );

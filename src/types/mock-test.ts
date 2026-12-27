@@ -32,14 +32,14 @@ export type MockSpeaker = {
 };
 
 /** One spoken line of a listening script. No speaker means the narrator. */
-export type MockScriptLine = {
+export type MockScriptLine<T = string> = {
   speakerId?: string;
   ja: RubyText;
   /** Set on the example's (れい) scene and question only: shown in the player while read. */
-  translation?: string;
+  translation?: T;
 };
 
-export type MockQuestion = {
+export type MockQuestion<T = string> = {
   id: string;
   /**
    * The question text. `[[...]]` marks the underlined part (the word a vocabulary question asks
@@ -53,13 +53,13 @@ export type MockQuestion = {
   /** Index of the right choice (0-based). */
   answer: number;
   /** Shown in the review after the test. */
-  explanation: string;
+  explanation: T;
   /** Listening: the script read aloud (situation and question first, then the talk). */
-  script?: MockScriptLine[];
+  script?: MockScriptLine<T>[];
   /** Listening: the question asked again after the talk, as in the real test. */
   scriptQuestion?: RubyText;
   /** Example (れい) only, like `MockScriptLine.translation`. */
-  scriptQuestionTranslation?: string;
+  scriptQuestionTranslation?: T;
   /** 発話表現: the scene, in words (Japanese). The test shows `situationPicture`, the review both. */
   situation?: RubyText;
   /** 発話表現: the scene drawn as in the real booklet, an arrow on the person who speaks. */
@@ -140,36 +140,36 @@ export type MockPassage = {
   lines: RubyText[];
 };
 
-export type MockMondai = {
+export type MockMondai<T = string> = {
   id: string;
   kind: MockMondaiKind;
   /** The instruction as the real paper prints it. */
   instruction: RubyText;
   /** What it says, shown in the player while it is read (listening only), never on the paper. */
-  instructionTranslation?: string;
+  instructionTranslation?: T;
   passages?: MockPassage[];
   speakers?: MockSpeaker[];
   /**
    * Listening: the worked example (れい) the tape plays first, with its answer given and printed
    * as already marked in the booklet. Not scored.
    */
-  example?: MockQuestion;
-  questions: MockQuestion[];
+  example?: MockQuestion<T>;
+  questions: MockQuestion<T>[];
 };
 
-export type MockSection = {
+export type MockSection<T = string> = {
   id: string;
-  title: string;
+  title: T;
   /** The Japanese name on the paper (げんごちしき（もじ・ごい）). */
   titleJa: string;
   minutes: number;
   score: MockScoreKind;
-  mondai: MockMondai[];
+  mondai: MockMondai<T>[];
 };
 
-export type MockTest = {
+export type MockTest<T = string> = {
   id: string;
-  title: string;
-  intro: string;
-  sections: MockSection[];
+  title: T;
+  intro: T;
+  sections: MockSection<T>[];
 };

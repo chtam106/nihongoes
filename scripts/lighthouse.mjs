@@ -40,26 +40,77 @@ const CATEGORIES = ['performance', 'accessibility', 'best-practices', 'seo'];
  * kind of page is introduced.
  */
 const PAGES = [
-  { name: 'home', path: '/' },
-  { name: 'alphabet-hub', path: '/alphabet' },
-  { name: 'alphabet-chart', path: '/alphabet/hiragana' },
-  { name: 'alphabet-exercise-hub', path: '/alphabet/exercise' },
-  { name: 'alphabet-exercise', path: '/alphabet/exercise/romaji' },
-  { name: 'kanji-hub', path: '/kanji' },
-  { name: 'kanji-radicals', path: '/kanji/radicals' },
-  { name: 'kanji-track', path: '/kanji/grade-1' },
-  { name: 'kanji-lesson', path: '/kanji/grade-1/lesson-1' },
-  { name: 'kanji-quiz', path: '/kanji/grade-1/lesson-1/quiz' },
-  { name: 'kanji-writing', path: '/kanji/grade-1/lesson-1/writing' },
-  { name: 'course-level', path: '/n5' },
-  { name: 'course-lesson', path: '/n5/lesson-1' },
-  { name: 'course-vocabulary', path: '/n5/lesson-1/vocabulary' },
-  { name: 'course-grammar', path: '/n5/lesson-1/grammar' }
+  {
+    name: 'home',
+    path: '/vi'
+  },
+  {
+    name: 'alphabet-hub',
+    path: '/vi/alphabet'
+  },
+  {
+    name: 'alphabet-chart',
+    path: '/vi/alphabet/hiragana'
+  },
+  {
+    name: 'alphabet-exercise-hub',
+    path: '/vi/alphabet/exercise'
+  },
+  {
+    name: 'alphabet-exercise',
+    path: '/vi/alphabet/exercise/romaji'
+  },
+  {
+    name: 'kanji-hub',
+    path: '/vi/kanji'
+  },
+  {
+    name: 'kanji-radicals',
+    path: '/vi/kanji/radicals'
+  },
+  {
+    name: 'kanji-track',
+    path: '/vi/kanji/grade-1'
+  },
+  {
+    name: 'kanji-lesson',
+    path: '/vi/kanji/grade-1/lesson-1'
+  },
+  {
+    name: 'kanji-quiz',
+    path: '/vi/kanji/grade-1/lesson-1/quiz'
+  },
+  {
+    name: 'kanji-writing',
+    path: '/vi/kanji/grade-1/lesson-1/writing'
+  },
+  {
+    name: 'course-level',
+    path: '/vi/n5'
+  },
+  {
+    name: 'course-lesson',
+    path: '/vi/n5/lesson-1'
+  },
+  {
+    name: 'course-vocabulary',
+    path: '/vi/n5/lesson-1/vocabulary'
+  },
+  {
+    name: 'course-grammar',
+    path: '/vi/n5/lesson-1/grammar'
+  }
 ];
 
 function run(command, args, env) {
   return new Promise((resolve, reject) => {
-    const child = spawn(command, args, { stdio: 'inherit', env: { ...process.env, ...env } });
+    const child = spawn(command, args, {
+      stdio: 'inherit',
+      env: {
+        ...process.env,
+        ...env
+      }
+    });
     child.on('error', reject);
     child.on('exit', (code) =>
       code === 0 ? resolve() : reject(new Error(`${command} exited ${code}`))
@@ -176,11 +227,31 @@ async function audit() {
     onlyCategories: CATEGORIES,
     formFactor,
     screenEmulation: DESKTOP
-      ? { mobile: false, width: 1350, height: 940, deviceScaleFactor: 1, disabled: false }
-      : { mobile: true, width: 412, height: 823, deviceScaleFactor: 1.75, disabled: false },
+      ? {
+          mobile: false,
+          width: 1350,
+          height: 940,
+          deviceScaleFactor: 1,
+          disabled: false
+        }
+      : {
+          mobile: true,
+          width: 412,
+          height: 823,
+          deviceScaleFactor: 1.75,
+          disabled: false
+        },
     throttling: DESKTOP
-      ? { rttMs: 40, throughputKbps: 10240, cpuSlowdownMultiplier: 1 }
-      : { rttMs: 150, throughputKbps: 1638.4, cpuSlowdownMultiplier: 4 }
+      ? {
+          rttMs: 40,
+          throughputKbps: 10240,
+          cpuSlowdownMultiplier: 1
+        }
+      : {
+          rttMs: 150,
+          throughputKbps: 1638.4,
+          cpuSlowdownMultiplier: 4
+        }
   };
 
   const rows = [];
@@ -191,14 +262,20 @@ async function audit() {
 
       if (!(await reachable(url))) {
         console.warn(`- ${page.name} (${page.path}): skipped, not reachable`);
-        rows.push({ ...page, skipped: 'not reachable' });
+        rows.push({
+          ...page,
+          skipped: 'not reachable'
+        });
         continue;
       }
 
       const runner = await lighthouse(url, options);
 
       if (!runner) {
-        rows.push({ ...page, skipped: 'no result' });
+        rows.push({
+          ...page,
+          skipped: 'no result'
+        });
         continue;
       }
 
@@ -212,7 +289,11 @@ async function audit() {
         ])
       );
 
-      rows.push({ ...page, file, scores });
+      rows.push({
+        ...page,
+        file,
+        scores
+      });
       console.log(
         `- ${page.name}: ${CATEGORIES.map((category) => `${category}=${scores[category]}`).join('  ')}`
       );
@@ -256,7 +337,10 @@ async function main() {
   await freePort(PORT);
   const server = spawn(NEXT_BIN, ['start', '--port', PORT], {
     stdio: 'ignore',
-    env: { ...process.env, NEXT_DIST_DIR: DIST_DIR }
+    env: {
+      ...process.env,
+      NEXT_DIST_DIR: DIST_DIR
+    }
   });
 
   try {

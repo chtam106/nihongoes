@@ -1,3 +1,4 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import { n5Lesson1 } from '@/constants/courses/n5/lessons-1.ts';
 import { n5Lesson2 } from '@/constants/courses/n5/lessons-2.ts';
 import { n5Lesson3 } from '@/constants/courses/n5/lessons-3.ts';
@@ -25,15 +26,29 @@ import { n5Lesson24 } from '@/constants/courses/n5/lessons-24.ts';
 import { n5Lesson25 } from '@/constants/courses/n5/lessons-25.ts';
 import { withSequentialNumbers, type Course } from '@/constants/courses/types.ts';
 
-export const n5Course: Course = {
+export const n5Course: Course<Bilingual> = {
   level: 'n5',
   code: 'N5',
-  name: 'Khóa học JLPT N5',
-  subtitle: 'Xây nền tảng vững chắc, từng bài một.',
-  intro: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.',
-  seoTitle: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp',
-  seoDescription:
-    'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ.',
+  name: {
+    vi: 'Khóa học JLPT N5',
+    en: 'JLPT N5 Course'
+  },
+  subtitle: {
+    vi: 'Xây nền tảng vững chắc, từng bài một.',
+    en: 'Build a solid foundation, one lesson at a time.'
+  },
+  intro: {
+    vi: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.',
+    en: 'A step-by-step JLPT N5 path that follows the textbook Minna no Nihongo Elementary I.'
+  },
+  seoTitle: {
+    vi: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp',
+    en: 'JLPT N5 Course - Vocabulary & Grammar'
+  },
+  seoDescription: {
+    vi: 'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ.',
+    en: 'A free, structured JLPT N5 course that follows Minna no Nihongo. Each lesson teaches core Japanese vocabulary, sentence patterns and reference words with example sentences.'
+  },
   lessons: withSequentialNumbers([
     n5Lesson1,
     n5Lesson2,

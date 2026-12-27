@@ -11,7 +11,10 @@ describe('engineWord', () => {
       text: '不思議',
       expected: 'ふしぎ'
     });
-    expect(engineWord({ word: 'カレー[ライス]' })).toEqual({ text: 'カレー', expected: 'カレー' });
+    expect(engineWord({ word: 'カレー[ライス]' })).toEqual({
+      text: 'カレー',
+      expected: 'カレー'
+    });
     expect(engineWord({ word: '{多|おお}い [{人|ひと}が]' })).toEqual({
       text: '多い',
       expected: 'おおい'
@@ -19,12 +22,23 @@ describe('engineWord', () => {
   });
 
   it('leaves out 〜 and says the speech override when there is one', () => {
-    expect(engineWord({ word: '〜{分|ふん}' })).toEqual({ text: '分', expected: 'ふん' });
-    expect(engineWord({ word: 'は', speech: 'わ' })).toEqual({ text: 'わ', expected: 'わ' });
+    expect(engineWord({ word: '〜{分|ふん}' })).toEqual({
+      text: '分',
+      expected: 'ふん'
+    });
+    expect(
+      engineWord({
+        word: 'は',
+        speech: 'わ'
+      })
+    ).toEqual({
+      text: 'わ',
+      expected: 'わ'
+    });
   });
 
   it('sends no bracket or 〜 for any word of the courses', () => {
-    const words = LEVELS.flatMap((level) => getCourse(level).lessons).flatMap((lesson) => [
+    const words = LEVELS.flatMap((level) => getCourse(level, 'vi').lessons).flatMap((lesson) => [
       ...lesson.vocab,
       ...(lesson.phrases ?? []),
       ...(lesson.reference ?? []).flatMap((block) => (block.kind === 'vocab' ? block.items : []))
@@ -57,8 +71,14 @@ describe('fewestForced', () => {
 
   it('takes adjacent furigana as one word', () => {
     expect(words).toEqual([
-      { base: '名前', reading: 'なまえ' },
-      { base: '何', reading: 'なん' }
+      {
+        base: '名前',
+        reading: 'なまえ'
+      },
+      {
+        base: '何',
+        reading: 'なん'
+      }
     ]);
   });
 

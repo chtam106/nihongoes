@@ -1,7 +1,7 @@
 ---
 description: Kanji N5 (/kanji-n5): các unit kanji trình bày giống sách, dữ liệu tách khỏi kanji cũ
 paths:
-  - 'src/app/kanji-n5/**'
+  - 'src/app/**/kanji-n5/**'
   - 'src/features/kanji-n5/**'
   - 'src/constants/kanji-n5/**'
 ---
@@ -10,7 +10,7 @@ paths:
 
 - This series and the kanji tracks (`src/constants/kanji`, `/kanji`) are separate and unrelated (per the user's choice): neither imports data from the other, and a change to one never edits the other. A kanji that is in both has its own readings, meaning and words in each. Shared UI (`FuriganaText`, `SpeakableSurface`, `ChoiceButton`...) may be reused.
 - A unit looks like the workbook page (per the user's choice), but straight on the page, with no white card around each part (per the user's choice; parts are set apart by space and the black label): black label + kanji row with only the Hán-Việt name under each kanji; hovering the kanji or its name shows the meaning in a tooltip, a click or tap in a modal (`DetailsTrigger` + `DetailsDialog`, per the user's choice, no separate list), `Ⅰ. 読み方`, `Ⅱ. 書き方`, `Ⅲ. 使い方`, then `漢字博士` tasks, the unit quiz and the reference sheet. The frame is in `src/features/kanji-n5/`. Unlike the book, furigana sits ABOVE the kanji, as in the course lessons (per the user's choice): do not override `ruby` styles.
-- A unit's content may be written straight into its route folder (`src/app/kanji-n5/unit-N/_components/unit-N-content.ts`), with its own picture and tasks (per the user's choice). `src/constants/kanji-n5/index.ts` only lists the units (menu, SEO, sitemap, hub); strokes are in `strokes.ts`.
+- A unit's content is written in its own folder (`src/features/kanji-n5/unit-N/`: `content.ts`, texts as `{ vi, en }`, read with `getUnitNContent(locale)`, see `english-copy.md`), with its own picture and tasks (per the user's choice). `src/constants/kanji-n5/index.ts` only lists the units (menu, SEO, sitemap, hub); strokes are in `strokes.ts`.
 - The book is copyrighted and the site is public: take its layout, kanji order and target words, but write new sentences, tasks and pictures.
 - In a sentence, put the unit's words between `__`: they are underlined and their reading stays hidden until `Hiện cách đọc`. Other kanji keep their furigana. Use only grammar up to the unit's `afterLesson`.
 - Everything an agent reports on a unit (`kanji-qa`, `kanji-translation-checker`, the learner; content, explanation or UI) is only a suggestion (per the user's choice): agents never edit the files, and nothing is applied until the user confirms it in the checkbox list (`Choices for the user` in `project-conventions.md`). Review first and settle its comments, then let the learner study the unit.

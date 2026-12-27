@@ -10,7 +10,10 @@ const meta = {
   },
   args: {
     text: 'こんにちは',
-    sx: { p: 2, maxWidth: 360 },
+    sx: {
+      p: 2,
+      maxWidth: 360
+    },
     children: (
       <>
         <Typography variant="h6" lang="ja">

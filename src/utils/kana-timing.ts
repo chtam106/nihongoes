@@ -199,7 +199,10 @@ export function lineUnits(line: RubyText): TimedUnit[] {
     }
 
     pushPlain(text.slice(cursor, at));
-    units.push({ text: segment.base, reading: segment.reading });
+    units.push({
+      text: segment.base,
+      reading: segment.reading
+    });
     cursor = at + segment.base.length;
   }
   pushPlain(text.slice(cursor));
@@ -251,7 +254,10 @@ export function timedLineUnits(line: RubyText, timings?: readonly MoraTime[]): T
 
     previous = startMs;
 
-    return { ...unit, startMs };
+    return {
+      ...unit,
+      startMs
+    };
   });
 }
 

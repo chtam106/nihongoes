@@ -7,16 +7,21 @@
  */
 import { readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
-import { isSentenceCorrect } from '@/app/[jlptLevel]/[lessonId]/sentences/_components/sentence-answer';
+import { isSentenceCorrect } from '@/app/[locale]/[jlptLevel]/[lessonId]/sentences/_components/sentence-answer';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing';
 import { rubyPlain, rubySegments } from '@/utils/ruby-text';
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { stdin: { type: 'boolean', default: false } }
+  options: {
+    stdin: {
+      type: 'boolean',
+      default: false
+    }
+  }
 });
 const number = Number(positionals[0]);
-const writing = getSentenceWriting(number > 25 ? 'n4' : 'n5', `lesson-${number}`);
+const writing = getSentenceWriting(number > 25 ? 'n4' : 'n5', `lesson-${number}`, 'vi');
 
 if (!writing) {
   throw new Error('Usage: pnpm lesson:grade <lesson number> [--stdin]');

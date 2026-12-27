@@ -25,7 +25,12 @@ export function ExerciseScriptSelect({ script, onChange }: ExerciseScriptSelectP
       value={script}
       onChange={handleChange}
       aria-label={t('exercise.script')}
-      sx={{ gridColumn: { xs: '1 / -1', lg: 'span 2' } }}
+      sx={{
+        gridColumn: {
+          xs: '1 / -1',
+          lg: 'span 2'
+        }
+      }}
     >
       <ToggleButton value="hiragana">{t('nav.hiragana')}</ToggleButton>
       <ToggleButton value="katakana">{t('nav.katakana')}</ToggleButton>

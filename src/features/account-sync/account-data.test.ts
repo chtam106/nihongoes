@@ -56,10 +56,24 @@ describe('parseAccountData', () => {
   });
 
   it('reads the collections an older row still holds, also at the top level', () => {
-    const store = { overrides: [{ id: 'mine', name: 'Verbs', cards: [] }], hidden: [] };
+    const store = {
+      overrides: [
+        {
+          id: 'mine',
+          name: 'Verbs',
+          cards: []
+        }
+      ],
+      hidden: []
+    };
 
     expect(parseAccountData({ store }).legacyCollections?.[0]?.id).toBe('mine');
-    expect(parseAccountData({ ...store, reviews: {} }).legacyCollections?.[0]?.id).toBe('mine');
+    expect(
+      parseAccountData({
+        ...store,
+        reviews: {}
+      }).legacyCollections?.[0]?.id
+    ).toBe('mine');
     expect(parseAccountData({ settings: {} }).legacyCollections).toBeNull();
   });
 });
@@ -69,11 +83,21 @@ describe('mergeAccountData', () => {
     const key = 'NIHONGOES_FLASHCARD_AUTO_SPEAK';
     const local = parseAccountData({
       collectionOrder: ['a', 'b'],
-      settings: { [key]: { value: 'true', at: 2_000 } }
+      settings: {
+        [key]: {
+          value: 'true',
+          at: 2_000
+        }
+      }
     });
     const remote = parseAccountData({
       collectionOrder: ['c', 'b'],
-      settings: { [key]: { value: 'false', at: 1_000 } }
+      settings: {
+        [key]: {
+          value: 'false',
+          at: 1_000
+        }
+      }
     });
     const merged = mergeAccountData(local, remote);
 
@@ -91,12 +115,27 @@ describe('writeLocalAccountData', () => {
     const key = 'NIHONGOES_FLASHCARD_AUTO_SPEAK';
     window.localStorage.setItem(
       FLASHCARD_COLLECTIONS_KEY,
-      JSON.stringify({ overrides: [{ id: 'other', name: 'Other', cards: [] }], hidden: [] })
+      JSON.stringify({
+        overrides: [
+          {
+            id: 'other',
+            name: 'Other',
+            cards: []
+          }
+        ],
+        hidden: []
+      })
     );
     window.localStorage.setItem(key, 'true');
 
     writeLocalAccountData(EMPTY_ACCOUNT_DATA, {
-      collections: [{ id: 'mine', name: 'Mine', cards: [] }]
+      collections: [
+        {
+          id: 'mine',
+          name: 'Mine',
+          cards: []
+        }
+      ]
     });
 
     const local = readLocalAccountData();
@@ -107,7 +146,12 @@ describe('writeLocalAccountData', () => {
 
 describe('mock test results on the account', () => {
   const path = '/mock-test/n5/test-1';
-  const result = (total: number, at: number) => ({ total, max: 180, passed: true, at });
+  const result = (total: number, at: number) => ({
+    total,
+    max: 180,
+    passed: true,
+    at
+  });
 
   afterEach(() => {
     window.localStorage.clear();
@@ -135,21 +179,41 @@ describe('parseAccountData with review cards', () => {
   it('reads the cards an older row still holds, and its new-card count', () => {
     const parsed = parseAccountData({
       reviews: {
-        cards: { '1:0': { due: 10, interval: 3, ease: 2.5, reps: 1, lapses: 0, last: 7 } },
+        cards: {
+          '1:0': {
+            due: 10,
+            interval: 3,
+            ease: 2.5,
+            reps: 1,
+            lapses: 0,
+            last: 7
+          }
+        },
         newDay: 7,
         newCount: 4
       }
     });
 
     expect(Object.keys(parsed.legacyCards ?? {})).toEqual(['1:0']);
-    expect(parsed.reviewMeta).toEqual({ newDay: 7, newCount: 4 });
+    expect(parsed.reviewMeta).toEqual({
+      newDay: 7,
+      newCount: 4
+    });
   });
 
   it('has no legacy cards once the row keeps only the count', () => {
-    const parsed = parseAccountData({ reviewMeta: { newDay: 9, newCount: 2 } });
+    const parsed = parseAccountData({
+      reviewMeta: {
+        newDay: 9,
+        newCount: 2
+      }
+    });
 
     expect(parsed.legacyCards).toBeNull();
-    expect(parsed.reviewMeta).toEqual({ newDay: 9, newCount: 2 });
+    expect(parsed.reviewMeta).toEqual({
+      newDay: 9,
+      newCount: 2
+    });
   });
 });
 
@@ -157,21 +221,32 @@ describe('reconcileCollections', () => {
   const set = (id: string, ...cards: string[]) => ({
     id,
     name: id,
-    cards: cards.map((card) => ({ id: card, type: 'vocab' as const }))
+    cards: cards.map((card) => ({
+      id: card,
+      type: 'vocab' as const
+    }))
   });
 
   it('sends only the collection changed here', () => {
     const base = [set('a', '1:0'), set('b')];
     const result = reconcileCollections([set('a', '1:0'), set('b', '1:1')], base, base);
 
-    expect(result.push).toEqual([{ id: 'b', collection: set('b', '1:1') }]);
+    expect(result.push).toEqual([
+      {
+        id: 'b',
+        collection: set('b', '1:1')
+      }
+    ]);
   });
 
   it('takes a change and a deletion made elsewhere, sending nothing', () => {
     const base = [set('a', '1:0'), set('b')];
     const result = reconcileCollections(base, base, [set('a', '1:2')]);
 
-    expect(result).toEqual({ collections: [set('a', '1:2')], push: [] });
+    expect(result).toEqual({
+      collections: [set('a', '1:2')],
+      push: []
+    });
   });
 
   it('sends a deletion made here', () => {
@@ -179,7 +254,12 @@ describe('reconcileCollections', () => {
 
     expect(reconcileCollections([], base, base)).toEqual({
       collections: [],
-      push: [{ id: 'a', collection: null }]
+      push: [
+        {
+          id: 'a',
+          collection: null
+        }
+      ]
     });
   });
 
@@ -195,8 +275,18 @@ describe('reconcileCollections', () => {
   });
 
   it('skips a row it cannot read instead of taking it for a deletion', () => {
-    expect(parseRemoteCollection({ collection_id: 'a', collection: { cards: [] } })).toBeNull();
-    expect(parseRemoteCollection({ collection_id: 'a', collection: null })).toEqual({
+    expect(
+      parseRemoteCollection({
+        collection_id: 'a',
+        collection: { cards: [] }
+      })
+    ).toBeNull();
+    expect(
+      parseRemoteCollection({
+        collection_id: 'a',
+        collection: null
+      })
+    ).toEqual({
       id: 'a',
       collection: null
     });
@@ -214,21 +304,48 @@ describe('reconcileCards', () => {
   });
 
   it('sends every card on the first sync with an empty account', () => {
-    const result = reconcileCards({ a: card(1), b: card(2) }, {}, []);
+    const result = reconcileCards(
+      {
+        a: card(1),
+        b: card(2)
+      },
+      {},
+      []
+    );
 
     expect(result.push.map((entry) => entry.id).sort()).toEqual(['a', 'b']);
   });
 
   it('sends only the card changed here', () => {
-    const known = { a: fingerprint(card(1)), b: fingerprint(card(2)) };
-    const result = reconcileCards({ a: card(1), b: card(5) }, known, []);
+    const known = {
+      a: fingerprint(card(1)),
+      b: fingerprint(card(2))
+    };
+    const result = reconcileCards(
+      {
+        a: card(1),
+        b: card(5)
+      },
+      known,
+      []
+    );
 
-    expect(result.push).toEqual([{ id: 'b', card: card(5) }]);
+    expect(result.push).toEqual([
+      {
+        id: 'b',
+        card: card(5)
+      }
+    ]);
   });
 
   it('takes a card changed on the account and sends nothing back', () => {
     const known = { a: fingerprint(card(1)) };
-    const result = reconcileCards({ a: card(1) }, known, [{ id: 'a', card: card(4) }]);
+    const result = reconcileCards({ a: card(1) }, known, [
+      {
+        id: 'a',
+        card: card(4)
+      }
+    ]);
 
     expect(result.cards.a).toEqual(card(4));
     expect(result.known.a).toBe(fingerprint(card(4)));
@@ -237,23 +354,51 @@ describe('reconcileCards', () => {
 
   it('keeps the copy reviewed last when both sides changed a card', () => {
     const known = { a: fingerprint(card(1)) };
-    const result = reconcileCards({ a: card(6) }, known, [{ id: 'a', card: card(4) }]);
+    const result = reconcileCards({ a: card(6) }, known, [
+      {
+        id: 'a',
+        card: card(4)
+      }
+    ]);
 
     expect(result.cards.a).toEqual(card(6));
-    expect(result.push).toEqual([{ id: 'a', card: card(6) }]);
+    expect(result.push).toEqual([
+      {
+        id: 'a',
+        card: card(6)
+      }
+    ]);
   });
 
   it('sends a removal made here and applies one made elsewhere', () => {
-    const known = { a: fingerprint(card(1)), b: fingerprint(card(2)) };
-    const result = reconcileCards({ b: card(2) }, known, [{ id: 'b', card: null }]);
+    const known = {
+      a: fingerprint(card(1)),
+      b: fingerprint(card(2))
+    };
+    const result = reconcileCards({ b: card(2) }, known, [
+      {
+        id: 'b',
+        card: null
+      }
+    ]);
 
-    expect(result.push).toEqual([{ id: 'a', card: null }]);
+    expect(result.push).toEqual([
+      {
+        id: 'a',
+        card: null
+      }
+    ]);
     expect(result.cards).toEqual({});
     expect(result.known).toEqual({ a: known.a });
   });
 
   it('replaces this browser with the account on a sign-in', () => {
-    const result = reconcileCards({}, {}, [{ id: 'z', card: card(3) }]);
+    const result = reconcileCards({}, {}, [
+      {
+        id: 'z',
+        card: card(3)
+      }
+    ]);
 
     expect(result.cards).toEqual({ z: card(3) });
     expect(result.push).toEqual([]);

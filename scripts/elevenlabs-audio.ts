@@ -41,12 +41,30 @@ const CONCURRENCY = 2;
  * the n-th man or woman of a scene is the same person in both.
  */
 const VOICES: Readonly<Record<number, { name: string; id: string }>> = {
-  14: { name: 'Sarah', id: 'EXAVITQu4vr4xnSDxMaL' },
-  30: { name: 'Jessica', id: 'cgSgspJ2msm6clMCkdW9' },
-  8: { name: 'Laura', id: 'FGY2WhTYpPnrIDTdsKH5' },
-  21: { name: 'Brian', id: 'nPczCjzI2devNBz1zQrb' },
-  11: { name: 'George', id: 'JBFqnCBsd6RMkjVDRZzb' },
-  13: { name: 'Bill', id: 'pqHfZKP75CvOlQylNhV4' }
+  14: {
+    name: 'Sarah',
+    id: 'EXAVITQu4vr4xnSDxMaL'
+  },
+  30: {
+    name: 'Jessica',
+    id: 'cgSgspJ2msm6clMCkdW9'
+  },
+  8: {
+    name: 'Laura',
+    id: 'FGY2WhTYpPnrIDTdsKH5'
+  },
+  21: {
+    name: 'Brian',
+    id: 'nPczCjzI2devNBz1zQrb'
+  },
+  11: {
+    name: 'George',
+    id: 'JBFqnCBsd6RMkjVDRZzb'
+  },
+  13: {
+    name: 'Bill',
+    id: 'pqHfZKP75CvOlQylNhV4'
+  }
 };
 
 /**
@@ -146,7 +164,7 @@ function collectLines(level: string, from: number, to: number): Line[] {
     throw new Error(`Unknown level: ${level}`);
   }
 
-  return getCourse(level)
+  return getCourse(level, 'vi')
     .lessons.filter(({ number }) => number >= from && number <= to)
     .flatMap((lesson) => [
       ...(lesson.conversation ?? []).flatMap((scene) => {
@@ -187,7 +205,10 @@ const month = () => new Date().toISOString().slice(0, 7);
 const creditsUsed = () => readJson<number>(usagePath)[month()] ?? 0;
 
 function addCredits(credits: number) {
-  saveJson(usagePath, { ...readJson<number>(usagePath), [month()]: creditsUsed() + credits });
+  saveJson(usagePath, {
+    ...readJson<number>(usagePath),
+    [month()]: creditsUsed() + credits
+  });
 }
 
 /** Speaks one line; returns an MP3 file. */
@@ -206,8 +227,15 @@ async function speak(sent: string, voiceId: string, key: string): Promise<ArrayB
       `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=mp3_44100_128`,
       {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'xi-api-key': key },
-        body: JSON.stringify({ text: sent, model_id: MODEL, language_code: 'ja' })
+        headers: {
+          'Content-Type': 'application/json',
+          'xi-api-key': key
+        },
+        body: JSON.stringify({
+          text: sent,
+          model_id: MODEL,
+          language_code: 'ja'
+        })
       }
     ).catch((error: unknown) => {
       if (attempt === 4) {

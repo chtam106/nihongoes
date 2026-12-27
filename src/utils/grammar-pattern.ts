@@ -1,3 +1,5 @@
+import type { Locale } from '@/i18n/locale.ts';
+
 const JAPANESE_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
 
 const SLOT_NAMES = new Set([
@@ -223,6 +225,7 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['Sentence', 'Câu'],
   ['Counter', 'Đơn vị đếm'],
   ['Period', 'Khoảng thời gian'],
+  ['Particle', 'Trợ từ'],
   ['Number', 'Số'],
   ['Place', 'Nơi chốn'],
   ['Topic', 'Chủ đề'],
@@ -247,8 +250,12 @@ function termReplacer(terms: [string, string][]) {
 
 const toViPattern = termReplacer(VI_PATTERN_TERMS);
 
-/** The pattern as the page shows it: Japanese spacing, plus Vietnamese terms. */
-export function localizeGrammarPattern(pattern: string): string {
+/** The pattern as the page shows it: Japanese spacing, plus Vietnamese terms on a Vietnamese page. */
+export function localizeGrammarPattern(pattern: string, locale: Locale = 'vi'): string {
+  if (locale === 'en') {
+    return formatGrammarPatternDisplay(pattern);
+  }
+
   // "_" keeps a multi-word term in one token while formatting ("V-gốc_ます").
   return formatGrammarPatternDisplay(toViPattern(pattern)).replace(/_/g, ' ');
 }

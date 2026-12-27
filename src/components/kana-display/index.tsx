@@ -8,7 +8,10 @@ type KanaDisplayProps = {
   variant?: 'prompt' | 'option' | 'chart';
 };
 
-const kanaFontSx = { fontFamily: FONT_FAMILY_JP, fontWeight: 400 } as const;
+const kanaFontSx = {
+  fontFamily: FONT_FAMILY_JP,
+  fontWeight: 400
+} as const;
 
 export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
   if (cell.yoonBase && cell.yoonSuffix) {
@@ -19,7 +22,14 @@ export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
 
   if (variant === 'prompt') {
     return (
-      <Typography variant="h2" component="span" sx={{ ...kanaFontSx, lineHeight: 1.1 }}>
+      <Typography
+        variant="h2"
+        component="span"
+        sx={{
+          ...kanaFontSx,
+          lineHeight: 1.1
+        }}
+      >
         {cell.char}
       </Typography>
     );
@@ -30,7 +40,14 @@ export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
     return (
       <Typography
         component="span"
-        sx={{ ...kanaFontSx, fontSize: { xs: '1.25rem', md: '1.75rem' }, lineHeight: 1.1 }}
+        sx={{
+          ...kanaFontSx,
+          fontSize: {
+            xs: '1.25rem',
+            md: '1.75rem'
+          },
+          lineHeight: 1.1
+        }}
       >
         {cell.char}
       </Typography>
@@ -38,7 +55,14 @@ export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
   }
 
   return (
-    <Typography component="span" sx={{ ...kanaFontSx, fontSize: '1.5rem', lineHeight: 1.1 }}>
+    <Typography
+      component="span"
+      sx={{
+        ...kanaFontSx,
+        fontSize: '1.5rem',
+        lineHeight: 1.1
+      }}
+    >
       {cell.char}
     </Typography>
   );

@@ -1,3 +1,4 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import { withSequentialNumbers, type Course } from '@/constants/courses/types.ts';
 import { n4Lesson26 } from '@/constants/courses/n4/lessons-26.ts';
 import { n4Lesson27 } from '@/constants/courses/n4/lessons-27.ts';
@@ -26,15 +27,29 @@ import { n4Lesson49 } from '@/constants/courses/n4/lessons-49.ts';
 import { n4Lesson50 } from '@/constants/courses/n4/lessons-50.ts';
 
 /** Minna no Nihongo Shokyu II - lessons 26-50 (N4). */
-export const n4Course: Course = {
+export const n4Course: Course<Bilingual> = {
   level: 'n4',
   code: 'N4',
-  name: 'Khóa học JLPT N4',
-  subtitle: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.',
-  intro: 'Tiếp nối N5 với Minna Sơ cấp II, bao phủ ngữ pháp và từ vựng JLPT N4.',
-  seoTitle: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp',
-  seoDescription:
-    'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.',
+  name: {
+    vi: 'Khóa học JLPT N4',
+    en: 'JLPT N4 Course'
+  },
+  subtitle: {
+    vi: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.',
+    en: 'Minna no Nihongo Elementary II - lessons 26 to 50.'
+  },
+  intro: {
+    vi: 'Tiếp nối N5 với Minna Sơ cấp II, bao phủ ngữ pháp và từ vựng JLPT N4.',
+    en: 'Continues from N5 with Minna no Nihongo Elementary II, covering JLPT N4 grammar and vocabulary.'
+  },
+  seoTitle: {
+    vi: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp',
+    en: 'JLPT N4 Course - Vocabulary & Grammar'
+  },
+  seoDescription: {
+    vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.',
+    en: 'A JLPT N4 course that follows Minna no Nihongo Elementary II. Lessons 26-50 with vocabulary, grammar and sentence writing practice.'
+  },
   lessons: withSequentialNumbers(
     [
       n4Lesson26,

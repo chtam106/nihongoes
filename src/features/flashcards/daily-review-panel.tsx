@@ -27,7 +27,10 @@ export function DailyReviewPanel() {
   return (
     <LinkRow
       icon={<EventRepeatOutlined />}
-      title={t('flashcards.reviewHomeRow', { count: reviewed, total: reviewed + due })}
+      title={t('flashcards.reviewHomeRow', {
+        count: reviewed,
+        total: reviewed + due
+      })}
       to={routes.review}
       highlight
     />

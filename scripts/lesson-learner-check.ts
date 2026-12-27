@@ -38,7 +38,10 @@ const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: {
     lesson: { type: 'string' },
-    url: { type: 'string', default: 'http://localhost:3000' },
+    url: {
+      type: 'string',
+      default: 'http://localhost:3000'
+    },
     only: { type: 'string' },
     encode: { type: 'string' },
     'exam-vi': { type: 'string' },
@@ -47,7 +50,13 @@ const { values, positionals } = parseArgs({
   }
 });
 
-const VOWELS = { a: 'o', i: 'e', u: 'a', e: 'i', o: 'u' } as Record<string, string>;
+const VOWELS = {
+  a: 'o',
+  i: 'e',
+  u: 'a',
+  e: 'i',
+  o: 'u'
+} as Record<string, string>;
 
 /** [kana row, invented consonant, vowels of the row (default aiueo)]. */
 const KANA_ROWS: [string, string, string?][] = [
@@ -67,8 +76,18 @@ const KANA_ROWS: [string, string, string?][] = [
   ['らりるれろ', 'd'],
   ['わを', 't', 'ao']
 ];
-const SMALL_Y: Record<string, string> = { ゃ: 'a', ゅ: 'u', ょ: 'o' };
-const SMALL_VOWEL: Record<string, string> = { ぁ: 'a', ぃ: 'i', ぅ: 'u', ぇ: 'e', ぉ: 'o' };
+const SMALL_Y: Record<string, string> = {
+  ゃ: 'a',
+  ゅ: 'u',
+  ょ: 'o'
+};
+const SMALL_VOWEL: Record<string, string> = {
+  ぁ: 'a',
+  ぃ: 'i',
+  ぅ: 'u',
+  ぇ: 'e',
+  ぉ: 'o'
+};
 const SIGNS: Record<string, string> = {
   ん: 'h',
   っ: 'q',
@@ -196,7 +215,12 @@ function shownMarkup(markup = ''): string {
   return shownJapanese(markup.replace(/\s+/g, '')).replace(
     /\{([^{}|]+)\|([^{}|]+)\}/g,
     (_, base: string, reading: string) => {
-      const [segment] = shownRuby([{ base, reading }]);
+      const [segment] = shownRuby([
+        {
+          base,
+          reading
+        }
+      ]);
       if (!segment) return base;
       return `${base.slice(0, -segment.base.length)}{${segment.base}|${segment.reading}}`;
     }
@@ -238,7 +262,7 @@ function readingScreens(lesson: Lesson): string[] {
 
 /** The grammar quiz and the sentence writing of a lesson as the learner meets them, and the key. */
 function exercisesOf(lesson: Lesson): { screen: string[]; key: string[] } {
-  const writing = getSentenceWriting(lesson.number > 25 ? 'n4' : 'n5', lesson.id);
+  const writing = getSentenceWriting(lesson.number > 25 ? 'n4' : 'n5', lesson.id, 'vi');
   const clozes = lesson.grammar.flatMap((point) => point.clozes ?? []);
   const sentences = writing
     ? [...writing.grammar.flatMap((group) => group.items), ...(writing.phrases ?? [])]
@@ -264,7 +288,10 @@ function exercisesOf(lesson: Lesson): { screen: string[]; key: string[] } {
     screen.push(`${index + 1}. ${prompt}`);
     key.push(`${index + 1}. ${toSurface(ja)}`);
   });
-  return { screen, key };
+  return {
+    screen,
+    key
+  };
 }
 
 function readingsOf(lessons: Lesson[]): Map<string, string> {
@@ -382,7 +409,7 @@ function readScreen(): string[] {
 }
 
 async function screenOf(page: Page, path: string, site: string): Promise<string[]> {
-  const open = () => page.goto(new URL(path, site).href, { waitUntil: 'load' });
+  const open = () => page.goto(new URL(`/vi${path}`, site).href, { waitUntil: 'load' });
   let response = await open();
   // A dev server can fail once while it compiles two pages at a time.
   if (response && response.status() >= 500) response = await open();
@@ -410,11 +437,11 @@ const withWordBreaks = (text: string) =>
 if (values.decode) {
   console.log(decode(values.decode));
 } else if (values.encode) {
-  const encode = encoder([...getCourse('n5').lessons, ...getCourse('n4').lessons]);
+  const encode = encoder([...getCourse('n5', 'vi').lessons, ...getCourse('n4', 'vi').lessons]);
   const text = readFileSync(values.encode, 'utf8');
   console.log(text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese)));
 } else if (positionals[0] && values.exercises) {
-  const all = [...getCourse('n5').lessons, ...getCourse('n4').lessons];
+  const all = [...getCourse('n5', 'vi').lessons, ...getCourse('n4', 'vi').lessons];
   const lesson = all.find(({ number }) => number === Number(values.exercises));
   if (!lesson) throw new Error('--exercises takes a lesson number');
   const encode = encoder(all);
@@ -434,7 +461,7 @@ if (values.decode) {
 } else {
   const outDir = positionals[0];
   // Lesson numbers run on from N5 (1-25) to N4 (26-50).
-  const all = [...getCourse('n5').lessons, ...getCourse('n4').lessons];
+  const all = [...getCourse('n5', 'vi').lessons, ...getCourse('n4', 'vi').lessons];
   const only = values.only?.split(',').map(Number);
   const lessons = all.filter(({ number }) =>
     only ? only.includes(number) : number <= Number(values.lesson)
@@ -446,7 +473,12 @@ if (values.decode) {
   mkdirSync(join(outDir, 'original'), { recursive: true });
 
   const writeLessons = async () => {
-    const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const context = await browser.newContext({
+      viewport: {
+        width: 1280,
+        height: 900
+      }
+    });
     const page = await context.newPage();
     // A dev server with a broken cache reloads the page again and again: drop only that order.
     await page.routeWebSocket(/\/_next\/.*hmr/, (socket) => {

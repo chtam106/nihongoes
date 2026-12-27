@@ -38,7 +38,12 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const spoken = rubyPlain(example.ja);
-  const player = useDialoguePlayer([{ text: formatJapaneseDisplay(spoken), speaker: 'example' }]);
+  const player = useDialoguePlayer([
+    {
+      text: formatJapaneseDisplay(spoken),
+      speaker: 'example'
+    }
+  ]);
   // `display` (with 〔〕 for a dropped particle) carries its own ruby markup.
   const shown = rubyParts(example.display ?? example.ja);
 

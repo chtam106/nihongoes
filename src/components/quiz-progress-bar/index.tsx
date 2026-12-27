@@ -47,7 +47,17 @@ export function QuizProgressBar({ total, current, results, label, action }: Quiz
         <Typography variant="body1" color="text.secondary" aria-hidden sx={{ textAlign: 'center' }}>
           {label}
         </Typography>
-        <Box sx={{ justifySelf: 'end', display: { xs: 'none', md: 'block' } }}>{action}</Box>
+        <Box
+          sx={{
+            justifySelf: 'end',
+            display: {
+              xs: 'none',
+              md: 'block'
+            }
+          }}
+        >
+          {action}
+        </Box>
       </Box>
       <Box
         role="progressbar"
@@ -87,7 +97,16 @@ export function QuizProgressBar({ total, current, results, label, action }: Quiz
         })}
       </Box>
       {action && (
-        <Box sx={{ display: { xs: 'flex', md: 'none' }, justifyContent: 'flex-end', mt: 0.5 }}>
+        <Box
+          sx={{
+            display: {
+              xs: 'flex',
+              md: 'none'
+            },
+            justifyContent: 'flex-end',
+            mt: 0.5
+          }}
+        >
           {action}
         </Box>
       )}

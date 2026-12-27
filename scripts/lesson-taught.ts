@@ -26,7 +26,7 @@ if (Number.isNaN(before)) {
   throw new Error('--before takes a lesson number');
 }
 
-const lessons = COURSE_LEVELS.flatMap((level) => getCourse(level).lessons)
+const lessons = COURSE_LEVELS.flatMap((level) => getCourse(level, 'vi').lessons)
   .filter((lesson) => lesson.number < before)
   .sort((a, b) => a.number - b.number);
 

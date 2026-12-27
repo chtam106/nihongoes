@@ -2,7 +2,7 @@ import { CssBaseline, ThemeProvider } from '@mui/material';
 import type { Decorator, Preview } from '@storybook/react-vite';
 import { NextIntlClientProvider } from 'next-intl';
 import '@/index.css';
-import { viMessages } from '@/i18n/messages/vi/index.ts';
+import { messagesIn } from '@/i18n/messages/index.ts';
 import { appTheme } from '@/theme/app-theme.ts';
 import { __setStorybookPathname } from './next-navigation-mock.ts';
 
@@ -12,7 +12,7 @@ const withProviders: Decorator = (Story) => {
   return (
     <ThemeProvider theme={appTheme}>
       <CssBaseline />
-      <NextIntlClientProvider locale="vi" messages={viMessages}>
+      <NextIntlClientProvider locale="vi" messages={messagesIn('vi')}>
         <Story />
       </NextIntlClientProvider>
     </ThemeProvider>

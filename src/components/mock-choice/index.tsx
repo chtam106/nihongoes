@@ -64,15 +64,25 @@ export function MockChoice({
           overflow: 'visible'
         },
         // Text stays selectable (no pointer-events: none), but nothing reacts to the pointer.
-        readOnly && !selected && { cursor: 'default', '&:hover': { bgcolor: 'transparent' } },
+        readOnly &&
+          !selected && {
+            cursor: 'default',
+            '&:hover': { bgcolor: 'transparent' }
+          },
         readOnly && { cursor: 'default' },
         selected && {
           borderColor: QUIZ_CHOICE_COLOR,
           bgcolor: alpha(QUIZ_CHOICE_COLOR, 0.08),
           fontWeight: 600,
-          '&:hover': { borderColor: QUIZ_CHOICE_COLOR, bgcolor: alpha(QUIZ_CHOICE_COLOR, 0.08) },
+          '&:hover': {
+            borderColor: QUIZ_CHOICE_COLOR,
+            bgcolor: alpha(QUIZ_CHOICE_COLOR, 0.08)
+          },
           '@media (hover: hover) and (pointer: fine)': {
-            '&:hover': { borderColor: QUIZ_CHOICE_COLOR, bgcolor: alpha(QUIZ_CHOICE_COLOR, 0.1) }
+            '&:hover': {
+              borderColor: QUIZ_CHOICE_COLOR,
+              bgcolor: alpha(QUIZ_CHOICE_COLOR, 0.1)
+            }
           }
         }
       ]}
@@ -100,7 +110,15 @@ export function MockChoice({
         {number}
       </Box>
       {children && (
-        <Box component="span" lang="ja" sx={{ flex: 1, minWidth: 0, overflow: 'visible' }}>
+        <Box
+          component="span"
+          lang="ja"
+          sx={{
+            flex: 1,
+            minWidth: 0,
+            overflow: 'visible'
+          }}
+        >
           {children}
         </Box>
       )}

@@ -26,7 +26,15 @@ export function splitNumberUnit({ base, reading }: RubySegment): NumberWithUnit 
 
   const kana = UNIT_READINGS[unit]?.find((ending) => reading.endsWith(ending));
 
-  return kana ? { digits, unit: { base: unit, reading: kana } } : undefined;
+  return kana
+    ? {
+        digits,
+        unit: {
+          base: unit,
+          reading: kana
+        }
+      }
+    : undefined;
 }
 
 /** A number read as it is counted: さんぜんごひゃく, but not the いっ of １か月 or the よっ of ４つ. */

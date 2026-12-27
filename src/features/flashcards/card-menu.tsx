@@ -1,5 +1,7 @@
 'use client';
 
+import type { Locale } from '@/i18n/locale.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useEffect, useState, type MouseEvent as ReactMouseEvent } from 'react';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
 import { Menu, MenuItem } from '@mui/material';
@@ -50,7 +52,10 @@ function inNoMenuZone(node: Node | null | undefined) {
 }
 
 function askOf(ask: ReturnType<typeof cardAsk>) {
-  return { askText: ask.text, askContext: ask.context };
+  return {
+    askText: ask.text,
+    askContext: ask.context
+  };
 }
 
 function isTypingTarget(target: EventTarget | null) {
@@ -77,6 +82,7 @@ function isOnSelection(target: EventTarget | null) {
 
 /** The card menu (right-click, long press) and the dialog its save row opens. */
 export function CardMenu() {
+  const locale = usePageLocale();
   const { t } = useTranslation();
   const [store, setStore] = usePersistentState(
     FLASHCARD_COLLECTIONS_KEY,
@@ -201,7 +207,7 @@ export function CardMenu() {
   };
 
   /** Opens an outside tool for the menu text: a new tab on desktop, this tab on a phone. */
-  const openOutside = (buildUrl: (text: string) => string) => {
+  const openOutside = (buildUrl: (text: string, locale: Locale) => string) => {
     const text = menu?.askText;
 
     setMenu(null);
@@ -210,7 +216,7 @@ export function CardMenu() {
       return;
     }
 
-    openOutsideUrl(buildUrl(text));
+    openOutsideUrl(buildUrl(text, locale));
   };
 
   const askChatGpt = () => {
@@ -218,7 +224,11 @@ export function CardMenu() {
       return;
     }
 
-    openChatGpt(menu.askText, { type: menu.card.type, context: menu.askContext });
+    openChatGpt(menu.askText, {
+      type: menu.card.type,
+      context: menu.askContext,
+      locale
+    });
     setMenu(null);
   };
 
@@ -257,7 +267,10 @@ export function CardMenu() {
           onClose={() => setMenu(null)}
           onContextMenu={reopenMenuBelow}
           anchorReference="anchorPosition"
-          anchorPosition={{ top: menu.y, left: menu.x }}
+          anchorPosition={{
+            top: menu.y,
+            left: menu.x
+          }}
           // Opened by a pointer: no row should look hovered until the pointer is on it.
           disableAutoFocusItem
           sx={{ zIndex: STUDY_LAYER_Z_INDEX }}
@@ -284,23 +297,43 @@ export function CardMenu() {
             <MenuItem
               disabled={!menu.askText}
               onClick={askChatGpt}
-              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+              sx={[
+                STUDY_MENU_ITEM_SX,
+                {
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 1
+                }
+              ]}
             >
               {t('flashcards.contextChatGpt')}
               <OpenInNewOutlined
                 aria-hidden
-                sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
+                sx={{
+                  fontSize: '1.25rem',
+                  color: 'text.secondary'
+                }}
               />
             </MenuItem>
             <MenuItem
               disabled={!menu.askText}
               onClick={() => openOutside(googleTranslateUrl)}
-              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+              sx={[
+                STUDY_MENU_ITEM_SX,
+                {
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 1
+                }
+              ]}
             >
               {t('flashcards.contextGoogleTranslate')}
               <OpenInNewOutlined
                 aria-hidden
-                sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
+                sx={{
+                  fontSize: '1.25rem',
+                  color: 'text.secondary'
+                }}
               />
             </MenuItem>
           </>
@@ -324,7 +357,10 @@ export function CardMenu() {
           }
 
           apply((current) =>
-            createCollection(current, name, { id: crypto.randomUUID(), cards: [savedCard] })
+            createCollection(current, name, {
+              id: crypto.randomUUID(),
+              cards: [savedCard]
+            })
           );
         }}
       />

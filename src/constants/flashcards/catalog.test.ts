@@ -4,12 +4,15 @@ import { createFlashcardResolver, flashcardRefsForLesson } from '@/constants/fla
 import { flashcardCard, grammarCardId } from '@/constants/flashcards/collections.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 
-const firstLesson = getAllCourseLessons()[0]!.lesson;
+const firstLesson = getAllCourseLessons('vi')[0]!.lesson;
 
 const allCardSentences = () =>
-  getAllCourseLessons().flatMap(({ lesson }) =>
+  getAllCourseLessons('vi').flatMap(({ lesson }) =>
     lesson.grammar.flatMap((point) =>
-      (point.flashcardSentences ?? []).map((sentence) => ({ lesson: lesson.number, sentence }))
+      (point.flashcardSentences ?? []).map((sentence) => ({
+        lesson: lesson.number,
+        sentence
+      }))
     )
   );
 
@@ -34,8 +37,14 @@ describe('grammar flashcards', () => {
   });
 
   it('accepts grammar ids as stored cards', () => {
-    expect(flashcardCard('grammar:1:0')).toEqual({ id: 'grammar:1:0', type: 'grammar' });
-    expect(flashcardCard('grammar:1:0:2')).toEqual({ id: 'grammar:1:0:2', type: 'grammar' });
+    expect(flashcardCard('grammar:1:0')).toEqual({
+      id: 'grammar:1:0',
+      type: 'grammar'
+    });
+    expect(flashcardCard('grammar:1:0:2')).toEqual({
+      id: 'grammar:1:0:2',
+      type: 'grammar'
+    });
     expect(flashcardCard('grammar:x:0')).toBeNull();
   });
 
@@ -53,7 +62,7 @@ describe('grammar flashcards', () => {
   });
 
   it('gives every grammar point with examples its own card sentence', () => {
-    const missing = getAllCourseLessons().flatMap(({ lesson }) =>
+    const missing = getAllCourseLessons('vi').flatMap(({ lesson }) =>
       lesson.grammar
         .filter((point) => point.examples.length > 0 && !point.flashcardSentences?.length)
         .map((point) => `L${lesson.number} ${point.pattern}`)

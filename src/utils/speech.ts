@@ -235,7 +235,10 @@ export function useSpeechClickHandler(onSpeak: () => void) {
   const originRef = useRef<PointerOrigin | null>(null);
 
   const onPointerDown = useCallback((event: ReactPointerEvent) => {
-    originRef.current = { x: event.clientX, y: event.clientY };
+    originRef.current = {
+      x: event.clientX,
+      y: event.clientY
+    };
   }, []);
 
   const onClick = useCallback(
@@ -252,7 +255,10 @@ export function useSpeechClickHandler(onSpeak: () => void) {
     [onSpeak]
   );
 
-  return { onPointerDown, onClick };
+  return {
+    onPointerDown,
+    onClick
+  };
 }
 
 /** Shared observer so a lesson page with dozens of speakable elements uses one instance. */

@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { NextIntlClientProvider } from 'next-intl';
 import { describe, expect, it, vi } from 'vitest';
 import { KanjiCard } from '@/components/kanji-card';
-import { viMessages } from '@/i18n/messages/vi/index.ts';
+import { messagesIn } from '@/i18n/messages/index.ts';
 import type { KanjiEntry } from '@/types/kanji.ts';
 
 vi.mock('next/navigation', () => ({
@@ -26,14 +26,21 @@ describe('KanjiCard', () => {
       onyomi: ['キュウ'],
       kunyomi: ['やす.む'],
       parts: [
-        { char: '亻', role: 'radical', radical: 9 },
-        { char: '木', role: 'semantic' }
+        {
+          char: '亻',
+          role: 'radical',
+          radical: 9
+        },
+        {
+          char: '木',
+          role: 'semantic'
+        }
       ],
       examples: []
     };
 
     render(
-      <NextIntlClientProvider locale="vi" messages={viMessages}>
+      <NextIntlClientProvider locale="vi" messages={messagesIn('vi')}>
         <KanjiCard entry={entry} index={1} trackSlug="grade-1" />
       </NextIntlClientProvider>
     );

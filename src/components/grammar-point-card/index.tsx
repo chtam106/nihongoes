@@ -1,7 +1,7 @@
 import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
 import { useState, type ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
-import NextLink from 'next/link';
+import { AppLink } from '@/components/app-link';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { miniDialogueVoices } from '@/constants/voicevox.ts';
@@ -19,6 +19,7 @@ import { SpeakableSurface } from '@/components/speakable-surface';
 import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-button';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
@@ -37,7 +38,10 @@ function groupExamples(examples: GrammarExample[]): ExampleSegment[] {
     const groupId = example.dialogueGroup;
 
     if (!groupId) {
-      singles.push({ kind: 'single', example });
+      singles.push({
+        kind: 'single',
+        example
+      });
       index += 1;
       continue;
     }
@@ -49,7 +53,10 @@ function groupExamples(examples: GrammarExample[]): ExampleSegment[] {
       index += 1;
     }
 
-    dialogues.push({ kind: 'dialogue', examples: batch });
+    dialogues.push({
+      kind: 'dialogue',
+      examples: batch
+    });
   }
 
   return [...singles, ...dialogues];
@@ -183,7 +190,7 @@ const GRAMMAR_SUBLABEL_SX = {
 export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
   // Pattern, title and explanations carry their furigana as ruby markup.
   const pattern = rubyParts(point.pattern);
-  const patternText = localizeGrammarPattern(pattern.jp);
+  const patternText = localizeGrammarPattern(pattern.jp, usePageLocale());
   const title = rubyParts(point.title);
   const explanation = rubyParts(point.explanation);
   const answersExplanation = point.answers?.explanation
@@ -232,7 +239,12 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
             )}
             <Box
               component="span"
-              sx={{ flex: '1 1 0', minWidth: 0, font: 'inherit', letterSpacing: 'inherit' }}
+              sx={{
+                flex: '1 1 0',
+                minWidth: 0,
+                font: 'inherit',
+                letterSpacing: 'inherit'
+              }}
             >
               <GrammarHighlightedText
                 text={patternText}
@@ -284,7 +296,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
         )}
         {point.link && (
           <Typography variant="body2" sx={{ mb: point.examples.length > 0 ? 1.5 : 0 }}>
-            <Link component={NextLink} href={point.link.href} color="primary" underline="hover">
+            <Link component={AppLink} to={point.link.href} color="primary" underline="hover">
               {point.link.label} →
             </Link>
           </Typography>

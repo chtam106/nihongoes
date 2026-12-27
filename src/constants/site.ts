@@ -25,3 +25,9 @@ export const STORAGE_PREFIX = 'nihongoes';
 export function storageKey(name: string): string {
   return `${STORAGE_PREFIX.toUpperCase()}_${name}`;
 }
+
+/** Remembers the language picked with the header button: `en` or `vi`. */
+export const LOCALE_COOKIE = 'nihongoes-locale';
+
+/** One year, in seconds. */
+export const LOCALE_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;

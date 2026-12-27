@@ -1,390 +1,634 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 9 (好き/嫌い/上手/下手, が object, から, どうして). */
-export const n5Lesson9: Lesson = {
+export const n5Lesson9: Lesson<Bilingual> = {
   id: 'lesson-9',
   number: 9,
-  title: 'Tôi thích món ăn Nhật Bản',
-  focus: 'Nói thích, ghét hoặc giỏi việc gì với が, và nêu lý do bằng から và どうして.',
+  title: {
+    vi: 'Tôi thích món ăn Nhật Bản',
+    en: 'I like Japanese food'
+  },
+  focus: {
+    vi: 'Nói thích, ghét hoặc giỏi việc gì với が, và nêu lý do bằng から và どうして.',
+    en: 'Say what you like, dislike or are good at with が, and give reasons with から and どうして.'
+  },
   vocab: [
     {
       word: 'わかります',
       partOfSpeech: 'verb',
-      meaning: 'hiểu, nắm được'
+      meaning: {
+        vi: 'hiểu, nắm được',
+        en: 'to understand'
+      }
     },
     {
       word: 'あります',
       partOfSpeech: 'verb',
-      meaning: 'có (sở hữu)'
+      meaning: {
+        vi: 'có (sở hữu)',
+        en: 'to have (possession)'
+      }
     },
     {
       word: '{好|す}き [な]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'verb',
-      meaning: 'thích'
+      meaning: {
+        vi: 'thích',
+        en: 'to like'
+      }
     },
     {
       word: '{嫌|きら}い [な]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'verb',
-      meaning: 'ghét, không thích (tính từ な, dù có い ở cuối)'
+      meaning: {
+        vi: 'ghét, không thích (tính từ な, dù có い ở cuối)',
+        en: 'to dislike, to hate (a な-adjective, even though it ends in い)'
+      }
     },
     {
       word: '{上|じょう}{手|ず} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'giỏi, khéo'
+      meaning: {
+        vi: 'giỏi, khéo',
+        en: 'good at, skillful'
+      }
     },
     {
       word: '{下|へ}{手|た} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'kém, dở'
+      meaning: {
+        vi: 'kém, dở',
+        en: 'bad at, poor at'
+      }
     },
     {
       word: '{飲|の}み{物|もの}',
       partOfSpeech: 'noun',
-      meaning: 'đồ uống'
+      meaning: {
+        vi: 'đồ uống',
+        en: 'drink, beverage'
+      }
     },
     {
       word: '{料|りょう}{理|り}',
       partOfSpeech: 'noun',
-      meaning: 'món ăn, việc nấu ăn (~を します: nấu ăn)'
+      meaning: {
+        vi: 'món ăn, việc nấu ăn (~を します: nấu ăn)',
+        en: 'dish, food, cooking (~を します: to cook)'
+      }
     },
     {
       word: 'スポーツ',
       partOfSpeech: 'noun',
-      meaning: 'sports - thể thao (~を します: chơi thể thao)'
+      meaning: {
+        vi: 'sports - thể thao (~を します: chơi thể thao)',
+        en: 'sports (~を します: to play sports)'
+      }
     },
     {
       word: '{野|や}{球|きゅう}',
       partOfSpeech: 'noun',
-      meaning: 'bóng chày (~を します: chơi bóng chày)'
+      meaning: {
+        vi: 'bóng chày (~を します: chơi bóng chày)',
+        en: 'baseball (~を します: to play baseball)'
+      }
     },
     {
       word: 'ダンス',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
-      meaning: 'dance - nhảy, khiêu vũ (~を します: nhảy, khiêu vũ)'
+      meaning: {
+        vi: 'dance - nhảy, khiêu vũ (~を します: nhảy, khiêu vũ)',
+        en: 'dance, dancing (~を します: to dance)'
+      }
     },
     {
       word: '{旅|りょ}{行|こう}',
       partOfSpeech: 'noun',
-      meaning: 'du lịch, chuyến du lịch (~[を] します: đi du lịch)'
+      meaning: {
+        vi: 'du lịch, chuyến du lịch (~[を] します: đi du lịch)',
+        en: 'travel, trip (~[を] します: to travel, to take a trip)'
+      }
     },
     {
       word: '{音|おん}{楽|がく}',
       partOfSpeech: 'noun',
-      meaning: 'âm nhạc'
+      meaning: {
+        vi: 'âm nhạc',
+        en: 'music'
+      }
     },
     {
       word: '{歌|うた}',
       partOfSpeech: 'noun',
-      meaning: 'bài hát'
+      meaning: {
+        vi: 'bài hát',
+        en: 'song'
+      }
     },
     {
       word: 'クラシック',
       partOfSpeech: 'noun',
-      meaning: 'classic - nhạc cổ điển'
+      meaning: {
+        vi: 'classic - nhạc cổ điển',
+        en: 'classical music'
+      }
     },
     {
       word: 'ジャズ',
       partOfSpeech: 'noun',
-      meaning: 'nhạc jazz'
+      meaning: {
+        vi: 'nhạc jazz',
+        en: 'jazz'
+      }
     },
     {
       word: 'コンサート',
       partOfSpeech: 'noun',
-      meaning: 'concert - buổi hòa nhạc'
+      meaning: {
+        vi: 'concert - buổi hòa nhạc',
+        en: 'concert'
+      }
     },
     {
       word: 'カラオケ',
       partOfSpeech: 'noun',
-      meaning: 'karaoke'
+      meaning: {
+        vi: 'karaoke',
+        en: 'karaoke'
+      }
     },
     {
       word: '{歌|か}{舞|ぶ}{伎|き}',
       partOfSpeech: 'noun',
-      meaning: 'kabuki (kịch truyền thống Nhật)'
+      meaning: {
+        vi: 'kabuki (kịch truyền thống Nhật)',
+        en: 'kabuki (traditional Japanese theater)'
+      }
     },
     {
       word: '{絵|え}',
       partOfSpeech: 'noun',
-      meaning: 'tranh, hội họa'
+      meaning: {
+        vi: 'tranh, hội họa',
+        en: 'picture, painting'
+      }
     },
     {
       word: '{字|じ}',
       partOfSpeech: 'noun',
-      meaning: 'chữ viết'
+      meaning: {
+        vi: 'chữ viết',
+        en: 'letter, character (in writing)'
+      }
     },
     {
       word: '{漢|かん}{字|じ}',
       partOfSpeech: 'noun',
-      meaning: 'chữ Hán'
+      meaning: {
+        vi: 'chữ Hán',
+        en: 'kanji'
+      }
     },
     {
       word: 'ひらがな',
       partOfSpeech: 'noun',
-      meaning: 'chữ Hiragana'
+      meaning: {
+        vi: 'chữ Hiragana',
+        en: 'hiragana'
+      }
     },
     {
       word: 'カタカナ',
       partOfSpeech: 'noun',
-      meaning: 'chữ Katakana'
+      meaning: {
+        vi: 'chữ Katakana',
+        en: 'katakana'
+      }
     },
     {
       word: 'ローマ{字|じ}',
       partOfSpeech: 'noun',
-      meaning: 'chữ La Mã'
+      meaning: {
+        vi: 'chữ La Mã',
+        en: 'romaji (the Latin alphabet)'
+      }
     },
     {
       word: '{細|こま}かいお{金|かね}',
       partOfSpeech: 'noun',
-      meaning: 'tiền lẻ'
+      meaning: {
+        vi: 'tiền lẻ',
+        en: 'small change'
+      }
     },
     {
       word: 'チケット',
       partOfSpeech: 'noun',
-      meaning: 'ticket - vé (hòa nhạc, xem phim, ...)'
+      meaning: {
+        vi: 'ticket - vé (hòa nhạc, xem phim, ...)',
+        en: 'ticket (for a concert, a movie, ...)'
+      }
     },
     {
       word: '{時|じ}{間|かん}',
       partOfSpeech: 'noun',
-      meaning: 'thời gian'
+      meaning: {
+        vi: 'thời gian',
+        en: 'time'
+      }
     },
     {
       word: '{用|よう}{事|じ}',
       partOfSpeech: 'noun',
-      meaning: 'việc bận, công chuyện'
+      meaning: {
+        vi: 'việc bận, công chuyện',
+        en: 'something to do, errand'
+      }
     },
     {
       word: '{約|やく}{束|そく}',
       partOfSpeech: 'noun',
-      meaning: 'cuộc hẹn, lời hứa (~[を] します: hứa, hẹn)'
+      meaning: {
+        vi: 'cuộc hẹn, lời hứa (~[を] します: hứa, hẹn)',
+        en: 'appointment, plans with someone, promise (~[を] します: to promise, to make plans)'
+      }
     },
     {
       word: 'アルバイト',
       partOfSpeech: 'noun',
-      meaning: 'việc làm thêm (~を します: làm thêm)'
+      meaning: {
+        vi: 'việc làm thêm (~を します: làm thêm)',
+        en: 'part-time job (~を します: to work part-time)'
+      }
     },
     {
       word: 'ご{主|しゅ}{人|じん}',
       partOfSpeech: 'noun',
-      meaning: 'chồng (nói về chồng người khác)'
+      meaning: {
+        vi: 'chồng (nói về chồng người khác)',
+        en: "husband (someone else's)"
+      }
     },
     {
       word: '{夫|おっと}',
       partOfSpeech: 'noun',
-      meaning: 'chồng tôi (cũng nói しゅじん)'
+      meaning: {
+        vi: 'chồng tôi (cũng nói しゅじん)',
+        en: 'my husband (also しゅじん)'
+      }
     },
     {
       word: '{奥|おく}さん',
       partOfSpeech: 'noun',
-      meaning: 'vợ (nói về vợ người khác)'
+      meaning: {
+        vi: 'vợ (nói về vợ người khác)',
+        en: "wife (someone else's)"
+      }
     },
     {
       word: '{妻|つま}',
       partOfSpeech: 'noun',
-      meaning: 'vợ tôi (cũng nói かない)'
+      meaning: {
+        vi: 'vợ tôi (cũng nói かない)',
+        en: 'my wife (also かない)'
+      }
     },
     {
       word: '{子|こ}ども',
       partOfSpeech: 'noun',
-      meaning: 'con cái; trẻ em'
+      meaning: {
+        vi: 'con cái; trẻ em',
+        en: 'child, children'
+      }
     },
     {
       word: 'よく',
       partOfSpeech: 'adverb',
-      meaning: 'rõ, tốt (hiểu); hay, thường xuyên (làm)'
+      meaning: {
+        vi: 'rõ, tốt (hiểu); hay, thường xuyên (làm)',
+        en: 'well (understand); often (do)'
+      }
     },
     {
       word: 'だいたい',
       partOfSpeech: 'adverb',
-      meaning: 'đại khái, phần lớn'
+      meaning: {
+        vi: 'đại khái, phần lớn',
+        en: 'mostly, roughly'
+      }
     },
     {
       word: 'たくさん',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'determiner',
-      meaning: 'nhiều (nói kèm hành động: ăn nhiều, có nhiều)'
+      meaning: {
+        vi: 'nhiều (nói kèm hành động: ăn nhiều, có nhiều)',
+        en: 'a lot (goes with an action: eat a lot, have a lot)'
+      }
     },
     {
       word: '{少|すこ}し',
       partOfSpeech: 'adverb',
-      meaning: 'một chút, một ít (lượng nhỏ, dùng cả khi viết)'
+      meaning: {
+        vi: 'một chút, một ít (lượng nhỏ, dùng cả khi viết)',
+        en: 'a little, a few (a small amount; also used in writing)'
+      }
     },
     {
       word: '{全|ぜん}{然|ぜん}',
       partOfSpeech: 'adverb',
-      meaning: 'hoàn toàn không (với phủ định)'
+      meaning: {
+        vi: 'hoàn toàn không (với phủ định)',
+        en: 'not at all (with a negative)'
+      }
     },
     {
       word: '{早|はや}く／{速|はや}く',
       reading: 'はやく',
       partOfSpeech: 'adverb',
-      meaning: 'sớm; nhanh (nói kèm hành động: dậy sớm, chạy nhanh)'
+      meaning: {
+        vi: 'sớm; nhanh (nói kèm hành động: dậy sớm, chạy nhanh)',
+        en: 'early; quickly, fast (goes with an action: get up early, run fast)'
+      }
     },
     {
       word: '～から',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
-      meaning: 'vì ~'
+      meaning: {
+        vi: 'vì ~',
+        en: 'because ~'
+      }
     },
     {
       word: 'どうして',
       partOfSpeech: 'adverb',
-      meaning: 'tại sao'
+      meaning: {
+        vi: 'tại sao',
+        en: 'why'
+      }
     }
   ],
   phrases: [
     {
       word: '{貸|か}してください。',
       partOfSpeech: 'expression',
-      meaning: 'Cho tôi mượn với.'
+      meaning: {
+        vi: 'Cho tôi mượn với.',
+        en: 'Please lend it to me.'
+      }
     },
     {
       word: 'いいですよ。',
       partOfSpeech: 'expression',
-      meaning: 'Được chứ. / Được ạ.'
+      meaning: {
+        vi: 'Được chứ. / Được ạ.',
+        en: "Sure. / That's fine."
+      }
     },
     {
       word: '{残|ざん}{念|ねん}ですが。',
       partOfSpeech: 'expression',
-      meaning: 'Tiếc quá, nhưng... / Rất tiếc là...'
+      meaning: {
+        vi: 'Tiếc quá, nhưng... / Rất tiếc là...',
+        en: "That's too bad, but... / I'm sorry, but..."
+      }
     },
     {
       word: 'ああ。',
       partOfSpeech: 'interjection',
-      meaning: 'À. / Ôi.'
+      meaning: {
+        vi: 'À. / Ôi.',
+        en: 'Oh. / Ah.'
+      }
     },
     {
       word: 'いっしょにいかがですか？',
       partOfSpeech: 'expression',
-      meaning: 'Anh/Chị đi cùng tôi nhé?'
+      meaning: {
+        vi: 'Anh/Chị đi cùng tôi nhé?',
+        en: 'Would you like to join me?'
+      }
     },
     {
       word: 'ちょっと……',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'interjection',
-      meaning: 'À thì... (từ chối khéo một lời mời)'
+      meaning: {
+        vi: 'À thì... (từ chối khéo một lời mời)',
+        en: 'Well... (a soft way to turn down an invitation)'
+      }
     },
     {
       word: 'だめですか？',
       partOfSpeech: 'expression',
-      meaning: 'Không được à?'
+      meaning: {
+        vi: 'Không được à?',
+        en: "Is that not possible? / You can't?"
+      }
     },
     {
       word: 'また{今|こん}{度|ど}お{願|ねが}いします。',
       partOfSpeech: 'expression',
-      meaning: 'Hẹn anh/chị lần sau vậy. (cách từ chối khéo)'
+      meaning: {
+        vi: 'Hẹn anh/chị lần sau vậy. (cách từ chối khéo)',
+        en: 'Maybe next time. (a polite way to decline)'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson9-kabuki',
-      title: 'Mời đi xem kabuki',
+      title: {
+        vi: 'Mời đi xem kabuki',
+        en: 'An invitation to kabuki'
+      },
       speakers: [
-        { id: 'tom', name: 'トム', gender: 'male' },
-        { id: 'yuki', name: 'ユキ', gender: 'female' }
+        {
+          id: 'tom',
+          name: 'トム',
+          gender: 'male'
+        },
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'tom',
           ja: 'ユキさん、{歌|か}{舞|ぶ}{伎|き}が{好|す}きですか？',
-          meaning: 'Yuki, bạn có thích kabuki không?'
+          meaning: {
+            vi: 'Yuki, bạn có thích kabuki không?',
+            en: 'Yuki, do you like kabuki?'
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'ええ、{好|す}きです。',
-          meaning: 'Vâng, tôi thích.'
+          meaning: {
+            vi: 'Vâng, tôi thích.',
+            en: 'Yes, I do.'
+          }
         },
         {
           speakerId: 'tom',
           ja: '{土|ど}{曜|よう}{日|び}のチケットがあります。いっしょにいかがですか？',
-          meaning: 'Tôi có vé xem hôm thứ bảy. Bạn đi cùng tôi nhé?'
+          meaning: {
+            vi: 'Tôi có vé xem hôm thứ bảy. Bạn đi cùng tôi nhé?',
+            en: 'I have tickets for Saturday. Would you like to join me?'
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'ああ、{土|ど}{曜|よう}{日|び}はちょっと……。',
-          meaning: 'À, thứ bảy thì hơi khó...'
+          meaning: {
+            vi: 'À, thứ bảy thì hơi khó...',
+            en: 'Oh, Saturday is a little difficult...'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'だめですか？',
-          meaning: 'Không được à?'
+          meaning: {
+            vi: 'Không được à?',
+            en: "You can't?"
+          }
         },
         {
           speakerId: 'yuki',
           ja: '{残|ざん}{念|ねん}ですが、アルバイトがありますから。また{今|こん}{度|ど}お{願|ねが}いします。',
-          meaning: 'Tiếc quá, tôi có ca làm thêm. Hẹn bạn lần sau vậy.'
+          meaning: {
+            vi: 'Tiếc quá, tôi có ca làm thêm. Hẹn bạn lần sau vậy.',
+            en: "I'm sorry, but I have my part-time job. Maybe next time."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson9-hobbies',
-      title: 'Phim và karaoke',
+      title: {
+        vi: 'Phim và karaoke',
+        en: 'Movies and karaoke'
+      },
       speakers: [
-        { id: 'ken', name: 'ケン', gender: 'male' },
-        { id: 'lin', name: 'リン', gender: 'female' }
+        {
+          id: 'ken',
+          name: 'ケン',
+          gender: 'male'
+        },
+        {
+          id: 'lin',
+          name: 'リン',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'ken',
           ja: 'リンさんはどんな{映|えい}{画|が}が{好|す}きですか？',
-          meaning: 'Lin thích loại phim nào?'
+          meaning: {
+            vi: 'Lin thích loại phim nào?',
+            en: 'Lin, what kind of movies do you like?'
+          }
         },
         {
           speakerId: 'lin',
           ja: '{日|に}{本|ほん}の{映|えい}{画|が}が{好|す}きです。ケンさんは？',
-          meaning: 'Tôi thích phim Nhật. Còn Ken?'
+          meaning: {
+            vi: 'Tôi thích phim Nhật. Còn Ken?',
+            en: 'I like Japanese movies. How about you, Ken?'
+          }
         },
         {
           speakerId: 'ken',
           ja: 'アメリカの{映|えい}{画|が}が{好|す}きです。カラオケはどうですか？',
-          meaning: 'Tôi thích phim Mỹ. Còn karaoke thì sao?'
+          meaning: {
+            vi: 'Tôi thích phim Mỹ. Còn karaoke thì sao?',
+            en: 'I like American movies. How about karaoke?'
+          }
         },
         {
           speakerId: 'lin',
           ja: 'カラオケはあまり{好|す}きじゃありません。',
-          meaning: 'Karaoke thì tôi không thích lắm.'
+          meaning: {
+            vi: 'Karaoke thì tôi không thích lắm.',
+            en: "I don't like karaoke very much."
+          }
         },
         {
           speakerId: 'ken',
           ja: 'どうしてですか？',
-          meaning: 'Tại sao vậy?'
+          meaning: {
+            vi: 'Tại sao vậy?',
+            en: 'Why is that?'
+          }
         },
         {
           speakerId: 'lin',
           ja: '{歌|うた}が{下|へ}{手|た}ですから、{全|ぜん}{然|ぜん}{行|い}きません。',
-          meaning: 'Tôi hát kém nên chẳng đi bao giờ.'
+          meaning: {
+            vi: 'Tôi hát kém nên chẳng đi bao giờ.',
+            en: "I'm bad at singing, so I never go."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson9-skills',
-      title: 'Vẽ và chữ Hán',
+      title: {
+        vi: 'Vẽ và chữ Hán',
+        en: 'Drawing and kanji'
+      },
       speakers: [
-        { id: 'mai', name: 'マイ', gender: 'female' },
-        { id: 'alex', name: 'アレックス', gender: 'male' }
+        {
+          id: 'mai',
+          name: 'マイ',
+          gender: 'female'
+        },
+        {
+          id: 'alex',
+          name: 'アレックス',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'mai',
           ja: 'アレックスさんは{絵|え}が{上|じょう}{手|ず}ですね。',
-          meaning: 'Alex vẽ giỏi nhỉ.'
+          meaning: {
+            vi: 'Alex vẽ giỏi nhỉ.',
+            en: "You're good at drawing, Alex."
+          }
         },
         {
           speakerId: 'alex',
           ja: 'いいえ、あまり{上|じょう}{手|ず}じゃありません。マイさんは{絵|え}が{好|す}きですか？',
-          meaning: 'Không, tôi vẽ không giỏi lắm đâu. Mai có thích vẽ không?'
+          meaning: {
+            vi: 'Không, tôi vẽ không giỏi lắm đâu. Mai có thích vẽ không?',
+            en: "No, I'm not very good. Do you like drawing, Mai?"
+          }
         },
         {
           speakerId: 'mai',
           ja: 'はい、{好|す}きですが、{下|へ}{手|た}です。{漢|かん}{字|じ}も{下|へ}{手|た}です。',
-          meaning: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi viết cũng xấu.'
+          meaning: {
+            vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi viết cũng xấu.',
+            en: "Yes, I like it, but I'm bad at it. I'm bad at kanji too."
+          }
         },
         {
           speakerId: 'alex',
           ja: '{私|わたし}もです。ひらがなはよくわかりますが、{漢|かん}{字|じ}は{全|ぜん}{然|ぜん}わかりません。',
-          meaning: 'Tôi cũng vậy. Hiragana thì tôi nắm rõ, nhưng chữ Hán thì chẳng biết gì cả.'
+          meaning: {
+            vi: 'Tôi cũng vậy. Hiragana thì tôi nắm rõ, nhưng chữ Hán thì chẳng biết gì cả.',
+            en: "Me too. I know hiragana well, but I don't understand kanji at all."
+          }
         }
       ]
     }
@@ -396,11 +640,17 @@ export const n5Lesson9: Lesson = {
       flashcardSentences: [
         {
           ja: 'マリアさんは{料|りょう}{理|り}が{上|じょう}{手|ず}です。',
-          meaning: 'Chị Maria nấu ăn giỏi.'
+          meaning: {
+            vi: 'Chị Maria nấu ăn giỏi.',
+            en: 'Maria is good at cooking.'
+          }
         },
         {
           ja: '{私|わたし}は{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}があります。',
-          meaning: 'Tôi có từ điển tiếng Nhật.'
+          meaning: {
+            vi: 'Tôi có từ điển tiếng Nhật.',
+            en: 'I have a Japanese dictionary.'
+          }
         }
       ],
 
@@ -410,57 +660,98 @@ export const n5Lesson9: Lesson = {
           answer: 'が',
           after: '{好|す}きです。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Tôi thích món Ý.'
+          meaning: {
+            vi: 'Tôi thích món Ý.',
+            en: 'I like Italian food.'
+          }
         },
         {
           before: '{私|わたし}は{日|に}{本|ほん}{語|ご}',
           answer: 'が',
           after: 'わかります。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Tôi hiểu tiếng Nhật.'
+          meaning: {
+            vi: 'Tôi hiểu tiếng Nhật.',
+            en: 'I understand Japanese.'
+          }
         },
         {
           before: 'カリナさんは{絵|え}',
           answer: 'が',
           after: '{上|じょう}{手|ず}です。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Chị Karina vẽ giỏi.'
+          meaning: {
+            vi: 'Chị Karina vẽ giỏi.',
+            en: 'Karina is good at drawing.'
+          }
         }
       ],
-      title: 'Trợ từ が với một số động từ và tính từ',
-      explanation:
-        'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ, khác với が nghĩa là "nhưng" ở bài 8, đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上|じょう}{手|ず}です, vì nghe như khoe (phủ định thì được).',
+      title: {
+        vi: 'Trợ từ が với một số động từ và tính từ',
+        en: 'が with certain verbs and adjectives'
+      },
+      explanation: {
+        vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ, khác với が nghĩa là "nhưng" ở bài 8, đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上|じょう}{手|ず}です, vì nghe như khoe (phủ định thì được).',
+        en: 'Verbs such as あります (possession) and わかります, and な-adjectives such as {好|す}き, {嫌|きら}い, {上|じょう}{手|ず} and {下|へ}{手|た}, mark their object with が, not を. This が comes right after a noun, unlike the が meaning "but" in lesson 8, which comes after a whole sentence. In negative sentences, or when you compare two things, は often replaces が: カラオケは {好|す}きじゃ ありません. Do not say {上|じょう}{手|ず}です about yourself, because it sounds like boasting (the negative is fine).'
+      },
 
       examples: [
         {
           ja: '{私|わたし}はイタリア{料|りょう}{理|り}が{好|す}きです。',
-          meaning: 'Tôi thích món Ý.'
+          meaning: {
+            vi: 'Tôi thích món Ý.',
+            en: 'I like Italian food.'
+          }
         },
         {
           ja: '{私|わたし}は{日|に}{本|ほん}{語|ご}がわかります。',
-          meaning: 'Tôi hiểu tiếng Nhật.'
+          meaning: {
+            vi: 'Tôi hiểu tiếng Nhật.',
+            en: 'I understand Japanese.'
+          }
         },
-        { ja: '{私|わたし}は{車|くるま}があります。', meaning: 'Tôi có ô tô.' },
+        {
+          ja: '{私|わたし}は{車|くるま}があります。',
+          meaning: {
+            vi: 'Tôi có ô tô.',
+            en: 'I have a car.'
+          }
+        },
         {
           ja: 'カリナさんは{絵|え}が{上|じょう}{手|ず}です。',
-          meaning: 'Chị Karina vẽ giỏi.'
+          meaning: {
+            vi: 'Chị Karina vẽ giỏi.',
+            en: 'Karina is good at drawing.'
+          }
         }
       ],
       answers: {
         examples: [
           {
             ja: 'お{酒|さけ}が{好|す}きですか？',
-            meaning: 'Chị có thích rượu không?',
+            meaning: {
+              vi: 'Chị có thích rượu không?',
+              en: 'Do you like alcohol?'
+            },
 
             dialogueGroup: 'qa-9-1-1',
-            speaker: { name: '鈴木', gender: 'male' }
+            speaker: {
+              name: '鈴木',
+              gender: 'male'
+            }
           },
           {
             ja: 'いいえ、{好|す}きじゃありません。',
-            meaning: 'Không, tôi không thích.',
+            meaning: {
+              vi: 'Không, tôi không thích.',
+              en: "No, I don't like it."
+            },
 
             dialogueGroup: 'qa-9-1-1',
-            speaker: { name: 'キム', gender: 'female' }
+            speaker: {
+              name: 'キム',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -470,9 +761,18 @@ export const n5Lesson9: Lesson = {
       flashcardSentences: [
         {
           ja: 'どんな{音|おん}{楽|がく}が{好|す}きですか？',
-          meaning: 'Bạn thích loại nhạc nào?'
+          meaning: {
+            vi: 'Bạn thích loại nhạc nào?',
+            en: 'What kind of music do you like?'
+          }
         },
-        { ja: 'ジャズが{好|す}きです。', meaning: 'Tôi thích nhạc jazz.' }
+        {
+          ja: 'ジャズが{好|す}きです。',
+          meaning: {
+            vi: 'Tôi thích nhạc jazz.',
+            en: 'I like jazz.'
+          }
+        }
       ],
 
       clozes: [
@@ -481,14 +781,20 @@ export const n5Lesson9: Lesson = {
           answer: 'どんな',
           after: 'スポーツが{好|す}きですか？',
           distractors: ['どう', 'どれ', 'どこ'],
-          meaning: 'Bạn thích môn thể thao nào?'
+          meaning: {
+            vi: 'Bạn thích môn thể thao nào?',
+            en: 'What kind of sports do you like?'
+          }
         },
         {
           before: 'どんな{音|おん}{楽|がく}',
           answer: 'が',
           after: '{好|す}きですか？',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Bạn thích loại nhạc nào?'
+          meaning: {
+            vi: 'Bạn thích loại nhạc nào?',
+            en: 'What kind of music do you like?'
+          }
         },
         {
           before:
@@ -496,30 +802,53 @@ export const n5Lesson9: Lesson = {
           answer: '{好|す}きです',
           after: '。」',
           distractors: ['{嫌|きら}いです', '{好|す}きじゃありません', '{上|じょう}{手|ず}です'],
-          meaning: 'Bạn thích món gì? - Tôi thích món Nhật.'
+          meaning: {
+            vi: 'Bạn thích món gì? - Tôi thích món Nhật.',
+            en: 'What kind of food do you like? - I like Japanese food.'
+          }
         }
       ],
-      title: 'Thích loại ~ nào?',
-      explanation: 'Hỏi bằng どんな + danh từ + が {好|す}きですか.',
+      title: {
+        vi: 'Thích loại ~ nào?',
+        en: 'What kind of ~ do you like?'
+      },
+      explanation: {
+        vi: 'Hỏi bằng どんな + danh từ + が {好|す}きですか.',
+        en: 'Ask with どんな + noun + が {好|す}きですか.'
+      },
 
       examples: [],
       answers: {
-        explanation:
-          'Ngoài cách trả lời bằng tính từ như bài 8, có thể nêu một mục hoặc loại cụ thể.',
+        explanation: {
+          vi: 'Ngoài cách trả lời bằng tính từ như bài 8, có thể nêu một mục hoặc loại cụ thể.',
+          en: 'Besides answering with an adjective as in lesson 8, you can name a specific thing or kind.'
+        },
         examples: [
           {
             ja: 'どんなスポーツが{好|す}きですか？',
-            meaning: 'Bạn thích môn thể thao nào?',
+            meaning: {
+              vi: 'Bạn thích môn thể thao nào?',
+              en: 'What kind of sports do you like?'
+            },
 
             dialogueGroup: 'qa-9-2-1',
-            speaker: { name: 'ユキ', gender: 'female' }
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
           },
           {
             ja: 'サッカーが{好|す}きです。',
-            meaning: 'Tôi thích bóng đá.',
+            meaning: {
+              vi: 'Tôi thích bóng đá.',
+              en: 'I like soccer.'
+            },
 
             dialogueGroup: 'qa-9-2-1',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -529,15 +858,24 @@ export const n5Lesson9: Lesson = {
       flashcardSentences: [
         {
           ja: '{日|に}{本|ほん}{語|ご}が{少|すこ}しわかります。',
-          meaning: 'Tôi hiểu tiếng Nhật một chút.'
+          meaning: {
+            vi: 'Tôi hiểu tiếng Nhật một chút.',
+            en: 'I understand a little Japanese.'
+          }
         },
         {
           ja: '{時|じ}{間|かん}があまりありません。',
-          meaning: 'Tôi không có nhiều thời gian lắm.'
+          meaning: {
+            vi: 'Tôi không có nhiều thời gian lắm.',
+            en: "I don't have much time."
+          }
         },
         {
           ja: '{漢|かん}{字|じ}が{全|ぜん}{然|ぜん}わかりません。',
-          meaning: 'Tôi hoàn toàn không biết chữ Hán.'
+          meaning: {
+            vi: 'Tôi hoàn toàn không biết chữ Hán.',
+            en: "I don't understand kanji at all."
+          }
         }
       ],
 
@@ -547,57 +885,104 @@ export const n5Lesson9: Lesson = {
           answer: 'よく',
           after: 'わかります。',
           distractors: ['あまり', '{全|ぜん}{然|ぜん}', 'たくさん'],
-          meaning: 'Tôi hiểu rõ tiếng Anh.'
+          meaning: {
+            vi: 'Tôi hiểu rõ tiếng Anh.',
+            en: 'I understand English well.'
+          }
         },
         {
           before: '{英|えい}{語|ご}が',
           answer: '{全|ぜん}{然|ぜん}',
           after: 'わかりません。',
           distractors: ['よく', '{少|すこ}し', 'たくさん'],
-          meaning: 'Tôi hoàn toàn không hiểu tiếng Anh.'
+          meaning: {
+            vi: 'Tôi hoàn toàn không hiểu tiếng Anh.',
+            en: "I don't understand English at all."
+          }
         },
         {
           before: 'お{金|かね}が',
           answer: 'たくさん',
           after: 'あります。',
           distractors: ['あまり', '{全|ぜん}{然|ぜん}', 'よく'],
-          meaning: 'Tôi có nhiều tiền.'
+          meaning: {
+            vi: 'Tôi có nhiều tiền.',
+            en: 'I have a lot of money.'
+          }
         }
       ],
-      title: 'Phó từ mức độ và số lượng',
-      explanation:
-        'Đặt các phó từ này trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ. Ba từ này chỉ cả mức độ ({少|すこ}し わかります: hiểu một chút) lẫn số lượng ({少|すこ}し あります: có một ít). だいたい, {少|すこ}し dùng trong câu khẳng định, còn あまり, {全|ぜん}{然|ぜん} đi với thể phủ định của động từ và tính từ. よく dùng được cả hai: よく わかりません là "không hiểu rõ". よく わかります là "hiểu rõ", còn よく します, よく {行|い}きます là "hay làm", "hay đi". たくさん chỉ số lượng nhiều, đi với あります và nhiều động từ khác (たくさん {食|た}べます).',
+      title: {
+        vi: 'Phó từ mức độ và số lượng',
+        en: 'Adverbs of degree and quantity'
+      },
+      explanation: {
+        vi: 'Đặt các phó từ này trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ. Ba từ này chỉ cả mức độ ({少|すこ}し わかります: hiểu một chút) lẫn số lượng ({少|すこ}し あります: có một ít). だいたい, {少|すこ}し dùng trong câu khẳng định, còn あまり, {全|ぜん}{然|ぜん} đi với thể phủ định của động từ và tính từ. よく dùng được cả hai: よく わかりません là "không hiểu rõ". よく わかります là "hiểu rõ", còn よく します, よく {行|い}きます là "hay làm", "hay đi". たくさん chỉ số lượng nhiều, đi với あります và nhiều động từ khác (たくさん {食|た}べます).',
+        en: 'Put these adverbs before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also go before an adjective. These three show both degree ({少|すこ}し わかります: understand a little) and quantity ({少|すこ}し あります: have a little). だいたい and {少|すこ}し are used in affirmative sentences, while あまり and {全|ぜん}{然|ぜん} go with the negative form of a verb or an adjective. よく can go with both: よく わかりません is "do not understand well". よく わかります is "understand well", but よく します and よく {行|い}きます are "often do" and "often go". たくさん means a large amount and goes with あります and many other verbs (たくさん {食|た}べます).'
+      },
 
       examples: [
-        { ja: '{英|えい}{語|ご}がよくわかります。', meaning: 'Tôi hiểu rõ tiếng Anh.' },
+        {
+          ja: '{英|えい}{語|ご}がよくわかります。',
+          meaning: {
+            vi: 'Tôi hiểu rõ tiếng Anh.',
+            en: 'I understand English well.'
+          }
+        },
         {
           ja: '{友|とも}{達|だち}とよくテニスをします。',
-          meaning: 'Tôi hay chơi quần vợt với bạn bè.'
+          meaning: {
+            vi: 'Tôi hay chơi quần vợt với bạn bè.',
+            en: 'I often play tennis with my friends.'
+          }
         },
         {
           ja: '{英|えい}{語|ご}がだいたいわかります。',
-          meaning: 'Tiếng Anh thì tôi hiểu đại khái.'
+          meaning: {
+            vi: 'Tiếng Anh thì tôi hiểu đại khái.',
+            en: 'I mostly understand English.'
+          }
         },
         {
           ja: '{英|えい}{語|ご}が{少|すこ}しわかります。',
-          meaning: 'Tôi hiểu tiếng Anh một chút.'
+          meaning: {
+            vi: 'Tôi hiểu tiếng Anh một chút.',
+            en: 'I understand a little English.'
+          }
         },
         {
           ja: '{英|えい}{語|ご}があまりわかりません。',
-          meaning: 'Tôi không hiểu tiếng Anh lắm.'
+          meaning: {
+            vi: 'Tôi không hiểu tiếng Anh lắm.',
+            en: "I don't understand English very well."
+          }
         },
-        { ja: 'お{金|かね}がたくさんあります。', meaning: 'Tôi có nhiều tiền.' },
+        {
+          ja: 'お{金|かね}がたくさんあります。',
+          meaning: {
+            vi: 'Tôi có nhiều tiền.',
+            en: 'I have a lot of money.'
+          }
+        },
         {
           ja: '{今日|きょう}は{少|すこ}し{寒|さむ}いです。',
-          meaning: 'Hôm nay hơi lạnh.'
+          meaning: {
+            vi: 'Hôm nay hơi lạnh.',
+            en: 'It is a little cold today.'
+          }
         },
         {
           ja: 'この{本|ほん}は{全|ぜん}{然|ぜん}おもしろくないです。',
-          meaning: 'Quyển sách này không hay chút nào.'
+          meaning: {
+            vi: 'Quyển sách này không hay chút nào.',
+            en: 'This book is not interesting at all.'
+          }
         },
         {
           ja: 'お{金|かね}が{全|ぜん}{然|ぜん}ありません。',
-          meaning: 'Tôi không có đồng nào cả.'
+          meaning: {
+            vi: 'Tôi không có đồng nào cả.',
+            en: "I don't have any money at all."
+          }
         }
       ]
     },
@@ -606,7 +991,10 @@ export const n5Lesson9: Lesson = {
       flashcardSentences: [
         {
           ja: '{用|よう}{事|じ}がありますから、{早|はや}く{帰|かえ}ります。',
-          meaning: 'Vì có việc bận nên tôi về sớm. (nêu lý do trực tiếp, chủ quan)'
+          meaning: {
+            vi: 'Vì có việc bận nên tôi về sớm. (nêu lý do trực tiếp, chủ quan)',
+            en: "I have something to do, so I'm going home early. (gives your own reason directly)"
+          }
         }
       ],
       clozes: [
@@ -615,14 +1003,20 @@ export const n5Lesson9: Lesson = {
           answer: 'から',
           after: '、{新|しん}{聞|ぶん}を{読|よ}みません。',
           distractors: ['が', 'と', 'も'],
-          meaning: 'Vì không có thời gian nên tôi không đọc báo.'
+          meaning: {
+            vi: 'Vì không có thời gian nên tôi không đọc báo.',
+            en: "I don't have time, so I don't read the newspaper."
+          }
         },
         {
           before: '{用|よう}{事|じ}があります',
           answer: 'から',
           after: '、{早|はや}く{帰|かえ}ります。',
           distractors: ['が', 'と', 'も'],
-          meaning: 'Vì có việc bận nên tôi về sớm.'
+          meaning: {
+            vi: 'Vì có việc bận nên tôi về sớm.',
+            en: "I have something to do, so I'm going home early."
+          }
         },
         {
           before:
@@ -630,33 +1024,56 @@ export const n5Lesson9: Lesson = {
           answer: 'から',
           after: '。」',
           distractors: ['が', 'ね', 'よ'],
-          meaning: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian.'
+          meaning: {
+            vi: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian.',
+            en: "Do you read the newspaper every morning? - No, I don't. I don't have time. (giving the reason)"
+          }
         }
       ],
-      title: 'Lý do với から (giữa câu)',
-      explanation:
-        'Mệnh đề trước から là lý do cho phần sau. Danh từ và tính từ な phải có です trước から: {誕|たん}{生|じょう}{日|び}ですから. Cũng có thể đặt から ở cuối câu để chỉ nêu lý do, khi dịch thường không cần chữ "vì". から sau cả câu nghĩa là "vì", còn sau nơi chốn, giờ giấc nghĩa là "từ".',
+      title: {
+        vi: 'Lý do với から (giữa câu)',
+        en: 'Reasons with から (in the middle of a sentence)'
+      },
+      explanation: {
+        vi: 'Mệnh đề trước から là lý do cho phần sau. Danh từ và tính từ な phải có です trước から: {誕|たん}{生|じょう}{日|び}ですから. Cũng có thể đặt から ở cuối câu để chỉ nêu lý do, khi dịch thường không cần chữ "vì". から sau cả câu nghĩa là "vì", còn sau nơi chốn, giờ giấc nghĩa là "từ".',
+        en: 'The part before から is the reason for the part after it, so the order is "reason から result". Nouns and な-adjectives need です before から: {誕|たん}{生|じょう}{日|び}ですから. You can also put から at the end of a sentence to give only the reason. The English then often does not need "because". After a whole sentence から means "because" or "so", but after a place or a time it means "from".'
+      },
       examples: [
         {
           ja: '{時|じ}{間|かん}がありませんから、{新|しん}{聞|ぶん}を{読|よ}みません。',
-          meaning: 'Vì không có thời gian nên tôi không đọc báo.'
+          meaning: {
+            vi: 'Vì không có thời gian nên tôi không đọc báo.',
+            en: "I don't have time, so I don't read the newspaper."
+          }
         }
       ],
       answers: {
         examples: [
           {
             ja: '{毎|まい}{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みますか？',
-            meaning: 'Anh có đọc báo mỗi sáng không?',
+            meaning: {
+              vi: 'Anh có đọc báo mỗi sáng không?',
+              en: 'Do you read the newspaper every morning?'
+            },
 
             dialogueGroup: 'qa-9-4-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'いいえ、{読|よ}みません。{時|じ}{間|かん}がありませんから。',
-            meaning: 'Không, tôi không đọc. Tôi không có thời gian.',
+            meaning: {
+              vi: 'Không, tôi không đọc. Tôi không có thời gian.',
+              en: "No, I don't. I don't have time."
+            },
 
             dialogueGroup: 'qa-9-4-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -666,11 +1083,17 @@ export const n5Lesson9: Lesson = {
       flashcardSentences: [
         {
           ja: 'どうして、きのう{来|き}ませんでしたか？',
-          meaning: 'Sao hôm qua bạn không đến? (cách hỏi lý do thông dụng nhất)'
+          meaning: {
+            vi: 'Sao hôm qua bạn không đến? (cách hỏi lý do thông dụng nhất)',
+            en: "Why didn't you come yesterday? (the most common way to ask why)"
+          }
         },
         {
           ja: '{用|よう}{事|じ}がありましたから。',
-          meaning: 'Vì hôm qua tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
+          meaning: {
+            vi: 'Vì hôm qua tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")',
+            en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")'
+          }
         }
       ],
       clozes: [
@@ -679,14 +1102,20 @@ export const n5Lesson9: Lesson = {
           answer: 'どうして',
           after: '{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みませんか？',
           distractors: ['どう', 'どんな', 'どこ'],
-          meaning: 'Tại sao buổi sáng bạn không đọc báo?'
+          meaning: {
+            vi: 'Tại sao buổi sáng bạn không đọc báo?',
+            en: "Why don't you read the newspaper in the morning?"
+          }
         },
         {
           before: '「{今日|きょう}は{早|はや}く{帰|かえ}ります。」「',
           answer: 'どうして',
           after: 'ですか？」',
           distractors: ['どう', 'どこ', 'いつ'],
-          meaning: 'Hôm nay tôi về sớm. - Tại sao vậy?'
+          meaning: {
+            vi: 'Hôm nay tôi về sớm. - Tại sao vậy?',
+            en: "I'm going home early today. - Why is that?"
+          }
         },
         {
           before:
@@ -694,49 +1123,90 @@ export const n5Lesson9: Lesson = {
           answer: 'から',
           after: '。」',
           distractors: ['が', 'ね', 'と'],
-          meaning: 'Tại sao bạn về sớm? - Vì hôm nay là sinh nhật con tôi.'
+          meaning: {
+            vi: 'Tại sao bạn về sớm? - Vì hôm nay là sinh nhật con tôi.',
+            en: "Why are you going home early? - Because it's my child's birthday."
+          }
         }
       ],
-      title: 'Hỏi tại sao (どうして)',
-      explanation:
-        'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì ～ませんか chỉ là câu hỏi "không ...?", không phải lời mời.',
+      title: {
+        vi: 'Hỏi tại sao (どうして)',
+        en: 'Asking why (どうして)'
+      },
+      explanation: {
+        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì ～ませんか chỉ là câu hỏi "không ...?", không phải lời mời.',
+        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, ～ませんか only asks for the reason someone does not do something. It is not an invitation.'
+      },
       examples: [],
       answers: {
-        explanation: 'Trả lời bằng mệnh đề lý do kết thúc bằng から.',
+        explanation: {
+          vi: 'Trả lời bằng mệnh đề lý do kết thúc bằng から.',
+          en: 'Answer with a reason that ends in から.'
+        },
         examples: [
           {
             ja: 'どうして{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みませんか？',
-            meaning: 'Tại sao buổi sáng anh không đọc báo?',
+            meaning: {
+              vi: 'Tại sao buổi sáng anh không đọc báo?',
+              en: "Why don't you read the newspaper in the morning?"
+            },
 
             dialogueGroup: 'qa-9-5-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: '{時|じ}{間|かん}がありませんから。',
-            meaning: 'Vì tôi không có thời gian.',
+            meaning: {
+              vi: 'Vì tôi không có thời gian.',
+              en: "Because I don't have time."
+            },
 
             dialogueGroup: 'qa-9-5-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: '{今日|きょう}は{早|はや}く{帰|かえ}ります。',
-            meaning: 'Hôm nay tôi về sớm.',
+            meaning: {
+              vi: 'Hôm nay tôi về sớm.',
+              en: "I'm going home early today."
+            },
 
             dialogueGroup: 'qa-9-5-2',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
           },
           {
             ja: 'どうしてですか？',
-            meaning: 'Tại sao vậy?',
+            meaning: {
+              vi: 'Tại sao vậy?',
+              en: 'Why is that?'
+            },
             dialogueGroup: 'qa-9-5-2',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: '{子|こ}どもの{誕|たん}{生|じょう}{日|び}ですから。',
-            meaning: 'Vì hôm nay là sinh nhật con tôi.',
+            meaning: {
+              vi: 'Vì hôm nay là sinh nhật con tôi.',
+              en: "Because it's my child's birthday."
+            },
 
             dialogueGroup: 'qa-9-5-2',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
           }
         ]
       }

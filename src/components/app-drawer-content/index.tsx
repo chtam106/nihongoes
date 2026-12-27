@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
 import { AppLink as NavLink } from '@/components/app-link';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
@@ -14,6 +13,7 @@ import {
   Typography
 } from '@mui/material';
 import { alpha, type Theme } from '@mui/material/styles';
+import { useBarePathname, usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { routes } from '@/constants/routes.ts';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
@@ -23,7 +23,7 @@ import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
   isNavGroupActive,
   loadCourseLessonNavItems,
-  navGroups,
+  navGroupsIn,
   REVIEW_NAV_GROUP_PATH,
   type NavItem
 } from '@/constants/nav-items.ts';
@@ -127,7 +127,9 @@ type AppDrawerContentProps = {
 };
 
 export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
-  const logicalPathname = usePathname();
+  const logicalPathname = useBarePathname();
+  const locale = usePageLocale();
+  const navGroups = navGroupsIn(locale);
   const { t } = useTranslation();
   const [courseChildrenByLevel, setCourseChildrenByLevel] = useState<
     Partial<Record<CourseLevel, NavItem[]>>
@@ -145,16 +147,25 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
         return;
       }
 
-      setLoadingLevels((previous) => ({ ...previous, [level]: true }));
+      setLoadingLevels((previous) => ({
+        ...previous,
+        [level]: true
+      }));
 
       try {
-        const children = await loadCourseLessonNavItems(level);
-        setCourseChildrenByLevel((previous) => ({ ...previous, [level]: children }));
+        const children = await loadCourseLessonNavItems(level, locale);
+        setCourseChildrenByLevel((previous) => ({
+          ...previous,
+          [level]: children
+        }));
       } finally {
-        setLoadingLevels((previous) => ({ ...previous, [level]: false }));
+        setLoadingLevels((previous) => ({
+          ...previous,
+          [level]: false
+        }));
       }
     },
-    [courseChildrenByLevel, loadingLevels]
+    [courseChildrenByLevel, loadingLevels, locale]
   );
 
   const toggleGroup = (path: string, level?: CourseLevel) => {
@@ -180,10 +191,16 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
         void ensureCourseChildren(group.courseLevel);
       }
     });
-  }, [expandedGroups, ensureCourseChildren]);
+  }, [expandedGroups, ensureCourseChildren, navGroups]);
 
   return (
-    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+    <Box
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        height: '100%'
+      }}
+    >
       <List
         className="hide-scrollbar"
         disablePadding
@@ -238,7 +255,11 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
               key={group.path}
               component="li"
               className="nav-group-item"
-              sx={{ listStyle: 'none', p: 0, m: 0 }}
+              sx={{
+                listStyle: 'none',
+                p: 0,
+                m: 0
+              }}
             >
               {hasChildren && (
                 <Box
@@ -362,7 +383,12 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                     }}
                   >
                     {isLoadingChildren && (
-                      <Box sx={{ px: 2, py: 1 }}>
+                      <Box
+                        sx={{
+                          px: 2,
+                          py: 1
+                        }}
+                      >
                         <Typography variant="body2" color="text.secondary">
                           Loading...
                         </Typography>

@@ -14,7 +14,7 @@ type ChoiceLineProps = {
   children: ReactNode | ((solved: boolean) => ReactNode);
   choices: readonly string[];
   answer: string;
-  choicesLang?: 'ja' | 'vi';
+  choicesLang?: 'ja' | 'en' | 'vi';
   /** Vietnamese of the prompt, or why the answer is right, shown once solved. */
   translation?: string;
   /** The answer as a full word, shown once solved. */
@@ -55,14 +55,37 @@ export function ChoiceLine({
   return (
     <Box
       id={id}
-      sx={{ display: 'flex', gap: 1, scrollMarginTop: { xs: 72, md: 88 }, '& + &': { mt: 2.5 } }}
+      sx={{
+        display: 'flex',
+        gap: 1,
+        scrollMarginTop: {
+          xs: 72,
+          md: 88
+        },
+        '& + &': { mt: 2.5 }
+      }}
     >
-      <Typography sx={{ lineHeight: 2.4, minWidth: 20 }}>{number}.</Typography>
-      <Box sx={{ flex: 1, minWidth: 0 }}>
+      <Typography
+        sx={{
+          lineHeight: 2.4,
+          minWidth: 20
+        }}
+      >
+        {number}.
+      </Typography>
+      <Box
+        sx={{
+          flex: 1,
+          minWidth: 0
+        }}
+      >
         {typeof children === 'function' ? children(solved) : children}
         <Box
           sx={{
-            display: { xs: 'grid', sm: 'flex' },
+            display: {
+              xs: 'grid',
+              sm: 'flex'
+            },
             gridTemplateColumns: `repeat(${phoneColumns}, 1fr)`,
             flexWrap: 'wrap',
             gap: 1,
@@ -73,7 +96,15 @@ export function ChoiceLine({
             const picked = tried.includes(choice);
 
             return (
-              <Box key={choice} sx={{ minWidth: { xs: 0, sm: 72 } }}>
+              <Box
+                key={choice}
+                sx={{
+                  minWidth: {
+                    xs: 0,
+                    sm: 72
+                  }
+                }}
+              >
                 <ChoiceButton
                   centered
                   lang={choicesLang}
@@ -92,7 +123,13 @@ export function ChoiceLine({
           {last && `${last}: ${solved ? t('kanjiN5.correct') : t('kanjiN5.wrong')}`}
         </Box>
         {solved && solution && (
-          <Box sx={{ mt: 1.5, width: 'fit-content', minWidth: 140 }}>
+          <Box
+            sx={{
+              mt: 1.5,
+              width: 'fit-content',
+              minWidth: 140
+            }}
+          >
             <WordCard {...solution} compact />
           </Box>
         )}

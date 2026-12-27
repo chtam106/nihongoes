@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { MOCK_LEVELS, MOCK_TEST_IDS, MOCK_TESTS, mockQuestionsOf, scoreMockTest } from './index.ts';
+import {
+  MOCK_LEVELS,
+  MOCK_TEST_IDS,
+  mockTestsIn,
+  mockQuestionsOf,
+  scoreMockTest
+} from './index.ts';
 
 import { parseRubyText } from '@/utils/ruby-text.ts';
 import type { MockMondaiKind } from '@/types/mock-test.ts';
@@ -42,8 +48,18 @@ const N4_COUNTS: Partial<Record<MockMondaiKind, number>> = {
 };
 
 const CASES = [
-  ...MOCK_TESTS.n5.map((test) => ({ level: 'n5', id: test.id, test, counts: N5_COUNTS })),
-  ...MOCK_TESTS.n4.map((test) => ({ level: 'n4', id: test.id, test, counts: N4_COUNTS }))
+  ...mockTestsIn('n5', 'vi').map((test) => ({
+    level: 'n5',
+    id: test.id,
+    test,
+    counts: N5_COUNTS
+  })),
+  ...mockTestsIn('n4', 'vi').map((test) => ({
+    level: 'n4',
+    id: test.id,
+    test,
+    counts: N4_COUNTS
+  }))
 ];
 
 const SPOKEN_ONLY: MockMondaiKind[] = ['utteranceListening', 'quickResponse'];
@@ -131,7 +147,7 @@ describe.each(CASES)('$level mock test data: $id', ({ test: mockTest, counts }) 
 });
 
 describe('scoreMockTest', () => {
-  const n5MockTest = MOCK_TESTS.n5[0];
+  const n5MockTest = mockTestsIn('n5', 'vi')[0];
   const questions = mockQuestionsOf(n5MockTest);
   const allRight = Object.fromEntries(
     questions.map((entry) => [entry.question.id, entry.question.answer])
@@ -168,7 +184,7 @@ describe('mock test registry', () => {
   it('copies no whole question from another test', () => {
     const seen = new Set<string>();
 
-    for (const test of MOCK_LEVELS.flatMap((level) => MOCK_TESTS[level])) {
+    for (const test of MOCK_LEVELS.flatMap((level) => mockTestsIn(level, 'vi'))) {
       const questions = mockQuestionsOf(test).map(({ question }) => ({
         id: question.id,
         texts: [
@@ -191,7 +207,7 @@ describe('mock test registry', () => {
 
   it('lists the same test ids as the tests themselves', () => {
     for (const level of MOCK_LEVELS) {
-      expect(MOCK_TESTS[level].map((test) => test.id)).toEqual(MOCK_TEST_IDS[level]);
+      expect(mockTestsIn(level, 'vi').map((test) => test.id)).toEqual(MOCK_TEST_IDS[level]);
     }
   });
 });

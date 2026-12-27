@@ -21,7 +21,15 @@ type ReviewKindIconProps = {
 /** A kana or radical glyph standing in for an icon. */
 function KanaGlyph({ char, size }: KanaGlyphProps) {
   return (
-    <Box component="span" lang="ja" sx={{ fontSize: size, fontWeight: 700, lineHeight: 1 }}>
+    <Box
+      component="span"
+      lang="ja"
+      sx={{
+        fontSize: size,
+        fontWeight: 700,
+        lineHeight: 1
+      }}
+    >
       {char}
     </Box>
   );

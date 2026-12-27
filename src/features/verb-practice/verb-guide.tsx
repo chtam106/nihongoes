@@ -67,9 +67,18 @@ const GROUP3_EXAMPLES: Record<VerbMode, string[]> = {
 };
 
 /** Capitalized mode used in i18n keys (guideGroup2TeRule, guideGroup2DictionaryRule, ...). */
-const KEY_SUFFIX: Record<VerbMode, string> = { te: 'Te', nai: 'Nai', dictionary: 'Dictionary' };
+const KEY_SUFFIX: Record<VerbMode, string> = {
+  te: 'Te',
+  nai: 'Nai',
+  dictionary: 'Dictionary'
+};
 
-const rowSx = { px: 1.25, py: 0.75, borderRadius: 1.5, bgcolor: 'action.hover' } as const;
+const rowSx = {
+  px: 1.25,
+  py: 0.75,
+  borderRadius: 1.5,
+  bgcolor: 'action.hover'
+} as const;
 
 function JaLine({ children }: { children: ReactNode }) {
   return (
@@ -89,7 +98,14 @@ function Note({ children }: { children: ReactNode }) {
 
 function Label({ children }: { children: ReactNode }) {
   return (
-    <Typography variant="caption" sx={{ fontWeight: 700, color: 'text.secondary' }} component="p">
+    <Typography
+      variant="caption"
+      sx={{
+        fontWeight: 700,
+        color: 'text.secondary'
+      }}
+      component="p"
+    >
       {children}
     </Typography>
   );
@@ -143,7 +159,16 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
       ref={rootRef}
       id={VERB_GUIDE_HASH}
       elevation={0}
-      sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 }, scrollMarginTop: 80 }]}
+      sx={[
+        subtleSurfaceSx,
+        {
+          p: {
+            xs: 2,
+            md: 2.5
+          },
+          scrollMarginTop: 80
+        }
+      ]}
     >
       <Box
         role="button"
@@ -191,16 +216,25 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
                     sx={{
                       ...rowSx,
                       display: 'grid',
-                      gridTemplateColumns: { xs: '1fr auto', sm: '1.3fr auto 1.2fr' },
+                      gridTemplateColumns: {
+                        xs: '1fr auto',
+                        sm: '1.3fr auto 1.2fr'
+                      },
                       alignItems: 'center',
-                      gap: { xs: 0.5, sm: 1.5 }
+                      gap: {
+                        xs: 0.5,
+                        sm: 1.5
+                      }
                     }}
                   >
                     <JaLine>{ending}</JaLine>
                     <Typography
                       lang="ja"
                       variant="body2"
-                      sx={{ fontWeight: 700, color: 'primary.main' }}
+                      sx={{
+                        fontWeight: 700,
+                        color: 'primary.main'
+                      }}
                     >
                       → {result}
                     </Typography>
@@ -208,7 +242,12 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
                       lang="ja"
                       variant="body2"
                       color="text.secondary"
-                      sx={{ gridColumn: { xs: '1 / -1', sm: 'auto' } }}
+                      sx={{
+                        gridColumn: {
+                          xs: '1 / -1',
+                          sm: 'auto'
+                        }
+                      }}
                     >
                       {example}
                     </Typography>
@@ -221,13 +260,25 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
               <Stack spacing={0.75}>
                 <Note>{t(`verbPractice.guideGroup1${suffix}Rule`)}</Note>
                 <Box
-                  sx={{ ...rowSx, display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 0.5 }}
+                  sx={{
+                    ...rowSx,
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    columnGap: 2,
+                    rowGap: 0.5
+                  }}
                 >
                   {(mode === 'nai' ? GROUP1_NAI_SHIFTS : GROUP1_DICTIONARY_SHIFTS).map(
                     ([from, to]) => (
                       <Typography key={from} lang="ja" variant="body2" sx={{ fontWeight: 600 }}>
                         {from} →{' '}
-                        <Box component="span" sx={{ color: 'primary.main', fontWeight: 700 }}>
+                        <Box
+                          component="span"
+                          sx={{
+                            color: 'primary.main',
+                            fontWeight: 700
+                          }}
+                        >
                           {to}
                         </Box>
                       </Typography>

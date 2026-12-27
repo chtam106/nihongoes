@@ -1,3 +1,4 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type {
   JlptListeningKind,
   ListeningExercise,
@@ -8,11 +9,11 @@ import type {
 import type { MockPicture } from '@/types/mock-test.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
 
-/** A Japanese line with its Vietnamese: `[ja, vi]`. */
-export type DrillText = readonly [ja: RubyText, vi: string];
+/** A Japanese line with its translation: `[ja, { vi, en }]`. */
+export type DrillText = readonly [ja: RubyText, translation: Bilingual];
 
 /** A line of the talk: who says it (a speaker id), then the text. */
-export type DrillLine = readonly [speakerId: string, ja: RubyText, vi: string];
+export type DrillLine = readonly [speakerId: string, ja: RubyText, translation: Bilingual];
 
 /** 課題理解 / ポイント理解: a scene, a question, a talk, and printed choices. */
 export type TalkItem = {
@@ -43,8 +44,8 @@ type DrillBase = {
   id: string;
   /** The instruction as the real paper words it. */
   instruction: DrillText;
-  title: string;
-  intro: string;
+  title: Bilingual;
+  intro: Bilingual;
   speakers: ListeningSpeaker[];
 };
 
@@ -73,27 +74,42 @@ const QUESTION_NUMBERS: RubyText[] = [
   '{七|なな}ばん',
   '{八|はち}ばん'
 ];
-const EXAMPLE_NUMBER: DrillText = ['れい', 'Ví dụ.'];
+const EXAMPLE_NUMBER: DrillText = [
+  'れい',
+  {
+    vi: 'Ví dụ.',
+    en: 'Example.'
+  }
+];
 const CHOICE_NUMBERS = ['いち', 'に', 'さん'];
 
-const NANTO_IIMASU: DrillText = ['なんと {言|い}いますか。', 'Bạn nói thế nào?'];
+const NANTO_IIMASU: DrillText = [
+  'なんと {言|い}いますか。',
+  {
+    vi: 'Bạn nói thế nào?',
+    en: 'What do you say?'
+  }
+];
 
-const narrate = ([ja, vi]: DrillText, pauseAfterMs?: number): ListeningLine => ({
+const narrate = (
+  [ja, translation]: DrillText,
+  pauseAfterMs?: number
+): ListeningLine<Bilingual> => ({
   speakerId: NARRATOR.id,
   ja,
-  translation: vi,
+  translation,
   pauseAfterMs
 });
 
-const guide = (text: DrillText, pauseAfterMs?: number): ListeningLine => ({
+const guide = (text: DrillText, pauseAfterMs?: number): ListeningLine<Bilingual> => ({
   ...narrate(text, pauseAfterMs),
   guide: true
 });
 
-const say = ([speakerId, ja, vi]: DrillLine): ListeningLine => ({
+const say = ([speakerId, ja, translation]: DrillLine): ListeningLine<Bilingual> => ({
   speakerId,
   ja,
-  translation: vi
+  translation
 });
 
 /** How the tape gives the example's answer before the questions begin. */
@@ -101,7 +117,10 @@ const exampleAnswer = (answer: number) =>
   guide(
     [
       `いちばん いい ものは ${QUESTION_NUMBERS[answer]}です。ですから、こたえは このように かきます。では、はじめます。`,
-      `Đáp án đúng nhất là số ${answer + 1}, nên đánh dấu như thế này. Bây giờ bắt đầu.`
+      {
+        vi: `Đáp án đúng nhất là số ${answer + 1}, nên đánh dấu như thế này. Bây giờ bắt đầu.`,
+        en: `The best answer is number ${answer + 1}, so it is marked like this. Now we begin.`
+      }
     ],
     EXAMPLE_END_PAUSE_MS
   );
@@ -114,9 +133,9 @@ function drillExercise<Item extends { answer: number }>(
   kind: JlptListeningKind,
   { speakers, instruction, ...base }: DrillBase,
   [example, ...items]: readonly [Item, ...Item[]],
-  linesOf: (item: Item) => ListeningLine[],
+  linesOf: (item: Item) => ListeningLine<Bilingual>[],
   questionOf: (item: Item, id: string) => ListeningQuestion
-): ListeningExercise {
+): ListeningExercise<Bilingual> {
   const parts = [
     [guide(instruction, INSTRUCTION_PAUSE_MS)],
     [
@@ -124,18 +143,30 @@ function drillExercise<Item extends { answer: number }>(
       // Its scene and question are translated in the player: the example is not scored.
       ...linesOf(example).map((line) =>
         line.speakerId === NARRATOR.id && !CHOICE_NUMBERS.includes(line.ja)
-          ? { ...line, guide: true }
+          ? {
+              ...line,
+              guide: true
+            }
           : line
       ),
       exampleAnswer(example.answer)
     ],
     ...items.map((item, index) => [
-      narrate([QUESTION_NUMBERS[index], `Câu ${index + 1}.`], NUMBER_PAUSE_MS),
+      narrate(
+        [
+          QUESTION_NUMBERS[index],
+          {
+            vi: `Câu ${index + 1}.`,
+            en: `Question ${index + 1}.`
+          }
+        ],
+        NUMBER_PAUSE_MS
+      ),
       ...linesOf(item)
     ])
   ];
   const partStarts: number[] = [];
-  const lines: ListeningLine[] = [];
+  const lines: ListeningLine<Bilingual>[] = [];
 
   for (const part of parts) {
     partStarts.push(lines.length);
@@ -164,7 +195,7 @@ export function talkDrill(
   kind: Extract<JlptListeningKind, 'taskListening' | 'pointListening'>,
   base: DrillBase,
   items: readonly [TalkItem, ...TalkItem[]]
-): ListeningExercise {
+): ListeningExercise<Bilingual> {
   return drillExercise(
     kind,
     base,
@@ -193,7 +224,7 @@ export function spokenDrill(
   kind: Extract<JlptListeningKind, 'utteranceListening' | 'quickResponse'>,
   base: DrillBase,
   items: readonly [SpokenItem, ...SpokenItem[]]
-): ListeningExercise {
+): ListeningExercise<Bilingual> {
   return drillExercise(
     kind,
     base,
@@ -201,10 +232,16 @@ export function spokenDrill(
     (item) => [
       ...(item.situation ? [narrate(item.situation), narrate(NANTO_IIMASU)] : []),
       ...(item.remark ? [say(item.remark)] : []),
-      ...item.choices.flatMap(([ja, vi], choice) => [
-        narrate([CHOICE_NUMBERS[choice], `${choice + 1}.`]),
+      ...item.choices.flatMap(([ja, translation], choice) => [
+        narrate([
+          CHOICE_NUMBERS[choice],
+          {
+            vi: `${choice + 1}.`,
+            en: `${choice + 1}.`
+          }
+        ]),
         {
-          ...say([item.replyBy, ja, vi]),
+          ...say([item.replyBy, ja, translation]),
           pauseAfterMs: choice === item.choices.length - 1 ? SPOKEN_ANSWER_PAUSE_MS : undefined
         }
       ])

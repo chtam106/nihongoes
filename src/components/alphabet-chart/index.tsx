@@ -28,17 +28,26 @@ export type { AlphabetCell, AlphabetChartRow } from '@/constants/gojuon.ts';
 function toSeionRows(rows: AlphabetChartRow[]): GridRow<AlphabetCell>[] {
   return rows
     .filter((row) => firstCell(row.seion))
-    .map((row) => ({ label: consonantLabel(row.seion), cells: row.seion }));
+    .map((row) => ({
+      label: consonantLabel(row.seion),
+      cells: row.seion
+    }));
 }
 
 /** Dakuten rows (g/z/d/b) followed by handakuten rows (p), each a full row. */
 function toVoicedRows(rows: AlphabetChartRow[]): GridRow<AlphabetCell>[] {
   const dakuten = rows
     .filter((row) => row.dakuten && firstCell(row.dakuten))
-    .map((row) => ({ label: consonantLabel(row.dakuten!), cells: row.dakuten! }));
+    .map((row) => ({
+      label: consonantLabel(row.dakuten!),
+      cells: row.dakuten!
+    }));
   const handakuten = rows
     .filter((row) => row.handakuten && firstCell(row.handakuten))
-    .map((row) => ({ label: consonantLabel(row.handakuten!), cells: row.handakuten! }));
+    .map((row) => ({
+      label: consonantLabel(row.handakuten!),
+      cells: row.handakuten!
+    }));
   return [...dakuten, ...handakuten];
 }
 
@@ -51,7 +60,10 @@ function PlayableCell({ cell }: PlayableCellProps) {
 
   return (
     <CellButton
-      ariaLabel={t('chart.playAudio', { char: cell.char, romaji: cell.romaji })}
+      ariaLabel={t('chart.playAudio', {
+        char: cell.char,
+        romaji: cell.romaji
+      })}
       onActivate={() => playKanaAudio(cell.romaji, cell.char)}
       romaji={cell.romaji}
     >
@@ -91,11 +103,29 @@ export function AlphabetChartPage({
       <Heading component="h1" gutterBottom>
         {title}
       </Heading>
-      <Typography variant="body1" color="text.secondary" sx={{ mb: { xs: 3, md: 4 } }}>
+      <Typography
+        variant="body1"
+        color="text.secondary"
+        sx={{
+          mb: {
+            xs: 3,
+            md: 4
+          }
+        }}
+      >
         {description}
       </Typography>
 
-      <Box sx={{ display: 'flex', flexDirection: 'column', gap: { xs: 4, md: 5 } }}>
+      <Box
+        sx={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: {
+            xs: 4,
+            md: 5
+          }
+        }}
+      >
         <ChartBlock heading={sectionLabels.seion}>
           <GojuonGrid rows={seionRows} headers={VOWEL_HEADERS} renderCell={renderKanaCell} />
         </ChartBlock>
@@ -121,7 +151,11 @@ export function AlphabetChartPage({
           <Box
             sx={{
               display: 'grid',
-              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
+              gridTemplateColumns: {
+                xs: '1fr',
+                sm: 'repeat(2, 1fr)',
+                md: 'repeat(3, 1fr)'
+              },
               gap: 1.5
             }}
           >

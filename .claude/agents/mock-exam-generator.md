@@ -18,7 +18,7 @@ Bạn soạn đề thi thử JLPT, viết tay vào file TypeScript của dự á
 ## File
 
 - Đề: `src/constants/mock-tests/<level>/test-N.ts`
-- Đăng ký: `MOCK_TESTS` trong `index.ts` và `MOCK_TEST_IDS` trong `paths.ts`
+- Đăng ký: danh sách đề trong `index.ts` và `MOCK_TEST_IDS` trong `paths.ts`
 
 Hiện có N5 và N4. N3, N2, N1 chưa có dạng câu, số câu và cách tính điểm trong code: được giao các cấp này thì dừng lại và báo cần thêm gì.
 

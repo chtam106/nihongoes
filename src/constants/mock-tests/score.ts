@@ -13,13 +13,22 @@ export type MockScoreRule = {
 
 /** N5: vocabulary, grammar and reading share one score of 120, listening 60; pass at 80 of 180. */
 export const N5_SCORE_RULE: MockScoreRule = {
-  max: { languageReading: 120, listening: 60 },
-  minimum: { languageReading: 38, listening: 19 },
+  max: {
+    languageReading: 120,
+    listening: 60
+  },
+  minimum: {
+    languageReading: 38,
+    listening: 19
+  },
   passTotal: 80
 };
 
 /** N4: the same two scores and minimums as N5, pass at 90 of 180. */
-export const N4_SCORE_RULE: MockScoreRule = { ...N5_SCORE_RULE, passTotal: 90 };
+export const N4_SCORE_RULE: MockScoreRule = {
+  ...N5_SCORE_RULE,
+  passTotal: 90
+};
 
 /** The scoring of each level that has tests. */
 export const MOCK_SCORE_RULES: Partial<Record<MockLevel, MockScoreRule>> = {
@@ -59,7 +68,10 @@ export function mockQuestionsOf(
 ): { question: MockQuestion; score: MockScoreKind }[] {
   return test.sections.flatMap((section) =>
     section.mondai.flatMap((mondai) =>
-      mondai.questions.map((question) => ({ question, score: section.score }))
+      mondai.questions.map((question) => ({
+        question,
+        score: section.score
+      }))
     )
   );
 }

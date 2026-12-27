@@ -1,5 +1,6 @@
 'use client';
 
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useMemo, useState } from 'react';
 import {
   Box,
@@ -57,6 +58,7 @@ function lessonTitle(id: string, name: string) {
  * lessons, then confirm in a second modal before anything is removed.
  */
 export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: ReviewRemoveDialogProps) {
+  const locale = usePageLocale();
   const { t } = useTranslation();
   const { collections } = useFlashcardCollections();
   const { removeAll } = useFlashcardReviews();
@@ -78,11 +80,16 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
 
           cardIds.forEach((id) => placed.add(id));
 
-          return { id: collection.id, title: lessonTitle(collection.id, collection.name), cardIds };
+          return {
+            id: collection.id,
+            title: lessonTitle(collection.id, collection.name),
+            cardIds
+          };
         })
         .filter((lesson) => lesson.cardIds.length > 0);
     const builtin = groupDefaultCollections(
-      collections.filter((collection) => isDefaultCollectionId(collection.id))
+      collections.filter((collection) => isDefaultCollectionId(collection.id)),
+      locale
     )
       .map((group) => ({
         key: group.key,
@@ -97,19 +104,31 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
     const result = [...builtin];
 
     if (mine.length > 0) {
-      result.push({ key: 'mine', title: t('flashcards.myCollections'), lessons: mine });
+      result.push({
+        key: 'mine',
+        title: t('flashcards.myCollections'),
+        lessons: mine
+      });
     }
 
     if (rest.length > 0) {
+      const title = t('flashcards.otherCards');
+
       result.push({
         key: 'rest',
-        title: 'Khác',
-        lessons: [{ id: 'rest', title: 'Khác', cardIds: rest }]
+        title,
+        lessons: [
+          {
+            id: 'rest',
+            title,
+            cardIds: rest
+          }
+        ]
       });
     }
 
     return result;
-  }, [cardIds, collections, t]);
+  }, [cardIds, collections, locale, t]);
 
   const level = levels.find((item) => item.key === levelKey) ?? levels[0];
   const levelIds = level?.lessons.map((lesson) => lesson.id) ?? [];
@@ -182,7 +201,12 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
         maxWidth="xs"
         fullWidth
       >
-        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>
+        <DialogTitle
+          sx={{
+            fontWeight: 600,
+            pr: 7
+          }}
+        >
           {t('flashcards.reviewRemoveTitle')}
         </DialogTitle>
         <DialogCloseButton onClick={onClose} />
@@ -192,7 +216,13 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
               {t('flashcards.reviewRemoveLead')}
             </Typography>
             {level && (
-              <FormControl size="small" sx={{ minWidth: 220, alignSelf: 'flex-start' }}>
+              <FormControl
+                size="small"
+                sx={{
+                  minWidth: 220,
+                  alignSelf: 'flex-start'
+                }}
+              >
                 <InputLabel id="review-remove-group-label">
                   {t('flashcards.reviewImportGroup')}
                 </InputLabel>
@@ -211,7 +241,12 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
               </FormControl>
             )}
             {level && (
-              <Box sx={{ display: 'flex', flexDirection: 'column' }}>
+              <Box
+                sx={{
+                  display: 'flex',
+                  flexDirection: 'column'
+                }}
+              >
                 <Box
                   component="label"
                   sx={{
@@ -252,7 +287,13 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
                       onChange={() => toggle(lesson.id)}
                       sx={{ flexShrink: 0 }}
                     />
-                    <Typography component="span" sx={{ minWidth: 0, overflowWrap: 'break-word' }}>
+                    <Typography
+                      component="span"
+                      sx={{
+                        minWidth: 0,
+                        overflowWrap: 'break-word'
+                      }}
+                    >
                       {lesson.title}
                     </Typography>
                   </Box>
@@ -261,12 +302,20 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
             )}
           </Stack>
         </DialogContent>
-        <DialogActions sx={{ px: 3, pb: 2 }}>
+        <DialogActions
+          sx={{
+            px: 3,
+            pb: 2
+          }}
+        >
           <Button
             color="error"
             disabled={allIds.length === 0}
             onClick={handleRemoveAll}
-            sx={{ textTransform: 'none', mr: 'auto' }}
+            sx={{
+              textTransform: 'none',
+              mr: 'auto'
+            }}
           >
             {t('flashcards.reviewRemoveEverything')}
           </Button>
@@ -285,7 +334,12 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
         </DialogActions>
       </Dialog>
       <Dialog open={confirmOpen} onClose={closeConfirm} maxWidth="xs" fullWidth>
-        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>
+        <DialogTitle
+          sx={{
+            fontWeight: 600,
+            pr: 7
+          }}
+        >
           {everything
             ? t('flashcards.reviewRemoveAllTitle')
             : t('flashcards.reviewRemoveConfirmTitle')}
@@ -298,7 +352,12 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
               : t('flashcards.reviewRemoveConfirmBody', { count: removeIds.length })}
           </DialogContentText>
         </DialogContent>
-        <DialogActions sx={{ px: 3, pb: 2 }}>
+        <DialogActions
+          sx={{
+            px: 3,
+            pb: 2
+          }}
+        >
           <Button onClick={closeConfirm} sx={{ textTransform: 'none' }}>
             {t('flashcards.cancel')}
           </Button>

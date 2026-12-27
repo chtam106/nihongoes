@@ -29,12 +29,22 @@ function ReferenceTableCell({ cell, speak }: ReferenceTableCellProps) {
       <Typography
         variant="body1"
         lang="ja"
-        sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, overflowWrap: 'break-word' }}
+        sx={{
+          fontWeight: 600,
+          fontSize: WORD_CARD_JA_FONT_SIZE,
+          overflowWrap: 'break-word'
+        }}
       >
         {renderRubyText(cell.ja)}
       </Typography>
       {cell.meaning && (
-        <Typography variant="body2" sx={{ mt: 0.25, overflowWrap: 'break-word' }}>
+        <Typography
+          variant="body2"
+          sx={{
+            mt: 0.25,
+            overflowWrap: 'break-word'
+          }}
+        >
           {cell.meaning}
         </Typography>
       )}
@@ -62,12 +72,22 @@ function ReferenceTableLanguages({ cells }: ReferenceTableLanguagesProps) {
           <Typography
             variant="body1"
             lang="ja"
-            sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, overflowWrap: 'break-word' }}
+            sx={{
+              fontWeight: 600,
+              fontSize: WORD_CARD_JA_FONT_SIZE,
+              overflowWrap: 'break-word'
+            }}
           >
             {renderRubyText(cell.ja)}
           </Typography>
           {cell.meaning && (
-            <Typography variant="body2" sx={{ mt: 0.25, overflowWrap: 'break-word' }}>
+            <Typography
+              variant="body2"
+              sx={{
+                mt: 0.25,
+                overflowWrap: 'break-word'
+              }}
+            >
               {cell.meaning}
             </Typography>
           )}
@@ -94,7 +114,10 @@ function ReferenceCompareTable({ compare }: ReferenceCompareTableProps) {
           textAlign: 'left',
           verticalAlign: 'middle',
           py: 1,
-          px: { xs: 0.75, md: 1.5 },
+          px: {
+            xs: 0.75,
+            md: 1.5
+          },
           overflowWrap: 'break-word',
           border: 1,
           borderColor: 'divider'
@@ -184,7 +207,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
             <Box
               sx={{
                 display: 'grid',
-                gridTemplateColumns: { xs: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
+                gridTemplateColumns: {
+                  xs: 'repeat(2, 1fr)',
+                  md: 'repeat(3, 1fr)'
+                },
                 gap: 1.5
               }}
             >
@@ -195,7 +221,11 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                   <SpeakableSurface
                     key={`ref-vocab-${index}-${headword.kana}`}
                     text={item.speech ?? headword.kana}
-                    sx={{ p: 1.5, display: 'flex', flexDirection: 'column' }}
+                    sx={{
+                      p: 1.5,
+                      display: 'flex',
+                      flexDirection: 'column'
+                    }}
                   >
                     <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                     <Typography variant="body2" sx={{ mt: 0.5 }}>
@@ -220,8 +250,26 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
               {renderRubyText(block.intro, { keepSpaces: true })}
             </Typography>
           )}
-          <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
-            <Stack component="ol" spacing={1.25} sx={{ m: 0, pl: 2.5 }}>
+          <Paper
+            elevation={0}
+            sx={[
+              subtleSurfaceSx,
+              {
+                p: {
+                  xs: 2,
+                  md: 2.5
+                }
+              }
+            ]}
+          >
+            <Stack
+              component="ol"
+              spacing={1.25}
+              sx={{
+                m: 0,
+                pl: 2.5
+              }}
+            >
               {block.steps.map((step, index) => (
                 <Typography key={index} component="li" variant="body1">
                   {step.text}
@@ -242,11 +290,20 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
           // Phrases with a culture note are long: half a row on PC, the full row on a phone.
           const phraseRowsWithNotes = phraseOnlyRows && block.rows.some((row) => row.note);
           const gridTemplateColumns = phraseRowsWithNotes
-            ? { xs: '1fr', md: 'repeat(2, 1fr)' }
+            ? {
+                xs: '1fr',
+                md: 'repeat(2, 1fr)'
+              }
             : phraseOnlyRows
-              ? { xs: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' }
+              ? {
+                  xs: 'repeat(2, 1fr)',
+                  md: 'repeat(3, 1fr)'
+                }
               : block.layout === 'stacked-2col'
-                ? { xs: '1fr', md: 'repeat(2, 1fr)' }
+                ? {
+                    xs: '1fr',
+                    md: 'repeat(2, 1fr)'
+                  }
                 : '1fr';
 
           return (
@@ -258,7 +315,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                       <Box
                         component="span"
                         lang="ja"
-                        sx={{ fontWeight: 600, color: 'text.primary' }}
+                        sx={{
+                          fontWeight: 600,
+                          color: 'text.primary'
+                        }}
                       >
                         {renderRubyText(block.introTerm.ja)}
                       </Box>
@@ -287,15 +347,33 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                         <Typography
                           variant="body1"
                           lang="ja"
-                          sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE }}
+                          sx={{
+                            fontWeight: 600,
+                            fontSize: WORD_CARD_JA_FONT_SIZE
+                          }}
                         >
                           {renderRubyText(row.ja!)}
                         </Typography>
-                        <Typography variant="body2" sx={{ mt: 0.5, fontWeight: 500 }}>
+                        <Typography
+                          variant="body2"
+                          sx={{
+                            mt: 0.5,
+                            fontWeight: 500
+                          }}
+                        >
                           {row.meaning}
                         </Typography>
                         {row.note && (
-                          <Box sx={[subtleSurfaceSx, { px: 1.25, py: 1, mt: 0.75 }]}>
+                          <Box
+                            sx={[
+                              subtleSurfaceSx,
+                              {
+                                px: 1.25,
+                                py: 1,
+                                mt: 0.75
+                              }
+                            ]}
+                          >
                             <Typography variant="body1" color="text.secondary">
                               {row.note}
                             </Typography>
@@ -335,7 +413,16 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                             {[row.numberMeaning, row.meaning].filter(Boolean).join(': ')}
                           </Typography>
                           {row.note && (
-                            <Box sx={[subtleSurfaceSx, { px: 1.25, py: 1, mt: 0.25 }]}>
+                            <Box
+                              sx={[
+                                subtleSurfaceSx,
+                                {
+                                  px: 1.25,
+                                  py: 1,
+                                  mt: 0.25
+                                }
+                              ]}
+                            >
                               <Typography variant="body1" color="text.secondary">
                                 {row.note}
                               </Typography>
@@ -348,15 +435,24 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                         <Box
                           sx={{
                             display: 'grid',
-                            gridTemplateColumns: { xs: 'auto 1fr', sm: 'auto auto 1fr' },
-                            gap: { xs: 0.5, sm: 1.5 },
+                            gridTemplateColumns: {
+                              xs: 'auto 1fr',
+                              sm: 'auto auto 1fr'
+                            },
+                            gap: {
+                              xs: 0.5,
+                              sm: 1.5
+                            },
                             alignItems: 'baseline'
                           }}
                         >
                           {row.number && (
                             <Typography
                               variant="body1"
-                              sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}
+                              sx={{
+                                fontWeight: 700,
+                                fontVariantNumeric: 'tabular-nums'
+                              }}
                             >
                               {rubyPlain(row.number)}
                             </Typography>
@@ -365,7 +461,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                             <Typography
                               variant="body1"
                               lang="ja"
-                              sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE }}
+                              sx={{
+                                fontWeight: 600,
+                                fontSize: WORD_CARD_JA_FONT_SIZE
+                              }}
                             >
                               {renderRubyText(row.ja)}
                             </Typography>
@@ -373,7 +472,12 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                           <Typography
                             variant="body1"
                             color="text.secondary"
-                            sx={{ gridColumn: { xs: '1 / -1', sm: 'auto' } }}
+                            sx={{
+                              gridColumn: {
+                                xs: '1 / -1',
+                                sm: 'auto'
+                              }
+                            }}
                           >
                             {row.meaning}
                           </Typography>
@@ -381,7 +485,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                             <Typography
                               variant="body1"
                               color="text.secondary"
-                              sx={{ gridColumn: '1 / -1', mt: 0.5 }}
+                              sx={{
+                                gridColumn: '1 / -1',
+                                mt: 0.5
+                              }}
                             >
                               {row.note}
                             </Typography>
@@ -406,11 +513,26 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
               {renderRubyText(block.intro, { keepSpaces: true })}
             </Typography>
           )}
-          <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
+          <Paper
+            elevation={0}
+            sx={[
+              subtleSurfaceSx,
+              {
+                p: {
+                  xs: 2,
+                  md: 2.5
+                }
+              }
+            ]}
+          >
             <Typography
               variant="body1"
               lang="ja"
-              sx={{ fontWeight: 500, fontSize: WORD_CARD_JA_FONT_SIZE, whiteSpace: 'pre-line' }}
+              sx={{
+                fontWeight: 500,
+                fontSize: WORD_CARD_JA_FONT_SIZE,
+                whiteSpace: 'pre-line'
+              }}
             >
               {renderRubyText(block.sample.ja)}
             </Typography>
@@ -419,7 +541,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
             <Box
               sx={{
                 display: 'grid',
-                gridTemplateColumns: { xs: '1fr', sm: 'auto 1fr' },
+                gridTemplateColumns: {
+                  xs: '1fr',
+                  sm: 'auto 1fr'
+                },
                 gap: 1,
                 alignItems: 'baseline'
               }}
@@ -466,7 +591,13 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
               <Box component="col" sx={{ width: '33.34%' }} />
             </colgroup>
             <Box component="thead">
-              <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
+              <Box
+                component="tr"
+                sx={{
+                  borderBottom: 1,
+                  borderColor: 'divider'
+                }}
+              >
                 {[block.columns.country, block.columns.person, block.columns.language].map(
                   (label, index) => (
                     <Box
@@ -476,8 +607,20 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                       sx={{
                         textAlign: 'left',
                         py: 1,
-                        pl: index === 0 ? 0 : { xs: 0.75, md: 1.5 },
-                        pr: index === 2 ? 0 : { xs: 0.75, md: 1.5 },
+                        pl:
+                          index === 0
+                            ? 0
+                            : {
+                                xs: 0.75,
+                                md: 1.5
+                              },
+                        pr:
+                          index === 2
+                            ? 0
+                            : {
+                                xs: 0.75,
+                                md: 1.5
+                              },
                         fontWeight: 600,
                         verticalAlign: 'bottom',
                         overflowWrap: 'break-word'
@@ -493,12 +636,22 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
             </Box>
             <Box component="tbody">
               {block.rows.map((row, rowIndex) => (
-                <Box component="tr" key={rowIndex} sx={{ borderBottom: 1, borderColor: 'divider' }}>
+                <Box
+                  component="tr"
+                  key={rowIndex}
+                  sx={{
+                    borderBottom: 1,
+                    borderColor: 'divider'
+                  }}
+                >
                   <Box
                     component="td"
                     sx={{
                       py: 1.25,
-                      pr: { xs: 0.75, md: 1.5 },
+                      pr: {
+                        xs: 0.75,
+                        md: 1.5
+                      },
                       verticalAlign: 'top',
                       overflowWrap: 'break-word'
                     }}
@@ -509,7 +662,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                     component="td"
                     sx={{
                       py: 1.25,
-                      px: { xs: 0.75, md: 1.5 },
+                      px: {
+                        xs: 0.75,
+                        md: 1.5
+                      },
                       verticalAlign: 'top',
                       overflowWrap: 'break-word'
                     }}
@@ -520,7 +676,10 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                     component="td"
                     sx={{
                       py: 1.25,
-                      pl: { xs: 0.75, md: 1.5 },
+                      pl: {
+                        xs: 0.75,
+                        md: 1.5
+                      },
                       verticalAlign: 'top',
                       overflowWrap: 'break-word'
                     }}

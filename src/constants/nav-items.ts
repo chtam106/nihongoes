@@ -13,17 +13,15 @@ import HeadphonesOutlinedIcon from '@mui/icons-material/HeadphonesOutlined';
 import type { ComponentType } from 'react';
 import type { SvgIconProps } from '@mui/material';
 import {
-  COURSE_LEVELS,
   courseIntroPath,
   coursePath,
   courseReferencePath,
   lessonPath
 } from '@/constants/courses/levels.ts';
-import { n5Intro } from '@/constants/courses/n5/intro.ts';
-import { COURSE_SUMMARIES } from '@/constants/courses/summaries.ts';
+import { courseSummariesIn } from '@/constants/courses/summaries.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
-  KANJI_TRACK_META,
+  kanjiTrackMetaIn,
   kanjiTrackPath,
   KANJI_BASE_PATH,
   KANJI_RADICALS_PATH
@@ -31,6 +29,9 @@ import {
 import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
+import type { Lesson } from '@/types/course.ts';
+import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
+import { perLocale, type Locale } from '@/i18n/locale.ts';
 import { LISTENING_PATH } from '@/constants/listening/paths.ts';
 
 export type NavItem = {
@@ -60,25 +61,57 @@ function formatLessonNavLabel(number: number, title: string): string {
   return `${number}. ${title}`;
 }
 
-const courseSummaryByLevel = Object.fromEntries(
-  COURSE_SUMMARIES.map((summary) => [summary.level, summary])
-) as Record<CourseLevel, (typeof COURSE_SUMMARIES)[number]>;
+/** The labels that are not messages, in each language. */
+const LABELS = {
+  en: {
+    radicals: 'Radicals',
+    review: 'Daily review',
+    vocabulary: 'Vocabulary',
+    grammar: 'Grammar',
+    listening: 'Listening practice',
+    mockTests: 'JLPT mock tests',
+    practice: 'Practice',
+    te: 'て form verbs',
+    nai: 'ない form verbs',
+    dictionary: 'Dictionary form verbs',
+    particles: 'Particles',
+    vocabularyIndex: 'All vocabulary and phrases',
+    intro: 'Getting started',
+    reference: 'Reference'
+  },
+  vi: {
+    radicals: 'Bộ thủ',
+    review: 'Ôn tập hằng ngày',
+    vocabulary: 'Từ vựng',
+    grammar: 'Ngữ pháp',
+    listening: 'Luyện nghe',
+    mockTests: 'Thi thử JLPT',
+    practice: 'Luyện tập',
+    te: 'Chia thể て',
+    nai: 'Chia thể ない',
+    dictionary: 'Chia thể nguyên dạng',
+    particles: 'Trợ từ',
+    vocabularyIndex: 'Tổng hợp từ vựng và mẫu câu',
+    intro: 'Mở đầu',
+    reference: 'Tham khảo'
+  }
+} as const satisfies Record<Locale, Record<string, string>>;
 
-const kanjiGroup: NavGroup = {
+const kanjiGroup = (locale: Locale): NavGroup => ({
   label: 'Kanji',
   path: KANJI_BASE_PATH,
   icon: BrushOutlinedIcon,
   children: [
     {
-      label: 'Bộ thủ',
+      label: LABELS[locale].radicals,
       path: KANJI_RADICALS_PATH
     },
-    ...KANJI_TRACK_META.map((track) => ({
+    ...kanjiTrackMetaIn(locale).map((track) => ({
       label: track.name,
       path: kanjiTrackPath(track.slug)
     }))
   ]
-};
+});
 
 const kanjiN5Group: NavGroup = {
   label: 'Kanji N5',
@@ -90,24 +123,26 @@ const kanjiN5Group: NavGroup = {
   }))
 };
 
-const courseGroups: NavGroup[] = COURSE_LEVELS.map((level) => ({
-  label: courseSummaryByLevel[level].name,
-  path: coursePath(level),
-  icon: HistoryEduOutlinedIcon,
-  courseLevel: level,
-  children: []
-}));
+const courseGroups = (locale: Locale): NavGroup[] =>
+  courseSummariesIn(locale).map(({ level, name }) => ({
+    label: name,
+    path: coursePath(level),
+    icon: HistoryEduOutlinedIcon,
+    courseLevel: level,
+    children: []
+  }));
 
 const courseLessonLoaders: Record<
   CourseLevel,
-  () => Promise<Array<{ id: string; number: number; title: string }>>
+  () => Promise<Array<Pick<Lesson<Bilingual>, 'id' | 'number' | 'title'>>>
 > = {
   n5: () => import('@/constants/courses/n5/index.ts').then(({ n5Course }) => n5Course.lessons),
   n4: () => import('@/constants/courses/n4/index.ts').then(({ n4Course }) => n4Course.lessons)
 };
 
 // Order: home, the daily review, learning (alphabet, kanji, courses), tools, then sync.
-export const navGroups: NavGroup[] = [
+/** The menu of each language. */
+export const navGroupsIn = perLocale((locale): NavGroup[] => [
   {
     labelKey: 'nav.home',
     path: routes.home,
@@ -115,16 +150,34 @@ export const navGroups: NavGroup[] = [
     children: []
   },
   {
-    label: 'Ôn tập hằng ngày',
+    label: LABELS[locale].review,
     path: REVIEW_NAV_GROUP_PATH,
     icon: EventRepeatOutlinedIcon,
     children: [
-      { label: 'Từ vựng', path: routes.reviewVocabulary },
-      { label: 'Ngữ pháp', path: routes.reviewGrammar },
-      { label: 'Kanji', path: routes.reviewKanji },
-      { label: 'Bộ thủ', path: routes.reviewRadicals },
-      { label: 'Katakana', path: routes.reviewKatakana },
-      { label: 'Hiragana', path: routes.reviewHiragana }
+      {
+        label: LABELS[locale].vocabulary,
+        path: routes.reviewVocabulary
+      },
+      {
+        label: LABELS[locale].grammar,
+        path: routes.reviewGrammar
+      },
+      {
+        label: 'Kanji',
+        path: routes.reviewKanji
+      },
+      {
+        label: LABELS[locale].radicals,
+        path: routes.reviewRadicals
+      },
+      {
+        label: 'Katakana',
+        path: routes.reviewKatakana
+      },
+      {
+        label: 'Hiragana',
+        path: routes.reviewHiragana
+      }
     ]
   },
   {
@@ -154,47 +207,47 @@ export const navGroups: NavGroup[] = [
       }
     ]
   },
-  kanjiGroup,
+  kanjiGroup(locale),
   kanjiN5Group,
-  ...courseGroups,
+  ...courseGroups(locale),
   {
-    label: 'Luyện nghe',
+    label: LABELS[locale].listening,
     path: LISTENING_PATH,
     icon: HeadphonesOutlinedIcon,
     children: []
   },
   {
-    label: 'Thi thử JLPT',
+    label: LABELS[locale].mockTests,
     path: MOCK_TEST_PATH,
     icon: AssignmentOutlinedIcon,
     children: []
   },
   {
-    label: 'Luyện tập',
+    label: LABELS[locale].practice,
     path: '/practice',
     toggleOnly: true,
     icon: ReplayOutlinedIcon,
     children: [
       {
-        label: 'Chia thể て',
+        label: LABELS[locale].te,
         path: routes.practice.verbs.te
       },
       {
-        label: 'Chia thể ない',
+        label: LABELS[locale].nai,
         path: routes.practice.verbs.nai
       },
       {
-        label: 'Chia thể nguyên dạng',
+        label: LABELS[locale].dictionary,
         path: routes.practice.verbs.dictionary
       },
       {
-        label: 'Trợ từ',
+        label: LABELS[locale].particles,
         path: routes.practice.particles
       }
     ]
   },
   {
-    label: 'Tổng hợp từ vựng và mẫu câu',
+    label: LABELS[locale].vocabularyIndex,
     path: routes.vocabulary,
     icon: MenuBookOutlinedIcon,
     children: []
@@ -205,7 +258,7 @@ export const navGroups: NavGroup[] = [
     icon: StyleOutlinedIcon,
     children: []
   }
-];
+]);
 
 export function isNavGroupActive(group: NavGroup, pathname: string) {
   if (pathname === group.path) {
@@ -221,8 +274,12 @@ export function isNavGroupActive(group: NavGroup, pathname: string) {
   );
 }
 
-export async function loadCourseLessonNavItems(level: CourseLevel): Promise<NavItem[]> {
-  const lessons = await courseLessonLoaders[level]();
+/** The lessons of a level for the menu, in the language of the page. */
+export async function loadCourseLessonNavItems(
+  level: CourseLevel,
+  locale: Locale
+): Promise<NavItem[]> {
+  const lessons = inLocale(await courseLessonLoaders[level](), locale);
 
   const items = lessons.map((lesson) => ({
     label: formatLessonNavLabel(lesson.number, lesson.title),
@@ -231,11 +288,11 @@ export async function loadCourseLessonNavItems(level: CourseLevel): Promise<NavI
 
   if (level === 'n5') {
     items.unshift({
-      label: n5Intro.title,
+      label: LABELS[locale].intro,
       path: courseIntroPath(level)
     });
     items.push({
-      label: 'Tham khảo',
+      label: LABELS[locale].reference,
       path: courseReferencePath(level)
     });
   }

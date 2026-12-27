@@ -16,7 +16,11 @@ export function DialogCloseButton({ onClick }: DialogCloseButtonProps) {
     <IconButton
       aria-label={t('common.close')}
       onClick={onClick}
-      sx={{ position: 'absolute', top: 12, right: 12 }}
+      sx={{
+        position: 'absolute',
+        top: 12,
+        right: 12
+      }}
     >
       <CloseOutlined />
     </IconButton>

@@ -33,18 +33,30 @@ function useScriptScopeExercise() {
   );
 
   const handleScopeChange = useCallback(
-    (next: ScopeSelection) => setPrefs((previous) => ({ ...previous, ...next })),
+    (next: ScopeSelection) =>
+      setPrefs((previous) => ({
+        ...previous,
+        ...next
+      })),
     [setPrefs]
   );
 
   const scopeState = useExerciseScope(prefs, handleScopeChange);
 
   const setScript = useCallback(
-    (script: ExerciseScript) => setPrefs((previous) => ({ ...previous, script })),
+    (script: ExerciseScript) =>
+      setPrefs((previous) => ({
+        ...previous,
+        script
+      })),
     [setPrefs]
   );
 
-  return { script: prefs.script, setScript, scopeState };
+  return {
+    script: prefs.script,
+    setScript,
+    scopeState
+  };
 }
 
 export function useRomajiExercisePreferences() {
@@ -59,19 +71,31 @@ export function useCharacterExercisePreferences() {
   );
 
   const handleScopeChange = useCallback(
-    (next: ScopeSelection) => setPrefs((previous) => ({ ...previous, ...next })),
+    (next: ScopeSelection) =>
+      setPrefs((previous) => ({
+        ...previous,
+        ...next
+      })),
     [setPrefs]
   );
 
   const scopeState = useExerciseScope(prefs, handleScopeChange);
 
   const setScript = useCallback(
-    (script: ExerciseScript) => setPrefs((previous) => ({ ...previous, script })),
+    (script: ExerciseScript) =>
+      setPrefs((previous) => ({
+        ...previous,
+        script
+      })),
     [setPrefs]
   );
 
   const setDirection = useCallback(
-    (direction: CharacterDirection) => setPrefs((previous) => ({ ...previous, direction })),
+    (direction: CharacterDirection) =>
+      setPrefs((previous) => ({
+        ...previous,
+        direction
+      })),
     [setPrefs]
   );
 
@@ -92,7 +116,11 @@ export function useScriptPairExercisePreferences() {
   );
 
   const handleScopeChange = useCallback(
-    (next: ScopeSelection) => setPrefs((previous) => ({ ...previous, ...next })),
+    (next: ScopeSelection) =>
+      setPrefs((previous) => ({
+        ...previous,
+        ...next
+      })),
     [setPrefs]
   );
 
@@ -100,11 +128,18 @@ export function useScriptPairExercisePreferences() {
 
   const setPairDirection = useCallback(
     (pairDirection: ScriptPairDirection) =>
-      setPrefs((previous) => ({ ...previous, pairDirection })),
+      setPrefs((previous) => ({
+        ...previous,
+        pairDirection
+      })),
     [setPrefs]
   );
 
-  return { pairDirection: prefs.pairDirection, setPairDirection, scopeState };
+  return {
+    pairDirection: prefs.pairDirection,
+    setPairDirection,
+    scopeState
+  };
 }
 
 export function useWritingExercisePreferences() {
@@ -115,17 +150,29 @@ export function useWritingExercisePreferences() {
   );
 
   const setMode = useCallback(
-    (mode: WritingMode) => setPrefs((previous) => ({ ...previous, mode })),
+    (mode: WritingMode) =>
+      setPrefs((previous) => ({
+        ...previous,
+        mode
+      })),
     [setPrefs]
   );
 
   const setScript = useCallback(
-    (script: Script) => setPrefs((previous) => ({ ...previous, script })),
+    (script: Script) =>
+      setPrefs((previous) => ({
+        ...previous,
+        script
+      })),
     [setPrefs]
   );
 
   const setRow = useCallback(
-    (row: WritingRow) => setPrefs((previous) => ({ ...previous, row })),
+    (row: WritingRow) =>
+      setPrefs((previous) => ({
+        ...previous,
+        row
+      })),
     [setPrefs]
   );
 
@@ -148,5 +195,8 @@ export function useSentenceExercisePreferences() {
 
   const setType = useCallback((type: SentenceType) => setPrefs({ type }), [setPrefs]);
 
-  return { type: prefs.type, setType };
+  return {
+    type: prefs.type,
+    setType
+  };
 }

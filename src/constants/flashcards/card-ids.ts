@@ -300,7 +300,10 @@ export function moveReviewIds(store: ReviewStore, newCardId: NewCardId): ReviewS
     }
   }
 
-  return { ...store, cards };
+  return {
+    ...store,
+    cards
+  };
 }
 
 /** Gives the cards of every saved collection their new ids, in the same order. */
@@ -318,11 +321,17 @@ export function moveCollectionIds(store: FlashcardStore, newCardId: NewCardId): 
         const id = isOldCardId(card.id) ? newCardId(card.id) : card.id;
 
         if (id && !cards.has(id)) {
-          cards.set(id, { ...card, id });
+          cards.set(id, {
+            ...card,
+            id
+          });
         }
       }
 
-      return { ...collection, cards: [...cards.values()] };
+      return {
+        ...collection,
+        cards: [...cards.values()]
+      };
     })
   };
 }

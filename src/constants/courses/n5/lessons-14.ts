@@ -1,378 +1,613 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import { routes } from '@/constants/routes.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 14 (て形, 〜てください, 〜ています, 〜ましょうか). */
-export const n5Lesson14: Lesson = {
+export const n5Lesson14: Lesson<Bilingual> = {
   id: 'lesson-14',
   number: 14,
-  title: 'Hãy rẽ phải ở đây',
-  focus:
-    'Yêu cầu lịch sự với 〜てください, nói hành động đang diễn ra với 〜ています, và đề nghị giúp với 〜ましょうか.',
+  title: {
+    vi: 'Hãy rẽ phải ở đây',
+    en: 'Turn right here, please'
+  },
+  focus: {
+    vi: 'Yêu cầu lịch sự với 〜てください, nói hành động đang diễn ra với 〜ています, và đề nghị giúp với 〜ましょうか.',
+    en: 'Make polite requests with 〜てください, describe ongoing actions with 〜ています, and offer help with 〜ましょうか.'
+  },
   vocab: [
     {
       word: 'つけます',
       partOfSpeech: 'verb',
-      meaning: 'bật (đèn, điều hòa, ...)'
+      meaning: {
+        vi: 'bật (đèn, điều hòa, ...)',
+        en: 'to turn on (a light, an air conditioner, ...)'
+      }
     },
     {
       word: '{消|け}します',
       partOfSpeech: 'verb',
-      meaning: 'tắt (đèn, điều hòa, ...)'
+      meaning: {
+        vi: 'tắt (đèn, điều hòa, ...)',
+        en: 'to turn off (a light, an air conditioner, ...)'
+      }
     },
     {
       word: '{開|あ}けます',
       partOfSpeech: 'verb',
-      meaning: 'mở (cửa, cửa sổ)'
+      meaning: {
+        vi: 'mở (cửa, cửa sổ)',
+        en: 'to open (a door, a window)'
+      }
     },
     {
       word: '{閉|し}めます',
       partOfSpeech: 'verb',
-      meaning: 'đóng (cửa, cửa sổ)'
+      meaning: {
+        vi: 'đóng (cửa, cửa sổ)',
+        en: 'to close (a door, a window)'
+      }
     },
     {
       word: '{急|いそ}ぎます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
-      meaning: 'vội, gấp'
+      meaning: {
+        vi: 'vội, gấp',
+        en: 'to hurry'
+      }
     },
     {
       word: '{待|ま}ちます',
       partOfSpeech: 'verb',
-      meaning: 'đợi, chờ'
+      meaning: {
+        vi: 'đợi, chờ',
+        en: 'to wait'
+      }
     },
     {
       word: '{持|も}ちます',
       partOfSpeech: 'verb',
-      meaning: 'mang, cầm'
+      meaning: {
+        vi: 'mang, cầm',
+        en: 'to hold, to carry'
+      }
     },
     {
       word: '{取|と}ります',
       partOfSpeech: 'verb',
-      meaning: 'lấy, chuyển (muối, đồ vật). Khác 撮ります (chụp ảnh), chỉ giống cách đọc'
+      meaning: {
+        vi: 'lấy, chuyển (muối, đồ vật). Khác 撮ります (chụp ảnh), chỉ giống cách đọc',
+        en: 'to take, to pass (salt, an object). Not 撮ります (to take a photo), which only sounds the same'
+      }
     },
     {
       word: '{手|て}{伝|つだ}います',
       partOfSpeech: 'verb',
-      meaning: 'giúp, phụ giúp (仕事を～: phụ giúp công việc)'
+      meaning: {
+        vi: 'giúp, phụ giúp (仕事を～: phụ giúp công việc)',
+        en: 'to help, to give a hand (仕事を～: help with work)'
+      }
     },
     {
       word: '{呼|よ}びます',
       partOfSpeech: 'verb',
-      meaning: 'gọi (taxi, ai đó)'
+      meaning: {
+        vi: 'gọi (taxi, ai đó)',
+        en: 'to call (a taxi, someone)'
+      }
     },
     {
       word: '{話|はな}します',
       partOfSpeech: 'verb',
-      meaning: 'nói chuyện, nói (một thứ tiếng) (友達と～: nói chuyện với bạn bè)'
+      meaning: {
+        vi: 'nói chuyện, nói (một thứ tiếng) (友達と～: nói chuyện với bạn bè)',
+        en: 'to talk, to speak (a language) (友達と～: talk with a friend)'
+      }
     },
     {
       word: '{使|つか}います',
       partOfSpeech: 'verb',
-      meaning: 'dùng, sử dụng'
+      meaning: {
+        vi: 'dùng, sử dụng',
+        en: 'to use'
+      }
     },
     {
       word: '{止|と}めます',
       partOfSpeech: 'verb',
-      meaning: 'dừng, đỗ (車を～: đỗ xe)'
+      meaning: {
+        vi: 'dừng, đỗ (車を～: đỗ xe)',
+        en: 'to stop, to park (車を～: park a car)'
+      }
     },
     {
       word: '{見|み}せます',
       partOfSpeech: 'verb',
-      meaning: 'cho xem, đưa ra cho xem (友達に 写真を～: cho bạn bè xem ảnh)'
+      meaning: {
+        vi: 'cho xem, đưa ra cho xem (友達に 写真を～: cho bạn bè xem ảnh)',
+        en: 'to show (友達に 写真を～: show a friend a photo)'
+      }
     },
     {
       word: '{教|おし}えます',
       partOfSpeech: 'verb',
-      meaning: 'cho biết, chỉ cho (住所を～: cho biết địa chỉ)'
+      meaning: {
+        vi: 'cho biết, chỉ cho (住所を～: cho biết địa chỉ)',
+        en: 'to tell, to show how (住所を～: tell someone an address)'
+      }
     },
     {
       word: '{座|すわ}ります',
       partOfSpeech: 'verb',
-      meaning: 'ngồi (椅子に～: ngồi ghế)'
+      meaning: {
+        vi: 'ngồi (椅子に～: ngồi ghế)',
+        en: 'to sit down (椅子に～: sit on a chair)'
+      }
     },
     {
       word: '{立|た}ちます',
       partOfSpeech: 'verb',
-      meaning: 'đứng, đứng dậy'
+      meaning: {
+        vi: 'đứng, đứng dậy',
+        en: 'to stand, to stand up'
+      }
     },
     {
       word: '{入|はい}ります',
       partOfSpeech: 'verb',
-      meaning: 'vào (喫茶店に～: vào quán cà phê)'
+      meaning: {
+        vi: 'vào (喫茶店に～: vào quán cà phê)',
+        en: 'to enter, to go into (喫茶店に～: go into a café)'
+      }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
-      meaning: 'ra, ra khỏi (喫茶店を～: ra khỏi quán cà phê)'
+      meaning: {
+        vi: 'ra, ra khỏi (喫茶店を～: ra khỏi quán cà phê)',
+        en: 'to leave, to go out of (喫茶店を～: leave a café)'
+      }
     },
     {
       word: '{降|ふ}ります',
       partOfSpeech: 'verb',
-      meaning: 'rơi (mưa, tuyết) (雨が～: mưa)'
+      meaning: {
+        vi: 'rơi (mưa, tuyết) (雨が～: mưa)',
+        en: 'to fall (rain, snow) (雨が～: it rains)'
+      }
     },
     {
       word: 'コピーします',
       partOfSpeech: 'verb',
-      meaning: 'photocopy, sao chép'
+      meaning: {
+        vi: 'photocopy, sao chép',
+        en: 'to photocopy, to copy'
+      }
     },
     {
       word: '{電|でん}{気|き}',
       partOfSpeech: 'noun',
-      meaning: 'điện, đèn điện'
+      meaning: {
+        vi: 'điện, đèn điện',
+        en: 'electricity, electric light'
+      }
     },
     {
       word: 'エアコン',
       partOfSpeech: 'noun',
-      meaning: 'air conditioner - máy điều hòa (nhiệt độ)'
+      meaning: {
+        vi: 'air conditioner - máy điều hòa (nhiệt độ)',
+        en: 'air conditioner'
+      }
     },
     {
       word: 'パスポート',
       partOfSpeech: 'noun',
-      meaning: 'passport - hộ chiếu'
+      meaning: {
+        vi: 'passport - hộ chiếu',
+        en: 'passport'
+      }
     },
     {
       word: '{名|な}{前|まえ}',
       partOfSpeech: 'noun',
-      meaning: 'tên'
+      meaning: {
+        vi: 'tên',
+        en: 'name'
+      }
     },
     {
       word: '{住|じゅう}{所|しょ}',
       partOfSpeech: 'noun',
-      meaning: 'địa chỉ'
+      meaning: {
+        vi: 'địa chỉ',
+        en: 'address'
+      }
     },
     {
       word: '{地|ち}{図|ず}',
       partOfSpeech: 'noun',
-      meaning: 'bản đồ'
+      meaning: {
+        vi: 'bản đồ',
+        en: 'map'
+      }
     },
     {
       word: '{塩|しお}',
       partOfSpeech: 'noun',
-      meaning: 'muối'
+      meaning: {
+        vi: 'muối',
+        en: 'salt'
+      }
     },
     {
       word: '{砂|さ}{糖|とう}',
       partOfSpeech: 'noun',
-      meaning: 'đường (gia vị)'
+      meaning: {
+        vi: 'đường (gia vị)',
+        en: 'sugar'
+      }
     },
     {
       word: '{問|もん}{題|だい}',
       partOfSpeech: 'noun',
-      meaning: 'câu hỏi, vấn đề'
+      meaning: {
+        vi: 'câu hỏi, vấn đề',
+        en: 'question, problem'
+      }
     },
     {
       word: '{答|こた}え',
       partOfSpeech: 'noun',
-      meaning: 'câu trả lời'
+      meaning: {
+        vi: 'câu trả lời',
+        en: 'answer'
+      }
     },
     {
       word: '{読|よ}み{方|かた}',
       partOfSpeech: 'noun',
-      meaning: 'cách đọc'
+      meaning: {
+        vi: 'cách đọc',
+        en: 'way of reading, how to read'
+      }
     },
     {
       word: '～{方|かた}',
       partOfSpeech: 'suffix',
-      meaning: 'cách ~ (bỏ ます, thêm 方: 使います → 使い方)'
+      meaning: {
+        vi: 'cách ~ (bỏ ます, thêm 方: 使います → 使い方)',
+        en: 'way of ~, how to ~ (drop ます, add 方: 使います → 使い方)'
+      }
     },
     {
       word: 'まっすぐ',
       partOfSpeech: 'adverb',
-      meaning: 'thẳng (đi theo một hướng, không rẽ)'
+      meaning: {
+        vi: 'thẳng (đi theo một hướng, không rẽ)',
+        en: 'straight (going in one direction without turning)'
+      }
     },
     {
       word: 'ゆっくり',
       partOfSpeech: 'adverb',
-      meaning: 'chậm, thong thả, thoải mái'
+      meaning: {
+        vi: 'chậm, thong thả, thoải mái',
+        en: 'slowly, without rushing, at ease'
+      }
     },
     {
       word: 'すぐ',
       partOfSpeech: 'adverb',
-      meaning: 'ngay, lập tức (すぐ 行きます: tôi đi ngay)'
+      meaning: {
+        vi: 'ngay, lập tức (すぐ 行きます: tôi đi ngay)',
+        en: 'immediately, right away (すぐ 行きます: I will go right away)'
+      }
     },
     {
       word: 'また',
       partOfSpeech: 'adverb',
-      meaning: 'lại, lần nữa'
+      meaning: {
+        vi: 'lại, lần nữa',
+        en: 'again'
+      }
     },
     {
       word: 'あとで',
       partOfSpeech: 'adverb',
-      meaning: 'sau, lát nữa'
+      meaning: {
+        vi: 'sau, lát nữa',
+        en: 'later, afterward'
+      }
     },
     {
       word: 'もう{少|すこ}し',
       partOfSpeech: 'adverb',
-      meaning: 'thêm một chút nữa'
+      meaning: {
+        vi: 'thêm một chút nữa',
+        en: 'a little more'
+      }
     },
     {
       word: 'もう～',
       partOfSpeech: 'adverb',
-      meaning: 'thêm ~ nữa (もう一つ: thêm một cái nữa. Khác もう nghĩa là "đã, rồi")'
+      meaning: {
+        vi: 'thêm ~ nữa (もう一つ: thêm một cái nữa. Khác もう nghĩa là "đã, rồi")',
+        en: '~ more, another ~ (もう一つ: one more. Not the もう that means "already")'
+      }
     },
     {
       word: 'お{釣|つ}り',
       partOfSpeech: 'noun',
-      meaning: 'tiền thừa, tiền thối lại'
+      meaning: {
+        vi: 'tiền thừa, tiền thối lại',
+        en: 'change (the money you get back)'
+      }
     }
   ],
   phrases: [
     {
       word: 'さあ',
       partOfSpeech: 'interjection',
-      meaning: 'Nào (thúc giục, khuyến khích)'
+      meaning: {
+        vi: 'Nào (thúc giục, khuyến khích)',
+        en: 'Come on, now then (urging or encouraging someone)'
+      }
     },
     {
       word: 'あれ？',
       partOfSpeech: 'interjection',
-      meaning: 'Ơ? (ngạc nhiên khi thấy điều lạ, khác あれ nghĩa là "cái kia")'
+      meaning: {
+        vi: 'Ơ? (ngạc nhiên khi thấy điều lạ, khác あれ nghĩa là "cái kia")',
+        en: 'Huh? (surprise at something odd; not the あれ that means "that one over there")'
+      }
     },
     {
       word: '{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。',
       partOfSpeech: 'expression',
-      meaning:
-        'Anh/Chị rẽ phải ở đèn giao thông nhé. (信号: đèn giao thông, 曲がります: rẽ, を chỉ chỗ mình rẽ)'
+      meaning: {
+        vi: 'Anh/Chị rẽ phải ở đèn giao thông nhé. (信号: đèn giao thông, 曲がります: rẽ, を chỉ chỗ mình rẽ)',
+        en: 'Please turn right at the traffic light. (信号: traffic light, 曲がります: to turn; を marks the place where you turn)'
+      }
     },
     {
       word: 'これでお{願|ねが}いします。',
       partOfSpeech: 'expression',
-      meaning: 'Tôi gửi tiền ạ. (khi đưa tiền thanh toán)'
+      meaning: {
+        vi: 'Tôi gửi tiền ạ. (khi đưa tiền thanh toán)',
+        en: 'Here you are. (said when you hand over money to pay)'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson14-taxi',
-      title: 'Đi taxi đến bảo tàng mỹ thuật',
+      title: {
+        vi: 'Đi taxi đến bảo tàng mỹ thuật',
+        en: 'Taking a taxi to the art museum'
+      },
       speakers: [
-        { id: 'karina', name: 'カリナ', gender: 'female' },
-        { id: 'driver', name: '運転手', gender: 'male' }
+        {
+          id: 'karina',
+          name: 'カリナ',
+          gender: 'female'
+        },
+        {
+          id: 'driver',
+          name: '運転手',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'karina',
           ja: '{美|び}{術|じゅつ}{館|かん}までお{願|ねが}いします。',
-          meaning: 'Cho tôi đến bảo tàng mỹ thuật.'
+          meaning: {
+            vi: 'Cho tôi đến bảo tàng mỹ thuật.',
+            en: 'To the art museum, please.'
+          }
         },
         {
           speakerId: 'driver',
           ja: 'どの{美|び}{術|じゅつ}{館|かん}ですか？',
-          meaning: 'Bảo tàng nào ạ?'
+          meaning: {
+            vi: 'Bảo tàng nào ạ?',
+            en: 'Which art museum?'
+          }
         },
         {
           speakerId: 'karina',
           ja: '{地|ち}{図|ず}を{見|み}せましょうか？',
-          meaning: 'Tôi cho anh xem bản đồ nhé?'
+          meaning: {
+            vi: 'Tôi cho anh xem bản đồ nhé?',
+            en: 'Shall I show you the map?'
+          }
         },
         {
           speakerId: 'driver',
           ja: 'ええ、お{願|ねが}いします。……ああ、{駅|えき}の{近|ちか}くですね。',
-          meaning: 'Vâng, chị cho tôi xem với. À, chỗ này gần ga đây mà.'
+          meaning: {
+            vi: 'Vâng, chị cho tôi xem với. À, chỗ này gần ga đây mà.',
+            en: "Yes, please. ...Oh, it's near the station."
+          }
         },
         {
           speakerId: 'karina',
           ja: 'はい。すみませんが、{急|いそ}いでください。{４時|よじ}に{友|とも}{達|だち}に{会|あ}います。',
-          meaning: 'Vâng. Xin lỗi, anh đi nhanh giúp tôi với. 4 giờ tôi phải gặp một người bạn.'
+          meaning: {
+            vi: 'Vâng. Xin lỗi, anh đi nhanh giúp tôi với. 4 giờ tôi phải gặp một người bạn.',
+            en: "Yes. I'm sorry, but please hurry. I'm meeting a friend at 4 o'clock."
+          }
         },
         {
           speakerId: 'driver',
           ja: 'はい、わかりました。',
-          meaning: 'Vâng, được ạ.'
+          meaning: {
+            vi: 'Vâng, được ạ.',
+            en: 'All right.'
+          }
         },
         {
           speakerId: 'karina',
           ja: 'すみません、あの{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。',
-          meaning: 'Xin lỗi, anh rẽ phải ở đèn giao thông kia nhé.'
+          meaning: {
+            vi: 'Xin lỗi, anh rẽ phải ở đèn giao thông kia nhé.',
+            en: 'Excuse me, please turn right at that traffic light.'
+          }
         },
         {
           speakerId: 'driver',
           ja: 'はい。……ここで{止|と}めましょうか？',
-          meaning: 'Vâng. Tôi dừng ở đây nhé?'
+          meaning: {
+            vi: 'Vâng. Tôi dừng ở đây nhé?',
+            en: 'All right. ...Shall I stop here?'
+          }
         },
         {
           speakerId: 'karina',
           ja: 'いいえ、もう{少|すこ}しまっすぐ{行|い}ってください。……あの{白|しろ}いビルの{前|まえ}で{止|と}めてください。',
-          meaning:
-            'Không, anh đi thẳng thêm một chút nữa. Anh dừng trước tòa nhà màu trắng kia nhé.'
+          meaning: {
+            vi: 'Không, anh đi thẳng thêm một chút nữa. Anh dừng trước tòa nhà màu trắng kia nhé.',
+            en: 'No, please go straight a little farther. ...Please stop in front of that white building.'
+          }
         },
         {
           speakerId: 'driver',
           ja: 'はい。{２,３００|にせんさんびゃく}{円|えん}です。',
-          meaning: 'Vâng. Hết 2.300 yên ạ.'
+          meaning: {
+            vi: 'Vâng. Hết 2.300 yên ạ.',
+            en: "All right. That's 2,300 yen."
+          }
         },
         {
           speakerId: 'karina',
           ja: 'これでお{願|ねが}いします。',
-          meaning: 'Tôi gửi tiền ạ.'
+          meaning: {
+            vi: 'Tôi gửi tiền ạ.',
+            en: 'Here you are.'
+          }
         },
         {
           speakerId: 'driver',
           ja: 'お{釣|つ}りは{７００|ななひゃく}{円|えん}です。ありがとうございました。',
-          meaning: 'Tiền thừa của chị là 700 yên. Cảm ơn chị.'
+          meaning: {
+            vi: 'Tiền thừa của chị là 700 yên. Cảm ơn chị.',
+            en: 'Your change is 700 yen. Thank you very much.'
+          }
         }
       ]
     },
     {
       id: 'conv-lesson14-office',
-      title: 'Chị Sato đang ở đâu?',
+      title: {
+        vi: 'Chị Sato đang ở đâu?',
+        en: 'Where is Ms. Sato?'
+      },
       speakers: [
-        { id: 'kimura', name: '木村', gender: 'female' },
-        { id: 'colleague', name: '同僚', gender: 'male' }
+        {
+          id: 'kimura',
+          name: '木村',
+          gender: 'female'
+        },
+        {
+          id: 'colleague',
+          name: '同僚',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'colleague',
           ja: 'すみません、{佐|さ}{藤|とう}さんはいますか？',
-          meaning: 'Xin lỗi, chị Sato có ở đây không ạ?'
+          meaning: {
+            vi: 'Xin lỗi, chị Sato có ở đây không ạ?',
+            en: 'Excuse me, is Ms. Sato here?'
+          }
         },
         {
           speakerId: 'kimura',
           ja: '{今|いま}、{２|に}{階|かい}でレポートをコピーしています。すぐ{来|き}ますよ。',
-          meaning: 'Chị ấy đang photocopy báo cáo ở tầng 2. Chị ấy quay lại ngay thôi.'
+          meaning: {
+            vi: 'Chị ấy đang photocopy báo cáo ở tầng 2. Chị ấy quay lại ngay thôi.',
+            en: "She's photocopying a report on the second floor right now. She'll be back soon."
+          }
         },
         {
           speakerId: 'colleague',
           ja: 'そうですか。じゃ、ここで{待|ま}ちます。',
-          meaning: 'Vậy à. Thế tôi đợi ở đây.'
+          meaning: {
+            vi: 'Vậy à. Thế tôi đợi ở đây.',
+            en: "I see. Then I'll wait here."
+          }
         },
         {
           speakerId: 'kimura',
           ja: '{電|でん}{話|わ}をかけましょうか？',
-          meaning: 'Để tôi gọi điện cho chị ấy nhé?'
+          meaning: {
+            vi: 'Để tôi gọi điện cho chị ấy nhé?',
+            en: 'Shall I call her?'
+          }
         },
         {
           speakerId: 'colleague',
           ja: 'いいえ、けっこうです。{急|いそ}ぎませんから。',
-          meaning: 'Không cần đâu ạ. Tôi không vội.'
+          meaning: {
+            vi: 'Không cần đâu ạ. Tôi không vội.',
+            en: "No, that's all right. I'm not in a hurry."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson14-help',
-      title: 'Ở nhà ga',
+      title: {
+        vi: 'Ở nhà ga',
+        en: 'At the station'
+      },
       speakers: [
-        { id: 'lin', name: 'リン', gender: 'female' },
-        { id: 'ken', name: 'ケン', gender: 'male' }
+        {
+          id: 'lin',
+          name: 'リン',
+          gender: 'female'
+        },
+        {
+          id: 'ken',
+          name: 'ケン',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'lin',
           ja: '{荷|に}{物|もつ}が{重|おも}いですね。{持|も}ちましょうか？',
-          meaning: 'Hành lý nặng nhỉ. Tôi mang giúp bạn nhé?'
+          meaning: {
+            vi: 'Hành lý nặng nhỉ. Tôi mang giúp bạn nhé?',
+            en: "Your luggage is heavy, isn't it? Shall I carry it for you?"
+          }
         },
         {
           speakerId: 'ken',
           ja: 'すみません。お{願|ねが}いします。',
-          meaning: 'Cảm ơn bạn. Nhờ bạn nhé.'
+          meaning: {
+            vi: 'Cảm ơn bạn. Nhờ bạn nhé.',
+            en: 'Thank you. Yes, please.'
+          }
         },
         {
           speakerId: 'lin',
           ja: 'タクシーを{呼|よ}びましょうか？',
-          meaning: 'Tôi gọi taxi nhé?'
+          meaning: {
+            vi: 'Tôi gọi taxi nhé?',
+            en: 'Shall I call a taxi?'
+          }
         },
         {
           speakerId: 'ken',
           ja: 'いいえ、けっこうです。バスで{帰|かえ}ります。',
-          meaning: 'Không cần đâu. Tôi về bằng xe buýt.'
+          meaning: {
+            vi: 'Không cần đâu. Tôi về bằng xe buýt.',
+            en: "No, thank you. I'll go home by bus."
+          }
         }
       ]
     }
@@ -383,7 +618,10 @@ export const n5Lesson14: Lesson = {
       flashcardSentences: [
         {
           ja: 'ここに{名|な}{前|まえ}を{書|か}いてください。',
-          meaning: 'Anh/Chị viết tên vào đây nhé.'
+          meaning: {
+            vi: 'Anh/Chị viết tên vào đây nhé.',
+            en: 'Please write your name here.'
+          }
         }
       ],
       clozes: [
@@ -392,63 +630,106 @@ export const n5Lesson14: Lesson = {
           answer: '{待|ま}って',
           after: 'ください。',
           distractors: ['{待|ま}ちて', '{待|ま}いて', '{待|ま}んで'],
-          meaning: 'Anh/Chị đợi một chút nhé.'
+          meaning: {
+            vi: 'Anh/Chị đợi một chút nhé.',
+            en: 'Please wait a moment.'
+          }
         },
         {
           before: 'ボールペンで{名|な}{前|まえ}を',
           answer: '{書|か}いて',
           after: 'ください。',
           distractors: ['{書|か}きて', '{書|か}って', '{書|か}んで'],
-          meaning: 'Anh/Chị viết tên bằng bút bi nhé.'
+          meaning: {
+            vi: 'Anh/Chị viết tên bằng bút bi nhé.',
+            en: 'Please write your name with a ballpoint pen.'
+          }
         },
         {
           before: 'すみませんが、この{漢|かん}{字|じ}の{読|よ}み{方|かた}を',
           answer: '{教|おし}えて',
           after: 'ください。',
           distractors: ['{教|おし}えって', '{教|おし}えいて', '{教|おし}えんで'],
-          meaning: 'Xin lỗi, anh/chị chỉ giúp tôi cách đọc chữ Hán này với.'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách đọc chữ Hán này với.',
+            en: 'Excuse me, please tell me how to read this kanji.'
+          }
         }
       ],
-      title: 'Hãy ~ (〜てください)',
-      explanation:
-        'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng すみませんが. Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).',
+      title: {
+        vi: 'Hãy ~ (〜てください)',
+        en: 'Please do ~ (〜てください)'
+      },
+      explanation: {
+        vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng すみませんが. Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).',
+        en: 'Change the verb to the て form and add ください to ask for something or give an instruction politely. Even with ください it can still sound like an order, so when you ask someone for a favor, start with すみませんが. This pattern is also used to invite: どうぞ、{座|すわ}って ください (Please have a seat).'
+      },
       link: {
         href: `${routes.practice.verbs.te}#guide`,
-        label: 'Xem cách đổi từ thể ます sang thể て'
+        label: {
+          vi: 'Xem cách đổi từ thể ます sang thể て',
+          en: 'How to change the ます form to the て form'
+        }
       },
       examples: [
         {
           ja: 'ちょっと{待|ま}ってください。',
-          meaning: 'Anh/Chị đợi một chút nhé.'
+          meaning: {
+            vi: 'Anh/Chị đợi một chút nhé.',
+            en: 'Please wait a moment.'
+          }
         },
         {
           ja: 'ボールペンで{名|な}{前|まえ}を{書|か}いてください。',
-          meaning: 'Anh/Chị viết tên bằng bút bi nhé.'
+          meaning: {
+            vi: 'Anh/Chị viết tên bằng bút bi nhé.',
+            en: 'Please write your name with a ballpoint pen.'
+          }
         },
         {
           ja: 'もう{少|すこ}しゆっくり{話|はな}してください。',
-          meaning: 'Anh/Chị nói chậm hơn một chút nhé.'
+          meaning: {
+            vi: 'Anh/Chị nói chậm hơn một chút nhé.',
+            en: 'Please speak a little more slowly.'
+          }
         },
         {
           ja: 'すみませんが、この{漢|かん}{字|じ}の{読|よ}み{方|かた}を{教|おし}えてください。',
-          meaning: 'Xin lỗi, anh/chị chỉ giúp tôi cách đọc chữ Hán này với.'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách đọc chữ Hán này với.',
+            en: 'Excuse me, please tell me how to read this kanji.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Nhận lời: ええ、いいですよ, hoặc はい、どうぞ khi đưa đồ cho người nhờ. Muốn từ chối nhẹ nhàng thì nói すみません、ちょっと…… rồi bỏ lửng.',
+        explanation: {
+          vi: 'Nhận lời: ええ、いいですよ, hoặc はい、どうぞ khi đưa đồ cho người nhờ. Muốn từ chối nhẹ nhàng thì nói すみません、ちょっと…… rồi bỏ lửng.',
+          en: 'To say yes: ええ、いいですよ, or はい、どうぞ when you hand something over. To refuse gently, say すみません、ちょっと…… and leave the sentence unfinished.'
+        },
         examples: [
           {
             ja: 'すみませんが、ちょっと{手|て}{伝|つだ}ってください。',
-            meaning: 'Xin lỗi, bạn giúp tôi một chút với.',
+            meaning: {
+              vi: 'Xin lỗi, bạn giúp tôi một chút với.',
+              en: 'Excuse me, please help me for a moment.'
+            },
             dialogueGroup: 'qa-14-1-1',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
           },
           {
             ja: 'ええ、いいですよ。',
-            meaning: 'Vâng, được chứ.',
+            meaning: {
+              vi: 'Vâng, được chứ.',
+              en: 'Sure.'
+            },
             dialogueGroup: 'qa-14-1-1',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -458,7 +739,10 @@ export const n5Lesson14: Lesson = {
       flashcardSentences: [
         {
           ja: '{子|こ}どもたちは{公|こう}{園|えん}で{遊|あそ}んでいます。',
-          meaning: 'Bọn trẻ đang chơi ở công viên.'
+          meaning: {
+            vi: 'Bọn trẻ đang chơi ở công viên.',
+            en: 'The children are playing in the park.'
+          }
         }
       ],
       clozes: [
@@ -467,64 +751,107 @@ export const n5Lesson14: Lesson = {
           answer: 'います',
           after: '。',
           distractors: ['ください', 'あります', 'いません'],
-          meaning: 'Bây giờ anh Miller đang gọi điện thoại.'
+          meaning: {
+            vi: 'Bây giờ anh Miller đang gọi điện thoại.',
+            en: 'Mr. Miller is making a phone call now.'
+          }
         },
         {
           before: '{今|いま}、{雨|あめ}が',
           answer: '{降|ふ}って',
           after: 'いますか？',
           distractors: ['{降|ふ}りて', '{降|ふ}いて', '{降|ふ}んで'],
-          meaning: 'Bây giờ trời có đang mưa không?'
+          meaning: {
+            vi: 'Bây giờ trời có đang mưa không?',
+            en: 'Is it raining now?'
+          }
         },
         {
           before: '「{今|いま}、{何|なに}をしていますか？」「{本|ほん}を',
           answer: '{読|よ}んで',
           after: 'います。」',
           distractors: ['{読|よ}みて', '{読|よ}って', '{読|よ}いて'],
-          meaning: 'Bây giờ bạn đang làm gì? - Tôi đang đọc sách.'
+          meaning: {
+            vi: 'Bây giờ bạn đang làm gì? - Tôi đang đọc sách.',
+            en: "What are you doing now? - I'm reading a book."
+          }
         }
       ],
-      title: 'Đang ~ (〜ています)',
-      explanation:
-        'V-て います diễn tả hành động đang xảy ra. {食|た}べます là "thường ăn" hoặc "sẽ ăn", còn ngay lúc này thì phải nói {食|た}べて います (đang ăn).\n- Phủ định: 〜て いません (hiện không ~).\n- Quá khứ: 〜て いました (lúc đó đang ~).\nCũng dùng cho mưa, tuyết đang rơi: {雨|あめ}が {降|ふ}って います.',
+      title: {
+        vi: 'Đang ~ (〜ています)',
+        en: 'Doing something right now (〜ています)'
+      },
+      explanation: {
+        vi: 'V-て います diễn tả hành động đang xảy ra. {食|た}べます là "thường ăn" hoặc "sẽ ăn", còn ngay lúc này thì phải nói {食|た}べて います (đang ăn).\n- Phủ định: 〜て いません (hiện không ~).\n- Quá khứ: 〜て いました (lúc đó đang ~).\nCũng dùng cho mưa, tuyết đang rơi: {雨|あめ}が {降|ふ}って います.',
+        en: 'V-て います describes an action that is happening now. {食|た}べます means "I eat (usually)" or "I will eat". For right now you must say {食|た}べて います (I am eating).\n- Negative: 〜て いません (is not ~ing).\n- Past: 〜て いました (was ~ing).\nIt is also used for rain or snow that is falling: {雨|あめ}が {降|ふ}って います.'
+      },
 
       examples: [
         {
           ja: 'ミラーさんは{今|いま}、{電|でん}{話|わ}をかけています。',
-          meaning: 'Bây giờ anh Miller đang gọi điện thoại.'
+          meaning: {
+            vi: 'Bây giờ anh Miller đang gọi điện thoại.',
+            en: 'Mr. Miller is making a phone call now.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Hỏi đang làm gì: {何|なに}を して いますか. Trả lời bằng việc đang làm: {本|ほん}を {読|よ}んで います. Câu hỏi có hay không thì nhắc lại động từ: はい、{降|ふ}って います (có) hoặc いいえ、{降|ふ}って いません (không).',
+        explanation: {
+          vi: 'Hỏi đang làm gì: {何|なに}を して いますか. Trả lời bằng việc đang làm: {本|ほん}を {読|よ}んで います. Câu hỏi có hay không thì nhắc lại động từ: はい、{降|ふ}って います (có) hoặc いいえ、{降|ふ}って いません (không).',
+          en: 'To ask what someone is doing: {何|なに}を して いますか. Answer with the action: {本|ほん}を {読|よ}んで います. For a yes/no question, repeat the verb: はい、{降|ふ}って います (yes) or いいえ、{降|ふ}って いません (no).'
+        },
         examples: [
           {
             ja: '{今|いま}、{雨|あめ}が{降|ふ}っていますか？',
-            meaning: 'Bây giờ trời có đang mưa không?',
+            meaning: {
+              vi: 'Bây giờ trời có đang mưa không?',
+              en: 'Is it raining now?'
+            },
 
             dialogueGroup: 'qa-14-2-1',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           },
           {
             ja: 'はい、{降|ふ}っています。',
-            meaning: 'Có, trời đang mưa.',
+            meaning: {
+              vi: 'Có, trời đang mưa.',
+              en: "Yes, it's raining."
+            },
 
             dialogueGroup: 'qa-14-2-1',
-            speaker: { name: 'マイ', gender: 'female' }
+            speaker: {
+              name: 'マイ',
+              gender: 'female'
+            }
           },
           {
             ja: 'ミラーさんは{今|いま}、{電|でん}{話|わ}をかけていますか？',
-            meaning: 'Bây giờ anh Miller có đang gọi điện thoại không?',
+            meaning: {
+              vi: 'Bây giờ anh Miller có đang gọi điện thoại không?',
+              en: 'Is Mr. Miller making a phone call now?'
+            },
 
             dialogueGroup: 'qa-14-2-2',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'いいえ、かけていません。',
-            meaning: 'Không, bây giờ anh ấy không gọi.',
+            meaning: {
+              vi: 'Không, bây giờ anh ấy không gọi.',
+              en: "No, he isn't."
+            },
 
             dialogueGroup: 'qa-14-2-2',
-            speaker: { name: '鈴木', gender: 'male' }
+            speaker: {
+              name: '鈴木',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -532,14 +859,26 @@ export const n5Lesson14: Lesson = {
     {
       pattern: 'V-ましょうか',
       flashcardSentences: [
-        { ja: '{窓|まど}を{開|あ}けましょうか？', meaning: 'Tôi mở cửa sổ nhé?' },
+        {
+          ja: '{窓|まど}を{開|あ}けましょうか？',
+          meaning: {
+            vi: 'Tôi mở cửa sổ nhé?',
+            en: 'Shall I open the window?'
+          }
+        },
         {
           ja: 'ええ、お{願|ねが}いします。',
-          meaning: 'Vâng, nhờ anh/chị ạ. (trả lời câu "Tôi mở cửa sổ nhé?")'
+          meaning: {
+            vi: 'Vâng, nhờ anh/chị ạ. (trả lời câu "Tôi mở cửa sổ nhé?")',
+            en: 'Yes, please. (answer to "Shall I open the window?")'
+          }
         },
         {
           ja: 'いいえ、けっこうです。',
-          meaning: 'Không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")'
+          meaning: {
+            vi: 'Không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")',
+            en: 'No, thank you. (answer to "Shall I open the window?")'
+          }
         }
       ],
       clozes: [
@@ -548,95 +887,169 @@ export const n5Lesson14: Lesson = {
           answer: 'ましょうか',
           after: '？',
           distractors: ['ましょう', 'ませんか', 'ました'],
-          meaning: 'Để tôi ra ga đón anh/chị nhé? (đề nghị giúp)'
+          meaning: {
+            vi: 'Để tôi ra ga đón anh/chị nhé? (đề nghị giúp)',
+            en: 'Shall I go to the station to pick you up? (an offer)'
+          }
         },
         {
           before: '{荷|に}{物|もつ}を{持|も}ち',
           answer: 'ましょうか',
           after: '？',
           distractors: ['ましょう', 'ませんか', 'ました'],
-          meaning: 'Để tôi mang hành lý giúp anh/chị nhé? (đề nghị giúp)'
+          meaning: {
+            vi: 'Để tôi mang hành lý giúp anh/chị nhé? (đề nghị giúp)',
+            en: 'Shall I carry your luggage? (an offer)'
+          }
         },
         {
           before: 'エアコンをつけ',
           answer: 'ましょうか',
           after: '？',
           distractors: ['ましょう', 'ませんか', 'ました'],
-          meaning: 'Để tôi bật điều hòa nhé? (đề nghị giúp)'
+          meaning: {
+            vi: 'Để tôi bật điều hòa nhé? (đề nghị giúp)',
+            en: 'Shall I turn on the air conditioner? (an offer)'
+          }
         }
       ],
-      title: 'Tôi ~ nhé? (〜ましょうか)',
-      explanation:
-        'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- V-ましょう: chúng ta cùng làm.\n- V-ませんか: mời bạn cùng làm với tôi.',
+      title: {
+        vi: 'Tôi ~ nhé? (〜ましょうか)',
+        en: 'Shall I...? (〜ましょうか)'
+      },
+      explanation: {
+        vi: 'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- V-ましょう: chúng ta cùng làm.\n- V-ませんか: mời bạn cùng làm với tôi.',
+        en: "Drop ます and add ましょうか ({持|も}ちます → {持|も}ちましょうか) to offer to do something for the listener.\n- V-ましょうか here: I will do it for you.\n- V-ましょう: let's do it together.\n- V-ませんか: I am inviting you to do it with me."
+      },
       examples: [],
       answers: {
-        explanation:
-          'Nhận lời thì nói お{願|ねが}いします, từ chối lịch sự thì nói いいえ、けっこうです. Muốn nói rõ hơn thì dùng V-て ください: ええ、{少|すこ}し {開|あ}けて ください (Vâng, anh/chị mở một chút thôi).',
+        explanation: {
+          vi: 'Nhận lời thì nói お{願|ねが}いします, từ chối lịch sự thì nói いいえ、けっこうです. Muốn nói rõ hơn thì dùng V-て ください: ええ、{少|すこ}し {開|あ}けて ください (Vâng, anh/chị mở một chút thôi).',
+          en: 'To accept, say お{願|ねが}いします. To refuse politely, say いいえ、けっこうです. To be more exact, use V-て ください: ええ、{少|すこ}し {開|あ}けて ください (Yes, please open it a little).'
+        },
 
         examples: [
           {
             ja: '{駅|えき}まで{迎|むか}えに{行|い}きましょうか？',
-            meaning: 'Để tôi ra ga đón chị nhé?',
+            meaning: {
+              vi: 'Để tôi ra ga đón chị nhé?',
+              en: 'Shall I go to the station to pick you up?'
+            },
 
             dialogueGroup: 'qa-14-3-1',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
           },
           {
             ja: 'ありがとうございます。お{願|ねが}いします。',
-            meaning: 'Cảm ơn anh. Nhờ anh ạ.',
+            meaning: {
+              vi: 'Cảm ơn anh. Nhờ anh ạ.',
+              en: 'Thank you. Yes, please.'
+            },
 
             dialogueGroup: 'qa-14-3-1',
-            speaker: { name: 'マリア', gender: 'female' }
+            speaker: {
+              name: 'マリア',
+              gender: 'female'
+            }
           },
           {
             ja: '{荷|に}{物|もつ}を{持|も}ちましょうか？',
-            meaning: 'Để tôi mang hành lý giúp chị nhé?',
+            meaning: {
+              vi: 'Để tôi mang hành lý giúp chị nhé?',
+              en: 'Shall I carry your luggage?'
+            },
 
             dialogueGroup: 'qa-14-3-2',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: 'いいえ、けっこうです。タクシーで{帰|かえ}ります。',
-            meaning: 'Không cần đâu ạ. Tôi về bằng taxi.',
+            meaning: {
+              vi: 'Không cần đâu ạ. Tôi về bằng taxi.',
+              en: "No, thank you. I'll go home by taxi."
+            },
 
             dialogueGroup: 'qa-14-3-2',
-            speaker: { name: 'キム', gender: 'female' }
+            speaker: {
+              name: 'キム',
+              gender: 'female'
+            }
           }
         ]
       }
     },
     {
       pattern: 'N が V',
-      flashcardSentences: [{ ja: 'あ、バスが{来|き}ました。', meaning: 'À, xe buýt đến rồi.' }],
+      flashcardSentences: [
+        {
+          ja: 'あ、バスが{来|き}ました。',
+          meaning: {
+            vi: 'À, xe buýt đến rồi.',
+            en: 'Oh, the bus is here.'
+          }
+        }
+      ],
       clozes: [
         {
           before: '{雨|あめ}',
           answer: 'が',
           after: '{降|ふ}っています。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Trời đang mưa.'
+          meaning: {
+            vi: 'Trời đang mưa.',
+            en: "It's raining."
+          }
         },
         {
           before: '{雪|ゆき}',
           answer: 'が',
           after: '{降|ふ}っています。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Tuyết đang rơi.'
+          meaning: {
+            vi: 'Tuyết đang rơi.',
+            en: "It's snowing."
+          }
         },
         {
           before: 'あれ？ミラーさん',
           answer: 'が',
           after: 'いませんね。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Ơ? Không thấy anh Miller đâu nhỉ.'
+          meaning: {
+            vi: 'Ơ? Không thấy anh Miller đâu nhỉ.',
+            en: "Huh? Mr. Miller isn't here."
+          }
         }
       ],
-      title: 'Điều đang thấy hoặc vừa nhận ra (N が V)',
-      explanation:
-        'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は. Ví dụ: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. Trả lời câu hỏi về người đó cũng dùng は. Ví dụ: いいえ、ミラーさんは いません.',
+      title: {
+        vi: 'Điều đang thấy hoặc vừa nhận ra (N が V)',
+        en: 'Something you see or have just noticed (N が V)'
+      },
+      explanation: {
+        vi: 'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は. Ví dụ: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. Trả lời câu hỏi về người đó cũng dùng は. Ví dụ: いいえ、ミラーさんは いません.',
+        en: 'Use が to say what you see right now or have just noticed. The most common case is the weather: {雨|あめ}が {降|ふ}って います. Noticing that some luggage is heavy ({荷|に}{物|もつ}が {重|おも}いですね) or that someone is missing (ミラーさんが いませんね) works the same way. When you go on talking about a person or thing that has already come up, use は. For example: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. An answer to a question about that person also takes は. For example: いいえ、ミラーさんは いません.'
+      },
       examples: [
-        { ja: '{雨|あめ}が{降|ふ}っています。', meaning: 'Trời đang mưa.' },
-        { ja: 'ミラーさんがいませんね。', meaning: 'Không thấy anh Miller đâu nhỉ.' }
+        {
+          ja: '{雨|あめ}が{降|ふ}っています。',
+          meaning: {
+            vi: 'Trời đang mưa.',
+            en: "It's raining."
+          }
+        },
+        {
+          ja: 'ミラーさんがいませんね。',
+          meaning: {
+            vi: 'Không thấy anh Miller đâu nhỉ.',
+            en: "Mr. Miller isn't here, is he?"
+          }
+        }
       ]
     },
     {
@@ -644,7 +1057,10 @@ export const n5Lesson14: Lesson = {
       flashcardSentences: [
         {
           ja: 'すみませんが、ボールペンを{貸|か}してください。',
-          meaning: 'Xin lỗi, anh/chị cho tôi mượn cây bút bi với.'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị cho tôi mượn cây bút bi với.',
+            en: 'Excuse me, please lend me a ballpoint pen.'
+          }
         }
       ],
       clozes: [
@@ -653,7 +1069,10 @@ export const n5Lesson14: Lesson = {
           answer: 'すみませんが',
           after: '、{塩|しお}を{取|と}ってください。',
           distractors: ['すみませんでした', '{失|しつ}{礼|れい}します', 'ありがとうございます'],
-          meaning: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối với.'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối với.',
+            en: 'Excuse me, please pass the salt.'
+          }
         },
         {
           before: '',
@@ -664,28 +1083,45 @@ export const n5Lesson14: Lesson = {
             '{失|しつ}{礼|れい}ですね',
             '{失|しつ}{礼|れい}じゃありません'
           ],
-          meaning: 'Xin lỗi, anh/chị tên là gì ạ? (hỏi thông tin riêng một cách lịch sự)'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị tên là gì ạ? (hỏi thông tin riêng một cách lịch sự)',
+            en: 'Excuse me, may I ask your name? (asking politely about something personal)'
+          }
         },
         {
           before: 'すみません',
           answer: 'が',
           after: '、もう{少|すこ}しゆっくり{話|はな}してください。',
           distractors: ['から', 'と', 'も'],
-          meaning: 'Xin lỗi, anh/chị nói chậm hơn một chút nhé.'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị nói chậm hơn một chút nhé.',
+            en: 'Excuse me, please speak a little more slowly.'
+          }
         }
       ],
-      title: 'Mở đầu lịch sự (すみませんが)',
-      explanation:
-        'すみませんが và {失|しつ}{礼|れい}ですが đều dùng để mở lời lịch sự, が ở đây không mang nghĩa "nhưng".\n- すみませんが: trước khi nhờ ai làm gì.\n- {失|しつ}{礼|れい}ですが: trước khi hỏi chuyện riêng như tên, tuổi.',
+      title: {
+        vi: 'Mở đầu lịch sự (すみませんが)',
+        en: 'Opening politely (すみませんが)'
+      },
+      explanation: {
+        vi: 'すみませんが và {失|しつ}{礼|れい}ですが đều dùng để mở lời lịch sự, が ở đây không mang nghĩa "nhưng".\n- すみませんが: trước khi nhờ ai làm gì.\n- {失|しつ}{礼|れい}ですが: trước khi hỏi chuyện riêng như tên, tuổi.',
+        en: 'すみませんが and {失|しつ}{礼|れい}ですが both open a sentence politely. The が here does not mean "but".\n- すみませんが: before you ask someone to do something.\n- {失|しつ}{礼|れい}ですが: before you ask about something personal, such as a name or an age.'
+      },
 
       examples: [
         {
           ja: 'すみませんが、{塩|しお}を{取|と}ってください。',
-          meaning: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối với.'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối với.',
+            en: 'Excuse me, please pass the salt.'
+          }
         },
         {
           ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は？',
-          meaning: 'Xin lỗi, anh/chị tên là gì ạ?'
+          meaning: {
+            vi: 'Xin lỗi, anh/chị tên là gì ạ?',
+            en: 'Excuse me, may I ask your name?'
+          }
         }
       ]
     }

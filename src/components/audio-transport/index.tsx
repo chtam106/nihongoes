@@ -161,7 +161,13 @@ function useLiveTimes(times: () => AudioTimes) {
     shown.current = width;
   };
 
-  return { fill, elapsedClock, totalClock, heldRef, jump };
+  return {
+    fill,
+    elapsedClock,
+    totalClock,
+    heldRef,
+    jump
+  };
 }
 
 /** 13px, an allowed exception to the 16px floor (per the user's choice). */
@@ -190,19 +196,36 @@ function flashPress(event: PointerEvent<HTMLElement>) {
   const pressed = getComputedStyle(button).getPropertyValue('--button-press-bg') || fill;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  button.animate([{ backgroundColor: pressed, ...(!still && { transform: 'scale(0.88)' }) }, {}], {
-    duration: PRESS_MS,
-    easing: 'ease-out'
-  });
+  button.animate(
+    [
+      {
+        backgroundColor: pressed,
+        ...(!still && { transform: 'scale(0.88)' })
+      },
+      {}
+    ],
+    {
+      duration: PRESS_MS,
+      easing: 'ease-out'
+    }
+  );
 }
 
 /** Leaves the press to `flashPress`: no held style from the theme on top of it. */
 const pressSx = (theme: Theme) => ({
   '--press-fill': alpha(theme.palette.primary.main, 0.28),
-  '&& .MuiButtonBase-root:active': { transform: 'none', filter: 'none' }
+  '&& .MuiButtonBase-root:active': {
+    transform: 'none',
+    filter: 'none'
+  }
 });
 
-const PHONE_ONLY_SX = { display: { xs: 'block', md: 'none' } } as const;
+const PHONE_ONLY_SX = {
+  display: {
+    xs: 'block',
+    md: 'none'
+  }
+} as const;
 
 /**
  * Audio player controls in one layout from start to end (per the user's choice): previous, the
@@ -245,7 +268,10 @@ export function AudioTransport({
   const sideSx = {
     display: 'flex',
     alignItems: 'center',
-    gap: { xs: phoneGap, md: 0.5 }
+    gap: {
+      xs: phoneGap,
+      md: 0.5
+    }
   } as const;
   const skip = (seconds: number) => seek(times().elapsed + seconds);
   /** Moves the bar and the time with the pointer; the audio goes there on release. */
@@ -269,7 +295,14 @@ export function AudioTransport({
 
   return (
     <Box>
-      <Box sx={{ display: 'flex', alignItems: 'center', columnGap: 2, flexWrap: 'wrap' }}>
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          columnGap: 2,
+          flexWrap: 'wrap'
+        }}
+      >
         {/* Below `md` the play button is at the very middle of the bar with as many buttons on each
             side. From `md` the row starts at
             the left, pulled there by the first button's padding (8px) and its icon's own inset, so
@@ -279,16 +312,33 @@ export function AudioTransport({
           sx={[
             pressSx,
             {
-              display: { xs: 'grid', md: 'flex' },
+              display: {
+                xs: 'grid',
+                md: 'flex'
+              },
               gridTemplateColumns: 'minmax(0, 1fr) auto minmax(0, 1fr)',
               alignItems: 'center',
-              gap: { xs: phoneGap, md: 0.5 },
-              width: { xs: '100%', md: 'auto' },
-              ml: { xs: 0, md: previous ? '-14px' : '-11px' }
+              gap: {
+                xs: phoneGap,
+                md: 0.5
+              },
+              width: {
+                xs: '100%',
+                md: 'auto'
+              },
+              ml: {
+                xs: 0,
+                md: previous ? '-14px' : '-11px'
+              }
             }
           ]}
         >
-          <Box sx={{ ...sideSx, justifyContent: 'flex-end' }}>
+          <Box
+            sx={{
+              ...sideSx,
+              justifyContent: 'flex-end'
+            }}
+          >
             {replay && <Box sx={PHONE_ONLY_SX}>{replayButton}</Box>}
             {transcript && !replay && <Box sx={PHONE_ONLY_SX}>{transcriptButton}</Box>}
             {previous && (
@@ -297,7 +347,10 @@ export function AudioTransport({
               </TransportButton>
             )}
             <TransportButton
-              action={{ label: t('listening.back5'), onClick: () => skip(-SKIP_SECONDS) }}
+              action={{
+                label: t('listening.back5'),
+                onClick: () => skip(-SKIP_SECONDS)
+              }}
             >
               <Replay5Rounded />
             </TransportButton>
@@ -324,7 +377,10 @@ export function AudioTransport({
           </Tooltip>
           <Box sx={sideSx}>
             <TransportButton
-              action={{ label: t('listening.forward5'), onClick: () => skip(SKIP_SECONDS) }}
+              action={{
+                label: t('listening.forward5'),
+                onClick: () => skip(SKIP_SECONDS)
+              }}
             >
               <Forward5Rounded />
             </TransportButton>
@@ -333,7 +389,18 @@ export function AudioTransport({
                 <SkipNextRounded />
               </TransportButton>
             )}
-            {replay && <Box sx={{ display: { xs: 'none', md: 'block' } }}>{replayButton}</Box>}
+            {replay && (
+              <Box
+                sx={{
+                  display: {
+                    xs: 'none',
+                    md: 'block'
+                  }
+                }}
+              >
+                {replayButton}
+              </Box>
+            )}
             {extra}
           </Box>
         </Box>
@@ -344,14 +411,21 @@ export function AudioTransport({
             justifyContent: 'center',
             gap: 1,
             minWidth: 0,
-            width: { xs: '100%', md: 'auto' }
+            width: {
+              xs: '100%',
+              md: 'auto'
+            }
           }}
         >
           {status !== undefined && (
             <Typography
               variant="body1"
               role="status"
-              sx={{ fontWeight: 600, minWidth: 0, '&:empty': { display: 'none' } }}
+              sx={{
+                fontWeight: 600,
+                minWidth: 0,
+                '&:empty': { display: 'none' }
+              }}
             >
               {status}
             </Typography>
@@ -359,17 +433,40 @@ export function AudioTransport({
           {transcript && replay && <Box sx={PHONE_ONLY_SX}>{transcriptButton}</Box>}
         </Box>
         {caption && (
-          <Box sx={{ flex: { xs: '1 0 100%', md: '1 1 0' }, minWidth: 0 }}>
+          <Box
+            sx={{
+              flex: {
+                xs: '1 0 100%',
+                md: '1 1 0'
+              },
+              minWidth: 0
+            }}
+          >
             <CaptionTicker key={caption.text} {...caption} />
           </Box>
         )}
         {aside && (
-          <Box sx={{ display: { xs: 'none', md: 'block' }, flex: '1 1 0', minWidth: 0 }}>
+          <Box
+            sx={{
+              display: {
+                xs: 'none',
+                md: 'block'
+              },
+              flex: '1 1 0',
+              minWidth: 0
+            }}
+          >
             {aside}
           </Box>
         )}
       </Box>
-      <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 1
+        }}
+      >
         <Typography ref={elapsedClock} component="span" variant="body2" sx={CLOCK_SX}>
           0:00
         </Typography>
@@ -442,7 +539,10 @@ export function AudioTransport({
           component="span"
           variant="body2"
           color="text.secondary"
-          sx={{ ...CLOCK_SX, textAlign: 'right' }}
+          sx={{
+            ...CLOCK_SX,
+            textAlign: 'right'
+          }}
         >
           {UNKNOWN_TIME}
         </Typography>

@@ -51,12 +51,22 @@ export function StrokeOrderDialog({
   return (
     <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth>
       <DialogContent>
-        <Stack spacing={2} sx={{ alignItems: 'center', position: 'relative' }}>
+        <Stack
+          spacing={2}
+          sx={{
+            alignItems: 'center',
+            position: 'relative'
+          }}
+        >
           <IconButton
             aria-label={t('common.close')}
             onClick={onClose}
             size="small"
-            sx={{ position: 'absolute', top: -8, right: -8 }}
+            sx={{
+              position: 'absolute',
+              top: -8,
+              right: -8
+            }}
           >
             <CloseOutlinedIcon />
           </IconButton>
@@ -68,7 +78,12 @@ export function StrokeOrderDialog({
           </Stack>
 
           <Box
-            sx={{ position: 'relative', width: '100%', display: 'flex', justifyContent: 'center' }}
+            sx={{
+              position: 'relative',
+              width: '100%',
+              display: 'flex',
+              justifyContent: 'center'
+            }}
           >
             {canNavigate && (
               <IconButton
@@ -76,7 +91,10 @@ export function StrokeOrderDialog({
                 onClick={goToPrevious}
                 sx={{
                   position: 'absolute',
-                  left: { xs: -12, sm: 0 },
+                  left: {
+                    xs: -12,
+                    sm: 0
+                  },
                   top: '50%',
                   transform: 'translateY(-50%)',
                   visibility: currentIndex <= 0 ? 'hidden' : 'visible'
@@ -88,12 +106,21 @@ export function StrokeOrderDialog({
             {cell && hasStrokes && (
               <KanaStrokeOrder
                 char={cell.char}
-                size={{ xs: 160, sm: 200 }}
+                size={{
+                  xs: 160,
+                  sm: 200
+                }}
                 ariaLabel={cell.romaji}
               />
             )}
             {cell && !hasStrokes && (
-              <Stack spacing={1} sx={{ alignItems: 'center', py: 2 }}>
+              <Stack
+                spacing={1}
+                sx={{
+                  alignItems: 'center',
+                  py: 2
+                }}
+              >
                 <KanaDisplay cell={cell} variant="prompt" />
                 <HintText sx={{ textAlign: 'center' }}>
                   {t('exercise.strokeOrderUnavailable')}
@@ -106,7 +133,10 @@ export function StrokeOrderDialog({
                 onClick={goToNext}
                 sx={{
                   position: 'absolute',
-                  right: { xs: -12, sm: 0 },
+                  right: {
+                    xs: -12,
+                    sm: 0
+                  },
                   top: '50%',
                   transform: 'translateY(-50%)',
                   visibility: cells && currentIndex < cells.length - 1 ? 'visible' : 'hidden'
@@ -118,7 +148,14 @@ export function StrokeOrderDialog({
           </Box>
 
           <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
-            <Typography lang="ja" sx={{ fontSize: '1.5rem', lineHeight: 1, fontWeight: 600 }}>
+            <Typography
+              lang="ja"
+              sx={{
+                fontSize: '1.5rem',
+                lineHeight: 1,
+                fontWeight: 600
+              }}
+            >
               {cell?.char}
             </Typography>
             <Typography color="text.secondary" sx={{ textTransform: 'uppercase' }}>

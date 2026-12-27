@@ -25,17 +25,29 @@ export function ResultRetryButtons({ onRetry, onRetryMisses, hasMisses }: Result
 
   return (
     <Stack
-      direction={{ xs: 'column', sm: 'row' }}
+      direction={{
+        xs: 'column',
+        sm: 'row'
+      }}
       spacing={1.5}
       useFlexGap
-      sx={{ justifyContent: 'center', alignItems: 'center' }}
+      sx={{
+        justifyContent: 'center',
+        alignItems: 'center'
+      }}
     >
       {missesFirst && (
         <Button
           variant="contained"
           startIcon={<ReplayIcon />}
           onClick={onRetryMisses}
-          sx={{ width: { xs: '100%', sm: 'auto' }, maxWidth: 320 }}
+          sx={{
+            width: {
+              xs: '100%',
+              sm: 'auto'
+            },
+            maxWidth: 320
+          }}
         >
           {t('course.retryMisses')}
         </Button>
@@ -44,7 +56,13 @@ export function ResultRetryButtons({ onRetry, onRetryMisses, hasMisses }: Result
         variant={missesFirst ? 'outlined' : 'contained'}
         startIcon={<ReplayIcon />}
         onClick={onRetry}
-        sx={{ width: { xs: '100%', sm: 'auto' }, maxWidth: 320 }}
+        sx={{
+          width: {
+            xs: '100%',
+            sm: 'auto'
+          },
+          maxWidth: 320
+        }}
       >
         {t('course.retry')}
       </Button>
@@ -82,7 +100,10 @@ export function ResultNavLinks({ review, next }: ResultNavLinksProps) {
         borderTop: 1,
         borderColor: 'divider',
         display: 'flex',
-        flexDirection: { xs: 'column-reverse', md: 'row' },
+        flexDirection: {
+          xs: 'column-reverse',
+          md: 'row'
+        },
         alignItems: 'center',
         justifyContent: 'space-between',
         gap: 1
@@ -100,7 +121,16 @@ export function ResultNavLinks({ review, next }: ResultNavLinksProps) {
         </Button>
       )}
       {/* Keeps next on the right when there is no review link. */}
-      {!review && <Box sx={{ display: { xs: 'none', md: 'block' } }} />}
+      {!review && (
+        <Box
+          sx={{
+            display: {
+              xs: 'none',
+              md: 'block'
+            }
+          }}
+        />
+      )}
       {next && (
         <Button
           component={RouterLink}

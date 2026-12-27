@@ -22,7 +22,10 @@ if (process.env.NODE_ENV === 'production') {
     Sentry.lazyLoadIntegration('replayIntegration')
       .then((replayIntegration) => {
         Sentry.getClient()?.addIntegration(
-          replayIntegration({ maskAllText: false, blockAllMedia: false })
+          replayIntegration({
+            maskAllText: false,
+            blockAllMedia: false
+          })
         );
       })
       .catch(() => {});

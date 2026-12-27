@@ -15,7 +15,17 @@ type TargetLineProps = {
 /** A sentence with this unit's words underlined, so the learner reads them unaided first. */
 export function TargetLine({ ja, showReading = false, inherit = false }: TargetLineProps) {
   return (
-    <Box lang="ja" sx={inherit ? undefined : { fontSize: '1.125rem', lineHeight: 2.1 }}>
+    <Box
+      lang="ja"
+      sx={
+        inherit
+          ? undefined
+          : {
+              fontSize: '1.125rem',
+              lineHeight: 2.1
+            }
+      }
+    >
       {splitTargets(ja).map(({ text, target }, index) => (
         <Box
           key={index}

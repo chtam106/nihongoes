@@ -60,7 +60,16 @@ export function SaveCardProvider({ children }: SaveCardProviderProps) {
       {children}
       <SaveToCollectionDialog
         open={target !== null}
-        cards={target ? [{ id: target.id, type: target.type }] : []}
+        cards={
+          target
+            ? [
+                {
+                  id: target.id,
+                  type: target.type
+                }
+              ]
+            : []
+        }
         onClose={() => setTarget(null)}
       />
     </SaveCardContext.Provider>
@@ -68,13 +77,18 @@ export function SaveCardProvider({ children }: SaveCardProviderProps) {
 }
 
 type SaveCardScopeProps = {
-  defaults: readonly DefaultCollection[];
+  /** Left out on a page with no flashcards (the English pages): its cards are then plain. */
+  defaults?: readonly DefaultCollection[];
   extraCards?: readonly ResolvableFlashcard[];
   children: ReactNode;
 };
 
 /** Defaults provider plus the shared save dialog for right-click and long-press. */
 export function SaveCardScope({ defaults, extraCards, children }: SaveCardScopeProps) {
+  if (!defaults) {
+    return children;
+  }
+
   return (
     <FlashcardDefaultsProvider defaults={defaults} extraCards={extraCards}>
       <SaveCardProvider>{children}</SaveCardProvider>
@@ -89,7 +103,10 @@ function clearTextSelection() {
 function askFields(host: HTMLElement, target: EventTarget | null) {
   const ask = cardAsk(host, target);
 
-  return { askText: ask.text, askContext: ask.context };
+  return {
+    askText: ask.text,
+    askContext: ask.context
+  };
 }
 
 function useSaveCardGesture(cardId: string, cardType: FlashcardCardType) {
@@ -175,7 +192,10 @@ function useSaveCardGesture(cardId: string, cardType: FlashcardCardType) {
         x,
         y,
         ...askFields(host, target),
-        card: { id: cardId, type: cardType },
+        card: {
+          id: cardId,
+          type: cardType
+        },
         collectionId: host.dataset.saveCollectionId || undefined
       });
     },
@@ -201,7 +221,10 @@ function useSaveCardGesture(cardId: string, cardType: FlashcardCardType) {
       const target = event.target;
       const x = event.clientX;
       const y = event.clientY;
-      pressOriginRef.current = { x, y };
+      pressOriginRef.current = {
+        x,
+        y
+      };
       const blockSelect = (selectEvent: Event) => {
         selectEvent.preventDefault();
       };
@@ -277,7 +300,13 @@ export function SaveableCard({
   sx
 }: SaveableCardProps) {
   const gesture = useSaveCardGesture(cardId, cardType);
+  const canSave = useSaveCardReady();
   const sxOverrides = sx == null ? [] : Array.isArray(sx) ? sx : [sx];
+
+  // Without a save dialog the study menu must not open either: it reads the attributes below.
+  if (!canSave) {
+    return <Box sx={sxOverrides}>{children}</Box>;
+  }
 
   return (
     <Box
@@ -286,7 +315,13 @@ export function SaveableCard({
       data-save-card-type={cardType}
       {...askDataAttributes(askText, askContext)}
       data-save-collection-id={collectionId}
-      sx={[{ WebkitTouchCallout: 'none', touchAction: 'manipulation' }, ...sxOverrides]}
+      sx={[
+        {
+          WebkitTouchCallout: 'none',
+          touchAction: 'manipulation'
+        },
+        ...sxOverrides
+      ]}
     >
       {children}
     </Box>

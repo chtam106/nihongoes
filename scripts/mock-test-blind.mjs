@@ -71,7 +71,14 @@ for (const name of names) {
         lines.push(`[passage] ${plain(passage.titleJa)}`, ...passage.lines.map(plain));
       }
 
-      const example = mondai.example ? [{ ...mondai.example, id: `${mondai.id}-example` }] : [];
+      const example = mondai.example
+        ? [
+            {
+              ...mondai.example,
+              id: `${mondai.id}-example`
+            }
+          ]
+        : [];
 
       for (const question of [...example, ...mondai.questions]) {
         lines.push(...questionLines(question));

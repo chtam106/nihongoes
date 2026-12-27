@@ -26,8 +26,14 @@ const ECHO =
 
 type Spoken = { text: RubyText; reading: string };
 
-const word = (item: VocabItem): Spoken => ({ text: item.word, reading: wordReading(item) });
-const line = ({ ja }: { ja: RubyText }): Spoken => ({ text: ja, reading: sentenceReading(ja) });
+const word = (item: VocabItem): Spoken => ({
+  text: item.word,
+  reading: wordReading(item)
+});
+const line = ({ ja }: { ja: RubyText }): Spoken => ({
+  text: ja,
+  reading: sentenceReading(ja)
+});
 
 /** Every text of a lesson the site reads aloud. */
 function spokenOf(lesson: Lesson): Spoken[] {
@@ -70,7 +76,7 @@ function spokenOf(lesson: Lesson): Spoken[] {
 
 /** Sentences that are shown but not read aloud. */
 function silentOf(level: CourseLevel, lesson: Lesson): RubyText[] {
-  const writing = getSentenceWriting(level, lesson.id);
+  const writing = getSentenceWriting(level, lesson.id, 'vi');
 
   return [
     ...lesson.grammar.flatMap((point) =>
@@ -89,7 +95,11 @@ function silentOf(level: CourseLevel, lesson: Lesson): RubyText[] {
 
 const LEVELS: CourseLevel[] = ['n5', 'n4'];
 const lessons = LEVELS.flatMap((level) =>
-  getCourse(level).lessons.map((lesson) => ({ level, number: lesson.number, lesson }))
+  getCourse(level, 'vi').lessons.map((lesson) => ({
+    level,
+    number: lesson.number,
+    lesson
+  }))
 );
 const converted = lessons.filter(({ level, number }) => CONVERTED[level]?.includes(number));
 

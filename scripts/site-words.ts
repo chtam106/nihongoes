@@ -1,7 +1,7 @@
 /** What the site reads in a Google voice: course vocab, useful phrases, kanji, grammar flashcards. */
 import { getCourse, isCourseLevel } from '@/constants/courses';
 import { GOOGLE_GRAMMAR_LEVELS, KANJI_VOICE, WORD_VOICE } from '@/constants/voicevox';
-import { kanjiTracks } from '@/constants/kanji/tracks';
+import { kanjiTracksIn } from '@/constants/kanji/tracks';
 import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
 import { parseRubyText, vocabKana } from '@/utils/ruby-text';
 import { phraseSsml, wordYomigana, yomiganaSsml } from '@/utils/yomigana';
@@ -53,7 +53,7 @@ export function collectSiteWords(
   const inRange = (lesson: { number: number }) => lesson.number >= from && lesson.number <= to;
 
   if (isCourseLevel(level)) {
-    return getCourse(level)
+    return getCourse(level, 'vi')
       .lessons.filter(inRange)
       .flatMap((lesson) => [
         ...lesson.vocab.map((item, index) => courseWord(`${lesson.number}:${index}`, item)),
@@ -61,7 +61,12 @@ export function collectSiteWords(
           const phrase = courseWord(`${lesson.number}:p${index}`, item);
 
           // One with its own `speech` or `reading` is read from that, not from its furigana.
-          return item.speech || item.reading ? phrase : { ...phrase, ssml: phraseSsml(item.word) };
+          return item.speech || item.reading
+            ? phrase
+            : {
+                ...phrase,
+                ssml: phraseSsml(item.word)
+              };
         }),
         ...(GOOGLE_GRAMMAR_LEVELS.includes(level) ? lesson.grammar : []).flatMap(
           (point, pointIndex) =>
@@ -80,7 +85,7 @@ export function collectSiteWords(
       ]);
   }
 
-  const track = kanjiTracks.find(({ slug }) => `kanji:${slug}` === level);
+  const track = kanjiTracksIn('vi').find(({ slug }) => `kanji:${slug}` === level);
 
   if (!track) {
     throw new Error(`Unknown level "${level}"`);

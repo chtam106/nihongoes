@@ -10,7 +10,11 @@ afterEach(() => {
 describe.each([false, true])('alphabet miss with existing review card: %s', (existing) => {
   it('keeps the review schedule unchanged while recording the miss', () => {
     const { result } = renderHook(() =>
-      useExerciseQuiz({ mode: 'character', script: 'hiragana', scope: 'seion' })
+      useExerciseQuiz({
+        mode: 'character',
+        script: 'hiragana',
+        scope: 'seion'
+      })
     );
     const { question } = result.current;
     const wrong = question.optionItems.find(

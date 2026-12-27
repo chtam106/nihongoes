@@ -20,16 +20,34 @@ export function ExampleBlock({ children, ...actions }: ExampleBlockProps) {
           px: 1.5,
           py: 1.5,
           display: 'flex',
-          flexDirection: { xs: 'column', sm: 'row-reverse' },
+          flexDirection: {
+            xs: 'column',
+            sm: 'row-reverse'
+          },
           columnGap: 2,
           rowGap: 1
         }
       ]}
     >
-      <Box sx={{ flexShrink: 0, alignSelf: { xs: 'flex-end', sm: 'flex-start' } }}>
+      <Box
+        sx={{
+          flexShrink: 0,
+          alignSelf: {
+            xs: 'flex-end',
+            sm: 'flex-start'
+          }
+        }}
+      >
         <TranslationToggleActions {...actions} />
       </Box>
-      <Box sx={{ flex: { sm: 1 }, minWidth: 0 }}>{children}</Box>
+      <Box
+        sx={{
+          flex: { sm: 1 },
+          minWidth: 0
+        }}
+      >
+        {children}
+      </Box>
     </Box>
   );
 }

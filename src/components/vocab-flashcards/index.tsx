@@ -1,5 +1,6 @@
 'use client';
 
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import type { FlashcardButtonRowPosition } from '@/constants/flashcards/layout.ts';
 import {
   useEffect,
@@ -123,19 +124,40 @@ const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
 ]);
 
 /** Words, phrases and kana: 36px, 44px from md. */
-const FLASHCARD_JA_FONT_SIZE = { xs: '2.25rem', md: '2.75rem' };
+const FLASHCARD_JA_FONT_SIZE = {
+  xs: '2.25rem',
+  md: '2.75rem'
+};
 /** A grammar card's sentence: 24px, 32px from md (a whole sentence, so smaller than a word). */
-const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.5rem', md: '2rem' };
+const FLASHCARD_SENTENCE_FONT_SIZE = {
+  xs: '1.5rem',
+  md: '2rem'
+};
 /** The meaning face of every card: 22px, 28px from md. */
-const FLASHCARD_MEANING_FONT_SIZE = { xs: '1.375rem', md: '1.75rem' };
+const FLASHCARD_MEANING_FONT_SIZE = {
+  xs: '1.375rem',
+  md: '1.75rem'
+};
 /** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
-const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
+const FLASHCARD_RADICAL_FONT_SIZE = {
+  xs: '4rem',
+  md: '5rem'
+};
 /** A kanji's example words (kanji-word cards): 36px, 48px from md. */
-const FLASHCARD_KANJI_WORD_FONT_SIZE = { xs: '2.25rem', md: '3rem' };
+const FLASHCARD_KANJI_WORD_FONT_SIZE = {
+  xs: '2.25rem',
+  md: '3rem'
+};
 /** A lone kanji: 48px, 72px from md. */
-const FLASHCARD_KANJI_FONT_SIZE = { xs: '3rem', md: '4.5rem' };
+const FLASHCARD_KANJI_FONT_SIZE = {
+  xs: '3rem',
+  md: '4.5rem'
+};
 /** The lines of a radical's meaning face: 18px, 20px from md (the radical list keeps 16px). */
-const FLASHCARD_RADICAL_INFO_FONT_SIZE = { xs: '1.125rem', md: '1.25rem' };
+const FLASHCARD_RADICAL_INFO_FONT_SIZE = {
+  xs: '1.125rem',
+  md: '1.25rem'
+};
 
 const JAPANESE_FONT_SIZES: Partial<Record<FlashcardCardType, typeof FLASHCARD_JA_FONT_SIZE>> = {
   radical: FLASHCARD_RADICAL_FONT_SIZE,
@@ -183,6 +205,7 @@ function FlashcardFace({
   isFront = false
 }: FlashcardFaceProps) {
   const { t } = useTranslation();
+  const locale = usePageLocale();
 
   if (side === 'ja' && grammar) {
     // The sentence alone: the grammar point opens from the details button by the speaker (or I).
@@ -218,17 +241,30 @@ function FlashcardFace({
     // A glyph two radicals share (阝) says which one the card asks, on the front face only.
     const glyphNote =
       isFront && item.radicalNumber
-        ? getRadicalByNumber(item.radicalNumber)?.variantNotes?.[item.kana]
+        ? getRadicalByNumber(item.radicalNumber, locale)?.variantNotes?.[item.kana]
         : undefined;
 
     if (glyphNote) {
       return (
-        <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+        <Stack
+          spacing={1}
+          sx={{
+            width: '100%',
+            minWidth: 0,
+            alignItems: 'center'
+          }}
+        >
           {headword}
           <Typography
             variant="body1"
             color="text.secondary"
-            sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
+            sx={{
+              textAlign: 'center',
+              fontSize: {
+                xs: '1.125rem',
+                md: '1.25rem'
+              }
+            }}
           >
             ({glyphNote})
           </Typography>
@@ -273,12 +309,25 @@ function FlashcardFace({
     </Typography>
   );
   const meaning = showNote ? (
-    <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+    <Stack
+      spacing={1}
+      sx={{
+        width: '100%',
+        minWidth: 0,
+        alignItems: 'center'
+      }}
+    >
       {sentence}
       <Typography
         variant="body1"
         color="text.secondary"
-        sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
+        sx={{
+          textAlign: 'center',
+          fontSize: {
+            xs: '1.125rem',
+            md: '1.25rem'
+          }
+        }}
       >
         ({noteMatch?.[2]})
       </Typography>
@@ -289,7 +338,7 @@ function FlashcardFace({
 
   // A radical shows the same lines as its radical card (Hán-Việt, meaning, sense as a part,
   // variants), left-aligned at the card's size; a variant first names the radical it is a form of.
-  const radical = item.radicalNumber ? getRadicalByNumber(item.radicalNumber) : undefined;
+  const radical = item.radicalNumber ? getRadicalByNumber(item.radicalNumber, locale) : undefined;
   if (radical) {
     return (
       <Stack
@@ -320,11 +369,23 @@ function FlashcardFace({
     const ruby =
       item.ruby ??
       (item.kanji && [...item.kanji].length === 1
-        ? [{ base: item.kanji, reading: item.kana }]
+        ? [
+            {
+              base: item.kanji,
+              reading: item.kana
+            }
+          ]
         : undefined);
 
     return (
-      <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+      <Stack
+        spacing={1}
+        sx={{
+          width: '100%',
+          minWidth: 0,
+          alignItems: 'center'
+        }}
+      >
         <Typography
           component="p"
           lang="ja"
@@ -432,7 +493,13 @@ function FitToCard({ fitKey, children }: FitToCardProps) {
   }, [fitKey]);
 
   return (
-    <Box ref={ref} sx={{ width: '100%', minWidth: 0 }}>
+    <Box
+      ref={ref}
+      sx={{
+        width: '100%',
+        minWidth: 0
+      }}
+    >
       {children}
     </Box>
   );
@@ -525,7 +592,10 @@ export function FlipCard({
           pointerEvents: 'auto',
           cursor: 'text',
           // Touch keeps the long press for the card menu.
-          '@media (pointer: fine)': { userSelect: 'text', WebkitUserSelect: 'text' }
+          '@media (pointer: fine)': {
+            userSelect: 'text',
+            WebkitUserSelect: 'text'
+          }
         }
       : { pointerEvents: 'none' };
 
@@ -651,11 +721,19 @@ export function FlipCard({
           {!glossWord && !movedLine && backFace}
           {(glossWord || movedLine) && (
             // The answer face only: on the question face the kanji (or their Hán-Việt) would give it away.
-            <Box sx={{ width: '100%', minWidth: 0 }}>
+            <Box
+              sx={{
+                width: '100%',
+                minWidth: 0
+              }}
+            >
               {/* The Japanese face shrinks its word to fit, never the kanji list (the meaning face marks its own). */}
               <Box
                 data-fit-text={back === 'ja' ? '' : undefined}
-                sx={{ width: '100%', minWidth: 0 }}
+                sx={{
+                  width: '100%',
+                  minWidth: 0
+                }}
               >
                 {backFace}
               </Box>
@@ -667,7 +745,10 @@ export function FlipCard({
                     mt: 1,
                     textAlign: 'center',
                     fontWeight: 600,
-                    fontSize: { xs: '1.125rem', md: '1.25rem' }
+                    fontSize: {
+                      xs: '1.125rem',
+                      md: '1.25rem'
+                    }
                   }}
                 >
                   {movedLine}
@@ -705,9 +786,21 @@ const BUTTON_ROW_PLACEMENT: Record<
   FlashcardButtonRowPosition,
   { fine: Placement; coarse: Placement }
 > = {
-  left: { fine: { left: 8 }, coarse: { left: 4 } },
-  center: { fine: { left: '50%', transform: 'translateX(-50%)' }, coarse: {} },
-  right: { fine: { right: 8 }, coarse: { right: 4 } }
+  left: {
+    fine: { left: 8 },
+    coarse: { left: 4 }
+  },
+  center: {
+    fine: {
+      left: '50%',
+      transform: 'translateX(-50%)'
+    },
+    coarse: {}
+  },
+  right: {
+    fine: { right: 8 },
+    coarse: { right: 4 }
+  }
 };
 
 /**
@@ -715,9 +808,18 @@ const BUTTON_ROW_PLACEMENT: Record<
  * default, bottom-right when the row is on the left, top-left when it is centered.
  */
 const LESSON_LABEL_PLACEMENT: Record<FlashcardButtonRowPosition, Placement> = {
-  left: { right: 16, bottom: 11 },
-  center: { left: 16, top: 11 },
-  right: { left: 16, bottom: 11 }
+  left: {
+    right: 16,
+    bottom: 11
+  },
+  center: {
+    left: 16,
+    top: 11
+  },
+  right: {
+    left: 16,
+    bottom: 11
+  }
 };
 
 type ShownCard = {
@@ -755,7 +857,7 @@ type FlashcardStageProps = {
 function cardFaceText(card: VocabFlashcard) {
   const item = cardItem(card);
   const variants = item.radicalNumber
-    ? getRadicalByNumber(item.radicalNumber)?.variants
+    ? getRadicalByNumber(item.radicalNumber, 'vi')?.variants
     : undefined;
   return [item.kanji, item.kana, item.meaning, item.variantOf, ...(variants ?? [])].join('');
 }
@@ -795,6 +897,7 @@ export function FlashcardStage({
   upcoming
 }: FlashcardStageProps) {
   const { t } = useTranslation();
+  const locale = usePageLocale();
   const preloadText = [card, ...(upcoming ?? [])].map((next) => cardFaceText(next)).join('');
 
   useEffect(() => {
@@ -803,7 +906,10 @@ export function FlashcardStage({
   // Kanji review shows the reading on the meaning face, but only while the Japanese is the front:
   // with the meaning in front the reading would give the answer away, so it goes back on the word.
   const readingOnMeaningFace = readingOnMeaningPage && front !== 'meaning';
-  const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
+  const swipe = useSwipe({
+    onSwipeLeft,
+    onSwipeRight
+  });
   const item = cardItem(card);
   const speech = flashcardSpeech(card);
   const voice = cardVoice(card);
@@ -816,19 +922,34 @@ export function FlashcardStage({
   // The card that was showing stays a moment and slides out to the left while the
   // new card slides in. Kept from the last render, so it leaves on the face it showed.
   // Going back (undo lowers the position) runs the other way.
-  const [lastShown, setLastShown] = useState<ShownCard>({ position, card, front, flipped });
+  const [lastShown, setLastShown] = useState<ShownCard>({
+    position,
+    card,
+    front,
+    flipped
+  });
   const [leaving, setLeaving] = useState<ShownCard | null>(null);
   const [backward, setBackward] = useState(false);
   if (lastShown.position !== position) {
     setLeaving(lastShown);
     setBackward(position < lastShown.position);
-    setLastShown({ position, card, front, flipped });
+    setLastShown({
+      position,
+      card,
+      front,
+      flipped
+    });
   } else if (
     lastShown.card !== card ||
     lastShown.front !== front ||
     lastShown.flipped !== flipped
   ) {
-    setLastShown({ position, card, front, flipped });
+    setLastShown({
+      position,
+      card,
+      front,
+      flipped
+    });
   }
 
   // The card showing on the reading face, until it flips away again.
@@ -902,12 +1023,16 @@ export function FlashcardStage({
       event.preventDefault();
 
       if (key === 'c') {
-        openChatGpt(askText, { type: card.type, context: askContext });
+        openChatGpt(askText, {
+          type: card.type,
+          context: askContext,
+          locale
+        });
         return;
       }
 
       if (key === 'g') {
-        openOutsideUrl(googleTranslateUrl(askText));
+        openOutsideUrl(googleTranslateUrl(askText, locale));
         return;
       }
 
@@ -924,7 +1049,7 @@ export function FlashcardStage({
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech, voice, askText, askContext, grammar, card.type]);
+  }, [speech, voice, askText, askContext, grammar, card.type, locale]);
 
   // The settings button's modal holds the card settings.
   const swapSides = onFrontChange && {
@@ -1082,7 +1207,11 @@ export function FlashcardStage({
           '@media (any-pointer: coarse)': {
             bottom: 4,
             ...BUTTON_ROW_PLACEMENT[buttonRow].coarse,
-            '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
+            '& .MuiIconButton-root': {
+              width: 44,
+              height: 44,
+              fontSize: '1.5rem'
+            }
           }
         }}
       >
@@ -1106,7 +1235,7 @@ export function FlashcardStage({
             aria-label={t('flashcards.contextGoogleTranslate')}
             onClick={(event) => {
               event.stopPropagation();
-              openOutsideUrl(googleTranslateUrl(askText));
+              openOutsideUrl(googleTranslateUrl(askText, locale));
             }}
           >
             <TranslateOutlined fontSize="inherit" />
@@ -1118,7 +1247,11 @@ export function FlashcardStage({
             aria-label={t('flashcards.contextChatGpt')}
             onClick={(event) => {
               event.stopPropagation();
-              openChatGpt(askText, { type: card.type, context: askContext });
+              openChatGpt(askText, {
+                type: card.type,
+                context: askContext,
+                locale
+              });
             }}
           >
             <AutoAwesomeOutlined fontSize="inherit" />
@@ -1148,7 +1281,10 @@ export function FlashcardStage({
         open={settingsOpen}
         onClose={() => setSettingsOpen(false)}
         swapSides={swapSides}
-        autoSpeak={{ on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) }}
+        autoSpeak={{
+          on: autoSpeak,
+          toggle: () => setAutoSpeak(!autoSpeak)
+        }}
       />
       {grammar && (
         <GrammarDetailsDialog

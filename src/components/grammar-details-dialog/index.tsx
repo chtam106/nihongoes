@@ -46,7 +46,17 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
         paper: {
           elevation: 0,
           // The top and bottom padding belong to the modal: the point scrolls between them.
-          sx: [elevatedSurfaceSx, { m: 2, maxHeight: 'calc(100% - 32px)', py: { xs: 3, md: 4 } }]
+          sx: [
+            elevatedSurfaceSx,
+            {
+              m: 2,
+              maxHeight: 'calc(100% - 32px)',
+              py: {
+                xs: 3,
+                md: 4
+              }
+            }
+          ]
         }
       }}
     >
@@ -59,13 +69,22 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
           overflowY: 'auto',
           overscrollBehavior: 'contain',
           // The modal is the surface: the card inside draws no shadow of its own.
-          '& > .MuiCard-root': { boxShadow: 'none', borderRadius: 0 },
+          '& > .MuiCard-root': {
+            boxShadow: 'none',
+            borderRadius: 0
+          },
           // Roomier than the lesson list: the card is the whole modal. Keep the
           // first line clear of the close button.
           '& .MuiCardContent-root': {
             py: 0,
-            px: { xs: 3, md: 4 },
-            pr: { xs: 7, md: 8 },
+            px: {
+              xs: 3,
+              md: 4
+            },
+            pr: {
+              xs: 7,
+              md: 8
+            },
             '&:last-child': { pb: 0 }
           }
         }}
@@ -79,7 +98,10 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
               target="_blank"
               rel="noopener"
               endIcon={<ArrowForwardOutlined />}
-              sx={{ px: 1, ml: -1 }}
+              sx={{
+                px: 1,
+                ml: -1
+              }}
             >
               {t('flashcards.grammarInLesson', {
                 course: `JLPT ${grammar.level.toUpperCase()}`,
@@ -93,7 +115,17 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
       <IconButton
         aria-label={t('flashcards.grammarDetailsClose')}
         onClick={onClose}
-        sx={{ position: 'absolute', top: { xs: 12, md: 20 }, right: { xs: 12, md: 20 } }}
+        sx={{
+          position: 'absolute',
+          top: {
+            xs: 12,
+            md: 20
+          },
+          right: {
+            xs: 12,
+            md: 20
+          }
+        }}
       >
         <CloseOutlined />
       </IconButton>

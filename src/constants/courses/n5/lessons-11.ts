@@ -1,435 +1,709 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 11 (counters, duration, かかります, だけ). */
-export const n5Lesson11: Lesson = {
+export const n5Lesson11: Lesson<Bilingual> = {
   id: 'lesson-11',
   number: 11,
-  title: 'Mất bao lâu?',
-  focus: 'Đếm đồ vật và người, nói mất bao lâu, và dùng だけ nghĩa "chỉ".',
+  title: {
+    vi: 'Mất bao lâu?',
+    en: 'How long does it take?'
+  },
+  focus: {
+    vi: 'Đếm đồ vật và người, nói mất bao lâu, và dùng だけ nghĩa "chỉ".',
+    en: 'Count things and people, say how long something takes, and use だけ for "only".'
+  },
   vocab: [
     {
       word: 'います',
       partOfSpeech: 'verb',
-      meaning: 'có (con, anh chị em); ở (người ở một nước, một nơi)'
+      meaning: {
+        vi: 'có (con, anh chị em); ở (người ở một nước, một nơi)',
+        en: 'to have (children, brothers and sisters); to be, to stay (people, in a country or a place)'
+      }
     },
     {
       word: 'かかります',
       partOfSpeech: 'verb',
-      meaning: 'mất, tốn (thời gian, tiền)'
+      meaning: {
+        vi: 'mất, tốn (thời gian, tiền)',
+        en: 'to take, to cost (time, money)'
+      }
     },
     {
       word: '{休|やす}みます',
       partOfSpeech: 'verb',
-      meaning: 'nghỉ (làm, học), nghỉ ngơi'
+      meaning: {
+        vi: 'nghỉ (làm, học), nghỉ ngơi',
+        en: 'to take time off (from work, school), to rest'
+      }
     },
     {
       word: '{一|ひと}つ',
       partOfSpeech: 'suffix',
-      meaning: 'một cái'
+      meaning: {
+        vi: 'một cái',
+        en: 'one (thing)'
+      }
     },
     {
       word: '{二|ふた}つ',
       partOfSpeech: 'suffix',
-      meaning: 'hai cái'
+      meaning: {
+        vi: 'hai cái',
+        en: 'two (things)'
+      }
     },
     {
       word: '{三|みっ}つ',
       partOfSpeech: 'suffix',
-      meaning: 'ba cái'
+      meaning: {
+        vi: 'ba cái',
+        en: 'three (things)'
+      }
     },
     {
       word: '{四|よっ}つ',
       partOfSpeech: 'suffix',
-      meaning: 'bốn cái'
+      meaning: {
+        vi: 'bốn cái',
+        en: 'four (things)'
+      }
     },
     {
       word: '{五|いつ}つ',
       partOfSpeech: 'suffix',
-      meaning: 'năm cái'
+      meaning: {
+        vi: 'năm cái',
+        en: 'five (things)'
+      }
     },
     {
       word: '{六|むっ}つ',
       partOfSpeech: 'suffix',
-      meaning: 'sáu cái'
+      meaning: {
+        vi: 'sáu cái',
+        en: 'six (things)'
+      }
     },
     {
       word: '{七|なな}つ',
       partOfSpeech: 'suffix',
-      meaning: 'bảy cái'
+      meaning: {
+        vi: 'bảy cái',
+        en: 'seven (things)'
+      }
     },
     {
       word: '{八|やっ}つ',
       partOfSpeech: 'suffix',
-      meaning: 'tám cái'
+      meaning: {
+        vi: 'tám cái',
+        en: 'eight (things)'
+      }
     },
     {
       word: '{九|ここの}つ',
       partOfSpeech: 'suffix',
-      meaning: 'chín cái'
+      meaning: {
+        vi: 'chín cái',
+        en: 'nine (things)'
+      }
     },
     {
       word: '{十|とお}',
       partOfSpeech: 'suffix',
-      meaning: 'mười cái'
+      meaning: {
+        vi: 'mười cái',
+        en: 'ten (things)'
+      }
     },
     {
       word: 'いくつ',
       partOfSpeech: 'suffix',
-      meaning: 'mấy cái, bao nhiêu cái'
+      meaning: {
+        vi: 'mấy cái, bao nhiêu cái',
+        en: 'how many (things)'
+      }
     },
     {
       word: '{一|ひと}{人|り}',
       partOfSpeech: 'suffix',
-      meaning: 'một người'
+      meaning: {
+        vi: 'một người',
+        en: 'one person'
+      }
     },
     {
       word: '{二|ふた}{人|り}',
       partOfSpeech: 'suffix',
-      meaning: 'hai người'
+      meaning: {
+        vi: 'hai người',
+        en: 'two people'
+      }
     },
     {
       word: '～{人|にん}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm người'
+      meaning: {
+        vi: 'đơn vị đếm người',
+        en: 'counter for people'
+      }
     },
     {
       word: '～{台|だい}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm máy móc, xe cộ'
+      meaning: {
+        vi: 'đơn vị đếm máy móc, xe cộ',
+        en: 'counter for machines and vehicles'
+      }
     },
     {
       word: '～{枚|まい}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm vật mỏng (giấy, tem, áo sơ mi)'
+      meaning: {
+        vi: 'đơn vị đếm vật mỏng (giấy, tem, áo sơ mi)',
+        en: 'counter for thin, flat things (paper, stamps, shirts)'
+      }
     },
     {
       word: '～{回|かい}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm số lần'
+      meaning: {
+        vi: 'đơn vị đếm số lần',
+        en: 'counter for the number of times'
+      }
     },
     {
       word: 'りんご',
       partOfSpeech: 'noun',
-      meaning: 'quả táo'
+      meaning: {
+        vi: 'quả táo',
+        en: 'apple'
+      }
     },
     {
       word: 'みかん',
       partOfSpeech: 'noun',
-      meaning: 'quả quýt'
+      meaning: {
+        vi: 'quả quýt',
+        en: 'mandarin orange'
+      }
     },
     {
       word: 'サンドイッチ',
       partOfSpeech: 'noun',
-      meaning: 'bánh sandwich'
+      meaning: {
+        vi: 'bánh sandwich',
+        en: 'sandwich'
+      }
     },
     {
       word: 'カレー[ライス]',
       partOfSpeech: 'noun',
-      meaning: '[cơm] cà ri'
+      meaning: {
+        vi: '[cơm] cà ri',
+        en: 'curry [with rice]'
+      }
     },
     {
       word: 'アイスクリーム',
       partOfSpeech: 'noun',
-      meaning: 'ice cream - kem'
+      meaning: {
+        vi: 'ice cream - kem',
+        en: 'ice cream'
+      }
     },
     {
       word: '{切|きっ}{手|て}',
       partOfSpeech: 'noun',
-      meaning: 'tem thư'
+      meaning: {
+        vi: 'tem thư',
+        en: 'postage stamp'
+      }
     },
     {
       word: 'はがき',
       partOfSpeech: 'noun',
-      meaning: 'bưu thiếp'
+      meaning: {
+        vi: 'bưu thiếp',
+        en: 'postcard'
+      }
     },
     {
       word: '{封|ふう}{筒|とう}',
       partOfSpeech: 'noun',
-      meaning: 'phong bì'
+      meaning: {
+        vi: 'phong bì',
+        en: 'envelope'
+      }
     },
     {
       word: '{両|りょう}{親|しん}',
       partOfSpeech: 'noun',
-      meaning: 'bố mẹ (của mình)'
+      meaning: {
+        vi: 'bố mẹ (của mình)',
+        en: 'parents (your own)'
+      }
     },
     {
       word: '{兄|きょう}{弟|だい}',
       partOfSpeech: 'noun',
-      meaning: 'anh chị em'
+      meaning: {
+        vi: 'anh chị em',
+        en: 'brothers and sisters'
+      }
     },
     {
       word: '{兄|あに}',
       partOfSpeech: 'noun',
-      meaning: 'anh trai (của tôi)'
+      meaning: {
+        vi: 'anh trai (của tôi)',
+        en: 'older brother (my own)'
+      }
     },
     {
       word: 'お{兄|にい}さん',
       partOfSpeech: 'noun',
-      meaning: 'anh trai (của người khác)'
+      meaning: {
+        vi: 'anh trai (của người khác)',
+        en: "older brother (someone else's)"
+      }
     },
     {
       word: '{姉|あね}',
       partOfSpeech: 'noun',
-      meaning: 'chị gái (của tôi)'
+      meaning: {
+        vi: 'chị gái (của tôi)',
+        en: 'older sister (my own)'
+      }
     },
     {
       word: 'お{姉|ねえ}さん',
       partOfSpeech: 'noun',
-      meaning: 'chị gái (của người khác)'
+      meaning: {
+        vi: 'chị gái (của người khác)',
+        en: "older sister (someone else's)"
+      }
     },
     {
       word: '{弟|おとうと}',
       partOfSpeech: 'noun',
-      meaning: 'em trai (của tôi)'
+      meaning: {
+        vi: 'em trai (của tôi)',
+        en: 'younger brother (my own)'
+      }
     },
     {
       word: '{弟|おとうと}さん',
       partOfSpeech: 'noun',
-      meaning: 'em trai (của người khác)'
+      meaning: {
+        vi: 'em trai (của người khác)',
+        en: "younger brother (someone else's)"
+      }
     },
     {
       word: '{妹|いもうと}',
       partOfSpeech: 'noun',
-      meaning: 'em gái (của tôi)'
+      meaning: {
+        vi: 'em gái (của tôi)',
+        en: 'younger sister (my own)'
+      }
     },
     {
       word: '{妹|いもうと}さん',
       partOfSpeech: 'noun',
-      meaning: 'em gái (của người khác)'
+      meaning: {
+        vi: 'em gái (của người khác)',
+        en: "younger sister (someone else's)"
+      }
     },
     {
       word: '{外|がい}{国|こく}',
       partOfSpeech: 'noun',
-      meaning: 'nước ngoài'
+      meaning: {
+        vi: 'nước ngoài',
+        en: 'foreign country, abroad'
+      }
     },
     {
       word: '{留|りゅう}{学|がく}{生|せい}',
       partOfSpeech: 'noun',
-      meaning: 'du học sinh'
+      meaning: {
+        vi: 'du học sinh',
+        en: 'international student'
+      }
     },
     {
       word: 'クラス',
       partOfSpeech: 'noun',
-      meaning: 'class - lớp học'
+      meaning: {
+        vi: 'class - lớp học',
+        en: 'class'
+      }
     },
     {
       word: '～{時|じ}{間|かん}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm số giờ (khoảng thời gian)'
+      meaning: {
+        vi: 'đơn vị đếm số giờ (khoảng thời gian)',
+        en: 'counter for hours (length of time)'
+      }
     },
     {
       word: '～{週|しゅう}{間|かん}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm số tuần'
+      meaning: {
+        vi: 'đơn vị đếm số tuần',
+        en: 'counter for weeks'
+      }
     },
     {
       word: '～か{月|げつ}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm số tháng'
+      meaning: {
+        vi: 'đơn vị đếm số tháng',
+        en: 'counter for months'
+      }
     },
     {
       word: '～{年|ねん}',
       partOfSpeech: 'suffix',
-      meaning: 'đơn vị đếm số năm'
+      meaning: {
+        vi: 'đơn vị đếm số năm',
+        en: 'counter for years'
+      }
     },
     {
       word: '～ぐらい',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'khoảng ~ (số lượng, thời gian kéo dài: khoảng 3 tiếng, khoảng 10 người)'
+      meaning: {
+        vi: 'khoảng ~ (số lượng, thời gian kéo dài: khoảng 3 tiếng, khoảng 10 người)',
+        en: 'about ~ (amounts, lengths of time: about 3 hours, about 10 people)'
+      }
     },
     {
       word: 'どのくらい',
       partOfSpeech: 'adverb',
-      meaning: 'bao lâu; bao nhiêu'
+      meaning: {
+        vi: 'bao lâu; bao nhiêu',
+        en: 'how long; how much'
+      }
     },
     {
       word: '{全|ぜん}{部|ぶ}で',
       partOfSpeech: 'adverb',
-      meaning: 'tổng cộng'
+      meaning: {
+        vi: 'tổng cộng',
+        en: 'in total, altogether'
+      }
     },
     {
       word: 'みんな',
       partOfSpeech: 'pronoun',
-      meaning: 'mọi người, tất cả (thường nói về người, cách nói thân mật)'
+      meaning: {
+        vi: 'mọi người, tất cả (thường nói về người, cách nói thân mật)',
+        en: 'everyone, all (usually about people, casual)'
+      }
     },
     {
       word: '～だけ',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'chỉ ~'
+      meaning: {
+        vi: 'chỉ ~',
+        en: 'only ~'
+      }
     },
     {
       word: '{船|ふな}{便|びん}',
       partOfSpeech: 'noun',
-      meaning: 'gửi đường biển (thư, bưu kiện)'
+      meaning: {
+        vi: 'gửi đường biển (thư, bưu kiện)',
+        en: 'sea mail (letters, parcels)'
+      }
     },
     {
       word: '{航|こう}{空|くう}{便|びん}',
       partOfSpeech: 'noun',
-      meaning: 'gửi đường hàng không (thư, bưu kiện; cũng nói エアメール)'
+      meaning: {
+        vi: 'gửi đường hàng không (thư, bưu kiện; cũng nói エアメール)',
+        en: 'airmail (letters, parcels; also エアメール)'
+      }
     }
   ],
   phrases: [
     {
       word: 'かしこまりました。',
       partOfSpeech: 'expression',
-      meaning: 'Vâng ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)'
+      meaning: {
+        vi: 'Vâng ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)',
+        en: 'Certainly. (very formal: you accept a request and will do it)'
+      }
     },
     {
       word: '～でお{願|ねが}いします。',
       partOfSpeech: 'expression',
-      meaning: 'Cho tôi ~ ạ. (khi chọn một trong các cách, các món)'
+      meaning: {
+        vi: 'Cho tôi ~ ạ. (khi chọn một trong các cách, các món)',
+        en: '~, please. (when choosing one of several ways or items)'
+      }
     },
     {
       word: 'いいお{天|てん}{気|き}ですね。',
       partOfSpeech: 'expression',
-      meaning: 'Trời đẹp nhỉ. (câu mở đầu khi gặp nhau)'
+      meaning: {
+        vi: 'Trời đẹp nhỉ. (câu mở đầu khi gặp nhau)',
+        en: "Nice weather, isn't it? (to start a conversation when you meet)"
+      }
     },
     {
       word: 'お{出|で}かけですか？',
       partOfSpeech: 'expression',
-      meaning: 'Anh/Chị đi ra ngoài đấy à?'
+      meaning: {
+        vi: 'Anh/Chị đi ra ngoài đấy à?',
+        en: 'Are you going out?'
+      }
     },
     {
       word: 'ちょっと～まで。',
       partOfSpeech: 'expression',
-      meaning: 'Tôi ra ~ một lát. (đáp khi được hỏi đi đâu đấy)'
+      meaning: {
+        vi: 'Tôi ra ~ một lát. (đáp khi được hỏi đi đâu đấy)',
+        en: "I'm just going to ~. (reply when asked where you are going)"
+      }
     },
     {
       word: '{行|い}ってらっしゃい。',
       partOfSpeech: 'expression',
-      meaning: 'Anh/Chị đi nhé. (người ở lại nói với người đi)'
+      meaning: {
+        vi: 'Anh/Chị đi nhé. (người ở lại nói với người đi)',
+        en: 'See you later. / Have a good day. (said by the person staying to the person leaving)'
+      }
     },
     {
       word: '{行|い}ってきます。',
       partOfSpeech: 'expression',
-      meaning: 'Tôi đi đây. (người đi nói, nghĩa đen là "tôi đi rồi về")'
+      meaning: {
+        vi: 'Tôi đi đây. (người đi nói, nghĩa đen là "tôi đi rồi về")',
+        en: 'I\'m off. (said by the person leaving, literally "I\'ll go and come back")'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson11-going-out',
-      title: 'Ra ngoài',
+      title: {
+        vi: 'Ra ngoài',
+        en: 'Going out'
+      },
       speakers: [
-        { id: 'yuki', name: 'ユキ', gender: 'female' },
-        { id: 'tom', name: 'トム', gender: 'male' }
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        },
+        {
+          id: 'tom',
+          name: 'トム',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'yuki',
           ja: 'トムさん、おはようございます。いいお{天|てん}{気|き}ですね。',
-          meaning: 'Tom, chào buổi sáng. Trời đẹp nhỉ.'
+          meaning: {
+            vi: 'Tom, chào buổi sáng. Trời đẹp nhỉ.',
+            en: "Good morning, Tom. Nice weather, isn't it?"
+          }
         },
         {
           speakerId: 'tom',
           ja: 'おはようございます。ええ、いいお{天|てん}{気|き}ですね。',
-          meaning: 'Chào buổi sáng. Vâng, trời đẹp nhỉ.'
+          meaning: {
+            vi: 'Chào buổi sáng. Vâng, trời đẹp nhỉ.',
+            en: "Good morning. Yes, it's lovely weather."
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'お{出|で}かけですか？',
-          meaning: 'Bạn đi ra ngoài đấy à?'
+          meaning: {
+            vi: 'Bạn đi ra ngoài đấy à?',
+            en: 'Are you going out?'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'ええ、ちょっとスーパーまで。りんごとパンを{買|か}います。',
-          meaning: 'Vâng, tôi ra siêu thị một lát. Tôi mua táo và bánh mì.'
+          meaning: {
+            vi: 'Vâng, tôi ra siêu thị một lát. Tôi mua táo và bánh mì.',
+            en: "Yes, I'm just going to the supermarket. I'm going to buy some apples and bread."
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'そうですか。{行|い}ってらっしゃい。',
-          meaning: 'Vậy à. Bạn đi nhé.'
+          meaning: {
+            vi: 'Vậy à. Bạn đi nhé.',
+            en: 'I see. See you later.'
+          }
         },
         {
           speakerId: 'tom',
           ja: '{行|い}ってきます。',
-          meaning: 'Vâng, tôi đi đây.'
+          meaning: {
+            vi: 'Vâng, tôi đi đây.',
+            en: "I'm off."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson11-post-office',
-      title: 'Gửi hàng sang Việt Nam',
+      title: {
+        vi: 'Gửi hàng sang Việt Nam',
+        en: 'Sending a parcel to Vietnam'
+      },
       speakers: [
-        { id: 'mai', name: 'マイ', gender: 'female' },
-        { id: 'clerk', name: '郵便局の人', gender: 'female' }
+        {
+          id: 'mai',
+          name: 'マイ',
+          gender: 'female'
+        },
+        {
+          id: 'clerk',
+          name: '郵便局の人',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'mai',
           ja: 'すみません。この{荷|に}{物|もつ}をベトナムまでお{願|ねが}いします。',
-          meaning: 'Xin lỗi, cho tôi gửi kiện hàng này sang Việt Nam.'
+          meaning: {
+            vi: 'Xin lỗi, cho tôi gửi kiện hàng này sang Việt Nam.',
+            en: "Excuse me. I'd like to send this parcel to Vietnam."
+          }
         },
         {
           speakerId: 'clerk',
           ja: 'はい。{航|こう}{空|くう}{便|びん}ですか、{船|ふな}{便|びん}ですか？',
-          meaning: 'Vâng. Chị gửi đường hàng không hay đường biển ạ?'
+          meaning: {
+            vi: 'Vâng. Chị gửi đường hàng không hay đường biển ạ?',
+            en: 'Certainly. By airmail or by sea mail?'
+          }
         },
         {
           speakerId: 'mai',
           ja: '{船|ふな}{便|びん}はどのくらいかかりますか？',
-          meaning: 'Đường biển mất bao lâu?'
+          meaning: {
+            vi: 'Đường biển mất bao lâu?',
+            en: 'How long does sea mail take?'
+          }
         },
         {
           speakerId: 'clerk',
           ja: '{１|いっ}か{月|げつ}ぐらいです。{航|こう}{空|くう}{便|びん}は{４日|よっか}ぐらいです。',
-          meaning: 'Khoảng 1 tháng ạ. Đường hàng không khoảng 4 ngày.'
+          meaning: {
+            vi: 'Khoảng 1 tháng ạ. Đường hàng không khoảng 4 ngày.',
+            en: 'About one month. Airmail takes about four days.'
+          }
         },
         {
           speakerId: 'mai',
           ja: 'じゃ、{航|こう}{空|くう}{便|びん}でお{願|ねが}いします。{８０|はちじゅう}{円|えん}の{切|きっ}{手|て}も{５|ご}{枚|まい}ください。',
-          meaning: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yên nữa.'
+          meaning: {
+            vi: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yên nữa.',
+            en: 'Then airmail, please. And five 80-yen stamps too, please.'
+          }
         },
         {
           speakerId: 'clerk',
           ja: 'かしこまりました。{全|ぜん}{部|ぶ}で{４,４００|よんせんよんひゃく}{円|えん}です。',
-          meaning: 'Vâng ạ. Tổng cộng 4.400 yên.'
+          meaning: {
+            vi: 'Vâng ạ. Tổng cộng 4.400 yên.',
+            en: "Certainly. That's 4,400 yen in total."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson11-family',
-      title: 'Anh chị em',
+      title: {
+        vi: 'Anh chị em',
+        en: 'Brothers and sisters'
+      },
       speakers: [
-        { id: 'yuki', name: 'ユキ', gender: 'female' },
-        { id: 'tom', name: 'トム', gender: 'male' }
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        },
+        {
+          id: 'tom',
+          name: 'トム',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'yuki',
           ja: 'トムさんは{兄|きょう}{弟|だい}が{何|なん}{人|にん}いますか？',
-          meaning: 'Tom, bạn có mấy anh chị em?'
+          meaning: {
+            vi: 'Tom, bạn có mấy anh chị em?',
+            en: 'Tom, how many brothers and sisters do you have?'
+          }
         },
         {
           speakerId: 'tom',
           ja: '{２人|ふたり}います。{姉|あね}と{弟|おとうと}です。',
-          meaning: 'Tôi có 2 người. Chị gái và em trai.'
+          meaning: {
+            vi: 'Tôi có 2 người. Chị gái và em trai.',
+            en: 'I have two: an older sister and a younger brother.'
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'お{姉|ねえ}さんは{日|に}{本|ほん}にいますか？',
-          meaning: 'Chị gái bạn có ở Nhật không?'
+          meaning: {
+            vi: 'Chị gái bạn có ở Nhật không?',
+            en: 'Is your older sister in Japan?'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'いいえ、アメリカにいます。{弟|おとうと}もアメリカにいます。',
-          meaning: 'Không, chị ấy ở Mỹ. Em trai tôi cũng ở Mỹ.'
+          meaning: {
+            vi: 'Không, chị ấy ở Mỹ. Em trai tôi cũng ở Mỹ.',
+            en: "No, she's in the US. My younger brother is in the US too."
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'よく{会|あ}いますか？',
-          meaning: 'Bạn có hay gặp họ không?'
+          meaning: {
+            vi: 'Bạn có hay gặp họ không?',
+            en: 'Do you see them often?'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'いいえ、{１|いち}{年|ねん}に{１回|いっかい}だけ{会|あ}います。',
-          meaning: 'Không, mỗi năm tôi chỉ gặp một lần.'
+          meaning: {
+            vi: 'Không, mỗi năm tôi chỉ gặp một lần.',
+            en: 'No, I only see them once a year.'
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'そうですか。',
-          meaning: 'Vậy à.'
+          meaning: {
+            vi: 'Vậy à.',
+            en: 'I see.'
+          }
         }
       ]
     }
@@ -438,15 +712,33 @@ export const n5Lesson11: Lesson = {
     {
       pattern: 'ひとつ … とお / 〜にん / 〜だい / 〜まい / 〜かい',
       flashcardSentences: [
-        { ja: 'みかんを{３|みっ}つください。', meaning: 'Cho tôi 3 quả quýt.' },
+        {
+          ja: 'みかんを{３|みっ}つください。',
+          meaning: {
+            vi: 'Cho tôi 3 quả quýt.',
+            en: 'Three mandarin oranges, please.'
+          }
+        },
         {
           ja: 'シャツを{２|に}{枚|まい}{買|か}いました。',
-          meaning: 'Tôi đã mua 2 chiếc áo sơ mi.'
+          meaning: {
+            vi: 'Tôi đã mua 2 chiếc áo sơ mi.',
+            en: 'I bought two shirts.'
+          }
         },
-        { ja: '{車|くるま}が{２|に}{台|だい}あります。', meaning: 'Tôi có 2 chiếc ô tô.' },
+        {
+          ja: '{車|くるま}が{２|に}{台|だい}あります。',
+          meaning: {
+            vi: 'Tôi có 2 chiếc ô tô.',
+            en: 'I have two cars.'
+          }
+        },
         {
           ja: '{教|きょう}{室|しつ}に{学|がく}{生|せい}が{８|はち}{人|にん}います。',
-          meaning: 'Trong lớp học có 8 sinh viên.'
+          meaning: {
+            vi: 'Trong lớp học có 8 sinh viên.',
+            en: 'There are eight students in the classroom.'
+          }
         }
       ],
 
@@ -456,37 +748,69 @@ export const n5Lesson11: Lesson = {
           answer: '{４|よっ}つ',
           after: '{買|か}いました。',
           distractors: ['{４|よん}{枚|まい}', '{４人|よにん}', '{４|よん}{台|だい}'],
-          meaning: 'Tôi đã mua 4 quả táo.'
+          meaning: {
+            vi: 'Tôi đã mua 4 quả táo.',
+            en: 'I bought four apples.'
+          }
         },
         {
           before: '{切|きっ}{手|て}を{５|ご}',
           answer: '{枚|まい}',
           after: 'ください。',
           distractors: ['つ', '{台|だい}', '{回|かい}'],
-          meaning: 'Cho tôi 5 con tem.'
+          meaning: {
+            vi: 'Cho tôi 5 con tem.',
+            en: 'Five stamps, please.'
+          }
         },
         {
           before: '{家|うち}に{車|くるま}が{２|に}',
           answer: '{台|だい}',
           after: 'あります。',
           distractors: ['{枚|まい}', '{人|にん}', 'つ'],
-          meaning: 'Nhà tôi có 2 chiếc ô tô.'
+          meaning: {
+            vi: 'Nhà tôi có 2 chiếc ô tô.',
+            en: 'We have two cars at home.'
+          }
         }
       ],
-      title: 'Cách đếm tiếng Nhật',
-      explanation:
-        'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng (giấy, tem, áo sơ mi) bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
+      title: {
+        vi: 'Cách đếm tiếng Nhật',
+        en: 'Counting in Japanese'
+      },
+      explanation: {
+        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng (giấy, tem, áo sơ mi) bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
+        en: 'In Japanese, a number usually needs a counter, a small word that depends on what you count, a bit like "sheets" in "two sheets of paper". Use ひとつ～とお to count things from 1 to 10. Count people with ひとり/ふたり/〜にん, machines and vehicles with 〜だい, thin, flat things (paper, stamps, shirts) with 〜まい, and the number of times with 〜かい. The number + counter goes right before the verb, with no particle: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the whole noun + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ is read よっつ, as in the vocabulary list. From 11 up, use the ordinary numbers without つ.\nSome readings change: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ or はっかげつ (both are correct), {１０|じゅっ}か{月|げつ} じゅっかげつ. A number of days is read like the dates on a calendar: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. But one day is {１日|いちにち} いちにち, not ついたち. {台|だい} and {枚|まい} do not change.'
+      },
       examples: [
-        { ja: 'りんごを{４|よっ}つ{買|か}いました。', meaning: 'Tôi đã mua 4 quả táo.' },
+        {
+          ja: 'りんごを{４|よっ}つ{買|か}いました。',
+          meaning: {
+            vi: 'Tôi đã mua 4 quả táo.',
+            en: 'I bought four apples.'
+          }
+        },
         {
           ja: '{切|きっ}{手|て}を{５|ご}{枚|まい}と、はがきを{２|に}{枚|まい}ください。',
-          meaning: 'Cho tôi 5 con tem và 2 tấm bưu thiếp.'
+          meaning: {
+            vi: 'Cho tôi 5 con tem và 2 tấm bưu thiếp.',
+            en: 'Five stamps and two postcards, please.'
+          }
         },
         {
           ja: '{外|がい}{国|こく}{人|じん}の{学|がく}{生|せい}が{２人|ふたり}います。',
-          meaning: 'Có 2 sinh viên người nước ngoài.'
+          meaning: {
+            vi: 'Có 2 sinh viên người nước ngoài.',
+            en: 'There are two foreign students.'
+          }
         },
-        { ja: '{子|こ}どもが{２人|ふたり}います。', meaning: 'Tôi có 2 con.' }
+        {
+          ja: '{子|こ}どもが{２人|ふたり}います。',
+          meaning: {
+            vi: 'Tôi có 2 con.',
+            en: 'I have two children.'
+          }
+        }
       ]
     },
     {
@@ -494,19 +818,31 @@ export const n5Lesson11: Lesson = {
       flashcardSentences: [
         {
           ja: 'お{子|こ}さんが{何|なん}{人|にん}いますか？',
-          meaning: 'Anh/Chị có mấy con?'
+          meaning: {
+            vi: 'Anh/Chị có mấy con?',
+            en: 'How many children do you have?'
+          }
         },
         {
           ja: '{卵|たまご}をいくつ{買|か}いましたか？',
-          meaning: 'Bạn đã mua mấy quả trứng?'
+          meaning: {
+            vi: 'Bạn đã mua mấy quả trứng?',
+            en: 'How many eggs did you buy?'
+          }
         },
         {
           ja: '{２人|ふたり}います。',
-          meaning: 'Tôi có 2 con. (trả lời câu "Anh/Chị có mấy con?")'
+          meaning: {
+            vi: 'Tôi có 2 con. (trả lời câu "Anh/Chị có mấy con?")',
+            en: 'I have two. (answer to "How many children do you have?")'
+          }
         },
         {
           ja: '{５|いつ}つ{買|か}いました。',
-          meaning: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả trứng?")'
+          meaning: {
+            vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả trứng?")',
+            en: 'I bought five. (answer to "How many eggs did you buy?")'
+          }
         }
       ],
 
@@ -516,57 +852,95 @@ export const n5Lesson11: Lesson = {
           answer: 'いくつ',
           after: '{買|か}いましたか？',
           distractors: ['{何|なん}{枚|まい}', '{何|なん}{人|にん}', '{何|なん}{台|だい}'],
-          meaning: 'Anh/Chị đã mua mấy quả quýt?'
+          meaning: {
+            vi: 'Anh/Chị đã mua mấy quả quýt?',
+            en: 'How many mandarin oranges did you buy?'
+          }
         },
         {
           before: 'この{会|かい}{社|しゃ}に{外|がい}{国|こく}{人|じん}が',
           answer: '{何|なん}{人|にん}',
           after: 'いますか？',
           distractors: ['いくつ', '{何|なん}{台|だい}', '{何|なん}{枚|まい}'],
-          meaning: 'Công ty này có bao nhiêu người nước ngoài?'
+          meaning: {
+            vi: 'Công ty này có bao nhiêu người nước ngoài?',
+            en: 'How many foreigners are there in this company?'
+          }
         },
         {
           before: 'この{事|じ}{務|む}{所|しょ}にコンピューターが',
           answer: '{何|なん}{台|だい}',
           after: 'ありますか？',
           distractors: ['{何|なん}{人|にん}', '{何|なん}{枚|まい}', '{何|なん}{回|かい}'],
-          meaning: 'Văn phòng này có bao nhiêu chiếc máy tính?'
+          meaning: {
+            vi: 'Văn phòng này có bao nhiêu chiếc máy tính?',
+            en: 'How many computers are there in this office?'
+          }
         }
       ],
-      title: 'Hỏi số lượng',
-      explanation:
-        'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).',
+      title: {
+        vi: 'Hỏi số lượng',
+        en: 'Asking how many'
+      },
+      explanation: {
+        vi: 'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).',
+        en: 'For things in general, ask with いくつ. With a specific counter, use なん + counter (for example {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).'
+      },
 
       examples: [],
       answers: {
         examples: [
           {
             ja: 'みかんをいくつ{買|か}いましたか？',
-            meaning: 'Bạn đã mua mấy quả quýt?',
+            meaning: {
+              vi: 'Bạn đã mua mấy quả quýt?',
+              en: 'How many mandarin oranges did you buy?'
+            },
 
             dialogueGroup: 'qa-11-2-1',
-            speaker: { name: 'ユキ', gender: 'female' }
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
           },
           {
             ja: '{８|やっ}つ{買|か}いました。',
-            meaning: 'Tôi đã mua 8 quả.',
+            meaning: {
+              vi: 'Tôi đã mua 8 quả.',
+              en: 'I bought eight.'
+            },
 
             dialogueGroup: 'qa-11-2-1',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           },
           {
             ja: 'この{会|かい}{社|しゃ}に{外|がい}{国|こく}{人|じん}が{何|なん}{人|にん}いますか？',
-            meaning: 'Công ty này có bao nhiêu người nước ngoài?',
+            meaning: {
+              vi: 'Công ty này có bao nhiêu người nước ngoài?',
+              en: 'How many foreigners are there in this company?'
+            },
 
             dialogueGroup: 'qa-11-2-2',
-            speaker: { name: 'マリア', gender: 'female' }
+            speaker: {
+              name: 'マリア',
+              gender: 'female'
+            }
           },
           {
             ja: '{５|ご}{人|にん}います。',
-            meaning: 'Có 5 người.',
+            meaning: {
+              vi: 'Có 5 người.',
+              en: 'There are five.'
+            },
 
             dialogueGroup: 'qa-11-2-2',
-            speaker: { name: '鈴木', gender: 'male' }
+            speaker: {
+              name: '鈴木',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -576,16 +950,24 @@ export const n5Lesson11: Lesson = {
       flashcardSentences: [
         {
           ja: '{家|うち}から{駅|えき}まで{１０分|じゅっぷん}ぐらいかかります。',
-          meaning: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.'
+          meaning: {
+            vi: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.',
+            en: 'It takes about 10 minutes from my house to the station.'
+          }
         },
         {
           ja: '{東|とう}{京|きょう}から{大|おお}{阪|さか}まで{新|しん}{幹|かん}{線|せん}でどのくらいかかりますか？',
-          meaning: 'Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?'
+          meaning: {
+            vi: 'Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?',
+            en: 'How long does it take from Tokyo to Osaka by Shinkansen?'
+          }
         },
         {
           ja: '{２|に}{時|じ}{間|かん}{半|はん}ぐらいかかります。',
-          meaning:
-            'Mất khoảng 2 tiếng rưỡi. (trả lời câu "Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?")'
+          meaning: {
+            vi: 'Mất khoảng 2 tiếng rưỡi. (trả lời câu "Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?")',
+            en: 'It takes about two and a half hours. (answer to "How long does it take from Tokyo to Osaka by Shinkansen?")'
+          }
         }
       ],
       clozes: [
@@ -594,62 +976,109 @@ export const n5Lesson11: Lesson = {
           answer: 'どのくらい',
           after: 'かかりますか？',
           distractors: ['いくら', 'いくつ', '{何|なん}{時|じ}'],
-          meaning: 'Từ Osaka đến Tokyo mất bao lâu?'
+          meaning: {
+            vi: 'Từ Osaka đến Tokyo mất bao lâu?',
+            en: 'How long does it take from Osaka to Tokyo?'
+          }
         },
         {
           before: '{１５|じゅうご}{分|ふん}',
           answer: 'ぐらい',
           after: 'かかります。',
           distractors: ['だけ', 'から', 'まで'],
-          meaning: 'Mất khoảng 15 phút.'
+          meaning: {
+            vi: 'Mất khoảng 15 phút.',
+            en: 'It takes about 15 minutes.'
+          }
         },
         {
           before: '{新|しん}{幹|かん}{線|せん}で{２|に}{時|じ}{間|かん}{半|はん}',
           answer: 'かかります',
           after: '。',
           distractors: ['あります', 'かかりません', 'かかりませんでした'],
-          meaning: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.'
+          meaning: {
+            vi: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.',
+            en: 'It takes two and a half hours by Shinkansen.'
+          }
         }
       ],
-      title: 'Thời gian và chi phí (どのくらい)',
-      explanation:
-        'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります. Hỏi giá một món đồ thì dùng いくら. Khoảng thời gian không cần trợ từ: ３{年|ねん} {勉|べん}{強|きょう}しました. Có thể đặt trước cả cụm danh từ + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.',
+      title: {
+        vi: 'Thời gian và chi phí (どのくらい)',
+        en: 'Time and cost (どのくらい)'
+      },
+      explanation: {
+        vi: 'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります. Hỏi giá một món đồ thì dùng いくら. Khoảng thời gian không cần trợ từ: ３{年|ねん} {勉|べん}{強|きょう}しました. Có thể đặt trước cả cụm danh từ + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.',
+        en: 'どのくらい asks how long or how much. 〜ぐらい after an amount means "about". For the time or money that something takes, use かかります. To ask the price of an item, use いくら. A length of time needs no particle: ３{年|ねん} {勉|べん}{強|きょう}しました. It can also go before the whole noun + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.'
+      },
       examples: [
-        { ja: '{１５|じゅうご}{分|ふん}ぐらいかかります。', meaning: 'Mất khoảng 15 phút.' },
+        {
+          ja: '{１５|じゅうご}{分|ふん}ぐらいかかります。',
+          meaning: {
+            vi: 'Mất khoảng 15 phút.',
+            en: 'It takes about 15 minutes.'
+          }
+        },
         {
           ja: '{私|わたし}は{日|に}{本|ほん}に{１|いち}{年|ねん}います。',
-          meaning: 'Tôi ở Nhật 1 năm.'
+          meaning: {
+            vi: 'Tôi ở Nhật 1 năm.',
+            en: 'I will be in Japan for one year.'
+          }
         }
       ],
       answers: {
         examples: [
           {
             ja: 'どのくらい{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しましたか？',
-            meaning: 'Anh đã học tiếng Nhật bao lâu?',
+            meaning: {
+              vi: 'Anh đã học tiếng Nhật bao lâu?',
+              en: 'How long did you study Japanese?'
+            },
 
             dialogueGroup: 'qa-11-3-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: '{３|さん}{年|ねん}{勉|べん}{強|きょう}しました。',
-            meaning: 'Tôi đã học 3 năm.',
+            meaning: {
+              vi: 'Tôi đã học 3 năm.',
+              en: 'I studied it for three years.'
+            },
 
             dialogueGroup: 'qa-11-3-1',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           },
           {
             ja: '{大|おお}{阪|さか}から{東|とう}{京|きょう}までどのくらいかかりますか？',
-            meaning: 'Từ Osaka đến Tokyo mất bao lâu?',
+            meaning: {
+              vi: 'Từ Osaka đến Tokyo mất bao lâu?',
+              en: 'How long does it take from Osaka to Tokyo?'
+            },
 
             dialogueGroup: 'qa-11-3-2',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: '{新|しん}{幹|かん}{線|せん}で{２|に}{時|じ}{間|かん}{半|はん}かかります。',
-            meaning: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.',
+            meaning: {
+              vi: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.',
+              en: 'It takes two and a half hours by Shinkansen.'
+            },
 
             dialogueGroup: 'qa-11-3-2',
-            speaker: { name: '駅員', gender: 'male' }
+            speaker: {
+              name: '駅員',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -659,7 +1088,10 @@ export const n5Lesson11: Lesson = {
       flashcardSentences: [
         {
           ja: '{１週|いっしゅう}{間|かん}に{２|に}{回|かい}スーパーへ{行|い}きます。',
-          meaning: 'Mỗi tuần tôi đi siêu thị 2 lần.'
+          meaning: {
+            vi: 'Mỗi tuần tôi đi siêu thị 2 lần.',
+            en: 'I go to the supermarket twice a week.'
+          }
         }
       ],
 
@@ -669,51 +1101,86 @@ export const n5Lesson11: Lesson = {
           answer: 'に',
           after: '{２|に}{回|かい}{映|えい}{画|が}を{見|み}ます。',
           distractors: ['へ', 'を', 'が'],
-          meaning: 'Mỗi tháng tôi xem phim 2 lần.'
+          meaning: {
+            vi: 'Mỗi tháng tôi xem phim 2 lần.',
+            en: 'I watch movies twice a month.'
+          }
         },
         {
           before: '{１週|いっしゅう}{間|かん}に{３|さん}',
           answer: '{回|かい}',
           after: 'テニスをします。',
           distractors: ['{枚|まい}', '{台|だい}', '{人|にん}'],
-          meaning: 'Mỗi tuần tôi chơi quần vợt 3 lần.'
+          meaning: {
+            vi: 'Mỗi tuần tôi chơi quần vợt 3 lần.',
+            en: 'I play tennis three times a week.'
+          }
         },
         {
           before: '{１|いち}{年|ねん}に',
           answer: '{何|なん}{回|かい}',
           after: '{国|くに}へ{帰|かえ}りますか？',
           distractors: ['{何|なん}{人|にん}', '{何|なん}{台|だい}', 'いくつ'],
-          meaning: 'Mỗi năm bạn về nước mấy lần?'
+          meaning: {
+            vi: 'Mỗi năm bạn về nước mấy lần?',
+            en: 'How many times a year do you go back to your country?'
+          }
         }
       ],
-      title: 'Tần suất (に ... {回|かい})',
-      explanation:
-        'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, vd. １か{月|げつ}に ２{回|かい} (một tháng 2 lần).',
+      title: {
+        vi: 'Tần suất (に ... {回|かい})',
+        en: 'How often (に ... {回|かい})'
+      },
+      explanation: {
+        vi: 'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, vd. １か{月|げつ}に ２{回|かい} (một tháng 2 lần).',
+        en: 'To say how often you do something, use length of time + に + number + {回|かい} + verb, for example １か{月|げつ}に ２{回|かい} (twice a month).'
+      },
 
       examples: [
         {
           ja: '{１|いっ}か{月|げつ}に{２|に}{回|かい}{映|えい}{画|が}を{見|み}ます。',
-          meaning: 'Mỗi tháng tôi xem phim 2 lần.'
+          meaning: {
+            vi: 'Mỗi tháng tôi xem phim 2 lần.',
+            en: 'I watch movies twice a month.'
+          }
         },
         {
           ja: '{１週|いっしゅう}{間|かん}に{３|さん}{回|かい}テニスをします。',
-          meaning: 'Mỗi tuần tôi chơi quần vợt 3 lần.'
+          meaning: {
+            vi: 'Mỗi tuần tôi chơi quần vợt 3 lần.',
+            en: 'I play tennis three times a week.'
+          }
         }
       ],
       answers: {
-        explanation: 'Hỏi số lần bằng {何|なん}{回|かい}.',
+        explanation: {
+          vi: 'Hỏi số lần bằng {何|なん}{回|かい}.',
+          en: 'Ask how many times with {何|なん}{回|かい}.'
+        },
         examples: [
           {
             ja: '{１週|いっしゅう}{間|かん}に{何|なん}{回|かい}テニスをしますか？',
-            meaning: 'Mỗi tuần anh chơi quần vợt mấy lần?',
+            meaning: {
+              vi: 'Mỗi tuần anh chơi quần vợt mấy lần?',
+              en: 'How many times a week do you play tennis?'
+            },
             dialogueGroup: 'qa-11-4-1',
-            speaker: { name: 'マリア', gender: 'female' }
+            speaker: {
+              name: 'マリア',
+              gender: 'female'
+            }
           },
           {
             ja: '{２|に}{回|かい}ぐらいします。',
-            meaning: 'Tôi chơi khoảng 2 lần.',
+            meaning: {
+              vi: 'Tôi chơi khoảng 2 lần.',
+              en: 'I play about twice.'
+            },
             dialogueGroup: 'qa-11-4-1',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -723,7 +1190,10 @@ export const n5Lesson11: Lesson = {
       flashcardSentences: [
         {
           ja: '{朝|あさ}はコーヒーだけ{飲|の}みます。',
-          meaning: 'Buổi sáng tôi chỉ uống cà phê.'
+          meaning: {
+            vi: 'Buổi sáng tôi chỉ uống cà phê.',
+            en: 'In the morning I only drink coffee.'
+          }
         }
       ],
       clozes: [
@@ -732,35 +1202,55 @@ export const n5Lesson11: Lesson = {
           answer: 'だけ',
           after: 'います。',
           distractors: ['ぐらい', 'も', 'まで'],
-          meaning: 'Chỉ có một nhân viên người nước ngoài.'
+          meaning: {
+            vi: 'Chỉ có một nhân viên người nước ngoài.',
+            en: 'There is only one foreign employee.'
+          }
         },
         {
           before: '{休|やす}みは{日|にち}{曜|よう}{日|び}',
           answer: 'だけ',
           after: 'です。',
           distractors: ['も', 'まで', 'ぐらい'],
-          meaning: 'Ngày nghỉ chỉ có chủ nhật.'
+          meaning: {
+            vi: 'Ngày nghỉ chỉ có chủ nhật.',
+            en: 'My only day off is Sunday.'
+          }
         },
         {
           before: '{冷|れい}{蔵|ぞう}{庫|こ}に{卵|たまご}が{１|ひと}つ',
           answer: 'だけ',
           after: 'あります。',
           distractors: ['ぐらい', 'も', 'まで'],
-          meaning: 'Trong tủ lạnh chỉ có 1 quả trứng.'
+          meaning: {
+            vi: 'Trong tủ lạnh chỉ có 1 quả trứng.',
+            en: 'There is only one egg in the refrigerator.'
+          }
         }
       ],
-      title: 'Chỉ (だけ)',
-      explanation:
-        'N / số lượng + だけ: chỉ chừng đó, không hơn (số lượng), hoặc chỉ N, ngoài ra không có gì khác (danh từ). だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: １つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). Động từ vẫn ở dạng khẳng định.',
+      title: {
+        vi: 'Chỉ (だけ)',
+        en: 'Only (だけ)'
+      },
+      explanation: {
+        vi: 'N / số lượng + だけ: chỉ chừng đó, không hơn (số lượng), hoặc chỉ N, ngoài ra không có gì khác (danh từ). だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: １つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). Động từ vẫn ở dạng khẳng định.',
+        en: 'N / amount + だけ means just that much and no more (with an amount), or only N and nothing else (with a noun). だけ comes right after the noun or amount it limits, while English puts "only" before it: １つだけ (only one), {日|にち}{曜|よう}{日|び}だけ (only Sunday). The verb stays affirmative.'
+      },
 
       examples: [
         {
           ja: '{外|がい}{国|こく}{人|じん}の{社|しゃ}{員|いん}が{１人|ひとり}だけいます。',
-          meaning: 'Chỉ có một nhân viên người nước ngoài.'
+          meaning: {
+            vi: 'Chỉ có một nhân viên người nước ngoài.',
+            en: 'There is only one foreign employee.'
+          }
         },
         {
           ja: '{休|やす}みは{日|にち}{曜|よう}{日|び}だけです。',
-          meaning: 'Ngày nghỉ chỉ có chủ nhật.'
+          meaning: {
+            vi: 'Ngày nghỉ chỉ có chủ nhật.',
+            en: 'My only day off is Sunday.'
+          }
         }
       ]
     }

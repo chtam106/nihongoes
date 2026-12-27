@@ -15,7 +15,14 @@ export function usePathname() {
 export function useRouter() {
   const noop = () => {};
 
-  return { push: noop, replace: noop, back: noop, forward: noop, refresh: noop, prefetch: noop };
+  return {
+    push: noop,
+    replace: noop,
+    back: noop,
+    forward: noop,
+    refresh: noop,
+    prefetch: noop
+  };
 }
 
 export function useParams() {

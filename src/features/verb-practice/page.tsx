@@ -95,8 +95,16 @@ export function VerbPracticePage({ mode, groups, initialDeck }: VerbPracticePage
       : [
           {
             id: `${item.verb.dictionary}-${index}`,
-            prompt: [{ ...displayVerbForm(item.verb, item.verb.masu), japanese: true }],
-            answer: { ...displayVerbForm(item.verb, item.verb[mode]), japanese: true }
+            prompt: [
+              {
+                ...displayVerbForm(item.verb, item.verb.masu),
+                japanese: true
+              }
+            ],
+            answer: {
+              ...displayVerbForm(item.verb, item.verb[mode]),
+              japanese: true
+            }
           }
         ]
   );
@@ -123,19 +131,36 @@ export function VerbPracticePage({ mode, groups, initialDeck }: VerbPracticePage
               <Typography
                 variant="overline"
                 color="text.secondary"
-                sx={{ display: 'block', textAlign: 'center', lineHeight: 1.5, mb: 1 }}
+                sx={{
+                  display: 'block',
+                  textAlign: 'center',
+                  lineHeight: 1.5,
+                  mb: 1
+                }}
               >
                 {t(CHOOSE_KEY[mode])}
               </Typography>
               <Paper
                 elevation={0}
-                sx={[elevatedSurfaceSx, { p: { xs: 2.5, md: 3 }, textAlign: 'center' }]}
+                sx={[
+                  elevatedSurfaceSx,
+                  {
+                    p: {
+                      xs: 2.5,
+                      md: 3
+                    },
+                    textAlign: 'center'
+                  }
+                ]}
               >
                 <Typography
                   lang="ja"
                   component="p"
                   sx={{
-                    fontSize: { xs: '2.25rem', md: '3rem' },
+                    fontSize: {
+                      xs: '2.25rem',
+                      md: '3rem'
+                    },
                     lineHeight: 1.2,
                     fontWeight: 600,
                     fontFamily: 'var(--font-noto-sans-jp)'
@@ -148,7 +173,10 @@ export function VerbPracticePage({ mode, groups, initialDeck }: VerbPracticePage
             <Box
               sx={{
                 display: 'grid',
-                gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+                gridTemplateColumns: {
+                  xs: '1fr',
+                  sm: 'repeat(2, 1fr)'
+                },
                 gap: 1.5
               }}
             >

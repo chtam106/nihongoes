@@ -1,3 +1,4 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { AlphabetCell, AlphabetChartRow } from '@/constants/gojuon.ts';
 import type { TranslateFn } from '@/i18n/language-context.ts';
 import { getYoonDisplayParts } from '@/utils/yoon-display.ts';
@@ -19,224 +20,646 @@ type BilingualChartRow = {
 const bilingualChartRows: BilingualChartRow[] = [
   {
     seion: [
-      { romaji: 'a', hiragana: 'あ', katakana: 'ア' },
-      { romaji: 'i', hiragana: 'い', katakana: 'イ' },
-      { romaji: 'u', hiragana: 'う', katakana: 'ウ' },
-      { romaji: 'e', hiragana: 'え', katakana: 'エ' },
-      { romaji: 'o', hiragana: 'お', katakana: 'オ' }
+      {
+        romaji: 'a',
+        hiragana: 'あ',
+        katakana: 'ア'
+      },
+      {
+        romaji: 'i',
+        hiragana: 'い',
+        katakana: 'イ'
+      },
+      {
+        romaji: 'u',
+        hiragana: 'う',
+        katakana: 'ウ'
+      },
+      {
+        romaji: 'e',
+        hiragana: 'え',
+        katakana: 'エ'
+      },
+      {
+        romaji: 'o',
+        hiragana: 'お',
+        katakana: 'オ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'ka', hiragana: 'か', katakana: 'カ' },
-      { romaji: 'ki', hiragana: 'き', katakana: 'キ' },
-      { romaji: 'ku', hiragana: 'く', katakana: 'ク' },
-      { romaji: 'ke', hiragana: 'け', katakana: 'ケ' },
-      { romaji: 'ko', hiragana: 'こ', katakana: 'コ' }
+      {
+        romaji: 'ka',
+        hiragana: 'か',
+        katakana: 'カ'
+      },
+      {
+        romaji: 'ki',
+        hiragana: 'き',
+        katakana: 'キ'
+      },
+      {
+        romaji: 'ku',
+        hiragana: 'く',
+        katakana: 'ク'
+      },
+      {
+        romaji: 'ke',
+        hiragana: 'け',
+        katakana: 'ケ'
+      },
+      {
+        romaji: 'ko',
+        hiragana: 'こ',
+        katakana: 'コ'
+      }
     ],
     dakuten: [
-      { romaji: 'ga', hiragana: 'が', katakana: 'ガ' },
-      { romaji: 'gi', hiragana: 'ぎ', katakana: 'ギ' },
-      { romaji: 'gu', hiragana: 'ぐ', katakana: 'グ' },
-      { romaji: 'ge', hiragana: 'げ', katakana: 'ゲ' },
-      { romaji: 'go', hiragana: 'ご', katakana: 'ゴ' }
+      {
+        romaji: 'ga',
+        hiragana: 'が',
+        katakana: 'ガ'
+      },
+      {
+        romaji: 'gi',
+        hiragana: 'ぎ',
+        katakana: 'ギ'
+      },
+      {
+        romaji: 'gu',
+        hiragana: 'ぐ',
+        katakana: 'グ'
+      },
+      {
+        romaji: 'ge',
+        hiragana: 'げ',
+        katakana: 'ゲ'
+      },
+      {
+        romaji: 'go',
+        hiragana: 'ご',
+        katakana: 'ゴ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'sa', hiragana: 'さ', katakana: 'サ' },
-      { romaji: 'shi', hiragana: 'し', katakana: 'シ' },
-      { romaji: 'su', hiragana: 'す', katakana: 'ス' },
-      { romaji: 'se', hiragana: 'せ', katakana: 'セ' },
-      { romaji: 'so', hiragana: 'そ', katakana: 'ソ' }
+      {
+        romaji: 'sa',
+        hiragana: 'さ',
+        katakana: 'サ'
+      },
+      {
+        romaji: 'shi',
+        hiragana: 'し',
+        katakana: 'シ'
+      },
+      {
+        romaji: 'su',
+        hiragana: 'す',
+        katakana: 'ス'
+      },
+      {
+        romaji: 'se',
+        hiragana: 'せ',
+        katakana: 'セ'
+      },
+      {
+        romaji: 'so',
+        hiragana: 'そ',
+        katakana: 'ソ'
+      }
     ],
     dakuten: [
-      { romaji: 'za', hiragana: 'ざ', katakana: 'ザ' },
-      { romaji: 'ji', hiragana: 'じ', katakana: 'ジ' },
-      { romaji: 'zu', hiragana: 'ず', katakana: 'ズ' },
-      { romaji: 'ze', hiragana: 'ぜ', katakana: 'ゼ' },
-      { romaji: 'zo', hiragana: 'ぞ', katakana: 'ゾ' }
+      {
+        romaji: 'za',
+        hiragana: 'ざ',
+        katakana: 'ザ'
+      },
+      {
+        romaji: 'ji',
+        hiragana: 'じ',
+        katakana: 'ジ'
+      },
+      {
+        romaji: 'zu',
+        hiragana: 'ず',
+        katakana: 'ズ'
+      },
+      {
+        romaji: 'ze',
+        hiragana: 'ぜ',
+        katakana: 'ゼ'
+      },
+      {
+        romaji: 'zo',
+        hiragana: 'ぞ',
+        katakana: 'ゾ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'ta', hiragana: 'た', katakana: 'タ' },
-      { romaji: 'chi', hiragana: 'ち', katakana: 'チ' },
-      { romaji: 'tsu', hiragana: 'つ', katakana: 'ツ' },
-      { romaji: 'te', hiragana: 'て', katakana: 'テ' },
-      { romaji: 'to', hiragana: 'と', katakana: 'ト' }
+      {
+        romaji: 'ta',
+        hiragana: 'た',
+        katakana: 'タ'
+      },
+      {
+        romaji: 'chi',
+        hiragana: 'ち',
+        katakana: 'チ'
+      },
+      {
+        romaji: 'tsu',
+        hiragana: 'つ',
+        katakana: 'ツ'
+      },
+      {
+        romaji: 'te',
+        hiragana: 'て',
+        katakana: 'テ'
+      },
+      {
+        romaji: 'to',
+        hiragana: 'と',
+        katakana: 'ト'
+      }
     ],
     dakuten: [
-      { romaji: 'da', hiragana: 'だ', katakana: 'ダ' },
-      { romaji: 'ji', hiragana: 'ぢ', katakana: 'ヂ' },
-      { romaji: 'zu', hiragana: 'づ', katakana: 'ヅ' },
-      { romaji: 'de', hiragana: 'で', katakana: 'デ' },
-      { romaji: 'do', hiragana: 'ど', katakana: 'ド' }
+      {
+        romaji: 'da',
+        hiragana: 'だ',
+        katakana: 'ダ'
+      },
+      {
+        romaji: 'ji',
+        hiragana: 'ぢ',
+        katakana: 'ヂ'
+      },
+      {
+        romaji: 'zu',
+        hiragana: 'づ',
+        katakana: 'ヅ'
+      },
+      {
+        romaji: 'de',
+        hiragana: 'で',
+        katakana: 'デ'
+      },
+      {
+        romaji: 'do',
+        hiragana: 'ど',
+        katakana: 'ド'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'na', hiragana: 'な', katakana: 'ナ' },
-      { romaji: 'ni', hiragana: 'に', katakana: 'ニ' },
-      { romaji: 'nu', hiragana: 'ぬ', katakana: 'ヌ' },
-      { romaji: 'ne', hiragana: 'ね', katakana: 'ネ' },
-      { romaji: 'no', hiragana: 'の', katakana: 'ノ' }
+      {
+        romaji: 'na',
+        hiragana: 'な',
+        katakana: 'ナ'
+      },
+      {
+        romaji: 'ni',
+        hiragana: 'に',
+        katakana: 'ニ'
+      },
+      {
+        romaji: 'nu',
+        hiragana: 'ぬ',
+        katakana: 'ヌ'
+      },
+      {
+        romaji: 'ne',
+        hiragana: 'ね',
+        katakana: 'ネ'
+      },
+      {
+        romaji: 'no',
+        hiragana: 'の',
+        katakana: 'ノ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'ha', hiragana: 'は', katakana: 'ハ' },
-      { romaji: 'hi', hiragana: 'ひ', katakana: 'ヒ' },
-      { romaji: 'fu', hiragana: 'ふ', katakana: 'フ' },
-      { romaji: 'he', hiragana: 'へ', katakana: 'ヘ' },
-      { romaji: 'ho', hiragana: 'ほ', katakana: 'ホ' }
+      {
+        romaji: 'ha',
+        hiragana: 'は',
+        katakana: 'ハ'
+      },
+      {
+        romaji: 'hi',
+        hiragana: 'ひ',
+        katakana: 'ヒ'
+      },
+      {
+        romaji: 'fu',
+        hiragana: 'ふ',
+        katakana: 'フ'
+      },
+      {
+        romaji: 'he',
+        hiragana: 'へ',
+        katakana: 'ヘ'
+      },
+      {
+        romaji: 'ho',
+        hiragana: 'ほ',
+        katakana: 'ホ'
+      }
     ],
     dakuten: [
-      { romaji: 'ba', hiragana: 'ば', katakana: 'バ' },
-      { romaji: 'bi', hiragana: 'び', katakana: 'ビ' },
-      { romaji: 'bu', hiragana: 'ぶ', katakana: 'ブ' },
-      { romaji: 'be', hiragana: 'べ', katakana: 'ベ' },
-      { romaji: 'bo', hiragana: 'ぼ', katakana: 'ボ' }
+      {
+        romaji: 'ba',
+        hiragana: 'ば',
+        katakana: 'バ'
+      },
+      {
+        romaji: 'bi',
+        hiragana: 'び',
+        katakana: 'ビ'
+      },
+      {
+        romaji: 'bu',
+        hiragana: 'ぶ',
+        katakana: 'ブ'
+      },
+      {
+        romaji: 'be',
+        hiragana: 'べ',
+        katakana: 'ベ'
+      },
+      {
+        romaji: 'bo',
+        hiragana: 'ぼ',
+        katakana: 'ボ'
+      }
     ],
     handakuten: [
-      { romaji: 'pa', hiragana: 'ぱ', katakana: 'パ' },
-      { romaji: 'pi', hiragana: 'ぴ', katakana: 'ピ' },
-      { romaji: 'pu', hiragana: 'ぷ', katakana: 'プ' },
-      { romaji: 'pe', hiragana: 'ぺ', katakana: 'ペ' },
-      { romaji: 'po', hiragana: 'ぽ', katakana: 'ポ' }
+      {
+        romaji: 'pa',
+        hiragana: 'ぱ',
+        katakana: 'パ'
+      },
+      {
+        romaji: 'pi',
+        hiragana: 'ぴ',
+        katakana: 'ピ'
+      },
+      {
+        romaji: 'pu',
+        hiragana: 'ぷ',
+        katakana: 'プ'
+      },
+      {
+        romaji: 'pe',
+        hiragana: 'ぺ',
+        katakana: 'ペ'
+      },
+      {
+        romaji: 'po',
+        hiragana: 'ぽ',
+        katakana: 'ポ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'ma', hiragana: 'ま', katakana: 'マ' },
-      { romaji: 'mi', hiragana: 'み', katakana: 'ミ' },
-      { romaji: 'mu', hiragana: 'む', katakana: 'ム' },
-      { romaji: 'me', hiragana: 'め', katakana: 'メ' },
-      { romaji: 'mo', hiragana: 'も', katakana: 'モ' }
+      {
+        romaji: 'ma',
+        hiragana: 'ま',
+        katakana: 'マ'
+      },
+      {
+        romaji: 'mi',
+        hiragana: 'み',
+        katakana: 'ミ'
+      },
+      {
+        romaji: 'mu',
+        hiragana: 'む',
+        katakana: 'ム'
+      },
+      {
+        romaji: 'me',
+        hiragana: 'め',
+        katakana: 'メ'
+      },
+      {
+        romaji: 'mo',
+        hiragana: 'も',
+        katakana: 'モ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'ya', hiragana: 'や', katakana: 'ヤ' },
+      {
+        romaji: 'ya',
+        hiragana: 'や',
+        katakana: 'ヤ'
+      },
       null,
-      { romaji: 'yu', hiragana: 'ゆ', katakana: 'ユ' },
+      {
+        romaji: 'yu',
+        hiragana: 'ゆ',
+        katakana: 'ユ'
+      },
       null,
-      { romaji: 'yo', hiragana: 'よ', katakana: 'ヨ' }
+      {
+        romaji: 'yo',
+        hiragana: 'よ',
+        katakana: 'ヨ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'ra', hiragana: 'ら', katakana: 'ラ' },
-      { romaji: 'ri', hiragana: 'り', katakana: 'リ' },
-      { romaji: 'ru', hiragana: 'る', katakana: 'ル' },
-      { romaji: 're', hiragana: 'れ', katakana: 'レ' },
-      { romaji: 'ro', hiragana: 'ろ', katakana: 'ロ' }
+      {
+        romaji: 'ra',
+        hiragana: 'ら',
+        katakana: 'ラ'
+      },
+      {
+        romaji: 'ri',
+        hiragana: 'り',
+        katakana: 'リ'
+      },
+      {
+        romaji: 'ru',
+        hiragana: 'る',
+        katakana: 'ル'
+      },
+      {
+        romaji: 're',
+        hiragana: 'れ',
+        katakana: 'レ'
+      },
+      {
+        romaji: 'ro',
+        hiragana: 'ろ',
+        katakana: 'ロ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'wa', hiragana: 'わ', katakana: 'ワ' },
+      {
+        romaji: 'wa',
+        hiragana: 'わ',
+        katakana: 'ワ'
+      },
       null,
       null,
       null,
-      { romaji: 'wo', hiragana: 'を', katakana: 'ヲ' }
+      {
+        romaji: 'wo',
+        hiragana: 'を',
+        katakana: 'ヲ'
+      }
     ]
   },
   {
-    seion: [{ romaji: 'n', hiragana: 'ん', katakana: 'ン' }, null, null, null, null]
+    seion: [
+      {
+        romaji: 'n',
+        hiragana: 'ん',
+        katakana: 'ン'
+      },
+      null,
+      null,
+      null,
+      null
+    ]
   }
 ];
 
 const bilingualYoonRows: BilingualChartRow[] = [
   {
     seion: [
-      { romaji: 'kya', hiragana: 'きゃ', katakana: 'キャ' },
+      {
+        romaji: 'kya',
+        hiragana: 'きゃ',
+        katakana: 'キャ'
+      },
       null,
-      { romaji: 'kyu', hiragana: 'きゅ', katakana: 'キュ' },
+      {
+        romaji: 'kyu',
+        hiragana: 'きゅ',
+        katakana: 'キュ'
+      },
       null,
-      { romaji: 'kyo', hiragana: 'きょ', katakana: 'キョ' }
+      {
+        romaji: 'kyo',
+        hiragana: 'きょ',
+        katakana: 'キョ'
+      }
     ],
     dakuten: [
-      { romaji: 'gya', hiragana: 'ぎゃ', katakana: 'ギャ' },
+      {
+        romaji: 'gya',
+        hiragana: 'ぎゃ',
+        katakana: 'ギャ'
+      },
       null,
-      { romaji: 'gyu', hiragana: 'ぎゅ', katakana: 'ギュ' },
+      {
+        romaji: 'gyu',
+        hiragana: 'ぎゅ',
+        katakana: 'ギュ'
+      },
       null,
-      { romaji: 'gyo', hiragana: 'ぎょ', katakana: 'ギョ' }
+      {
+        romaji: 'gyo',
+        hiragana: 'ぎょ',
+        katakana: 'ギョ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'sha', hiragana: 'しゃ', katakana: 'シャ' },
+      {
+        romaji: 'sha',
+        hiragana: 'しゃ',
+        katakana: 'シャ'
+      },
       null,
-      { romaji: 'shu', hiragana: 'しゅ', katakana: 'シュ' },
+      {
+        romaji: 'shu',
+        hiragana: 'しゅ',
+        katakana: 'シュ'
+      },
       null,
-      { romaji: 'sho', hiragana: 'しょ', katakana: 'ショ' }
+      {
+        romaji: 'sho',
+        hiragana: 'しょ',
+        katakana: 'ショ'
+      }
     ],
     dakuten: [
-      { romaji: 'ja', hiragana: 'じゃ', katakana: 'ジャ' },
+      {
+        romaji: 'ja',
+        hiragana: 'じゃ',
+        katakana: 'ジャ'
+      },
       null,
-      { romaji: 'ju', hiragana: 'じゅ', katakana: 'ジュ' },
+      {
+        romaji: 'ju',
+        hiragana: 'じゅ',
+        katakana: 'ジュ'
+      },
       null,
-      { romaji: 'jo', hiragana: 'じょ', katakana: 'ジョ' }
+      {
+        romaji: 'jo',
+        hiragana: 'じょ',
+        katakana: 'ジョ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'cha', hiragana: 'ちゃ', katakana: 'チャ' },
+      {
+        romaji: 'cha',
+        hiragana: 'ちゃ',
+        katakana: 'チャ'
+      },
       null,
-      { romaji: 'chu', hiragana: 'ちゅ', katakana: 'チュ' },
+      {
+        romaji: 'chu',
+        hiragana: 'ちゅ',
+        katakana: 'チュ'
+      },
       null,
-      { romaji: 'cho', hiragana: 'ちょ', katakana: 'チョ' }
+      {
+        romaji: 'cho',
+        hiragana: 'ちょ',
+        katakana: 'チョ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'nya', hiragana: 'にゃ', katakana: 'ニャ' },
+      {
+        romaji: 'nya',
+        hiragana: 'にゃ',
+        katakana: 'ニャ'
+      },
       null,
-      { romaji: 'nyu', hiragana: 'にゅ', katakana: 'ニュ' },
+      {
+        romaji: 'nyu',
+        hiragana: 'にゅ',
+        katakana: 'ニュ'
+      },
       null,
-      { romaji: 'nyo', hiragana: 'にょ', katakana: 'ニョ' }
+      {
+        romaji: 'nyo',
+        hiragana: 'にょ',
+        katakana: 'ニョ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'hya', hiragana: 'ひゃ', katakana: 'ヒャ' },
+      {
+        romaji: 'hya',
+        hiragana: 'ひゃ',
+        katakana: 'ヒャ'
+      },
       null,
-      { romaji: 'hyu', hiragana: 'ひゅ', katakana: 'ヒュ' },
+      {
+        romaji: 'hyu',
+        hiragana: 'ひゅ',
+        katakana: 'ヒュ'
+      },
       null,
-      { romaji: 'hyo', hiragana: 'ひょ', katakana: 'ヒョ' }
+      {
+        romaji: 'hyo',
+        hiragana: 'ひょ',
+        katakana: 'ヒョ'
+      }
     ],
     dakuten: [
-      { romaji: 'bya', hiragana: 'びゃ', katakana: 'ビャ' },
+      {
+        romaji: 'bya',
+        hiragana: 'びゃ',
+        katakana: 'ビャ'
+      },
       null,
-      { romaji: 'byu', hiragana: 'びゅ', katakana: 'ビュ' },
+      {
+        romaji: 'byu',
+        hiragana: 'びゅ',
+        katakana: 'ビュ'
+      },
       null,
-      { romaji: 'byo', hiragana: 'びょ', katakana: 'ビョ' }
+      {
+        romaji: 'byo',
+        hiragana: 'びょ',
+        katakana: 'ビョ'
+      }
     ],
     handakuten: [
-      { romaji: 'pya', hiragana: 'ぴゃ', katakana: 'ピャ' },
+      {
+        romaji: 'pya',
+        hiragana: 'ぴゃ',
+        katakana: 'ピャ'
+      },
       null,
-      { romaji: 'pyu', hiragana: 'ぴゅ', katakana: 'ピュ' },
+      {
+        romaji: 'pyu',
+        hiragana: 'ぴゅ',
+        katakana: 'ピュ'
+      },
       null,
-      { romaji: 'pyo', hiragana: 'ぴょ', katakana: 'ピョ' }
+      {
+        romaji: 'pyo',
+        hiragana: 'ぴょ',
+        katakana: 'ピョ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'mya', hiragana: 'みゃ', katakana: 'ミャ' },
+      {
+        romaji: 'mya',
+        hiragana: 'みゃ',
+        katakana: 'ミャ'
+      },
       null,
-      { romaji: 'myu', hiragana: 'みゅ', katakana: 'ミュ' },
+      {
+        romaji: 'myu',
+        hiragana: 'みゅ',
+        katakana: 'ミュ'
+      },
       null,
-      { romaji: 'myo', hiragana: 'みょ', katakana: 'ミョ' }
+      {
+        romaji: 'myo',
+        hiragana: 'みょ',
+        katakana: 'ミョ'
+      }
     ]
   },
   {
     seion: [
-      { romaji: 'rya', hiragana: 'りゃ', katakana: 'リャ' },
+      {
+        romaji: 'rya',
+        hiragana: 'りゃ',
+        katakana: 'リャ'
+      },
       null,
-      { romaji: 'ryu', hiragana: 'りゅ', katakana: 'リュ' },
+      {
+        romaji: 'ryu',
+        hiragana: 'りゅ',
+        katakana: 'リュ'
+      },
       null,
-      { romaji: 'ryo', hiragana: 'りょ', katakana: 'リョ' }
+      {
+        romaji: 'ryo',
+        hiragana: 'りょ',
+        katakana: 'リョ'
+      }
     ]
   }
 ];
@@ -271,7 +694,12 @@ function toChartRows(
   script: 'hiragana' | 'katakana'
 ): AlphabetChartRow[] {
   const mapCell = (value: BilingualCell | null) =>
-    value ? { char: value[script], romaji: value.romaji } : null;
+    value
+      ? {
+          char: value[script],
+          romaji: value.romaji
+        }
+      : null;
 
   const mapRow = (row: (BilingualCell | null)[] | undefined) => row?.map(mapCell);
 
@@ -381,9 +809,9 @@ export type ExerciseOverviewScope = 'all' | 'seion' | 'dakuten' | 'handakuten' |
 
 export type ExerciseRowScope = Exclude<ExerciseScope, ExerciseOverviewScope>;
 
-export type AlphabetRowOption = {
+export type AlphabetRowOption<T = string> = {
   value: ExerciseScope;
-  label: string;
+  label: T;
 };
 
 function getRowName(row: BilingualChartRow) {
@@ -404,7 +832,10 @@ function formatRowLabel(row: BilingualChartRow, t: TranslateFn): string {
     return t('exercise.rowDefault');
   }
 
-  return t('exercise.rowLabel', { name, char: first.hiragana });
+  return t('exercise.rowLabel', {
+    name,
+    char: first.hiragana
+  });
 }
 
 /** Title-case the leading romaji of a row's first cell (e.g. "ga" -> "Ga"). */
@@ -429,7 +860,10 @@ function formatVoicedRowLabel(
     return t('exercise.rowDefault');
   }
 
-  return t('exercise.rowLabel', { name, char: first.hiragana });
+  return t('exercise.rowLabel', {
+    name,
+    char: first.hiragana
+  });
 }
 
 function formatYoonRowLabel(row: BilingualChartRow, t: TranslateFn): string {
@@ -440,7 +874,10 @@ function formatYoonRowLabel(row: BilingualChartRow, t: TranslateFn): string {
     return t('exercise.yoonRowDefault');
   }
 
-  return t('exercise.rowLabel', { name, char: first.hiragana });
+  return t('exercise.rowLabel', {
+    name,
+    char: first.hiragana
+  });
 }
 
 function formatYoonVoicedRowLabel(
@@ -456,16 +893,34 @@ function formatYoonVoicedRowLabel(
     return t('exercise.yoonRowDefault');
   }
 
-  return t('exercise.rowLabel', { name, char: first.hiragana });
+  return t('exercise.rowLabel', {
+    name,
+    char: first.hiragana
+  });
 }
 
 export function getExerciseOverviewScopeOptions(t: TranslateFn): AlphabetRowOption[] {
   return [
-    { value: 'seion', label: t('exercise.scopeSeion') },
-    { value: 'dakuten', label: t('exercise.scopeDakuten') },
-    { value: 'handakuten', label: t('exercise.scopeHandakuten') },
-    { value: 'yoon', label: t('exercise.scopeYoon') },
-    { value: 'all', label: t('exercise.scopeAll') }
+    {
+      value: 'seion',
+      label: t('exercise.scopeSeion')
+    },
+    {
+      value: 'dakuten',
+      label: t('exercise.scopeDakuten')
+    },
+    {
+      value: 'handakuten',
+      label: t('exercise.scopeHandakuten')
+    },
+    {
+      value: 'yoon',
+      label: t('exercise.scopeYoon')
+    },
+    {
+      value: 'all',
+      label: t('exercise.scopeAll')
+    }
   ];
 }
 
@@ -473,7 +928,10 @@ export function getExerciseRowScopeOptions(t: TranslateFn): AlphabetRowOption[] 
   return [
     ...bilingualChartRows.flatMap((row, index) => {
       const options: AlphabetRowOption[] = [
-        { value: `row-${index}`, label: formatRowLabel(row, t) }
+        {
+          value: `row-${index}`,
+          label: formatRowLabel(row, t)
+        }
       ];
 
       if (row.dakuten) {
@@ -494,7 +952,10 @@ export function getExerciseRowScopeOptions(t: TranslateFn): AlphabetRowOption[] 
     }),
     ...bilingualYoonRows.flatMap((row, index) => {
       const options: AlphabetRowOption[] = [
-        { value: `yoon-row-${index}`, label: formatYoonRowLabel(row, t) }
+        {
+          value: `yoon-row-${index}`,
+          label: formatYoonRowLabel(row, t)
+        }
       ];
 
       if (row.dakuten) {
@@ -555,7 +1016,11 @@ function parseRowScope(scope: ExerciseRowScope): ParsedRowScope | null {
   const seionPlain = scope.match(/^row-(\d+)$/);
 
   if (seionPlain) {
-    return { family: 'seion', index: Number(seionPlain[1]), variant: 'plain' };
+    return {
+      family: 'seion',
+      index: Number(seionPlain[1]),
+      variant: 'plain'
+    };
   }
 
   const seionVoiced = scope.match(/^row-(\d+)-(dakuten|handakuten)$/);
@@ -571,7 +1036,11 @@ function parseRowScope(scope: ExerciseRowScope): ParsedRowScope | null {
   const yoonPlain = scope.match(/^yoon-row-(\d+)$/);
 
   if (yoonPlain) {
-    return { family: 'yoon', index: Number(yoonPlain[1]), variant: 'plain' };
+    return {
+      family: 'yoon',
+      index: Number(yoonPlain[1]),
+      variant: 'plain'
+    };
   }
 
   const yoonVoiced = scope.match(/^yoon-row-(\d+)-(dakuten|handakuten)$/);
@@ -821,26 +1290,110 @@ export function getAlphabetItems(
   return getRowScopeItems(rows, scope);
 }
 
-export type ChouonExample = {
+export type ChouonExample<T = string> = {
   jp: string;
   romaji: string;
-  meaning: string;
+  meaning: T;
 };
 
-export const katakanaChouonExamples: ChouonExample[] = [
-  { jp: 'コーヒー', romaji: 'kōhī', meaning: 'cà phê' },
-  { jp: 'ケーキ', romaji: 'kēki', meaning: 'bánh ngọt' },
-  { jp: 'スーパー', romaji: 'sūpā', meaning: 'siêu thị' },
-  { jp: 'ノート', romaji: 'nōto', meaning: 'vở/sổ' },
-  { jp: 'メール', romaji: 'mēru', meaning: 'email' },
-  { jp: 'テーブル', romaji: 'tēburu', meaning: 'bàn' }
+export const katakanaChouonExamples: ChouonExample<Bilingual>[] = [
+  {
+    jp: 'コーヒー',
+    romaji: 'kōhī',
+    meaning: {
+      vi: 'cà phê',
+      en: 'coffee'
+    }
+  },
+  {
+    jp: 'ケーキ',
+    romaji: 'kēki',
+    meaning: {
+      vi: 'bánh ngọt',
+      en: 'cake'
+    }
+  },
+  {
+    jp: 'スーパー',
+    romaji: 'sūpā',
+    meaning: {
+      vi: 'siêu thị',
+      en: 'supermarket'
+    }
+  },
+  {
+    jp: 'ノート',
+    romaji: 'nōto',
+    meaning: {
+      vi: 'vở/sổ',
+      en: 'notebook'
+    }
+  },
+  {
+    jp: 'メール',
+    romaji: 'mēru',
+    meaning: {
+      vi: 'email',
+      en: 'email'
+    }
+  },
+  {
+    jp: 'テーブル',
+    romaji: 'tēburu',
+    meaning: {
+      vi: 'bàn',
+      en: 'table'
+    }
+  }
 ];
 
-export const hiraganaChouonExamples: ChouonExample[] = [
-  { jp: 'おかあさん', romaji: 'okāsan', meaning: 'mẹ' },
-  { jp: 'おにいさん', romaji: 'onīsan', meaning: 'anh trai' },
-  { jp: 'くうき', romaji: 'kūki', meaning: 'không khí' },
-  { jp: 'おねえさん', romaji: 'onēsan', meaning: 'chị gái' },
-  { jp: 'おとうさん', romaji: 'otōsan', meaning: 'bố' },
-  { jp: 'おはよう', romaji: 'ohayō', meaning: 'chào buổi sáng' }
+export const hiraganaChouonExamples: ChouonExample<Bilingual>[] = [
+  {
+    jp: 'おかあさん',
+    romaji: 'okāsan',
+    meaning: {
+      vi: 'mẹ',
+      en: 'mother'
+    }
+  },
+  {
+    jp: 'おにいさん',
+    romaji: 'onīsan',
+    meaning: {
+      vi: 'anh trai',
+      en: 'older brother'
+    }
+  },
+  {
+    jp: 'くうき',
+    romaji: 'kūki',
+    meaning: {
+      vi: 'không khí',
+      en: 'air'
+    }
+  },
+  {
+    jp: 'おねえさん',
+    romaji: 'onēsan',
+    meaning: {
+      vi: 'chị gái',
+      en: 'older sister'
+    }
+  },
+  {
+    jp: 'おとうさん',
+    romaji: 'otōsan',
+    meaning: {
+      vi: 'bố',
+      en: 'father'
+    }
+  },
+  {
+    jp: 'おはよう',
+    romaji: 'ohayō',
+    meaning: {
+      vi: 'chào buổi sáng',
+      en: 'good morning'
+    }
+  }
 ];
