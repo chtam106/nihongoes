@@ -199,22 +199,6 @@ export const course = {
     vi: 'Viết câu',
     en: 'Sentence writing'
   },
-  sentenceWritingPlaceholder: {
-    vi: 'Viết bằng tiếng Nhật',
-    en: 'Write in Japanese'
-  },
-  sentenceWritingMode: {
-    vi: 'Cách làm',
-    en: 'How to answer'
-  },
-  sentenceWritingModeHand: {
-    vi: 'Viết tay',
-    en: 'Handwriting'
-  },
-  sentenceWritingModeType: {
-    vi: 'Gõ phím',
-    en: 'Typing'
-  },
   startSentences: {
     vi: 'Viết câu',
     en: 'Sentence writing'
@@ -270,30 +254,6 @@ export const course = {
   retryMisses: {
     vi: 'Làm lại câu chưa đúng',
     en: 'Retry the missed ones'
-  },
-  sentenceWritingGotIt: {
-    vi: 'Đúng rồi',
-    en: 'I got it'
-  },
-  sentenceWritingMissed: {
-    vi: 'Chưa đúng',
-    en: 'Not quite'
-  },
-  sentenceWritingMisses: {
-    vi: 'Câu chưa đúng',
-    en: 'Sentences to review'
-  },
-  sentenceWritingCheck: {
-    vi: 'Submit',
-    en: 'Submit'
-  },
-  sentenceWritingWrong: {
-    vi: 'Chưa đúng. Đáp án:',
-    en: 'Not quite. The answer:'
-  },
-  sentenceWritingNext: {
-    vi: 'Câu tiếp theo',
-    en: 'Next sentence'
   },
   readingBackToPassage: {
     vi: 'Xem lại đoạn văn',

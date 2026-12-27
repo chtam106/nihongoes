@@ -20,27 +20,6 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: "Do you want a new car? ...No, I don't."
           },
           ja: '{新|あたら}しい{車|くるま}が{欲|ほ}しいですか？……いいえ、{欲|ほ}しくないです。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi muốn có một quyển sách mỹ thuật.',
-            en: 'I want an art book.'
-          },
-          ja: '{美|び}{術|じゅつ}の{本|ほん}が{欲|ほ}しいです。'
-        },
-        {
-          prompt: {
-            vi: 'Anh muốn có gì?',
-            en: 'What do you want?'
-          },
-          ja: '{何|なに}が{欲|ほ}しいですか？'
-        },
-        {
-          prompt: {
-            vi: 'Tôi muốn có một chiếc máy ảnh mới.',
-            en: 'I want a new camera.'
-          },
-          ja: '{新|あたら}しいカメラが{欲|ほ}しいです。'
         }
       ]
     },
@@ -49,31 +28,10 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi muốn chơi với con.',
-            en: 'I want to play with my child.'
-          },
-          ja: '{子|こ}どもと{遊|あそ}びたいです。'
-        },
-        {
-          prompt: {
             vi: 'Nóng quá nhỉ. Tôi muốn bơi ở biển.',
             en: "It's hot, isn't it? I want to swim in the sea."
           },
           ja: '{暑|あつ}いですね。{海|うみ}で{泳|およ}ぎたいです。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi muốn gặp gia đình.',
-            en: 'I want to see my family. (use 会います)'
-          },
-          ja: '{家|か}{族|ぞく}に{会|あ}いたいです。'
-        },
-        {
-          prompt: {
-            vi: 'Anh muốn kết hôn khi nào?',
-            en: 'When do you want to get married?'
-          },
-          ja: 'いつ{結|けっ}{婚|こん}したいですか？'
         },
         {
           prompt: {
@@ -90,13 +48,6 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi ra bể bơi để bơi.',
-            en: "I'm going to the pool to swim."
-          },
-          ja: 'プールへ{泳|およ}ぎに{行|い}きます。'
-        },
-        {
-          prompt: {
             vi: 'Tôi ra sông câu cá.',
             en: "I'm going to the river to fish."
           },
@@ -104,24 +55,10 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi đi Hokkaido trượt tuyết.',
-            en: "I'm going to Hokkaido to ski."
-          },
-          ja: '{北|ほっ}{海|かい}{道|どう}へスキーに{行|い}きます。'
-        },
-        {
-          prompt: {
             vi: 'Tôi ra sân bay đón bạn tôi.',
             en: "I'm going to the airport to pick up a friend."
           },
           ja: '{空|くう}{港|こう}へ{友|とも}{達|だち}を{迎|むか}えに{行|い}きます。'
-        },
-        {
-          prompt: {
-            vi: 'Khoảng 3 giờ tôi ra công viên đi dạo.',
-            en: "I'm going to the park for a walk at around 3 o'clock."
-          },
-          ja: '{３|さん}{時|じ}ごろ、{公|こう}{園|えん}へ{散|さん}{歩|ぽ}に{行|い}きます。'
         }
       ]
     },
@@ -142,27 +79,6 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'I want to eat something.'
           },
           ja: '{何|なに}か{食|た}べたいです。'
-        },
-        {
-          prompt: {
-            vi: 'Sáng nay anh có ăn gì không?',
-            en: 'Did you eat something this morning?'
-          },
-          ja: 'けさ{何|なに}か{食|た}べましたか？'
-        },
-        {
-          prompt: {
-            vi: 'Tôi muốn đi đâu đó.',
-            en: 'I want to go somewhere.'
-          },
-          ja: 'どこか{行|い}きたいです。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi muốn mua gì đó.',
-            en: 'I want to buy something.'
-          },
-          ja: '{何|なに}か{買|か}いたいです。'
         }
       ]
     },
@@ -178,31 +94,10 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Gia đình anh/chị có khỏe không ạ?',
-            en: 'How is your family? (polite)'
-          },
-          ja: 'ご{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？'
-        },
-        {
-          prompt: {
             vi: 'Chồng chị có khỏe không ạ?',
             en: 'How is your husband? (polite)'
           },
           ja: 'ご{主|しゅ}{人|じん}はお{元|げん}{気|き}ですか？'
-        },
-        {
-          prompt: {
-            vi: 'Anh chị em của anh cũng là sinh viên ạ?',
-            en: 'Are your brothers and sisters students too? (polite)'
-          },
-          ja: 'ご{兄|きょう}{弟|だい}も{学|がく}{生|せい}ですか？'
-        },
-        {
-          prompt: {
-            vi: 'Chồng chị là nhân viên công ty ạ?',
-            en: 'Is your husband a company employee? (polite)'
-          },
-          ja: 'ご{主|しゅ}{人|じん}は{会|かい}{社|しゃ}{員|いん}ですか？'
         }
       ]
     }

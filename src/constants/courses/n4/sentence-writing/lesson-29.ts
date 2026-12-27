@@ -15,45 +15,10 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Siêu thị đang đóng cửa nên mình mua ở cửa hàng tiện lợi nhé.',
-            en: "The supermarket is closed, so let's buy it at a convenience store."
-          },
-          ja: 'スーパーは{閉|し}まっていますから、コンビニで{買|か}いましょう。'
-        },
-        {
-          prompt: {
-            vi: 'Đèn phòng họp đang sáng nên anh tắt đi nhé.',
-            en: 'The light in the meeting room is on, so please turn it off.'
-          },
-          ja: '{会|かい}{議|ぎ}{室|しつ}の{電|でん}{気|き}がついていますから、{消|け}してください。'
-        },
-        {
-          prompt: {
-            vi: 'Đèn phòng bên cạnh đang tắt.',
-            en: 'The light in the next room is off.'
-          },
-          ja: '{隣|となり}の{部|へ}{屋|や}の{電|でん}{気|き}が{消|き}えています。'
-        },
-        {
-          prompt: {
             vi: 'Cái ghế này bị hỏng nên anh đừng ngồi nhé.',
             en: "This chair is broken, so please don't sit on it."
           },
           ja: 'このいすは{壊|こわ}れていますから、{座|すわ}らないでください。'
-        },
-        {
-          prompt: {
-            vi: 'Cái túi này bị rách nên cho tôi cái mới nhé.',
-            en: 'This bag is torn, so please give me a new one.'
-          },
-          ja: 'この{袋|ふくろ}は{破|やぶ}れていますから、{新|あたら}しいのをください。'
-        },
-        {
-          prompt: {
-            vi: 'Áo sơ mi của anh bị bung cúc kìa.',
-            en: 'A button on your shirt has come off.'
-          },
-          ja: 'シャツのボタンが{外|はず}れていますよ。'
         }
       ]
     },
@@ -69,45 +34,10 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Trong bài phát biểu tôi lỡ nói nhầm tên giám đốc.',
-            en: "I got the company president's name wrong in my speech. (with regret)"
-          },
-          ja: 'スピーチで{社|しゃ}{長|ちょう}の{名|な}{前|まえ}をまちがえてしまいました。'
-        },
-        {
-          prompt: {
-            vi: 'Giấy tờ bị bẩn mất rồi.',
-            en: 'Oh no, the documents got dirty. (with regret)'
-          },
-          ja: '{書|しょ}{類|るい}が{汚|よご}れてしまいました。'
-        },
-        {
-          prompt: {
-            vi: 'Kính cửa sổ thì tôi đã lau xong rồi.',
-            en: "I've already finished wiping the window glass."
-          },
-          ja: '{窓|まど}のガラスはもうふいてしまいました。'
-        },
-        {
-          prompt: {
             vi: 'Chậm nhất là thứ bảy tôi sẽ dọn xong phòng.',
             en: "I'll finish tidying my room by Saturday."
           },
           ja: '{土|ど}{曜|よう}{日|び}までに{部|へ}{屋|や}を{片|かた}づけてしまいます。'
-        },
-        {
-          prompt: {
-            vi: 'Giá sách bị đổ mất rồi.',
-            en: 'Oh no, the bookshelf fell over. (with regret)'
-          },
-          ja: '{本|ほん}{棚|だな}が{倒|たお}れてしまいました。'
-        },
-        {
-          prompt: {
-            vi: 'Cuốn sách này tôi đọc xong rồi.',
-            en: "I've already finished reading this book."
-          },
-          ja: 'この{本|ほん}はもう{読|よ}んでしまいました。'
         }
       ]
     },
@@ -127,27 +57,6 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'A friend of mine is coming to Japan next week.'
           },
           ja: '{来|らい}{週|しゅう}、{友|とも}{達|だち}が{日|に}{本|ほん}に{来|き}ます。'
-        },
-        {
-          prompt: {
-            vi: 'Họp xong là tôi về nhà ngay.',
-            en: "When the meeting is over, I'll go home right away."
-          },
-          ja: '{会|かい}{議|ぎ}が{終|お}わったら、すぐ{家|うち}に{帰|かえ}ります。'
-        },
-        {
-          prompt: {
-            vi: 'Tháng sau tôi về nước.',
-            en: "I'm going back to my home country next month."
-          },
-          ja: '{来|らい}{月|げつ}、{国|くに}に{帰|かえ}ります。'
-        },
-        {
-          prompt: {
-            vi: 'Hôm qua tôi đi bệnh viện.',
-            en: 'I went to the hospital yesterday.'
-          },
-          ja: 'きのう{病|びょう}{院|いん}に{行|い}きました。'
         }
       ]
     },
@@ -167,47 +76,12 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Is that book difficult? (asked after hearing "I bought a book yesterday.")'
           },
           ja: 'その{本|ほん}は{難|むずか}しいですか？'
-        },
-        {
-          prompt: {
-            vi: 'Thế thì may quá nhỉ. (đáp lại câu "Tôi tìm thấy ví rồi.")',
-            en: 'That\'s good to hear. (in reply to "I found my wallet."; use それ)'
-          },
-          ja: 'それはよかったですね。'
-        },
-        {
-          prompt: {
-            vi: 'Anh tìm kỹ lại một lần nữa đi. ...Vâng, tôi sẽ làm vậy.',
-            en: "Please look carefully one more time. ...Yes, I'll do that."
-          },
-          ja: 'もう{一|いち}{度|ど}よく{探|さが}してください。……はい、そうします。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi cũng biết người đó. (đáp lại câu "Hôm qua tôi gặp thầy Watt.")',
-            en: 'I know that person too. (in reply to "I met Mr. Watt yesterday.")'
-          },
-          ja: '{私|わたし}もその{人|ひと}を{知|し}っています。'
         }
       ]
     },
     {
       pattern: 'ありました',
       items: [
-        {
-          prompt: {
-            vi: 'Tìm thấy rồi đấy.',
-            en: 'I found it. (telling someone the news)'
-          },
-          ja: 'ありましたよ。'
-        },
-        {
-          prompt: {
-            vi: 'Tìm thấy ở trong cặp rồi.',
-            en: 'I found it in my bag.'
-          },
-          ja: 'かばんの{中|なか}にありました。'
-        },
         {
           prompt: {
             vi: 'Ôi, may quá. Tìm thấy ở đồn cảnh sát rồi.',
@@ -221,13 +95,6 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Where did you find your glasses?'
           },
           ja: '{眼|め}{鏡|がね}はどこにありましたか？'
-        },
-        {
-          prompt: {
-            vi: 'Không, không tìm thấy ví.',
-            en: "No, I didn't find my wallet."
-          },
-          ja: 'いいえ、{財|さい}{布|ふ}はありませんでした。'
         }
       ]
     },
@@ -247,27 +114,6 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Is there a police box somewhere? (use どこか)'
           },
           ja: 'どこかに{交|こう}{番|ばん}がありますか？'
-        },
-        {
-          prompt: {
-            vi: 'Tôi để quên cặp ở đâu đó mất rồi.',
-            en: "I've left my bag somewhere. (with regret)"
-          },
-          ja: 'どこかにかばんを{忘|わす}れてしまいました。'
-        },
-        {
-          prompt: {
-            vi: 'Bài hát này tôi đã nghe ở đâu đó rồi.',
-            en: "I've heard this song somewhere before."
-          },
-          ja: 'この{歌|うた}はどこかで{聞|き}いたことがあります。'
-        },
-        {
-          prompt: {
-            vi: 'Chúng ta nghỉ ở đâu đó đi.',
-            en: "Let's take a rest somewhere."
-          },
-          ja: 'どこかで{休|やす}みましょう。'
         }
       ]
     }
