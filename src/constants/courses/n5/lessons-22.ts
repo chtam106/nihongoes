@@ -555,7 +555,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
         {
           ja: '{兄|あに}が{書|か}いた{本|ほん}を{読|よ}みました。',
           meaning: {
-            vi: 'Tôi đã đọc cuốn sách anh trai tôi viết.',
+            vi: 'Tôi đã đọc quyển sách anh trai tôi viết.',
             en: 'I read the book my older brother wrote.'
           }
         }

@@ -15,7 +15,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Kí túc xá thì mới. Lại yên tĩnh nữa. (dùng そして)',
+            vi: 'Ký túc xá thì mới. Lại yên tĩnh nữa. (dùng そして)',
             en: 'The dormitory is new. And it is quiet. (use そして)'
           },
           ja: '{寮|りょう}は{新|あたら}しいです。そして、{静|しず}かです。'
@@ -111,7 +111,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Đây là món ăn như thế nào?',
-            en: 'What kind of food is this?'
+            en: 'What kind of food is this? (use どんな)'
           },
           ja: 'これはどんな{食|た}べ{物|もの}ですか？'
         }
@@ -128,8 +128,8 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)',
-        en: 'Let me see... (you were asked something and are thinking of an answer)'
+        vi: 'Ừm... / Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)',
+        en: 'Well... / Let me see... (you were asked something and are thinking of an answer)'
       },
       ja: 'そうですね。'
     },
@@ -142,8 +142,8 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Đủ rồi ạ. (từ chối khi được mời thêm, không kèm いいえ)',
-        en: "I'm fine, thank you. (declining when offered more, without いいえ)"
+        vi: 'Tôi đủ rồi ạ. (từ chối khi được mời ăn uống, không kèm いいえ)',
+        en: "I'm fine, thank you. (declining food or drink, without いいえ)"
       },
       ja: 'けっこうです。'
     },
