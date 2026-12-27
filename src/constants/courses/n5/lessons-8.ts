@@ -984,8 +984,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tương phản với が',
-        en: 'Contrast with が'
+        vi: 'Hai ý trái nhau (が)',
+        en: 'Two contrasting ideas (が)'
       },
       explanation: {
         vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng": một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.',
