@@ -117,7 +117,7 @@ Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chu
 7. `clozes`, `reading`, bài nghe: chỉ một đáp án đúng. Tự giải trước, rồi mới so với `answer`, `correctId`. Với `clozes`, xét thêm cả ba câu của mỗi mẫu cùng lúc: chỗ khoét phải là phần trọng tâm của mẫu, và ba câu nên hỏi các phần khác nhau của mẫu (động từ chính, thể chia, trợ từ, từ hỏi), không hỏi lặp một phần khi mẫu còn phần khác chưa hỏi.
    - Với TỪNG đáp án sai của `clozes`: ghép vào câu, đọc cả câu cùng bản dịch, rồi nói được vì sao sai (sai ngữ pháp, hoặc bản dịch loại nó ra). Không nói được thì coi là câu có hai đáp án và báo, kèm đáp án sai thay thế đã thử theo cùng cách.
 8. Đáp án sai cùng từ loại, dài gần bằng nhau, lấy từ chi tiết có trong bài.
-9. `sentence-writing`: câu tự nhiên, `ja` khớp `prompt`, `pattern` khớp bài học. Làm như người học, TRƯỚC khi xem `ja`: chạy `pnpm lesson:grade N` để lấy đề, viết 2-3 câu tự nhiên nhất cho mỗi đề, đưa vào `pnpm lesson:grade N --stdin` (mỗi dòng `số | câu`). Câu đúng và tự nhiên mà bị chấm `SAI` thì đề hoặc đáp án có lỗi: sửa đề cho dẫn tới đúng một câu, hoặc đổi câu Nhật.
+9. `sentence-writing`: câu tự nhiên, `ja` khớp `prompt`, `pattern` khớp bài học. Trang viết câu không còn ô gõ và không chấm (người dùng chọn): người học nghĩ câu rồi bấm xem câu mẫu. Làm như người học, TRƯỚC khi xem `ja`: viết 2-3 câu tự nhiên nhất cho mỗi đề, rồi so với `ja` bằng cách đọc. Câu của bạn khác câu mẫu về mẫu câu, thì hoặc nghĩa thì đề chưa rõ: sửa đề cho dẫn tới đúng một câu, hoặc đổi câu Nhật. Chỉ khác thứ tự cụm từ hoặc một trợ từ lược được thì không phải lỗi. Không đề nghị sửa bộ chấm: nó đã bị xóa.
 
 ## C. Bài nghe
 
