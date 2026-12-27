@@ -28,6 +28,7 @@ export async function KanjiN5UnitPage({ locale, unit, children }: KanjiN5UnitPag
               number: unit.number,
               title: unit.title
             })}
+            pageName={`${t('unitLabel', { number: unit.number })}: ${unit.kanji}`}
             items={[
               {
                 label: t('title'),

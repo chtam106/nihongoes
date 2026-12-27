@@ -3,6 +3,10 @@ export const flashcards = {
     vi: 'Flashcards',
     en: 'Flashcards'
   },
+  intro: {
+    vi: 'Flashcard có sẵn cho từng bài JLPT N5, N4, từng bài kanji Jōyō, bộ thủ và bảng chữ cái.',
+    en: 'Ready-made flashcards for every JLPT N5 and N4 lesson, every Jōyō kanji lesson, the radicals and the kana.'
+  },
   empty: {
     vi: 'Chưa có collection.',
     en: 'No collections yet.'

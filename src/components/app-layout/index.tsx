@@ -64,7 +64,6 @@ function AppLayout({ children }: AppLayoutProps) {
       />
 
       <Box
-        component="main"
         sx={{
           flexGrow: 1,
           width: { md: `calc(100% - ${drawerWidth}px)` },
@@ -76,7 +75,18 @@ function AppLayout({ children }: AppLayoutProps) {
       >
         <Toolbar className="no-print" />
 
-        {children}
+        {/* The footer is a sibling of `main`, not inside it: `main` holds only the page. */}
+        <Box
+          component="main"
+          sx={{
+            flexGrow: 1,
+            minWidth: 0,
+            display: 'flex',
+            flexDirection: 'column'
+          }}
+        >
+          {children}
+        </Box>
 
         <Footer />
       </Box>

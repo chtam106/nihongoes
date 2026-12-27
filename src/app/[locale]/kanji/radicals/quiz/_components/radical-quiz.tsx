@@ -318,6 +318,36 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
   );
 }
 
+/**
+ * Breadcrumb and heading alone: what the server HTML holds while `ClientOnly` waits for the
+ * browser, which knows the range of radicals the learner picked (`seo.md`).
+ */
+export function RadicalQuizFallback() {
+  const { t } = useTranslation();
+
+  return (
+    <PageContainer>
+      <Stack spacing={3}>
+        <Box>
+          <PageBreadcrumb
+            title={t('kanji.radicalsQuizTitle')}
+            items={[
+              {
+                label: t('kanji.overviewTitle'),
+                to: KANJI_BASE_PATH
+              },
+              {
+                label: t('kanji.radicals'),
+                to: KANJI_RADICALS_PATH
+              }
+            ]}
+          />
+        </Box>
+      </Stack>
+    </PageContainer>
+  );
+}
+
 function RadicalQuizPage() {
   const { t } = useTranslation();
   const [range, setRange] = useRadicalQuizRange();

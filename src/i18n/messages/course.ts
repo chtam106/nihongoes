@@ -131,6 +131,18 @@ export const course = {
     vi: 'Bài {number}',
     en: 'Lesson {number}'
   },
+  lessonMetaTextbook: {
+    vi: '{words} từ vựng và {points} điểm ngữ pháp theo bài {number} giáo trình {textbook}.',
+    en: '{words, plural, one {# word} other {# words}} and {points, plural, one {# grammar point} other {# grammar points}}, following {textbook}, Lesson {number}.'
+  },
+  sentencesMetaTextbook: {
+    vi: 'Luyện viết câu {level} theo bài {number} giáo trình {textbook}: dịch từng câu tiếng Việt sang tiếng Nhật rồi xem đáp án.',
+    en: '{level} sentence writing following {textbook}, Lesson {number}: put each English sentence into Japanese, then check the answer.'
+  },
+  lessonMetaTextbookShort: {
+    vi: 'Học theo bài {number} giáo trình {textbook}.',
+    en: 'Follows {textbook}, Lesson {number}.'
+  },
   continueTitle: {
     vi: 'Học tiếp {course}',
     en: 'Continue {course}'

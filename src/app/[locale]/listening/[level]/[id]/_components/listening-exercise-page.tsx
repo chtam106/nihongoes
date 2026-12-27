@@ -49,6 +49,99 @@ type ListeningExercisePageProps = {
   nextPath?: string;
 };
 
+type ExerciseHeaderProps = Pick<ListeningExercisePageProps, 'exercise' | 'level' | 'number'>;
+
+/** Breadcrumb, heading and the scene of the exercise. */
+function ExerciseHeader({ exercise, level, number }: ExerciseHeaderProps) {
+  const { t } = useTranslation();
+
+  return (
+    <>
+      <PageBreadcrumb
+        items={[
+          {
+            label: t('listening.hubTitle'),
+            to: LISTENING_PATH
+          },
+          { label: `${listeningLevelName(level)} / ${number}` }
+        ]}
+        title={exercise.title}
+        pageName={`${listeningLevelName(level)}: ${exercise.title}`}
+      />
+      <Typography variant="body1" color="text.secondary" sx={{ mt: 1.5 }}>
+        {exercise.intro}
+      </Typography>
+    </>
+  );
+}
+
+const ignoreResults = () => {};
+
+type ListeningExerciseFallbackProps = Pick<
+  ListeningExercisePageProps,
+  'exercise' | 'level' | 'number' | 'spoken'
+>;
+
+/**
+ * The page as it opens, without the player: what the server HTML holds while `ClientOnly` waits
+ * for the browser (`seo.md`). The heading, the scene, the questions and, in the closed section,
+ * the transcript. A JLPT question type has no transcript here: the page shows it with the results.
+ */
+export function ListeningExerciseFallback({
+  exercise,
+  level,
+  number,
+  spoken
+}: ListeningExerciseFallbackProps) {
+  const { t } = useTranslation();
+  const drill = exercise.drill;
+
+  return (
+    <PageContainer>
+      <Stack spacing={3}>
+        <Box>
+          <ExerciseHeader exercise={exercise} level={level} number={number} />
+        </Box>
+
+        <Box component="section">
+          <Heading component="h2" scale="section" sx={{ mb: 1.5 }}>
+            {t('listening.questionsHeading')}
+          </Heading>
+          {drill && (
+            <ListeningDrillQuestions
+              drill={drill}
+              questions={exercise.questions}
+              finished={false}
+              showResults={false}
+              onShowResults={ignoreResults}
+            />
+          )}
+          {!drill && <ListeningQuestions questions={exercise.questions} />}
+        </Box>
+
+        {!drill && (
+          <CollapsibleSection title={t('listening.transcriptHeading')}>
+            <Stack spacing={2}>
+              {exercise.lines.map((line, index) => (
+                <TranscriptLine
+                  key={index}
+                  exercise={exercise}
+                  line={line}
+                  spoken={spoken[index]}
+                  timings={undefined}
+                  active={false}
+                  showTranslation={false}
+                  showIcon={index === 0 || exercise.lines[index - 1].speakerId !== line.speakerId}
+                />
+              ))}
+            </Stack>
+          </CollapsibleSection>
+        )}
+      </Stack>
+    </PageContainer>
+  );
+}
+
 /**
  * One listening exercise: the scene, the questions, then the transcript, which marks each character
  * as the voice reaches it. The player sits in a bar fixed to the bottom of the screen.
@@ -129,19 +222,7 @@ function ExercisePage({
     <PageContainer>
       <Stack spacing={3}>
         <Box>
-          <PageBreadcrumb
-            items={[
-              {
-                label: t('listening.hubTitle'),
-                to: LISTENING_PATH
-              },
-              { label: `${listeningLevelName(level)} / ${number}` }
-            ]}
-            title={exercise.title}
-          />
-          <Typography variant="body1" color="text.secondary" sx={{ mt: 1.5 }}>
-            {exercise.intro}
-          </Typography>
+          <ExerciseHeader exercise={exercise} level={level} number={number} />
           {!canSpeak && <HintText sx={{ mt: 1 }}>{t('listening.speechOff')}</HintText>}
         </Box>
 

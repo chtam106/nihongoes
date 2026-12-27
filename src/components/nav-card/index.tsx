@@ -1,6 +1,7 @@
 'use client';
 
 import type { ComponentType } from 'react';
+import AssignmentOutlinedIcon from '@mui/icons-material/AssignmentOutlined';
 import CreateOutlinedIcon from '@mui/icons-material/CreateOutlined';
 import DrawOutlinedIcon from '@mui/icons-material/DrawOutlined';
 import GridViewOutlinedIcon from '@mui/icons-material/GridViewOutlined';
@@ -26,6 +27,7 @@ import { interactiveSurfaceSx } from '@/theme/surfaces.ts';
  * component reference is not serializable, a string is.
  */
 const NAV_CARD_ICONS = {
+  assignment: AssignmentOutlinedIcon,
   grid: GridViewOutlinedIcon,
   quiz: QuizOutlinedIcon,
   course: HistoryEduOutlinedIcon,

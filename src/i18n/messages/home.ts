@@ -4,8 +4,8 @@ export const home = {
     en: 'Learn Japanese with Nihongoes'
   },
   intro: {
-    vi: 'Miễn phí, từ chữ kana đầu tiên đến các khóa JLPT.',
-    en: 'Free, from your first kana through the JLPT courses.'
+    vi: 'Nihongoes là trang học tiếng Nhật miễn phí cho người mới bắt đầu, từ bảng chữ cái và kanji đến hai khóa JLPT N5 và N4.',
+    en: 'Nihongoes is a free Japanese learning site for beginners, from kana and kanji to the JLPT N5 and N4 courses.'
   },
   hiraganaDescription: {
     vi: 'Học bảng âm cơ bản dùng cho từ tiếng Nhật thuần.',
@@ -38,6 +38,18 @@ export const home = {
   radicalsDescription: {
     vi: '214 bộ thủ Kangxi - thành phần cấu tạo nên mọi chữ kanji.',
     en: 'The 214 Kangxi radicals - the building blocks of every kanji.'
+  },
+  kanjiN5Description: {
+    vi: 'Học kanji N5 qua từ và mẫu câu đã gặp trong khóa học.',
+    en: 'Learn the N5 kanji through words and sentences from the course.'
+  },
+  listeningDescription: {
+    vi: 'Bài nghe cấp N5, có câu hỏi và lời thoại.',
+    en: 'N5 listening exercises with questions and a transcript.'
+  },
+  mockTestDescription: {
+    vi: 'Đề thi thử N5, N4 có tính giờ và giải thích từng câu.',
+    en: 'Timed N5 and N4 mock tests with an explanation for every question.'
   },
   alphabetSection: {
     vi: 'Bảng chữ cái & luyện tập',

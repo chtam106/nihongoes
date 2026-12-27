@@ -3,7 +3,6 @@
 import { ExercisePageLayout } from '@/features/alphabet/exercise/exercise-page-layout.tsx';
 import { ExerciseQuiz } from '@/features/alphabet/exercise/exercise-quiz-panel.tsx';
 import { ExerciseScopeControls } from '@/features/alphabet/exercise/exercise-scope-controls.tsx';
-import { ExerciseScopeHint } from '@/features/alphabet/exercise/exercise-scope-hint.tsx';
 import { ExerciseScriptSelect } from '@/features/alphabet/exercise/exercise-script-select.tsx';
 import { getScriptLabel } from '@/features/alphabet/exercise/exercise-script-label.ts';
 import { useRomajiExercisePreferences } from '@/features/alphabet/exercise/use-exercise-preferences.ts';
@@ -16,9 +15,7 @@ function RomajiExercisePage() {
 
   return (
     <ExercisePageLayout
-      title={t('exercise.guessRomaji')}
-      subtitle={t('exercise.romajiDescription')}
-      note={<ExerciseScopeHint />}
+      kind="romaji"
       controls={
         <>
           <ExerciseScriptSelect script={script} onChange={setScript} />

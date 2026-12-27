@@ -5,7 +5,6 @@ import { ToggleButton, ToggleButtonGroup } from '@mui/material';
 import { ExercisePageLayout } from '@/features/alphabet/exercise/exercise-page-layout.tsx';
 import { ExerciseQuiz } from '@/features/alphabet/exercise/exercise-quiz-panel.tsx';
 import { ExerciseScopeControls } from '@/features/alphabet/exercise/exercise-scope-controls.tsx';
-import { ExerciseScopeHint } from '@/features/alphabet/exercise/exercise-scope-hint.tsx';
 import { ExerciseScriptSelect } from '@/features/alphabet/exercise/exercise-script-select.tsx';
 import { getScriptLabel } from '@/features/alphabet/exercise/exercise-script-label.ts';
 import type { CharacterDirection } from '@/features/alphabet/exercise/exercise-preferences.ts';
@@ -29,9 +28,7 @@ function CharacterExercisePage() {
 
   return (
     <ExercisePageLayout
-      title={t('exercise.chooseCharacter')}
-      subtitle={t('exercise.characterDescription')}
-      note={<ExerciseScopeHint />}
+      kind="character"
       controls={
         <>
           <ToggleButtonGroup

@@ -9,6 +9,11 @@ type SiteRedirect = { source: string; destination: string; permanent: boolean };
 /** Old addresses, the same in both languages (`/vi/...` and the root). */
 const OLD_ADDRESSES: SiteRedirect[] = [
   {
+    source: '/n5/mock-test',
+    destination: '/mock-test',
+    permanent: true
+  },
+  {
     source: '/:level(n5|n4)/vocabulary',
     destination: '/vocabulary',
     permanent: true

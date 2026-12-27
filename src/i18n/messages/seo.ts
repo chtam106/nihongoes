@@ -1,8 +1,12 @@
 export const seo = {
   home: {
+    title: {
+      vi: 'Học tiếng Nhật miễn phí: bảng chữ cái, kanji, JLPT',
+      en: 'Learn Japanese for Free: Kana, Kanji, JLPT N5-N4'
+    },
     description: {
-      vi: 'Học bảng chữ cái tiếng Nhật - hiragana và katakana - với bảng chữ đầy đủ, phát âm chuẩn và nhiều bài tập giúp bạn ghi nhớ từng chữ tiếng Nhật dễ dàng.',
-      en: 'Learn the Japanese alphabet - hiragana and katakana - with full charts, accurate audio, and plenty of exercises to help you memorize every Japanese character easily.'
+      vi: 'Trang học tiếng Nhật miễn phí: bảng chữ cái hiragana và katakana, 2.136 chữ kanji, khóa JLPT N5 và N4 theo Minna no Nihongo, luyện nghe và đề thi thử.',
+      en: 'A free site for learning Japanese: hiragana, katakana, 2,136 kanji, JLPT N5 and N4 courses based on Minna no Nihongo, listening practice and mock tests.'
     }
   },
   notFound: {
@@ -17,22 +21,26 @@ export const seo = {
   },
   vocabulary: {
     title: {
-      vi: 'Tổng hợp từ vựng và mẫu câu',
-      en: 'All vocabulary and phrases'
+      vi: 'Từ vựng JLPT N5, N4 theo Minna no Nihongo',
+      en: 'JLPT N5 & N4 Vocabulary List (Minna no Nihongo)'
     },
     description: {
-      vi: 'Toàn bộ từ vựng và mẫu câu của các khóa JLPT.',
-      en: 'Every vocabulary word and set phrase from the JLPT courses.'
+      vi: 'Hơn 2.000 từ vựng và mẫu câu JLPT N5, N4 xếp theo 50 bài Minna no Nihongo, có furigana và nghĩa tiếng Việt, tìm kiếm và lọc được theo bài.',
+      en: 'More than 2,000 JLPT N5 and N4 words and set phrases, ordered by the 50 Minna no Nihongo lessons, with furigana and meanings. Search or filter by lesson.'
     }
   },
   flashcards: {
     title: {
+      vi: 'Flashcards tiếng Nhật: từ vựng, ngữ pháp, kanji',
+      en: 'Japanese Flashcards: Vocabulary, Grammar, Kanji'
+    },
+    parent: {
       vi: 'Flashcards',
       en: 'Flashcards'
     },
     description: {
-      vi: 'Collection flashcard từ vựng lưu trên trình duyệt.',
-      en: 'Collections of vocabulary flashcards saved in your browser.'
+      vi: 'Flashcard tiếng Nhật cho từng bài JLPT N5, N4, từng bài kanji Jōyō, bộ thủ và bảng chữ cái. Tự tạo collection và ôn hằng ngày bằng cách lặp lại ngắt quãng.',
+      en: 'Japanese flashcards for every JLPT N5 and N4 lesson, the Jōyō kanji, radicals and kana. Make your own collections and review daily with spaced repetition.'
     }
   },
   credits: {
@@ -141,8 +149,8 @@ export const seo = {
       en: 'Learn Jōyō Kanji Step by Step'
     },
     description: {
-      vi: 'Kanji thông dụng (Jōyō) theo lớp tiểu học và cấp Kanken.',
-      en: 'The standard-use (Jōyō) kanji, by elementary grade and Kanken level.'
+      vi: 'Học 2.136 chữ kanji thông dụng (Jōyō) theo thứ tự: 1.026 chữ theo lớp tiểu học, rồi 1.110 chữ theo cấp Kanken, có cách đọc, từ ví dụ, trắc nghiệm và tập viết.',
+      en: 'The 2,136 Jōyō (standard-use) kanji in order: 1,026 by school grade, then 1,110 by Kanken level, with readings, example words, quizzes and writing practice.'
     }
   },
   practice: {
@@ -165,32 +173,32 @@ export const seo = {
       },
       te: {
         title: {
-          vi: 'Bài tập chia thể て',
-          en: 'て Form Quiz'
+          vi: 'Thể て (thể te): cách chia và bài tập',
+          en: 'て Form (Te Form): Rules and Practice Quiz'
         },
         description: {
-          vi: 'Trắc nghiệm biến đổi động từ tiếng Nhật sang thể て.',
-          en: 'Multiple-choice practice for Japanese verb て forms.'
+          vi: 'Cách đổi động từ tiếng Nhật từ thể ます sang thể て theo từng nhóm, có bảng quy tắc, ngoại lệ và bài trắc nghiệm để luyện.',
+          en: 'How to change a Japanese verb from the ます form to the て form, group by group, with the rule chart, the exceptions and a multiple-choice quiz.'
         }
       },
       nai: {
         title: {
-          vi: 'Bài tập chia thể ない',
-          en: 'ない Form Quiz'
+          vi: 'Thể ない (thể nai): cách chia và bài tập',
+          en: 'ない Form (Nai Form): Rules and Practice Quiz'
         },
         description: {
-          vi: 'Trắc nghiệm biến đổi động từ tiếng Nhật sang thể ない.',
-          en: 'Multiple-choice practice for Japanese verb ない forms.'
+          vi: 'Cách đổi động từ tiếng Nhật từ thể ます sang thể ない theo từng nhóm, có bảng quy tắc, ngoại lệ và bài trắc nghiệm để luyện.',
+          en: 'How to change a Japanese verb from the ます form to the ない form, group by group, with the rule chart, the exceptions and a multiple-choice quiz.'
         }
       },
       dictionary: {
         title: {
-          vi: 'Bài tập chia thể nguyên dạng',
-          en: 'Dictionary Form Quiz'
+          vi: 'Thể nguyên dạng (thể từ điển): cách chia, bài tập',
+          en: 'Dictionary Form (辞書形): Rules and Practice Quiz'
         },
         description: {
-          vi: 'Trắc nghiệm biến đổi động từ tiếng Nhật sang thể nguyên dạng.',
-          en: 'Multiple-choice practice for Japanese verb dictionary forms.'
+          vi: 'Cách đổi động từ tiếng Nhật từ thể ます sang thể nguyên dạng (thể từ điển) theo từng nhóm, có bảng quy tắc, ngoại lệ và bài trắc nghiệm để luyện.',
+          en: 'How to change a Japanese verb from the ます form to the dictionary form, group by group, with the rule chart, the exceptions and a multiple-choice quiz.'
         }
       }
     },
@@ -211,39 +219,25 @@ export const seo = {
       en: 'Japanese listening practice'
     },
     description: {
-      vi: 'Bài nghe tiếng Nhật theo cấp JLPT: độc thoại, hội thoại, gọi điện, hỏi đường, có câu hỏi và lời thoại đánh dấu từng chữ đang đọc.',
-      en: 'Japanese listening exercises by JLPT level: monologues, dialogues, phone calls and directions, with questions and a transcript that marks each character as it is read.'
+      vi: 'Bài nghe tiếng Nhật cấp JLPT N5: độc thoại, hội thoại, gọi điện, hỏi đường, có câu hỏi và lời thoại đánh dấu từng chữ đang đọc.',
+      en: 'JLPT N5 listening exercises: monologues, dialogues, phone calls and directions, with questions and a transcript that follows the audio.'
     }
   },
   mockTest: {
     title: {
-      vi: 'Thi thử JLPT',
-      en: 'JLPT mock tests'
+      vi: 'Đề thi thử JLPT N5, N4 miễn phí, có giải thích',
+      en: 'Free JLPT N5 & N4 Mock Tests with Explanations'
     },
     description: {
-      vi: 'Đề thi thử JLPT theo đúng cấu trúc đề thật, có giờ cho từng phần, chấm điểm và giải thích từng câu.',
-      en: 'JLPT mock tests laid out like the real exam, with a time limit for each paper, a score, and an explanation for every question.'
+      vi: 'Đề thi thử JLPT N5 và N4 miễn phí theo đúng cấu trúc đề thật: tính giờ từng phần, có phần nghe, chấm điểm và giải thích từng câu.',
+      en: 'Free JLPT N5 and N4 mock tests laid out like the real exam: a time limit for each paper, a listening paper, a score, and an explanation for every question.'
     }
   },
   n5: {
-    intro: {
-      title: {
-        vi: 'N5 Mở đầu - Cơ bản tiếng Nhật & câu lớp học',
-        en: 'N5 Getting Started - Japanese Basics & Classroom Phrases'
-      },
-      description: {
-        vi: 'Bắt đầu Minna N5 tại đây: đặc điểm tiếng Nhật, câu trong lớp và chào hỏi hàng ngày trước Bài 1.',
-        en: 'Start Minna no Nihongo N5 here: how Japanese works, classroom Japanese, and everyday greetings before Lesson 1.'
-      }
-    },
     reference: {
-      title: {
-        vi: 'N5 Tham khảo - Số, thời gian, trợ số từ & động từ',
-        en: 'N5 Reference - Numbers, Time, Counters & Verbs'
-      },
       description: {
-        vi: 'Phần tham khảo cuối sách Minna N5: chuyên đề ngữ pháp, bảng số, cách nói thời gian, trợ số từ và biến đổi động từ.',
-        en: 'Minna no Nihongo N5 back-matter reference: grammar notes, number charts, time expressions, counters, and verb conjugation tables.'
+        vi: 'Phần tham khảo của khóa JLPT N5: bảng số đếm, cách nói giờ và ngày tháng, các đơn vị đếm, bảng chia động từ và hai chuyên đề ngữ pháp.',
+        en: 'Reference charts for the JLPT N5 course: numbers, telling time and dates, counters, verb conjugation tables and two grammar notes.'
       }
     }
   },
@@ -258,91 +252,91 @@ export const seo = {
     },
     hiragana: {
       title: {
-        vi: 'Bảng Hiragana & Luyện tập (ひらがな)',
-        en: 'Hiragana Chart & Practice (ひらがな)'
+        vi: 'Bảng chữ cái Hiragana đầy đủ, có phát âm',
+        en: 'Hiragana Chart with Audio and Romaji'
       },
       description: {
-        vi: 'Học hiragana qua bảng tương tác gồm seion, tenten, maru và yoon. Nhấn để nghe phát âm chuẩn.',
-        en: 'Learn hiragana with an interactive chart covering seion, tenten, maru, and yoon. Tap any character to hear the correct pronunciation.'
+        vi: 'Bảng chữ cái hiragana đầy đủ: 46 chữ cơ bản, các chữ có dấu tenten và maru, âm ghép (yoon) và trường âm, có romaji. Bấm vào từng chữ để nghe phát âm.',
+        en: 'A full hiragana chart: the 46 basic kana, the tenten and maru sounds, yoon blends and long vowels, each with romaji. Tap any character to hear it.'
       }
     },
     katakana: {
       title: {
-        vi: 'Bảng Katakana & Luyện tập (カタカナ)',
-        en: 'Katakana Chart & Practice (カタカナ)'
+        vi: 'Bảng chữ cái Katakana đầy đủ, có phát âm',
+        en: 'Katakana Chart with Audio and Romaji'
       },
       description: {
-        vi: 'Luyện katakana với bảng chữ đầy đủ, phát âm bản xứ và bài tập cho từ mượn và nhấn mạnh.',
-        en: 'Master katakana with a full interactive chart, native pronunciation, and practice exercises for loanwords and emphasis.'
+        vi: 'Bảng chữ cái katakana đầy đủ: 46 chữ cơ bản, các chữ có dấu tenten và maru, âm ghép (yoon) và trường âm với dấu ー, có romaji. Bấm vào từng chữ để nghe phát âm.',
+        en: 'A full katakana chart: the 46 basic kana, the tenten and maru sounds, yoon blends and long vowels with ー, each with romaji. Tap any character to hear it.'
       }
     },
     combined: {
       title: {
-        vi: 'Bảng gộp Hiragana + Katakana',
-        en: 'Hiragana + Katakana Combined Chart'
+        vi: 'Bảng đối chiếu Hiragana và Katakana',
+        en: 'Hiragana and Katakana Chart, Side by Side'
       },
       description: {
-        vi: 'Một bảng gojuon ghép hiragana và katakana trong từng ô kèm romaji và phát âm chuẩn - so sánh cả hai bảng chữ cạnh nhau.',
-        en: 'A single gojuon chart that pairs hiragana and katakana in every cell with romaji and accurate audio - compare both syllabaries side by side.'
+        vi: 'Bảng đối chiếu hiragana và katakana: mỗi ô có hai chữ của cùng một âm kèm romaji, gồm 46 âm cơ bản, các âm có dấu tenten, maru và âm ghép (yoon).',
+        en: 'Hiragana and katakana side by side: each cell shows both characters for one sound with its romaji, covering the basic, tenten, maru and yoon sounds.'
       }
     },
     exercise: {
       title: {
-        vi: 'Bài tập & Quiz Kana tiếng Nhật',
-        en: 'Japanese Kana Exercises & Quizzes'
+        vi: 'Bài tập Hiragana và Katakana',
+        en: 'Hiragana and Katakana Practice'
       },
       description: {
-        vi: 'Luyện hiragana và katakana qua quiz romaji, chọn chữ và ghép cặp bảng chữ.',
-        en: 'Practice hiragana and katakana with romaji, character, and script-matching quizzes.'
+        vi: 'Năm dạng bài luyện hiragana và katakana: gõ romaji, trắc nghiệm nhận diện chữ, ghép hiragana với katakana, tập viết theo thứ tự nét và đọc câu.',
+        en: 'Five ways to practice hiragana and katakana: typing romaji, multiple-choice quizzes, hiragana-katakana matching, handwriting and sentence reading.'
       },
       romaji: {
         title: {
-          vi: 'Quiz Romaji - Luyện Hiragana & Katakana',
-          en: 'Romaji Quiz - Hiragana & Katakana Practice'
+          vi: 'Luyện đọc Hiragana, Katakana: điền romaji',
+          en: 'Hiragana and Katakana Quiz: Type the Romaji'
         },
         description: {
-          vi: 'Nhìn chữ kana và chọn romaji đúng. Luyện đọc hiragana và katakana từng bước.',
-          en: 'See a kana character and choose the correct romaji. Practice hiragana and katakana reading step by step.'
+          vi: 'Bài luyện đọc kana: nhìn chữ hiragana hoặc katakana rồi gõ romaji. Chọn được bảng chữ, hàng cần luyện và nhóm seion, tenten, maru, yoon.',
+          en: 'A kana reading drill: see a hiragana or katakana character and type its romaji. Pick the script, the rows and the group: seion, tenten, maru or yoon.'
         }
       },
       character: {
         title: {
-          vi: 'Quiz Chọn chữ Kana',
-          en: 'Choose the Kana Character Quiz'
+          vi: 'Trắc nghiệm Hiragana, Katakana: nhận diện chữ',
+          en: 'Hiragana and Katakana Multiple-Choice Quiz'
         },
         description: {
-          vi: 'Nhìn romaji và chọn chữ hiragana hoặc katakana đúng. Rèn nhận diện kana với phản hồi tức thì.',
-          en: 'See romaji and pick the matching hiragana or katakana character. Build kana recognition with instant feedback.'
+          vi: 'Trắc nghiệm nhận diện kana theo hai chiều: nhìn chữ hiragana hoặc katakana rồi chọn romaji, hoặc nhìn romaji rồi chọn đúng chữ.',
+          en: 'A multiple-choice kana quiz in both directions: see a hiragana or katakana character and pick its romaji, or see the romaji and pick the character.'
         }
       },
       scriptPair: {
         title: {
-          vi: 'Quiz Ghép Hiragana ↔ Katakana',
-          en: 'Hiragana ↔ Katakana Matching Quiz'
+          vi: 'Luyện ghép Hiragana với Katakana',
+          en: 'Hiragana and Katakana Matching Quiz'
         },
         description: {
-          vi: 'Ghép cặp hiragana và katakana để củng cố cả hai bảng chữ cùng lúc.',
-          en: 'Match hiragana and katakana pairs to strengthen both Japanese syllabaries at once.'
+          vi: 'Bài luyện ghép hiragana với katakana của cùng một âm: nhìn chữ ở bảng này rồi chọn chữ tương ứng ở bảng kia, theo một chiều hoặc trộn cả hai chiều.',
+          en: 'Match each hiragana to the katakana for the same sound: see a character in one script and pick its counterpart in the other, in one direction or mixed.'
         }
       },
       writing: {
         title: {
-          vi: 'Luyện viết Kana với hoạt ảnh thứ tự nét',
-          en: 'Kana Writing Practice with Stroke Order Animation'
+          vi: 'Luyện viết Hiragana, Katakana theo thứ tự nét',
+          en: 'Hiragana and Katakana Writing Practice'
         },
         description: {
-          vi: 'Chọn một chữ hiragana hoặc katakana cơ bản, tập viết bằng tay và làm theo hoạt ảnh hướng dẫn thứ tự nét.',
-          en: 'Pick a basic hiragana or katakana character, practice writing by hand, and follow the stroke order animation guide.'
+          vi: 'Luyện viết hiragana và katakana bằng tay ngay trên màn hình: nhìn chữ mẫu của từng hàng rồi viết theo, hoặc viết từ romaji rồi xem đáp án, kèm thứ tự nét.',
+          en: 'Practice writing hiragana and katakana by hand on screen: copy the characters row by row, or write them from romaji and check the answer, with stroke order.'
         }
       },
       sentence: {
         title: {
-          vi: 'Luyện phiên âm romaji câu Kana',
-          en: 'Kana Sentence Romaji Transcription Practice'
+          vi: 'Luyện đọc câu Hiragana, Katakana',
+          en: 'Hiragana and Katakana Sentence Reading Practice'
         },
         description: {
-          vi: 'Đọc các câu viết toàn hiragana, toàn katakana hoặc kết hợp và gõ phiên âm romaji để đọc trôi chảy hơn.',
-          en: 'Read full hiragana, katakana, or mixed kana sentences and type their romaji to build fluent reading.'
+          vi: '150 câu ngắn viết toàn bằng kana để luyện đọc: 50 câu hiragana, 50 câu katakana và 50 câu kết hợp. Đọc từng câu rồi gõ phiên âm romaji.',
+          en: '150 short kana-only sentences for reading practice: 50 in hiragana, 50 in katakana and 50 mixed. Read each sentence and type it in romaji.'
         }
       }
     }
