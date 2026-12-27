@@ -143,7 +143,7 @@ export const n5Lesson9: Lesson = {
     {
       word: 'チケット',
       partOfSpeech: 'noun',
-      meaning: 'ticket - vé (hòa nhạc, xem phim...)'
+      meaning: 'ticket - vé (hòa nhạc, xem phim, ...)'
     },
     {
       word: '{時|じ}{間|かん}',

@@ -12,12 +12,12 @@ export const n5Lesson14: Lesson = {
     {
       word: 'つけます',
       partOfSpeech: 'verb',
-      meaning: 'bật (đèn, điều hòa)'
+      meaning: 'bật (đèn, điều hòa, ...)'
     },
     {
       word: '{消|け}します',
       partOfSpeech: 'verb',
-      meaning: 'tắt (đèn, điều hòa)'
+      meaning: 'tắt (đèn, điều hòa, ...)'
     },
     {
       word: '{開|あ}けます',

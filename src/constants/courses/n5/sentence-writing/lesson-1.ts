@@ -120,10 +120,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh Suzuki là nhân viên IMC.',
-          ja: 'すずきさんは{IMC|アイエムシー}の{社|しゃ}{員|いん}です。'
+          ja: '{鈴|すず}{木|き}さんは{IMC|アイエムシー}の{社|しゃ}{員|いん}です。'
         },
         {
-          prompt: 'Người kia là giáo viên đại học. (dùng 先生)',
+          prompt: 'Người kia là giảng viên đại học. (dùng 先生)',
           ja: 'あの{人|ひと}は{大|だい}{学|がく}の{先|せん}{生|せい}です。'
         }
       ]
@@ -145,7 +145,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Vị kia là thầy Yamada.',
-          ja: 'あの{方|かた}はやまだ{先|せん}{生|せい}です。'
+          ja: 'あの{方|かた}は{山|やま}{田|だ}{先|せん}{生|せい}です。'
         },
         {
           prompt: 'Vị kia là ai ạ? (lịch sự) ...Là anh Wang.',
@@ -200,7 +200,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh Yamada là giáo viên. (dùng 先生)',
-          ja: 'やまださんは{先|せん}{生|せい}です。'
+          ja: '{山|やま}{田|だ}さんは{先|せん}{生|せい}です。'
         }
       ]
     }
