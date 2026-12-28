@@ -366,10 +366,10 @@ export const n5Lesson15: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lee',
-          ja: 'ありがとうございます。これは{何|なん}のソフトですか？',
+          ja: 'はい、わかりました。この{製|せい}{品|ひん}は{何|なん}のソフトですか？',
           meaning: {
-            vi: 'Cảm ơn chị. Đây là phần mềm gì?',
-            en: 'Thank you. What kind of software is this?'
+            vi: 'Vâng ạ. Sản phẩm này là phần mềm gì vậy chị?',
+            en: 'All right. What kind of software is this product?'
           }
         },
         {
@@ -378,6 +378,14 @@ export const n5Lesson15: Lesson<Bilingual> = {
           meaning: {
             vi: 'Là phần mềm học tiếng Nhật.',
             en: "It's software for studying Japanese."
+          }
+        },
+        {
+          speakerId: 'lee',
+          ja: 'そうですか。ありがとうございます。',
+          meaning: {
+            vi: 'Vậy à. Cảm ơn chị.',
+            en: 'I see. Thank you.'
           }
         }
       ]

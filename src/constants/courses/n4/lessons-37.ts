@@ -459,10 +459,10 @@ export const n4Lesson37: Lesson<Bilingual> = {
         },
         {
           speakerId: 'guide',
-          ja: '{金|きん}{閣|かく}{寺|じ}は{１４|じゅうよん}{世|せい}{紀|き}に{建|た}てられました。{１９５０|せんきゅうひゃくごじゅう}{年|ねん}に{一|いち}{度|ど}{焼|や}けて、{再|さい}{建|けん}され、{１９９４年|せんきゅうひゃくきゅうじゅうよねん}に{世|せ}{界|かい}{遺|い}{産|さん}になりました。',
+          ja: '{金|きん}{閣|かく}{寺|じ}は{１４|じゅうよん}{世|せい}{紀|き}に{建|た}てられました。{１９５０|せんきゅうひゃくごじゅう}{年|ねん}に{一|いち}{度|ど}{焼|や}けましたが、また{建|た}てられました。そして、{１９９４年|せんきゅうひゃくきゅうじゅうよねん}に{世|せ}{界|かい}{遺|い}{産|さん}になりました。',
           meaning: {
-            vi: 'Chùa Kinkakuji được xây dựng vào thế kỷ 14. Năm 1950 cháy một lần, được xây lại, và năm 1994 trở thành di sản thế giới.',
-            en: 'Kinkakuji was built in the 14th century. It burned down once in 1950, was rebuilt, and became a World Heritage Site in 1994.'
+            vi: 'Chùa Kinkakuji được xây dựng vào thế kỷ 14. Năm 1950 chùa bị cháy một lần nhưng đã được xây lại. Đến năm 1994, chùa trở thành di sản thế giới.',
+            en: 'Kinkakuji was built in the 14th century. It burned down once in 1950, but it was rebuilt. Then, in 1994, it became a World Heritage Site.'
           }
         },
         {
@@ -475,7 +475,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
         },
         {
           speakerId: 'guide',
-          ja: 'はい。{約|やく}{２０|にじゅっ}キロ{使|つか}われました。',
+          ja: 'はい。{２０|にじゅっ}キロぐらい{使|つか}われました。',
           meaning: {
             vi: 'Vâng. Khoảng 20 kg vàng đã được dùng.',
             en: 'Yes. About 20 kilograms of gold were used.'
@@ -491,10 +491,10 @@ export const n4Lesson37: Lesson<Bilingual> = {
         },
         {
           speakerId: 'guide',
-          ja: '{中|なか}は{見|けん}{学|がく}できません。{池|いけ}の{周|まわ}りを{歩|ある}いてご{覧|らん}ください。',
+          ja: '{中|なか}は{見|けん}{学|がく}できません。{池|いけ}の{周|まわ}りを{歩|ある}いて、{外|そと}から{見|み}てください。',
           meaning: {
-            vi: 'Không vào được bên trong. Chị hãy đi quanh hồ và ngắm xem nhé.',
-            en: 'The inside is not open to visitors. Please walk around the pond and enjoy the view.'
+            vi: 'Bên trong thì không vào tham quan được. Chị hãy đi quanh hồ và ngắm từ bên ngoài nhé.',
+            en: 'The inside is not open to visitors. Please walk around the pond and enjoy the view from outside.'
           }
         }
       ]

@@ -453,32 +453,32 @@ export const n4Lesson34: Lesson<Bilingual> = {
       ],
       lines: [
         {
-          speakerId: 'klara',
-          ja: '{茶|さ}{道|どう}を{一|いち}{度|ど}{見|み}てみたいんですが……。',
+          speakerId: 'watanabe',
+          ja: '{先|せん}{生|せい}、こちらは{友|とも}{達|だち}のクララさんです。',
           meaning: {
-            vi: 'Tôi muốn xem thử trà đạo một lần...',
-            en: "I'd like to see a tea ceremony once..."
+            vi: 'Thưa cô, đây là chị Klara, bạn của tôi ạ.',
+            en: 'This is my friend Klara.'
           }
         },
         {
-          speakerId: 'watanabe',
-          ja: 'じゃ、{来|らい}{週|しゅう}の{土|ど}{曜|よう}{日|び}、{一|いっ}{緒|しょ}に{行|い}きませんか？',
+          speakerId: 'klara',
+          ja: 'はじめまして、クララです。{茶|さ}{道|どう}は{初|はじ}めてです。どうぞよろしくお{願|ねが}いします。',
           meaning: {
-            vi: 'Thế thì thứ bảy tuần sau chị đi cùng với tôi không?',
-            en: 'In that case, would you like to go with me on Saturday of next week?'
+            vi: 'Rất vui được gặp cô, tôi là Klara. Đây là lần đầu tôi đến với trà đạo. Mong cô chỉ giúp ạ.',
+            en: "Nice to meet you, I'm Klara. This is my first time at a tea ceremony. Thank you for having me."
           }
         },
         {
           speakerId: 'teacher',
-          ja: '{渡|わた}{辺|なべ}さん、お{茶|ちゃ}を{点|た}ててください。クララさん、どうぞお{菓|か}{子|し}を。',
+          ja: 'こちらこそ。では、{渡|わた}{辺|なべ}さん、お{茶|ちゃ}を{点|た}ててください。クララさん、どうぞお{菓|か}{子|し}を。',
           meaning: {
-            vi: 'Chị Watanabe, chị hãy đánh trà đi. Chị Klara, mời chị dùng bánh.',
-            en: 'Ms. Watanabe, please make the tea. Klara, please have some sweets.'
+            vi: 'Tôi cũng rất vui được gặp chị. Nào, chị Watanabe đánh trà nhé. Chị Klara, mời chị dùng bánh.',
+            en: 'Nice to meet you too. Now, Ms. Watanabe, please make the tea. Klara, please have some sweets.'
           }
         },
         {
           speakerId: 'klara',
-          ja: 'あ、お{菓|か}{子|し}を{先|さき}にいただくんですか？',
+          ja: 'あ、お{菓|か}{子|し}を{先|さき}に{食|た}べるんですか？',
           meaning: {
             vi: 'Ôi, bánh ăn trước ạ?',
             en: 'Oh, do we eat the sweets first?'
@@ -502,10 +502,10 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'では、お{茶|ちゃ}をどうぞ。まず、{右|みぎ}{手|て}で{茶|ちゃ}{碗|わん}を{持|も}って、{左|ひだり}{手|て}に{載|の}せます。それから、{茶|ちゃ}{碗|わん}を{２|に}{回|かい}、{回|まわ}して{飲|の}みます。',
+          ja: 'では、お{茶|ちゃ}を{飲|の}みましょう。{私|わたし}が{先|さき}にやりますから、よく{見|み}てください。まず、{右|みぎ}{手|て}で{茶|ちゃ}{碗|わん}を{持|も}って、{左|ひだり}{手|て}に{載|の}せます。それから、{茶|ちゃ}{碗|わん}を{２|に}{回|かい}、{回|まわ}して{飲|の}みます。',
           meaning: {
-            vi: 'Bây giờ mời uống trà. Trước hết cầm chén bằng tay phải, rồi đặt lên tay trái. Sau đó xoay chén 2 lần và uống.',
-            en: 'Now, please have some tea. First, pick up the bowl with your right hand and place it on your left hand. Then turn the bowl twice and drink.'
+            vi: 'Bây giờ chúng ta uống trà nhé. Tôi làm trước, chị nhìn kỹ nhé. Trước hết cầm chén bằng tay phải, rồi đặt lên tay trái. Sau đó xoay chén 2 lần và uống.',
+            en: "Now let's have the tea. I'll go first, so please watch carefully. First, pick up the bowl with your right hand and place it on your left hand. Then turn the bowl twice and drink."
           }
         },
         {
@@ -518,15 +518,15 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'では、{私|わたし}がやったとおりに、やってください。',
+          ja: 'では、クララさんもどうぞ。{私|わたし}がやったとおりに、やってください。',
           meaning: {
-            vi: 'Nào, chị hãy làm đúng như tôi vừa làm.',
-            en: 'Now, please do it exactly as I just did.'
+            vi: 'Nào, đến lượt chị Klara. Chị hãy làm đúng như tôi vừa làm.',
+            en: "Now it's your turn, Klara. Please do it exactly as I just did."
           }
         },
         {
           speakerId: 'klara',
-          ja: 'こういうふうでいいですか？',
+          ja: 'これでいいですか？',
           meaning: {
             vi: 'Thế này có được không ạ?',
             en: 'Is it all right like this?'

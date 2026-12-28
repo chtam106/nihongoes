@@ -172,8 +172,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
       word: 'ダイエット',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'diet - việc ăn kiêng, chế độ giảm cân (～を します: ăn kiêng)',
-        en: 'diet (to lose weight) (～を します: go on a diet)'
+        vi: 'diet - việc ăn kiêng, việc giảm cân (～を します: ăn kiêng, giảm cân)',
+        en: 'diet, effort to lose weight (～を します: go on a diet, try to lose weight)'
       }
     },
     {
@@ -259,16 +259,16 @@ export const n5Lesson19: Lesson<Bilingual> = {
           speakerId: 'sato',
           ja: 'いいえ。{先|せん}{月|げつ}、{無|む}{理|り}なダイエットをしました。{毎|まい}{晩|ばん}ジョギングをしたり、プールで{泳|およ}いだりしました。とても{疲|つか}れました。',
           meaning: {
-            vi: 'Không. Tháng trước tôi ăn kiêng quá sức. Tối nào tôi cũng chạy bộ, bơi ở bể bơi các thứ. Mệt lắm.',
-            en: 'No. Last month I went on a diet that was too much for me. Every night I did things like jogging and swimming in the pool. I got very tired.'
+            vi: 'Không. Tháng trước tôi giảm cân quá sức. Tối nào tôi cũng chạy bộ, bơi ở bể bơi các thứ. Mệt lắm.',
+            en: 'No. Last month I pushed myself too hard trying to lose weight. Every night I did things like jogging and swimming in the pool. I got very tired.'
           }
         },
         {
           speakerId: 'miller',
           ja: '{大|たい}{変|へん}でしたね。{今|いま}もダイエットをしていますか？',
           meaning: {
-            vi: 'Vất vả quá nhỉ. Bây giờ chị vẫn ăn kiêng à?',
-            en: 'That must have been hard. Are you still on a diet now?'
+            vi: 'Vất vả quá nhỉ. Bây giờ chị vẫn đang giảm cân à?',
+            en: 'That must have been hard. Are you still trying to lose weight now?'
           }
         },
         {

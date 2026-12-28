@@ -313,26 +313,10 @@ export const n4Lesson46: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: 'かしこまりました。{５|ご}{時|じ}ごろ{向|む}かいます。お{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{教|おし}えてください。',
+          ja: 'かしこまりました。お{名|な}{前|まえ}を{教|おし}えてください。',
           meaning: {
-            vi: 'Vâng ạ. Khoảng 5 giờ chúng tôi sẽ đến. Xin cho biết tên và địa chỉ.',
-            en: "Certainly. We'll head over at around 5 o'clock. Please tell me your name and address."
-          }
-        },
-        {
-          speakerId: 'thawaphon',
-          ja: 'もしもし。{５|ご}{時|じ}に{来|く}るはずだったんですが、まだ{来|き}ません。',
-          meaning: {
-            vi: 'A lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.',
-            en: "Hello. Someone was supposed to come at 5 o'clock, but they aren't here yet."
-          }
-        },
-        {
-          speakerId: 'staff',
-          ja: '{申|もう}し{訳|わけ}ありません。お{名|な}{前|まえ}を{教|おし}えてください。',
-          meaning: {
-            vi: 'Xin lỗi. Anh cho tôi xin tên.',
-            en: "I'm very sorry. Please tell me your name."
+            vi: 'Vâng ạ. Xin anh cho biết tên.',
+            en: 'Certainly. Please tell me your name.'
           }
         },
         {
@@ -341,6 +325,54 @@ export const n4Lesson46: Lesson<Bilingual> = {
           meaning: {
             vi: 'Tôi là Thawaphon.',
             en: 'This is Thawaphon.'
+          }
+        },
+        {
+          speakerId: 'staff',
+          ja: 'ありがとうございます。{今日|きょう}の{５|ご}{時|じ}に{行|い}きます。',
+          meaning: {
+            vi: 'Cảm ơn anh. 5 giờ hôm nay chúng tôi sẽ đến.',
+            en: "Thank you. We'll be there at 5 o'clock today."
+          }
+        },
+        {
+          speakerId: 'thawaphon',
+          ja: 'わかりました。{５|ご}{時|じ}ですね。よろしくお{願|ねが}いします。{失|しつ}{礼|れい}します。',
+          meaning: {
+            vi: 'Vâng, 5 giờ nhé. Nhờ các anh giúp. Chào anh.',
+            en: "All right, 5 o'clock. Thank you. Goodbye."
+          }
+        },
+        {
+          speakerId: 'staff',
+          ja: 'はい、ガスサービスセンターです。',
+          meaning: {
+            vi: 'Vâng, trung tâm dịch vụ ga nghe đây ạ.',
+            en: 'Hello, gas service center.'
+          }
+        },
+        {
+          speakerId: 'thawaphon',
+          ja: '{昼|ひる}に{電|でん}{話|わ}したタワポンですが、{修|しゅう}{理|り}の{人|ひと}がまだ{来|き}ません。{５|ご}{時|じ}に{来|く}るはずだったんですが……',
+          meaning: {
+            vi: 'Tôi là Thawaphon, lúc trưa có gọi. Thợ sửa vẫn chưa đến. Đáng lẽ 5 giờ là có người đến rồi...',
+            en: "This is Thawaphon. I called around noon. The repair person still isn't here. They were supposed to come at 5 o'clock..."
+          }
+        },
+        {
+          speakerId: 'staff',
+          ja: '{申|もう}し{訳|わけ}ありません。すぐ{調|しら}べます。',
+          meaning: {
+            vi: 'Thành thật xin lỗi anh. Tôi kiểm tra ngay ạ.',
+            en: "I'm very sorry. I'll check right away."
+          }
+        },
+        {
+          speakerId: 'thawaphon',
+          ja: 'はい、お{願|ねが}いします。',
+          meaning: {
+            vi: 'Vâng, nhờ anh.',
+            en: 'Yes, please.'
           }
         },
         {

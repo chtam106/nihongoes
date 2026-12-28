@@ -280,10 +280,10 @@ export const n4Lesson50: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'host',
-          ja: '{優|ゆう}{勝|しょう}おめでとうございます。スピーチ、とてもよかったです。',
+          ja: 'スピーチコンテストの{優|ゆう}{勝|しょう}、おめでとうございます。とてもいいスピーチでした。',
           meaning: {
-            vi: 'Xin chúc mừng anh đã giành giải nhất. Bài nói chuyện của anh rất tuyệt vời.',
-            en: 'Congratulations on winning first prize. Your speech was wonderful.'
+            vi: 'Xin chúc mừng anh đã giành giải nhất cuộc thi hùng biện. Bài phát biểu của anh rất hay.',
+            en: 'Congratulations on winning the speech contest. It was a wonderful speech.'
           }
         },
         {
@@ -296,10 +296,10 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: 'そのとき、{緊|きん}{張|ちょう}しましたか？',
+          ja: 'スピーチのとき、{緊|きん}{張|ちょう}しましたか？',
           meaning: {
-            vi: 'Lúc đó anh có hồi hộp lắm không?',
-            en: 'Were you nervous then?'
+            vi: 'Lúc phát biểu anh có hồi hộp không?',
+            en: 'Were you nervous during your speech?'
           }
         },
         {
