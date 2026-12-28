@@ -259,6 +259,18 @@ const VIETNAMESE_PAGES: { name: string; path: string }[] = [
   {
     name: 'kanji N5 unit 4',
     path: '/vi/kanji-n5/unit-4'
+  },
+  {
+    name: 'kanji N4 hub',
+    path: '/vi/kanji-n4'
+  },
+  {
+    name: 'kanji N4 review unit',
+    path: '/vi/kanji-n4/unit-21'
+  },
+  {
+    name: 'kanji N4 unit',
+    path: '/vi/kanji-n4/unit-24'
   }
 ];
 

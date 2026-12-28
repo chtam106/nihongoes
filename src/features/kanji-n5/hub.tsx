@@ -1,9 +1,12 @@
 import { getTranslations } from 'next-intl/server';
+import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
+import { LinkRow } from '@/components/link-row';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
+import { KANJI_N4_COUNTS, KANJI_N4_PATH } from '@/constants/kanji-n4/index.ts';
 import {
   KANJI_N5_KANJI_COUNT,
   kanjiN5UnitPath,
@@ -82,6 +85,13 @@ export async function KanjiN5Hub({ locale }: KanjiN5HubProps) {
             </Card>
           ))}
         </Stack>
+        <LinkRow
+          icon={<TranslateOutlinedIcon />}
+          title="Kanji N4"
+          subtitle={t('nextSeriesDetail', KANJI_N4_COUNTS)}
+          to={KANJI_N4_PATH}
+          stacked
+        />
       </Stack>
       <ScrollButton />
     </PageContainer>

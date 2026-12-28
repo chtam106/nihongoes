@@ -72,6 +72,12 @@ export default async function Page({ params }: PageProps) {
       title: t('kanjiN5.title'),
       symbol: '日',
       description: t('home.kanjiN5Description')
+    },
+    {
+      to: routes.kanjiN4,
+      title: t('kanjiN4.title'),
+      symbol: '休',
+      description: t('home.kanjiN4Description')
     }
   ];
 

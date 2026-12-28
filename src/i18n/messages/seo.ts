@@ -133,6 +133,16 @@ export const seo = {
       en: 'Kanji N5: {count} kanji in {units} units, following the Minna no Nihongo Elementary I Kanji book. Each unit has readings, stroke order, example sentences and a quiz.'
     }
   },
+  kanjiN4: {
+    title: {
+      vi: 'Kanji N4: {count} chữ theo sách Kanji Minna no Nihongo',
+      en: 'Kanji N4: {count} Kanji Following the Minna no Nihongo Kanji Book'
+    },
+    description: {
+      vi: 'Kanji N4: {count} chữ mới trong {units} bài (Bài {first} đến {last}), theo từng bài của sách Kanji Minna no Nihongo Sơ cấp II. Có cách đọc, thứ tự nét, câu ví dụ và bài kiểm tra.',
+      en: 'Kanji N4: {count} new kanji in {units} units (Units {first} to {last}), following the Minna no Nihongo Elementary II Kanji book. Readings, stroke order, sentences and a quiz.'
+    }
+  },
   kanji: {
     title: {
       vi: 'Học Kanji thông dụng (Jōyō) từng bước',

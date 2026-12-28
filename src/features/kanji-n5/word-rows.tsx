@@ -138,13 +138,15 @@ function WordColumns({ columns }: WordColumnsProps) {
 
 type WordGroupsProps = {
   groups: readonly WordGroup[];
+  /** Three columns on a wide screen whatever the number of words, so the cards of many small groups line up. */
+  even?: boolean;
 };
 
 /**
  * Groups of word cards, each with its notes under it. A short group gets one column per word on a
  * wide screen, and three short words share a row on a phone.
  */
-export function WordGroups({ groups }: WordGroupsProps) {
+export function WordGroups({ groups, even = false }: WordGroupsProps) {
   return (
     <Box
       sx={{
@@ -161,7 +163,7 @@ export function WordGroups({ groups }: WordGroupsProps) {
               columns={{
                 // A word alone takes the whole row of a phone, so a long one stays on a line.
                 xs: words.length === 3 ? 3 : Math.min(words.length, 2),
-                md: words.length <= 5 ? words.length : 3
+                md: !even && words.length <= 5 ? words.length : 3
               }}
             />
           )}

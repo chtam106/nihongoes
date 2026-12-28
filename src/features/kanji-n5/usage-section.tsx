@@ -160,15 +160,17 @@ function UsageBlock({ lines }: UsageBlockProps) {
 type UsageSectionProps = {
   /** One block each: a short text or a two-line exchange. */
   items: readonly (readonly UsageLine[])[];
+  /** Its place on the page; a review unit has no `書き方` before it. */
+  numeral?: string;
 };
 
 /** `Ⅲ. 使い方`: sentences to read, each showing its own readings on demand. */
-export function UsageSection({ items }: UsageSectionProps) {
+export function UsageSection({ items, numeral = 'Ⅲ' }: UsageSectionProps) {
   const { t } = useTranslation();
   const [preferences] = useUserPreferences();
 
   return (
-    <SheetSection numeral="Ⅲ" title="{使|つか}い{方|かた}" meaning={t('kanjiN5.usage')}>
+    <SheetSection numeral={numeral} title="{使|つか}い{方|かた}" meaning={t('kanjiN5.usage')}>
       <HintText sx={{ mb: 1.5 }}>
         {t('kanjiN5.usageHint')} <ReadingIcon off sx={HINT_ICON_SX} />{' '}
         {t('kanjiN5.usageHintReading')}
