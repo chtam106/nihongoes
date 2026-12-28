@@ -3,6 +3,7 @@
 import { Box, Divider, Typography } from '@mui/material';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { WholeJapanese } from './sheet.tsx';
 import { WordCard, type BookWord } from './word-card.tsx';
 
@@ -97,6 +98,7 @@ type KanjiLookupProps = {
  */
 export function KanjiLookup({ entries, firstNumber }: KanjiLookupProps) {
   const { t } = useTranslation();
+  const [{ showHanViet }] = useUserPreferences();
 
   return (
     <Box sx={{ containerType: 'inline-size' }}>
@@ -159,7 +161,7 @@ export function KanjiLookup({ entries, firstNumber }: KanjiLookupProps) {
                     minWidth: 0
                   }}
                 >
-                  {entry.hanViet && (
+                  {showHanViet && entry.hanViet && (
                     <Typography
                       sx={{
                         fontWeight: 700,
@@ -171,7 +173,7 @@ export function KanjiLookup({ entries, firstNumber }: KanjiLookupProps) {
                   )}
                   <Typography
                     sx={{
-                      fontWeight: entry.hanViet ? 400 : 700,
+                      fontWeight: showHanViet && entry.hanViet ? 400 : 700,
                       lineHeight: 1.4
                     }}
                   >
