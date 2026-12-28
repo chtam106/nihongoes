@@ -24,7 +24,6 @@ export type Unit43Picture<T = string> = {
   seasonsNote: T;
   seasons: {
     id: 'spring' | 'summer' | 'autumn' | 'winter';
-    season: string;
     word: string;
     meaning: T;
   }[];
@@ -863,25 +862,21 @@ const unit43Content: Unit43Content<Bilingual> = {
     seasons: [
       {
         id: 'spring',
-        season: '春',
         word: '{暖|あたた}かい',
         meaning: b('ấm', 'warm')
       },
       {
         id: 'summer',
-        season: '夏',
         word: '{暑|あつ}い',
         meaning: b('nóng', 'hot')
       },
       {
         id: 'autumn',
-        season: '秋',
         word: '涼しい',
         meaning: b('mát', 'cool')
       },
       {
         id: 'winter',
-        season: '冬',
         word: '{寒|さむ}い',
         meaning: b('lạnh', 'cold')
       }

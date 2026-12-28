@@ -1,21 +1,30 @@
 'use client';
 
 import { Box } from '@mui/material';
-import { INK } from './drawing.tsx';
 import type { PictureLine } from './picture-lines.ts';
+import { UnitImage } from './unit-image.tsx';
 import { miniDialogueVoices } from '@/constants/voicevox.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { FuriganaText } from '@/components/furigana-text';
 import { rubyPlain, rubyTextParts } from '@/utils/ruby-text.ts';
 
+/** The portrait file of each person who speaks in a picture. */
+const PORTRAITS: Record<string, string> = {
+  山田: 'yamada',
+  中川: 'nakagawa',
+  マリア: 'maria',
+  ミラー: 'miller',
+  佐藤: 'sato',
+  タワポン: 'thawaphon'
+};
+
 type SpeakingPersonProps = {
   line: PictureLine;
-  color: string;
 };
 
 /** A person with a speech bubble. */
-export function SpeakingPerson({ line, color }: SpeakingPersonProps) {
+export function SpeakingPerson({ line }: SpeakingPersonProps) {
   const text = rubyPlain(line.ja);
 
   return (
@@ -27,23 +36,15 @@ export function SpeakingPerson({ line, color }: SpeakingPersonProps) {
       }}
     >
       <Box
-        component="svg"
-        aria-hidden
-        viewBox="0 0 48 72"
         sx={{
-          width: 48,
-          flexShrink: 0,
-          fill: '#ffffff',
-          stroke: INK,
-          strokeWidth: 2,
-          strokeLinecap: 'round',
-          strokeLinejoin: 'round'
+          width: {
+            xs: 72,
+            sm: 160
+          },
+          flexShrink: 0
         }}
       >
-        <path d="M6 70c0-20 6-28 18-28s18 8 18 28z" fill={color} />
-        <circle cx="24" cy="24" r="14" />
-        <path d="M10 22c2-14 26-14 28 0-8-1-12-3-15-6-3 4-7 6-13 6z" fill={INK} />
-        <path d="M19 27v1M29 27v1M20 33c3 2 5 2 8 0" fill="none" />
+        <UnitImage unit="people" name={PORTRAITS[line.speaker.name]} size={[72, 72]} />
       </Box>
       <SpeakableSurface
         text={formatJapaneseDisplay(text)}
