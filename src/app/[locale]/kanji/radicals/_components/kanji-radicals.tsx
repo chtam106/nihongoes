@@ -35,7 +35,7 @@ import {
 import type { SelectChangeEvent } from '@mui/material/Select';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
-import { DetailsDialog, INLINE_TRIGGER_SX, KanjiGlossList } from '@/components/kanji-gloss';
+import { DetailsDialog, KanjiGlossList } from '@/components/kanji-gloss';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
 import { GROUP_GAP, RadicalInfoLines } from '@/components/radical-info-lines';
@@ -137,6 +137,50 @@ const RadicalCard = memo(function RadicalCard({
 /** How many kanji a radical card lists before its See all link. */
 const RADICAL_KANJI_SHOWN = 8;
 
+/**
+ * On a phone, a kanji line with a See more link is two lines of running text with the link in the
+ * bottom-right corner. The empty float keeps that corner free: its shape lets the first line run
+ * the whole width and stops the second one before the link. Kanji past the second line are cut off.
+ */
+const KANJI_ROW_PX = 32;
+const twoLinesWithLinkSx = {
+  display: {
+    xs: 'block',
+    md: 'flex'
+  },
+  position: 'relative',
+  maxHeight: {
+    xs: 2 * KANJI_ROW_PX,
+    md: 'none'
+  },
+  overflow: {
+    xs: 'clip',
+    md: 'visible'
+  },
+  lineHeight: {
+    xs: `${KANJI_ROW_PX}px`,
+    md: 'inherit'
+  },
+  '&::before': {
+    content: '""',
+    display: {
+      xs: 'block',
+      md: 'none'
+    },
+    float: 'right',
+    width: '5.5em',
+    height: 2 * KANJI_ROW_PX,
+    shapeOutside: `inset(${KANJI_ROW_PX}px 0 0 0)`
+  },
+  '& [role="button"]': {
+    mr: {
+      xs: 1.5,
+      md: 0
+    },
+    py: 0
+  }
+} as const;
+
 type RadicalKanjiLineProps = {
   radical: Radical;
   kanji: readonly string[];
@@ -162,63 +206,71 @@ function RadicalKanjiLine({ radical, kanji, glosses }: RadicalKanjiLineProps) {
 
   return (
     <Box
-      sx={{
-        display: 'flex',
-        flexWrap: {
-          xs: 'wrap',
-          md: hasMore ? 'nowrap' : 'wrap'
+      sx={[
+        {
+          display: 'flex',
+          flexWrap: {
+            xs: 'wrap',
+            md: hasMore ? 'nowrap' : 'wrap'
+          },
+          alignItems: 'baseline',
+          columnGap: 1.5,
+          rowGap: {
+            xs: 0,
+            md: 0.5
+          },
+          // On a phone the kanji's own padding makes most of the gap.
+          mt: {
+            xs: 1,
+            md: GROUP_GAP
+          }
         },
-        alignItems: 'baseline',
-        columnGap: 1.5,
-        rowGap: {
-          xs: 0,
-          md: 0.5
-        },
-        // On a phone the kanji's own padding makes most of the gap.
-        mt: {
-          xs: hasMore ? GROUP_GAP : 1,
-          md: GROUP_GAP
-        }
-      }}
+        hasMore && twoLinesWithLinkSx
+      ]}
     >
       <Typography
         component="span"
         variant="body1"
         sx={{
           flexShrink: 0,
-          fontWeight: 600
+          fontWeight: 600,
+          lineHeight: hasMore ? { xs: 'inherit' } : undefined,
+          mr: hasMore
+            ? {
+                xs: 1.5,
+                md: 0
+              }
+            : 0
         }}
       >
-        {t('kanji.radicalKanjiLabel', { count: kanji.length })}:
+        {t('kanji.radicalKanjiLabel')}:
       </Typography>
       {!hasMore && list}
-      {/* With more kanji behind the link, they keep to one line with the link at its end: beside the
-          label from `md`, under it on a phone. Those that do not fit wrap to a second line, which is
-          cut off. */}
+      {/* From `md` the kanji keep to the label's line with the link at its end: those that do not fit
+          wrap to a second line, which is cut off. */}
       {hasMore && (
         <Box
           sx={{
             typography: 'body1',
-            display: 'flex',
+            display: {
+              xs: 'contents',
+              md: 'flex'
+            },
             alignItems: 'baseline',
             columnGap: 1.5,
-            minWidth: 0,
-            width: {
-              xs: '100%',
-              md: 'auto'
-            }
+            minWidth: 0
           }}
         >
           <Box
             sx={{
-              display: 'flex',
+              display: {
+                xs: 'contents',
+                md: 'flex'
+              },
               flexWrap: 'wrap',
               columnGap: 1.5,
               minWidth: 0,
-              maxHeight: (theme) => ({
-                xs: `calc(1lh + ${theme.spacing(1)})`,
-                md: '1lh'
-              }),
+              maxHeight: '1lh',
               overflow: 'clip'
             }}
           >
@@ -232,13 +284,19 @@ function RadicalKanjiLine({ radical, kanji, glosses }: RadicalKanjiLineProps) {
             aria-haspopup="dialog"
             aria-label={`${t('kanji.radicalKanjiAll')}: ${title}`}
             onClick={() => setOpen(true)}
-            sx={[
-              INLINE_TRIGGER_SX,
-              {
-                flexShrink: 0,
-                textAlign: 'left'
-              }
-            ]}
+            sx={{
+              flexShrink: 0,
+              lineHeight: {
+                xs: `${KANJI_ROW_PX}px`,
+                md: 'inherit'
+              },
+              position: {
+                xs: 'absolute',
+                md: 'static'
+              },
+              right: 0,
+              bottom: 0
+            }}
           >
             {t('kanji.radicalKanjiAll')}
           </Link>

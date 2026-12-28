@@ -244,8 +244,8 @@ export const kanji = {
     en: 'Other variant forms'
   },
   radicalKanjiLabel: {
-    vi: 'Kanji thường dùng ({count})',
-    en: 'Common-use kanji ({count})'
+    vi: 'Kanji thường dùng',
+    en: 'Common-use kanji'
   },
   radicalKanjiAll: {
     vi: 'Xem thêm',
