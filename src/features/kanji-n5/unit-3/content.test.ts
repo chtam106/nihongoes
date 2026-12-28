@@ -48,7 +48,10 @@ describe('Kanji N5 Unit 3 in both languages', () => {
   });
 
   it('asks the people task only about what the table shows', () => {
-    const shown = vietnamese.people.flatMap(({ job, country }) => [job, country]);
+    const shown = vietnamese.people.flatMap(({ job, country }) => [
+      rubyPlain(job),
+      rubyPlain(country)
+    ]);
 
     for (const { word } of vietnamese.peopleQuestions) {
       expect(shown).toContain(rubyPlain(word.word));

@@ -6,6 +6,7 @@ import type {
   SentenceQuestion
 } from '@/features/kanji-n5/questions.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { BookWord } from '@/features/kanji-n5/word-card.tsx';
 import type { RubyText } from '@/utils/ruby-text.ts';
@@ -39,6 +40,8 @@ export type Unit1Labels<T = string> = {
   days: T[];
   weekdayNote: T;
   landscape: T;
+  /** The words of the landscape, listed under it. */
+  landscapeWords: { word: string; meaning: T }[];
   surnameNote: T;
   nameTask: T;
   /** The hint of the first task: text, link to section 1-B, text. */
@@ -104,6 +107,29 @@ const labels: Unit1Labels<Bilingual> = {
     vi: 'Núi 山, sông 川 và ruộng 田',
     en: 'Mountains 山, a river 川 and a rice field 田'
   },
+  landscapeWords: [
+    {
+      word: '{山|やま}',
+      meaning: {
+        vi: 'núi',
+        en: 'mountain'
+      }
+    },
+    {
+      word: '{川|かわ}',
+      meaning: {
+        vi: 'sông',
+        en: 'river'
+      }
+    },
+    {
+      word: '{田|た}',
+      meaning: {
+        vi: 'ruộng lúa',
+        en: 'rice field'
+      }
+    }
+  ],
   surnameNote: {
     vi: 'Các chữ 山, 川, 田 hay có trong họ của người Nhật, như 山田 (やまだ) và 中川 (なかがわ).',
     en: 'The kanji 山, 川 and 田 are common in Japanese family names, such as 山田 (やまだ) and 中川 (なかがわ).'
@@ -195,7 +221,7 @@ const wordsA: BookWord<Bilingual>[][] = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'すみません、{今日|きょう}は{何|なん}{曜|よう}{日|び}ですか？',
       meaning: {
         vi: 'Xin lỗi, hôm nay là thứ mấy?',
@@ -203,7 +229,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       }
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '__{木|もく}{曜|よう}{日|び}__です。',
       meaning: {
         vi: 'Thứ năm.',
@@ -222,7 +248,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '__{火|か}{曜|よう}{日|び}__にどこへ{行|い}きますか？',
       meaning: {
         vi: 'Thứ ba bạn đi đâu?',
@@ -230,7 +256,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       }
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{図|と}{書|しょ}{館|かん}へ{行|い}きます。',
       meaning: {
         vi: 'Tôi đi thư viện.',
@@ -310,7 +336,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{田|た}{中|なか}__さんはどこですか？',
       meaning: {
         vi: 'Anh Tanaka ở đâu?',
@@ -318,7 +344,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       }
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{会|かい}{議|ぎ}{室|しつ}です。',
       meaning: {
         vi: 'Ở phòng họp.',
@@ -337,7 +363,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '__{金|きん}{曜|よう}{日|び}__、{働|はたら}きましたか？',
       meaning: {
         vi: 'Hôm thứ sáu bạn có đi làm không?',
@@ -345,7 +371,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       }
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'いいえ、{休|やす}みました。',
       meaning: {
         vi: 'Không, tôi nghỉ.',
@@ -355,7 +381,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'あの{人|ひと}はだれですか？',
       meaning: {
         vi: 'Người kia là ai?',
@@ -363,7 +389,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       }
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{山|やま}{川|かわ}__さんです。{銀|ぎん}{行|こう}{員|いん}です。',
       meaning: {
         vi: 'Là anh Yamakawa. Anh ấy là nhân viên ngân hàng.',

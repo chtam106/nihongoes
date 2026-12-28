@@ -2,13 +2,16 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
+import { PICTURE_LINES } from '@/features/kanji-n5/picture-lines.ts';
 import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
 import {
   Caption,
   DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit5Content } from './content.ts';
 
@@ -183,19 +186,8 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
               rowGap: 1
             }}
           >
-            {scene.map(({ kanji, meaning }) => (
-              <Box key={kanji}>
-                <Box
-                  lang="ja"
-                  sx={{
-                    fontSize: '1.5rem',
-                    lineHeight: 1.4
-                  }}
-                >
-                  {kanji}
-                </Box>
-                {meaning}
-              </Box>
+            {scene.map((item) => (
+              <WordUnder key={item.word} {...item} />
             ))}
           </Box>
         </Box>
@@ -217,35 +209,20 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
             mx: 'auto'
           }}
         >
-          {years.map(({ kanji, year, meaning, now }) => (
-            <Box
-              key={kanji}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {years.map(({ word, year, meaning, now }) => (
+            <DrawingCard key={word} word={word} meaning={meaning}>
               <Box
                 lang="ja"
                 sx={{
                   bgcolor: now ? '#f8bbd0' : '#eceff1',
-                  py: 0.5,
+                  pt: 0.5,
+                  pb: 0.5,
                   whiteSpace: 'nowrap'
                 }}
               >
                 {year}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  fontSize: '1.75rem',
-                  lineHeight: 1.6
-                }}
-              >
-                {kanji}
-              </Box>
-              <Box sx={{ pb: 1 }}>{meaning}</Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.yearsCaption}</Caption>
@@ -261,8 +238,8 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
             gap: 3
           }}
         >
-          <SpeakingPerson text="いつ日本へ行きますか？" color="#f8bbd0" />
-          <SpeakingPerson text="来年行きます。" color="#90caf9" />
+          <SpeakingPerson line={PICTURE_LINES[5][0]} color="#f8bbd0" />
+          <SpeakingPerson line={PICTURE_LINES[5][1]} color="#90caf9" />
         </Box>
       </Box>
     </Box>

@@ -7,6 +7,7 @@ import type {
   SentenceQuestion
 } from '@/features/kanji-n5/questions.ts';
 import type { HintPart } from '@/features/kanji-n5/sheet.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { BookWord } from '@/features/kanji-n5/word-card.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
@@ -18,7 +19,7 @@ import type { RubyText } from '@/utils/ruby-text.ts';
 export type Unit2Content<T = string> = {
   labels: Unit2Labels<T>;
   menu: MenuItem<T>[];
-  notice: RubyText[];
+  notice: string[];
   coins: Coin[];
   /** Page A as three columns of one table: the numbers, the months, the days. */
   columnsA: BookWord<T>[][];
@@ -208,12 +209,7 @@ const menu: MenuItem<Bilingual>[] = [
 ];
 
 /** The same exam as the one in the sentences of page B. */
-const notice: RubyText[] = [
-  '{日|に}{本|ほん}{語|ご}の{試|し}{験|けん}',
-  '十月十日',
-  '九{時|じ}から十二{時|じ}まで',
-  'さくら{大|だい}{学|がく}'
-];
+const notice: string[] = ['日本語の試験', '十月十日', '九時から十二時まで', 'さくら大学'];
 
 /** The six coins of Japan, each with its value in kanji on it. */
 const coins: Coin[] = [
@@ -301,12 +297,12 @@ const notesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
       meaning: b('Sinh nhật bạn là khi nào?', 'When is your birthday?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{五|ご}{月|がつ}{三|みっ}{日|か}__です。',
       meaning: b('Ngày 3 tháng 5.', "It's May 3.")
     }
@@ -340,12 +336,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{今日|きょう}は{何|なん}{月|がつ}{何|なん}{日|にち}ですか？',
       meaning: b('Hôm nay là ngày mấy tháng mấy?', "What's the date today?")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '__{四|し}{月|がつ}{二日|ふつか}__です。',
       meaning: b('Ngày 2 tháng 4.', "It's April 2.")
     }
@@ -505,24 +501,24 @@ const lookAlikes = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'この{時|と}{計|けい}はいくらですか？',
       meaning: b('Cái đồng hồ này giá bao nhiêu?', 'How much is this watch?')
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: '__{八|はっ}{千|せん}{円|えん}__です。',
       meaning: b('8.000 yên.', "It's 8,000 yen.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'すみません、このノートはいくらですか？',
       meaning: b('Xin lỗi, quyển vở này giá bao nhiêu?', 'Excuse me, how much is this notebook?')
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: '__{三|さん}{百|びゃく}{円|えん}__です。',
       meaning: b('300 yên.', "It's 300 yen.")
     }
@@ -547,12 +543,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('店員'),
       ja: 'このかばんは__{一|いち}{万|まん}{六|ろく}{千|せん}{円|えん}__です。',
       meaning: b('Cái cặp này giá 16.000 yên.', 'This bag is 16,000 yen.')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'じゃ、それをください。',
       meaning: b('Vậy cho tôi cái đó.', "Then I'll take it.")
     }

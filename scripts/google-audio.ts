@@ -4,8 +4,10 @@
  *
  * Needs `GOOGLE_TTS_API_KEY` in `.env.local`. Run with:
  *   pnpm google:audio --samples                       (a few words in Neural2 and Chirp 3 HD voices)
- *   pnpm google:audio --level n5 --from 1 --to 25     (vocab, useful phrases, grammar flashcards)
+ *   pnpm google:audio --level n5 --from 1 --to 25     (vocab, useful phrases, reference words, grammar flashcards)
  *   pnpm google:audio --level kanji:grade-1           (a kanji track: readings + example words)
+ *   pnpm google:audio --level kanji-n5 --from 1 --to 20   (the words of the Kanji N5 units)
+ *   ... --reference                               (a JLPT level: only its reference blocks)
  *   ... --limit N, --dry-run                          (first N words; print the words, no request)
  *
  * Clips go next to the others, in `voicevox-out/audio/{voice}/`, and are recorded in the same
@@ -111,11 +113,12 @@ async function main() {
   const limit = Number(argValue('limit', '0'));
   const level = argValue('level', 'n5');
   const voice = siteWordsVoice(level);
-  const all = collectSiteWords(
+  const collected = collectSiteWords(
     level,
     Number(argValue('from', '1')),
     Number(argValue('to', String(Number.MAX_SAFE_INTEGER)))
   );
+  const all = hasFlag('reference') ? collected.filter(({ id }) => /:r\d+\./.test(id)) : collected;
   const words = limit > 0 ? all.slice(0, limit) : all;
   const unreadable = words.filter((word) => !hasKanaReading(word));
   const cache = readJson<{ spoken: string }>(cachePath);

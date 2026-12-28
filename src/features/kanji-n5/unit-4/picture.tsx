@@ -3,21 +3,17 @@
 import { Fragment, type ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { ClockFace } from '@/features/kanji-n5/clock-face.tsx';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
+import { PICTURE_LINES } from '@/features/kanji-n5/picture-lines.ts';
 import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DRAWING_SX,
-  FIGURE_SX,
-  INK
-} from '@/features/kanji-n5/drawing.tsx';
-import type { DayScene, Unit4Content } from './content.ts';
+import { Caption, DRAWING_SX, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
+import type { Unit4Content } from './content.ts';
 
 const HOUSE = <path d="M36 84V60h40v24zM30 62l26-22 26 22z" fill="#ffffff" />;
 
 /** The same house under the morning, noon and evening sky. */
-const SKIES: Record<DayScene['kanji'], ReactNode> = {
+const SKIES: Record<string, ReactNode> = {
   朝: (
     <>
       <path d="M0 0h160v84H0z" fill="#ffe0b2" stroke="none" />
@@ -78,36 +74,12 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
             mx: 'auto'
           }}
         >
-          {scenes.map(({ kanji, meaning }) => (
-            <Box
-              key={kanji}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {scenes.map(({ word, meaning }) => (
+            <DrawingCard key={word} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
-                {SKIES[kanji]}
+                {SKIES[rubyPlain(word)]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  fontSize: '1.75rem',
-                  lineHeight: 1.5
-                }}
-              >
-                {kanji}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.75,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>
@@ -178,9 +150,9 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
             gap: 3
           }}
         >
-          <SpeakingPerson text="今、何時ですか？" color="#f8bbd0" />
+          <SpeakingPerson line={PICTURE_LINES[4][0]} color="#f8bbd0" />
           <ClockFace hour={3} minute={30} label={`${picture.clockLabel} 3:30`} />
-          <SpeakingPerson text="３時半です。" color="#90caf9" />
+          <SpeakingPerson line={PICTURE_LINES[4][1]} color="#90caf9" />
         </Box>
       </Box>
     </Box>

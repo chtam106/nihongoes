@@ -3,13 +3,7 @@
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DRAWING_SX,
-  FIGURE_SX,
-  INK
-} from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DRAWING_SX, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
 import type { SeasonKanji, Unit18Content, Unit18Scene } from './content.ts';
 
 const SVG_SX = {
@@ -210,36 +204,18 @@ type SceneCardProps = {
 /** A small scene with its word and meaning below. */
 function SceneCard({ ja, meaning, children }: SceneCardProps) {
   return (
-    <Box
-      sx={{
-        ...DRAWING_CARD_SX,
-        textAlign: 'center'
+    <DrawingCard
+      word={ja}
+      meaning={meaning}
+      wordSx={{
+        fontSize: {
+          xs: '1.125rem',
+          sm: '1.375rem'
+        }
       }}
     >
       {children}
-      <Box
-        lang="ja"
-        sx={{
-          pt: 1,
-          fontSize: {
-            xs: '1.125rem',
-            sm: '1.375rem'
-          },
-          lineHeight: 1.4
-        }}
-      >
-        {ja}
-      </Box>
-      <Box
-        sx={{
-          px: 0.5,
-          pb: 1,
-          lineHeight: 1.3
-        }}
-      >
-        {meaning}
-      </Box>
-    </Box>
+    </DrawingCard>
   );
 }
 
@@ -275,9 +251,9 @@ export function Unit18Picture({ picture }: Unit18PictureProps) {
             gridTemplateColumns: 'repeat(2, minmax(0, 1fr))'
           }}
         >
-          {picture.seasons.map(({ kanji, meaning }) => (
-            <SceneCard key={kanji} ja={kanji} meaning={meaning}>
-              <SeasonScene season={kanji} />
+          {picture.seasons.map(({ kanji: season, ja, meaning }) => (
+            <SceneCard key={season} ja={ja} meaning={meaning}>
+              <SeasonScene season={season} />
             </SceneCard>
           ))}
         </Box>

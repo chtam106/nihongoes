@@ -12,12 +12,18 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 /** Unit 20: rooms and shops, opening and closing, songs, meanings, weather. Written for this page only. */
 
 /** What the opening picture says. */
 export type Unit20Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  street: {
+    word: string;
+    meaning: T;
+  }[];
   streetCaption: T;
   streetNote: T;
   scenesCaption: T;
@@ -148,14 +154,14 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{寒|さむ}いですね。ドアを__{閉|し}めましょう__か？',
       meaning: b('Lạnh nhỉ. Tôi đóng cửa nhé?', "It's cold, isn't it? Shall I close the door?")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ、お{願|ねが}いします。',
-      meaning: b('Vâng, nhờ anh/chị.', 'Yes, please.')
+      meaning: b('Vâng, nhờ chị.', 'Yes, please.')
     }
   ],
   [
@@ -258,15 +264,15 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'この__{歌|うた}__の__{意|い}{味|み}__がわかりますか？',
       meaning: b(
-        'Anh/chị có hiểu ý nghĩa bài hát này không?',
+        'Bạn có hiểu ý nghĩa bài hát này không?',
         'Do you understand what this song means?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'いいえ。でも、{好|す}きですから、よく__{歌|うた}います__。',
       meaning: b('Không. Nhưng tôi thích nên hay hát.', 'No. But I like it, so I often sing it.')
     }
@@ -300,12 +306,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'このケーキはだれが{作|つく}りましたか？',
       meaning: b('Ai làm cái bánh kem này vậy?', 'Who made this cake?')
     },
     {
-      speaker: 'B',
+      speaker: person('ワン'),
       ja: 'わたしです。__{自|じ}{分|ぶん}で__{作|つく}りました。',
       meaning: b('Tôi đấy. Tôi tự làm.', 'I did. I made it myself.')
     }
@@ -707,6 +713,28 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit20Content: Unit20Content<Bilingual> = {
   picture: {
+    street: [
+      {
+        word: '本{屋|や}',
+        meaning: b('hiệu sách', 'bookstore')
+      },
+      {
+        word: '花{屋|や}',
+        meaning: b('hiệu hoa', 'flower shop')
+      },
+      {
+        word: 'パン{屋|や}',
+        meaning: b('tiệm bánh mì', 'bakery')
+      },
+      {
+        word: '山',
+        meaning: b('núi', 'mountain')
+      },
+      {
+        word: '川',
+        meaning: b('sông', 'river')
+      }
+    ],
     streetCaption: b('Các cửa hàng trên một con phố', 'Shops on a street'),
     streetNote: b(
       'Trên biển hiệu, chữ 屋 đứng sau món hàng: 本屋 là hiệu sách, 花屋 là hiệu hoa, パン屋 là tiệm bánh mì. Phía sau các cửa hàng là núi (山) và sông (川).',
@@ -716,17 +744,17 @@ const unit20Content: Unit20Content<Bilingual> = {
     scenes: [
       {
         id: 'open',
-        ja: '開けます',
+        ja: '{開|あ}けます',
         meaning: b('mở', 'to open')
       },
       {
         id: 'sing',
-        ja: '歌います',
+        ja: '{歌|うた}います',
         meaning: b('hát', 'to sing')
       },
       {
         id: 'think',
-        ja: '考えます',
+        ja: '{考|かんが}えます',
         meaning: b('suy nghĩ', 'to think')
       }
     ]

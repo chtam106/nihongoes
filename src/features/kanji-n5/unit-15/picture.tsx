@@ -2,7 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import { Caption, DRAWING_SX, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DRAWING_SX, FIGURE_SX, INK, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import type { BodyPart, Unit15Content, Unit15Picture as PictureTexts } from './content.ts';
 
 const FRAME_SX = {
@@ -75,17 +75,14 @@ function Station({ exits }: StationProps) {
         駅
       </text>
       <path d="M240 118v-16M234 108l6-6 6 6M240 242v16M234 252l6 6 6-6M310 180h16M320 174l6 6-6 6M170 180h-16M160 174l-6 6 6 6" />
-      {exits.map(({ kanji, meaning }) => {
+      {exits.map(({ kanji }) => {
         const [x, y] = EXIT_PLACES[kanji];
 
         return (
           <g key={kanji} transform={`translate(${x} ${y})`}>
             <rect x="-60" y="-32" width="120" height="64" rx="5" fill="#ffd54f" />
-            <text y="-3" fill={INK} stroke="none" fontSize="27" textAnchor="middle" lang="ja">
+            <text y="10" fill={INK} stroke="none" fontSize="27" textAnchor="middle" lang="ja">
               {kanji}口
-            </text>
-            <text y="23" fill={INK} stroke="none" fontSize="21" textAnchor="middle">
-              {meaning}
             </text>
           </g>
         );
@@ -203,7 +200,7 @@ function Body({ parts }: BodyProps) {
   return (
     <Box component="svg" aria-hidden viewBox="0 0 300 272" sx={DRAWING_SX}>
       {CHILD}
-      {parts.map(({ kanji, meaning }) => {
+      {parts.map(({ kanji }) => {
         const { label, from } = BODY_PLACES[kanji];
         const [x, y] = label;
         const near = x > from[0] ? x - 42 : x + 20;
@@ -213,7 +210,7 @@ function Body({ parts }: BodyProps) {
             <path d={`M${from[0]} ${from[1]}L${near} ${y}`} strokeWidth="1.5" />
             <text
               x={x}
-              y={y + 4}
+              y={y + 12}
               fill={INK}
               stroke="none"
               fontSize="28"
@@ -221,9 +218,6 @@ function Body({ parts }: BodyProps) {
               lang="ja"
             >
               {kanji}
-            </text>
-            <text x={x} y={y + 22} fill={INK} stroke="none" fontSize="15" textAnchor="middle">
-              {meaning}
             </text>
           </g>
         );
@@ -290,6 +284,7 @@ export function Unit15Picture({ picture }: Unit15PictureProps) {
           >
             <Station exits={picture.exits} />
           </Box>
+          <WordRow words={picture.exits} />
           <Caption>{picture.stationCaption}</Caption>
         </Box>
         <SheetNote lines={[picture.stationNote]} flush />
@@ -315,6 +310,7 @@ export function Unit15Picture({ picture }: Unit15PictureProps) {
           <Box sx={FRAME_SX}>
             <Body parts={picture.body} />
           </Box>
+          <WordRow words={picture.body} />
           <Caption>{picture.bodyCaption}</Caption>
         </Box>
         <Box component="figure" sx={COLUMN_FIGURE_SX}>
@@ -323,6 +319,7 @@ export function Unit15Picture({ picture }: Unit15PictureProps) {
               {NIGHT}
             </Box>
           </Box>
+          <WordRow words={picture.night} />
           <Caption>{picture.nightCaption}</Caption>
         </Box>
       </Box>

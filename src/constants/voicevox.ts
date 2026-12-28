@@ -25,7 +25,8 @@ export const VOICEVOX_AUDIO_BASE_URL = (process.env.NEXT_PUBLIC_VOICEVOX_AUDIO_U
 export const READING_VOICE = 21;
 
 /**
- * The Google Cloud Text-to-Speech voice of course vocab, useful phrases and the grammar
+ * The Google Cloud Text-to-Speech voice of course vocab, useful phrases, reference words, the words
+ * of Kanji N5 and the grammar
  * flashcards of GOOGLE_GRAMMAR_LEVELS (per the user's choice), made by `pnpm google:audio`. A word with no Google clip yet falls back to READING_VOICE.
  */
 export const WORD_VOICE = 'ja-JP-Neural2-C';

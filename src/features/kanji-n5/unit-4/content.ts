@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -32,7 +33,7 @@ export type Unit4Picture<T = string> = {
 export type Unit4Content<T = string> = UnitContent<T> & { picture: Unit4Picture<T> };
 
 export type DayScene<T = string> = {
-  kanji: '朝' | '昼' | '晩';
+  word: string;
   meaning: T;
 };
 
@@ -60,6 +61,7 @@ const words = {
   nine: w('{９時|くじ}', '9 giờ', "9 o'clock"),
   fiveMinutes: w('{５|ご}{分|ふん}', '5 phút', '5 minutes'),
   tenMinutes: w('{１０分|じゅっぷん}', '10 phút', '10 minutes'),
+  oneHalf: w('{半|はん}{分|ぶん}', 'một nửa', 'half'),
   halfPastTen: w('{１０|じゅう}{時|じ}{半|はん}', '10 giờ rưỡi', 'half past 10'),
   morningHours: w('{午|ご}{前|ぜん}', 'sáng (trước 12 giờ trưa)', 'a.m. (before noon)'),
   afternoonHours: w('{午|ご}{後|ご}', 'chiều, tối (sau 12 giờ trưa)', 'p.m. (after noon)'),
@@ -75,6 +77,11 @@ const words = {
   everyMonth: w('{毎|まい}{月|つき}', 'mỗi tháng', 'every month'),
   everyYear: w('{毎|まい}{年|とし}', 'mỗi năm', 'every year'),
   what: w('{何|なん}', 'gì, cái gì', 'what'),
+  nothing: w(
+    '{何|なに}も',
+    'không ... gì (đi với động từ phủ định)',
+    'nothing (with a negative verb)'
+  ),
   whatTime: w('{何|なん}{時|じ}', 'mấy giờ', 'what time'),
   whatMonth: w('{何|なん}{月|がつ}', 'tháng mấy', 'what month'),
   whatDay: w('{何|なん}{日|にち}', 'ngày mấy, mấy ngày', 'what day of the month; how many days'),
@@ -87,15 +94,15 @@ const words = {
 
 const scenes: DayScene<Bilingual>[] = [
   {
-    kanji: '朝',
+    word: '{朝|あさ}',
     meaning: b('buổi sáng', 'morning')
   },
   {
-    kanji: '昼',
+    word: '{昼|ひる}',
     meaning: b('buổi trưa', 'noon')
   },
   {
-    kanji: '晩',
+    word: '{晩|ばん}',
     meaning: b('buổi tối', 'evening')
   }
 ];
@@ -181,8 +188,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         'Minutes are a number plus 分, read ふん or ぷん depending on the number. See the summary below.'
       ),
       b(
-        '半 (はん) là một nửa, đứng ngay sau số giờ: １０時半 là 10 giờ rưỡi.',
-        '半 (はん) is a half and comes right after the hour: １０時半 is half past ten.'
+        '半 (はん) là rưỡi, đứng ngay sau số giờ: １０時半 là 10 giờ rưỡi. Từ 半分 (はんぶん) là một nửa, trong từ này 分 đọc là ぶん.',
+        '半 (はん) means "half past" and comes right after the hour: １０時半 is half past ten. The word 半分 (はんぶん) is a half, and there 分 is read ぶん.'
       )
     ]
   }
@@ -206,6 +213,10 @@ const minuteTable: SummaryTable<Bilingual> = {
     b(
       'Số lớn hơn 10 đọc theo phần cuối: 15 phút là じゅうごふん, 20 phút là にじゅっぷん, 30 phút là さんじゅっぷん.',
       'A number above 10 follows its last part: 15 minutes is じゅうごふん, 20 is にじゅっぷん and 30 is さんじゅっぷん.'
+    ),
+    b(
+      'Trước ぷん, các số 1, 6, 8, 10 đổi âm cuối thành っ: いち → いっぷん, ろく → ろっぷん, はち → はっぷん, じゅう → じゅっぷん.',
+      'Before ぷん, the last sound of 1, 6, 8 and 10 turns into っ: いち → いっぷん, ろく → ろっぷん, はち → はっぷん, じゅう → じゅっぷん.'
     )
   ]
 };
@@ -214,6 +225,10 @@ const lookAlikesA = [
   b(
     'Dễ nhầm: 今 và 会 (Bài 3) đều có mái nhọn ở trên. Dưới mái, 今 có một nét ngang ngắn và một nét gập, 会 có hai nét ngang, một nét gập và một nét chấm.',
     'Easy to mix up: 今 and 会 (Unit 3) both have a pointed roof. Under it, 今 has one short line and a bent stroke, while 会 has two lines, a bent stroke and a dot.'
+  ),
+  b(
+    '今 và 金 (Bài 1) cùng có âm Hán Việt là KIM và cùng có mái nhọn, nhưng nghĩa khác hẳn: 今 là bây giờ, 金 là vàng, kim loại. Dưới mái, 金 có nhiều nét hơn.',
+    '今 and 金 (Unit 1) both have a pointed roof too, but 今 means now and 金 means gold or metal. Under the roof, 金 has more strokes.'
   ),
   b(
     '今 và 分: hai nét trên của 今 chạm nhau thành mái, hai nét trên của 分 tách rời nhau như chữ 八 (Bài 2).',
@@ -241,12 +256,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '__{今|こん}{週|しゅう}__、{京|きょう}{都|と}へ{行|い}きますか？',
-      meaning: b('Tuần này anh/chị có đi Kyoto không?', 'Are you going to Kyoto this week?')
+      meaning: b('Tuần này anh có đi Kyoto không?', 'Are you going to Kyoto this week?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'いいえ、__{今|こん}{週|しゅう}__は{行|い}きません。{来|らい}{週|しゅう}{行|い}きます。',
       meaning: b(
         'Không, tuần này tôi không đi. Tuần sau tôi mới đi.',
@@ -344,8 +359,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         '何 is read なん before です, で, の or a unit such as 時, 月, 日 and 曜日: 何ですか (なんですか), 何の本 (なんのほん), 何曜日 (なんようび).'
       ),
       b(
-        'Trước も và を nó đọc là なに: 何も (なにも).',
-        'Before も and を it is read なに: 何も (なにも).'
+        'Đứng trước も, chữ 何 đọc là なに: 何も (なにも) nghĩa là "không ... gì", đi với động từ phủ định.',
+        'Before も, 何 is read なに: 何も (なにも) means "nothing" and goes with a negative verb.'
       )
     ]
   }
@@ -380,40 +395,41 @@ const lookAlikesB = [
     '午 and 半 (section 4-A) both have two horizontal lines and a vertical one. 半 has two dots on top, and its vertical line rises above the first horizontal line.'
   ),
   b(
-    '休 và 何 đều có người ở bên trái. Bên phải 休 là 木 (cây), bên phải 何 có một ô vuông nhỏ nằm trong.',
-    '休 and 何 both have a person on the left. On the right, 休 has 木 (tree) and 何 has a small box.'
+    '休 và 何 đều có người ở bên trái. Bên phải 休 là 木 (cây). Bên phải 何 có một nét ngang dài ở trên, một nét dọc có móc và một ô vuông nhỏ nằm dưới nét ngang, bên trái nét dọc.',
+    '休 and 何 both have a person on the left. On the right, 休 has 木 (tree), while 何 has a long line on top, a hooked vertical line, and a small box under the long line, to the left of the hooked one.'
   ),
   b(
     '休 và 本 (sách, Bài 3): 本 không có phần bên trái, và có thêm một nét ngang ngắn ở gần gốc.',
     '休 and 本 (book, Unit 3): 本 has nothing on the left, and one more short line near the bottom.'
   ),
+  b('午, 後 và 五 (số 5, Bài 2) đều đọc là ご.', '午, 後 and 五 (five, Unit 2) are all read ご.'),
   b(
-    '午, 後 và 五 (năm, Bài 2) đều đọc là ご. 前 (ぜん) và 先 (せん, Bài 3) đều có nghĩa là trước: 先 dùng trong 先週, 先月, còn 前 dùng trong 午前.',
-    '午, 後 and 五 (five, Unit 2) are all read ご. 前 (ぜん) and 先 (せん, Unit 3) both mean "before": 先 is used in 先週 and 先月, 前 in 午前.'
+    '前 (ぜん) và 先 (せん, Bài 3) đều dịch là "trước". 前 là trước một mốc thời gian: 午前 là trước 12 giờ trưa. 先 là kỳ vừa qua hoặc người sinh ra trước: 先週 là tuần trước, 先生 là thầy cô.',
+    '前 (ぜん) and 先 (せん, Unit 3) can both mean "before". 前 is before a point in time: 午前 is before noon. 先 is the previous one, or someone born before you: 先週 is last week and 先生 is a teacher.'
   )
 ];
 
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{図|と}{書|しょ}{館|かん}は__{何|なん}{時|じ}__から__{何|なん}{時|じ}__までですか？',
       meaning: b('Thư viện mở cửa từ mấy giờ đến mấy giờ?', 'What hours is the library open?')
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: '__{午|ご}{前|ぜん}{９時|くじ}__から__{午|ご}{後|ご}{７時|しちじ}__までです。',
       meaning: b('Từ 9 giờ sáng đến 7 giờ tối.', 'From 9 a.m. to 7 p.m.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{図|と}{書|しょ}{館|かん}の__{休|やす}み__は__{何|なん}{曜|よう}{日|び}__ですか？',
       meaning: b('Thư viện nghỉ vào thứ mấy?', 'What day is the library closed?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{月|げつ}{曜|よう}{日|び}です。',
       meaning: b('Thứ hai.', 'Monday.')
     }
@@ -429,12 +445,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{毎|まい}{朝|あさ}__、__{何|なん}{時|じ}__に{起|お}きますか？',
-      meaning: b('Mỗi sáng anh/chị dậy lúc mấy giờ?', 'What time do you get up every morning?')
+      meaning: b('Mỗi sáng anh dậy lúc mấy giờ?', 'What time do you get up every morning?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{６|ろく}{時|じ}に{起|お}きます。__{休|やす}み__の{日|ひ}は{９時|くじ}に{起|お}きます。',
       meaning: b(
         'Tôi dậy lúc 6 giờ. Ngày nghỉ thì tôi dậy lúc 9 giờ.',
@@ -453,12 +469,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'お{誕|たん}{生|じょう}{日|び}は__{何|なん}{月|がつ}{何|なん}{日|にち}__ですか？',
-      meaning: b('Sinh nhật anh/chị là ngày mấy tháng mấy?', 'What date is your birthday?')
+      meaning: b('Sinh nhật anh là ngày mấy tháng mấy?', 'What date is your birthday?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{５|ご}{月|がつ}{１５|じゅうご}{日|にち}です。',
       meaning: b('Ngày 15 tháng 5.', 'May 15.')
     }
@@ -513,16 +529,77 @@ const clockQuestions: TaskQuestion<Bilingual>[] = [
   }
 ];
 
+const minuteReadings: TaskQuestion<Bilingual>[] = [
+  {
+    ja: '__１分__',
+    choices: ['いちふん', 'いっぷん', 'いちぷん'],
+    answer: 'いっぷん',
+    word: w('{１分|いっぷん}', '1 phút', '1 minute'),
+    why: b(
+      'Sau số 1, 分 đọc là ぷん, và いち đổi thành いっ.',
+      'After 1, 分 is ぷん and いち turns into いっ.'
+    )
+  },
+  {
+    ja: '__３分__',
+    choices: ['さんぷん', 'さんふん', 'さっぷん'],
+    answer: 'さんぷん',
+    word: w('{３分|さんぷん}', '3 phút', '3 minutes'),
+    why: b('Sau số 3, 分 đọc là ぷん.', 'After 3, 分 is read ぷん.')
+  },
+  {
+    ja: '__４分__',
+    choices: ['よぷん', 'しぷん', 'よんぷん'],
+    answer: 'よんぷん',
+    word: w('{４分|よんぷん}', '4 phút', '4 minutes'),
+    why: b(
+      'Sau số 4, 分 đọc là ぷん. Số 4 ở đây đọc là よん, không phải よ như trong ４時.',
+      'After 4, 分 is read ぷん. Here 4 is よん, not よ as in ４時.'
+    )
+  },
+  {
+    ja: '__６分__',
+    choices: ['ろっぷん', 'ろくぷん', 'ろくふん'],
+    answer: 'ろっぷん',
+    word: w('{６分|ろっぷん}', '6 phút', '6 minutes'),
+    why: b(
+      'Sau số 6, 分 đọc là ぷん, và ろく đổi thành ろっ.',
+      'After 6, 分 is ぷん and ろく turns into ろっ.'
+    )
+  },
+  {
+    ja: '__７分__',
+    choices: ['ななぷん', 'ななふん', 'なっぷん'],
+    answer: 'ななふん',
+    word: w('{７|なな}{分|ふん}', '7 phút', '7 minutes'),
+    why: b('Sau số 7, 分 đọc là ふん.', 'After 7, 分 is read ふん.')
+  },
+  {
+    ja: '__８分__',
+    choices: ['はちぷん', 'はっぷん', 'はつふん'],
+    answer: 'はっぷん',
+    word: w('{８分|はっぷん}', '8 phút', '8 minutes'),
+    why: b(
+      'Sau số 8, 分 đọc là ぷん, và はち đổi thành はっ.',
+      'After 8, 分 is ぷん and はち turns into はっ.'
+    )
+  },
+  {
+    ja: '__半分__',
+    choices: ['はんぷん', 'はんぶん', 'はんふん'],
+    answer: 'はんぶん',
+    word: words.oneHalf,
+    why: b('Trong 半分, chữ 分 đọc là ぶん.', 'In 半分, 分 is read ぶん.')
+  }
+];
+
 const wordReadings: TaskQuestion<Bilingual>[] = [
   {
     ja: '__今日__',
-    choices: ['こんにち', 'きょう', 'いまひ'],
+    choices: ['こんひ', 'きょう', 'いまひ'],
     answer: 'きょう',
     word: words.today,
-    why: b(
-      '今日 với nghĩa "hôm nay" đọc cả từ là きょう.',
-      '今日 with the meaning "today" is read as a whole: きょう.'
-    )
+    why: b('今日 (hôm nay) đọc cả từ là きょう.', '今日 (today) is read as a whole: きょう.')
   },
   {
     ja: '__今晩__',
@@ -628,16 +705,23 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.thisWeek
   },
   {
-    ja: 'きのう、__何__も{勉|べん}{強|きょう}しませんでした。',
+    ja: 'きのう、__何も__{勉|べん}{強|きょう}しませんでした。',
     meaning: b('Hôm qua tôi không học gì cả.', "I didn't study anything yesterday."),
-    choices: ['なん', 'なに', 'いつ'],
-    answer: 'なに',
-    word: w('{何|なに}', 'gì, cái gì (trước も và を)', 'what (before も and を)')
+    choices: ['だれも', 'なにも', 'いつも'],
+    answer: 'なにも',
+    word: words.nothing
   }
 ];
 
 /** The wrong choices are kanji that look like the answer or words built from the same kanji. */
 const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
+  {
+    reading: 'まいあさ',
+    after: '',
+    choices: ['毎晩', '今朝', '毎朝', '毎昼'],
+    answer: '毎朝',
+    word: words.everyMorning
+  },
   {
     reading: 'いま',
     after: '',
@@ -646,39 +730,32 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
     word: words.now
   },
   {
-    reading: 'あさ',
+    reading: 'ひるやすみ',
     after: '',
-    choices: ['朝', '時', '晩', '明'],
-    answer: '朝',
-    word: words.morning
+    choices: ['昼休み', '朝休み', '昼何み', '晩休み'],
+    answer: '昼休み',
+    word: words.lunchBreak
   },
   {
-    reading: 'ばん',
+    reading: 'まいしゅう',
     after: '',
-    choices: ['時', '晩', '昼', '朝'],
-    answer: '晩',
-    word: words.evening
+    choices: ['今週', '毎月', '先週', '毎週'],
+    answer: '毎週',
+    word: words.everyWeek
   },
   {
-    reading: 'やす',
-    after: 'み',
-    choices: ['何', '本', '木', '休'],
-    answer: '休',
-    word: words.rest
+    reading: 'なんようび',
+    after: '',
+    choices: ['休曜日', '何曜日', '今曜日', '何時日'],
+    answer: '何曜日',
+    word: words.whatWeekday
   },
   {
-    reading: 'まいにち',
+    reading: 'なんにち',
     after: '',
-    choices: ['今日', '毎日', '毎月', '何日'],
-    answer: '毎日',
-    word: words.everyDay
-  },
-  {
-    reading: 'なんじ',
-    after: '',
-    choices: ['何分', '休時', '何時', '何日'],
-    answer: '何時',
-    word: words.whatTime
+    choices: ['何月', '今日', '何日', '休日'],
+    answer: '何日',
+    word: words.whatDay
   }
 ];
 
@@ -686,7 +763,7 @@ const meaningChoice = {
   now: b('bây giờ, này', 'now, this'),
   time: b('giờ, thời gian', "o'clock, time"),
   minute: b('phút, chia', 'minute, divide'),
-  half: b('một nửa', 'half'),
+  half: b('rưỡi, nửa', 'half past, half'),
   noon: b('giữa trưa (12 giờ)', 'noon'),
   before: b('trước', 'before, front'),
   after: b('sau', 'after, back'),
@@ -719,28 +796,10 @@ const meaningQuiz: MeaningQuestion<Bilingual>[] = [
     word: words.halfPastTen
   },
   {
-    kanji: '毎',
-    choices: [meaningChoice.now, meaningChoice.what, meaningChoice.rest, meaningChoice.every],
-    answer: meaningChoice.every,
-    word: words.everyDay
-  },
-  {
     kanji: '後',
     choices: [meaningChoice.before, meaningChoice.half, meaningChoice.after, meaningChoice.every],
     answer: meaningChoice.after,
     word: words.afternoonHours
-  },
-  {
-    kanji: '休',
-    choices: [meaningChoice.book, meaningChoice.rest, meaningChoice.what, meaningChoice.now],
-    answer: meaningChoice.rest,
-    word: words.toRest
-  },
-  {
-    kanji: '今',
-    choices: [meaningChoice.now, meaningChoice.meet, meaningChoice.minute, meaningChoice.before],
-    answer: meaningChoice.now,
-    word: words.now
   },
   {
     kanji: '前',
@@ -759,12 +818,6 @@ const meaningQuiz: MeaningQuestion<Bilingual>[] = [
     choices: [meaningChoice.thousand, meaningChoice.noon, meaningChoice.half, meaningChoice.rest],
     answer: meaningChoice.noon,
     word: words.nineMorning
-  },
-  {
-    kanji: '何',
-    choices: [meaningChoice.what, meaningChoice.rest, meaningChoice.time, meaningChoice.after],
-    answer: meaningChoice.what,
-    word: words.what
   }
 ];
 
@@ -828,7 +881,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['ふん', 'ぷん', 'ぶん'],
     words: [words.fiveMinutes, words.tenMinutes],
-    extraWords: [w('{半|はん}{分|ぶん}', 'một nửa', 'half')]
+    extraWords: [words.oneHalf]
   },
   {
     char: '半',
@@ -837,7 +890,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['はん'],
     words: [words.halfPastTen],
-    extraWords: [w('{半|はん}{分|ぶん}', 'một nửa', 'half')]
+    extraWords: [words.oneHalf]
   },
   {
     char: '午',
@@ -891,9 +944,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['なん', 'なに'],
     on: [],
     words: [words.what, words.whatTime, words.whatWeekday],
-    extraWords: [
-      w('{何|なに}も', 'không ... gì (đi với động từ phủ định)', 'nothing (with a negative verb)')
-    ]
+    extraWords: [words.nothing]
   }
 ];
 
@@ -902,8 +953,8 @@ const unit4Content: Unit4Content<Bilingual> = {
     scenesCaption: b('Ba buổi trong ngày', 'Three parts of the day'),
     boardCaption: b('Giờ mở cửa của một thư viện', 'The opening hours of a library'),
     openingNote: b(
-      'Trên bảng giờ, người Nhật viết số bằng chữ số, còn giờ, phút, sáng, chiều viết bằng kanji. Dấu ～ nghĩa là "đến": 午前９時～午後７時 là từ 9 giờ sáng đến 7 giờ tối.',
-      'On a sign with hours, the numbers are digits, while the words for hours, minutes, a.m. and p.m. are kanji. The mark ～ means "to": 午前９時～午後７時 is from 9 a.m. to 7 p.m.'
+      'Trên bảng giờ, người Nhật viết số bằng chữ số, còn giờ, phút, sáng, chiều viết bằng kanji. Dấu ～ nghĩa là "đến": 午前９時～午後７時 là từ 9 giờ sáng đến 7 giờ tối. Tên các thứ trong tuần được viết tắt bằng chữ đầu: 火～金 là từ 火曜日 đến 金曜日, 土・日 là 土曜日 và 日曜日.',
+      'On a sign with hours, the numbers are digits, while the words for hours, minutes, a.m. and p.m. are kanji. The mark ～ means "to": 午前９時～午後７時 is from 9 a.m. to 7 p.m. The days of the week are shortened to their first kanji: 火～金 is 火曜日 to 金曜日, and 土・日 is 土曜日 and 日曜日.'
     ),
     clockLabel: b('Đồng hồ chỉ', 'The clock shows'),
     scenes,
@@ -932,6 +983,11 @@ const unit4Content: Unit4Content<Bilingual> = {
         '4-A'
       ),
       questions: clockQuestions
+    },
+    {
+      title: b('Chữ 分 đọc thế nào?', 'How is 分 read?'),
+      hint: taskHint('Chọn cách đọc của cả từ.', 'Choose the reading of the whole word.', '4-A'),
+      questions: minuteReadings
     },
     {
       title: b('Chữ 今 và chữ 毎 đọc thế nào?', 'How are 今 and 毎 read?'),

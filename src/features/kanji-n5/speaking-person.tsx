@@ -2,16 +2,22 @@
 
 import { Box } from '@mui/material';
 import { INK } from './drawing.tsx';
+import type { PictureLine } from './picture-lines.ts';
+import { miniDialogueVoices } from '@/constants/voicevox.ts';
+import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { SpeakableSurface } from '@/components/speakable-surface';
 import { FuriganaText } from '@/components/furigana-text';
-import { rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+import { rubyPlain, rubyTextParts } from '@/utils/ruby-text.ts';
 
 type SpeakingPersonProps = {
-  text: RubyText;
+  line: PictureLine;
   color: string;
 };
 
 /** A person with a speech bubble. */
-export function SpeakingPerson({ text, color }: SpeakingPersonProps) {
+export function SpeakingPerson({ line, color }: SpeakingPersonProps) {
+  const text = rubyPlain(line.ja);
+
   return (
     <Box
       sx={{
@@ -39,21 +45,24 @@ export function SpeakingPerson({ text, color }: SpeakingPersonProps) {
         <path d="M10 22c2-14 26-14 28 0-8-1-12-3-15-6-3 4-7 6-13 6z" fill={INK} />
         <path d="M19 27v1M29 27v1M20 33c3 2 5 2 8 0" fill="none" />
       </Box>
-      <Box
-        lang="ja"
+      <SpeakableSurface
+        text={formatJapaneseDisplay(text)}
+        voice={miniDialogueVoices([line])[0]}
+        label={`${line.speaker.name}: ${text}`}
         sx={{
           border: 1,
           borderColor: 'text.primary',
           borderRadius: 4,
           px: 2,
-          // More room above than below: the furigana takes the top of the line.
-          pt: text.includes('{') ? 2.75 : 1,
-          pb: 1,
-          fontSize: '1.125rem'
+          py: 1,
+          fontSize: '1.125rem',
+          boxShadow: 'none'
         }}
       >
-        <FuriganaText {...rubyTextParts(text)} />
-      </Box>
+        <span lang="ja">
+          <FuriganaText {...rubyTextParts(text)} />
+        </span>
+      </SpeakableSurface>
     </Box>
   );
 }
