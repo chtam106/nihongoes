@@ -276,6 +276,7 @@ const JUKUJIKUN = new Set([
   '今日',
   '明日',
   '昨日',
+  '田舎',
   '今朝',
   '今年',
   '大人',
@@ -347,6 +348,7 @@ function splitIrregular(markup) {
 for (const file of [
   ...walkTs('src/constants/courses'),
   ...walkTs('src/features/kanji-n5'),
+  ...walkTs('src/features/kanji-n4'),
   ...walkTs('src/constants/mock-tests'),
   ...walkTs('src/constants/listening')
 ]) {

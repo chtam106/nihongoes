@@ -67,10 +67,12 @@ function StrokeCell({ strokes }: StrokeCellProps) {
 
 type StrokeTableProps = {
   kanji: string;
+  /** The strokes of these kanji, when they are not of Kanji N5. */
+  strokes?: Readonly<Record<string, readonly string[]>>;
 };
 
 /** The writing table: one row per kanji, one more stroke in every cell. */
-export function StrokeTable({ kanji }: StrokeTableProps) {
+export function StrokeTable({ kanji, strokes: source = kanjiN5Strokes }: StrokeTableProps) {
   const { t } = useTranslation();
 
   return (
@@ -93,7 +95,7 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
         }}
       >
         {[...kanji].map((char) => {
-          const strokes = kanjiN5Strokes[char] ?? [];
+          const strokes = source[char] ?? [];
           const half = Math.ceil(strokes.length / 2);
           // Eight strokes fit in a row on a phone, so 曜 (18) needs three rows.
           const phoneRow = strokes.length > 16 ? Math.ceil(strokes.length / 3) : half;

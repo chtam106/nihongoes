@@ -6,7 +6,7 @@ Project rules live in `.claude/rules/`, one file per topic. Three are always loa
 
 - `project-conventions.md`: languages, Git and deploy, tooling, secrets, free tiers, lint, types (always loaded)
 - `remember-learnings.md`: how to save what the user teaches (always loaded)
-- `external-sources.md`: save the raw content of a PDF or web page once read, and where (always loaded)
+- `external-sources.md`: save the raw content of a PDF or web page once read, in the separate project `D:/Code/nihongoes-sources` (always loaded)
 
 Course content:
 
@@ -20,6 +20,7 @@ Course content:
 - `grammar.md`: grammar points, form tables
 - `kanji.md`: kanji tracks, radicals, cards, the `radical-expert` agent for the radicals page (`pnpm radicals:list`)
 - `kanji-n5.md`: the Kanji N5 units (`/kanji-n5`), separate from the kanji tracks, with its own review agents (`kanji-qa`, `kanji-translation-checker`, `kanji-ui-ux-reviewer`, `kanji-learner`)
+- `kanji-n4.md`: the Kanji N4 units (`/kanji-n4`), which go on from Kanji N5 with the same frame and agents
 - `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice
 - `learner-check.md`: review by `lesson-qa`, `translation-checker` and the learner agent
 

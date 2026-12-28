@@ -3,6 +3,7 @@
  * screenshot. Run it after every UI change (the dev server must be up):
  *   pnpm kanji-n5:ui                        (every unit, both languages, 375px and 1280px)
  *   pnpm kanji-n5:ui --unit 3 --url http://localhost:3050 --widths 360,375
+ *   pnpm kanji-n5:ui --series n4 --url http://localhost:3070   (Kanji N4)
  *   pnpm kanji-n5:ui --unit 3 --styles      (also lists every text style in use: size, weight, color)
  * Needs Chrome. Ends with 1 when something is found. A fault found by hand that can be measured
  * gets a check here, so it is caught in every later unit.
@@ -19,6 +20,11 @@ const { values } = parseArgs({
       default: 'http://localhost:3050'
     },
     unit: { type: 'string' },
+    /** `n5` or `n4`: which series of units. */
+    series: {
+      type: 'string',
+      default: 'n5'
+    },
     styles: {
       type: 'boolean',
       default: false
@@ -423,14 +429,14 @@ function measure() {
 const units = values.unit
   ? values.unit.split(',')
   : fs
-      .readdirSync('src/app/[locale]/kanji-n5')
+      .readdirSync(`src/app/[locale]/kanji-${values.series}`)
       .flatMap((name) => /^unit-(\d+)$/.exec(name)?.[1] ?? [])
       .sort((a, b) => a - b);
 const pages = units.flatMap((unit) =>
   ['/vi', ''].flatMap((language) =>
     values.widths.split(',').map((width) => ({
       name: `Bài ${unit} ${language ? 'vi' : 'en'} ${width}px`,
-      address: `${values.url}${language}/kanji-n5/unit-${unit}`,
+      address: `${values.url}${language}/kanji-${values.series}/unit-${unit}`,
       width: Number(width)
     }))
   )
@@ -456,7 +462,7 @@ async function check({ name, address, width }) {
       timeout: 60_000
     });
     // The reference is the last part: once it is there and the fonts are in, nothing moves.
-    await page.waitForSelector('[id=lookup] ruby', { timeout: 30_000 });
+    await page.waitForSelector('[id=lookup] [lang=ja]', { timeout: 30_000 });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(1500);
 

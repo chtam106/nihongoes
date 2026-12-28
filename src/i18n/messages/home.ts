@@ -43,6 +43,10 @@ export const home = {
     vi: 'Học kanji N5 qua từ và mẫu câu đã gặp trong khóa học.',
     en: 'Learn the N5 kanji through words and sentences from the course.'
   },
+  kanjiN4Description: {
+    vi: 'Học tiếp sau Kanji N5, bắt đầu bằng bài ôn các chữ đã học.',
+    en: 'Continues after Kanji N5, starting with a review of the kanji you know.'
+  },
   listeningDescription: {
     vi: 'Bài nghe cấp N5, có câu hỏi và lời thoại.',
     en: 'N5 listening exercises with questions and a transcript.'

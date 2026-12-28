@@ -13,6 +13,7 @@ import { alphabet } from './alphabet.ts';
 import { chart } from './chart.ts';
 import { exercise } from './exercise.ts';
 import { kanji } from './kanji.ts';
+import { kanjiN4 } from './kanji-n4.ts';
 import { kanjiN5 } from './kanji-n5.ts';
 import { settings } from './settings.ts';
 import { course } from './course.ts';
@@ -39,6 +40,7 @@ const messages = {
   exercise,
   kanji,
   kanjiN5,
+  kanjiN4,
   course,
   flashcards,
   privacy,

@@ -28,6 +28,36 @@ import { getUnit16Content } from '@/features/kanji-n5/unit-16/content.ts';
 import { getUnit17Content } from '@/features/kanji-n5/unit-17/content.ts';
 import { getUnit18Content } from '@/features/kanji-n5/unit-18/content.ts';
 import { getUnit19Content } from '@/features/kanji-n5/unit-19/content.ts';
+import { getUnit21Content } from '@/features/kanji-n4/unit-21/content.ts';
+import { getUnit22Content } from '@/features/kanji-n4/unit-22/content.ts';
+import { getUnit23Content } from '@/features/kanji-n4/unit-23/content.ts';
+import { getUnit24Content } from '@/features/kanji-n4/unit-24/content.ts';
+import { getUnit25Content } from '@/features/kanji-n4/unit-25/content.ts';
+import { getUnit26Content } from '@/features/kanji-n4/unit-26/content.ts';
+import { getUnit27Content } from '@/features/kanji-n4/unit-27/content.ts';
+import { getUnit28Content } from '@/features/kanji-n4/unit-28/content.ts';
+import { getUnit29Content } from '@/features/kanji-n4/unit-29/content.ts';
+import { getUnit30Content } from '@/features/kanji-n4/unit-30/content.ts';
+import { getUnit31Content } from '@/features/kanji-n4/unit-31/content.ts';
+import { getUnit32Content } from '@/features/kanji-n4/unit-32/content.ts';
+import { getUnit33Content } from '@/features/kanji-n4/unit-33/content.ts';
+import { getUnit34Content } from '@/features/kanji-n4/unit-34/content.ts';
+import { getUnit35Content } from '@/features/kanji-n4/unit-35/content.ts';
+import { getUnit36Content } from '@/features/kanji-n4/unit-36/content.ts';
+import { getUnit37Content } from '@/features/kanji-n4/unit-37/content.ts';
+import { getUnit38Content } from '@/features/kanji-n4/unit-38/content.ts';
+import { getUnit39Content } from '@/features/kanji-n4/unit-39/content.ts';
+import { getUnit40Content } from '@/features/kanji-n4/unit-40/content.ts';
+import { getUnit41Content } from '@/features/kanji-n4/unit-41/content.ts';
+import { getUnit42Content } from '@/features/kanji-n4/unit-42/content.ts';
+import { getUnit43Content } from '@/features/kanji-n4/unit-43/content.ts';
+import { getUnit44Content } from '@/features/kanji-n4/unit-44/content.ts';
+import { getUnit45Content } from '@/features/kanji-n4/unit-45/content.ts';
+import { getUnit46Content } from '@/features/kanji-n4/unit-46/content.ts';
+import { getUnit47Content } from '@/features/kanji-n4/unit-47/content.ts';
+import { getUnit48Content } from '@/features/kanji-n4/unit-48/content.ts';
+import { getUnit49Content } from '@/features/kanji-n4/unit-49/content.ts';
+import { getUnit50Content } from '@/features/kanji-n4/unit-50/content.ts';
 import { getUnit20Content } from '@/features/kanji-n5/unit-20/content.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import { localizeGrammarPattern } from '@/utils/grammar-pattern.ts';
@@ -69,7 +99,37 @@ const content = (locale: Locale): [string, unknown][] => [
   ['Kanji N5 Unit 17', getUnit17Content(locale)],
   ['Kanji N5 Unit 18', getUnit18Content(locale)],
   ['Kanji N5 Unit 19', getUnit19Content(locale)],
-  ['Kanji N5 Unit 20', getUnit20Content(locale)]
+  ['Kanji N5 Unit 20', getUnit20Content(locale)],
+  ['Kanji N4 Unit 21', getUnit21Content(locale)],
+  ['Kanji N4 Unit 22', getUnit22Content(locale)],
+  ['Kanji N4 Unit 23', getUnit23Content(locale)],
+  ['Kanji N4 Unit 24', getUnit24Content(locale)],
+  ['Kanji N4 Unit 25', getUnit25Content(locale)],
+  ['Kanji N4 Unit 26', getUnit26Content(locale)],
+  ['Kanji N4 Unit 27', getUnit27Content(locale)],
+  ['Kanji N4 Unit 28', getUnit28Content(locale)],
+  ['Kanji N4 Unit 29', getUnit29Content(locale)],
+  ['Kanji N4 Unit 30', getUnit30Content(locale)],
+  ['Kanji N4 Unit 31', getUnit31Content(locale)],
+  ['Kanji N4 Unit 32', getUnit32Content(locale)],
+  ['Kanji N4 Unit 33', getUnit33Content(locale)],
+  ['Kanji N4 Unit 34', getUnit34Content(locale)],
+  ['Kanji N4 Unit 35', getUnit35Content(locale)],
+  ['Kanji N4 Unit 36', getUnit36Content(locale)],
+  ['Kanji N4 Unit 37', getUnit37Content(locale)],
+  ['Kanji N4 Unit 38', getUnit38Content(locale)],
+  ['Kanji N4 Unit 39', getUnit39Content(locale)],
+  ['Kanji N4 Unit 40', getUnit40Content(locale)],
+  ['Kanji N4 Unit 41', getUnit41Content(locale)],
+  ['Kanji N4 Unit 42', getUnit42Content(locale)],
+  ['Kanji N4 Unit 43', getUnit43Content(locale)],
+  ['Kanji N4 Unit 44', getUnit44Content(locale)],
+  ['Kanji N4 Unit 45', getUnit45Content(locale)],
+  ['Kanji N4 Unit 46', getUnit46Content(locale)],
+  ['Kanji N4 Unit 47', getUnit47Content(locale)],
+  ['Kanji N4 Unit 48', getUnit48Content(locale)],
+  ['Kanji N4 Unit 49', getUnit49Content(locale)],
+  ['Kanji N4 Unit 50', getUnit50Content(locale)]
 ];
 
 /** English words written with an accent. */

@@ -133,6 +133,16 @@ export const seo = {
       en: 'Learn the N5 kanji through words and sentences you already know: readings, stroke order, example sentences and exercises.'
     }
   },
+  kanjiN4: {
+    title: {
+      vi: 'Kanji N4 theo bài học',
+      en: 'Kanji N4 by Lesson'
+    },
+    description: {
+      vi: 'Học kanji N4 tiếp sau Kanji N5: ôn chữ đã học theo bộ phận, kèm từ, câu ví dụ và bài kiểm tra.',
+      en: 'Learn the N4 kanji after Kanji N5: review the kanji you know by their parts, with words, example sentences and a quiz.'
+    }
+  },
   kanji: {
     title: {
       vi: 'Học Kanji thông dụng (Jōyō) từng bước',

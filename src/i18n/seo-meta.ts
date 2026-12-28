@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { isCourseLevel } from '@/constants/courses/levels.ts';
 import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/constants/courses/seo.ts';
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
+import { getKanjiN4Unit } from '@/constants/kanji-n4/index.ts';
 import { getKanjiN5Unit } from '@/constants/kanji-n5/index.ts';
 import { getSeoRouteKey, type SeoRouteKey } from '@/constants/routes.ts';
 import { REVIEW_PATH } from '@/constants/courses/levels.ts';
@@ -352,6 +353,28 @@ async function getKanjiN5PageSeo(
   };
 }
 
+async function getKanjiN4PageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
+  const id = /^\/kanji-n4\/([^/]+)$/.exec(logicalPath)?.[1];
+  const unit = id ? getKanjiN4Unit(id, locale) : undefined;
+
+  if (!unit) {
+    return undefined;
+  }
+
+  const t = await getTranslations({ locale });
+
+  return {
+    title: `${SITE_NAME} | ${t('kanjiN4.title')} | ${t('kanjiN5.unitTitle', {
+      number: unit.number,
+      title: unit.title
+    })}${unit.kanji ? ` (${unit.kanji})` : ''}`,
+    description: t('seo.kanjiN4.description')
+  };
+}
+
 async function getAlphabetPageSeo(
   logicalPath: string,
   locale: Locale
@@ -488,6 +511,12 @@ async function getSeoText(
 
   if (kanjiN5PageSeo) {
     return kanjiN5PageSeo;
+  }
+
+  const kanjiN4PageSeo = await getKanjiN4PageSeo(logicalPath, locale);
+
+  if (kanjiN4PageSeo) {
+    return kanjiN4PageSeo;
   }
 
   const alphabetPageSeo = await getAlphabetPageSeo(logicalPath, locale);
