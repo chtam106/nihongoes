@@ -43,7 +43,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'ngôi nhà (căn nhà để ở, như trong: xây nhà, mua nhà, ...)',
-        en: 'house (the building you live in, as in: build a house, buy a house)'
+        en: 'house (the building you live in, as in: build a house, buy a house, ...)'
       }
     },
     {

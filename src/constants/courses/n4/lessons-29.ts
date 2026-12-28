@@ -196,8 +196,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{袋|ふくろ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'túi, bao (giấy, ni lông)',
-        en: 'bag (paper or plastic)'
+        vi: 'túi, bao (giấy, ni lông, ...)',
+        en: 'bag (paper, plastic, ...)'
       }
     },
     {
@@ -241,19 +241,11 @@ export const n4Lesson29: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'スピーチ',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'speech - bài phát biểu (～を します: phát biểu)',
-        en: 'speech (～を します: to give a speech)'
-      }
-    },
-    {
       word: '{返|へん}{事|じ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lời hồi đáp, trả lời (thư, lời mời) (～を します: trả lời)',
-        en: 'reply, answer (to a letter, an invitation) (～を します: to reply)'
+        vi: 'lời hồi đáp, trả lời (thư, lời mời, ...) (～を します: trả lời)',
+        en: 'reply, answer (to a letter, an invitation, ...) (～を します: to reply)'
       }
     },
     {
@@ -286,14 +278,6 @@ export const n4Lesson29: Lesson<Bilingual> = {
       meaning: {
         vi: 'phía ~, mặt ~ (một bên của vật: 右側 bên phải)',
         en: '~ side (one side of something: 右側 the right side)'
-      }
-    },
-    {
-      word: 'ポケット',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'pocket - túi (trên quần áo, cặp)',
-        en: 'pocket (on clothes or a bag)'
       }
     },
     {
@@ -760,10 +744,10 @@ export const n4Lesson29: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{今|こん}{晩|ばん}は{早|はや}く{家|うち}',
-          answer: 'に',
-          after: '{帰|かえ}ります。',
-          distractors: ['で', 'を', 'が'],
+          before: '{今|こん}{晩|ばん}は{早|はや}く{家|うち}に',
+          answer: '{帰|かえ}ります',
+          after: '。',
+          distractors: ['{行|い}きます', '{来|き}ます', '{入|はい}ります'],
           meaning: {
             vi: 'Tối nay tôi về nhà sớm.',
             en: "I'm going home early tonight."
@@ -775,7 +759,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
         en: 'Destinations with に'
       },
       explanation: {
-        vi: 'Với {行|い}きます, {来|き}ます, {帰|かえ}ります, có thể dùng に thay cho へ để chỉ nơi đến. Hai cách nghĩa gần như nhau (へ: bài 5). Đừng nhầm với に chỉ mục đích ở bài 13 ({買|か}い{物|もの}に {行|い}きます: đi mua sắm).',
+        vi: 'Với {行|い}きます, {来|き}ます, {帰|かえ}ります, có thể dùng に thay cho へ để chỉ nơi đến. Hai cách nói này có nghĩa gần giống nhau (へ: bài 5). Đừng nhầm với に chỉ mục đích ở bài 13 ({買|か}い{物|もの}に {行|い}きます: đi mua sắm).',
         en: 'With {行|い}きます, {来|き}ます and {帰|かえ}ります, you can use に instead of へ to mark the destination. The two mean almost the same (へ: Lesson 5). Do not confuse it with the に of purpose in Lesson 13 ({買|か}い{物|もの}に {行|い}きます: to go shopping).'
       },
       examples: [
@@ -830,6 +814,20 @@ export const n4Lesson29: Lesson<Bilingual> = {
             vi: 'Thế thì gay quá nhỉ. (đáp lại câu "Tôi đánh rơi ví rồi.")',
             en: 'Oh no, that\'s terrible. (in reply to "I\'ve lost my wallet.")'
           }
+        },
+        {
+          ja: 'その{映|えい}{画|が}は{私|わたし}も{見|み}ました。',
+          meaning: {
+            vi: 'Phim đó tôi cũng xem rồi. (đáp lại câu "Hôm qua tôi xem phim Nhật.")',
+            en: 'I saw that movie too. (in reply to "I saw a Japanese movie yesterday.")'
+          }
+        },
+        {
+          ja: 'はい、そうします。',
+          meaning: {
+            vi: 'Vâng, tôi sẽ làm vậy. (đáp lại câu "Anh/Chị về sớm nghỉ đi.")',
+            en: 'Yes, I\'ll do that. (in reply to "You should go home early and rest.")'
+          }
         }
       ],
       clozes: [
@@ -849,7 +847,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
           after: 'します。」',
           distractors: ['それ', 'その', 'ああ'],
           meaning: {
-            vi: 'Anh nói với nhân viên nhà ga đi. - Vâng, tôi sẽ làm vậy.',
+            vi: 'Anh/Chị nói với nhân viên nhà ga đi. - Vâng, tôi sẽ làm vậy.',
             en: "Please tell the station attendant. - Yes, I'll do that."
           }
         },
@@ -968,6 +966,13 @@ export const n4Lesson29: Lesson<Bilingual> = {
             vi: 'À, kính đây rồi.',
             en: 'Oh, here are my glasses.'
           }
+        },
+        {
+          ja: '{猫|ねこ}、いましたよ。',
+          meaning: {
+            vi: 'Tìm thấy con mèo rồi đấy.',
+            en: 'I found the cat.'
+          }
         }
       ],
       clozes: [
@@ -982,13 +987,13 @@ export const n4Lesson29: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「{財|さい}{布|ふ}はありましたか？」「はい、{交|こう}{番|ばん}に',
-          answer: 'ありました',
+          before: '「{財|さい}{布|ふ}はありましたか？」「いいえ、',
+          answer: 'ありませんでした',
           after: '。」',
-          distractors: ['いました', 'ありません', 'ありませんでした'],
+          distractors: ['ありました', 'いませんでした', 'あります'],
           meaning: {
-            vi: 'Tìm thấy ví chưa? - Rồi, nó ở đồn cảnh sát.',
-            en: 'Did you find your wallet? - Yes, it was at the police box.'
+            vi: 'Có tìm thấy ví không? - Không, tôi không tìm thấy.',
+            en: "Did you find your wallet? - No, I didn't find it."
           }
         },
         {

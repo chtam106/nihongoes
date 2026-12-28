@@ -4,7 +4,7 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson28SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'V-とき + particle',
+      pattern: 'V-とき ＋ particle',
       items: [
         {
           prompt: {
@@ -34,7 +34,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Con trai anh vừa đi làm vừa theo học đại học à? Đáng khâm phục thật.',
+            vi: 'Con trai anh/chị vừa đi làm vừa theo học đại học à? Đáng khâm phục thật.',
             en: "Your son is going to college while working? That's admirable."
           },
           ja: '{息|むす}{子|こ}さんは{働|はたら}きながら{大|だい}{学|がく}に{通|かよ}っているんですか？{偉|えら}いですね。'
@@ -106,14 +106,6 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting<Bilingual> = {
         en: 'I have a small favor to ask.'
       },
       ja: 'ちょっとお{願|ねが}いがあるんですが。'
-    },
-
-    {
-      prompt: {
-        vi: 'Ừm... (phân vân, thấy khó quyết)',
-        en: 'Hmm... (unsure, finding it hard to decide)'
-      },
-      ja: 'うーん'
     }
   ]
 };

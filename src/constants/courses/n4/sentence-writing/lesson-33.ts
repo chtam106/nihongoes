@@ -80,7 +80,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '「～」/ Plain form + と {言|い}って いました',
+      pattern: '「～」/ Plain form ＋ と {言|い}って いました',
       items: [
         {
           prompt: {
@@ -99,18 +99,18 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '「～」/ Plain form + と {伝|つた}えて いただけませんか',
+      pattern: '「～」/ Plain form ＋ と {伝|つた}えて いただけませんか',
       items: [
         {
           prompt: {
-            vi: 'Chị nhắn giúp trưởng phòng là tôi sẽ đến muộn khoảng 10 phút được không ạ?',
+            vi: 'Anh/Chị nhắn giúp trưởng phòng là tôi sẽ đến muộn khoảng 10 phút được không ạ?',
             en: "Could you please tell the department manager that I'll be about ten minutes late?"
           },
           ja: '{部|ぶ}{長|ちょう}に{１０分|じゅっぷん}ほど{遅|おく}れると{伝|つた}えていただけませんか？'
         },
         {
           prompt: {
-            vi: 'Chị nhắn giúp anh Wang là "Lát nữa gọi điện cho tôi nhé" được không ạ?',
+            vi: 'Anh/Chị nhắn giúp anh Wang là "Lát nữa gọi điện cho tôi nhé" được không ạ?',
             en: 'Could you please tell Mr. Wang, "Please call me later"?'
           },
           ja: 'ワンさんに「あとで{電|でん}{話|わ}をください」と{伝|つた}えていただけませんか？'

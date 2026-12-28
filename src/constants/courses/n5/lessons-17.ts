@@ -193,7 +193,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{風|か}{邪|ぜ}',
+      word: '{風邪|かぜ}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'bệnh cảm',
@@ -406,7 +406,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
         },
         {
           speakerId: 'doctor',
-          ja: '{風|か}{邪|ぜ}ですね。この{薬|くすり}を{飲|の}んでください。お{酒|さけ}は{飲|の}まないでください。',
+          ja: '{風邪|かぜ}ですね。この{薬|くすり}を{飲|の}んでください。お{酒|さけ}は{飲|の}まないでください。',
           meaning: {
             vi: 'Chị bị cảm rồi. Chị uống thuốc này nhé. Rượu thì chị đừng uống.',
             en: "You have a cold. Please take this medicine. Please don't drink alcohol."

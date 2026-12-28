@@ -200,14 +200,6 @@ export const n4Lesson31: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'ずっと',
-      partOfSpeech: 'adverb',
-      meaning: {
-        vi: 'suốt, liên tục',
-        en: 'the whole time, continuously'
-      }
-    },
-    {
       word: '{残|のこ}ります',
       partOfSpeech: 'verb',
       meaning: {
@@ -270,14 +262,6 @@ export const n4Lesson31: Lesson<Bilingual> = {
         vi: 'thành phố lớn, đô thị',
         en: 'big city, urban area'
       }
-    },
-    {
-      word: '{自|じ}{由|ゆう}に',
-      partOfSpeech: 'adverb',
-      meaning: {
-        vi: 'tự do, theo ý mình',
-        en: 'freely, as you like'
-      }
     }
   ],
   phrases: [
@@ -285,7 +269,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: 'ちょっと{休|やす}まない？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Nghỉ một chút nhé?',
+        vi: 'Nghỉ một chút không? (nói thân mật)',
         en: 'Shall we rest a bit? (casual)'
       }
     }
@@ -412,7 +396,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{休|やす}みよう', '{休|やす}むよう', '{休|やす}ろう'],
           meaning: {
-            vi: 'Nghỉ một chút nhé? - Ừ, nghỉ thôi. (nói thân mật)',
+            vi: 'Nghỉ một chút không? - Ừ, nghỉ thôi. (nói thân mật)',
             en: "Shall we rest a bit? - Yeah, let's rest. (casual)"
           }
         },
@@ -452,7 +436,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
             en: 'Group 1'
           },
           summary: {
-            vi: 'Đổi âm trước ます từ hàng い sang hàng お, thêm う.',
+            vi: 'Đổi âm trước ます từ hàng い sang hàng お, bỏ ます rồi thêm う.',
             en: 'Change the sound before ます from the い row to the お row, drop ます and add う.'
           },
           rows: [
@@ -593,8 +577,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
           {
             ja: 'ちょっと{休|やす}まない？',
             meaning: {
-              vi: 'Nghỉ một chút nhé?',
-              en: 'Shall we rest a bit? (casual)'
+              vi: 'Nghỉ một chút không?',
+              en: 'Shall we rest a bit?'
             },
             dialogueGroup: 'qa-31-1-1',
             speaker: {
@@ -647,7 +631,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
         {
           ja: '{来|らい}{年|ねん}、{日|に}{本|ほん}へ{留|りゅう}{学|がく}しようと{思|おも}っています。',
           meaning: {
-            vi: 'Sang năm tôi định đi du học Nhật.',
+            vi: 'Sang năm tôi định đi du học Nhật. (đang dự tính)',
             en: "I'm thinking of going to Japan to study next year."
           }
         }
@@ -664,10 +648,11 @@ export const n4Lesson31: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{来|らい}{年|ねん}、{大|だい}{学|がく}{院|いん}の{試|し}{験|けん}を',
-          answer: '{受|う}けよう',
-          after: 'と{思|おも}っています。',
-          distractors: ['{受|う}けろう', '{受|う}こう', '{受|う}けおう'],
+          before:
+            '{来|らい}{年|ねん}、{大|だい}{学|がく}{院|いん}の{試|し}{験|けん}を{受|う}けよう',
+          answer: 'と',
+          after: '{思|おも}っています。',
+          distractors: ['を', 'に', 'で'],
           meaning: {
             vi: 'Sang năm tôi định thi cao học.',
             en: "I'm thinking of taking the graduate school exam next year."
@@ -717,20 +702,20 @@ export const n4Lesson31: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-dictionary / V-ない + つもりです',
+      pattern: 'V-dictionary / V-ない ＋ つもりです',
       flashcardSentences: [
         {
           ja: '{今|こん}{晩|ばん}はお{酒|さけ}を{飲|の}まないつもりです。',
           meaning: {
-            vi: 'Tối nay tôi định không uống rượu. (ý định của bản thân)',
-            en: "I don't intend to drink tonight. (your own intention)"
+            vi: 'Tối nay tôi định không uống rượu. (đã quyết chắc)',
+            en: "I don't intend to drink tonight. (you've made up your mind)"
           }
         },
         {
           ja: '{来|らい}{年|ねん}、{車|くるま}を{買|か}うつもりです。',
           meaning: {
-            vi: 'Sang năm tôi định mua ô tô. (ý định của bản thân)',
-            en: 'I intend to buy a car next year. (your own intention)'
+            vi: 'Sang năm tôi định mua ô tô. (đã quyết chắc)',
+            en: "I intend to buy a car next year. (you've made up your mind)"
           }
         }
       ],
@@ -761,8 +746,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
           after: 'です。',
           distractors: ['ところ', 'こと', 'とき'],
           meaning: {
-            vi: 'Kỳ nghỉ dài này tôi định không đi đâu cả. (ý định của bản thân)',
-            en: "I don't intend to go anywhere over the long holiday. (your own intention)"
+            vi: 'Kỳ nghỉ dài này tôi định không đi đâu cả. (đã quyết chắc)',
+            en: "I don't intend to go anywhere over the long holiday. (you've made up your mind)"
           }
         }
       ],
@@ -771,8 +756,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'Firm intention (つもりです)'
       },
       explanation: {
-        vi: '- Định làm: thể nguyên dạng + つもりです.\n- Định không làm: thể ない + つもりです.\nNghĩa gần giống V-ý định + と {思|おも}っています, nhưng つもりです hợp hơn với ý định đã quyết rõ ràng. Không dùng つもりですか để hỏi người trên, vì nghe thiếu lịch sự.',
-        en: '- To intend to do something: dictionary form + つもりです.\n- To intend not to do something: ない form + つもりです.\nThe meaning is close to the volitional form + と {思|おも}っています, but つもりです fits better when you have clearly made up your mind. Do not use つもりですか to ask someone above you, because it sounds impolite.'
+        vi: '- Định làm: thể nguyên dạng + つもりです.\n- Định không làm: thể ない + つもりです.\nNghĩa gần giống V-ý định + と {思|おも}っています và nhiều khi dùng thay nhau được. Khác ở mức chắc chắn: と {思|おも}っています nghe như đang dự tính, còn つもりです nghe như đã quyết chắc. Không dùng つもりですか để hỏi người trên, vì nghe thiếu lịch sự.',
+        en: '- To intend to do something: dictionary form + つもりです.\n- To intend not to do something: ない form + つもりです.\nThe meaning is close to the volitional form + と {思|おも}っています, and often either one works. The difference is how sure you are: と {思|おも}っています sounds like a plan you have in mind, while つもりです sounds like you have made up your mind. Do not use つもりですか to ask someone above you, because it sounds impolite.'
       },
       examples: [
         {
@@ -792,7 +777,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-dictionary / N の + {予|よ}{定|てい}です',
+      pattern: 'V-dictionary / N の ＋ {予|よ}{定|てい}です',
       flashcardSentences: [
         {
           ja: '{来|らい}{月|げつ}、{結|けっ}{婚|こん}する{予|よ}{定|てい}です。',
@@ -908,9 +893,9 @@ export const n4Lesson31: Lesson<Bilingual> = {
         },
         {
           before: '「{銀|ぎん}{行|こう}はもう{開|あ}きましたか？」「いいえ、まだ',
-          answer: '{開|あ}いていません',
-          after: '。」',
-          distractors: ['{開|あ}きませんでした', '{開|あ}いています', '{開|あ}きました'],
+          answer: '{開|あ}いて',
+          after: 'いません。」',
+          distractors: ['{開|あ}き', '{開|あ}く', '{開|あ}いた'],
           meaning: {
             vi: 'Ngân hàng mở cửa chưa? - Chưa, vẫn chưa mở.',
             en: "Has the bank opened yet? - No, it hasn't opened yet."
@@ -1000,7 +985,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'テストの',
+          before: '{試|し}{験|けん}の',
           answer: '{答|こた}え',
           after: 'を{見|み}せてください。',
           distractors: ['{答|こた}える', '{答|こた}えて', '{答|こた}えた'],

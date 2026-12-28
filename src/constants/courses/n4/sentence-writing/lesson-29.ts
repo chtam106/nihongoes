@@ -15,7 +15,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Cái ghế này bị hỏng nên anh đừng ngồi nhé.',
+            vi: 'Cái ghế này bị hỏng nên anh/chị đừng ngồi nhé.',
             en: "This chair is broken, so please don't sit on it."
           },
           ja: 'このいすは{壊|こわ}れていますから、{座|すわ}らないでください。'
@@ -91,7 +91,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh tìm thấy kính ở đâu thế?',
+            vi: 'Anh/Chị tìm thấy kính ở đâu thế?',
             en: 'Where did you find your glasses?'
           },
           ja: '{眼|め}{鏡|がね}はどこにありましたか？'

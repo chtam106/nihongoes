@@ -42,7 +42,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{選|えら}びます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'lựa, lựa chọn',
+        vi: 'chọn, lựa chọn',
         en: 'to choose, to select'
       }
     },
@@ -139,8 +139,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'được yêu thích [学生に～があります: được sinh viên yêu thích]',
-        en: 'popularity [学生に～があります: to be popular with students]'
+        vi: 'được yêu thích [学生に ～が あります: được sinh viên yêu thích]',
+        en: 'popularity [学生に ～が あります: to be popular with students]'
       }
     },
     {
@@ -441,14 +441,6 @@ export const n4Lesson28: Lesson<Bilingual> = {
         vi: 'Tôi có chút việc muốn nhờ.',
         en: 'I have a small favor to ask.'
       }
-    },
-    {
-      word: 'うーん',
-      partOfSpeech: 'interjection',
-      meaning: {
-        vi: 'Ừm... (phân vân, thấy khó quyết)',
-        en: 'Hmm... (unsure, finding it hard to decide)'
-      }
     }
   ],
   conversation: [
@@ -556,7 +548,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'V-とき + particle',
+      pattern: 'V-とき ＋ particle',
       flashcardSentences: [
         {
           ja: '{寝|ね}るときは、{電|でん}{気|き}を{消|け}します。',
@@ -650,7 +642,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
         {
           ja: '{運|うん}{転|てん}しながら{電|でん}{話|わ}をしますか？',
           meaning: {
-            vi: 'Bạn có vừa lái xe vừa gọi điện không?',
+            vi: 'Anh/Chị có vừa lái xe vừa gọi điện không?',
             en: 'Do you talk on the phone while driving?'
           }
         }
@@ -777,7 +769,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
         {
           ja: '{休|やす}みの{日|ひ}はたいてい{何|なに}をしていますか？',
           meaning: {
-            vi: 'Ngày nghỉ bạn thường làm gì?',
+            vi: 'Ngày nghỉ anh/chị thường làm gì?',
             en: 'What do you usually do on your days off?'
           }
         },
@@ -1053,23 +1045,27 @@ export const n4Lesson28: Lesson<Bilingual> = {
         },
         {
           before:
-            '「このアパートは{駅|えき}から{近|ちか}いし、{家|や}{賃|ちん}も{安|やす}いし……。」「',
-          answer: 'それで',
-          after: '、{学|がく}{生|せい}が{多|おお}いんですね。」',
-          distractors: ['それに', 'それから', 'でも'],
+            '「このアパートは{駅|えき}から{近|ちか}いし、{家|や}{賃|ちん}も{安|やす}いし……。」「それで、{学|がく}{生|せい}が',
+          answer: '{多|おお}いんですね',
+          after: '。」',
+          distractors: [
+            '{多|おお}いなんですね',
+            '{多|おお}くないんですね',
+            '{多|おお}いだんですね'
+          ],
           meaning: {
             vi: 'Căn hộ này gần ga, tiền thuê lại rẻ... - Thảo nào nhiều sinh viên ở thế.',
             en: "This apartment building is close to the station, and the rent is low too... - So that's why there are so many students."
           }
         },
         {
-          before: '{体|からだ}が{弱|よわ}いです。それで、{毎|まい}{朝|あさ}ジョギングを',
-          answer: 'しています',
+          before: 'この{店|みせ}の{野|や}{菜|さい}は{安|やす}いです。それで、いつもここで',
+          answer: '{買|か}っています',
           after: '。',
-          distractors: ['してください', 'しましょう', 'しませんか'],
+          distractors: ['{買|か}ってください', '{買|か}いましょう', '{買|か}いませんか'],
           meaning: {
-            vi: 'Sức khỏe tôi yếu. Vì thế sáng nào tôi cũng chạy bộ.',
-            en: "My health is poor. That's why I go jogging every morning."
+            vi: 'Rau ở cửa hàng này rẻ. Vì thế lúc nào tôi cũng mua ở đây.',
+            en: "The vegetables at this store are cheap. That's why I always buy them here."
           }
         }
       ],

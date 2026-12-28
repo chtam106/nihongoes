@@ -8,7 +8,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh có tự làm được đồ nội thất không?',
+            vi: 'Anh/Chị có tự làm được đồ nội thất không?',
             en: 'Can you make furniture yourself?'
           },
           ja: '{自|じ}{分|ぶん}で{家|か}{具|ぐ}が{作|つく}れますか？'
@@ -54,7 +54,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Đồ giặt một tuần sau sẽ xong.',
+            vi: 'Một tuần nữa đồ giặt sẽ xong.',
             en: 'The dry cleaning will be ready one week from now.'
           },
           ja: 'クリーニングは{１週|いっしゅう}{間|かん}{後|ご}にできます。'
@@ -66,7 +66,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi muốn nuôi thú cưng, nhưng chung cư này chỉ được nuôi chim.',
+            vi: 'Tôi muốn nuôi thú cưng, nhưng chung cư này chỉ nuôi được chim.',
             en: 'I want to have a pet, but in this apartment building you can only keep birds.'
           },
           ja: 'ペットを{飼|か}いたいですが、このマンションでは{鳥|とり}しか{飼|か}えません。'
@@ -92,7 +92,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Ở chung cư này chó thì được nuôi, còn mèo thì không.',
+            vi: 'Ở chung cư này chó thì nuôi được, còn mèo thì không.',
             en: "In this apartment building, you can keep dogs, but you can't keep cats."
           },
           ja: 'このマンションでは{犬|いぬ}は{飼|か}えますが、{猫|ねこ}は{飼|か}えません。'
@@ -104,7 +104,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Ở chung cư này thì được nuôi thú cưng.',
+            vi: 'Ở chung cư này thì nuôi được thú cưng.',
             en: 'In this apartment building, you can keep pets.'
           },
           ja: 'このマンションではペットが{飼|か}えます。'
@@ -122,7 +122,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Anh/chị cái gì cũng làm được nhỉ.',
+        vi: 'Anh/Chị cái gì cũng làm được nhỉ.',
         en: "You can do anything, can't you?"
       },
       ja: '{何|なん}でもできますね。'
