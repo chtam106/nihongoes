@@ -112,7 +112,7 @@ export const unit27Strokes: Record<string, readonly string[]> = {
     'M94,70C81,85 65,94 45,98'
   ],
   願: [
-    'M17,15H54',
+    'M17,15H50',
     'M17,15V48C17,71 14,85 7,95',
     'M41,16L37,28',
     'M27,29V63',
@@ -122,7 +122,7 @@ export const unit27Strokes: Record<string, readonly string[]> = {
     'M39,63V91q0,7 -10,5',
     'M28,70C26,79 23,86 18,91',
     'M49,70L54,84',
-    'M59,15H100',
+    'M60,15H100',
     'M78,16L74,28',
     'M63,28V79',
     'M63,29H93V79',
