@@ -2,12 +2,11 @@ import {
   isDefaultCollectionId,
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
-import { KANJI_TRACK_SLUGS, kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import type { Locale } from '@/i18n/locale.ts';
 
-const KANJI_TRACK_PREFIX = /^default-(grade-[1-6]|kanken-(?:4|3|pre-2|2))-/;
+const KANJI_PREFIX = /^default-(kanji-n[45])-/;
 
-const GROUP_ORDER: readonly string[] = ['alphabet', 'n5', 'n4', 'radicals', ...KANJI_TRACK_SLUGS];
+const GROUP_ORDER: readonly string[] = ['alphabet', 'n5', 'n4', 'radicals', 'kanji-n5', 'kanji-n4'];
 
 export type DefaultCollectionGroup = {
   key: string;
@@ -32,7 +31,7 @@ export function defaultCollectionGroupKey(collectionId: string): string {
     return 'n4';
   }
 
-  const kanjiMatch = collectionId.match(KANJI_TRACK_PREFIX);
+  const kanjiMatch = collectionId.match(KANJI_PREFIX);
 
   if (kanjiMatch) {
     return kanjiMatch[1];
@@ -42,7 +41,7 @@ export function defaultCollectionGroupKey(collectionId: string): string {
 }
 
 function lessonSortKey(collectionId: string): number {
-  const match = collectionId.match(/-lesson-(\d+)$/);
+  const match = collectionId.match(/-(?:lesson|unit)-(\d+)$/);
 
   return match ? Number(match[1]) : 0;
 }
@@ -82,11 +81,12 @@ function defaultCollectionGroupLabel(key: string, locale: Locale): string {
       return locale === 'en' ? 'Kanji radicals' : 'Bộ thủ kanji';
     case 'other':
       return locale === 'en' ? 'Other' : 'Khác';
-    default: {
-      const meta = kanjiTrackMetaIn(locale).find((track) => track.slug === key);
-
-      return meta?.name ?? key;
-    }
+    case 'kanji-n5':
+      return 'Kanji N5';
+    case 'kanji-n4':
+      return 'Kanji N4';
+    default:
+      return key;
   }
 }
 

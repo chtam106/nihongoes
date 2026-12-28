@@ -136,7 +136,7 @@ describe('QuizMissList', () => {
         japanese: true
       },
       card: {
-        id: 'kanji:grade-1:水',
+        id: 'kanji:水',
         type: 'kanji'
       }
     };

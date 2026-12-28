@@ -5,7 +5,7 @@ import {
   groupDefaultCollections
 } from '@/constants/flashcards/default-collection-groups.ts';
 import type { FlashcardCollection } from '@/constants/flashcards/collections.ts';
-import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { getKanjiFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 
 function stub(id: string): FlashcardCollection {
@@ -21,8 +21,8 @@ describe('defaultCollectionGroupKey', () => {
     expect(defaultCollectionGroupKey('default-hiragana')).toBe('alphabet');
     expect(defaultCollectionGroupKey('default-katakana')).toBe('alphabet');
     expect(defaultCollectionGroupKey('default-n5-lesson-1')).toBe('n5');
-    expect(defaultCollectionGroupKey('default-grade-2-lesson-3')).toBe('grade-2');
-    expect(defaultCollectionGroupKey('default-kanken-pre-2-lesson-1')).toBe('kanken-pre-2');
+    expect(defaultCollectionGroupKey('default-kanji-n5-unit-3')).toBe('kanji-n5');
+    expect(defaultCollectionGroupKey('default-kanji-n4-unit-24')).toBe('kanji-n4');
   });
 });
 
@@ -72,7 +72,7 @@ describe('groupDefaultCollections', () => {
 
   it('follows the canonical group order for full defaults', () => {
     const light = getLightFlashcardDefaults('vi');
-    const kanji = getKanjiGradeFlashcards('vi');
+    const kanji = getKanjiFlashcards('vi');
     const all = [...light.collections, ...kanji.collections].map((collection) =>
       stub(collection.id)
     );
@@ -81,7 +81,7 @@ describe('groupDefaultCollections', () => {
     expect(keys.indexOf('alphabet')).toBeLessThan(keys.indexOf('n5'));
     expect(keys.indexOf('n5')).toBeLessThan(keys.indexOf('n4'));
     expect(keys.indexOf('n4')).toBeLessThan(keys.indexOf('radicals'));
-    expect(keys.indexOf('radicals')).toBeLessThan(keys.indexOf('grade-1'));
-    expect(keys.indexOf('grade-6')).toBeLessThan(keys.indexOf('kanken-4'));
+    expect(keys.indexOf('radicals')).toBeLessThan(keys.indexOf('kanji-n5'));
+    expect(keys.indexOf('kanji-n5')).toBeLessThan(keys.indexOf('kanji-n4'));
   });
 });

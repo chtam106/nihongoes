@@ -5,7 +5,7 @@ import HistoryOutlinedIcon from '@mui/icons-material/HistoryOutlined';
 import { useSearchParams } from 'next/navigation';
 import { storageKey } from '@/constants/site.ts';
 import { splitLocale } from '@/i18n/locale.ts';
-import { useBarePathname, usePageLocale } from '@/i18n/use-locale-path.ts';
+import { useBarePathname } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { LinkRow } from '@/components/link-row';
 import { latestLessonPerKind, useCurrentLessons } from '@/features/course/current-lesson';
@@ -27,8 +27,8 @@ function isSavedPage(value: string | null): value is string {
   );
 }
 
-/** The kanji pages by school grade and Kanken level are gone; a page saved there has nothing to open. */
-const REMOVED_PAGE = /^\/kanji(?:$|\/(?:grade|kanken)-)/;
+/** The kanji pages and flashcards by school grade and Kanken level are gone; a page saved there has nothing to open. */
+const REMOVED_PAGE = /^\/(?:kanji(?:$|\/(?:grade|kanken)-)|flashcards\/default-(?:grade|kanken)-)/;
 
 function readLastPage() {
   try {
@@ -126,7 +126,6 @@ export function LastPageSaver() {
  */
 export function RestoreSessionLink() {
   const { t } = useTranslation();
-  const locale = usePageLocale();
   const here = useCurrentPage();
   const lastPage = useSyncExternalStore(subscribe, readLastPage, () => null);
   const used = useSyncExternalStore(subscribeUsed, readHistoryUsed, () => false);
@@ -146,7 +145,7 @@ export function RestoreSessionLink() {
   }
 
   // The last part says which page it is, so it is the one kept on a narrow screen.
-  const pageTitle = pageTitleFromPath(lastPage, t, locale);
+  const pageTitle = pageTitleFromPath(lastPage, t);
   const lastPart = pageTitle.lastIndexOf(' / ');
 
   return (

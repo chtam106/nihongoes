@@ -433,10 +433,10 @@ async function getFlashcardCollectionSeo(
 
   const id = decodeURIComponent(match[1]);
   const { getLightFlashcardDefaults } = await import('@/constants/flashcards/light-defaults.ts');
-  const { getKanjiGradeFlashcards } = await import('@/constants/flashcards/kanji-defaults.ts');
+  const { getKanjiFlashcards } = await import('@/constants/flashcards/kanji-defaults.ts');
   const collection = [
     ...getLightFlashcardDefaults(locale).collections,
-    ...getKanjiGradeFlashcards(locale).collections
+    ...getKanjiFlashcards(locale).collections
   ].find((item) => item.id === id);
   const t = await getTranslations({
     locale,

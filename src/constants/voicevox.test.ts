@@ -133,7 +133,7 @@ describe('cardVoice', () => {
     ).toBe(KANJI_VOICE);
     expect(
       cardVoice({
-        id: 'kanji-word:一つ:ひとつ',
+        id: 'kanji:word:一つ:ひとつ',
         type: 'vocab'
       })
     ).toBe(KANJI_VOICE);

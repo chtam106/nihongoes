@@ -20,7 +20,7 @@ import {
   type DefaultCollection
 } from '@/constants/flashcards/collections.ts';
 import { getCourse } from '@/constants/courses/index.ts';
-import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { getKanjiFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import {
   COMMON_RADICALS_COLLECTION_ID,
   getLightFlashcardDefaults,
@@ -76,7 +76,7 @@ describe('sanitizeFlashcardCollections', () => {
           name: 'Mix',
           cards: [
             {
-              id: 'kanji:grade-1:一',
+              id: 'kanji:一',
               type: 'vocab'
             },
             {
@@ -101,7 +101,7 @@ describe('sanitizeFlashcardCollections', () => {
         name: 'Mix',
         cards: [
           {
-            id: 'kanji:grade-1:一',
+            id: 'kanji:一',
             type: 'kanji'
           },
           {
@@ -478,7 +478,7 @@ describe('built-in collections', () => {
 
   it('seeds kana, per-lesson JLPT vocab, radicals, and per-lesson kanji tracks', () => {
     const light = getLightFlashcardDefaults('vi');
-    const kanji = getKanjiGradeFlashcards('vi');
+    const kanji = getKanjiFlashcards('vi');
     const n5Lessons = getCourse('n5', 'vi').lessons.length;
     const n4Lessons = getCourse('n4', 'vi').lessons.length;
 
@@ -532,34 +532,14 @@ describe('built-in collections', () => {
       )
     ).toBe(true);
 
-    const grade1Lesson1 = kanji.collections.find(
-      (collection) => collection.id === 'default-grade-1-lesson-1'
-    );
-
-    // A kanji that is a word on its own shows only that word, not a second card.
-    expect(grade1Lesson1?.cards.some((card) => card.id === 'kanji:grade-1:一')).toBe(false);
-    expect(grade1Lesson1?.cards.some((card) => card.id.startsWith('kanji-word:'))).toBe(true);
-    expect(
-      grade1Lesson1?.cards.every(
-        (card) =>
-          card.type === 'kanji' || (card.type === 'vocab' && card.id.startsWith('kanji-word:'))
-      )
-    ).toBe(true);
-    expect(grade1Lesson1?.name).toContain('Kanji lớp 1');
-    expect(grade1Lesson1?.name).toContain('Bài 1');
-    expect(kanji.cards[0]?.item.kanji).toBe('一');
-
-    const kanken4Lessons = kanji.collections.filter((collection) =>
-      collection.id.startsWith('default-kanken-4-')
-    );
-    const kanken4Cards = kanken4Lessons
-      .flatMap((collection) => collection.cards)
-      .filter((card) => card.type === 'kanji');
-
-    expect(kanken4Lessons.length).toBeGreaterThan(1);
-    // A kanji that is a word on its own is represented by its word card instead.
-    expect(kanken4Cards).toHaveLength(257);
-    expect(kanken4Lessons[0]?.name).toContain('Kanken');
+    // One collection per unit that teaches something: 21 and 22 only sort known kanji.
+    expect(kanji.collections).toHaveLength(48);
+    expect(kanji.collections[0]).toMatchObject({
+      id: 'default-kanji-n5-unit-1',
+      name: 'Kanji N5 | Bài 1: Các thứ trong tuần'
+    });
+    expect(kanji.collections.at(-1)?.id).toBe('default-kanji-n4-unit-50');
+    expect(kanji.collections.every((collection) => collection.cards.length > 0)).toBe(true);
   });
 });
 
@@ -721,34 +701,73 @@ describe('reviewKindOf', () => {
     expect(reviewKindOf('kana:h:あ')).toBe('hiragana');
     expect(reviewKindOf('kana:k:ア')).toBe('katakana');
     expect(reviewKindOf('clip:0123456789abcdef')).toBe('vocab');
-    expect(reviewKindOf('kanji:grade-1:水')).toBe('kanji');
-    expect(reviewKindOf('kanji:kanken-pre-2:亜')).toBe('kanji');
+    expect(reviewKindOf('kanji:水')).toBe('kanji');
     expect(reviewKindOf('radical:85')).toBe('radical');
     expect(reviewKindOf('radical:9:亻')).toBe('radical');
-    expect(reviewKindOf('kanji-word:一月:いちがつ')).toBe('kanji');
+    expect(reviewKindOf('kanji:word:一月:いちがつ')).toBe('kanji');
     expect(reviewKindOf('grammar:n5:4:今日は休みですね。')).toBe('grammar');
   });
 });
 
-describe('kanji example word cards', () => {
-  it('stores each kanji example word as a vocab card tied to its kanji', () => {
-    const { wordCards, relatedCardIds } = getKanjiGradeFlashcards('vi');
-    const related = relatedCardIds['kanji:grade-1:一'];
+describe('Kanji N5 and N4 cards', () => {
+  it.each(['vi', 'en'] as const)('gives every kanji and word of a unit a card (%s)', (locale) => {
+    const { collections, cards, wordCards } = getKanjiFlashcards(locale);
+    const byId = new Map([...cards, ...wordCards].map((card) => [card.id, card]));
 
-    expect(related.length).toBeGreaterThan(0);
+    expect(byId.size).toBe(cards.length + wordCards.length);
 
-    for (const id of related) {
-      expect(flashcardCard(id)).toEqual({
-        id,
-        type: 'vocab'
-      });
-      expect(reviewKindOf(id)).toBe('kanji');
+    for (const { cards: refs } of collections) {
+      expect(new Set(refs.map((card) => card.id)).size).toBe(refs.length);
+
+      for (const ref of refs) {
+        expect(flashcardCard(ref.id)).toEqual(ref);
+        expect(reviewKindOf(ref.id)).toBe('kanji');
+        expect(byId.get(ref.id)?.item.meaning).toBeTruthy();
+        // Read aloud from its kana, so no kanji may be left in it.
+        expect(byId.get(ref.id)?.item.kana).not.toMatch(/\p{Script=Han}/u);
+      }
     }
+  });
 
-    const word = wordCards.find((card) => card.id === related[0]);
+  it('shows a kanji that is a word on its own as that word only', () => {
+    const { collections, wordCards } = getKanjiFlashcards('vi');
+    const ids = collections[0].cards.map((card) => card.id);
 
-    expect(word?.item.kanji).toContain('一');
-    expect(word?.item.ruby?.length).toBeGreaterThan(0);
+    expect(ids).toContain('kanji:word:山:やま');
+    expect(ids).not.toContain('kanji:山');
+    expect(wordCards.find((card) => card.id === 'kanji:word:山:やま')?.item.meaning).toBe(
+      '[Sơn] núi'
+    );
+  });
+});
+
+describe('the deleted Jōyō kanji', () => {
+  const stored = {
+    overrides: [
+      {
+        id: 'mine',
+        name: 'Mine',
+        cards: ['kanji:grade-1:一', 'n5:1:私', 'kanji-word:一月:いちがつ', 'kanji:学']
+      },
+      {
+        id: 'default-grade-1-lesson-1',
+        name: '',
+        cards: ['kanji:kanken-pre-2:亜']
+      }
+    ]
+  };
+
+  it('leaves a stored collection, and its own collections go', () => {
+    const { overrides } = sanitizeFlashcardStore(stored);
+
+    expect(overrides.map((collection) => collection.id)).toEqual(['mine']);
+    expect(overrides[0].cards.map((card) => card.id)).toEqual(['n5:1:私', 'kanji:学']);
+  });
+
+  it('stays in the copy of the account, so the sync sees it is gone here', () => {
+    const kept = sanitizeFlashcardCollections(stored.overrides, { keepRemoved: true });
+
+    expect(kept.map((collection) => collection.cards.length)).toEqual([4, 1]);
   });
 });
 
