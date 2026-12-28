@@ -226,10 +226,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{母|はは}__は{料|りょう}{理|り}が__{上手|じょうず}__です。わたしは__{下手|へた}__ですが、{料|りょう}{理|り}が__{好|す}き__です。',
+      ja: '__{母|はは}__はテニスが__{上手|じょうず}__です。わたしもテニスが__{好|す}き__ですが、__{下手|へた}__です。',
       meaning: b(
-        'Mẹ tôi nấu ăn giỏi. Tôi thì nấu kém nhưng thích nấu ăn.',
-        "My mother is a good cook. I'm not, but I like cooking."
+        'Mẹ tôi chơi quần vợt giỏi. Tôi cũng thích quần vợt nhưng chơi kém.',
+        "My mother is good at tennis. I like tennis too, but I'm bad at it."
       )
     }
   ],
@@ -295,8 +295,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         'Take away ます and add 物 (もの) to get the word for what you eat or drink: 食べます -> 食べ物, 飲みます -> 飲み物.'
       ),
       b(
-        'Hỏi "uống gì" thì nói 何を飲みますか. Trước を, chữ 何 đọc là なに như ở Bài 4.',
-        'To ask "What will you drink?", say 何を飲みますか. Before を, 何 is read なに, as in Unit 4.'
+        'Hỏi "uống gì" thì nói 何を飲みますか. Trước を, chữ 何 cũng đọc là なに, giống như trước も ở Bài 4 (何も).',
+        'To ask "What will you drink?", say 何を飲みますか. Before を, 何 is also read なに, just as before も in Unit 4 (何も).'
       )
     ]
   },
@@ -431,7 +431,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('アレックス'),
-      ja: 'とてもおいしいです。わたしは{魚|さかな}が{好|す}きですから、よくすしを__{食|た}べます__。',
+      ja: 'とてもおいしいです。わたしは__{魚|さかな}__が{好|す}きですから、よくすしを__{食|た}べます__。',
       meaning: b(
         'Rất ngon. Tôi thích cá nên hay ăn sushi.',
         "It's delicious. I like fish, so I often eat sushi."
@@ -460,7 +460,7 @@ const familyQuestions: TaskQuestion<Bilingual>[] = [
     word: words.myMother
   },
   {
-    ja: 'あの{女|おんな}の{人|ひと}の（　　）は{野|や}{球|きゅう}が{好|す}きです。',
+    ja: 'あの{女|おんな}の{人|ひと}の（　　）は{先|せん}{生|せい}です。',
     why: b(
       'Đây là chồng của người khác nên thêm ご.',
       "This is someone else's husband, so add ご."
@@ -569,11 +569,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.child
   },
   {
-    ja: 'スーパーで__肉__と{野|や}{菜|さい}を{買|か}いました。',
-    meaning: b(
-      'Tôi đã mua thịt và rau ở siêu thị.',
-      'I bought meat and vegetables at the supermarket.'
-    ),
+    ja: '{冷|れい}{蔵|ぞう}{庫|こ}に__肉__と{牛|ぎゅう}{乳|にゅう}があります。',
+    meaning: b('Trong tủ lạnh có thịt và sữa.', 'There is meat and milk in the fridge.'),
     choices: ['さかな', 'にく', 'みず'],
     answer: 'にく',
     word: words.meat
@@ -586,11 +583,15 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.fish
   },
   {
-    ja: '{山|やま}で{冷|つめ}たい__飲み物__を{買|か}いました。',
-    meaning: b('Tôi đã mua đồ uống lạnh ở trên núi.', 'I bought a cold drink on the mountain.'),
-    choices: ['たべもの', 'かいもの', 'のみもの'],
-    answer: 'のみもの',
-    word: words.drinks
+    ja: 'ミラーさんは{歌|うた}が__上手__です。',
+    meaning: b('Anh Miller hát hay.', 'Mr. Miller is a good singer.'),
+    choices: ['じょうず', 'へた', 'じょうて'],
+    answer: 'じょうず',
+    word: w(
+      '{上手|じょうず}',
+      'giỏi, khéo (hát, vẽ, nấu ăn, ...)',
+      'good at (singing, cooking, ...)'
+    )
   },
   {
     ja: '__主人__は{銀|ぎん}{行|こう}で{働|はたら}きます。',

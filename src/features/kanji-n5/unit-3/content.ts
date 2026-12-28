@@ -305,8 +305,8 @@ const groupsA: WordGroup<Bilingual>[] = [
 
 const lookAlikesA = [
   b(
-    'Dễ nhầm: 先 và 生 đều mở đầu bằng một nét xiên ngắn và hai nét ngang. 先 có hai chân ở dưới, 生 có ba nét ngang và một nét dọc xuyên giữa.',
-    'Easy to mix up: 先 and 生 both start with a short slanted stroke and two horizontal lines. 先 has two legs at the bottom, 生 has three horizontal lines and one vertical line through the middle.'
+    'Dễ nhầm: bốn nét đầu của 先 và 生 giống nhau: xiên, ngang, dọc, ngang. Sau đó 先 thêm hai chân ở dưới, còn 生 thêm một nét ngang dài, và nét dọc kéo xuống tận nét đó.',
+    'Easy to mix up: 先 and 生 have the same first four strokes: slanted, horizontal, vertical, horizontal. Then 先 adds two legs at the bottom, while 生 adds one long horizontal line, and its vertical line goes all the way down to it.'
   ),
   b(
     '会社 (かいしゃ, công ty) và 社会 (しゃかい, xã hội) dùng cùng hai chữ, chỉ khác thứ tự.',
@@ -524,10 +524,10 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'これは__{日|に}{本|ほん}{語|ご}__の__{本|ほん}__です。{山|やま}{田|だ}__{先|せん}{生|せい}__の__{本|ほん}__です。',
+      ja: 'その__{日|に}{本|ほん}{語|ご}__の__{本|ほん}__は{山|やま}{田|だ}__{先|せん}{生|せい}__のです。',
       meaning: b(
-        'Đây là sách tiếng Nhật. Là sách của thầy Yamada.',
-        "This is a book in Japanese. It is Mr. Yamada's."
+        'Quyển sách tiếng Nhật đó là của thầy Yamada.',
+        "That book in Japanese is Mr. Yamada's."
       )
     }
   ],
@@ -685,13 +685,6 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.lastMonth
   },
   {
-    ja: '{田|た}{中|なか}さんは__会社員__です。',
-    meaning: b('Anh Tanaka là nhân viên công ty.', 'Mr. Tanaka is a company employee.'),
-    choices: ['かいしゃいん', 'ぎんこういん', 'しゃかいいん'],
-    answer: 'かいしゃいん',
-    word: words.companyEmployee
-  },
-  {
     ja: '{金|きん}{曜|よう}{日|び}に__大学__へ{行|い}きます。',
     meaning: b('Thứ sáu tôi đến trường đại học.', "I'm going to the university on Friday."),
     choices: ['たいがく', 'だいがく', 'おおがく'],
@@ -699,8 +692,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.university
   },
   {
-    ja: 'ワンさんは__中国人__です。',
-    meaning: b('Anh Wang là người Trung Quốc.', 'Mr. Wang is Chinese.'),
+    ja: 'あの{方|かた}は__中国人__です。',
+    meaning: b('Vị kia là người Trung Quốc.', 'That person is Chinese.'),
     choices: ['ちゅうこくじん', 'ちゅうごくにん', 'ちゅうごくじん'],
     answer: 'ちゅうごくじん',
     word: words.chinesePerson
@@ -953,7 +946,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['いん'],
     words: [words.companyEmployee, words.bankEmployee],
     note: b(
-      '円 (yên, Bài 2) cũng có tên Hán-Việt là VIÊN, nhưng là chữ khác, đọc là えん.',
+      '員 đọc là いん, 円 (yên, Bài 2) đọc là えん: hai âm nghe gần giống nhau.',
       '員 is read いん and 円 (yen, Unit 2) is read えん: the two sound alike.'
     )
   },

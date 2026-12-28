@@ -183,15 +183,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('リン'),
-      ja: 'すみません。__{図|と}{書|しょ}{館|かん}__はどこですか？',
-      meaning: b('Xin lỗi, thư viện ở đâu ạ?', 'Excuse me, where is the library?')
+      ja: 'すみません。__{銀|ぎん}{行|こう}__はどこですか？',
+      meaning: b('Xin lỗi, ngân hàng ở đâu ạ?', 'Excuse me, where is the bank?')
     },
     {
       speaker: man('駅員'),
-      ja: 'この__{地|ち}{図|ず}__を{見|み}てください。__{図|と}{書|しょ}{館|かん}__は__{銀|ぎん}{行|こう}__の{隣|となり}です。',
+      ja: 'この__{地|ち}{図|ず}__を{見|み}てください。__{銀|ぎん}{行|こう}__は{駅|えき}の{隣|となり}です。',
       meaning: b(
-        'Chị xem bản đồ này nhé. Thư viện ở bên cạnh ngân hàng.',
-        'Look at this map. The library is next to the bank.'
+        'Chị xem bản đồ này nhé. Ngân hàng ở bên cạnh nhà ga.',
+        'Look at this map. The bank is next to the station.'
       )
     }
   ],
@@ -387,25 +387,31 @@ const usageB: UsageLine<Bilingual>[][] = [
 /** Each sentence can only end with one of the places or things of the unit. */
 const blankQuestions: TaskQuestion<Bilingual>[] = [
   {
-    ja: '（　　）で{本|ほん}を{借|か}ります。',
+    ja: 'この{本|ほん}は{金|きん}{曜|よう}{日|び}までに（　　）に{返|かえ}さなければなりません。',
     choices: ['銀行', '図書館', '映画館'],
     answer: '図書館',
     word: words.library,
-    why: b('Tôi mượn sách ở thư viện.', 'I borrow books at the library.')
+    why: b(
+      'Tôi phải trả cuốn sách này cho thư viện chậm nhất là thứ sáu.',
+      'I have to return this book to the library by Friday.'
+    )
   },
   {
-    ja: '（　　）でお{金|かね}を{下|お}ろします。',
+    ja: '{旅|りょ}{行|こう}の{前|まえ}に（　　）でお{金|かね}を{換|か}えます。',
     choices: ['銀行', '図書館', '地図'],
     answer: '銀行',
     word: words.bank,
-    why: b('Tôi rút tiền ở ngân hàng.', 'I withdraw money at the bank.')
+    why: b(
+      'Trước chuyến đi, tôi đổi tiền ở ngân hàng.',
+      'I exchange money at the bank before my trip.'
+    )
   },
   {
-    ja: 'お{正|しょう}{月|がつ}に（　　）を{着|き}ます。',
-    choices: ['音楽', '地図', '着物'],
+    ja: '{京|きょう}{都|と}で{母|はは}に（　　）を{買|か}いました。',
+    choices: ['音楽', '町', '着物'],
     answer: '着物',
     word: words.kimono,
-    why: b('Dịp Tết Dương lịch tôi mặc kimono.', 'I wear a kimono at New Year.')
+    why: b('Ở Kyoto, tôi đã mua kimono cho mẹ.', 'I bought my mother a kimono in Kyoto.')
   },
   {
     ja: '{毎|まい}{晩|ばん}、（　　）を{聞|き}きます。',
@@ -422,20 +428,20 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Hãy vẽ giúp tôi bản đồ đến nhà ga.', 'Please draw me a map to the station.')
   },
   {
-    ja: '{寒|さむ}いですから、（　　）を{着|き}てください。',
+    ja: '{暑|あつ}いですから、（　　）を{脱|ぬ}ぎます。',
     choices: ['銀行', '上着', '図書館'],
     answer: '上着',
     word: words.jacket,
-    why: b('Trời lạnh nên hãy mặc áo khoác vào.', "It's cold, so put on a jacket.")
+    why: b('Trời nóng nên tôi cởi áo khoác.', "It's hot, so I take off my jacket.")
   },
   {
-    ja: '{富|ふ}{士|じ}{山|さん}に（　　）{登|のぼ}ったことがありません。',
+    ja: '{相撲|すもう}を（　　）{見|み}たことがありません。',
     choices: ['一度も', '一度', '近く'],
     answer: '一度も',
     word: words.never,
     why: b(
-      'Tôi chưa leo núi Phú Sĩ lần nào. Câu phủ định thì dùng 一度も.',
-      "I've never climbed Mount Fuji. The sentence is negative, so use 一度も."
+      'Tôi chưa xem sumo lần nào. Câu phủ định thì dùng 一度も.',
+      "I've never watched sumo. The sentence is negative, so use 一度も."
     )
   },
   {
@@ -456,6 +462,16 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     why: b(
       'Trời lạnh nên tôi mặc áo len. Áo thì dùng 着ます, quần và giày thì dùng はきます.',
       "It's cold, so I put on a sweater. Use 着ます for tops, はきます for pants and shoes."
+    )
+  },
+  {
+    ja: 'わたしは{赤|あか}い{車|くるま}を（　　）。',
+    choices: ['持ちます', '持っています', '着ています'],
+    answer: '持っています',
+    word: words.have,
+    why: b(
+      'Tôi có một chiếc xe hơi màu đỏ. 持ちます là cầm lên, còn "có" là 持っています.',
+      'I have a red car. 持ちます is to pick up, 持っています is to have.'
     )
   }
 ];

@@ -227,7 +227,7 @@ const lookAlikesA = [
     'Easy to mix up: 今 and 会 (Unit 3) both have a pointed roof. Under it, 今 has one short line and a bent stroke, while 会 has two lines, a bent stroke and a dot.'
   ),
   b(
-    '今 và 金 (Bài 1) cùng có âm Hán Việt là KIM và cùng có mái nhọn, nhưng nghĩa khác hẳn: 今 là bây giờ, 金 là vàng, kim loại. Dưới mái, 金 có nhiều nét hơn.',
+    '今 và 金 (Bài 1) cũng đều có mái nhọn, nhưng nghĩa khác hẳn: 今 là bây giờ, 金 là vàng, kim loại. Dưới mái, 金 có nhiều nét hơn.',
     '今 and 金 (Unit 1) both have a pointed roof too, but 今 means now and 金 means gold or metal. Under the roof, 金 has more strokes.'
   ),
   b(
@@ -247,10 +247,10 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      ja: 'きのうの__{晩|ばん}__、__{１１|じゅういち}{時|じ}__まで{勉|べん}{強|きょう}しました。__{今朝|けさ}__、__{７時|しちじ}{半|はん}__に{起|お}きました。',
+      ja: 'きのうの__{晩|ばん}__、__{１１|じゅういち}{時|じ}__まで{勉|べん}{強|きょう}しました。__{今朝|けさ}__、__{９時|くじ}{半|はん}__まで{寝|ね}ました。',
       meaning: b(
-        'Tối qua tôi học đến 11 giờ. Sáng nay tôi dậy lúc 7 giờ rưỡi.',
-        'Last night I studied until 11. This morning I got up at half past 7.'
+        'Tối qua tôi học đến 11 giờ. Sáng nay tôi ngủ đến 9 giờ rưỡi.',
+        'Last night I studied until 11. This morning I slept until half past 9.'
       )
     }
   ],
@@ -436,10 +436,10 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{昼|ひる}{休|やす}み__は{１２|じゅうに}{時|じ}から{１|いち}{時|じ}までです。{今日|きょう}、__{昼|ひる}{休|やす}み__に{郵|ゆう}{便|びん}{局|きょく}へ{行|い}きます。',
+      ja: '__{昼|ひる}{休|やす}み__は{１２|じゅうに}{時|じ}から{１|いち}{時|じ}までです。きのうは__{昼|ひる}{休|やす}み__も{働|はたら}きました。',
       meaning: b(
-        'Giờ nghỉ trưa từ 12 giờ đến 1 giờ. Hôm nay tôi đi bưu điện vào giờ nghỉ trưa.',
-        "The lunch break is from 12 to 1. Today I'm going to the post office during the lunch break."
+        'Giờ nghỉ trưa từ 12 giờ đến 1 giờ. Hôm qua tôi làm việc cả trong giờ nghỉ trưa.',
+        'The lunch break is from 12 to 1. Yesterday I worked through the lunch break too.'
       )
     }
   ],
@@ -643,8 +643,8 @@ const wordReadings: TaskQuestion<Bilingual>[] = [
 
 const readingQuiz: WordQuestion<Bilingual>[] = [
   {
-    ja: '{日|にち}{曜|よう}{日|び}、__昼__まで{寝|ね}ます。',
-    meaning: b('Chủ nhật tôi ngủ đến trưa.', 'On Sundays I sleep until noon.'),
+    ja: '{日|にち}{曜|よう}{日|び}、__昼__から{働|はたら}きます。',
+    meaning: b('Chủ nhật tôi làm việc từ trưa.', 'On Sundays I work from noon.'),
     choices: ['ひる', 'あさ', 'ばん'],
     answer: 'ひる',
     word: words.noon

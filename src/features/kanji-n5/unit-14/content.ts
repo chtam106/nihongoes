@@ -404,8 +404,8 @@ const personQuestions: TaskQuestion<Bilingual>[] = [
     answer: '仕',
     word: words.work,
     why: b(
-      'Công việc bắt đầu từ 9 giờ. 仕 đọc là し, chỉ có nghĩa là công việc khi đi với 事.',
-      'Work starts at 9. 仕 is read し, and together with 事 it means work.'
+      'Công việc bắt đầu từ 9 giờ. 仕 đọc là し, đi với 事 thành 仕事 (công việc).',
+      'Work starts at 9. 仕 is read し, and with 事 it makes 仕事 (work).'
     )
   },
   {
@@ -521,11 +521,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.subway
   },
   {
-    ja: '{今日|きょう}は__仕事__がたくさんあります。',
-    meaning: b('Hôm nay tôi có nhiều việc.', 'I have a lot of work today.'),
-    choices: ['しじ', 'しごと', 'しこと'],
-    answer: 'しごと',
-    word: words.work
+    ja: 'きのうは__天気__がよかったです。',
+    meaning: b('Hôm qua thời tiết đẹp.', 'The weather was nice yesterday.'),
+    choices: ['でんき', 'てんき', 'げんき'],
+    answer: 'てんき',
+    word: words.weather
   },
   {
     ja: '{兄|あに}は{１|いち}{時|じ}{間|かん}{前|まえ}に__出かけました__。',
@@ -581,11 +581,11 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
     word: words.meal
   },
   {
-    reading: 'ちか',
+    reading: 'しごと',
     after: '',
-    choices: ['地上', '天下', '地下', '上下'],
-    answer: '地下',
-    word: words.underground
+    choices: ['食事', '用事', '仕事', '火事'],
+    answer: '仕事',
+    word: words.work
   }
 ];
 
@@ -847,8 +847,8 @@ const unit14Content: Unit14Content<Bilingual> = {
     {
       title: b('Các chữ có phần 亻', 'Kanji with 亻 on the left'),
       hint: taskHint(
-        'Các chữ dưới đây đều có phần 亻, là chữ 人 viết hẹp lại. Chọn kanji cho phần gạch chân.',
-        'All these kanji have 亻, a narrow 人, on the left. Choose the kanji for the underlined part.',
+        'Các chữ dưới đây đều có phần 亻, là chữ 人 viết hẹp lại. 休 và 何 học ở Bài 4, 借 ở Bài 11, 使 và 作 ở Bài 12. Chọn kanji cho phần gạch chân.',
+        'All these kanji have 亻, a narrow 人, on the left. 休 and 何 are from Unit 4, 借 from Unit 11, 使 and 作 from Unit 12. Choose the kanji for the underlined part.',
         '14-A',
         '14-B'
       ),

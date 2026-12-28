@@ -302,10 +302,10 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{兄|あに}の{趣|しゅ}{味|み}は{車|くるま}の__{運|うん}{転|てん}__です。わたしは__{運|うん}{転|てん}する__ことができません。',
+      ja: '{兄|あに}は{車|くるま}の__{運|うん}{転|てん}__が{上手|じょうず}です。わたしは__{運|うん}{転|てん}する__ことができません。',
       meaning: b(
-        'Sở thích của anh trai tôi là lái xe. Còn tôi thì không biết lái.',
-        "My older brother's hobby is driving. I can't drive."
+        'Anh trai tôi lái xe giỏi. Còn tôi thì không biết lái.',
+        "My older brother is good at driving. I can't drive."
       )
     }
   ],
@@ -438,13 +438,6 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     choices: ['きたかいどう', 'ほっかいみち', 'ほっかいどう'],
     answer: 'ほっかいどう',
     word: words.hokkaido
-  },
-  {
-    ja: '{１２|じゅうに}{時|じ}に__食堂__で{会|あ}いましょう。',
-    meaning: b('Hẹn gặp ở nhà ăn lúc 12 giờ nhé.', "Let's meet in the cafeteria at 12."),
-    choices: ['しょくどう', 'しょうどう', 'しょくど'],
-    answer: 'しょくどう',
-    word: words.cafeteria
   },
   {
     ja: 'あの{古|ふる}い__建物__は{何|なん}ですか？',
