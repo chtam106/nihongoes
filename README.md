@@ -9,7 +9,7 @@ Vietnamese content, interactive exercises, recorded kana audio, VOICEVOX voices 
 ## Learning Tracks
 
 - **Alphabet** - hiragana and katakana charts, recorded audio, and exercises
-- **Kanji** - Jōyō kanji by school grade (1-6), then Kanken levels 4, 3, pre-2, and 2, plus the 214 radicals, meaning quizzes, and writing practice
+- **Kanji** - Kanji N5 and N4 units, plus the 214 radicals with a quiz
 - **JLPT courses** - N5 (Minna no Nihongo I, lessons 1-25) and N4 (Minna no Nihongo II, lessons 26-50)
 
 ## Alphabet Exercises
@@ -129,8 +129,8 @@ src/i18n/                next-intl messages, SEO
 - Course routes: `/<level>`, `/<level>/vocabulary`, `/<level>/<lesson-id>`,
   and `.../vocabulary|grammar|reading|writing`. N5 also has `/n5/intro` and
   `/n5/reference`.
-- Kanji routes: `/kanji`, `/kanji/radicals`, `/kanji/<track>`,
-  `/kanji/<track>/<lesson-id>`, and `.../quiz|writing`.
+- Kanji routes: `/kanji/radicals`, `/kanji/radicals/quiz`, `/kanji-n5`, `/kanji-n4`
+  and their `unit-<n>` pages.
 - Every route is statically pre-rendered. Interactive quiz, exercise, and
   writing views are client components.
 

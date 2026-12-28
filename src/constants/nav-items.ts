@@ -1,9 +1,9 @@
+import GrassOutlinedIcon from '@mui/icons-material/GrassOutlined';
+import ParkOutlinedIcon from '@mui/icons-material/ParkOutlined';
 import GridViewOutlinedIcon from '@mui/icons-material/GridViewOutlined';
 import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import QuizOutlinedIcon from '@mui/icons-material/QuizOutlined';
-import HistoryEduOutlinedIcon from '@mui/icons-material/HistoryEduOutlined';
-import BrushOutlinedIcon from '@mui/icons-material/BrushOutlined';
 import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
 import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import EventRepeatOutlinedIcon from '@mui/icons-material/EventRepeatOutlined';
@@ -21,12 +21,7 @@ import {
 } from '@/constants/courses/levels.ts';
 import { courseSummariesIn } from '@/constants/courses/summaries.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
-import {
-  kanjiTrackMetaIn,
-  kanjiTrackPath,
-  KANJI_BASE_PATH,
-  KANJI_RADICALS_PATH
-} from '@/constants/kanji/index.ts';
+import { KANJI_RADICALS_PATH } from '@/constants/kanji/index.ts';
 import { kanjiN4UnitPath, kanjiN4UnitsIn } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5UnitPath, kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
 import { routes } from '@/constants/routes.ts';
@@ -54,7 +49,9 @@ export type NavGroup = {
   path: string;
   /** The parent row only opens and closes its children: it is not a link. */
   toggleOnly?: boolean;
+  /** The icon, or the glyph (`日`), of its card on the home page. */
   icon?: ComponentType<SvgIconProps>;
+  symbol?: string;
   courseLevel?: CourseLevel;
   children: NavItem[];
 };
@@ -99,26 +96,17 @@ const LABELS = {
   }
 } as const satisfies Record<Locale, Record<string, string>>;
 
-const kanjiGroup = (locale: Locale): NavGroup => ({
-  label: 'Kanji',
-  path: KANJI_BASE_PATH,
-  icon: BrushOutlinedIcon,
-  children: [
-    {
-      label: LABELS[locale].radicals,
-      path: KANJI_RADICALS_PATH
-    },
-    ...kanjiTrackMetaIn(locale).map((track) => ({
-      label: track.name,
-      path: kanjiTrackPath(track.slug)
-    }))
-  ]
+const radicalsGroup = (locale: Locale): NavGroup => ({
+  label: LABELS[locale].radicals,
+  path: KANJI_RADICALS_PATH,
+  symbol: '部',
+  children: []
 });
 
 const kanjiN5Group = (locale: Locale): NavGroup => ({
   label: 'Kanji N5',
   path: routes.kanjiN5,
-  icon: BrushOutlinedIcon,
+  symbol: '日',
   children: kanjiN5UnitsIn(locale).map((unit) => ({
     label: formatLessonNavLabel(unit.number, unit.title),
     path: kanjiN5UnitPath(unit.id)
@@ -128,18 +116,24 @@ const kanjiN5Group = (locale: Locale): NavGroup => ({
 const kanjiN4Group = (locale: Locale): NavGroup => ({
   label: 'Kanji N4',
   path: routes.kanjiN4,
-  icon: BrushOutlinedIcon,
+  symbol: '休',
   children: kanjiN4UnitsIn(locale).map((unit) => ({
     label: formatLessonNavLabel(unit.number, unit.title),
     path: kanjiN4UnitPath(unit.id)
   }))
 });
 
+/** The courses grow from a sprout to a tree, like their cards on the home page. */
+const COURSE_ICONS: Record<CourseLevel, ComponentType<SvgIconProps>> = {
+  n5: GrassOutlinedIcon,
+  n4: ParkOutlinedIcon
+};
+
 const courseGroups = (locale: Locale): NavGroup[] =>
   courseSummariesIn(locale).map(({ level, name }) => ({
     label: name,
     path: coursePath(level),
-    icon: HistoryEduOutlinedIcon,
+    icon: COURSE_ICONS[level],
     courseLevel: level,
     children: []
   }));
@@ -152,7 +146,7 @@ const courseLessonLoaders: Record<
   n4: () => import('@/constants/courses/n4/index.ts').then(({ n4Course }) => n4Course.lessons)
 };
 
-// Order: home, the daily review, learning (alphabet, kanji, courses), tools, then sync.
+// Order: home, the daily review, learning (alphabet, courses, radicals, Kanji N5 and N4), tools, then sync.
 /** The menu of each language. */
 export const navGroupsIn = perLocale((locale): NavGroup[] => [
   {
@@ -219,10 +213,10 @@ export const navGroupsIn = perLocale((locale): NavGroup[] => [
       }
     ]
   },
-  kanjiGroup(locale),
+  ...courseGroups(locale),
+  radicalsGroup(locale),
   kanjiN5Group(locale),
   kanjiN4Group(locale),
-  ...courseGroups(locale),
   {
     label: LABELS[locale].listening,
     path: LISTENING_PATH,
@@ -243,19 +237,23 @@ export const navGroupsIn = perLocale((locale): NavGroup[] => [
     children: [
       {
         label: LABELS[locale].te,
-        path: routes.practice.verbs.te
+        path: routes.practice.verbs.te,
+        symbol: 'て'
       },
       {
         label: LABELS[locale].nai,
-        path: routes.practice.verbs.nai
+        path: routes.practice.verbs.nai,
+        symbol: 'な'
       },
       {
         label: LABELS[locale].dictionary,
-        path: routes.practice.verbs.dictionary
+        path: routes.practice.verbs.dictionary,
+        symbol: 'る'
       },
       {
         label: LABELS[locale].particles,
-        path: routes.practice.particles
+        path: routes.practice.particles,
+        symbol: 'は'
       }
     ]
   },

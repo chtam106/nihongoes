@@ -6,20 +6,16 @@ import { updatePersistedValue, usePersistentState } from '@/utils/use-persistent
 
 export const CURRENT_LESSON_KEY = storageKey('CURRENT_LESSON');
 
-/** A JLPT course level (`n5`) or `kanji:` plus a kanji track slug (`kanji:grade-1`). */
+/** A JLPT course level (`n5`), or `kanji:` plus the level of the Kanji N5 / N4 units (`kanji:n5`). */
 export type LessonTrackKey = string;
 
-export function kanjiTrackKey(slug: string): LessonTrackKey {
-  return `kanji:${slug}`;
-}
-
 /**
- * The lesson last opened in one course or kanji track. The names and path are
+ * The lesson last opened in one course or kanji level. The names and path are
  * kept with it so the home page can show the row without loading lesson data.
  */
 export type CurrentLesson = {
   trackKey: LessonTrackKey;
-  /** `JLPT N5`, `Kanji lớp 1`, ... */
+  /** `JLPT N5`, `Kanji N5`, ... */
   course: string;
   lessonId: string;
   number: number;
@@ -34,7 +30,8 @@ export type CurrentLessonStore = Record<LessonTrackKey, CurrentLesson>;
 
 export const EMPTY_CURRENT_LESSON_STORE: CurrentLessonStore = {};
 
-const TRACK_KEY = /^(?:[a-z0-9]+|kanji:[a-z0-9-]+)$/;
+/** Older builds also kept the kanji lessons by school grade (`kanji:grade-1`), whose pages are gone. */
+const TRACK_KEY = /^(?:[a-z0-9]+|kanji:n[45])$/;
 
 /** A saved name. Older builds kept it as `{ vi: '...' }`. */
 function savedText(value: unknown): string | undefined {
@@ -129,7 +126,7 @@ export function useCurrentLessons() {
 export type TrackedLesson = Omit<CurrentLesson, 'at'>;
 
 /**
- * Marks a lesson as the one being studied in its course or kanji track.
+ * Marks a lesson as the one being studied in its course or kanji level.
  * Called from the lesson page and every practice page of that lesson.
  */
 export function useTrackCurrentLesson({

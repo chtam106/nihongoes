@@ -4,11 +4,12 @@ import type { ComponentType } from 'react';
 import AssignmentOutlinedIcon from '@mui/icons-material/AssignmentOutlined';
 import CreateOutlinedIcon from '@mui/icons-material/CreateOutlined';
 import DrawOutlinedIcon from '@mui/icons-material/DrawOutlined';
+import GrassOutlinedIcon from '@mui/icons-material/GrassOutlined';
 import GridViewOutlinedIcon from '@mui/icons-material/GridViewOutlined';
 import HeadphonesOutlinedIcon from '@mui/icons-material/HeadphonesOutlined';
-import HistoryEduOutlinedIcon from '@mui/icons-material/HistoryEduOutlined';
 import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
 import NotesOutlinedIcon from '@mui/icons-material/NotesOutlined';
+import ParkOutlinedIcon from '@mui/icons-material/ParkOutlined';
 import QuizOutlinedIcon from '@mui/icons-material/QuizOutlined';
 import SchoolOutlinedIcon from '@mui/icons-material/SchoolOutlined';
 import SpellcheckOutlinedIcon from '@mui/icons-material/SpellcheckOutlined';
@@ -30,7 +31,8 @@ const NAV_CARD_ICONS = {
   assignment: AssignmentOutlinedIcon,
   grid: GridViewOutlinedIcon,
   quiz: QuizOutlinedIcon,
-  course: HistoryEduOutlinedIcon,
+  sprout: GrassOutlinedIcon,
+  tree: ParkOutlinedIcon,
   translate: TranslateOutlinedIcon,
   spellcheck: SpellcheckOutlinedIcon,
   headphones: HeadphonesOutlinedIcon,

@@ -3,11 +3,9 @@
 import PlayCircleOutlineOutlined from '@mui/icons-material/PlayCircleOutlineOutlined';
 import { Chip, Stack } from '@mui/material';
 import { LinkRow } from '@/components/link-row';
-import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
-  kanjiTrackKey,
+  isKanjiTrackKey,
   latestLessonPerKind,
   useCurrentLessons,
   useTrackCurrentLesson,
@@ -16,7 +14,7 @@ import {
   type TrackedLesson
 } from './store.ts';
 
-export { kanjiTrackKey, latestLessonPerKind, useCurrentLessons } from './store.ts';
+export { latestLessonPerKind, useCurrentLessons } from './store.ts';
 
 type ContinueLessonRowProps = {
   entry: CurrentLesson;
@@ -24,15 +22,16 @@ type ContinueLessonRowProps = {
 
 function ContinueLessonRow({ entry }: ContinueLessonRowProps) {
   const { t } = useTranslation();
-  const locale = usePageLocale();
-  // The saved name is in the language the lesson was opened in.
-  const track = kanjiTrackMetaIn(locale).find(({ slug }) => kanjiTrackKey(slug) === entry.trackKey);
-  const course = track?.name ?? entry.course;
+  // Kanji N5 and N4 call their lessons "Unit" in English.
+  const lesson = t(isKanjiTrackKey(entry.trackKey) ? 'kanjiN5.unitLabel' : 'course.lessonLabel', {
+    number: entry.number
+  });
 
   return (
     <LinkRow
       icon={<PlayCircleOutlineOutlined />}
-      title={`${t('course.continueTitle', { course })} - ${t('course.lessonLabel', { number: entry.number })}`}
+      title={t('course.continueTitle', { course: entry.course })}
+      ending={` - ${lesson}`}
       to={entry.path}
       highlight
     />
@@ -41,7 +40,7 @@ function ContinueLessonRow({ entry }: ContinueLessonRowProps) {
 
 type ContinueLessonPanelProps = {
   /**
-   * Only this course or kanji track. When omitted: the latest JLPT lesson and
+   * Only this course or kanji level. When omitted: the latest JLPT lesson and
    * the latest kanji lesson, as two separate rows.
    */
   trackKey?: LessonTrackKey;
@@ -49,7 +48,7 @@ type ContinueLessonPanelProps = {
 
 /**
  * "Continue" rows linking to the lesson last opened in each JLPT course and
- * kanji track. Renders nothing until a lesson has been opened.
+ * kanji level. Renders nothing until a lesson has been opened.
  */
 export function ContinueLessonPanel({ trackKey }: ContinueLessonPanelProps) {
   const store = useCurrentLessons();

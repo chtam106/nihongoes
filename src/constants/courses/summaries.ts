@@ -24,8 +24,8 @@ const summaryByLevel: Record<CourseLevel, CourseSummary<Bilingual>> = {
       en: 'JLPT N5 Course'
     },
     subtitle: {
-      vi: 'Xây nền tảng vững chắc, từng bài một.',
-      en: 'Build a solid foundation, one lesson at a time.'
+      vi: 'Minna no Nihongo Sơ cấp I - bài 1 đến 25.',
+      en: 'Minna no Nihongo Elementary I - lessons 1 to 25.'
     }
   },
   n4: {

@@ -34,8 +34,8 @@ export const n5Course: Course<Bilingual> = {
     en: 'JLPT N5 Course'
   },
   subtitle: {
-    vi: 'Xây nền tảng vững chắc, từng bài một.',
-    en: 'Build a solid foundation, one lesson at a time.'
+    vi: 'Minna no Nihongo Sơ cấp I - bài 1 đến 25.',
+    en: 'Minna no Nihongo Elementary I - lessons 1 to 25.'
   },
   intro: {
     vi: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.',

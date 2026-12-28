@@ -7,7 +7,7 @@ import { NavCardGrid, type NavCardItem } from '@/components/nav-card';
 import { PageContainer } from '@/components/page-container';
 import { courseSummariesIn } from '@/constants/courses/summaries.ts';
 import { coursePath, FLASHCARDS_PATH, vocabularyPath } from '@/constants/courses/levels.ts';
-import { KANJI_BASE_PATH, KANJI_RADICALS_PATH } from '@/constants/kanji/index.ts';
+import { KANJI_RADICALS_PATH } from '@/constants/kanji/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { SITE_NAME, SITE_URL } from '@/constants/site.ts';
 import { pageParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -48,19 +48,13 @@ export default async function Page({ params }: PageProps) {
     },
     {
       to: routes.alphabet.exercise.index,
-      title: t('nav.exercise'),
+      title: t('home.exerciseTitle'),
       iconKey: 'quiz',
       description: t('home.exerciseDescription')
     }
   ];
 
   const kanjiCards: NavCardItem[] = [
-    {
-      to: KANJI_BASE_PATH,
-      title: t('home.kanjiTitle'),
-      symbol: '漢',
-      description: t('home.kanjiDescription')
-    },
     {
       to: KANJI_RADICALS_PATH,
       title: t('home.radicalsTitle'),
@@ -127,7 +121,8 @@ export default async function Page({ params }: PageProps) {
       (course): NavCardItem => ({
         to: coursePath(course.level),
         title: course.name,
-        iconKey: 'course',
+        // The course grows from a sprout to a tree, the same icons as in the menu.
+        iconKey: course.level === 'n5' ? 'sprout' : 'tree',
         description: course.subtitle
       })
     ),
@@ -197,16 +192,16 @@ export default async function Page({ params }: PageProps) {
 
         <Stack spacing={1.5}>
           <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-            {t('home.kanjiSection')}
+            {t('home.coursesSection')}
           </Typography>
-          <NavCardGrid items={kanjiCards} titleComponent="h3" />
+          <NavCardGrid items={courseCards} titleComponent="h3" />
         </Stack>
 
         <Stack spacing={1.5}>
           <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-            {t('home.coursesSection')}
+            {t('home.kanjiSection')}
           </Typography>
-          <NavCardGrid items={courseCards} titleComponent="h3" />
+          <NavCardGrid items={kanjiCards} titleComponent="h3" />
         </Stack>
 
         <Stack spacing={1.5}>

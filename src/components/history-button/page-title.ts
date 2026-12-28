@@ -93,37 +93,8 @@ function courseLabels(segments: string[], t: TranslateFn): string[] {
   return labels;
 }
 
-function kanjiLabels(segments: string[], t: TranslateFn, locale: Locale): string[] {
-  const [, track, page, practice] = segments;
-
-  if (!track) {
-    return [t('home.kanjiTitle')];
-  }
-
-  if (track === 'radicals') {
-    return page === 'quiz' ? [t('kanji.radicalsQuizTitle')] : [t('nav.pages.radicals')];
-  }
-
-  const name = trackName(track, locale);
-
-  if (!name) {
-    return [t('home.kanjiTitle')];
-  }
-
-  const labels = [name];
-  const lesson = page ? LESSON.exec(page) : null;
-
-  if (lesson) {
-    labels.push(t('course.lessonLabel', { number: lesson[1] }));
-
-    if (practice === 'quiz') {
-      labels.push(t('kanji.quizTitle'));
-    } else if (practice === 'writing') {
-      labels.push(t('kanji.writing'));
-    }
-  }
-
-  return labels;
+function radicalsLabels(segments: string[], t: TranslateFn): string[] {
+  return segments[2] === 'quiz' ? [t('kanji.radicalsQuizTitle')] : [t('nav.pages.radicals')];
 }
 
 /** `/kanji-n5/unit-1` -> `Kanji N5 / Bài 1` (`Unit 1` in English). */
@@ -253,7 +224,7 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (isCourseLevel(first)) {
     labels = courseLabels(segments, t);
   } else if (first === 'kanji') {
-    labels = kanjiLabels(segments, t, locale);
+    labels = radicalsLabels(segments, t);
   } else if (first === 'kanji-n5') {
     labels = kanjiN5Labels(segments, t);
   } else if (first === 'kanji-n4') {
