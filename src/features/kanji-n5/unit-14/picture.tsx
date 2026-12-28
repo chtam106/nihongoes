@@ -31,7 +31,7 @@ export function Unit14Picture({ picture }: Unit14PictureProps) {
             overflow: 'hidden'
           }}
         >
-          <UnitImage unit={14} name="subway" size={[640, 336]} />
+          <UnitImage unit={14} name="subway" size={[640, 360]} />
         </Box>
         <WordRow words={picture.street} />
         <Caption>{picture.subwayCaption}</Caption>

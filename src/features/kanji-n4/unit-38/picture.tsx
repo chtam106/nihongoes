@@ -35,7 +35,7 @@ export function Unit38Picture({ picture }: Unit38PictureProps) {
             mx: 'auto'
           }}
         >
-          <UnitImage unit={38} name="coast" size={[480, 280]} />
+          <UnitImage unit={38} name="coast" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
         <Caption>{picture.coastCaption}</Caption>

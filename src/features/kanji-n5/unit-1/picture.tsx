@@ -151,7 +151,7 @@ export function Unit1Picture({ labels }: LabelsProps) {
         <UnitImage
           unit={1}
           name="landscape"
-          size={[640, 300]}
+          size={[640, 360]}
           maxWidth={640}
           alt={labels.landscape}
         />

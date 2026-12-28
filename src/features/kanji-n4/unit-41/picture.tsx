@@ -62,7 +62,7 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
             mx: 'auto'
           }}
         >
-          <UnitImage unit={41} name="family-photo" size={[400, 196]} />
+          <UnitImage unit={41} name="family-photo" size={[400, 225]} />
         </Box>
         <WordRow words={picture.words} />
         <Caption>{picture.familyCaption}</Caption>
@@ -81,7 +81,7 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
         >
           {picture.gifts.map(({ id, word, meaning }) => (
             <DrawingCard key={id} word={word} meaning={meaning} wordSx={{ whiteSpace: 'nowrap' }}>
-              <UnitImage unit={41} name={id} size={[112, 96]} />
+              <UnitImage unit={41} name={id} size={[112, 84]} />
             </DrawingCard>
           ))}
         </Box>
