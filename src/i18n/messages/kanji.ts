@@ -212,8 +212,8 @@ export const kanji = {
     en: '{count, plural, one {# radical} other {# radicals}}'
   },
   radicalsSortLabel: {
-    vi: 'Sắp xếp',
-    en: 'Sort'
+    vi: 'Hiển thị',
+    en: 'Show'
   },
   radicalsSortDefault: {
     vi: 'Theo số nét',
@@ -243,21 +243,17 @@ export const kanji = {
     vi: 'Biến thể khác',
     en: 'Other variant forms'
   },
-  radicalsUsageCount: {
-    vi: 'Bộ thủ chính của {count} kanji',
-    en: 'Main radical of {count} kanji'
-  },
   radicalKanjiLabel: {
-    vi: 'Kanji thuộc bộ này',
-    en: 'Kanji under this radical'
+    vi: 'Kanji thường dùng ({count})',
+    en: 'Common-use kanji ({count})'
   },
   radicalKanjiAll: {
-    vi: 'Xem cả {count} kanji',
-    en: 'See all {count} kanji'
+    vi: 'Xem thêm',
+    en: 'See more'
   },
   radicalKanjiDialogTitle: {
-    vi: 'Kanji thuộc bộ {char}',
-    en: 'Kanji under the radical {char}'
+    vi: 'Kanji thường dùng thuộc bộ {char}',
+    en: 'Common-use kanji under the radical {char}'
   },
   radicalConfusableLabel: {
     vi: 'Dễ nhầm với',
@@ -276,28 +272,12 @@ export const kanji = {
     en: 'Search radicals'
   },
   radicalsSearchEmpty: {
-    vi: 'Không tìm thấy bộ thủ nào.',
-    en: 'No radicals found.'
+    vi: 'Không tìm thấy bộ thủ nào. Thử một kanji (海), một nghĩa (nước) hoặc số thứ tự (85).',
+    en: 'No radicals found. Try a kanji (海), a meaning (water) or a radical number (85).'
   },
   radicalsStrokeJumpLabel: {
     vi: 'Số nét',
     en: 'Strokes'
-  },
-  radicalsLegendHeading: {
-    vi: 'Cách đọc thẻ bộ thủ',
-    en: 'How to read a radical card'
-  },
-  radicalsLegendNumber: {
-    vi: 'Số ở góc trên trái - số thứ tự của bộ khi xếp theo số nét (1-214). Ô Từ và Đến ở trang trắc nghiệm cũng dùng số này.',
-    en: "Top-left tag - the radical's number when sorted by stroke count (1-214). The From/To range in the quiz uses the same numbers."
-  },
-  radicalsLegendChar: {
-    vi: 'Chữ lớn - bộ thủ ở dạng đứng riêng.',
-    en: 'Large character - the radical in its standalone form.'
-  },
-  radicalsLegendVariant: {
-    vi: 'Chữ nhỏ hơn - biến thể của bộ (nếu có): dạng khi nằm trong chữ khác (犬 -> 犭, 人 -> 亻) hoặc dạng dùng trong tiếng Nhật (龜 -> 亀). Bài trắc nghiệm cũng hỏi các dạng này.',
-    en: 'Smaller character(s) - variant forms of the radical, if any: the form used inside other kanji (犬 -> 犭, 人 -> 亻) or the form used in Japanese (龜 -> 亀). The quiz also asks about these forms.'
   },
   radicalsQuizBody: {
     vi: 'Tự kiểm tra nghĩa bộ thủ.',

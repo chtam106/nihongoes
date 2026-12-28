@@ -304,6 +304,8 @@ export function ReviewSession({
   }
   // The I shortcut opens a grammar card's grammar point: list it only when the round has some.
   const hasGrammar = queue.some((item) => item.type === 'grammar');
+  // Radical cards have no sound, so a round of only those lists no key for it.
+  const hasSound = queue.some((item) => item.type !== 'radical');
   const finished = !card;
 
   const act = (action: ReviewGrade) => {
@@ -635,10 +637,14 @@ export function ReviewSession({
                 keys: 'Z',
                 label: t('flashcards.reviewUndo')
               },
-              {
-                keys: 'D',
-                label: t('flashcards.shortcutSpeak')
-              },
+              ...(hasSound
+                ? [
+                    {
+                      keys: 'D',
+                      label: t('flashcards.shortcutSpeak')
+                    }
+                  ]
+                : []),
               {
                 keys: 'C',
                 label: t('flashcards.contextChatGpt')

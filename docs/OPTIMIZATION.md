@@ -18,6 +18,30 @@ Mẫu một mục:
 
 ---
 
+## 2026-12-28 - Ô tìm bộ thủ không còn khựng khi gõ (PR #933)
+
+### Nguyên nhân
+
+Chữ trong ô tìm là state của cả trang `/kanji/radicals`. Mỗi phím gõ lọc lại 214 bộ rồi vẽ lại mọi thẻ còn hiện, nên chữ vừa gõ phải chờ cả danh sách vẽ xong mới hiện.
+
+### Cách sửa
+
+- `RadicalSearchField` giữ chữ của riêng nó và chỉ báo cho trang sau khi ngừng gõ 200ms (`SEARCH_DELAY_MS`).
+- `RadicalCard` được `memo`, và danh sách kết quả đọc từ khóa qua `useDeferredValue`.
+
+### Vì sao hiệu quả
+
+Khi đang gõ chỉ có ô tìm được vẽ lại. Danh sách chỉ lọc một lần cho cả từ, và việc vẽ một danh sách dài không chặn phím tiếp theo.
+
+### Số liệu (trước -> sau)
+
+Thời gian từ lúc bấm phím tới lúc màn hình vẽ lại, gõ "nuoc" rồi xóa hết, 1280px, CPU chậm 4 lần:
+
+- Trước (production): 2448, 256, 80, 48, 56, 168, 1624, 1776 ms.
+- Sau (bản dev, chậm hơn production): 56, 32, 192, 32, 24, 24, 32, 24 ms.
+
+---
+
 ## 2026-12-23 - Preload the mock test's listening tape from the first paper
 
 ### Cause / Nguyên nhân
