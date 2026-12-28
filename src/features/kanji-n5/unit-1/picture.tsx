@@ -2,10 +2,9 @@
 
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
-import { FuriganaText } from '@/components/furigana-text';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
+import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
 import type { Unit1Labels } from './content.ts';
-import { rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
 
 const INK = '#37474f';
 
@@ -242,58 +241,6 @@ function Landscape({ labels }: LabelsProps) {
   );
 }
 
-type PersonProps = {
-  text: RubyText;
-  color: string;
-};
-
-function Person({ text, color }: PersonProps) {
-  return (
-    <Box
-      sx={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: 1
-      }}
-    >
-      <Box
-        component="svg"
-        aria-hidden
-        viewBox="0 0 48 72"
-        sx={{
-          width: 48,
-          flexShrink: 0,
-          fill: '#ffffff',
-          stroke: INK,
-          strokeWidth: 2,
-          strokeLinecap: 'round',
-          strokeLinejoin: 'round'
-        }}
-      >
-        <path d="M6 70c0-20 6-28 18-28s18 8 18 28z" fill={color} />
-        <circle cx="24" cy="24" r="14" />
-        <path d="M10 22c2-14 26-14 28 0-8-1-12-3-15-6-3 4-7 6-13 6z" fill={INK} />
-        <path d="M19 27v1M29 27v1M20 33c3 2 5 2 8 0" fill="none" />
-      </Box>
-      <Box
-        lang="ja"
-        sx={{
-          border: 1,
-          borderColor: 'text.primary',
-          borderRadius: 4,
-          px: 2,
-          // More room above than below: the furigana takes the top of the line.
-          pt: 2.75,
-          pb: 1,
-          fontSize: '1.125rem'
-        }}
-      >
-        <FuriganaText {...rubyTextParts(text)} />
-      </Box>
-    </Box>
-  );
-}
-
 export function Unit1Picture({ labels }: LabelsProps) {
   return (
     <Box
@@ -314,8 +261,8 @@ export function Unit1Picture({ labels }: LabelsProps) {
           gap: 3
         }}
       >
-        <Person text="{山|やま}{田|だ}です。" color="#90caf9" />
-        <Person text="{中|なか}{川|がわ}です。" color="#f8bbd0" />
+        <SpeakingPerson text="{山|やま}{田|だ}です。" color="#90caf9" />
+        <SpeakingPerson text="{中|なか}{川|がわ}です。" color="#f8bbd0" />
       </Box>
       <SheetNote lines={[labels.surnameNote]} />
     </Box>

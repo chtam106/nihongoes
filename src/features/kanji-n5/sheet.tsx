@@ -45,7 +45,11 @@ type SheetLinkProps = {
 
 /** A link inside a note to another part of the unit; Back returns to where the learner was. */
 export function SheetLink({ to, children }: SheetLinkProps) {
-  return <Link href={`#${to}`}>{children}</Link>;
+  return (
+    <Link href={`#${to}`} sx={{ whiteSpace: 'nowrap' }}>
+      {children}
+    </Link>
+  );
 }
 
 type SheetKanjiBoxProps = {
@@ -204,6 +208,8 @@ export function SheetHeader({
   const [open, setOpen] = useState<HeaderKanji | null>(null);
   // The meaning opens from the Hán-Việt name; in English it is already on the page.
   const hasDetails = kanji.some((item) => item.hanViet);
+  // `TRƯỜNG, TRƯỞNG` needs more room than a fourth of a phone.
+  const longName = kanji.some((item) => (item.hanViet?.length ?? 0) > 9);
 
   return (
     <Box sx={{ mb: 3 }}>
@@ -252,12 +258,19 @@ export function SheetHeader({
               ? '1fr'
               : {
                   // A phone fits four Hán-Việt names in a row, but only three English meanings.
-                  xs: `repeat(${hasDetails && kanji.length > 5 ? 4 : 3}, 1fr)`,
+                  // Four kanji make two even rows, not three and a lone one.
+                  xs:
+                    kanji.length === 4
+                      ? 'repeat(2, 1fr)'
+                      : `repeat(${hasDetails && !longName && kanji.length > 5 ? 4 : 3}, 1fr)`,
                   sm: `repeat(${Math.min(kanji.length, 7)}, 1fr)`
                 },
             alignItems: title ? 'center' : 'start',
             textAlign: 'center',
-            columnGap: 0.5,
+            columnGap: {
+              xs: 1,
+              sm: 1.5
+            },
             rowGap: 1.5,
             px: 0.5,
             py: 1
@@ -304,22 +317,22 @@ export function SheetHeader({
   );
 }
 
-/** A run of kana and kanji inside a Vietnamese or English sentence. */
-const JAPANESE_RUN = /([\u3041-\u30ff\u3400-\u9fff々]+)/;
+/** A run of kana, kanji and full-width digits (３人兄弟) inside a Vietnamese or English sentence. */
+const JAPANESE_RUN = /([\u3041-\u30ff\u3400-\u9fff々\uff10-\uff19]+)/;
 
 type WholeJapaneseProps = {
   text: string;
 };
 
 /** A note with every Japanese word kept on one line: a reading cut in two (し / がつ) is hard to read. */
-function WholeJapanese({ text }: WholeJapaneseProps) {
+export function WholeJapanese({ text }: WholeJapaneseProps) {
   return text.split(JAPANESE_RUN).map((part, index) =>
     index % 2 === 1 ? (
       <Box key={index} component="span" lang="ja" sx={{ whiteSpace: 'nowrap' }}>
         {part}
       </Box>
     ) : (
-      part
+      part.replace(/(Bài|Unit|phần|section) (?=\d)/g, '$1\u00a0')
     )
   );
 }

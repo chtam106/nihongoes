@@ -94,6 +94,9 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
       >
         {[...kanji].map((char) => {
           const strokes = kanjiN5Strokes[char] ?? [];
+          const half = Math.ceil(strokes.length / 2);
+          // Eight strokes fit in a row on a phone, so 曜 (18) needs three rows.
+          const phoneRow = strokes.length > 16 ? Math.ceil(strokes.length / 3) : half;
 
           return (
             <Box
@@ -171,10 +174,14 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
                 sx={{
                   display: {
                     xs: 'grid',
-                    sm: 'flex'
+                    sm: strokes.length > 10 ? 'grid' : 'flex'
                   },
-                  // More than eight strokes: two even rows on a phone, not a few cells left over.
-                  gridTemplateColumns: `repeat(${strokes.length > 8 ? Math.ceil(strokes.length / 2) : 8}, 36px)`,
+                  // More strokes than fit in one row (eight on a phone, ten on a wide screen): even
+                  // rows, not a few cells left over.
+                  gridTemplateColumns: {
+                    xs: `repeat(${strokes.length > 8 ? phoneRow : 8}, 36px)`,
+                    sm: `repeat(${half}, 48px)`
+                  },
                   flexWrap: 'wrap',
                   gap: {
                     xs: 0.25,

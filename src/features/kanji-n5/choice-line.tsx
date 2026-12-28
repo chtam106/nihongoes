@@ -5,6 +5,7 @@ import { Box, Typography } from '@mui/material';
 import { ChoiceButton } from '@/features/course/choice-button';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { visuallyHidden } from '@/theme/visually-hidden.ts';
+import { WholeJapanese } from './sheet.tsx';
 import { WordCard, type BookWord } from './word-card.tsx';
 
 type ChoiceLineProps = {
@@ -31,7 +32,7 @@ function phoneColumnsOf(choices: readonly string[], japanese: boolean) {
   const longest = Math.max(...choices.map((choice) => choice.length));
 
   if (longest === 1) {
-    return 4;
+    return Math.min(4, choices.length);
   }
 
   if (japanese && longest > 8) {
@@ -163,7 +164,7 @@ export function ChoiceLine({
         )}
         {solved && translation && (
           <Typography color="text.secondary" sx={{ mt: 1 }}>
-            {translation}
+            <WholeJapanese text={translation} />
           </Typography>
         )}
       </Box>

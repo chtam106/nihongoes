@@ -5,7 +5,9 @@ import { FuriganaText } from '@/components/furigana-text';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+import { shownHanViet } from './han-viet.ts';
 
 export type BookWord<T = string> = {
   word: RubyText;
@@ -19,6 +21,8 @@ type WordCardProps = BookWord & {
 
 /** Every vocabulary word of a unit sits in this card: a click reads it with the word voice. */
 export function WordCard({ word, meaning, compact = false }: WordCardProps) {
+  const isVietnamese = usePageLocale() === 'vi';
+  const hanViet = isVietnamese && shownHanViet(word, meaning);
   return (
     <SpeakableSurface
       text={rubyPlain(word)}
@@ -51,6 +55,7 @@ export function WordCard({ word, meaning, compact = false }: WordCardProps) {
         <FuriganaText {...rubyTextParts(word)} />
       </Typography>
       <Typography variant="body2" sx={{ mt: 0.5 }}>
+        {hanViet && `[${hanViet}] `}
         {meaning}
       </Typography>
     </SpeakableSurface>

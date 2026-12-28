@@ -12,6 +12,7 @@ import {
   useSpeechEnabled
 } from '@/utils/speech.ts';
 import type { SpeechVoice } from '@/constants/voicevox.ts';
+import { focusVisibleSx } from '@/theme/focus.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { askDataAttributes, type AskContext } from '@/features/flashcards/study-menu.ts';
 
@@ -73,7 +74,12 @@ export function SpeakableSurface({
             }
           : undefined
       }
-      sx={[elevatedSurfaceSx, { cursor: canSpeak ? 'pointer' : undefined }, ...sxOverrides]}
+      sx={[
+        elevatedSurfaceSx,
+        { cursor: canSpeak ? 'pointer' : undefined },
+        (theme) => ({ '&:focus-visible': focusVisibleSx(theme) }),
+        ...sxOverrides
+      ]}
     >
       {children}
     </Paper>

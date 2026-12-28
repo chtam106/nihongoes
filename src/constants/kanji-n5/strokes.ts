@@ -1,3 +1,20 @@
+import { unit5Strokes } from './strokes/unit-5.ts';
+import { unit6Strokes } from './strokes/unit-6.ts';
+import { unit7Strokes } from './strokes/unit-7.ts';
+import { unit8Strokes } from './strokes/unit-8.ts';
+import { unit9Strokes } from './strokes/unit-9.ts';
+import { unit10Strokes } from './strokes/unit-10.ts';
+import { unit11Strokes } from './strokes/unit-11.ts';
+import { unit12Strokes } from './strokes/unit-12.ts';
+import { unit13Strokes } from './strokes/unit-13.ts';
+import { unit14Strokes } from './strokes/unit-14.ts';
+import { unit15Strokes } from './strokes/unit-15.ts';
+import { unit16Strokes } from './strokes/unit-16.ts';
+import { unit17Strokes } from './strokes/unit-17.ts';
+import { unit18Strokes } from './strokes/unit-18.ts';
+import { unit19Strokes } from './strokes/unit-19.ts';
+import { unit20Strokes } from './strokes/unit-20.ts';
+
 export const KANJI_N5_STROKE_VIEWBOX = 109;
 
 /** Stroke paths in writing order, drawn by hand for this site. */
@@ -136,5 +153,133 @@ export const kanjiN5Strokes: Record<string, readonly string[]> = {
     'M64,60L72,70',
     'M18,92H90'
   ],
-  人: ['M54,12C50,46 36,74 12,94', 'M52,38C60,62 76,82 98,94']
+  人: ['M54,12C50,46 36,74 12,94', 'M52,38C60,62 76,82 98,94'],
+  今: [
+    'M54,10C44,26 30,40 11,50',
+    'M54,12C64,27 79,41 98,50',
+    'M38,46H71',
+    'M27,66H78C74,78 66,88 56,97'
+  ],
+  朝: [
+    'M14,22H52',
+    'M33,10V35',
+    'M19,35V66',
+    'M19,36H47V66',
+    'M19,50H47',
+    'M19,65H47',
+    'M11,79H54',
+    'M33,66V98',
+    'M65,16V54C65,74 62,86 52,96',
+    'M65,17H92V88q0,8 -10,4',
+    'M65,39H92',
+    'M65,60H92'
+  ],
+  昼: [
+    'M30,14H78V36',
+    'M30,35H78',
+    'M30,14C30,36 26,50 10,62',
+    'M52,36C62,48 78,56 97,60',
+    'M34,56V83',
+    'M34,57H73V83',
+    'M34,69H73',
+    'M34,82H73',
+    'M14,96H95'
+  ],
+  晩: [
+    'M13,24V80',
+    'M13,25H36V80',
+    'M13,51H36',
+    'M13,78H36',
+    'M61,9C57,20 51,29 43,37',
+    'M59,19H79L70,34',
+    'M47,36V60',
+    'M47,37H92V60',
+    'M68,37V59',
+    'M47,59H92',
+    'M64,60C62,78 54,90 38,98',
+    'M75,60V86q0,9 8,9H90q8,0 9,-12'
+  ],
+  時: [
+    'M16,24V80',
+    'M16,25H42V80',
+    'M16,51H42',
+    'M16,78H42',
+    'M55,24H92',
+    'M73,10V44',
+    'M49,44H98',
+    'M49,62H98',
+    'M81,50V90q0,9 -12,4',
+    'M57,72L66,84'
+  ],
+  分: [
+    'M42,14C36,32 26,46 10,58',
+    'M64,12C70,30 82,46 99,55',
+    'M30,58H76C76,74 73,84 70,91q-3,6 -14,1',
+    'M50,58C48,76 38,88 20,97'
+  ],
+  半: ['M30,18L38,34', 'M78,15L69,33', 'M24,44H85', 'M12,64H97', 'M54,10V99'],
+  午: ['M36,12C32,26 25,37 14,47', 'M31,32H86', 'M11,60H98', 'M54,32V99'],
+  前: [
+    'M33,10L41,24',
+    'M76,8L67,24',
+    'M11,31H98',
+    'M21,44V97',
+    'M21,45H52V88q0,8 -9,4',
+    'M21,60H52',
+    'M21,75H52',
+    'M69,46V80',
+    'M88,41V90q0,8 -12,4'
+  ],
+  後: [
+    'M32,10C27,19 20,27 11,34',
+    'M35,32C29,45 21,54 9,63',
+    'M26,49V98',
+    'M64,9C59,18 54,23 47,28L67,37',
+    'M85,21C75,34 60,46 45,54L85,50',
+    'M78,41L90,57',
+    'M60,57C55,68 48,76 38,83',
+    'M58,66H82C74,82 60,92 40,99',
+    'M54,70C64,84 80,94 99,97'
+  ],
+  休: [
+    'M34,11C28,29 20,43 9,55',
+    'M26,41V98',
+    'M40,37H98',
+    'M69,12V98',
+    'M67,39C60,60 50,74 37,85',
+    'M71,39C77,60 86,73 99,83'
+  ],
+  毎: [
+    'M36,9C31,22 23,33 12,41',
+    'M30,24H88',
+    'M35,39L26,80H88',
+    'M35,40H80L74,90q-2,7 -12,3',
+    'M57,40L52,80',
+    'M9,60H100'
+  ],
+  何: [
+    'M33,11C27,29 19,43 9,55',
+    'M25,41V98',
+    'M41,22H99',
+    'M49,42V70',
+    'M49,43H69V70',
+    'M49,68H69',
+    'M87,22V88q0,9 -12,4'
+  ],
+  ...unit5Strokes,
+  ...unit6Strokes,
+  ...unit7Strokes,
+  ...unit8Strokes,
+  ...unit9Strokes,
+  ...unit10Strokes,
+  ...unit11Strokes,
+  ...unit12Strokes,
+  ...unit13Strokes,
+  ...unit14Strokes,
+  ...unit15Strokes,
+  ...unit16Strokes,
+  ...unit17Strokes,
+  ...unit18Strokes,
+  ...unit19Strokes,
+  ...unit20Strokes
 };

@@ -35,6 +35,8 @@ const CHECKS = {
   furigana: 'Furigana sát hoặc chạm viền trên của khung (dưới 5px)',
   uneven: 'Thẻ cùng hàng nhưng dòng bên trong lệch nhau',
   middle: 'Chữ một dòng không nằm giữa khung theo chiều dọc',
+  table: 'Bảng rộng hơn khung chứa nó (cột cuối bị khuất)',
+  split: 'Từ trong câu tiếng Nhật bị cắt đôi khi xuống dòng',
   cut: 'Từ tiếng Nhật bị ngắt giữa chừng',
   tail: 'Câu tiếng Nhật xuống dòng chỉ còn một chữ',
   left: 'Các câu hỏi không thẳng mép trái',
@@ -126,6 +128,14 @@ function measure() {
     add('overflow', main, `${sideways}px`);
   }
 
+  for (const table of main.querySelectorAll('table')) {
+    const hidden = table.parentElement.scrollWidth - table.parentElement.clientWidth;
+
+    if (hidden > 0) {
+      add('table', table, `${words(table)} (${hidden}px)`);
+    }
+  }
+
   for (const reading of main.querySelectorAll('rt')) {
     const frame = visible(reading) && frameOf(reading.parentElement);
 
@@ -143,7 +153,12 @@ function measure() {
   // Boxes side by side with the same parts: part n of each should stand at the same height.
   for (const parent of main.querySelectorAll('*')) {
     const cards = [...parent.children].filter(
-      (child) => visible(child) && child.children.length > 1 && frameOf(child) === child
+      (child) =>
+        visible(child) &&
+        child.children.length > 1 &&
+        frameOf(child) === child &&
+        // The cells of a table stand level by the foot of their letters, with or without furigana.
+        !(child.matches('td, th') && getComputedStyle(child).verticalAlign === 'baseline')
     );
     const rows = Map.groupBy(cards, (card) => Math.round(box(card).top));
 
@@ -249,7 +264,11 @@ function measure() {
     }
 
     // One line alone in its frame, with no furigana over it, sits in the middle.
-    if (frame && horizontal && lines === 1 && frame.textContent.trim() === text) {
+    // A table cell set on the baseline stands level with the first line of its row instead.
+    const level = frame && getComputedStyle(frame).verticalAlign === 'baseline';
+    const cell = frame?.matches('td, th') && level;
+
+    if (frame && !cell && horizontal && lines === 1 && frame.textContent.trim() === text) {
       const above = rects[0].top - box(frame).top;
       const below = box(frame).bottom - rects[0].bottom;
 
@@ -282,6 +301,8 @@ function measure() {
     }
   }
 
+  const segmenter = new Intl.Segmenter('ja', { granularity: 'word' });
+
   // A sentence whose last line holds one character (`す。`) reads as broken.
   for (const sentence of main.querySelectorAll('section [lang=ja]')) {
     if (!/[。？]$/.test(sentence.textContent.trim()) || sentence.querySelector('[lang=ja]')) {
@@ -296,6 +317,16 @@ function measure() {
         range.setStart(node, index);
         range.setEnd(node, index + 1);
         letters.push([node.data[index], Math.round(range.getBoundingClientRect().bottom)]);
+      }
+    }
+
+    const line = letters.map(([letter]) => letter).join('');
+
+    for (const { segment, index, isWordLike } of segmenter.segment(line)) {
+      const feet = letters.slice(index, index + segment.length).map(([, at]) => at);
+
+      if (isWordLike && segment.length > 1 && Math.max(...feet) - Math.min(...feet) > 10) {
+        add('split', sentence, `${segment} trong ${line.slice(Math.max(0, index - 6), index + 8)}`);
       }
     }
 
