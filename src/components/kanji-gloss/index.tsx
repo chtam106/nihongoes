@@ -19,6 +19,7 @@ import {
   type KanjiExampleKanji,
   type KanjiGlossMap
 } from '@/constants/kanji/index.ts';
+import { Heading } from '@/components/heading';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 
@@ -95,6 +96,11 @@ type DetailsDialogProps = {
   open: boolean;
   onClose: () => void;
   label?: string;
+  /**
+   * A heading for a long list: it and the close button stay put while the content scrolls under
+   * them, and the modal is wider from `sm`.
+   */
+  title?: string;
   children: ReactNode;
 };
 
@@ -103,16 +109,15 @@ function stopPropagation(event: SyntheticEvent) {
 }
 
 /** The small modal a `DetailsTrigger` opens, with a close button top-right. */
-export function DetailsDialog({ open, onClose, label, children }: DetailsDialogProps) {
+export function DetailsDialog({ open, onClose, label, title, children }: DetailsDialogProps) {
   const { t } = useTranslation();
 
   return (
     <Dialog
       open={open}
       onClose={onClose}
-      maxWidth="xs"
+      maxWidth={title ? 'sm' : 'xs'}
       fullWidth
-      aria-label={label}
       // A portal still bubbles React events to the card around the trigger:
       // without this, a click or key in the modal (closing it too) speaks the word.
       onClick={stopPropagation}
@@ -121,16 +126,44 @@ export function DetailsDialog({ open, onClose, label, children }: DetailsDialogP
       onContextMenu={stopPropagation}
       slotProps={{
         paper: {
+          'aria-label': title ?? label,
           sx: {
             borderRadius: 4,
-            p: 3,
-            pr: 7,
+            p: title ? 0 : 3,
+            pr: title ? 0 : 7,
             position: 'relative'
           }
         }
       }}
     >
-      {children}
+      {title && (
+        <>
+          <Heading
+            scale="card"
+            component="h2"
+            sx={{
+              p: 3,
+              pb: 2,
+              pr: 7
+            }}
+          >
+            {title}
+          </Heading>
+          {/* Focusable, so the arrow and page keys scroll it. */}
+          <Box
+            tabIndex={0}
+            sx={(theme) => ({
+              overflowY: 'auto',
+              px: 3,
+              pb: 3,
+              '&:focus-visible': focusVisibleSx(theme)
+            })}
+          >
+            {children}
+          </Box>
+        </>
+      )}
+      {!title && children}
       <IconButton
         aria-label={t('kanji.radicalDetailsClose')}
         onClick={onClose}
@@ -200,6 +233,14 @@ function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsPr
 
 /** The items join the caller's own flex row. */
 const INLINE_SX = { display: 'contents' } as const;
+
+/** On a phone each kanji in a line is 32px tall: easier to tap, with the lines still close. */
+const INLINE_TRIGGER_SX = {
+  py: {
+    xs: 0.5,
+    md: 0
+  }
+} as const;
 
 type KanjiGlossListProps = {
   kanji: KanjiExampleKanji[];
@@ -309,6 +350,7 @@ export function KanjiGlossList({
             <DetailsTrigger
               key={item.char}
               title={<KanjiGlossDetails char={item.char} meaning={meaning} />}
+              sx={inline ? INLINE_TRIGGER_SX : undefined}
               onOpen={() =>
                 setOpen({
                   char: item.char,

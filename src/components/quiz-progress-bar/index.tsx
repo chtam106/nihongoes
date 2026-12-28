@@ -4,6 +4,8 @@ import type { ReactNode } from 'react';
 import { Box, Typography } from '@mui/material';
 import { QUIZ_CORRECT_COLOR, QUIZ_INCORRECT_COLOR } from '@/constants/quiz.ts';
 
+const MAX_QUESTIONS_WITH_GAPS = 100;
+
 export type QuizSegmentResult = 'correct' | 'incorrect';
 
 type QuizProgressBarProps = {
@@ -67,7 +69,8 @@ export function QuizProgressBar({ total, current, results, label, action }: Quiz
         aria-valuenow={Math.min(current + 1, total)}
         sx={{
           display: 'flex',
-          gap: '2px',
+          // Past 100 questions the gaps alone would fill a phone's width and leave no bar.
+          gap: total > MAX_QUESTIONS_WITH_GAPS ? 0 : '2px',
           height: 10,
           '@keyframes quizSegmentPulse': {
             '0%, 100%': { opacity: 1 },
@@ -85,7 +88,7 @@ export function QuizProgressBar({ total, current, results, label, action }: Quiz
               sx={{
                 flex: '1 1 0',
                 minWidth: 0,
-                borderRadius: '2px',
+                borderRadius: total > MAX_QUESTIONS_WITH_GAPS ? 0 : '2px',
                 bgcolor: SEGMENT_COLOR[status],
                 ...(status === 'current' && {
                   animation: 'quizSegmentPulse 1s ease-in-out infinite',

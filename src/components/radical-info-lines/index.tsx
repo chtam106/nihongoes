@@ -1,6 +1,6 @@
 'use client';
 
-import { Box, Stack, Typography, type SxProps, type Theme } from '@mui/material';
+import { Box, Typography, type SxProps, type Theme } from '@mui/material';
 import {
   capitalizeHanViet,
   confusableRadicalsOf,
@@ -10,19 +10,29 @@ import {
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
+/** Between two lines of a group, and between two groups of lines. */
+const LINE_GAP = 0.5;
+export const GROUP_GAP = 1.5;
+
 type RadicalInfoLineProps = {
   label: string;
   text: string;
+  /** Space above: a small one inside a group of lines, a larger one between groups. */
+  mt?: number;
+  /** A side note: its text is grey, so the meaning stands out. */
+  muted?: boolean;
 };
 
 /** One `Label: text` line on a radical card, the label in bold. */
-function RadicalInfoLine({ label, text }: RadicalInfoLineProps) {
+function RadicalInfoLine({ label, text, mt = 0, muted = false }: RadicalInfoLineProps) {
   return (
-    <Typography variant="body1">
+    <Typography variant="body1" sx={{ mt }}>
       <Box component="span" sx={{ fontWeight: 600 }}>
         {label}:
       </Box>{' '}
-      {text}
+      <Box component="span" sx={{ color: muted ? 'text.secondary' : undefined }}>
+        {text}
+      </Box>
     </Typography>
   );
 }
@@ -42,13 +52,15 @@ export function radicalVariantText(radical: Radical, variants: readonly string[]
 
 type RadicalInfoLinesProps = {
   radical: Radical;
-  sx?: SxProps<Theme>;
   /**
-   * The `Biến thể` line listing the variant forms: `all` on a flashcard, which shows no glyph
-   * column; `noted` on the radical list, whose glyph column shows the forms already, so the line
-   * comes only for the forms with a note (where they stand in a kanji).
+   * On a radical card the lines are two blocks with a divider between them: what the radical is
+   * (`head`: reading, meaning, variant forms), then how it is used (`details`: the sense as a part,
+   * the look-alikes). Every line in one block when left out.
    */
-  variants?: 'all' | 'noted' | 'none';
+  part?: 'head' | 'details';
+  sx?: SxProps<Theme>;
+  /** The `Biến thể` line: every variant form with its note (where it stands in a kanji). */
+  variants?: 'all' | 'none';
   /**
    * The glyph the card itself shows: left out of the variants line, which a variant card (亻)
    * labels `Biến thể khác` / `Other variant forms`.
@@ -64,10 +76,12 @@ type RadicalInfoLinesProps = {
 /**
  * A radical's `Label: text` lines, as on a radical card: the Hán-Việt reading (Vietnamese
  * only), the meaning, the sense as a building block (`formatRadicalComponentMeaning`), the
- * variant forms and the radicals it is easily taken for.
+ * variant forms and the radicals it is easily taken for. The lines come in groups (reading and
+ * meaning; the sense as a part; the grey side notes), closer together inside a group.
  */
 export function RadicalInfoLines({
   radical,
+  part,
   sx,
   variants: variantsMode = 'none',
   shownGlyph,
@@ -80,40 +94,54 @@ export function RadicalInfoLines({
   const hanViet = capitalizeHanViet(radical.hanViet);
   const componentMeaning = formatRadicalComponentMeaning(radical);
   const otherForms = (radical.variants ?? []).filter((variant) => variant !== shownGlyph);
-  const variants =
-    variantsMode === 'all' ||
-    (variantsMode === 'noted' && otherForms.some((variant) => radical.variantNotes?.[variant]))
-      ? otherForms
-      : [];
+  const variants = variantsMode === 'all' ? otherForms : [];
   const confusables = hiddenGlyphs ? undefined : confusableRadicalsOf(radical, locale);
 
+  const showHead = part !== 'details';
+  const showDetails = part !== 'head';
+  // On a variant card (亻) the line lists the radical's other forms, not forms of 亻.
+  const variantsLine = variants.length > 0 && (
+    <RadicalInfoLine
+      label={t(
+        shownGlyph && shownGlyph !== radical.char
+          ? 'kanji.radicalOtherVariantsLabel'
+          : 'kanji.radicalVariantsLabel'
+      )}
+      text={radicalVariantText(radical, variants)}
+      mt={part ? LINE_GAP : GROUP_GAP}
+      muted
+    />
+  );
+
   return (
-    <Stack spacing={1} sx={sx}>
-      {hanViet && <RadicalInfoLine label={t('kanji.radicalHanVietLabel')} text={hanViet} />}
-      <RadicalInfoLine label={t('kanji.radicalMeaningLabel')} text={hide(radical.meaning)} />
-      {componentMeaning && (
+    <Box sx={sx}>
+      {showHead && hanViet && (
+        <RadicalInfoLine label={t('kanji.radicalHanVietLabel')} text={hanViet} />
+      )}
+      {showHead && (
+        <RadicalInfoLine
+          label={t('kanji.radicalMeaningLabel')}
+          text={hide(radical.meaning)}
+          mt={hanViet ? LINE_GAP : 0}
+        />
+      )}
+      {part === 'head' && variantsLine}
+      {showDetails && componentMeaning && (
         <RadicalInfoLine
           label={t('kanji.radicalComponentMeaningLabel')}
           text={hide(componentMeaning)}
+          mt={part ? 0 : GROUP_GAP}
         />
       )}
-      {variants.length > 0 && (
-        // On a variant card (亻) the line lists the radical's other forms, not forms of 亻.
-        <RadicalInfoLine
-          label={t(
-            shownGlyph && shownGlyph !== radical.char
-              ? 'kanji.radicalOtherVariantsLabel'
-              : 'kanji.radicalVariantsLabel'
-          )}
-          text={radicalVariantText(radical, variants)}
-        />
-      )}
-      {confusables && (
+      {!part && variantsLine}
+      {showDetails && confusables && (
         <RadicalInfoLine
           label={t('kanji.radicalConfusableLabel')}
           text={`${confusables.radicals.map((item) => item.char).join(', ')}. ${confusables.note}`}
+          mt={!part && variants.length > 0 ? LINE_GAP : GROUP_GAP}
+          muted
         />
       )}
-    </Stack>
+    </Box>
   );
 }
