@@ -282,7 +282,7 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb<Bilingual>[]> = {
       te: 'いそいで',
       nai: 'いそがない',
       meaning: {
-        vi: 'vội, gấp',
+        vi: 'vội, làm nhanh lên',
         en: 'hurry'
       }
     },
