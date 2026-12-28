@@ -29,7 +29,7 @@ Người học chỉ biết những gì hiện trên màn hình, nên với bài
 
 ## So với tài liệu gốc (PDF)
 
-- Tìm bản raw đã lưu trước (`.learners/nguon/`, `docs/sources/`, theo `.claude/rules/external-sources.md`). Có rồi thì đọc bản đó, chỉ mở hình khi có chỗ nghi ngờ. Chưa có thì chép nguyên văn các trang vừa đọc vào `.learners/nguon/`: đây là file DUY NHẤT bạn được ghi.
+- Tìm bản raw đã lưu trước (`D:/Code/nihongoes-sources/`, theo `.claude/rules/external-sources.md`). Có rồi thì đọc bản đó, chỉ mở hình khi có chỗ nghi ngờ. Chưa có thì chép nguyên văn các trang vừa đọc vào `D:/Code/nihongoes-sources/`: đây là file DUY NHẤT bạn được ghi.
 - Xem HÌNH của từng trang PDF: phần chữ trích ra bị lỗi font, đừng dựa vào đó.
 - Đối chiếu từng mục: từ vựng, mẫu câu, từng ý của mỗi điểm ngữ pháp kể cả [Chú ý]. Bỏ qua phần tham khảo của sách. Chỉ báo mục thiếu hoặc sai.
 - Báo cả chỗ THỪA: lặp, lạc đề, quá khó so với bài. Giải thích đã thêm nhờ người học góp ý (tìm trong `.learners/nhat-ky-thay-doi.md`) thì giữ, đừng báo.

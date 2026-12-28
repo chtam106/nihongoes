@@ -77,7 +77,7 @@ export function SheetKanjiBox({ kanji }: SheetKanjiBoxProps) {
         justifyContent: 'center',
         columnGap: {
           xs: 0.5,
-          sm: 2.5
+          sm: 2
         },
         px: 1,
         py: 0.75,
@@ -276,7 +276,7 @@ export function SheetHeader({
             alignItems: title ? 'center' : 'start',
             textAlign: 'center',
             columnGap: {
-              xs: 1,
+              xs: 0.5,
               sm: 1.5
             },
             rowGap: 1.5,

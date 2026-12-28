@@ -5,6 +5,7 @@ import {
   REVIEW_KIND_TITLE_KEYS
 } from '@/constants/flashcards/review-kinds.ts';
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
+import { kanjiN4Units } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5Units } from '@/constants/kanji-n5/index.ts';
 import {
   LISTENING_IDS,
@@ -134,6 +135,15 @@ function kanjiN5Labels(segments: string[], t: TranslateFn): string[] {
     : [t('kanjiN5.title')];
 }
 
+/** `/kanji-n4/unit-21` -> `Kanji N4 / Bài 21`. */
+function kanjiN4Labels(segments: string[], t: TranslateFn): string[] {
+  const unit = kanjiN4Units.find(({ id }) => id === segments[1]);
+
+  return unit
+    ? [t('kanjiN4.title'), t('kanjiN5.unitLabel', { number: unit.number })]
+    : [t('kanjiN4.title')];
+}
+
 const ALPHABET_PAGE_KEYS: Record<string, string> = {
   hiragana: 'nav.hiragana',
   katakana: 'nav.katakana',
@@ -246,6 +256,8 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
     labels = kanjiLabels(segments, t, locale);
   } else if (first === 'kanji-n5') {
     labels = kanjiN5Labels(segments, t);
+  } else if (first === 'kanji-n4') {
+    labels = kanjiN4Labels(segments, t);
   } else if (first === 'alphabet') {
     labels = alphabetLabels(segments, t);
   } else if (first === 'practice') {

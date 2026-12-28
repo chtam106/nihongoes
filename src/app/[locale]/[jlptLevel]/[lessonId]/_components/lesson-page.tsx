@@ -34,6 +34,7 @@ import {
   type ConversationScene,
   type ConversationSpeaker
 } from '@/constants/courses/index.ts';
+import { kanjiN4UnitPath, kanjiN4Units } from '@/constants/kanji-n4/index.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { ConversationTurnGroup, groupConversationTurns } from '@/components/conversation-line-card';
 import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
@@ -42,6 +43,7 @@ import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { Heading } from '@/components/heading';
+import { LinkRow } from '@/components/link-row';
 import { LessonPager } from '@/components/lesson-pager';
 import { LessonSectionNav } from '@/components/lesson-section-nav';
 import { PageContainer } from '@/components/page-container';
@@ -520,6 +522,9 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
   const index = lessons.findIndex((item) => item.id === lesson.id);
   const previousLesson = lessons[index - 1];
   const nextLesson = lessons[index + 1];
+  // From Unit 26 on, a unit of Kanji N4 has the number of the N4 lesson it follows.
+  const kanjiUnit =
+    level === 'n4' && kanjiN4Units.find((unit) => unit.afterLesson === lesson.number);
 
   return (
     <SaveCardScope defaults={defaults}>
@@ -560,6 +565,14 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
             <PracticePanel level={level} lesson={lesson} />
 
             <ReferenceSection lesson={lesson} />
+
+            {kanjiUnit && (
+              <LinkRow
+                icon={<TranslateOutlinedIcon />}
+                title={t('kanjiN5.nextSeries', { number: kanjiUnit.number })}
+                to={kanjiN4UnitPath(kanjiUnit.id)}
+              />
+            )}
 
             <LessonPager
               previous={

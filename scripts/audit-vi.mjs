@@ -7,7 +7,8 @@ import path from 'path';
 
 const ROOTS = [
   ...['courses', 'kanji', 'listening', 'mock-tests'].map((folder) => `src/constants/${folder}`),
-  'src/features/kanji-n5'
+  'src/features/kanji-n5',
+  'src/features/kanji-n4'
 ].map((folder) => path.join(process.cwd(), folder));
 
 const RULES = [

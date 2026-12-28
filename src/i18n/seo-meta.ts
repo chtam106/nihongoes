@@ -4,6 +4,12 @@ import { isCourseLevel } from '@/constants/courses/levels.ts';
 import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/constants/courses/seo.ts';
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import {
+  getKanjiN4Unit,
+  KANJI_N4_COUNTS,
+  KANJI_N4_PATH,
+  kanjiN4Description
+} from '@/constants/kanji-n4/index.ts';
+import {
   getKanjiN5Unit,
   KANJI_N5_KANJI_COUNT,
   KANJI_N5_PATH,
@@ -379,6 +385,35 @@ async function getKanjiN5PageSeo(
   };
 }
 
+async function getKanjiN4PageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
+  const t = await getTranslations({ locale });
+
+  if (logicalPath === KANJI_N4_PATH) {
+    return {
+      title: `${SITE_NAME} | ${t('seo.kanjiN4.title', KANJI_N4_COUNTS)}`,
+      description: t('seo.kanjiN4.description', KANJI_N4_COUNTS)
+    };
+  }
+
+  const id = /^\/kanji-n4\/([^/]+)$/.exec(logicalPath)?.[1];
+  const unit = id ? getKanjiN4Unit(id, locale) : undefined;
+
+  if (!unit) {
+    return undefined;
+  }
+
+  return {
+    title: `${SITE_NAME} | ${t(unit.parts ? 'kanjiN4.reviewMetaTitle' : 'kanjiN4.unitMetaTitle', {
+      number: unit.number,
+      title: unit.title
+    })}`,
+    description: kanjiN4Description(t, unit)
+  };
+}
+
 async function getAlphabetPageSeo(
   logicalPath: string,
   locale: Locale
@@ -515,6 +550,12 @@ async function getSeoText(
 
   if (kanjiN5PageSeo) {
     return kanjiN5PageSeo;
+  }
+
+  const kanjiN4PageSeo = await getKanjiN4PageSeo(logicalPath, locale);
+
+  if (kanjiN4PageSeo) {
+    return kanjiN4PageSeo;
   }
 
   const alphabetPageSeo = await getAlphabetPageSeo(logicalPath, locale);

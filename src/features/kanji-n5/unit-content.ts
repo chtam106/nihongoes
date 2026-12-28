@@ -86,14 +86,15 @@ export function w(word: RubyText, vi: string, en: string): BookWord<Bilingual> {
   };
 }
 
-/** `Text. Quên thì xem lại phần 4-A và phần 4-B.` with a link on each part. */
+/** `Text. Quên thì xem lại phần 4-A, phần 4-B và phần 4-C.` with a link on each part. */
 export function taskHint(vi: string, en: string, ...parts: string[]): HintPart<Bilingual>[] {
   return [
     {
       text: b(`${vi} Quên thì xem lại `, `${en} If you forget, go back to `)
     },
     ...parts.flatMap((part, index) => [
-      ...(index ? [{ text: b(' và ', ' and ') }] : []),
+      ...(index > 0 && index < parts.length - 1 ? [{ text: b(', ', ', ') }] : []),
+      ...(index > 0 && index === parts.length - 1 ? [{ text: b(' và ', ' and ') }] : []),
       {
         text: b(`phần ${part}`, `section ${part}`),
         to: part.toLowerCase()

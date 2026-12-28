@@ -5,9 +5,12 @@ import type { UnitContent } from './unit-content.ts';
 import type { Locale } from '@/i18n/locale.ts';
 
 /** The checks of every unit laid out by `UnitSheets`, called by its `content.test.ts`. */
-export function checkUnitContent(number: number, getContent: (locale: Locale) => UnitContent) {
-  describe(`Kanji N5 Unit ${number}`, () => {
-    const unit = kanjiN5Units[number - 1];
+export function checkUnitContent(
+  number: number,
+  getContent: (locale: Locale) => UnitContent,
+  unit: { kanji: string } = kanjiN5Units[number - 1]
+) {
+  describe(`Kanji Unit ${number}`, () => {
     const vietnamese: UnitContent = getContent('vi');
     const english: UnitContent = getContent('en');
     const tasks = vietnamese.tasks.flatMap((task) => task.questions);

@@ -5,6 +5,7 @@ import { AppLink } from '@/components/app-link';
 import { LessonPager } from '@/components/lesson-pager';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
+import { kanjiN4UnitPath, kanjiN4Units } from '@/constants/kanji-n4/index.ts';
 import {
   KANJI_N5_PATH,
   kanjiN5UnitPath,
@@ -33,6 +34,12 @@ export async function KanjiN5UnitPage({ locale, unit, children }: KanjiN5UnitPag
       label: t('unitLabel', { number: other.number }),
       to: kanjiN5UnitPath(other.id)
     };
+
+  // The last unit goes on to the first one of Kanji N4.
+  const nextSeries = {
+    label: t('nextSeries', { number: kanjiN4Units[0].number }),
+    to: kanjiN4UnitPath(kanjiN4Units[0].id)
+  };
 
   return (
     <PageContainer bottomGutter>
@@ -64,7 +71,10 @@ export async function KanjiN5UnitPage({ locale, unit, children }: KanjiN5UnitPag
           </Typography>
         </div>
         {children}
-        <LessonPager previous={linkTo(units[index - 1])} next={linkTo(units[index + 1])} />
+        <LessonPager
+          previous={linkTo(units[index - 1])}
+          next={linkTo(units[index + 1]) ?? nextSeries}
+        />
       </Stack>
     </PageContainer>
   );

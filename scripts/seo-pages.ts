@@ -328,7 +328,7 @@ function templateOf(logicalPath: string) {
     .replace(/^\/(n5|n4|n3|n2|n1)(?=\/|$)/, '/:level')
     .replace(/\/lesson-\d+/, '/lesson-N')
     .replace(/^\/kanji\/(?!radicals)[^/]+/, '/kanji/:track')
-    .replace(/^\/kanji-n5\/unit-\d+/, '/kanji-n5/unit-N')
+    .replace(/^\/kanji-(n5|n4)\/unit-\d+/, '/kanji-$1/unit-N')
     .replace(/^\/vocabulary\/[^/]+$/, '/vocabulary/:level')
     .replace(/^\/flashcards\/.+/, '/flashcards/:id')
     .replace(/^\/(listening|mock-test)\/[^/]+\/[^/]+$/, '/$1/:level/:id');
