@@ -391,7 +391,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{残|ざん}{念|ねん}ですが。',
+      word: '{残|ざん}{念|ねん}です[が]。',
+      speech: 'ざんねんですが。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Tiếc quá, nhưng... / Rất tiếc là... (mở đầu lời từ chối, báo tin không vui, ...)',

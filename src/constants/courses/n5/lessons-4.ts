@@ -189,8 +189,16 @@ export const n5Lesson4: Lesson<Bilingual> = {
       word: '{晩|ばん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'buổi tối, tối (cũng nói よる)',
-        en: 'evening, night (よる is also used)'
+        vi: 'buổi tối, tối (đến lúc đi ngủ)',
+        en: 'evening, night (until bedtime)'
+      }
+    },
+    {
+      word: '{夜|よる}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'đêm, buổi đêm (từ lúc trời tối đến lúc trời sáng)',
+        en: 'night (from dark until dawn)'
       }
     },
     {

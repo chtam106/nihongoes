@@ -390,9 +390,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
         vi: 'và (nối hai câu)',
         en: 'and (connects two sentences)'
       }
-    }
-  ],
-  phrases: [
+    },
     {
       word: '〜が、〜',
       partOfSpeech: 'particle',
@@ -401,7 +399,9 @@ export const n5Lesson8: Lesson<Bilingual> = {
         vi: '~, nhưng ~ (nối hai câu)',
         en: '~, but ~ (connects two sentences)'
       }
-    },
+    }
+  ],
+  phrases: [
     {
       word: 'お{元|げん}{気|き}ですか？',
       partOfSpeech: 'expression',
