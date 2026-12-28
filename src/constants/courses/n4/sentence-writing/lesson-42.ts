@@ -30,7 +30,7 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Furoshiki được dùng để gói quà.',
             en: 'A furoshiki is used for wrapping gifts.'
           },
-          ja: 'ふろしきは{贈|おく}り{物|もの}を{包|つつ}むのに{使|つか}います。'
+          ja: 'ふろしきはプレゼントを{包|つつ}むのに{使|つか}います。'
         },
         {
           prompt: {

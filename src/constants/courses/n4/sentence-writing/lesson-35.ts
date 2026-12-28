@@ -95,7 +95,7 @@ export const n4Lesson35SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Tôi đánh dấu tròn vào câu trả lời đúng. Càng học thì dấu tròn càng nhiều.',
             en: 'I mark the correct answers with circles. The more I study, the more circles there are.'
           },
-          ja: '{正|ただ}しい{答|こた}えに{丸|まる}を{付|つ}けます。{勉|べん}{強|きょう}すればするほど、{丸|まる}が{増|ふ}えます。'
+          ja: '{正|ただ}しい{答|こた}えに{丸|まる}を{付|つ}けます。{勉|べん}{強|きょう}すればするほど、{丸|まる}が{多|おお}くなります。'
         }
       ]
     }

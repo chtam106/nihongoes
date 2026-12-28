@@ -29,7 +29,7 @@ export const n4Lesson47SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Có vẻ như chị ấy mới có người yêu.',
+            vi: 'Có vẻ như chị ấy mới có người yêu. (dùng どうも)',
             en: 'It seems she has found a boyfriend. (use どうも)'
           },
           ja: 'どうも{恋|こい}{人|びと}ができたようです。'
@@ -55,8 +55,8 @@ export const n4Lesson47SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi nghe thấy xe cảnh sát và xe cấp cứu.',
-            en: 'I can hear the sound of a police car and an ambulance.'
+            vi: 'Có tiếng xe cảnh sát và xe cấp cứu.',
+            en: "There's the sound of a police car and an ambulance."
           },
           ja: 'パトカーと{救|きゅう}{急|きゅう}{車|しゃ}の{音|おと}がします。'
         }

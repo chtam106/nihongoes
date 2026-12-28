@@ -27,14 +27,14 @@ export const n4Lesson39SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Thao tác phức tạp quá, anh chỉ tôi cách dùng được không?',
+            vi: 'Thao tác phức tạp nên anh/chị làm ơn chỉ cho tôi cách dùng được không ạ? (rất lịch sự, dùng ので)',
             en: 'The operation is complicated, so could you please show me how to use it? (very polite, use ので)'
           },
           ja: '{操|そう}{作|さ}が{複|ふく}{雑|ざつ}なので、{使|つか}い{方|かた}を{教|おし}えていただけませんか？'
         },
         {
           prompt: {
-            vi: 'Tôi bị đau đầu, tôi về sớm có được không?',
+            vi: 'Tôi bị đau đầu nên về sớm có được không ạ? (dùng ので)',
             en: 'I have a headache, so may I go home early? (use ので)'
           },
           ja: '{頭|あたま}が{痛|いた}いので、{早|はや}く{帰|かえ}ってもいいですか？'
@@ -47,17 +47,17 @@ export const n4Lesson39SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Trên đường đến công ty tôi đã va phải một chiếc xe đạp.',
+            vi: 'Trên đường đến công ty tôi đã va phải một chiếc xe đạp. (đang ở công ty kể lại)',
             en: 'On my way here to the office, I crashed into a bicycle.'
           },
           ja: '{会|かい}{社|しゃ}へ{来|く}る{途|と}{中|ちゅう}で、{自|じ}{転|てん}{車|しゃ}にぶつかりました。'
         },
         {
           prompt: {
-            vi: 'Đang đi dạo thì trời đổ mưa.',
-            en: 'It started to rain in the middle of my walk.'
+            vi: 'Đang đi du lịch thì tôi bị ốm. (dùng 途中)',
+            en: 'I got sick partway through my trip. (use 途中)'
           },
-          ja: '{散|さん}{歩|ぽ}の{途|と}{中|ちゅう}で、{雨|あめ}が{降|ふ}ってきました。'
+          ja: '{旅|りょ}{行|こう}の{途|と}{中|ちゅう}で、{病|びょう}{気|き}になりました。'
         }
       ]
     }

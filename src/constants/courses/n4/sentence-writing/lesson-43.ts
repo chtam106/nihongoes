@@ -27,7 +27,7 @@ export const n4Lesson43SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi ra tiệm hoa mua hoa hồng rồi về ngay.',
+            vi: 'Tôi ra tiệm hoa mua hoa hồng rồi về.',
             en: "I'll go buy some roses at the flower shop and come back."
           },
           ja: '{花|はな}{屋|や}でばらを{買|か}って{来|き}ます。'

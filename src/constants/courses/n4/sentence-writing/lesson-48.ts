@@ -27,7 +27,7 @@ export const n4Lesson48SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Thầy giáo bảo học sinh mang kẹp tài liệu đến phòng học.',
+            vi: 'Thầy giáo sai học sinh đưa kẹp tài liệu đến phòng học.',
             en: 'The teacher had a student take the file to the classroom.'
           },
           ja: '{先|せん}{生|せい}は{生|せい}{徒|と}にファイルを{教|きょう}{室|しつ}へ{届|とど}けさせました。'
@@ -46,7 +46,7 @@ export const n4Lesson48SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Mẹ tôi nằm viện, cho phép tôi nghỉ ba ngày được không ạ?',
+            vi: 'Mẹ tôi nằm viện nên cho phép tôi nghỉ ba ngày được không ạ?',
             en: 'My mother is in the hospital, so could you let me take three days off?'
           },
           ja: '{母|はは}が{入|にゅう}{院|いん}したので、{３日|みっか}{間|かん}{休|やす}ませていただけませんか？'

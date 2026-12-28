@@ -15,7 +15,7 @@ export const n4Lesson41SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Dịp Tết tôi cho cháu tiền mừng tuổi. (dùng やります)',
+            vi: 'Dịp Tết tôi đã cho cháu nội tiền mừng tuổi. (dùng やります)',
             en: "At New Year's, I gave my grandchild New Year's gift money. (use やります)"
           },
           ja: 'お{正|しょう}{月|がつ}に{孫|まご}にお{年|とし}{玉|だま}をやりました。'
@@ -65,14 +65,14 @@ export const n4Lesson41SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi tặng đĩa làm quà cưới.',
+            vi: 'Tôi sẽ tặng đĩa làm quà cưới.',
             en: "I'll give a plate as a wedding present."
           },
           ja: '{結|けっ}{婚|こん}のお{祝|いわ}いに{皿|さら}をあげます。'
         },
         {
           prompt: {
-            vi: 'Cả lớp chụp ảnh chung làm kỷ niệm tốt nghiệp.',
+            vi: 'Tất cả chúng tôi đã cùng chụp ảnh làm kỷ niệm tốt nghiệp.',
             en: 'We all took a photo together as a memento of our graduation.'
           },
           ja: '{卒|そつ}{業|ぎょう}の{記|き}{念|ねん}にみんなで{写|しゃ}{真|しん}を{撮|と}りました。'

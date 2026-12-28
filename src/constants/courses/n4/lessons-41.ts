@@ -92,7 +92,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'thăm hỏi, quà thăm hỏi',
+        vi: 'việc thăm người ốm, quà thăm người ốm',
         en: 'visit to a sick person, get-well gift'
       }
     },
@@ -301,8 +301,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{管|かん}{理|り}{人|にん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'người quản lý (tòa nhà, chung cư, ...)',
-        en: 'building manager, caretaker'
+        vi: 'người quản lý (tòa nhà, chung cư, ...; gọi lịch sự: 管理人さん)',
+        en: 'building manager, caretaker (polite: 管理人さん)'
       }
     },
     {
@@ -341,8 +341,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{助|たす}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'giúp, giúp đỡ',
-        en: 'to help'
+        vi: 'cứu, giúp (người, con vật đang gặp nguy hiểm hoặc khó khăn)',
+        en: 'to help, to rescue (a person or animal in trouble)'
       }
     },
     {
@@ -572,8 +572,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         en: 'Giving and receiving with people above or below you'
       },
       explanation: {
-        vi: 'Bài 7 và bài 24 đã học もらいます, くれます, あげます. Khi bên kia là người trên hay người dưới thì đổi động từ:\n- N1 に N2 を いただきます: tôi nhận từ người trên (thay cho もらいます).\n- N1 が {私|わたし}に N2 を くださいます: người trên cho tôi (thay cho くれます). {私|わたし}に thường được lược đi.\n- N1 に N2 を やります: tôi cho người dưới (con, cháu, ...), con vật, cây cối. Nay nhiều người dùng あげます thay やります, nhất là khi cho người, vì nghe lịch sự hơn.\nいただきます và くださいます cũng dùng khi người nhận là người nhà tôi.\nÔng bà, bố mẹ mình cho thì vẫn dùng もらいます, くれます.\nTôi tặng người trên thì dùng さしあげます.',
-        en: 'Lessons 7 and 24 taught もらいます, くれます and あげます. When the other person is above or below you, the verb changes:\n- N1 に N2 を いただきます: I receive something from someone above me (instead of もらいます).\n- N1 が {私|わたし}に N2 を くださいます: someone above me gives me something (instead of くれます). {私|わたし}に is usually left out.\n- N1 に N2 を やります: I give something to someone below me (my child, my grandchild, ...), an animal or a plant. Many people now use あげます instead of やります, especially for people, because it sounds more polite.\nYou also use いただきます and くださいます when the person who receives is in your family.\nFor gifts from your own parents or grandparents, keep もらいます and くれます.\nTo give something to someone above you, use さしあげます.'
+        vi: 'Bài 7 và bài 24 đã học もらいます, くれます, あげます. Khi bên kia là người trên hay người dưới thì đổi động từ:\n- N1 に N2 を いただきます: tôi nhận từ người trên (thay cho もらいます).\n- N1 が {私|わたし}に N2 を くださいます: người trên cho tôi (thay cho くれます). {私|わたし}に thường được lược đi.\n- N1 に N2 を やります: tôi cho người dưới (con, cháu, ...), con vật, cây cối. Nay nhiều người dùng あげます thay やります, nhất là khi cho người, vì nghe lịch sự hơn.\nいただきます và くださいます cũng dùng khi người nhận là người nhà tôi.\nNhận từ bạn bè, người dưới, hoặc ông bà, bố mẹ mình thì vẫn dùng もらいます, くれます.\nTôi tặng người trên thì dùng さしあげます.',
+        en: 'Lessons 7 and 24 taught もらいます, くれます and あげます. When the other person is above or below you, the verb changes:\n- N1 に N2 を いただきます: I receive something from someone above me (instead of もらいます).\n- N1 が {私|わたし}に N2 を くださいます: someone above me gives me something (instead of くれます). {私|わたし}に is usually left out.\n- N1 に N2 を やります: I give something to someone below me (my child, my grandchild, ...), an animal or a plant. Many people now use あげます instead of やります, especially for people, because it sounds more polite.\nYou also use いただきます and くださいます when the person who receives is in your family.\nWhen you receive from friends, from people below you, or from your own parents or grandparents, keep もらいます and くれます.\nTo give something to someone above you, use さしあげます.'
       },
       examples: [
         {

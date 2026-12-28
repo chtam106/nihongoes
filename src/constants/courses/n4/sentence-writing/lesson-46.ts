@@ -8,14 +8,14 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'A lô, giờ nói chuyện được không? ...Xin lỗi, tôi đang chuẩn bị ra ngoài.',
+            vi: 'A lô, giờ nói chuyện được không? ...Xin lỗi, bây giờ tôi sắp ra ngoài.',
             en: "Hello, is now a good time? ...Sorry, I'm just about to go out."
           },
           ja: 'もしもし、{今|いま}いいですか？……すみません、{今|いま}から{出|で}かけるところです。'
         },
         {
           prompt: {
-            vi: 'Anh trai tôi vừa mới về.',
+            vi: 'Anh trai tôi vừa mới về. (dùng ところ)',
             en: 'My older brother came home just now. (use ところ)'
           },
           ja: '{兄|あに}はたった{今|いま}{帰|かえ}って{来|き}たところです。'
@@ -55,9 +55,9 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Đã 5 giờ rồi nên chắc chắn người phụ trách sắp đến.',
-            en: "It's already 5 o'clock, so the person in charge should be coming."
+            en: "It's already 5 o'clock, so the person in charge should be here soon."
           },
-          ja: 'もう{５|ご}{時|じ}ですから、{係|かかり}の{人|ひと}が{来|く}るはずです。'
+          ja: 'もう{５|ご}{時|じ}ですから、もうすぐ{係|かかり}{員|いん}が{来|く}るはずです。'
         }
       ]
     }
@@ -65,14 +65,14 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Xin lỗi.',
+        vi: 'Thành thật xin lỗi ạ. (rất trang trọng, hay nói với khách)',
         en: "I'm very sorry. (formal)"
       },
       ja: '{申|もう}し{訳|わけ}ありません。'
     },
     {
       prompt: {
-        vi: 'Xin hỏi ai thế ạ?',
+        vi: 'Xin hỏi ai thế ạ? (rất lịch sự)',
         en: 'May I ask who this is? (very polite)'
       },
       ja: 'どちら{様|さま}でしょうか？'

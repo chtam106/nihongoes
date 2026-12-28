@@ -35,7 +35,7 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi thích đi dạo dọc bờ biển vào buổi sáng.',
+            vi: 'Tôi thích đi bộ dọc bờ biển vào buổi sáng.',
             en: 'I like walking along the coast in the morning.'
           },
           ja: '{朝|あさ}、{海|かい}{岸|がん}を{歩|ある}くのが{好|す}きです。'
@@ -54,7 +54,7 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi quên tắt điều hòa.',
+            vi: 'Tôi quên tắt nguồn điều hòa. (dùng 電源)',
             en: 'I forgot to turn off the air conditioner. (use 電源)'
           },
           ja: 'エアコンの{電|でん}{源|げん}を{切|き}るのを{忘|わす}れました。'
@@ -86,14 +86,14 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Lần đầu tiên hai người gặp nhau là khi nào?',
+            vi: 'Lần đầu tiên hai người gặp nhau là khi nào? (dùng のは)',
             en: 'When was it that you two first met? (use のは)'
           },
           ja: '{初|はじ}めて{会|あ}ったのはいつですか？'
         },
         {
           prompt: {
-            vi: 'Nơi chị tôi sinh ra là một ngôi làng nhỏ.',
+            vi: 'Nơi chị tôi sinh ra là một ngôi làng nhỏ. (dùng のは)',
             en: 'The place where my older sister was born is a small village. (use のは)'
           },
           ja: '{姉|あね}が{生|う}まれたのは{小|ちい}さな{村|むら}です。'
@@ -111,7 +111,7 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Tôi thích dọn dẹp.',
+        vi: 'Tôi thích sắp xếp đồ đạc. (đang giải thích, dùng んです)',
         en: 'I like organizing things. (explaining, use んです)'
       },
       ja: '{整|せい}{理|り}するのが{好|す}きなんです。'
