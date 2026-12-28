@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -153,12 +154,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'すみません。{銀|ぎん}{行|こう}はどこにありますか？',
       meaning: b('Xin lỗi, ngân hàng ở đâu?', 'Excuse me, where is the bank?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '{本|ほん}{屋|や}と{郵|ゆう}{便|びん}{局|きょく}の__{間|あいだ}__にありますよ。',
       meaning: b(
         'Ở giữa hiệu sách và bưu điện đấy.',
@@ -186,12 +187,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{田|た}{中|なか}さんはどこですか？',
       meaning: b('Anh Tanaka đang ở đâu?', 'Where is Mr. Tanaka?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{木|き}{村|むら}さんの__{後|うし}ろ__にいますよ。',
       meaning: b('Ở phía sau chị Kimura đấy.', "He's behind Ms. Kimura.")
     }
@@ -288,12 +289,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'あの__{男|おとこ}の{人|ひと}__はだれですか？',
       meaning: b('Người đàn ông kia là ai?', 'Who is that man?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{山|やま}{川|かわ}さんです。{銀|ぎん}{行|こう}{員|いん}です。',
       meaning: b(
         'Là anh Yamakawa. Anh ấy là nhân viên ngân hàng.',
@@ -321,12 +322,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'その{箱|はこ}の__{中|なか}__に{何|なに}がありますか？',
       meaning: b('Trong cái hộp đó có gì?', "What's in that box?")
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: '{古|ふる}い{手|て}{紙|がみ}や{写|しゃ}{真|しん}があります。',
       meaning: b('Có thư cũ, ảnh cũ và các thứ khác.', 'Old letters, photos and things like that.')
     }
@@ -722,15 +723,15 @@ const unit8Content: Unit8Content<Bilingual> = {
   picture: {
     places: [
       {
-        word: '左',
+        word: '{左|ひだり}',
         meaning: b('bên trái', 'left')
       },
       {
-        word: '間',
+        word: '{間|あいだ}',
         meaning: b('ở giữa', 'between')
       },
       {
-        word: '右',
+        word: '{右|みぎ}',
         meaning: b('bên phải', 'right')
       }
     ],
@@ -744,7 +745,7 @@ const unit8Content: Unit8Content<Bilingual> = {
         meaning: b('bên trong', 'inside')
       },
       {
-        word: '外',
+        word: '{外|そと}',
         meaning: b('bên ngoài', 'outside')
       }
     ],

@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -20,6 +21,7 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 /** A shop of the opening picture, named after what its sign says. */
 export type Shop<T = string> = {
   sign: 'お茶' | '酒' | '写真' | '映画' | '英語' | '紙';
+  word: string;
   meaning: T;
 };
 
@@ -56,26 +58,32 @@ const words = {
 const shops: Shop<Bilingual>[] = [
   {
     sign: 'お茶',
+    word: 'お{茶|ちゃ}',
     meaning: b('tiệm trà', 'tea shop')
   },
   {
     sign: '酒',
+    word: '{酒|さけ}',
     meaning: b('tiệm rượu', 'liquor store')
   },
   {
     sign: '紙',
+    word: '{紙|かみ}',
     meaning: b('tiệm giấy', 'paper shop')
   },
   {
     sign: '写真',
+    word: '{写|しゃ}{真|しん}',
     meaning: b('tiệm chụp ảnh', 'photo studio')
   },
   {
     sign: '映画',
+    word: '{映|えい}{画|が}',
     meaning: b('rạp chiếu phim', 'movie theater')
   },
   {
     sign: '英語',
+    word: '{英|えい}{語|ご}',
     meaning: b('lớp tiếng Anh', 'English school')
   }
 ];
@@ -155,14 +163,14 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '__お{茶|ちゃ}__はいかがですか？',
-      meaning: b('Anh/chị dùng trà nhé?', 'Would you like some tea?')
+      meaning: b('Anh dùng trà nhé?', 'Would you like some tea?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ありがとうございます。いただきます。',
-      meaning: b('Cảm ơn anh/chị. Cho tôi xin ạ.', "Thank you. I'll have some.")
+      meaning: b('Cảm ơn chị. Cho tôi xin ạ.', "Thank you. I'll have some.")
     }
   ],
   [
@@ -176,12 +184,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'それは{何|なん}の__{写|しゃ}{真|しん}__ですか？',
       meaning: b('Đó là ảnh gì thế?', 'What is that a photo of?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '__{旅|りょ}{行|こう}の{写|しゃ}{真|しん}__です。{去|きょ}{年|ねん}、{家|か}{族|ぞく}と{京|きょう}{都|と}へ{行|い}きました。',
       meaning: b(
         'Ảnh du lịch đấy. Năm ngoái tôi đi Kyoto với gia đình.',
@@ -191,12 +199,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'すみません、__{紙|かみ}__はどこにありますか？',
       meaning: b('Xin lỗi, giấy ở đâu ạ?', 'Excuse me, where is the paper?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'あの{棚|たな}の{上|うえ}にあります。',
       meaning: b('Ở trên cái kệ kia.', "It's on that shelf over there.")
     }
@@ -296,32 +304,32 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '{土|ど}{曜|よう}{日|び}、いっしょに__{映|えい}{画|が}__を{見|み}ませんか？',
       meaning: b(
-        'Thứ bảy anh/chị đi xem phim với tôi nhé?',
+        'Thứ bảy bạn đi xem phim với tôi nhé?',
         'Would you like to see a movie with me on Saturday?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'いいですね。{何|なん}の__{映|えい}{画|が}__ですか？',
       meaning: b('Hay đấy. Phim gì thế?', 'Sounds good. What kind of movie is it?')
     },
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '__アメリカ{映|えい}{画|が}__です。とてもおもしろいですよ。',
       meaning: b('Phim Mỹ. Hay lắm đấy.', "It's an American movie. It's really good.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{駅|えき}の{前|まえ}の__{店|みせ}__はどうですか？',
       meaning: b('Quán ở trước ga thế nào?', 'How is the place in front of the station?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '__{安|やす}い{店|みせ}__ですが、{料|りょう}{理|り}はとてもおいしいです。',
       meaning: b(
         'Quán đó rẻ, nhưng món ăn rất ngon.',
@@ -340,12 +348,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'どうして__{日|に}{本|ほん}{語|ご}__を{勉|べん}{強|きょう}しますか？',
-      meaning: b('Tại sao anh/chị học tiếng Nhật?', 'Why do you study Japanese?')
+      meaning: b('Tại sao anh học tiếng Nhật?', 'Why do you study Japanese?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '{日|に}{本|ほん}の__{映|えい}{画|が}__が{好|す}きですから。',
       meaning: b('Vì tôi thích phim Nhật.', 'Because I like Japanese movies.')
     }

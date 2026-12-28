@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -173,19 +174,19 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'あしたの{天|てん}{気|き}はどうですか？',
       meaning: b('Thời tiết ngày mai thế nào?', 'What will the weather be like tomorrow?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'たぶん{雨|あめ}が__{降|ふ}る__と__{思|おも}います__。',
       meaning: b('Tôi nghĩ có lẽ trời sẽ mưa.', "I think it'll probably rain.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'すみません。{美|び}{術|じゅつ}{館|かん}へ{行|い}きたいです。',
       meaning: b(
         'Xin lỗi, tôi muốn đến bảo tàng mỹ thuật.',
@@ -193,9 +194,9 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'じゃ、{次|つぎ}の{駅|えき}で__{降|お}りて__ください。',
-      meaning: b('Vậy anh/chị xuống ở ga tiếp theo nhé.', 'Then get off at the next station.')
+      meaning: b('Vậy chị xuống ở ga tiếp theo nhé.', 'Then get off at the next station.')
     }
   ],
   [
@@ -209,12 +210,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{田|た}{中|なか}さんは{何|なん}と__{言|い}いました__か？',
       meaning: b('Anh Tanaka nói gì?', 'What did Mr. Tanaka say?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{会|かい}{社|しゃ}を{辞|や}めると__{言|い}いました__。',
       meaning: b('Anh ấy nói là sẽ nghỉ việc ở công ty.', "He said he's going to quit his job.")
     }
@@ -342,24 +343,24 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'あの__{方|かた}__を__{知|し}って__いますか？',
-      meaning: b('Anh/Chị có biết vị kia không?', 'Do you know that person over there?')
+      meaning: b('Anh có biết vị kia không?', 'Do you know that person over there?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ、__{知|し}って__います。{山|やま}{田|だ}{先|せん}{生|せい}です。',
       meaning: b('Có, tôi biết. Đó là thầy Yamada.', "Yes, I do. That's Mr. Yamada, the teacher.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'この__{漢|かん}{字|じ}__の__{読|よ}み{方|かた}__は{何|なん}ですか？',
       meaning: b('Chữ Hán này đọc thế nào?', 'How do you read this kanji?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'すみません、わたしも__{知|し}りません__。',
       meaning: b('Xin lỗi, tôi cũng không biết.', "Sorry, I don't know either.")
     }
@@ -384,12 +385,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'どんな__{動|どう}{物|ぶつ}__が{好|す}きですか？',
-      meaning: b('Anh/Chị thích loài động vật nào?', 'What animals do you like?')
+      meaning: b('Bạn thích loài động vật nào?', 'What animals do you like?')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: '{犬|いぬ}が{好|す}きです。{毎|まい}{朝|あさ}、いっしょに{散|さん}{歩|ぽ}しています。',
       meaning: b(
         'Tôi thích chó. Sáng nào tôi cũng đi dạo cùng con chó của tôi.',
@@ -807,22 +808,22 @@ const unit16Content: Unit16Content<Bilingual> = {
     scenes: [
       {
         scene: 'think',
-        word: '思います',
+        word: '{思|おも}います',
         meaning: b('nghĩ', 'to think')
       },
       {
         scene: 'say',
-        word: '言います',
+        word: '{言|い}います',
         meaning: b('nói', 'to say')
       },
       {
         scene: 'sleep',
-        word: '寝ます',
+        word: '{寝|ね}ます',
         meaning: b('ngủ', 'to sleep')
       },
       {
         scene: 'move',
-        word: '動きます',
+        word: '{動|うご}きます',
         meaning: b('chuyển động', 'to move')
       }
     ],

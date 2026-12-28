@@ -5,10 +5,12 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  PictureWord,
+  SpeakingBox
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Relative, Unit19Content, Unit19Scene } from './content.ts';
 
@@ -119,7 +121,7 @@ function Person({ person }: PersonProps) {
   const { color, back, front, small } = LOOKS[person.id];
 
   return (
-    <Box sx={{ textAlign: 'center' }}>
+    <SpeakingBox word={person.ja} meaning={person.meaning}>
       <Box
         component="svg"
         aria-hidden
@@ -137,20 +139,16 @@ function Person({ person }: PersonProps) {
           {front}
         </g>
       </Box>
-      <Box
-        lang="ja"
+      <PictureWord
+        word={person.ja}
         sx={{
-          mt: 0.5,
           fontSize: {
             xs: '1.125rem',
             sm: '1.375rem'
           },
-          lineHeight: 1.5,
           whiteSpace: 'nowrap'
         }}
-      >
-        {person.ja}
-      </Box>
+      />
       <Box
         sx={{
           lineHeight: 1.3,
@@ -163,7 +161,7 @@ function Person({ person }: PersonProps) {
       >
         {person.meaning}
       </Box>
-    </Box>
+    </SpeakingBox>
   );
 }
 
@@ -353,39 +351,11 @@ export function Unit19Picture({ picture }: Unit19PictureProps) {
           }}
         >
           {picture.scenes.map(({ id, ja, meaning }) => (
-            <Box
-              key={id}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+            <DrawingCard key={id} word={ja} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  pt: 1,
-                  fontSize: {
-                    xs: '1.25rem',
-                    sm: '1.5rem'
-                  },
-                  lineHeight: 1.4
-                }}
-              >
-                {ja}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.5,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

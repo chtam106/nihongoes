@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -65,22 +66,22 @@ const words = {
 const moments: DayMoment<Bilingual>[] = [
   {
     scene: 'getUp',
-    word: '起きます',
+    word: '{起|お}きます',
     meaning: b('thức dậy', 'get up')
   },
   {
     scene: 'read',
-    word: '読みます',
+    word: '{読|よ}みます',
     meaning: b('đọc báo', 'read the newspaper')
   },
   {
     scene: 'listen',
-    word: '聞きます',
+    word: '{聞|き}きます',
     meaning: b('nghe nhạc', 'listen to music')
   },
   {
     scene: 'write',
-    word: '書きます',
+    word: '{書|か}きます',
     meaning: b('viết báo cáo', 'write a report')
   },
   {
@@ -90,22 +91,22 @@ const moments: DayMoment<Bilingual>[] = [
   },
   {
     scene: 'buy',
-    word: '買います',
+    word: '{買|か}います',
     meaning: b('mua bánh mì', 'buy bread')
   },
   {
     scene: 'goHome',
-    word: '帰ります',
+    word: '{帰|かえ}ります',
     meaning: b('về nhà', 'go home')
   },
   {
     scene: 'phone',
-    word: '電話',
+    word: '電{話|わ}',
     meaning: b('điện thoại', 'telephone')
   },
   {
     scene: 'watch',
-    word: '見ます',
+    word: '{見|み}ます',
     meaning: b('xem tivi', 'watch TV')
   }
 ];
@@ -192,24 +193,24 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{晩|ばん}、テレビを__{見|み}ます__か？',
-      meaning: b('Buổi tối anh/chị có xem tivi không?', 'Do you watch TV in the evening?')
+      meaning: b('Buổi tối anh có xem tivi không?', 'Do you watch TV in the evening?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、あまり__{見|み}ません__。{音|おん}{楽|がく}を__{聞|き}きます__。',
       meaning: b('Không, tôi ít xem lắm. Tôi nghe nhạc.', 'No, not much. I listen to music.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'いつもどこでレポートを__{書|か}きます__か？',
-      meaning: b('Anh/chị thường viết báo cáo ở đâu?', 'Where do you usually write your reports?')
+      meaning: b('Bạn thường viết báo cáo ở đâu?', 'Where do you usually write your reports?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{図|と}{書|しょ}{館|かん}__で__{書|か}きます__。とても{静|しず}かですから。',
       meaning: b(
         'Tôi viết ở thư viện, vì ở đó rất yên tĩnh.',
@@ -228,12 +229,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'もう{田|た}{中|なか}さんに__{電|でん}{話|わ}をかけました__か？',
-      meaning: b('Anh/chị đã gọi điện cho anh Tanaka chưa?', 'Have you called Mr. Tanaka yet?')
+      meaning: b('Anh đã gọi điện cho anh Tanaka chưa?', 'Have you called Mr. Tanaka yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、まだです。これからかけます。',
       meaning: b('Chưa. Bây giờ tôi gọi đây.', "No, not yet. I'm going to call him now.")
     }
@@ -346,15 +347,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'すてきなかばんですね。どこで__{買|か}いました__か？',
       meaning: b(
-        'Cái túi đẹp quá nhỉ. Anh/chị mua ở đâu thế?',
+        'Cái túi đẹp quá nhỉ. Anh mua ở đâu thế?',
         'What a lovely bag! Where did you buy it?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '{駅|えき}の{前|まえ}のデパートで__{買|か}いました__。',
       meaning: b(
         'Tôi mua ở cửa hàng bách hóa trước ga.',
@@ -364,12 +365,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{日|にち}{曜|よう}{日|び}、{何|なに}をしましたか？',
-      meaning: b('Chủ nhật anh/chị đã làm gì?', 'What did you do on Sunday?')
+      meaning: b('Chủ nhật anh đã làm gì?', 'What did you do on Sunday?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '__{友|とも}{達|だち}に{会|あ}いました__。いっしょに{映|えい}{画|が}を__{見|み}ました__。',
       meaning: b(
         'Tôi gặp một người bạn. Chúng tôi cùng nhau xem phim.',
@@ -379,12 +380,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'あの{人|ひと}はだれですか？',
       meaning: b('Người kia là ai thế?', 'Who is that person over there?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{大|だい}{学|がく}の{友|とも}{達|だち}__です。{日|に}{本|ほん}{語|ご}がとても{上|じょう}{手|ず}ですよ。',
       meaning: b(
         'Bạn tôi ở trường đại học đấy. Bạn ấy rất giỏi tiếng Nhật.',
@@ -403,15 +404,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'クリスマスに{国|くに}へ__{帰|かえ}ります__か？',
       meaning: b(
-        'Giáng sinh anh/chị có về nước không?',
+        'Giáng sinh anh có về nước không?',
         'Are you going back to your country for Christmas?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、__{帰|かえ}りません__。{京|きょう}{都|と}で__{友|とも}{達|だち}に{会|あ}います__。',
       meaning: b(
         'Không, tôi không về. Tôi sẽ gặp bạn bè ở Kyoto.',

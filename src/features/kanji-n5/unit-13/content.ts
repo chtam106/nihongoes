@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -171,12 +172,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{新|あたら}しい{部|へ}{屋|や}はどうですか？',
       meaning: b('Phòng mới thế nào?', 'How is your new room?')
     },
     {
-      speaker: 'B',
+      speaker: person('田中'),
       ja: '__{明|あか}るくて__、__{広|ひろ}い__です。でも、{駅|えき}から__{少|すこ}し__{遠|とお}いです。',
       meaning: b(
         'Phòng sáng và rộng. Nhưng hơi xa ga.',
@@ -186,14 +187,14 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '__{暗|くら}い__ですね。{電|でん}{気|き}をつけましょうか？',
       meaning: b('Tối nhỉ. Để tôi bật đèn nhé?', "It's dark, isn't it? Shall I turn on the light?")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ、お{願|ねが}いします。',
-      meaning: b('Vâng, nhờ anh/chị.', 'Yes, please.')
+      meaning: b('Vâng, nhờ chị.', 'Yes, please.')
     }
   ],
   [
@@ -207,14 +208,14 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'お{茶|ちゃ}、__もう{少|すこ}し__いかがですか？',
-      meaning: b('Anh/Chị dùng thêm chút trà nữa nhé?', 'Would you like a little more tea?')
+      meaning: b('Anh dùng thêm chút trà nữa nhé?', 'Would you like a little more tea?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ありがとうございます。じゃ、__{少|すこ}し__お{願|ねが}いします。',
-      meaning: b('Cảm ơn anh/chị. Vậy cho tôi xin một chút.', 'Thank you. Just a little, then.')
+      meaning: b('Cảm ơn chị. Vậy cho tôi xin một chút.', 'Thank you. Just a little, then.')
     }
   ],
   [
@@ -331,12 +332,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'そのかばんは__{重|おも}い__ですか？',
       meaning: b('Cái cặp đó có nặng không?', 'Is that bag heavy?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'いいえ、{今日|きょう}は{本|ほん}がありませんから、__{軽|かる}い__です。',
       meaning: b(
         'Không, hôm nay trong cặp không có sách nên nhẹ.',
@@ -355,7 +356,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{来|らい}{週|しゅう}の{出|しゅっ}{張|ちょう}は__{長|なが}い__ですか？',
       meaning: b(
         'Chuyến công tác tuần sau có dài không?',
@@ -363,7 +364,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、__{短|みじか}い__です。{２日|ふつか}だけです。',
       meaning: b('Không, ngắn thôi. Chỉ 2 ngày.', "No, it's short. Only two days.")
     }
@@ -388,15 +389,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'このお{酒|さけ}は__{強|つよ}い__ですか？',
       meaning: b('Rượu này có mạnh không?', 'Is this drink strong?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ええ、とても__{強|つよ}い__です。{水|みず}を{入|い}れて{飲|の}んでください。',
       meaning: b(
-        'Vâng, rất mạnh. Anh/Chị pha thêm nước rồi hãy uống.',
+        'Vâng, rất mạnh. Chị pha thêm nước rồi hãy uống.',
         'Yes, very strong. Please add some water before you drink it.'
       )
     }
@@ -788,55 +789,55 @@ const unit13Content: Unit13Content<Bilingual> = {
       [
         {
           scene: 'bright',
-          word: '明るい',
+          word: '{明|あか}るい',
           meaning: b('sáng', 'bright')
         },
         {
           scene: 'dark',
-          word: '暗い',
+          word: '{暗|くら}い',
           meaning: b('tối', 'dark')
         }
       ],
       [
         {
           scene: 'many',
-          word: '多い',
+          word: '{多|おお}い',
           meaning: b('nhiều', 'many')
         },
         {
           scene: 'few',
-          word: '少ない',
+          word: '{少|すく}ない',
           meaning: b('ít', 'few')
         }
       ],
       [
         {
           scene: 'long',
-          word: '長い',
+          word: '{長|なが}い',
           meaning: b('dài', 'long')
         },
         {
           scene: 'short',
-          word: '短い',
+          word: '{短|みじか}い',
           meaning: b('ngắn', 'short')
         }
       ],
       [
         {
           scene: 'heavy',
-          word: '重い',
+          word: '{重|おも}い',
           meaning: b('nặng', 'heavy')
         },
         {
           scene: 'light',
-          word: '軽い',
+          word: '{軽|かる}い',
           meaning: b('nhẹ', 'light')
         }
       ],
       [
         {
           scene: 'wide',
-          word: '広い',
+          word: '{広|ひろ}い',
           meaning: b('rộng', 'spacious')
         },
         {
@@ -848,7 +849,7 @@ const unit13Content: Unit13Content<Bilingual> = {
       [
         {
           scene: 'early',
-          word: '早い',
+          word: '{早|はや}い',
           meaning: b('sớm', 'early')
         },
         {
@@ -865,7 +866,7 @@ const unit13Content: Unit13Content<Bilingual> = {
         },
         {
           scene: 'bad',
-          word: '悪い',
+          word: '{悪|わる}い',
           meaning: b('xấu, tệ', 'bad')
         }
       ]

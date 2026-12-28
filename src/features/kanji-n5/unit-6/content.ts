@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -176,7 +177,7 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ミラー'),
       ja: '{中|なか}{川|がわ}さんの{町|まち}はどんな{町|まち}ですか？',
       meaning: b(
         'Chị Nakagawa, thành phố của chị như thế nào?',
@@ -184,7 +185,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('中川'),
       ja: '__{小|ちい}さい__{町|まち}ですが、{有|ゆう}{名|めい}な__{大|だい}{学|がく}__があります。',
       meaning: b(
         'Đó là một thành phố nhỏ nhưng có một trường đại học nổi tiếng.',
@@ -203,12 +204,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'あの__{高|たか}い{山|やま}__は{富|ふ}{士|じ}{山|さん}ですか？',
       meaning: b('Ngọn núi cao kia là núi Phú Sĩ à?', 'Is that high mountain over there Mt. Fuji?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'ええ。きれいな{山|やま}ですね。',
       meaning: b('Vâng. Ngọn núi đẹp quá nhỉ.', "Yes. It's a beautiful mountain, isn't it?")
     }
@@ -224,12 +225,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{息|むす}{子|こ}さんは__{小|しょう}{学|がく}{生|せい}__ですか？',
-      meaning: b('Con trai anh/chị là học sinh tiểu học à?', 'Is your son in elementary school?')
+      meaning: b('Con trai anh là học sinh tiểu học à?', 'Is your son in elementary school?')
     },
     {
-      speaker: 'B',
+      speaker: person('小川'),
       ja: 'いいえ、__{高|こう}{校|こう}{生|せい}__です。{毎|まい}{日|にち}サッカーをします。',
       meaning: b(
         'Không, cháu là học sinh cấp ba. Ngày nào cháu cũng chơi bóng đá.',
@@ -335,17 +336,14 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '__{新|あたら}しい__{自|じ}{転|てん}{車|しゃ}ですね。',
       meaning: b('Xe đạp mới nhỉ.', "That's a new bicycle, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'ええ、{先|せん}{週|しゅう}{買|か}いました。とてもいいです。',
-      meaning: b(
-        'Vâng, tôi mua tuần trước. Tốt lắm.',
-        "Yes, I bought it last week. It's very good."
-      )
+      meaning: b('Ừ, tôi mua tuần trước. Tốt lắm.', "Yes, I bought it last week. It's very good.")
     }
   ],
   [
@@ -359,12 +357,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{今日|きょう}の__{新|しん}{聞|ぶん}__はどこにありますか？',
       meaning: b('Tờ báo hôm nay ở đâu?', "Where is today's newspaper?")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'テーブルの{上|うえ}にありますよ。',
       meaning: b('Ở trên bàn đấy.', "It's on the table.")
     }
@@ -380,12 +378,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: '{山|やま}{川|かわ}さんのかばんはどれですか？',
       meaning: b('Anh Yamakawa, cặp của anh là cái nào?', 'Which bag is yours, Mr. Yamakawa?')
     },
     {
-      speaker: 'B',
+      speaker: person('山川'),
       ja: 'その__{黒|くろ}い__かばんです。',
       meaning: b('Là cái cặp đen đó.', "It's that black one.")
     }
@@ -823,33 +821,33 @@ const unit6Content: Unit6Content<Bilingual> = {
       {
         id: 'price',
         left: {
-          word: '高い',
+          word: '{高|たか}い',
           meaning: b('đắt', 'expensive')
         },
         right: {
-          word: '安い',
+          word: '{安|やす}い',
           meaning: b('rẻ', 'cheap')
         }
       },
       {
         id: 'size',
         left: {
-          word: '大きい',
+          word: '{大|おお}きい',
           meaning: b('to', 'big')
         },
         right: {
-          word: '小さい',
+          word: '{小|ちい}さい',
           meaning: b('nhỏ', 'small')
         }
       },
       {
         id: 'age',
         left: {
-          word: '新しい',
+          word: '{新|あたら}しい',
           meaning: b('mới', 'new')
         },
         right: {
-          word: '古い',
+          word: '{古|ふる}い',
           meaning: b('cũ', 'old')
         }
       }
@@ -857,19 +855,19 @@ const unit6Content: Unit6Content<Bilingual> = {
     shirtsCaption: b('Áo sơ mi bốn màu', 'Shirts in four colors'),
     shirts: [
       {
-        word: '青い',
+        word: '{青|あお}い',
         meaning: b('xanh da trời', 'blue')
       },
       {
-        word: '白い',
+        word: '{白|しろ}い',
         meaning: b('trắng', 'white')
       },
       {
-        word: '赤い',
+        word: '{赤|あか}い',
         meaning: b('đỏ', 'red')
       },
       {
-        word: '黒い',
+        word: '{黒|くろ}い',
         meaning: b('đen', 'black')
       }
     ],

@@ -7,6 +7,7 @@ import type {
   SentenceQuestion
 } from '@/features/kanji-n5/questions.ts';
 import type { HintPart } from '@/features/kanji-n5/sheet.tsx';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { BookWord } from '@/features/kanji-n5/word-card.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
@@ -58,8 +59,8 @@ export type Unit3Labels<T = string> = {
 /** A name badge of the opening picture: who, what job, from where. */
 export type Person<T = string> = {
   name: RubyText;
-  job: string;
-  country: string;
+  job: RubyText;
+  country: RubyText;
   /** What the job and the country mean, each under its own word. */
   jobMeaning: T;
   countryMeaning: T;
@@ -205,41 +206,41 @@ const labels: Unit3Labels<Bilingual> = {
 /** The five people of the opening picture; the first task asks about them. */
 const people: Person<Bilingual>[] = [
   {
-    name: '{山|やま}{田|だ}',
-    job: '先生',
-    country: '日本',
+    name: '山田',
+    job: '{先|せん}{生|せい}',
+    country: '日{本|ほん}',
     jobMeaning: b('giáo viên', 'teacher'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#bbdefb'
   },
   {
-    name: '{山|やま}{川|かわ}',
-    job: '銀行員',
-    country: '日本',
+    name: '山川',
+    job: '{銀|ぎん}{行|こう}{員|いん}',
+    country: '日{本|ほん}',
     jobMeaning: b('nhân viên ngân hàng', 'bank employee'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#f8bbd0'
   },
   {
-    name: '{田|た}{中|なか}',
-    job: '会社員',
-    country: '日本',
+    name: '田中',
+    job: '{会|かい}{社|しゃ}{員|いん}',
+    country: '日{本|ほん}',
     jobMeaning: b('nhân viên công ty', 'company employee'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#c8e6c9'
   },
   {
-    name: '{中|なか}{川|がわ}',
-    job: '学生',
-    country: '日本',
+    name: '中川',
+    job: '{学|がく}{生|せい}',
+    country: '日{本|ほん}',
     jobMeaning: b('sinh viên', 'student'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#ffe0b2'
   },
   {
     name: 'ワン',
-    job: '医者',
-    country: '中国',
+    job: '{医|い}{者|しゃ}',
+    country: '{中|ちゅう}{国|ごく}',
     jobMeaning: b('bác sĩ', 'doctor'),
     countryMeaning: b('Trung Quốc', 'China'),
     color: '#d1c4e9'
@@ -320,12 +321,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{田|た}{中|なか}さんは__{学|がく}{生|せい}__ですか？',
       meaning: b('Anh Tanaka có phải là sinh viên không?', 'Is Mr. Tanaka a student?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、__{会|かい}{社|しゃ}{員|いん}__です。',
       meaning: b('Không, anh ấy là nhân viên công ty.', "No, he's a company employee.")
     }
@@ -341,12 +342,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'あの{方|かた}はどなたですか？',
       meaning: b('Vị kia là ai ạ?', 'Who is that person over there?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{山|やま}{田|だ}__{先|せん}{生|せい}__です。{日|に}{本|ほん}{語|ご}の__{先|せん}{生|せい}__です。',
       meaning: b(
         'Là thầy Yamada. Thầy ấy là giáo viên tiếng Nhật.',
@@ -365,12 +366,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '__{会|かい}{社|しゃ}__はどちらですか？',
-      meaning: b('Anh/chị làm ở công ty nào ạ?', 'What company do you work for?')
+      meaning: b('Anh làm ở công ty nào ạ?', 'What company do you work for?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{IMC|アイエムシー}です。',
       meaning: b('Công ty IMC.', 'IMC.')
     }
@@ -508,12 +509,12 @@ const sameReadingNote: HintPart<Bilingual>[] = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'ワンさんは__{日|に}{本|ほん}{人|じん}__ですか？',
       meaning: b('Anh Wang có phải là người Nhật không?', 'Is Mr. Wang Japanese?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、__{中|ちゅう}{国|ごく}{人|じん}__です。__{医|い}{者|しゃ}__です。',
       meaning: b(
         'Không, anh ấy là người Trung Quốc. Anh ấy là bác sĩ.',
@@ -532,12 +533,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'あの__{人|ひと}__はだれですか？',
       meaning: b('Người kia là ai?', 'Who is that person?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{中|なか}{川|がわ}__さんです。さくら__{大|だい}{学|がく}__の__{学|がく}{生|せい}__です。',
       meaning: b(
         'Là chị Nakagawa. Chị ấy là sinh viên Đại học Sakura.',

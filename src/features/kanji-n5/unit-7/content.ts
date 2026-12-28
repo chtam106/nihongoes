@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -207,15 +208,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__お{父|とう}さん__の{誕|たん}{生|じょう}{日|び}に{何|なに}をあげますか？',
       meaning: b(
-        'Anh/chị tặng gì vào sinh nhật bố?',
+        'Anh tặng gì vào sinh nhật bố?',
         'What are you giving your father for his birthday?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ネクタイをあげます。__{父|ちち}__は{青|あお}いネクタイが__{好|す}き__です。',
       meaning: b(
         'Tôi tặng cà vạt. Bố tôi thích cà vạt màu xanh da trời.',
@@ -234,12 +235,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'あの__{木|き}__の__{下|した}__の{人|ひと}はだれですか？',
       meaning: b('Người ở dưới cây kia là ai?', 'Who is the person under that tree?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{田|た}{中|なか}さんの__お{母|かあ}さん__ですよ。',
       meaning: b('Là mẹ của anh Tanaka đấy.', "That's Mr. Tanaka's mother.")
     }
@@ -367,7 +368,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ミラー'),
       ja: '{木|き}{村|むら}さんの__ご{主|しゅ}{人|じん}__はスポーツが{好|す}きですか？',
       meaning: b(
         'Chị Kimura, chồng chị có thích thể thao không?',
@@ -375,7 +376,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('木村'),
       ja: 'ええ。__{主|しゅ}{人|じん}__は{毎|まい}{週|しゅう}、テレビで{野|や}{球|きゅう}を{見|み}ます。',
       meaning: b(
         'Có. Tuần nào chồng tôi cũng xem bóng chày trên tivi.',
@@ -394,12 +395,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('店員'),
       ja: '{何|なに}を__{飲|の}みます__か？',
-      meaning: b('Anh/chị uống gì?', 'What would you like to drink?')
+      meaning: b('Anh uống gì?', 'What would you like to drink?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{冷|つめ}たい__{水|みず}__をお{願|ねが}いします。',
       meaning: b('Cho tôi nước lạnh.', 'Cold water, please.')
     }
@@ -424,12 +425,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '{日|に}{本|ほん}の__{食|た}べ{物|もの}__はどうですか？',
       meaning: b('Đồ ăn Nhật thế nào?', 'How do you like Japanese food?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'とてもおいしいです。わたしは{魚|さかな}が{好|す}きですから、よくすしを__{食|た}べます__。',
       meaning: b(
         'Rất ngon. Tôi thích cá nên hay ăn sushi.',
@@ -877,26 +878,26 @@ const unit7Content: Unit7Content<Bilingual> = {
     ),
     places: [
       {
-        word: '上',
+        word: '{上|うえ}',
         meaning: b('trên', 'on')
       },
       {
-        word: '下',
+        word: '{下|した}',
         meaning: b('dưới', 'under')
       }
     ],
     familyCaption: b('Bố, mẹ và con', 'Father, mother and child'),
     family: [
       {
-        word: '父',
+        word: '{父|ちち}',
         meaning: b('bố', 'father')
       },
       {
-        word: '母',
+        word: '{母|はは}',
         meaning: b('mẹ', 'mother')
       },
       {
-        word: '子ども',
+        word: '{子|こ}ども',
         meaning: b('con', 'child')
       }
     ],

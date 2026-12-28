@@ -8,6 +8,8 @@ import {
   DRAWING_CARD_SX,
   FIGURE_SX,
   LINE_SX,
+  PictureWord,
+  SpeakingBox,
   WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { ShopSign, Unit7Content } from './content.ts';
@@ -217,30 +219,16 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
           }}
         >
           {picture.signs.map(({ id, word, meaning }) => (
-            <Box
-              key={id}
-              sx={[
-                DRAWING_CARD_SX,
-                {
-                  textAlign: 'center',
-                  pb: 1
-                }
-              ]}
-            >
-              <Box
-                lang="ja"
+            <SpeakingBox key={id} word={word} meaning={meaning} sx={[DRAWING_CARD_SX, { pb: 1 }]}>
+              <PictureWord
+                word={word}
                 sx={{
+                  minHeight: 0,
                   bgcolor: '#2e7d32',
                   color: '#ffffff',
-                  fontSize: {
-                    xs: '1.5rem',
-                    sm: '1.75rem'
-                  },
-                  lineHeight: 1.6
+                  py: 0.5
                 }}
-              >
-                {word}
-              </Box>
+              />
               <Box
                 component="svg"
                 aria-hidden
@@ -258,7 +246,7 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
                 {GOODS[id]}
               </Box>
               {meaning}
-            </Box>
+            </SpeakingBox>
           ))}
         </Box>
         <Caption>{picture.shopCaption}</Caption>

@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -26,11 +27,18 @@ export type Unit15Picture<T = string> = {
   /** What each exit sign says, by its first kanji. */
   exits: {
     kanji: '北' | '東' | '南' | '西';
+    word: string;
     meaning: T;
   }[];
   bodyCaption: T;
   body: {
     kanji: BodyPart;
+    word: string;
+    meaning: T;
+  }[];
+  /** The words of the big drawing, listed under it. */
+  night: {
+    word: string;
     meaning: T;
   }[];
   nightCaption: T;
@@ -166,7 +174,7 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'デパートは{駅|えき}の__{東|ひがし}__ですか、__{西|にし}__ですか？',
       meaning: b(
         'Cửa hàng bách hóa ở phía đông hay phía tây nhà ga?',
@@ -174,7 +182,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: '__{東|ひがし}__です。{駅|えき}から{歩|ある}いて{５|ご}{分|ふん}です。',
       meaning: b(
         'Phía đông. Đi bộ từ ga mất 5 phút.',
@@ -193,15 +201,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{夏|なつ}{休|やす}みにどこか{行|い}きましたか？',
       meaning: b(
-        'Nghỉ hè vừa rồi anh/chị có đi đâu không?',
+        'Nghỉ hè vừa rồi anh có đi đâu không?',
         'Did you go anywhere during the summer vacation?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'はい、__{京|きょう}{都|と}__へ{行|い}きました。__{東|とう}{京|きょう}__から{新|しん}{幹|かん}{線|せん}で{行|い}きました。',
       meaning: b(
         'Có, tôi đi Kyoto. Tôi đi bằng Shinkansen từ Tokyo.',
@@ -220,14 +228,14 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'どうやってお{金|かね}を__{下|お}ろします__か？',
       meaning: b('Rút tiền thế nào ạ?', 'How do I withdraw money?')
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'まず、カードを__{入|い}れて__ください。',
-      meaning: b('Trước tiên, anh/chị cho thẻ vào.', 'First, put your card in.')
+      meaning: b('Trước tiên, chị cho thẻ vào.', 'First, put your card in.')
     }
   ]
 ];
@@ -341,12 +349,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'どんな__{料|りょう}{理|り}__が{好|す}きですか？',
-      meaning: b('Anh/Chị thích loại món ăn nào?', 'What kind of food do you like?')
+      meaning: b('Anh thích loại món ăn nào?', 'What kind of food do you like?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '__{中|ちゅう}{国|ごく}{料|りょう}{理|り}__が{好|す}きです。でも、{作|つく}ることができません。',
       meaning: b(
         'Tôi thích món Trung Quốc. Nhưng tôi không biết nấu.',
@@ -356,12 +364,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('医者'),
       ja: 'どうしましたか？',
-      meaning: b('Anh/Chị bị sao vậy?', "What's the matter?")
+      meaning: b('Anh bị sao vậy?', "What's the matter?")
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: '{右|みぎ}の__{目|め}__が{痛|いた}いです。',
       meaning: b('Tôi bị đau mắt phải.', 'My right eye hurts.')
     }
@@ -374,14 +382,14 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'レポートはいつまでに__{出|だ}します__か？',
       meaning: b('Chậm nhất là khi nào phải nộp báo cáo ạ?', 'By when do we hand in the report?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '__{金|きん}{曜|よう}{日|び}__までに__{出|だ}して__ください。',
-      meaning: b('Anh/Chị nộp chậm nhất là thứ sáu nhé.', 'Please hand it in by Friday.')
+      meaning: b('Em nộp chậm nhất là thứ sáu nhé.', 'Please hand it in by Friday.')
     }
   ],
   [
@@ -803,18 +811,22 @@ const unit15Content: Unit15Content<Bilingual> = {
     exits: [
       {
         kanji: '北',
+        word: '{北|きた}{口|ぐち}',
         meaning: b('cửa bắc', 'north exit')
       },
       {
         kanji: '東',
+        word: '{東|ひがし}{口|ぐち}',
         meaning: b('cửa đông', 'east exit')
       },
       {
         kanji: '南',
+        word: '{南|みなみ}{口|ぐち}',
         meaning: b('cửa nam', 'south exit')
       },
       {
         kanji: '西',
+        word: '{西|にし}{口|ぐち}',
         meaning: b('cửa tây', 'west exit')
       }
     ],
@@ -822,19 +834,33 @@ const unit15Content: Unit15Content<Bilingual> = {
     body: [
       {
         kanji: '目',
+        word: '{目|め}',
         meaning: b('mắt', 'eye')
       },
       {
         kanji: '口',
+        word: '{口|くち}',
         meaning: b('miệng', 'mouth')
       },
       {
         kanji: '手',
+        word: '手',
         meaning: b('tay', 'hand')
       },
       {
         kanji: '足',
+        word: '{足|あし}',
         meaning: b('chân', 'leg, foot')
+      }
+    ],
+    night: [
+      {
+        word: '{夜|よる}',
+        meaning: b('buổi tối', 'night')
+      },
+      {
+        word: '中国{料|りょう}{理|り}',
+        meaning: b('món ăn Trung Quốc', 'Chinese food')
       }
     ],
     nightCaption: b(

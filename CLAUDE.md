@@ -16,7 +16,7 @@ Course content:
 - `english-copy.md`: the English version, its addresses, tone, data and review (by `translation-checker`)
 - `japanese-punctuation.md`: spaces, punctuation and numbers in lesson data
 - `ruby.md`: furigana markup and how Japanese words are shown
-- `characters.md`: who the people in the lessons are (job, family)
+- `characters.md`: who the people in the lessons and in Kanji N5 are (gender, job, family)
 - `grammar.md`: grammar points, form tables
 - `kanji.md`: kanji tracks, radicals, cards, the `radical-expert` agent for the radicals page (`pnpm radicals:list`)
 - `kanji-n5.md`: the Kanji N5 units (`/kanji-n5`), separate from the kanji tracks, with its own review agents (`kanji-qa`, `kanji-translation-checker`, `kanji-ui-ux-reviewer`, `kanji-learner`)
