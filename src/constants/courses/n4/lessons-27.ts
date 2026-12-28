@@ -468,10 +468,10 @@ export const n4Lesson27: Lesson<Bilingual> = {
         },
         {
           speakerId: 'sato',
-          ja: '{私|わたし}もいつか{父|ちち}と{家|いえ}を{建|た}てて、{大|おお}きい{教|きょう}{室|しつ}を{開|ひら}きたいです。',
+          ja: 'ええ。いつか{父|ちち}と{家|いえ}を{建|た}てて、{大|おお}きい{教|きょう}{室|しつ}を{開|ひら}きたいです。',
           meaning: {
-            vi: 'Tôi cũng muốn một ngày nào đó cùng bố xây một ngôi nhà rồi mở lớp học lớn.',
-            en: 'Someday I want to build a house with my father too, and open a big class there.'
+            vi: 'Vâng. Một ngày nào đó, tôi muốn cùng bố xây một ngôi nhà rồi mở lớp học lớn.',
+            en: 'Yes. Someday I want to build a house with him and open a big class there.'
           }
         },
         {

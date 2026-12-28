@@ -250,13 +250,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
           gender: 'female'
         },
         {
-          id: 'p1',
-          name: '参加者１',
-          gender: 'male'
-        },
-        {
-          id: 'p2',
-          name: '参加者２',
+          id: 'participant',
+          name: '参加者',
           gender: 'female'
         },
         {
@@ -273,14 +268,14 @@ export const n4Lesson45: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'staff',
-          ja: '{皆|みな}さん、{今日|きょう}のマラソンは{健|けん}{康|こう}のための{大|たい}{会|かい}です。{無|む}{理|り}に{走|はし}らないでください。{体|たい}{調|ちょう}が{悪|わる}い{場|ば}{合|あい}は、{係|かかり}{員|いん}に{知|し}らせてください。',
+          ja: '{皆|みな}さん、{今日|きょう}のマラソンは{健|けん}{康|こう}のための{大|たい}{会|かい}です。{無|む}{理|り}に{走|はし}らないでください。{気|き}{分|ぶん}が{悪|わる}い{場|ば}{合|あい}は、{係|かかり}{員|いん}に{知|し}らせてください。',
           meaning: {
-            vi: 'Thưa các bạn, cuộc thi marathon hôm nay là để rèn luyện sức khỏe. Xin đừng cố chạy quá sức. Ai thấy trong người không khỏe thì hãy báo cho người phụ trách nhé.',
+            vi: 'Thưa các bạn, cuộc thi marathon hôm nay là để rèn luyện sức khỏe. Xin đừng cố chạy quá sức. Ai thấy khó chịu trong người thì hãy báo cho người phụ trách nhé.',
             en: "Everyone, today's marathon is an event for your health. Please don't push yourselves too hard. If you feel unwell, please tell a staff member."
           }
         },
         {
-          speakerId: 'p1',
+          speakerId: 'miller',
           ja: 'すみません。コースを{間|ま}{違|ちが}えた{場|ば}{合|あい}は、どうしたらいいですか？',
           meaning: {
             vi: 'Xin lỗi, trường hợp nhầm đường chạy thì phải làm thế nào?',
@@ -296,7 +291,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
           }
         },
         {
-          speakerId: 'p2',
+          speakerId: 'participant',
           ja: '{途|と}{中|ちゅう}でやめたい{場|ば}{合|あい}は、どうしたらいいですか？',
           meaning: {
             vi: 'Nếu muốn bỏ cuộc giữa chừng thì sao?',
@@ -305,7 +300,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: 'その{場|ば}{合|あい}は、{近|ちか}くの{係|かかり}{員|いん}に{名|な}{前|まえ}を{言|い}って、{帰|かえ}ってください。それではスタートです。',
+          ja: 'その{場|ば}{合|あい}は、{近|ちか}くの{係|かかり}{員|いん}に{名|な}{前|まえ}を{言|い}って、{帰|かえ}ってください。では、スタートです。',
           meaning: {
             vi: 'Trường hợp đó thì hãy nói tên với người phụ trách gần nhất rồi về. Bây giờ xuất phát.',
             en: "In that case, please give your name to a nearby staff member and go home. All right, it's time to start."
@@ -313,10 +308,10 @@ export const n4Lesson45: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: 'ミラーさん、マラソンはどうでしたか？',
+          ja: 'ミラーさん、お{疲|つか}れさまでした。マラソンはどうでしたか？',
           meaning: {
-            vi: 'Anh Miller, marathon thế nào?',
-            en: 'Mr. Miller, how was the marathon?'
+            vi: 'Anh Miller vất vả rồi. Cuộc thi marathon thế nào?',
+            en: 'Nice job, Mr. Miller. How was the marathon?'
           }
         },
         {

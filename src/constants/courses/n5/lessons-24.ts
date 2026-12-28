@@ -651,15 +651,15 @@ export const n5Lesson24: Lesson<Bilingual> = {
             },
             dialogueGroup: 'd-24-4-1',
             speaker: {
-              name: 'ミラー',
+              name: 'トム',
               gender: 'male'
             }
           },
           {
-            ja: 'キムさんが{手|て}{伝|つだ}ってくれました。',
+            ja: 'キムさんとミラーさんが{手|て}{伝|つだ}ってくれました。',
             meaning: {
-              vi: 'Chị Kim đã giúp tôi.',
-              en: 'Ms. Kim helped me.'
+              vi: 'Chị Kim và anh Miller đã giúp tôi.',
+              en: 'Ms. Kim and Mr. Miller helped me.'
             },
             dialogueGroup: 'd-24-4-1',
             speaker: {

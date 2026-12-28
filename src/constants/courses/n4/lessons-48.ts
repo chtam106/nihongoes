@@ -242,10 +242,10 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい。アメリカの{友|とも}{達|だち}が{結|けっ}{婚|こん}{式|しき}をしますので。',
+          ja: 'はい。アメリカで{友|とも}{達|だち}の{結|けっ}{婚|こん}{式|しき}があるんです。',
           meaning: {
-            vi: 'Vâng. Bạn tôi ở Mỹ sắp lập gia đình.',
-            en: 'Yes. A friend of mine in the US is getting married.'
+            vi: 'Vâng. Bạn tôi tổ chức đám cưới ở Mỹ ạ.',
+            en: "Yes. I have a friend's wedding in the US."
           }
         },
         {
@@ -523,7 +523,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
           {
             ja: 'ええ、どうぞ。',
             meaning: {
-              vi: 'Vâng, xin mời.',
+              vi: 'Ừ, chị cứ về đi.',
               en: 'Yes, go ahead.'
             },
             dialogueGroup: 'qa-48-3-2',

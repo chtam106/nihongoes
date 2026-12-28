@@ -482,6 +482,14 @@ export const n4Lesson29: Lesson<Bilingual> = {
           }
         },
         {
+          speakerId: 'lee',
+          ja: 'はい、お{願|ねが}いします。',
+          meaning: {
+            vi: 'Vâng, nhờ anh ạ.',
+            en: 'Yes, please.'
+          }
+        },
+        {
           speakerId: 'staff',
           ja: 'ありましたよ。その{袋|ふくろ}は{今|いま}、{横|よこ}{浜|はま}{駅|えき}にあります。でも、お{皿|さら}が{割|わ}れています。',
           meaning: {
@@ -794,7 +802,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
           ja: 'すぐ{交|こう}{番|ばん}に{行|い}かないと。',
           meaning: {
             vi: 'Phải đến đồn cảnh sát ngay thôi.',
-            en: 'I have to go to the police box right away.'
+            en: 'You have to go to the police box right away.'
           },
 
           dialogueGroup: 'qa-3-29',

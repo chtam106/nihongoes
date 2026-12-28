@@ -303,10 +303,10 @@ export const n5Lesson22: Lesson<Bilingual> = {
         },
         {
           speakerId: 'agent',
-          ja: 'こちらはいかがですか？ダイニングキッチンと{和|わ}{室|しつ}があります。{家|や}{賃|ちん}は{６|ろく}{万|まん}{円|えん}です。',
+          ja: 'こちらはいかがですか？{駅|えき}から{歩|ある}いて{５|ご}{分|ふん}です。ダイニングキッチンと{和|わ}{室|しつ}があります。{家|や}{賃|ちん}は{６|ろく}{万|まん}{円|えん}です。',
           meaning: {
-            vi: 'Căn này thì sao ạ? Có bếp kết hợp phòng ăn và phòng kiểu Nhật. Tiền thuê là 60.000 yên.',
-            en: 'How about this one? It has an eat-in kitchen and a Japanese-style room. The rent is 60,000 yen.'
+            vi: 'Căn này thì sao ạ? Từ ga đi bộ mất 5 phút. Có bếp kết hợp phòng ăn và phòng kiểu Nhật. Tiền thuê là 60.000 yên.',
+            en: "How about this one? It's a 5-minute walk from the station. It has an eat-in kitchen and a Japanese-style room. The rent is 60,000 yen."
           }
         },
         {
@@ -420,10 +420,10 @@ export const n5Lesson22: Lesson<Bilingual> = {
         },
         {
           speakerId: 'kim',
-          ja: 'ええ、{私|わたし}があげたセーターです。あそこでいっしょに{話|はな}しましょうか？',
+          ja: 'ええ、{私|わたし}があげたセーターです。あそこで{兄|あに}といっしょに{話|はな}しましょうか？',
           meaning: {
-            vi: 'Vâng, áo tôi tặng đấy. Mình ra đằng kia nói chuyện nhé?',
-            en: "Yes, it's a sweater I gave him. Shall we go over there and talk together?"
+            vi: 'Vâng, áo tôi tặng đấy. Mình ra đằng kia nói chuyện với anh ấy nhé?',
+            en: "Yes, it's a sweater I gave him. Shall we go over there and talk with him?"
           }
         },
         {

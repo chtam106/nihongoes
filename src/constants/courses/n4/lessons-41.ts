@@ -450,11 +450,6 @@ export const n4Lesson41: Lesson<Bilingual> = {
           id: 'suzuki',
           name: '鈴木',
           gender: 'male'
-        },
-        {
-          id: 'izumi',
-          name: 'イズミ',
-          gender: 'female'
         }
       ],
       lines: [
@@ -476,26 +471,26 @@ export const n4Lesson41: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{続|つづ}いて、ゲストの{方|かた}から{一|ひと}{言|こと}お{願|ねが}いします。',
+          ja: '{次|つぎ}に、{鈴|すず}{木|き}さん、{一|ひと}{言|こと}お{願|ねが}いします。',
           meaning: {
-            vi: 'Tiếp theo xin mời các vị khách phát biểu đôi lời chúc mừng.',
-            en: 'Next, we would like to ask our guests to say a few words.'
+            vi: 'Tiếp theo, xin mời anh Suzuki phát biểu đôi lời.',
+            en: 'Next, Mr. Suzuki, would you please say a few words?'
           }
         },
         {
           speakerId: 'suzuki',
-          ja: '{去|きょ}{年|ねん}の{夏|なつ}、ワット{先|せん}{生|せい}に{英|えい}{語|ご}を{教|おし}えていただきました。{授|じゅ}{業|ぎょう}はとても{楽|たの}しく、{実|じつ}はイズミさんも{同|おな}じクラスだったんです。',
+          ja: '{去|きょ}{年|ねん}の{夏|なつ}、ワット{先|せん}{生|せい}に{英|えい}{語|ご}を{教|おし}えていただきました。{授|じゅ}{業|ぎょう}はとても{楽|たの}しかったです。{実|じつ}は、イズミさんも{同|おな}じクラスだったんです。',
           meaning: {
-            vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng cùng lớp.',
-            en: 'Last summer, Professor Watt taught me English. The classes were a lot of fun, and actually, Izumi was in the same class.'
+            vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng học cùng lớp với tôi đấy.',
+            en: 'Last summer, Professor Watt taught me English. The classes were a lot of fun. Actually, Izumi was in the same class.'
           }
         },
         {
           speakerId: 'suzuki',
-          ja: '{先|せん}{生|せい}は{整|せい}{理|り}の{本|ほん}もくださいました。{研|けん}{究|きゅう}{室|しつ}はいつもきれいですから、きっとお{宅|たく}も{素|す}{敵|てき}だと{思|おも}います。',
+          ja: '{先|せん}{生|せい}が{書|か}いた{整|せい}{理|り}の{本|ほん}もくださいました。{先|せん}{生|せい}の{研|けん}{究|きゅう}{室|しつ}はいつもきれいですから、きっとお{宅|たく}もきれいだと{思|おも}います。',
           meaning: {
-            vi: 'Thầy còn tặng tôi cuốn sách về sắp xếp. Phòng nghiên cứu lúc nào cũng sạch sẽ, chắc nhà hai người cũng tuyệt lắm.',
-            en: "He also gave me his book on organizing. His office is always clean, so I'm sure your home is wonderful too."
+            vi: 'Thầy còn tặng tôi cuốn sách thầy viết về cách sắp xếp đồ đạc. Phòng nghiên cứu của thầy lúc nào cũng gọn gàng, sạch sẽ nên tôi nghĩ chắc nhà hai người cũng vậy.',
+            en: "He also gave me the book he wrote on organizing. His office is always clean, so I'm sure your home is too."
           }
         },
         {

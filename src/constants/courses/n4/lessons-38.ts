@@ -415,26 +415,26 @@ export const n4Lesson38: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'staff',
-          ja: 'ワット{先|せん}{生|せい}、こちら{回|かい}{覧|らん}です。',
+          ja: 'ワット{先|せん}{生|せい}、{回|かい}{覧|らん}です。はんこをお{願|ねが}いします。',
           meaning: {
-            vi: 'Thầy Watt, đây là tập thông báo.',
-            en: 'Professor Watt, here is the circular.'
+            vi: 'Thầy Watt ơi, có tập thông báo ạ. Nhờ thầy đóng dấu giúp tôi ạ.',
+            en: 'Professor Watt, here is the circular. Could you stamp it with your seal, please?'
           }
         },
         {
           speakerId: 'watt',
-          ja: 'あ、どうも。はんこを{押|お}すのを{手|て}{伝|つだ}ってください。',
+          ja: 'あ、どうも。……はい、{押|お}しました。',
           meaning: {
-            vi: 'Ờ, cảm ơn chị. Chị giúp tôi đóng dấu nhé.',
-            en: 'Oh, thanks. Please help me stamp it with my seal.'
+            vi: 'À, cảm ơn chị. ... Đây, tôi đóng dấu rồi.',
+            en: "Oh, thanks. ... There, I've stamped it."
           }
         },
         {
           speakerId: 'staff',
-          ja: '{研|けん}{究|きゅう}{室|しつ}はいつもきれいですね。{整|せい}{理|り}するのがお{上|じょう}{手|ず}ですね。',
+          ja: 'ありがとうございます。{研|けん}{究|きゅう}{室|しつ}はいつもきれいですね。{整|せい}{理|り}するのが{上|じょう}{手|ず}ですね。',
           meaning: {
-            vi: 'Phòng nghiên cứu lúc nào cũng ngăn nắp. Thầy khéo sắp xếp nhỉ.',
-            en: "Your office is always neat. You're good at organizing, aren't you?"
+            vi: 'Cảm ơn thầy. Phòng nghiên cứu lúc nào cũng ngăn nắp. Thầy khéo sắp xếp nhỉ.',
+            en: "Thank you. Your office is always neat. You're good at organizing, aren't you?"
           }
         },
         {
@@ -447,18 +447,26 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: '「{上|じょう}{手|ず}な{整|せい}{理|り}の{方|ほう}{法|ほう}」という{本|ほん}を{書|か}いたそうですね。',
+          ja: 'あ、「{上|じょう}{手|ず}な{整|せい}{理|り}の{方|ほう}{法|ほう}」という{本|ほん}を{書|か}いたのは、{先|せん}{生|せい}ですか？',
           meaning: {
-            vi: 'Nghe nói thầy đã viết cuốn "Phương pháp sắp xếp khéo léo".',
-            en: 'I hear you wrote a book called "How to Organize Things Well."'
+            vi: 'A, thầy là người viết cuốn "Phương pháp sắp xếp khéo léo" ạ?',
+            en: 'Oh, are you the one who wrote the book "How to Organize Things Well"?'
           }
         },
         {
           speakerId: 'watt',
-          ja: 'ええ。よかったら、{１冊|いっさつ}{差|さ}し{上|あ}げますよ。',
+          ja: 'ええ、そうです。よかったら、{１冊|いっさつ}どうぞ。',
           meaning: {
-            vi: 'Vâng. Nếu chị thích tôi tặng chị một quyển nhé.',
-            en: "Yes. I'll give you a copy if you like."
+            vi: 'Vâng, đúng rồi. Nếu chị thích thì tôi tặng chị một quyển.',
+            en: 'Yes, I am. Please take a copy if you like.'
+          }
+        },
+        {
+          speakerId: 'staff',
+          ja: 'いいんですか？ありがとうございます。',
+          meaning: {
+            vi: 'Thật ạ? Cảm ơn thầy.',
+            en: 'Are you sure? Thank you very much.'
           }
         }
       ]

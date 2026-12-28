@@ -487,6 +487,14 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
+          speakerId: 'staff',
+          ja: '{最|さい}{後|ご}に、「{確|かく}{認|にん}」ボタンを{押|お}してください。',
+          meaning: {
+            vi: 'Cuối cùng, anh bấm nút Xác nhận nhé.',
+            en: 'Finally, please press the "Confirm" button.'
+          }
+        },
+        {
           speakerId: 'alex',
           ja: '「{確|かく}{認|にん}」ボタンはどれですか？',
           meaning: {
@@ -496,10 +504,10 @@ export const n5Lesson16: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: 'この{緑|みどり}のボタンです。{最|さい}{後|ご}に{押|お}してください。',
+          ja: 'この{緑|みどり}のボタンです。',
           meaning: {
-            vi: 'Là nút màu xanh lá này. Cuối cùng anh bấm nút này nhé.',
-            en: "It's this green button. Please press it last."
+            vi: 'Là nút màu xanh lá này ạ.',
+            en: "It's this green button."
           }
         },
         {
@@ -602,22 +610,6 @@ export const n5Lesson16: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'yuki',
-          ja: 'トムさんは{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}ですね。すごいですね。',
-          meaning: {
-            vi: 'Tom giỏi tiếng Nhật nhỉ. Đáng nể thật!',
-            en: "Your Japanese is good, Tom. That's amazing!"
-          }
-        },
-        {
-          speakerId: 'tom',
-          ja: 'いいえ、まだまだです。',
-          meaning: {
-            vi: 'Không, tôi còn kém lắm.',
-            en: 'No, I still have a long way to go.'
-          }
-        },
-        {
-          speakerId: 'yuki',
           ja: '{雪|ゆき}{祭|まつ}りはどうでしたか？',
           meaning: {
             vi: 'Lễ hội tuyết thế nào?',
@@ -626,10 +618,26 @@ export const n5Lesson16: Lesson<Bilingual> = {
         },
         {
           speakerId: 'tom',
-          ja: 'とてもきれいでした。これは{友|とも}{達|だち}の{写|しゃ}{真|しん}です。マリアさんもいますよ。',
+          ja: 'とてもきれいでした。いろいろな{人|ひと}と{日|に}{本|ほん}{語|ご}で{話|はな}しました。',
           meaning: {
-            vi: 'Đẹp lắm. Đây là ảnh bạn bè tôi. Có cả chị Maria nữa.',
-            en: 'It was very beautiful. This is a photo of my friends. Maria is in it too.'
+            vi: 'Đẹp lắm. Tôi đã nói chuyện bằng tiếng Nhật với nhiều người.',
+            en: 'It was very beautiful. I talked with all kinds of people in Japanese.'
+          }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'トムさんは{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}ですね。すごいですね。',
+          meaning: {
+            vi: 'Tom giỏi tiếng Nhật nhỉ. Đáng nể thật!',
+            en: "Your Japanese is good, Tom. That's amazing!"
+          }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'いいえ、まだまだです。あ、{雪|ゆき}{祭|まつ}りで{友|とも}{達|だち}と{写|しゃ}{真|しん}を{撮|と}りました。これです。マリアさんもいますよ。',
+          meaning: {
+            vi: 'Không, tôi còn kém lắm. À, ở lễ hội tuyết tôi có chụp ảnh với bạn bè. Ảnh đây. Có cả chị Maria nữa.',
+            en: 'No, I still have a long way to go. Oh, I took a photo with my friends at the Snow Festival. Here it is. Maria is in it too.'
           }
         },
         {

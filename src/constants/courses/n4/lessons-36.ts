@@ -346,26 +346,26 @@ export const n4Lesson36: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{毎|まい}{日|にち}、{何|なに}か{特|とく}{別|べつ}なことをされていますか？',
+          ja: '{毎|まい}{日|にち}、{何|なに}か{特|とく}{別|べつ}なことをしていらっしゃいますか？',
           meaning: {
-            vi: 'Bà có làm điều gì đặc biệt mỗi ngày không?',
+            vi: 'Hằng ngày bà có làm điều gì đặc biệt không ạ?',
             en: 'Do you do anything special every day?'
           }
         },
         {
           speakerId: 'yone',
-          ja: '{毎|まい}{日|にち}{運|うん}{動|どう}するようにしています。{水|すい}{泳|えい}や{剣|けん}{道|どう}などです。',
+          ja: '{毎|まい}{日|にち}{運|うん}{動|どう}するようにしています。{水|すい}{泳|えい}や{剣|けん}{道|どう}などです。{最|さい}{近|きん}、{５００|ごひゃく}メートル{泳|およ}げるようになりました。',
           meaning: {
-            vi: 'Tôi cố gắng vận động mỗi ngày. Bơi, kiếm đạo, v.v.',
-            en: 'I make an effort to exercise every day. I do swimming, kendo and so on.'
+            vi: 'Tôi cố gắng vận động mỗi ngày, chẳng hạn như bơi, tập kiếm đạo. Gần đây tôi đã bơi được 500 mét rồi.',
+            en: 'I make an effort to exercise every day. I do swimming, kendo and so on. Recently I became able to swim 500 meters.'
           }
         },
         {
           speakerId: 'host',
-          ja: '{最|さい}{近|きん}、{５００|ごひゃく}メートル{泳|およ}げるようになりました。',
+          ja: 'すごいですね。{食|しょく}{事|じ}はどうですか？',
           meaning: {
-            vi: 'Gần đây bà đã có thể bơi xa được 500 mét.',
-            en: 'Recently you became able to swim 500 meters.'
+            vi: 'Bà giỏi quá! Thế còn chuyện ăn uống thì sao ạ?',
+            en: "That's amazing. And how about your meals?"
           }
         },
         {
@@ -378,18 +378,26 @@ export const n4Lesson36: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{本|ほん}{当|とう}にすごいですね。{来|らい}{年|ねん}フランスへ{行|い}くんですか？',
+          ja: 'いいですね。これから、チャレンジしたいことはありますか？',
           meaning: {
-            vi: 'Thật đáng khâm phục. Sang năm bà định đi đến Pháp à?',
-            en: "That's really amazing. Are you going to France next year?"
+            vi: 'Hay quá. Sắp tới có điều gì bà muốn thử sức không ạ?',
+            en: "That's great. Is there anything you want to take on next?"
           }
         },
         {
           speakerId: 'yone',
-          ja: 'はい。フランス{語|ご}が{話|はな}せるように{勉|べん}{強|きょう}しています。「チャレンジする{気|き}{持|も}ち」が{大|たい}{切|せつ}です。',
+          ja: 'はい。{来|らい}{年|ねん}、フランスへ{行|い}こうと{思|おも}っています。フランス{語|ご}が{話|はな}せるように{勉|べん}{強|きょう}しています。「チャレンジする{気|き}{持|も}ち」が{大|たい}{切|せつ}です。',
           meaning: {
-            vi: 'Vâng. Tôi đang học để nói được tiếng Pháp. Tinh thần "cái gì cũng thử làm" rất quan trọng.',
-            en: "Yes. I'm studying so that I can speak French. Being willing to try new things is important."
+            vi: 'Có chứ. Sang năm tôi định đi Pháp. Tôi đang học để nói được tiếng Pháp. Tinh thần "cái gì cũng thử làm" rất quan trọng.',
+            en: "Yes. I'm planning to go to France next year. I'm studying so that I can speak French. Being willing to try new things is important."
+          }
+        },
+        {
+          speakerId: 'host',
+          ja: 'すばらしいですね。{今日|きょう}はどうもありがとうございました。',
+          meaning: {
+            vi: 'Tuyệt vời quá. Hôm nay xin cảm ơn bà rất nhiều ạ.',
+            en: "That's wonderful. Thank you very much for joining us today."
           }
         }
       ]

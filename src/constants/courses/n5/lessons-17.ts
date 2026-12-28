@@ -560,10 +560,10 @@ export const n5Lesson17: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lin',
-          ja: 'そうですか。じゃ、{私|わたし}は{薬|くすり}を{持|も}って{行|い}きます。',
+          ja: 'そうですか。じゃ、{私|わたし}は{果|くだ}{物|もの}を{持|も}って{行|い}きます。',
           meaning: {
-            vi: 'Vậy à. Thế tôi mang thuốc sang cho anh ấy.',
-            en: "I see. Then I'll take him some medicine."
+            vi: 'Vậy à. Thế tôi mang hoa quả sang cho anh ấy.',
+            en: "I see. Then I'll take him some fruit."
           }
         }
       ]
