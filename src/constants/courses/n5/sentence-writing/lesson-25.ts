@@ -15,10 +15,10 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Nếu chuyển công tác, tôi sẽ đến Osaka.',
-            en: "If I'm transferred, I'll go to Osaka."
+            vi: 'Nếu trời đẹp thì tôi sẽ đi biển.',
+            en: "If the weather is nice, I'll go to the beach."
           },
-          ja: '{転|てん}{勤|きん}したら、{大|おお}{阪|さか}へ{行|い}きます。'
+          ja: '{天|てん}{気|き}がよかったら、{海|うみ}へ{行|い}きます。'
         }
       ]
     },
@@ -110,7 +110,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Giấc mơ của tôi là đi du học.',
+            vi: 'Ước mơ của tôi là đi du học.',
             en: 'My dream is to study abroad.'
           },
           ja: '{私|わたし}の{夢|ゆめ}は{留|りゅう}{学|がく}することです。'
@@ -128,7 +128,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Cảm ơn anh/chị đã giúp đỡ tôi rất nhiều.',
+        vi: 'Cảm ơn anh/chị đã giúp đỡ tôi rất nhiều. (nói khi chia tay)',
         en: 'Thank you for all your help. (said when parting)'
       },
       ja: 'いろいろお{世|せ}{話|わ}になりました。'

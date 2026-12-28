@@ -1082,7 +1082,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           after: 'でごはんを{食|た}べますか？」「はしで{食|た}べます。」',
           distractors: ['だれ', 'どこ', 'いつ'],
           meaning: {
-            vi: 'Bạn ăn cơm bằng gì? - Tôi ăn bằng đũa.',
+            vi: 'Anh/Chị ăn cơm bằng gì? - Tôi ăn bằng đũa.',
             en: 'What do you eat rice with? - I eat it with chopsticks.'
           }
         },
@@ -1466,21 +1466,21 @@ export const n5Lesson7: Lesson<Bilingual> = {
         {
           ja: 'もう{手|て}{紙|がみ}を{書|か}きましたか？',
           meaning: {
-            vi: 'Bạn đã viết thư chưa?',
+            vi: 'Anh/Chị đã viết thư chưa?',
             en: 'Have you written the letter yet?'
           }
         },
         {
           ja: 'はい、もう{書|か}きました。',
           meaning: {
-            vi: 'Rồi, tôi viết rồi. (trả lời câu "Bạn đã viết thư chưa?")',
+            vi: 'Rồi, tôi viết rồi. (trả lời câu "Anh/Chị đã viết thư chưa?")',
             en: 'Yes, I have already written it. (answer to "Have you written the letter yet?")'
           }
         },
         {
           ja: 'いいえ、まだです。',
           meaning: {
-            vi: 'Chưa. (trả lời câu "Bạn đã viết thư chưa?")',
+            vi: 'Chưa. (trả lời câu "Anh/Chị đã viết thư chưa?")',
             en: 'No, not yet. (answer to "Have you written the letter yet?")'
           }
         }
@@ -1512,7 +1512,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           after: 'です。」',
           distractors: ['もう', 'いつも', '{時|とき}{々|どき}'],
           meaning: {
-            vi: 'Bạn đã mua vé chưa? - Chưa.',
+            vi: 'Anh/Chị đã mua vé chưa? - Chưa.',
             en: 'Have you bought the ticket yet? - No, not yet.'
           }
         }
@@ -1628,7 +1628,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           after: 'いかがですか？',
           distractors: ['と', 'に', 'で'],
           meaning: {
-            vi: 'Bạn dùng trà nhé? (câu đầy đủ, không lược trợ từ)',
+            vi: 'Anh/Chị dùng trà nhé? (câu đầy đủ, không lược trợ từ)',
             en: 'Would you like some tea? (the full sentence, no particle dropped)'
           }
         },
@@ -1638,7 +1638,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           after: '{書|か}きますか？',
           distractors: ['へ', 'に', 'で'],
           meaning: {
-            vi: 'Bạn có viết thiếp mừng năm mới không? (câu đầy đủ, không lược trợ từ)',
+            vi: 'Anh/Chị có viết thiếp mừng năm mới không? (câu đầy đủ, không lược trợ từ)',
             en: "Do you write New Year's cards? (the full sentence, no particle dropped)"
           }
         }
@@ -1664,7 +1664,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           ja: 'お{茶|ちゃ}はいかがですか？',
           display: 'お{茶|ちゃ}〔は〕いかがですか？',
           meaning: {
-            vi: 'Bạn dùng trà nhé?',
+            vi: 'Anh/Chị dùng trà nhé?',
             en: 'Would you like some tea?'
           }
         },
@@ -1672,7 +1672,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           ja: '{年|ねん}{賀|が}{状|じょう}を{書|か}きますか？',
           display: '{年|ねん}{賀|が}{状|じょう}〔を〕{書|か}きますか？',
           meaning: {
-            vi: 'Bạn có viết thiếp mừng năm mới không?',
+            vi: 'Anh/Chị có viết thiếp mừng năm mới không?',
             en: "Do you write New Year's cards?"
           }
         }

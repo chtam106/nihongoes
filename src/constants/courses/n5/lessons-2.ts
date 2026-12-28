@@ -426,7 +426,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'expression',
       meaning: {
-        vi: 'Mời bạn. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)',
+        vi: 'Mời anh/chị. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)',
         en: 'Here you are. / Please, go ahead. (when inviting someone to do something, handing something over, ...)'
       }
     },
@@ -1006,7 +1006,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
           after: 'ですか？',
           distractors: ['だれ', 'どなた', 'おいくつ'],
           meaning: {
-            vi: 'Bạn tên là gì?',
+            vi: 'Anh/Chị tên là gì?',
             en: 'What is your name?'
           }
         }
@@ -1328,7 +1328,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
           after: '{名|な}{前|まえ}は{何|なん}ですか？',
           distractors: ['ご', 'の', 'も'],
           meaning: {
-            vi: 'Bạn tên là gì?',
+            vi: 'Anh/Chị tên là gì?',
             en: 'What is your name?'
           }
         },
@@ -1469,7 +1469,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
         {
           ja: 'はじめまして。',
           meaning: {
-            vi: 'Rất vui được gặp bạn. Dùng khi lần đầu gặp ai đó.',
+            vi: 'Rất vui được gặp anh/chị. Dùng khi lần đầu gặp ai đó.',
             en: 'Nice to meet you. Said when meeting someone for the first time.'
           },
           note: {

@@ -879,28 +879,28 @@ export const n5Lesson4: Lesson<Bilingual> = {
         {
           ja: 'あした{働|はたら}きますか？',
           meaning: {
-            vi: 'Ngày mai bạn có làm việc không?',
+            vi: 'Ngày mai anh/chị có làm việc không?',
             en: 'Will you work tomorrow?'
           }
         },
         {
           ja: 'きのう{働|はたら}きましたか？',
           meaning: {
-            vi: 'Hôm qua bạn có làm việc không?',
+            vi: 'Hôm qua anh/chị có làm việc không?',
             en: 'Did you work yesterday?'
           }
         },
         {
           ja: 'はい、{働|はたら}きます。',
           meaning: {
-            vi: 'Có, tôi có làm việc. (trả lời câu "Ngày mai bạn có làm việc không?")',
+            vi: 'Có, tôi có làm việc. (trả lời câu "Ngày mai anh/chị có làm việc không?")',
             en: 'Yes, I will. (answer to "Will you work tomorrow?")'
           }
         },
         {
           ja: 'いいえ、{働|はたら}きませんでした。',
           meaning: {
-            vi: 'Không, tôi không làm việc. (trả lời câu "Hôm qua bạn có làm việc không?")',
+            vi: 'Không, tôi không làm việc. (trả lời câu "Hôm qua anh/chị có làm việc không?")',
             en: 'No, I didn\'t. (answer to "Did you work yesterday?")'
           }
         }
@@ -912,7 +912,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
           after: '',
           distractors: ['ますか？', 'ました。', 'ませんでした。'],
           meaning: {
-            vi: 'Hôm qua bạn có học không?',
+            vi: 'Hôm qua anh/chị có học không?',
             en: 'Did you study yesterday?'
           }
         },
@@ -926,7 +926,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
             '{何|なん}{曜|よう}{日|び}に'
           ],
           meaning: {
-            vi: 'Mỗi sáng bạn dậy lúc mấy giờ?',
+            vi: 'Mỗi sáng anh/chị dậy lúc mấy giờ?',
             en: 'What time do you get up every morning?'
           }
         },
@@ -936,7 +936,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
           after: '',
           distractors: ['ます。', 'ましたか？', 'ません。'],
           meaning: {
-            vi: 'Ngày mai bạn có làm việc không?',
+            vi: 'Ngày mai anh/chị có làm việc không?',
             en: 'Will you work tomorrow?'
           }
         }

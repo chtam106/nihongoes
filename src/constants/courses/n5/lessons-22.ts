@@ -18,16 +18,16 @@ export const n5Lesson22: Lesson<Bilingual> = {
       word: '{着|き}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mặc (áo sơ mi, áo khoác, com lê: シャツを～)',
-        en: 'to put on, to wear (a shirt, a coat, a suit: シャツを～)'
+        vi: 'mặc (áo sơ mi, áo khoác, com lê, ...) (シャツを～: mặc áo sơ mi)',
+        en: 'to put on, to wear (a shirt, a coat, a suit, ...) (シャツを～: put on a shirt)'
       }
     },
     {
       word: 'はきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đi (giày, tất), mặc (quần, váy): 靴を～',
-        en: 'to put on, to wear (shoes, socks, pants, a skirt: 靴を～)'
+        vi: 'đi (giày, tất, ...), mặc (quần, váy, ...) (靴を～: đi giày)',
+        en: 'to put on, to wear (shoes, socks, pants, a skirt, ...) (靴を～: put on shoes)'
       }
     },
     {
@@ -202,8 +202,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
       word: '{探|さが}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tìm (đồ, người, nhà)',
-        en: 'to look for (a thing, a person, a home)'
+        vi: 'tìm (đồ, người, nhà, ...)',
+        en: 'to look for (a thing, a person, a home, ...)'
       }
     },
     {
@@ -252,15 +252,15 @@ export const n5Lesson22: Lesson<Bilingual> = {
       word: 'えーと',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'À, ừm... (nói lấp chỗ trống khi đang nghĩ)',
-        en: 'Um, let me see... (fills a pause while you think)'
+        vi: 'À, ừm... (nói khi đang nghĩ, cách viết khác của ええと)',
+        en: 'Um, let me see... (said while thinking, another spelling of ええと)'
       }
     },
     {
       word: 'お{探|さが}しですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/chị đang tìm gì đó phải không ạ? (nhân viên nói rất lịch sự với khách, học cả câu)',
+        vi: 'Anh/Chị đang tìm gì đó phải không ạ? (nhân viên nói rất lịch sự với khách, học cả câu)',
         en: 'Are you looking for something? (very polite, said by staff to customers; learn it as a whole phrase)'
       }
     }
@@ -546,7 +546,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       pattern: 'Relative clause (plain form ＋ N)',
       flashcardSentences: [
         {
-          ja: '{駅|えき}の{前|まえ}にある{店|みせ}で{買|か}いました。',
+          ja: 'これは{駅|えき}の{前|まえ}にある{店|みせ}で{買|か}いました。',
           meaning: {
             vi: 'Cái này tôi mua ở cửa hàng trước nhà ga.',
             en: 'I bought this at the shop in front of the station.'
@@ -863,7 +863,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
           before: 'そろそろ{帰|かえ}り',
           answer: 'ましょうか',
           after: '？',
-          distractors: ['ましょう', 'ましたか', 'ませんでしたか'],
+          distractors: ['たいですか', 'ましたか', 'ませんでしたか'],
           meaning: {
             vi: 'Mình về thôi nhỉ? (hỏi ý người nghe)',
             en: 'Shall we head home? (asking what the listener thinks)'
@@ -880,13 +880,14 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{駅|えき}までタクシーで{行|い}き',
-          answer: 'ましょうか',
-          after: '？',
-          distractors: ['ましょう', 'ましたか', 'ませんでしたか'],
+          before:
+            '「{駅|えき}までタクシーで{行|い}きましょうか？」「{近|ちか}いですから、{歩|ある}いて{行|い}き',
+          answer: 'ましょう',
+          after: '。」',
+          distractors: ['ました', 'ましたか', 'ませんでした'],
           meaning: {
-            vi: 'Mình đi taxi đến ga nhé? (hỏi ý người nghe)',
-            en: 'Shall we take a taxi to the station? (asking what the listener thinks)'
+            vi: 'Mình đi taxi đến ga nhé? - Gần mà, mình đi bộ đi.',
+            en: "Shall we take a taxi to the station? - It's close, so let's walk."
           }
         }
       ],

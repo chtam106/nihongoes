@@ -28,7 +28,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh/chị biết tiếng Anh không?',
+            vi: 'Anh/Chị có biết tiếng Anh không? (dùng できます)',
             en: 'Can you speak English? (use できます)'
           },
           ja: '{英|えい}{語|ご}ができますか？'
@@ -105,10 +105,10 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi rất muốn cưỡi ngựa.',
-            en: "I'd really love to ride a horse. (use ぜひ)"
+            vi: 'Tôi rất muốn đọc quyển sách này. (dùng ぜひ)',
+            en: "I'd really love to read this book. (use ぜひ)"
           },
-          ja: 'ぜひ{馬|うま}に{乗|の}りたいです。'
+          ja: 'ぜひこの{本|ほん}を{読|よ}みたいです。'
         },
         {
           prompt: {
@@ -123,17 +123,10 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Thế á! (biểu thị sự ngạc nhiên)',
-        en: 'Oh, wow! (shows surprise)'
+        vi: 'Thế á! Chuyện đó thú vị thật nhỉ.',
+        en: "Oh, wow! That's interesting, isn't it?"
       },
-      ja: 'へえ。'
-    },
-    {
-      prompt: {
-        vi: 'Chuyện đó thú vị thật nhỉ.',
-        en: "That's interesting, isn't it?"
-      },
-      ja: 'それは{面|おも}{白|しろ}いですね。'
+      ja: 'へえ、それは{面|おも}{白|しろ}いですね。'
     },
     {
       prompt: {

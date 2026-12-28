@@ -58,16 +58,16 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: '～{君|くん}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'cậu ~, anh ~ (gắn sau tên con trai, thân mật hơn ～さん)',
-        en: "(suffix added after a boy's or man's name, more casual than ～さん)"
+        vi: 'cậu ~, anh ~ (gắn sau tên nam giới ngang hàng hoặc nhỏ tuổi hơn, thân mật hơn ～さん)',
+        en: '(suffix added after the name of a boy or man your age or younger, more casual than ～さん)'
       }
     },
     {
       word: 'うん',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'ừ (thân mật)',
-        en: 'yeah, yes (casual)'
+        vi: 'ừ (với bạn thân, người nhà, thân mật hơn ええ)',
+        en: 'yeah, yes (with close friends and family, more casual than ええ)'
       }
     },
     {
@@ -122,16 +122,16 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: '{初|はじ}め',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'phần đầu, lúc đầu',
-        en: 'the beginning'
+        vi: 'phần đầu, lúc đầu (来月の～: đầu tháng sau)',
+        en: 'the beginning (来月の～: the beginning of next month)'
       }
     },
     {
       word: '{終|お}わり',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'phần cuối, lúc cuối',
-        en: 'the end'
+        vi: 'phần cuối, lúc kết thúc (来月の～: cuối tháng sau)',
+        en: 'the end (来月の～: the end of next month)'
       }
     },
     {
@@ -193,11 +193,11 @@ export const n5Lesson20: Lesson<Bilingual> = {
     },
     {
       word: 'いろいろ',
-      partOfSpeech: 'adjective',
+      partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'nhiều thứ, đủ loại',
-        en: 'various things, all kinds'
+        vi: 'nhiều thứ, nhiều chuyện (đi với động từ, không thêm な)',
+        en: 'many things, all sorts of things (used with a verb, without な)'
       }
     }
   ],
@@ -329,7 +329,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
         },
         {
           speakerId: 'tanaka',
-          ja: '{僕|ぼく}もこの{間|あいだ}{行|い}った。{韓|かん}{国|こく}の{本|ほん}{持|も}ってるけど、{読|よ}む？',
+          ja: '{僕|ぼく}もこの{間|あいだ}、{行|い}った。{韓|かん}{国|こく}の{本|ほん}{持|も}ってるけど、{読|よ}む？',
           meaning: {
             vi: 'Hôm nọ tớ cũng đi. Tớ có sách về Hàn Quốc, cậu đọc không?',
             en: 'I went there the other day too. I have a book about South Korea. Do you want to read it?'
@@ -509,7 +509,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
           before: '「その{本|ほん}、おもしろい？」「ううん、あまり',
           answer: 'おもしろくない',
           after: '。」',
-          distractors: ['おもしろくないだ', 'おもしろいじゃない', 'おもしろくなかった'],
+          distractors: ['おもしろくないだ', 'おもしろいじゃない', 'おもしろい'],
           meaning: {
             vi: 'Quyển sách đó có hay không? - Không, không hay lắm. (nói thân mật)',
             en: "Is that book interesting? - No, it's not very interesting. (casual)"
@@ -744,8 +744,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi thân mật thì không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？).\nTrả lời bằng うん (ừ) hoặc ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe cứng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).\nĐộng từ thể ない lên giọng ở cuối câu thường là lời rủ cùng làm ({食|た}べない？: ăn không?). Khi nói lịch sự thì dùng ～ませんか. Chỉ việc nào hai người có thể cùng làm thì câu mới là lời rủ. Còn わからない？ (không hiểu à?), いない？ (không có ở đó à?) hay tính từ như {寒|さむ}くない？ (không lạnh à?) thì chỉ là câu hỏi.\nKhi hỏi về điều mình vừa thấy hay vừa nghe, hoặc muốn người kia giải thích, thêm の sau thể thường và lên giọng ở cuối câu ({国|くに}へ {帰|かえ}るの？, どうするの？). Với danh từ và tính từ な thì thêm な trước の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). Đây là cách nói thân mật của ～んですか, bài 26 sẽ học kỹ.\nNhờ thân mật thì bỏ ください, chỉ dùng thể て: ちょっと {手|て}{伝|つだ}って (giúp tớ một chút).',
-          en: "In a casual question, do not add か. Just raise your voice at the end. With nouns and な-adjectives, drop だ as well ({暇|ひま}？).\nAnswer with うん (yeah) or ううん (no) and the plain form. With nouns and な-adjectives, a bare だ sounds stiff, so people usually drop it or add よ (うん、{暇|ひま}だよ).\nA verb in the ない form with a rising voice is usually an invitation to do something together ({食|た}べない？: want to eat?). In polite speech, use ～ませんか. It is only an invitation when it is something the two of you can do together. わからない？ (don't you understand?), いない？ (isn't he there?) and adjectives such as {寒|さむ}くない？ (isn't it cold?) are just questions.\nTo ask about something you have just seen or heard, or to ask for an explanation, add の after the plain form and raise your voice at the end ({国|くに}へ {帰|かえ}るの？, どうするの？). With nouns and な-adjectives, add な before の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). This is the casual version of ～んですか, which Lesson 26 covers in detail.\nTo ask a favor casually, drop ください and use just the て form: ちょっと {手|て}{伝|つだ}って (give me a hand)."
+          vi: 'Hỏi thân mật thì không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？).\nTrả lời bằng うん (ừ) hoặc ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe cứng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).\nĐộng từ thể ない lên giọng ở cuối câu thường là lời rủ cùng làm ({食|た}べない？: ăn không?). Khi nói lịch sự thì dùng ～ませんか. Câu chỉ thành lời rủ khi nói về việc hai người có thể làm cùng nhau. Còn わからない？ (không hiểu à?), いない？ (không có ở đó à?) hay tính từ như {寒|さむ}くない？ (không lạnh à?) thì chỉ là câu hỏi.\nKhi hỏi về điều mình vừa thấy hay vừa nghe, hoặc muốn người kia giải thích, thêm の sau thể thường và lên giọng ở cuối câu ({国|くに}へ {帰|かえ}るの？, どうするの？). Với danh từ và tính từ な thì thêm な trước の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). Đây là cách nói thân mật của ～んですか, bài 26 sẽ học kỹ.\nNhờ thân mật thì bỏ ください, chỉ dùng thể て: ちょっと {手|て}{伝|つだ}って (giúp tớ một chút).',
+          en: "In a casual question, do not add か. Just raise your voice at the end. With nouns and な-adjectives, drop だ as well ({暇|ひま}？).\nAnswer with うん (yeah) or ううん (no) and the plain form. With nouns and な-adjectives, a bare だ sounds stiff, so people usually drop it or add よ (うん、{暇|ひま}だよ).\nA verb in the ない form with a rising voice is usually an invitation to do something together ({食|た}べない？: want to eat?). In polite speech, use ～ませんか. The question is only an invitation when it is about something the two of you can do together. わからない？ (don't you understand?), いない？ (isn't he there?) and adjectives such as {寒|さむ}くない？ (isn't it cold?) are just questions.\nTo ask about something you have just seen or heard, or to ask for an explanation, add の after the plain form and raise your voice at the end ({国|くに}へ {帰|かえ}るの？, どうするの？). With nouns and な-adjectives, add な before の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). This is the casual version of ～んですか, which Lesson 26 covers in detail.\nTo ask a favor casually, drop ください and use just the て form: ちょっと {手|て}{伝|つだ}って (give me a hand)."
         },
 
         examples: [
@@ -935,13 +935,13 @@ export const n5Lesson20: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{忙|いそが}しい',
-          answer: 'けど',
-          after: '、{楽|たの}しい。',
-          distractors: ['から', 'だけど', 'と'],
+          before: '{時|じ}{間|かん}は',
+          answer: 'ない',
+          after: 'けど、{行|い}きたい。',
+          distractors: ['ないだ', 'あらない', 'ありない'],
           meaning: {
-            vi: 'Bận nhưng vui. (nói thân mật)',
-            en: "I'm busy, but it's fun. (casual)"
+            vi: 'Không có thời gian nhưng tôi muốn đi. (nói thân mật)',
+            en: "I don't have time, but I want to go. (casual)"
           }
         },
         {

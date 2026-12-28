@@ -36,7 +36,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Alex nói: "Anh cẩn thận nhé."',
+            vi: 'Anh Alex nói: "Cẩn thận nhé."',
             en: 'Alex said, "Please be careful."'
           },
           ja: 'アレックスさんは「{気|き}をつけてください」と{言|い}いました。'
@@ -48,7 +48,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bạn thích truyện tranh đúng không?',
+            vi: 'Anh/Chị thích truyện tranh đúng không?',
             en: 'You like manga, right?'
           },
           ja: 'マンガが{好|す}きでしょう？'
@@ -74,10 +74,10 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Ngày mai ở trường có bài thi.',
-            en: "There's an exam at school tomorrow."
+            vi: 'Ngày mai ở trường có bài kiểm tra.',
+            en: "There's a test at school tomorrow."
           },
-          ja: 'あした{学|がっ}{校|こう}で{試|し}{験|けん}があります。'
+          ja: 'あした、{学|がっ}{校|こう}で{試|し}{験|けん}があります。'
         }
       ]
     },
@@ -124,14 +124,14 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi phải đi ngủ sớm...',
+            vi: 'Tôi phải đi ngủ sớm... (cách nói tắt)',
             en: 'I have to go to bed early... (use ～ないと)'
           },
           ja: '{早|はや}く{寝|ね}ないと……。'
         },
         {
           prompt: {
-            vi: 'Tôi phải đi rồi...',
+            vi: 'Tôi phải đi rồi... (cách nói tắt)',
             en: 'I have to go now... (use ～ないと)'
           },
           ja: 'もう{行|い}かないと……。'
@@ -170,24 +170,17 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Tôi phải xem mới được.',
+        vi: 'Tôi phải xem mới được. (cách nói tắt)',
         en: 'I have to watch it. (use ～ないと)'
       },
       ja: '{見|み}ないと。'
     },
     {
       prompt: {
-        vi: 'Tôi phải về rồi...',
+        vi: 'Tôi phải về rồi... (cách nói tắt)',
         en: 'I have to go home now... (use ～ないと)'
       },
       ja: 'もう{帰|かえ}らないと……。'
-    },
-    {
-      prompt: {
-        vi: 'tất nhiên',
-        en: 'of course'
-      },
-      ja: 'もちろん'
     }
   ]
 };

@@ -36,7 +36,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bạn có mấy anh chị em? ...3 người. (dùng です)',
+            vi: 'Anh/Chị có mấy anh chị em? ...3 người. (dùng です)',
             en: 'How many brothers and sisters do you have? ...Three. (use です)'
           },
           ja: '{兄|きょう}{弟|だい}は{何|なん}{人|にん}ですか？……{３|さん}{人|にん}です。'

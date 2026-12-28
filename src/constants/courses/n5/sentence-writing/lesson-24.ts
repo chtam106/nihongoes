@@ -27,10 +27,10 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi sẽ đưa Yuki ra ga.',
+            vi: 'Tôi sẽ đưa chị Yuki ra ga.',
             en: 'I will take Yuki to the station. (use 送ります, あげます)'
           },
-          ja: '{私|わたし}はゆきさんを{駅|えき}まで{送|おく}ってあげます。'
+          ja: '{私|わたし}はユキさんを{駅|えき}まで{送|おく}ってあげます。'
         },
         {
           prompt: {
@@ -65,8 +65,8 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bà sẽ mua bánh kẹo cho chúng tôi.',
-            en: 'Grandma will buy sweets for us.'
+            vi: 'Bà sẽ mua bánh kẹo cho tôi.',
+            en: 'Grandma will buy sweets for me.'
           },
           ja: 'おばあちゃんがお{菓|か}{子|し}を{買|か}ってくれます。'
         },

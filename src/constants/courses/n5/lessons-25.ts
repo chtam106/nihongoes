@@ -39,15 +39,6 @@ export const n5Lesson25: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{足|た}ります',
-      partOfSpeech: 'verb',
-      meaningPartOfSpeech: 'adjective',
-      meaning: {
-        vi: 'đủ, đủ dùng',
-        en: 'to be enough'
-      }
-    },
-    {
       word: '{家|いえ}',
       partOfSpeech: 'noun',
       meaning: {
@@ -59,8 +50,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
       word: '{田|いな}{舎|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vùng quê, nông thôn',
-        en: 'the countryside, a rural area'
+        vi: 'vùng quê, nông thôn; quê nhà (田舎へ帰ります: về quê)',
+        en: "the countryside, a rural area; one's hometown (田舎へ帰ります: go back to one's hometown)"
       }
     },
     {
@@ -481,7 +472,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
         {
           ja: '{説|せつ}{明|めい}しなくても、わかります。',
           meaning: {
-            vi: 'Dù anh không giải thích, tôi cũng hiểu.',
+            vi: 'Dù anh/chị không giải thích, tôi cũng hiểu.',
             en: "Even if you don't explain, I understand."
           }
         }
@@ -545,7 +536,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
         {
           ja: '{暇|ひま}でも、テレビを{見|み}ません。',
           meaning: {
-            vi: 'Dù rảnh tôi cũng không xem ti vi.',
+            vi: 'Dù rảnh tôi cũng không xem tivi.',
             en: "Even when I'm free, I don't watch TV."
           }
         },
@@ -559,7 +550,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
         {
           ja: '{説|せつ}{明|めい}しなくても、わかります。',
           meaning: {
-            vi: 'Dù anh không giải thích, tôi cũng hiểu.',
+            vi: 'Dù anh/chị không giải thích, tôi cũng hiểu.',
             en: "Even if you don't explain, I understand."
           }
         },

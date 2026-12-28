@@ -30,14 +30,14 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bạn thích loại đồ uống nào? ...Tôi thích trà đen.',
+            vi: 'Anh/Chị thích loại đồ uống nào? ...Tôi thích trà đen.',
             en: 'What kind of drinks do you like? ...I like black tea.'
           },
           ja: 'どんな{飲|の}み{物|もの}が{好|す}きですか？……{紅|こう}{茶|ちゃ}が{好|す}きです。'
         },
         {
           prompt: {
-            vi: 'Anh thích loại nhạc nào? ...Tôi thích nhạc cổ điển.',
+            vi: 'Anh/Chị thích loại nhạc nào? ...Tôi thích nhạc cổ điển.',
             en: 'What kind of music do you like? ...I like classical music.'
           },
           ja: 'どんな{音|おん}{楽|がく}が{好|す}きですか？……クラシックが{好|す}きです。'
@@ -88,14 +88,14 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Sao anh học tiếng Nhật? ...Vì tôi thích bài hát Nhật.',
+            vi: 'Sao anh/chị học tiếng Nhật? ...Vì tôi thích bài hát Nhật.',
             en: 'Why do you study Japanese? ...Because I like Japanese songs.'
           },
           ja: 'どうして{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しますか？……{日|に}{本|ほん}の{歌|うた}が{好|す}きですから。'
         },
         {
           prompt: {
-            vi: 'Anh có đi karaoke không? ...Không, tôi không đi. ...Tại sao vậy?',
+            vi: 'Anh/Chị có đi karaoke không? ...Không, tôi không đi. ...Tại sao vậy?',
             en: "Are you going to karaoke? ...No, I'm not. ...Why is that?"
           },
           ja: 'カラオケへ{行|い}きますか？……いいえ、{行|い}きません。……どうしてですか？'

@@ -1212,7 +1212,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
       word: 'はじめまして。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Rất vui được gặp bạn. (lần đầu gặp)',
+        vi: 'Rất vui được gặp anh/chị. (lần đầu gặp)',
         en: 'Nice to meet you. (when meeting for the first time)'
       }
     },
@@ -1228,7 +1228,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
       word: 'お{名|な}{前|まえ}は{何|なん}ですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Bạn tên là gì?',
+        vi: 'Anh/Chị tên là gì?',
         en: 'What is your name?'
       }
     },
@@ -1244,7 +1244,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
       word: 'どこから{来|き}ましたか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Bạn đến từ đâu?',
+        vi: 'Anh/Chị đến từ đâu?',
         en: 'Where are you from?'
       }
     },
@@ -1661,7 +1661,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
           after: '',
           distractors: ['です。', 'じゃありません。', 'でしたか？'],
           meaning: {
-            vi: 'Bạn là sinh viên phải không?',
+            vi: 'Anh/Chị là sinh viên phải không?',
             en: 'Are you a student?'
           }
         },

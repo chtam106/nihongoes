@@ -646,7 +646,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: 'ですか？',
           distractors: ['{欲|ほ}しく', '{欲|ほ}しかった', '{欲|ほ}しくない'],
           meaning: {
-            vi: 'Bây giờ bạn muốn có gì nhất?',
+            vi: 'Bây giờ anh/chị muốn có gì nhất?',
             en: 'What do you want most right now?'
           }
         },
@@ -656,7 +656,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{欲|ほ}しいです', '{欲|ほ}しいじゃありません', '{欲|ほ}しくなかったです'],
           meaning: {
-            vi: 'Bạn có muốn có con không? - Không, tôi không muốn.',
+            vi: 'Anh/Chị có muốn có con không? - Không, tôi không muốn.',
             en: "Do you want children? - No, I don't."
           }
         }
@@ -785,7 +785,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: 'ですか？',
           distractors: ['{買|か}うたい', '{買|か}いたくない', '{買|か}いました'],
           meaning: {
-            vi: 'Bạn muốn mua gì ở Kobe?',
+            vi: 'Anh/Chị muốn mua gì ở Kobe?',
             en: 'What do you want to buy in Kobe?'
           }
         }
@@ -996,14 +996,14 @@ export const n5Lesson13: Lesson<Bilingual> = {
         {
           ja: '{日|にち}{曜|よう}{日|び}どこか{行|い}きましたか？',
           meaning: {
-            vi: 'Hôm chủ nhật bạn có đi đâu không?',
+            vi: 'Hôm chủ nhật anh/chị có đi đâu không?',
             en: 'Did you go anywhere on Sunday?'
           }
         },
         {
           ja: 'はい、デパートへ{行|い}きました。',
           meaning: {
-            vi: 'Có, tôi đã đi cửa hàng bách hóa. (trả lời câu "Hôm chủ nhật bạn có đi đâu không?")',
+            vi: 'Có, tôi đã đi cửa hàng bách hóa. (trả lời câu "Hôm chủ nhật anh/chị có đi đâu không?")',
             en: 'Yes, I went to a department store. (answer to "Did you go anywhere on Sunday?")'
           }
         }
@@ -1026,7 +1026,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: '{行|い}きましたか？',
           distractors: ['どこ', 'どこも', '{何|なに}か'],
           meaning: {
-            vi: 'Nghỉ đông bạn có đi đâu không?',
+            vi: 'Nghỉ đông anh/chị có đi đâu không?',
             en: 'Did you go anywhere during winter break?'
           }
         },
@@ -1036,7 +1036,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: '{食|た}べたくないです。」',
           distractors: ['{何|なに}か', '{何|なに}', 'どこも'],
           meaning: {
-            vi: 'Bạn có ăn gì không? - Không, tôi không muốn ăn gì cả.',
+            vi: 'Anh/Chị có ăn gì không? - Không, tôi không muốn ăn gì cả.',
             en: "Will you have something to eat? - No, I don't want to eat anything."
           }
         }
