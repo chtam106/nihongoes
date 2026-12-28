@@ -7,6 +7,8 @@ export type UserPreferences = {
   showFurigana: boolean;
   /** Furigana in alternating blue / vermillion (default), or in the text color. */
   colorFurigana: boolean;
+  /** Hán-Việt names in the Kanji N5 and N4 units (Vietnamese pages only). */
+  showHanViet: boolean;
   allowTts: boolean;
   showTranslation: boolean;
   showTranslationsByDefault: boolean;
@@ -18,6 +20,7 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showSectionNav: true,
   showFurigana: true,
   colorFurigana: true,
+  showHanViet: false,
   allowTts: true,
   showTranslation: true,
   showTranslationsByDefault: false,
@@ -50,6 +53,10 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
       typeof record.colorFurigana === 'boolean'
         ? record.colorFurigana
         : DEFAULT_USER_PREFERENCES.colorFurigana,
+    showHanViet:
+      typeof record.showHanViet === 'boolean'
+        ? record.showHanViet
+        : DEFAULT_USER_PREFERENCES.showHanViet,
     allowTts:
       typeof record.allowTts === 'boolean' ? record.allowTts : DEFAULT_USER_PREFERENCES.allowTts,
     showTranslation:
