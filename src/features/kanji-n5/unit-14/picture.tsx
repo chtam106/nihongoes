@@ -224,8 +224,6 @@ export function Unit14Picture({ picture }: Unit14PictureProps) {
               <Box
                 lang="ja"
                 sx={{
-                  borderTop: 1,
-                  borderColor: INK,
                   pt: 0.5,
                   fontSize: '1.5rem',
                   lineHeight: 1.5

@@ -29,10 +29,13 @@ export type Unit13Scene =
   | 'good'
   | 'bad'
   | 'wide'
-  | 'early';
+  | 'narrow'
+  | 'early'
+  | 'late';
 
 export type SceneWord<T = string> = {
   scene: Unit13Scene;
+  /** Ruby markup only on a kanji the unit does not teach (狭, 遅). */
   word: string;
   meaning: T;
 };
@@ -40,11 +43,8 @@ export type SceneWord<T = string> = {
 /** What the opening picture says. */
 export type Unit13Picture<T = string> = {
   caption: T;
-  /** Two pictures side by side: opposites, but for the last two words. */
-  pairs: {
-    opposite: boolean;
-    words: SceneWord<T>[];
-  }[];
+  /** Two opposites side by side. */
+  pairs: SceneWord<T>[][];
 };
 
 export type Unit13Content<T = string> = UnitContent<T> & { picture: Unit13Picture<T> };
@@ -301,7 +301,7 @@ const oppositeTable: SummaryTable<Bilingual> = {
     [{ ja: '{早|はや}い' }, { ja: '{遅|おそ}い' }, b('sớm - muộn', 'early - late')]
   ],
   notes: [
-    b('Thêm một cặp: いい (tốt) và 悪い (xấu).', 'One more pair: いい (good) and 悪い (bad).'),
+    b('Thêm một cặp: いい (tốt) và 悪い (xấu, tệ).', 'One more pair: いい (good) and 悪い (bad).'),
     b(
       'Chữ 狭 và chữ 遅 chỉ cần đọc được, chưa cần viết.',
       'You only need to read 狭 and 遅, not write them yet.'
@@ -783,101 +783,92 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit13Content: Unit13Content<Bilingual> = {
   picture: {
-    caption: b(
-      'Năm cặp trái nghĩa, thêm 広い (rộng) và 早い (sớm)',
-      'Five pairs of opposites, plus 広い (spacious) and 早い (early)'
-    ),
+    caption: b('Bảy cặp từ trái nghĩa', 'Seven pairs of opposites'),
     pairs: [
-      {
-        opposite: true,
-        words: [
-          {
-            scene: 'bright',
-            word: '明るい',
-            meaning: b('sáng', 'bright')
-          },
-          {
-            scene: 'dark',
-            word: '暗い',
-            meaning: b('tối', 'dark')
-          }
-        ]
-      },
-      {
-        opposite: true,
-        words: [
-          {
-            scene: 'many',
-            word: '多い',
-            meaning: b('nhiều', 'many')
-          },
-          {
-            scene: 'few',
-            word: '少ない',
-            meaning: b('ít', 'few')
-          }
-        ]
-      },
-      {
-        opposite: true,
-        words: [
-          {
-            scene: 'long',
-            word: '長い',
-            meaning: b('dài', 'long')
-          },
-          {
-            scene: 'short',
-            word: '短い',
-            meaning: b('ngắn', 'short')
-          }
-        ]
-      },
-      {
-        opposite: true,
-        words: [
-          {
-            scene: 'heavy',
-            word: '重い',
-            meaning: b('nặng', 'heavy')
-          },
-          {
-            scene: 'light',
-            word: '軽い',
-            meaning: b('nhẹ', 'light')
-          }
-        ]
-      },
-      {
-        opposite: true,
-        words: [
-          {
-            scene: 'good',
-            word: 'いい',
-            meaning: b('tốt, đẹp', 'good')
-          },
-          {
-            scene: 'bad',
-            word: '悪い',
-            meaning: b('xấu', 'bad')
-          }
-        ]
-      },
-      {
-        opposite: false,
-        words: [
-          {
-            scene: 'wide',
-            word: '広い',
-            meaning: b('rộng', 'spacious')
-          },
-          {
-            scene: 'early',
-            word: '早い',
-            meaning: b('sớm', 'early')
-          }
-        ]
-      }
+      [
+        {
+          scene: 'bright',
+          word: '明るい',
+          meaning: b('sáng', 'bright')
+        },
+        {
+          scene: 'dark',
+          word: '暗い',
+          meaning: b('tối', 'dark')
+        }
+      ],
+      [
+        {
+          scene: 'many',
+          word: '多い',
+          meaning: b('nhiều', 'many')
+        },
+        {
+          scene: 'few',
+          word: '少ない',
+          meaning: b('ít', 'few')
+        }
+      ],
+      [
+        {
+          scene: 'long',
+          word: '長い',
+          meaning: b('dài', 'long')
+        },
+        {
+          scene: 'short',
+          word: '短い',
+          meaning: b('ngắn', 'short')
+        }
+      ],
+      [
+        {
+          scene: 'heavy',
+          word: '重い',
+          meaning: b('nặng', 'heavy')
+        },
+        {
+          scene: 'light',
+          word: '軽い',
+          meaning: b('nhẹ', 'light')
+        }
+      ],
+      [
+        {
+          scene: 'wide',
+          word: '広い',
+          meaning: b('rộng', 'spacious')
+        },
+        {
+          scene: 'narrow',
+          word: '{狭|せま}い',
+          meaning: b('chật, hẹp', 'cramped')
+        }
+      ],
+      [
+        {
+          scene: 'early',
+          word: '早い',
+          meaning: b('sớm', 'early')
+        },
+        {
+          scene: 'late',
+          word: '{遅|おそ}い',
+          meaning: b('muộn', 'late')
+        }
+      ],
+      [
+        {
+          scene: 'good',
+          word: 'いい',
+          meaning: b('tốt', 'good')
+        },
+        {
+          scene: 'bad',
+          word: '悪い',
+          meaning: b('xấu, tệ', 'bad')
+        }
+      ]
     ]
   },
   partA: {

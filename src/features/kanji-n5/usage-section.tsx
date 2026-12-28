@@ -120,11 +120,13 @@ function UsageBlock({ lines }: UsageBlockProps) {
               </Typography>
             </SpeakableSurface>
           );
-          const translation = showTranslation && (
+          // Always in the page, hidden until asked for: see `translationHidden` in DialogueLineLayout.
+          const translation = (
             <Typography
               variant="body2"
               color="text.secondary"
               sx={{
+                display: showTranslation ? 'block' : 'none',
                 mt: 0.5,
                 lineHeight: 1.35
               }}
@@ -146,6 +148,7 @@ function UsageBlock({ lines }: UsageBlockProps) {
                   }
                   japanese={japanese}
                   translation={translation}
+                  translationHidden={!showTranslation}
                 />
               )}
               {!speaker && (
