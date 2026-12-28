@@ -398,7 +398,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{国|くに}へ{帰|かえ}るとき、お{土|み}{産|やげ}を{買|か}います。',
+          ja: '{国|くに}へ{帰|かえ}るとき、お{土産|みやげ}を{買|か}います。',
           meaning: {
             vi: 'Khi về nước, tôi mua quà mang về. (mua lúc chưa về đến nơi)',
             en: 'When I go back to my country, I buy souvenirs to take with me. (bought before getting there)'

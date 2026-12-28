@@ -177,7 +177,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: woman('客'),
-      ja: 'すみません。{時|と}{計|けい}__{売|う}り{場|ば}__はどこですか？',
+      ja: 'すみません。{時計|とけい}__{売|う}り{場|ば}__はどこですか？',
       meaning: b(
         'Xin lỗi, quầy bán đồng hồ ở đâu vậy anh?',
         'Excuse me, where is the watch counter?'
@@ -579,7 +579,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.hurry
   },
   {
-    ja: '{果|くだ}{物|もの}が{好|す}きです。__特に__りんごが{好|す}きです。',
+    ja: '{果物|くだもの}が{好|す}きです。__特に__りんごが{好|す}きです。',
     meaning: b('Tôi thích hoa quả, đặc biệt là táo.', 'I like fruit, especially apples.'),
     choices: ['とくに', 'とっに', 'どくに'],
     answer: 'とくに',
@@ -756,7 +756,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.counter, words.stand],
     extraWords: [
       w('{場|ば}{所|しょ}', 'địa điểm, vị trí', 'place, location'),
-      w('{会|かい}{場|じょう}', 'hội trường', 'venue, hall')
+      w('{会|かい}{場|じょう}', 'hội trường, nơi tổ chức', 'venue, hall')
     ]
   },
   {

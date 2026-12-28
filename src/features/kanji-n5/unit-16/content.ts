@@ -49,17 +49,21 @@ const words = {
   sleep: w('{寝|ね}ます', 'ngủ, đi ngủ', 'to sleep, go to bed'),
   end: w('{終|お}わります', 'kết thúc, xong', 'to end, finish'),
   say: w('{言|い}います', 'nói (một câu, một lời)', 'to say (a sentence, a word)'),
-  talk: w('{話|はな}します', 'nói chuyện', 'to talk, to speak'),
+  talk: w('{話|はな}します', 'nói chuyện, nói (một thứ tiếng)', 'to talk, to speak (a language)'),
   story: w('{話|はなし}', 'câu chuyện, bài nói chuyện', 'story, talk'),
   longStory: w('{長|なが}い{話|はなし}', 'câu chuyện dài', 'a long story'),
   know: w('{知|し}っています', 'biết', 'to know'),
   notKnow: w('{知|し}りません', 'không biết', 'to not know'),
   move: w(
     '{動|うご}きます',
-    'chuyển động, chạy (đồng hồ, máy móc)',
-    'to move, to run (a clock, a machine)'
+    'chuyển động, chạy (đồng hồ, máy móc, ...)',
+    'to move, to run (a clock, a machine, ...)'
   ),
-  automobile: w('{自|じ}{動|どう}{車|しゃ}', 'ô tô, xe hơi', 'car, automobile'),
+  automobile: w(
+    '{自|じ}{動|どう}{車|しゃ}',
+    'ô tô, xe hơi (cách nói trang trọng)',
+    'automobile (formal)'
+  ),
   animal: w('{動|どう}{物|ぶつ}', 'động vật', 'animal'),
   same: w('{同|おな}じ', 'giống nhau, cùng một', 'the same'),
   sameSchool: w('{同|おな}じ{学|がっ}{校|こう}', 'cùng một trường', 'the same school'),

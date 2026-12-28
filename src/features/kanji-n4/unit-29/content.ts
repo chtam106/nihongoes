@@ -239,7 +239,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'ホテルの{部|へ}{屋|や}の__{番|ばん}{号|ごう}__は{３０５|さんびゃくご}です。',
+      ja: 'ホテルの{部屋|へや}の__{番|ばん}{号|ごう}__は{３０５|さんびゃくご}です。',
       meaning: b('Số phòng khách sạn là 305.', 'The hotel room number is 305.')
     }
   ]
@@ -521,14 +521,14 @@ const pairQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{寒|さむ}いですから、ドアを（　　）。',
     choices: ['閉めます', '閉まります'],
     answer: '閉めます',
-    word: w('{閉|し}めます', 'đóng (cửa, cửa sổ)', 'to close (a door, a window)'),
+    word: w('{閉|し}めます', 'đóng (cửa, cửa sổ, ...)', 'to close (a door, a window, ...)'),
     why: b(
       'Trời lạnh nên tôi đóng cửa. Trợ từ là を nên dùng 閉めます.',
       "It's cold, so I close the door. The particle is を, so it is 閉めます."
     )
   },
   {
-    ja: '{電|でん}{池|ち}が{古|ふる}いですから、{時|と}{計|けい}が（　　）。',
+    ja: '{電|でん}{池|ち}が{古|ふる}いですから、{時計|とけい}が（　　）。',
     choices: ['止まりました', '止めました'],
     answer: '止まりました',
     word: w('{止|と}まりました', 'đã dừng lại', 'stopped'),
@@ -541,7 +541,7 @@ const pairQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{暑|あつ}いですから、{窓|まど}を（　　）。',
     choices: ['開きます', '開けます'],
     answer: '開けます',
-    word: w('{開|あ}けます', 'mở (cửa, cửa sổ)', 'to open (a door, a window)'),
+    word: w('{開|あ}けます', 'mở (cửa, cửa sổ, ...)', 'to open (a door, a window, ...)'),
     why: b(
       'Trời nóng nên tôi mở cửa sổ. Trợ từ là を nên dùng 開けます.',
       "It's hot, so I open the window. The particle is を, so it is 開けます."
@@ -606,7 +606,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
 
 const readingQuiz: WordQuestion<Bilingual>[] = [
   {
-    ja: '{部|へ}{屋|や}の__番号__は{何|なん}ですか？',
+    ja: '{部屋|へや}の__番号__は{何|なん}ですか？',
     meaning: b('Số phòng là bao nhiêu?', 'What is the room number?'),
     choices: ['ばんご', 'ばんごう', 'はんごう'],
     answer: 'ばんごう',

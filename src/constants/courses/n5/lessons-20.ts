@@ -34,8 +34,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: '{修|しゅう}{理|り}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'sửa chữa (máy móc, xe, nhà)',
-        en: 'to repair (a machine, a car, a house)'
+        vi: 'sửa chữa (máy móc, xe, nhà, ...)',
+        en: 'to repair (a machine, a car, a house, ...)'
       }
     },
     {
@@ -916,7 +916,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
       pattern: 'Plain form ＋ けど',
       flashcardSentences: [
         {
-          ja: 'この{部|へ}{屋|や}は{狭|せま}いけど、{明|あか}るい。',
+          ja: 'この{部屋|へや}は{狭|せま}いけど、{明|あか}るい。',
           meaning: {
             vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)',
             en: "This room is small, but it's bright. (casual)"

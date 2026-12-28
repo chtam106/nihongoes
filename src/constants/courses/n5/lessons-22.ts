@@ -95,7 +95,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{眼|め}{鏡|がね}',
+      word: '{眼鏡|めがね}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'kính, mắt kính',
@@ -404,7 +404,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
         },
         {
           speakerId: 'kim',
-          ja: '{眼|め}{鏡|がね}をかけている{人|ひと}ですか？{兄|あに}です。パリの{会|かい}{社|しゃ}で{働|はたら}いています。',
+          ja: '{眼鏡|めがね}をかけている{人|ひと}ですか？{兄|あに}です。パリの{会|かい}{社|しゃ}で{働|はたら}いています。',
           meaning: {
             vi: 'Người đeo kính ấy ạ? Anh trai tôi đấy. Anh ấy làm ở một công ty ở Paris.',
             en: "The person wearing glasses? That's my older brother. He works at a company in Paris."
@@ -513,7 +513,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{眼|め}{鏡|がね}をかけている{人|ひと}はミラーさんです。',
+          ja: '{眼鏡|めがね}をかけている{人|ひと}はミラーさんです。',
           meaning: {
             vi: 'Người đang đeo kính là anh Miller.',
             en: 'The person wearing glasses is Mr. Miller.'
@@ -767,7 +767,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{車|くるま}を{運|うん}{転|てん}する{前|まえ}に、{眼|め}{鏡|がね}をかけます。',
+          ja: '{車|くるま}を{運|うん}{転|てん}する{前|まえ}に、{眼鏡|めがね}をかけます。',
           meaning: {
             vi: 'Trước khi lái xe, tôi đeo kính.',
             en: 'I put on my glasses before I drive.'
@@ -797,7 +797,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{帽|ぼう}{子|し}をかぶって、{眼|め}{鏡|がね}を',
+          before: '{帽|ぼう}{子|し}をかぶって、{眼鏡|めがね}を',
           answer: 'かけて',
           after: '{散|さん}{歩|ぽ}します。',
           distractors: ['{着|き}て', 'はいて', 'かぶって'],
@@ -812,8 +812,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
         en: 'Wearing clothes'
       },
       explanation: {
-        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng ～て います. Ví dụ: {眼|め}{鏡|がね}を かけて います (đang đeo kính).',
-        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use ～て います. For example: {眼|め}{鏡|がね}を かけて います (is wearing glasses).'
+        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng ～て います. Ví dụ: {眼鏡|めがね}を かけて います (đang đeo kính).',
+        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use ～て います. For example: {眼鏡|めがね}を かけて います (is wearing glasses).'
       },
 
       examples: [
@@ -825,7 +825,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{日|にち}{曜|よう}{日|び}は{帽|ぼう}{子|し}をかぶって、{眼|め}{鏡|がね}をかけて{散|さん}{歩|ぽ}します。',
+          ja: '{日|にち}{曜|よう}{日|び}は{帽|ぼう}{子|し}をかぶって、{眼鏡|めがね}をかけて{散|さん}{歩|ぽ}します。',
           meaning: {
             vi: 'Chủ nhật tôi đội mũ, đeo kính rồi đi dạo.',
             en: 'On Sundays I put on a hat and glasses and take a walk.'

@@ -296,7 +296,9 @@ const JUKUJIKUN = new Set([
   '果物',
   '景色',
   '博士',
-  '七夕'
+  '七夕',
+  '紅葉',
+  '相撲'
 ]);
 const walkTs = (dir) =>
   fs

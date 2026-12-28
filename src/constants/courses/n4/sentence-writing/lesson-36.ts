@@ -75,7 +75,7 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Tôi đã dọn phòng sạch sẽ.',
             en: 'I cleaned my room until it was spotless.'
           },
-          ja: '{部|へ}{屋|や}をきれいに{掃|そう}{除|じ}しました。'
+          ja: '{部屋|へや}をきれいに{掃|そう}{除|じ}しました。'
         }
       ]
     }

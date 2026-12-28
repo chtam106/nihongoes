@@ -143,12 +143,12 @@ export const n4Lesson36: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{上|じょう}{手|ず}に',
+      word: '{上手|じょうず}に',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'giỏi, khéo',
-        en: 'well, skillfully'
+        vi: 'giỏi, khéo (đứng trước động từ: nói giỏi, vẽ khéo, ...)',
+        en: 'well, skillfully (before a verb: speak well, draw well, ...)'
       }
     },
     {
@@ -703,7 +703,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{部|へ}{屋|や}をきれいに{掃|そう}{除|じ}しました。',
+          ja: '{部屋|へや}をきれいに{掃|そう}{除|じ}しました。',
           meaning: {
             vi: 'Tôi đã dọn phòng sạch sẽ.',
             en: 'I cleaned my room until it was spotless.'
@@ -723,9 +723,9 @@ export const n4Lesson36: Lesson<Bilingual> = {
         },
         {
           before: 'やっと{日|に}{本|ほん}{語|ご}が',
-          answer: '{上|じょう}{手|ず}に',
+          answer: '{上手|じょうず}に',
           after: '{話|はな}せるようになりました。',
-          distractors: ['{上|じょう}{手|ず}な', '{上|じょう}{手|ず}で', '{上|じょう}{手|ず}だ'],
+          distractors: ['{上手|じょうず}な', '{上手|じょうず}で', '{上手|じょうず}だ'],
           meaning: {
             vi: 'Cuối cùng tôi cũng nói giỏi tiếng Nhật rồi.',
             en: 'I can finally speak Japanese well.'
@@ -747,12 +747,12 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Adjectives that describe verbs (～く / ～に)'
       },
       explanation: {
-        vi: 'Khi tính từ đứng trước động từ (hoặc một tính từ khác) để nói làm việc đó như thế nào, tính từ đổi đuôi:\n- Tính từ い: đổi い cuối thành く ({早|はや}い → {早|はや}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({上|じょう}{手|ず}に).\nCách đổi đuôi giống ～く / ～に なります (bài 19), nhưng ở đây động từ nào cũng đi sau được.',
-        en: 'When an adjective comes before a verb (or another adjective) to tell how something is done, like "quickly" or "well" in English, its ending changes:\n- い-adjective: change the final い to く ({早|はや}い → {早|はや}く). The exception is いい, which becomes よく.\n- な-adjective: add に ({上|じょう}{手|ず}に).\nThe endings change as in ～く / ～に なります (Lesson 19), but here any verb can follow.'
+        vi: 'Khi tính từ đứng trước động từ (hoặc một tính từ khác) để nói làm việc đó như thế nào, tính từ đổi đuôi:\n- Tính từ い: đổi い cuối thành く ({早|はや}い → {早|はや}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({上手|じょうず}に).\nCách đổi đuôi giống ～く / ～に なります (bài 19), nhưng ở đây động từ nào cũng đi sau được.',
+        en: 'When an adjective comes before a verb (or another adjective) to tell how something is done, like "quickly" or "well" in English, its ending changes:\n- い-adjective: change the final い to く ({早|はや}い → {早|はや}く). The exception is いい, which becomes よく.\n- な-adjective: add に ({上手|じょうず}に).\nThe endings change as in ～く / ～に なります (Lesson 19), but here any verb can follow.'
       },
       examples: [
         {
-          ja: '{早|はや}く{上|じょう}{手|ず}にお{茶|ちゃ}がたてられるようになりたいです。',
+          ja: '{早|はや}く{上手|じょうず}にお{茶|ちゃ}がたてられるようになりたいです。',
           meaning: {
             vi: 'Tôi muốn sớm đánh trà giỏi.',
             en: 'I want to be able to make tea well soon. (in a tea ceremony)'

@@ -139,7 +139,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{部|へ}{屋|や}',
+      word: '{部屋|へや}',
       partOfSpeech: 'noun',
 
       meaning: {
@@ -1099,8 +1099,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         en: 'Polite prefix お'
       },
       explanation: {
-        vi: 'Thêm お trước từ liên quan đến người nghe hoặc người thứ ba để bày tỏ sự kính trọng, không dùng cho mình. Không phải danh từ nào cũng thêm được (không nói おかいしゃ), nên hãy học theo từng từ. Vài từ luôn có sẵn お dù nói về ai, như お{手|て}{洗|あら}い, お{土|み}{産|やげ}.',
-        en: 'Add お before a word connected with the listener or a third person to show respect. Do not use it about yourself. You cannot add it to every noun (おかいしゃ is not said), so learn it word by word. A few words always have お, no matter who they are about, like お{手|て}{洗|あら}い and お{土|み}{産|やげ}.'
+        vi: 'Thêm お trước từ liên quan đến người nghe hoặc người thứ ba để bày tỏ sự kính trọng, không dùng cho mình. Không phải danh từ nào cũng thêm được (không nói おかいしゃ), nên hãy học theo từng từ. Vài từ luôn có sẵn お dù nói về ai, như お{手|て}{洗|あら}い, お{土産|みやげ}.',
+        en: 'Add お before a word connected with the listener or a third person to show respect. Do not use it about yourself. You cannot add it to every noun (おかいしゃ is not said), so learn it word by word. A few words always have お, no matter who they are about, like お{手|て}{洗|あら}い and お{土産|みやげ}.'
       },
       examples: [],
       answers: {

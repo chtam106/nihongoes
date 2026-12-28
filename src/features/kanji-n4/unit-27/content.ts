@@ -182,7 +182,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('鈴木'),
-      ja: '{妹|いもうと}です。{隣|となり}の{部|へ}{屋|や}で{歌|うた}っているんです。',
+      ja: '{妹|いもうと}です。{隣|となり}の{部屋|へや}で{歌|うた}っているんです。',
       meaning: b(
         'Em gái tôi đấy. Em ấy đang hát ở phòng bên cạnh.',
         "It's my younger sister. She's singing in the next room."
@@ -566,7 +566,7 @@ const seeHearQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{隣|となり}の{部|へ}{屋|や}からピアノの{音|おと}が（　　）。',
+    ja: '{隣|となり}の{部屋|へや}からピアノの{音|おと}が（　　）。',
     choices: ['聞きます', '見えます', '聞こえます'],
     answer: '聞こえます',
     word: words.heard,
@@ -638,7 +638,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: w('{登|のぼ}りました', 'đã leo, đã trèo', 'climbed')
   },
   {
-    ja: '{時|と}{計|けい}を__修理します__。',
+    ja: '{時計|とけい}を__修理します__。',
     meaning: b('Tôi sửa đồng hồ.', 'I repair a watch.'),
     choices: ['しゅりします', 'しゅうりします', 'りょうりします'],
     answer: 'しゅうりします',

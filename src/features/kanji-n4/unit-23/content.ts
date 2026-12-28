@@ -464,7 +464,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Anh/chị có ý kiến gì về chuyện này không?', 'Do you have any opinions about this?')
   },
   {
-    ja: '（　　）の{部|へ}{屋|や}は{１０階|じゅっかい}です。',
+    ja: '（　　）の{部屋|へや}は{１０階|じゅっかい}です。',
     choices: ['食事', '社長', '意見'],
     answer: '社長',
     word: words.president,
@@ -908,7 +908,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'TRÚ',
     meanings: [meaningChoice.live],
     kun: ['す'],
-    on: [],
+    on: ['じゅう'],
     words: [words.live, words.living],
     extraWords: [w('{住|じゅう}{所|しょ}', 'địa chỉ', 'address')]
   },

@@ -377,7 +377,7 @@ export const n5Lesson24: Lesson<Bilingual> = {
         {
           before: '{母|はは}',
           answer: 'が',
-          after: '{私|わたし}に{時|と}{計|けい}をくれました。',
+          after: '{私|わたし}に{時計|とけい}をくれました。',
           distractors: ['に', 'を', 'で'],
           meaning: {
             vi: 'Mẹ đã tặng tôi chiếc đồng hồ.',
@@ -390,13 +390,13 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Someone gives me something (N に N を くれます)'
       },
       explanation: {
-        vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo ai cho và ai nhận:\n- くれます: người khác cho tôi hoặc cho người nhà tôi.\n- あげます: tôi cho người khác, kể cả người nhà tôi ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます. Ví dụ: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました (mẹ tặng tôi chiếc đồng hồ).',
-        en: 'X が {私|わたし}に N を くれます: X gives me N. English has just one verb, "give", but Japanese chooses by who gives and who receives:\n- くれます: someone else gives to me or to someone in my family.\n- あげます: I give to someone else, including someone in my own family ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), or other people give to each other.\nThe giver takes が and the receiver takes に. When the giver is the topic you are already talking about, use は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に is usually left out.\nThe same event can be told from the receiver\'s side with もらいます. For example: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました (I got a watch from my mother).'
+        vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo ai cho và ai nhận:\n- くれます: người khác cho tôi hoặc cho người nhà tôi.\n- あげます: tôi cho người khác, kể cả người nhà tôi ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます. Ví dụ: {私|わたし}は {母|はは}に {時計|とけい}を もらいました (mẹ tặng tôi chiếc đồng hồ).',
+        en: 'X が {私|わたし}に N を くれます: X gives me N. English has just one verb, "give", but Japanese chooses by who gives and who receives:\n- くれます: someone else gives to me or to someone in my family.\n- あげます: I give to someone else, including someone in my own family ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), or other people give to each other.\nThe giver takes が and the receiver takes に. When the giver is the topic you are already talking about, use は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に is usually left out.\nThe same event can be told from the receiver\'s side with もらいます. For example: {私|わたし}は {母|はは}に {時計|とけい}を もらいました (I got a watch from my mother).'
       },
 
       examples: [
         {
-          ja: '{母|はは}が{私|わたし}に{時|と}{計|けい}をくれました。',
+          ja: '{母|はは}が{私|わたし}に{時計|とけい}をくれました。',
           meaning: {
             vi: 'Mẹ đã tặng tôi chiếc đồng hồ.',
             en: 'My mother gave me a watch.'
@@ -681,7 +681,7 @@ export const n5Lesson24: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'この{時|と}{計|けい}は{父|ちち}がくれました。',
+          ja: 'この{時計|とけい}は{父|ちち}がくれました。',
           meaning: {
             vi: 'Chiếc đồng hồ này là bố tôi tặng.',
             en: 'My father gave me this watch.'
@@ -725,8 +725,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Making the thing the topic'
       },
       explanation: {
-        vi: 'Như ở bài 17, tân ngữ của câu có thể đưa lên làm chủ đề với は. Khi đó người làm hành động đi với が. Ví dụ: この {時|と}{計|けい}は {父|ちち}が くれました (từ câu {父|ちち}が この {時|と}{計|けい}を くれました). Khi cả hai người đã biết đang nói về cái gì thì phần N1 は thường được lược đi.',
-        en: 'As in Lesson 17, the object of a sentence can become the topic with は. The person who does the action then takes が. For example: この {時|と}{計|けい}は {父|ちち}が くれました (from {父|ちち}が この {時|と}{計|けい}を くれました). When both people already know what they are talking about, the N1 は part is usually left out.'
+        vi: 'Như ở bài 17, tân ngữ của câu có thể đưa lên làm chủ đề với は. Khi đó người làm hành động đi với が. Ví dụ: この {時計|とけい}は {父|ちち}が くれました (từ câu {父|ちち}が この {時計|とけい}を くれました). Khi cả hai người đã biết đang nói về cái gì thì phần N1 は thường được lược đi.',
+        en: 'As in Lesson 17, the object of a sentence can become the topic with は. The person who does the action then takes が. For example: この {時計|とけい}は {父|ちち}が くれました (from {父|ちち}が この {時計|とけい}を くれました). When both people already know what they are talking about, the N1 は part is usually left out.'
       },
 
       examples: [

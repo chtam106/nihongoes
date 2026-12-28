@@ -598,7 +598,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.rare
   },
   {
-    ja: '{父|ちち}は{古|ふる}い{時|と}{計|けい}を__直しました__。',
+    ja: '{父|ちち}は{古|ふる}い{時計|とけい}を__直しました__。',
     meaning: b('Bố tôi đã sửa cái đồng hồ cũ.', 'My father fixed an old clock.'),
     choices: ['なおしました', 'かえしました', 'けしました'],
     answer: 'なおしました',
@@ -817,7 +817,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['さん'],
     words: [words.souvenir],
-    extraWords: [w('{産|さん}{業|ぎょう}', 'ngành công nghiệp, ngành sản xuất', 'industry')],
+    extraWords: [
+      w(
+        '{産|さん}{業|ぎょう}',
+        'ngành kinh tế (nông nghiệp, công nghiệp, ...)',
+        'industry (farming, manufacturing, ...)'
+      )
+    ],
     note: b(
       'Trong お土産, hai chữ 土産 đọc chung là みやげ, không có phần nào là さん.',
       'In お土産 the two kanji 土産 are read みやげ together, with no さん in it.'

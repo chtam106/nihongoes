@@ -993,7 +993,7 @@ export const n4MockTest1: MockTest<Bilingual> = {
                 },
                 {
                   speakerId: 'm',
-                  ja: 'うん。ジュースは{冷|れい}{蔵|ぞう}{庫|こ}に{入|はい}っているよ。{果|くだ}{物|もの}はどうする？'
+                  ja: 'うん。ジュースは{冷|れい}{蔵|ぞう}{庫|こ}に{入|はい}っているよ。{果物|くだもの}はどうする？'
                 },
                 {
                   speakerId: 'f',
@@ -1211,11 +1211,11 @@ export const n4MockTest1: MockTest<Bilingual> = {
                 },
                 {
                   speakerId: 'm',
-                  ja: 'じゃあ、{果|くだ}{物|もの}は？{駅|えき}の{前|まえ}の{店|みせ}で{安|やす}く{売|う}っていたよ。'
+                  ja: 'じゃあ、{果物|くだもの}は？{駅|えき}の{前|まえ}の{店|みせ}で{安|やす}く{売|う}っていたよ。'
                 },
                 {
                   speakerId: 'f',
-                  ja: '{果|くだ}{物|もの}は{田|た}{中|なか}さんが{持|も}ってきてくれるから、だいじょうぶ。それより、お{皿|さら}が{足|た}りないんだ。{持|も}ってきてもらえる？'
+                  ja: '{果物|くだもの}は{田|た}{中|なか}さんが{持|も}ってきてくれるから、だいじょうぶ。それより、お{皿|さら}が{足|た}りないんだ。{持|も}ってきてもらえる？'
                 },
                 {
                   speakerId: 'm',
@@ -1672,11 +1672,11 @@ export const n4MockTest1: MockTest<Bilingual> = {
           speakers: SPEAKERS,
           example: {
             id: 'l3-example',
-            situation: '{部|へ}{屋|や}が{暑|あつ}いので、{窓|まど}を{開|あ}けたいです。',
+            situation: '{部屋|へや}が{暑|あつ}いので、{窓|まど}を{開|あ}けたいです。',
             situationPicture: 'askWindow',
             script: [
               {
-                ja: '{部|へ}{屋|や}が{暑|あつ}いので、{窓|まど}を{開|あ}けたいです。なんと{言|い}いますか。',
+                ja: '{部屋|へや}が{暑|あつ}いので、{窓|まど}を{開|あ}けたいです。なんと{言|い}いますか。',
                 translation: {
                   vi: 'Phòng nóng nên bạn muốn mở cửa sổ. Bạn nói gì?',
                   en: 'The room is hot and you want to open the window. What do you say?'

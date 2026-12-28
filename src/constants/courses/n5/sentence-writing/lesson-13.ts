@@ -12,7 +12,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Tôi muốn có một căn phòng rộng.',
             en: 'I want a big room. (use 広い)'
           },
-          ja: '{広|ひろ}い{部|へ}{屋|や}が{欲|ほ}しいです。'
+          ja: '{広|ひろ}い{部屋|へや}が{欲|ほ}しいです。'
         },
         {
           prompt: {

@@ -92,7 +92,7 @@ const words = {
   electricity: w('{電|でん}{気|き}', 'điện, đèn điện', 'electricity, electric light'),
   train: w('{電|でん}{車|しゃ}', 'tàu điện', 'train'),
   teacher: w('{先|せん}{生|せい}', 'thầy, cô, giáo viên', 'teacher'),
-  well: w('{元|げん}{気|き}', 'khỏe, khỏe mạnh', 'healthy, well'),
+  well: w('{元|げん}{気|き}な', 'khỏe, khỏe mạnh', 'healthy, well'),
   sell: w('{売|う}ります', 'bán', 'to sell'),
   see: w('{見|み}ます', 'nhìn, xem', 'to look at, to see, to watch'),
   student: w('{学|がく}{生|せい}', 'sinh viên, học sinh', 'student'),
@@ -110,7 +110,7 @@ const words = {
   shop: w('{店|みせ}', 'cửa hàng, tiệm, quán', 'shop, store, small restaurant'),
   once: w('{一|いち}{度|ど}', 'một lần', 'once'),
   wide: w('{広|ひろ}い', 'rộng', 'spacious, wide'),
-  room: w('{部|へ}{屋|や}', 'căn phòng', 'room'),
+  room: w('{部屋|へや}', 'căn phòng', 'room'),
   noon: w('{昼|ひる}', 'buổi trưa', 'noon, midday'),
   hospital: w('{病|びょう}{院|いん}', 'bệnh viện', 'hospital'),
   building: w('{建|たて}{物|もの}', 'tòa nhà, công trình xây dựng', 'building'),
@@ -131,8 +131,8 @@ const words = {
   meat: w('{肉|にく}', 'thịt', 'meat'),
   thousandYen: w('{１,０００|せん}{円|えん}', '1.000 yên', '1,000 yen'),
   same: w('{同|おな}じ', 'giống nhau, cùng một', 'the same'),
-  open: w('{開|あ}けます', 'mở (cửa, cửa sổ)', 'to open (a door, a window)'),
-  close: w('{閉|し}めます', 'đóng (cửa, cửa sổ)', 'to close (a door, a window)'),
+  open: w('{開|あ}けます', 'mở (cửa, cửa sổ, ...)', 'to open (a door, a window, ...)'),
+  close: w('{閉|し}めます', 'đóng (cửa, cửa sổ, ...)', 'to close (a door, a window, ...)'),
   time: w('{時|じ}{間|かん}', 'thời gian', 'time'),
   between: w('{間|あいだ}', 'ở giữa (hai vật)', 'between (two things)'),
   listen: w('{聞|き}きます', 'nghe', 'to listen, to hear'),
@@ -655,7 +655,7 @@ const usageC: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{寝|ね}るまえに、{部|へ}{屋|や}の__{電|でん}{気|き}__を{消|け}します。',
+      ja: '{寝|ね}るまえに、{部屋|へや}の__{電|でん}{気|き}__を{消|け}します。',
       meaning: b(
         'Trước khi đi ngủ, tôi tắt đèn trong phòng.',
         'I turn off the light in my room before I go to bed.'
@@ -1041,7 +1041,7 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{日|にち}{曜|よう}{日|び}は__{昼|ひる}__まで__{部|へ}{屋|や}__で{寝|ね}ていました。',
+      ja: '{日|にち}{曜|よう}{日|び}は__{昼|ひる}__まで__{部屋|へや}__で{寝|ね}ていました。',
       meaning: b(
         'Chủ nhật tôi đã ngủ trong phòng đến trưa.',
         'On Sunday I slept in my room until noon.'
@@ -1438,7 +1438,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.map
   },
   {
-    ja: 'この{部|へ}{屋|や}の__窓__は{大|おお}きいです。',
+    ja: 'この{部屋|へや}の__窓__は{大|おお}きいです。',
     meaning: b('Cửa sổ của phòng này to.', 'This room has a big window.'),
     choices: ['まと', 'まど', 'かど'],
     answer: 'まど',

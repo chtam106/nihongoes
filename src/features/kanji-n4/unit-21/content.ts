@@ -44,7 +44,7 @@ const words = {
   rest: w('{休|やす}みます', 'nghỉ, nghỉ ngơi', 'to rest, to take time off'),
   what: w('{何|なに}', 'gì, cái gì', 'what'),
   make: w('{作|つく}ります', 'làm, nấu', 'to make, to cook'),
-  convenient: w('{便|べん}{利|り}', 'tiện lợi', 'convenient'),
+  convenient: w('{便|べん}{利|り}な', 'tiện lợi', 'convenient'),
   borrow: w(
     '{借|か}ります',
     'mượn, vay, thuê (nhà, xe, ...)',
@@ -72,7 +72,7 @@ const words = {
   study: w('{勉|べん}{強|きょう}します', 'học, học bài (nói chung)', 'to study (in general)'),
   olderSister: w('{姉|あね}', 'chị gái (của tôi)', 'older sister (my own)'),
   youngerSister: w('{妹|いもうと}', 'em gái (của tôi)', 'younger sister (my own)'),
-  like: w('{好|す}き', 'thích', 'to like, favorite'),
+  like: w('{好|す}きな', 'thích', 'to like, favorite'),
   meaning: w('{意|い}{味|み}', 'nghĩa, ý nghĩa', 'meaning'),
   hold: w('{持|も}ちます', 'mang, cầm', 'to hold, to carry'),
   thing: w('{物|もの}', 'vật, đồ vật', 'thing'),
@@ -95,23 +95,23 @@ const words = {
   autumn: w('{秋|あき}', 'mùa thu', 'fall, autumn'),
   know: w('{知|し}っています', 'biết', 'to know'),
   short: w('{短|みじか}い', 'ngắn', 'short'),
-  letter: w('{手|て}{紙|がみ}', 'lá thư', 'letter'),
+  letter: w('{手|て}{紙|がみ}', 'lá thư', 'letter (mail)'),
   end: w('{終|お}わります', 'kết thúc, xong', 'to end, to finish'),
   talk: w('{話|はな}します', 'nói chuyện, nói (một thứ tiếng)', 'to talk, to speak (a language)'),
   japanese: w('{日|に}{本|ほん}{語|ご}', 'tiếng Nhật', 'Japanese (language)'),
   read: w('{読|よ}みます', 'đọc', 'to read'),
-  clock: w('{時|と}{計|けい}', 'đồng hồ', 'watch, clock'),
+  clock: w('{時計|とけい}', 'đồng hồ', 'watch, clock'),
   drive: w('{運|うん}{転|てん}します', 'lái (xe)', 'to drive'),
   bicycle: w('{自|じ}{転|てん}{車|しゃ}', 'xe đạp', 'bicycle'),
   light: w('{軽|かる}い', 'nhẹ', 'light (weight)'),
   drink: w('{飲|の}みます', 'uống', 'to drink'),
   library: w('{図|と}{書|しょ}{館|かん}', 'thư viện', 'library'),
   station: w('{駅|えき}', 'ga, nhà ga', 'train station'),
-  car: w('{自|じ}{動|どう}{車|しゃ}', 'ô tô, xe hơi', 'car, automobile'),
+  car: w('{自|じ}{動|どう}{車|しゃ}', 'ô tô, xe hơi (cách nói trang trọng)', 'automobile (formal)'),
   cut: w('{切|き}ります', 'cắt', 'to cut'),
   north: w('{北|きた}', 'phía bắc, hướng bắc', 'north'),
   town: w('{町|まち}', 'thị trấn, thị xã, thành phố', 'town, city'),
-  room: w('{部|へ}{屋|や}', 'căn phòng', 'room'),
+  room: w('{部屋|へや}', 'căn phòng', 'room'),
   new: w('{新|あたら}しい', 'mới; tươi (thức ăn)', 'new; fresh (food)'),
   near: w('{近|ちか}い', 'gần (địa điểm hoặc thời gian)', 'near, close (in place or time)'),
   song: w('{歌|うた}', 'bài hát', 'song'),
@@ -688,7 +688,7 @@ const usageD: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'この__{時|と}{計|けい}__は、{誕|たん}{生|じょう}{日|び}に{父|ちち}がくれました。',
+      ja: 'この__{時計|とけい}__は、{誕|たん}{生|じょう}{日|び}に{父|ちち}がくれました。',
       meaning: b(
         'Chiếc đồng hồ này bố tặng tôi vào ngày sinh nhật.',
         'My father gave me this watch for my birthday.'
@@ -886,7 +886,7 @@ const usageE: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{新|あたら}しい____{部|へ}{屋|や}__は{駅|えき}から__{近|ちか}い__ですから、とても__{便|べん}{利|り}__です。',
+      ja: '__{新|あたら}しい____{部屋|へや}__は{駅|えき}から__{近|ちか}い__ですから、とても__{便|べん}{利|り}__です。',
       meaning: b(
         'Phòng mới của tôi gần nhà ga nên rất tiện.',
         'My new room is near the station, so it is very convenient.'
@@ -1061,7 +1061,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Tôi đọc báo.', 'I read the newspaper.')
   },
   {
-    ja: 'この{部|へ}{屋|や}は{窓|まど}がありませんから、（　　）いです。',
+    ja: 'この{部屋|へや}は{窓|まど}がありませんから、（　　）いです。',
     choices: ['明', '晩', '暗'],
     answer: '暗',
     word: words.dark,

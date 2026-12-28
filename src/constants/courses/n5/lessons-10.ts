@@ -589,7 +589,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ken',
-          ja: 'じゃ、{部|へ}{屋|や}の{中|なか}ですね。',
+          ja: 'じゃ、{部屋|へや}の{中|なか}ですね。',
           meaning: {
             vi: 'Vậy thì ở trong phòng rồi.',
             en: 'Then it must be in the room.'
@@ -730,7 +730,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{私|わたし}の{部|へ}{屋|や}',
+          before: '{私|わたし}の{部屋|へや}',
           answer: 'に',
           after: '{机|つくえ}があります。',
           distractors: ['で', 'を', 'へ'],
@@ -770,7 +770,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: '{私|わたし}の{部|へ}{屋|や}に{机|つくえ}があります。',
+          ja: '{私|わたし}の{部屋|へや}に{机|つくえ}があります。',
           meaning: {
             vi: 'Trong phòng tôi có một cái bàn.',
             en: 'There is a desk in my room.'

@@ -95,7 +95,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Anh Suzuki hát thì kém, nhưng nói giọng Osaka thì giỏi.',
             en: 'Mr. Suzuki is bad at singing, but good at Osaka dialect. (comparing two things)'
           },
-          ja: '{鈴|すず}{木|き}さんは{歌|うた}は{下|へ}{手|た}ですが、{大|おお}{阪|さか}{弁|べん}は{上|じょう}{手|ず}です。'
+          ja: '{鈴|すず}{木|き}さんは{歌|うた}は{下手|へた}ですが、{大|おお}{阪|さか}{弁|べん}は{上手|じょうず}です。'
         }
       ]
     }

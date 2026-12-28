@@ -535,7 +535,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
         },
         {
           speakerId: 'sato',
-          ja: 'すみません、{盆|ぼん}{踊|おど}りは{下|へ}{手|た}なんです。{鈴|すず}{木|き}さんは{上|じょう}{手|ず}ですから、{直|ちょく}{接|せつ}{聞|き}いたらいいですよ。',
+          ja: 'すみません、{盆|ぼん}{踊|おど}りは{下手|へた}なんです。{鈴|すず}{木|き}さんは{上手|じょうず}ですから、{直|ちょく}{接|せつ}{聞|き}いたらいいですよ。',
           meaning: {
             vi: 'Xin lỗi, múa Bon thì tôi kém lắm. Anh Suzuki múa giỏi nên anh hỏi trực tiếp anh ấy là được.',
             en: "I'm sorry, I'm not good at the Bon dance. Mr. Suzuki is good at it, so you should ask him directly."
@@ -579,7 +579,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'すてきな{時|と}{計|けい}ですね。どこで{買|か}ったんですか？',
+          ja: 'すてきな{時計|とけい}ですね。どこで{買|か}ったんですか？',
           meaning: {
             vi: 'Đồng hồ đẹp quá. Anh/Chị mua ở đâu thế? (thấy món đồ, muốn biết thêm)',
             en: "That's a nice watch. Where did you buy it? (you see it and want to know more)"
@@ -1105,8 +1105,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
         en: 'Making N the topic (が→は)'
       },
       explanation: {
-        vi: 'Danh từ đi với {好|す}きです, {嫌|きら}いです, {上|じょう}{手|ず}です, {下|へ}{手|た}です, わかります, あります thường dùng が (bài 9). Khi nói tiếp về danh từ vừa được nhắc tới, hoặc khi so hai thứ với nhau, thì đưa danh từ đó lên làm chủ đề và đổi が thành は. Tiếng Việt thường dịch bằng "thì". Bài 17 và bài 24 đã đổi を thành は theo cùng cách này.',
-        en: 'A noun used with {好|す}きです, {嫌|きら}いです, {上|じょう}{手|ず}です, {下|へ}{手|た}です, わかります or あります usually takes が (Lesson 9). When you go on talking about a noun that has just been mentioned, or compare two things, make that noun the topic and change が to は. English usually shows this only by stressing the word: "Fish, I don\'t like very much." Lessons 17 and 24 changed を to は in the same way.'
+        vi: 'Danh từ đi với {好|す}きです, {嫌|きら}いです, {上手|じょうず}です, {下手|へた}です, わかります, あります thường dùng が (bài 9). Khi nói tiếp về danh từ vừa được nhắc tới, hoặc khi so hai thứ với nhau, thì đưa danh từ đó lên làm chủ đề và đổi が thành は. Tiếng Việt thường dịch bằng "thì". Bài 17 và bài 24 đã đổi を thành は theo cùng cách này.',
+        en: 'A noun used with {好|す}きです, {嫌|きら}いです, {上手|じょうず}です, {下手|へた}です, わかります or あります usually takes が (Lesson 9). When you go on talking about a noun that has just been mentioned, or compare two things, make that noun the topic and change が to は. English usually shows this only by stressing the word: "Fish, I don\'t like very much." Lessons 17 and 24 changed を to は in the same way.'
       },
 
       examples: [],
