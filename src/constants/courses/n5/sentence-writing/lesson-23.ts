@@ -54,7 +54,7 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tiếng tivi nhỏ nhỉ.',
+            vi: 'Tiếng tivi nhỏ nhỉ. (nói điều mình đang nghe thấy)',
             en: "The sound on the TV is low, isn't it? (use 小さい)"
           },
           ja: 'テレビの{音|おと}が{小|ちい}さいですね。'

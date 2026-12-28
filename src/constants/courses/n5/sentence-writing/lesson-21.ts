@@ -105,7 +105,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Mình uống cà phê hay gì đó nhé?',
+            vi: 'Mình uống cà phê hay gì đó nhé? (dùng ～ませんか)',
             en: 'Would you like to drink some coffee or something? (inviting)'
           },
           ja: 'コーヒーでも{飲|の}みませんか？'
@@ -163,7 +163,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Mình uống trà hay gì đó nhé?',
+        vi: 'Mình uống trà hay gì đó nhé? (dùng ～ませんか)',
         en: 'Would you like to drink some tea or something? (inviting)'
       },
       ja: 'お{茶|ちゃ}でも{飲|の}みませんか？'

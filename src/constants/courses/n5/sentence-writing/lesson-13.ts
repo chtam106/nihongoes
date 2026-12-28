@@ -126,14 +126,14 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Anh/Chị dùng món gì ạ?',
+        vi: 'Anh/Chị dùng món gì ạ? (nhân viên hỏi khách, nói ngắn gọn)',
         en: 'What would you like to order? (said by staff)'
       },
       ja: 'ご{注|ちゅう}{文|もん}は？'
     },
     {
       prompt: {
-        vi: 'Xin vui lòng đợi một chút ạ.',
+        vi: 'Xin vui lòng đợi một chút ạ. (rất lịch sự, nhân viên nói với khách)',
         en: 'Please wait a moment. (very polite, said by staff)'
       },
       ja: '{少|しょう}{々|しょう}お{待|ま}ちください。'

@@ -27,14 +27,14 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Khi qua đường, con chú ý xe cộ nhé.',
+            vi: 'Khi qua đường, con chú ý xe cộ nhé. (bố mẹ nói với con, dùng 注意します, ～なさい)',
             en: 'When you cross the road, watch out for cars. (a parent to a child)'
           },
           ja: '{道|みち}を{渡|わた}るときは、{車|くるま}に{注|ちゅう}{意|い}しなさい。'
         },
         {
           prompt: {
-            vi: 'Giờ học sắp bắt đầu rồi. Các em mau về chỗ đi.',
+            vi: 'Giờ học sắp bắt đầu rồi đấy. Các em mau về chỗ đi. (giáo viên nói với học sinh, dùng ～なさい)',
             en: 'Class is about to start. Hurry back to your seats. (a teacher to students)'
           },
           ja: 'もうすぐ{授|じゅ}{業|ぎょう}が{始|はじ}まりますよ。{早|はや}く{席|せき}に{戻|もど}りなさい。'
@@ -72,7 +72,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Ký hiệu này nghĩa là gì?',
+            vi: 'Ký hiệu này nghĩa là gì? (dùng どういう)',
             en: 'What does this symbol mean? (use マーク)'
           },
           ja: 'このマークはどういう{意|い}{味|み}ですか？'

@@ -113,7 +113,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Đây là nhà ga đấy.',
+            vi: 'Chỗ này là nhà ga đấy.',
             en: 'This place is the station, you know. (use よ)'
           },
           ja: 'ここは{駅|えき}ですよ。'
