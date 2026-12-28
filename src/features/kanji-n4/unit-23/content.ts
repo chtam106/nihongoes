@@ -427,7 +427,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('ケン'),
-      ja: '{仕|し}{事|ごと}が{終|お}わってから、いっしょに__{食|しょく}{事|じ}しませんか__？',
+      ja: '{仕|し}{事|ごと}が{終|お}わってから、いっしょに__{食|しょく}{事|じ}しません__か？',
       meaning: b(
         'Xong việc chị đi ăn với tôi không?',
         'Would you like to have dinner together after work?'
@@ -620,8 +620,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.meal
   },
   {
-    ja: 'あの{人|ひと}の{名|な}{前|まえ}を__思い出しました__。',
-    meaning: b('Tôi đã nhớ ra tên người kia.', "I remembered that person's name."),
+    ja: '{電|でん}{車|しゃ}の{中|なか}で、{友|とも}{達|だち}との{約|やく}{束|そく}を__思い出しました__。',
+    meaning: b(
+      'Trên tàu điện, tôi nhớ ra cuộc hẹn với một người bạn.',
+      'On the train, I remembered that I had plans with a friend.'
+    ),
     choices: ['おもいでました', 'おもいだしました', 'おもいたしました'],
     answer: 'おもいだしました',
     word: w('{思|おも}い{出|だ}しました', 'đã nhớ ra', 'remembered')

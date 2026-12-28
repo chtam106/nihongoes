@@ -3,6 +3,7 @@
 import { Fragment } from 'react';
 import { Box } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
+import { shownJapanese } from '@/utils/japanese-display.ts';
 import { rubyPlain, rubyTextParts } from '@/utils/ruby-text.ts';
 import { splitTargets } from './target-text.ts';
 
@@ -40,7 +41,7 @@ function PlainText({ text }: PlainTextProps) {
               <span>（</span>
               <span>）</span>
             </Box>
-            {ending}
+            {shownJapanese(ending)}
           </Box>
         )}
         {part

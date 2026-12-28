@@ -202,10 +202,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{田|た}{中|なか}さんは{仕|し}{事|ごと}に__{熱|ねっ}{心|しん}__だし、__{経|けい}{験|けん}__も{多|おお}いです。',
+      ja: '{新|あたら}しい{社|しゃ}{員|いん}は__{経|けい}{験|けん}__がありませんが、{仕|し}{事|ごと}に__{熱|ねっ}{心|しん}__です。',
       meaning: b(
-        'Anh Tanaka vừa nhiệt tình với công việc, vừa có nhiều kinh nghiệm.',
-        'Mr. Tanaka is enthusiastic about his work, and he has a lot of experience too.'
+        'Nhân viên mới chưa có kinh nghiệm nhưng nhiệt tình với công việc.',
+        'The new employee has no experience yet, but is enthusiastic about the work.'
       )
     }
   ],
@@ -510,7 +510,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     choices: ['話', '説', '語'],
     answer: '話',
     word: w('{話|はな}します', 'nói chuyện', 'to talk'),
-    why: b('Tôi vừa đi bộ vừa nói chuyện với bạn.', 'I walk while talking with a friend.')
+    why: b('Tôi vừa đi bộ vừa nói chuyện với một người bạn.', 'I walk while talking with a friend.')
   }
 ];
 
@@ -576,8 +576,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.goods
   },
   {
-    ja: 'アルバイトの__経験__があります。',
-    meaning: b('Tôi có kinh nghiệm làm thêm.', 'I have experience with part-time work.'),
+    ja: 'この{仕|し}{事|ごと}は__経験__が{大|たい}{切|せつ}です。',
+    meaning: b(
+      'Với công việc này, kinh nghiệm rất quan trọng.',
+      'Experience is important in this job.'
+    ),
     choices: ['けいけん', 'けけん', 'けいげん'],
     answer: 'けいけん',
     word: words.experience

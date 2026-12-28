@@ -392,10 +392,10 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'この{歌|うた}は__{世|せ}{界|かい}{中|じゅう}__の{人|ひと}に{愛|あい}されています。',
+      ja: 'この{歌|うた}は__{世|せ}{界|かい}{中|じゅう}__で{歌|うた}われています。',
       meaning: b(
-        'Bài hát này được mọi người trên khắp thế giới yêu thích.',
-        'This song is loved by people all over the world.'
+        'Bài hát này được hát trên khắp thế giới.',
+        'This song is sung all over the world.'
       )
     }
   ],
@@ -580,8 +580,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.temple
   },
   {
-    ja: '{船|ふね}で__石油__を{運|はこ}びます。',
-    meaning: b('Người ta chở dầu mỏ bằng tàu thủy.', 'Oil is carried by ship.'),
+    ja: '{海|うみ}の{下|した}に__石油__があります。',
+    meaning: b('Dưới đáy biển có dầu mỏ.', 'There is oil under the sea.'),
     choices: ['せきゆ', 'せきゆう', 'いしゆ'],
     answer: 'せきゆ',
     word: words.oil
