@@ -47,7 +47,7 @@ const words = {
   ),
   green: w('{緑|みどり}', 'màu xanh lá; cây xanh', 'green; greenery'),
   want: w('{欲|ほ}しい', 'muốn có', 'to want (a thing)'),
-  necessary: w('{必|ひつ}{要|よう}な', 'cần thiết', 'necessary'),
+  necessary: w('{必|ひつ}{要|よう} [な]', 'cần thiết', 'necessary'),
   boil: w('{沸|わ}かします', 'đun sôi', 'to boil (water)'),
   wrap: w('{包|つつ}みます', 'gói, bọc', 'to wrap'),
   pay: w('{払|はら}います', 'trả (tiền), thanh toán', 'to pay'),
@@ -873,7 +873,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.necessary],
     extraWords: [
       w('{要|い}ります', 'cần', 'to need'),
-      w('{重|じゅう}{要|よう}な', 'quan trọng', 'important')
+      w('{重|じゅう}{要|よう} [な]', 'quan trọng', 'important')
     ]
   },
   {

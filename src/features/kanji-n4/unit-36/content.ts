@@ -48,7 +48,7 @@ const words = {
   atFirst: w('{初|はじ}め', 'phần đầu, lúc đầu', 'the beginning, at first'),
   music: w('{曲|きょく}', 'ca khúc, bản nhạc', 'song, piece of music'),
   feeling: w('{気|き}{持|も}ち', 'cảm xúc, tâm trạng', 'feeling, mood'),
-  special: w('{特|とく}{別|べつ}な', 'đặc biệt', 'special'),
+  special: w('{特|とく}{別|べつ} [な]', 'đặc biệt', 'special'),
   cross: w(
     '{渡|わた}ります',
     'băng qua (đường, cầu, sông)',
@@ -869,7 +869,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['かなら'],
     on: ['ひつ'],
     words: [words.surely],
-    extraWords: [w('{必|ひつ}{要|よう}な', 'cần thiết', 'necessary')]
+    extraWords: [w('{必|ひつ}{要|よう} [な]', 'cần thiết', 'necessary')]
   }
 ];
 

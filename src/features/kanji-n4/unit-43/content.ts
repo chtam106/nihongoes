@@ -42,8 +42,8 @@ const words = {
   hot: w('{暑|あつ}い', 'nóng (thời tiết)', 'hot (weather)'),
   cold: w('{寒|さむ}い', 'lạnh, rét (thời tiết)', 'cold (weather)'),
   warm: w('{暖|あたた}かい', 'ấm (thời tiết, căn phòng, ...)', 'warm (weather, a room, ...)'),
-  strange: w('{変|へん}な', 'lạ, kỳ quặc', 'strange, odd'),
-  easy: w('{楽|らく}な', 'nhàn, nhàn nhã', 'easy, not tiring'),
+  strange: w('{変|へん} [な]', 'lạ, kỳ quặc', 'strange, odd'),
+  easy: w('{楽|らく} [な]', 'nhàn, nhàn nhã', 'easy, not tiring'),
   depart: w('{出|しゅっ}{発|ぱつ}します', 'xuất phát', 'to depart, to set off'),
   bloom: w('{咲|さ}きます', 'nở (hoa)', 'to bloom'),
   goOut: w(
@@ -514,7 +514,7 @@ const readingTask: TaskQuestion<Bilingual>[] = [
     ja: '{大|たい}__変__な',
     choices: ['か', 'へん', 'べん'],
     answer: 'へん',
-    word: w('{大|たい}{変|へん}な', 'vất vả, khó khăn', 'hard, tough'),
+    word: w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough'),
     why: b('変 đọc là へん trong 大変な và 変な.', '変 is read へん in 大変な and 変な.')
   },
   {
@@ -659,7 +659,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   },
   {
     reading: 'へん',
-    after: 'な',
+    after: '',
     choices: ['変', '友', '悪', '夜'],
     answer: '変',
     word: words.strange

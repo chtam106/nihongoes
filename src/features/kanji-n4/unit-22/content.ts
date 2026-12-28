@@ -93,7 +93,7 @@ const words = {
   electricity: w('{電|でん}{気|き}', 'điện, đèn điện', 'electricity, electric light'),
   train: w('{電|でん}{車|しゃ}', 'tàu điện', 'train'),
   teacher: w('{先|せん}{生|せい}', 'thầy, cô, giáo viên', 'teacher'),
-  well: w('{元|げん}{気|き}な', 'khỏe, khỏe mạnh', 'healthy, well'),
+  well: w('{元|げん}{気|き} [な]', 'khỏe, khỏe mạnh', 'healthy, well'),
   sell: w('{売|う}ります', 'bán', 'to sell'),
   see: w('{見|み}ます', 'nhìn, xem', 'to look at, to see, to watch'),
   student: w('{学|がく}{生|せい}', 'sinh viên, học sinh', 'student'),

@@ -48,7 +48,7 @@ const words = {
   ),
   strength: w('{力|ちから}', 'sức, sức lực', 'strength, power'),
   fever: w('{熱|ねつ}', 'cơn sốt', 'fever'),
-  eager: w('{熱|ねっ}{心|しん}な', 'nhiệt tình, hăng hái', 'eager, enthusiastic'),
+  eager: w('{熱|ねっ}{心|しん} [な]', 'nhiệt tình, hăng hái', 'eager, enthusiastic'),
   experience: w('{経|けい}{験|けん}', 'kinh nghiệm', 'experience'),
   kitchen: w('{台|だい}{所|どころ}', 'nhà bếp', 'kitchen'),
   popular: w('{人|にん}{気|き}', 'sự yêu thích của nhiều người', 'popularity'),

@@ -302,7 +302,7 @@ const readingsTable: SummaryTable<Bilingual> = {
   rows: [
     [{ ja: '口' }, { ja: '{人|じん}{口|こう}' }, { ja: '{入|いり}{口|ぐち}' }],
     [{ ja: '風' }, { ja: '{台|たい}{風|ふう}' }, { ja: '{風|かぜ}' }],
-    [{ ja: '別' }, { ja: '{特|とく}{別|べつ}な' }, { ja: '{別|わか}れます' }],
+    [{ ja: '別' }, { ja: '{特|とく}{別|べつ} [な]' }, { ja: '{別|わか}れます' }],
     [{ ja: '相' }, { ja: '{相|そう}{談|だん}' }, { ja: '{相|あい}{手|て}' }]
   ]
 };
@@ -544,7 +544,7 @@ const otherReadingQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{今日|きょう}は__特別な__{日|ひ}です。',
     choices: ['とくべつな', 'とくわかな', 'どくべつな'],
     answer: 'とくべつな',
-    word: w('{特|とく}{別|べつ}な', 'đặc biệt', 'special'),
+    word: w('{特|とく}{別|べつ}な', 'đặc biệt (đứng trước danh từ)', 'special (before a noun)'),
     why: b('Hôm nay là một ngày đặc biệt.', 'Today is a special day.')
   },
   {
@@ -905,7 +905,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['しつ', 'しっ'],
     words: [words.fail],
-    extraWords: [w('{失|しつ}{礼|れい}な', 'bất lịch sự', 'rude')]
+    extraWords: [w('{失|しつ}{礼|れい} [な]', 'bất lịch sự', 'rude')]
   },
   {
     char: '敗',

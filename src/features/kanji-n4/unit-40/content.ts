@@ -65,7 +65,7 @@ const words = {
     'how many (long things, bottles)'
   ),
   young: w('{若|わか}い', 'trẻ', 'young'),
-  worried: w('{心|しん}{配|ぱい}な', 'lo lắng, đáng lo', 'worried, worrying'),
+  worried: w('{心|しん}{配|ぱい} [な]', 'lo lắng, đáng lo', 'worried, worrying'),
   orLess: w('～{以|い}{下|か}', 'từ ~ trở xuống', '~ or less, ~ and under'),
   fit: w('{合|あ}います', 'vừa, hợp', 'to fit, to go well with')
 };
