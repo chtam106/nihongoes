@@ -7,6 +7,7 @@ import { HintText } from '@/components/hint-text';
 import { DetailsDialog, DetailsTrigger } from '@/components/kanji-gloss';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+import { useUserPreferences } from '@/utils/user-preferences.ts';
 
 /** Textbook handwriting-style fonts where the device has one, else the site's font. */
 const TEXTBOOK_FONT =
@@ -97,7 +98,10 @@ export function SheetKanjiBox({ kanji }: SheetKanjiBoxProps) {
 
 type HeaderKanji = {
   char: string;
-  /** Vietnamese page only; an English page shows the meanings in its place, with nothing to open. */
+  /**
+   * Vietnamese page only. An English page, or a page with the Hán-Việt setting off, shows the
+   * meanings in its place, with nothing to open.
+   */
   hanViet?: string;
   meanings: readonly string[];
 };
@@ -139,7 +143,7 @@ const withoutNote = (meaning: string) => meaning.replace(/ \([^)]*\)/g, '');
 type HeaderKanjiCellProps = {
   number?: number;
   char: string;
-  /** Under the kanji: its Hán-Việt, or its meanings on an English page. */
+  /** Under the kanji: its Hán-Việt, or its meanings while that is not shown. */
   name: string;
 };
 
@@ -197,7 +201,8 @@ type SheetHeaderProps = {
 };
 
 /**
- * The header band of a page: black label, then each kanji taught with its Hán-Việt name, which opens the meaning.
+ * The header band of a page: black label, then each kanji taught with its meanings, or (a setting)
+ * its Hán-Việt name, which opens them.
  * With a title, the heading is the label and the title: `漢字博士` alone says nothing to a machine.
  */
 export function SheetHeader({
@@ -208,9 +213,10 @@ export function SheetHeader({
   firstNumber
 }: SheetHeaderProps) {
   const { t } = useTranslation();
+  const [{ showHanViet }] = useUserPreferences();
   const [open, setOpen] = useState<HeaderKanji | null>(null);
-  // The meaning opens from the Hán-Việt name; in English it is already on the page.
-  const hasDetails = kanji.some((item) => item.hanViet);
+  // The meaning opens from the Hán-Việt name; without that name it is already on the page.
+  const hasDetails = showHanViet && kanji.some((item) => item.hanViet);
   // `TRƯỜNG, TRƯỞNG` needs more room than a fourth of a phone.
   const longName = kanji.some((item) => (item.hanViet?.length ?? 0) > 9);
 
@@ -265,7 +271,7 @@ export function SheetHeader({
             gridTemplateColumns: title
               ? '1fr'
               : {
-                  // A phone fits four Hán-Việt names in a row, but only three English meanings.
+                  // A phone fits four Hán-Việt names in a row, but only three meanings.
                   // Four kanji make two even rows, not three and a lone one.
                   xs:
                     kanji.length === 4
@@ -292,7 +298,7 @@ export function SheetHeader({
           {kanji.map((item, index) => {
             const number = firstNumber === undefined ? undefined : firstNumber + index;
 
-            if (!item.hanViet) {
+            if (!showHanViet || !item.hanViet) {
               return (
                 <Box key={item.char} sx={{ minWidth: 0 }}>
                   <HeaderKanjiCell

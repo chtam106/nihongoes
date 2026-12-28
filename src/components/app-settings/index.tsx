@@ -14,6 +14,7 @@ import {
   Typography
 } from '@mui/material';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
   DEFAULT_USER_PREFERENCES,
@@ -24,6 +25,7 @@ import { cancelSpeech, useSpeechSupported } from '@/utils/speech.ts';
 import { SWITCH_LABEL_SX } from '@/theme/switch-row.ts';
 
 export function AppSettings() {
+  const locale = usePageLocale();
   const { t } = useTranslation();
   const [preferences, setPreferences] = useUserPreferences();
   const speechSupported = useSpeechSupported();
@@ -174,6 +176,26 @@ export function AppSettings() {
               }
               label={t('settings.colorFurigana')}
             />
+            {/* English pages have no Hán-Việt to show. */}
+            {locale === 'vi' && (
+              <FormControlLabel
+                sx={SWITCH_LABEL_SX}
+                labelPlacement="start"
+                control={
+                  <Switch
+                    size="small"
+                    checked={preferences.showHanViet}
+                    onChange={(_event, checked) =>
+                      setPreferences({
+                        ...preferences,
+                        showHanViet: checked
+                      })
+                    }
+                  />
+                }
+                label={t('settings.showHanViet')}
+              />
+            )}
           </Stack>
 
           <Divider />

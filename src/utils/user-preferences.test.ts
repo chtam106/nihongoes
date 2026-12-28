@@ -21,4 +21,14 @@ describe('readUserPreferences', () => {
     );
     expect(readUserPreferences().showReviewReminder).toBe(true);
   });
+
+  it('hides Hán-Việt unless it was turned on', () => {
+    expect(readUserPreferences().showHanViet).toBe(false);
+
+    window.localStorage.setItem(
+      'NIHONGOES_USER_PREFERENCES',
+      JSON.stringify({ showHanViet: true })
+    );
+    expect(readUserPreferences().showHanViet).toBe(true);
+  });
 });

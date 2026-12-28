@@ -19,6 +19,11 @@ export const settings = {
     vi: 'Furigana có màu',
     en: 'Colored furigana'
   },
+  /** Vietnamese pages only: the switch is not shown in English. */
+  showHanViet: {
+    vi: 'Âm Hán Việt (Kanji N5, N4)',
+    en: 'Sino-Vietnamese (Kanji N5, N4)'
+  },
   allowTts: {
     vi: 'Đọc văn bản',
     en: 'Text-to-speech'
