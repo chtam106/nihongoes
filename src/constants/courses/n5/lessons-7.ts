@@ -644,8 +644,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
       word: '{荷|に}{物|もつ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hành lý, kiện hàng',
-        en: 'luggage, package'
+        vi: 'hành lý, đồ đạc (mang theo, gửi đi, ...)',
+        en: 'luggage, belongings, package'
       }
     },
     {

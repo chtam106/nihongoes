@@ -403,7 +403,7 @@ export const n5Lesson24: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{友|とも}{達|だち}が{弁|べん}{当|とう}をくれました。',
+          ja: '{友|とも}{達|だち}がお{弁|べん}{当|とう}をくれました。',
           meaning: {
             vi: 'Bạn tôi đã cho tôi cơm hộp.',
             en: 'My friend gave me a boxed lunch.'
