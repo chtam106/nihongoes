@@ -143,7 +143,7 @@ const FLASHCARD_RADICAL_FONT_SIZE = {
   xs: '4rem',
   md: '5rem'
 };
-/** A kanji's example words (kanji-word cards): 36px, 48px from md. */
+/** The words of Kanji N5 and N4 (`kanji:word:` cards): 36px, 48px from md. */
 const FLASHCARD_KANJI_WORD_FONT_SIZE = {
   xs: '2.25rem',
   md: '3rem'

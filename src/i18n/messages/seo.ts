@@ -29,8 +29,8 @@ export const seo = {
       en: 'Flashcards'
     },
     description: {
-      vi: 'Flashcard tiếng Nhật cho từng bài JLPT N5, N4, từng bài kanji Jōyō, bộ thủ và bảng chữ cái. Tự tạo collection và ôn hằng ngày bằng cách lặp lại ngắt quãng.',
-      en: 'Japanese flashcards for every JLPT N5 and N4 lesson, the Jōyō kanji, radicals and kana. Make your own collections and review daily with spaced repetition.'
+      vi: 'Flashcard tiếng Nhật cho từng bài JLPT N5, N4 và Kanji N5, N4, cùng với bộ thủ và bảng chữ cái. Tự tạo collection và ôn hằng ngày theo cách lặp lại ngắt quãng.',
+      en: 'Japanese flashcards for each JLPT N5-N4 lesson and Kanji N5-N4 unit, plus radicals and kana. Make your own collections and review daily with spaced repetition.'
     }
   },
   credits: {
@@ -79,8 +79,8 @@ export const seo = {
       en: 'Kanji review'
     },
     description: {
-      vi: 'Ôn kanji và từ ví dụ đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.',
-      en: 'Review the kanji and their example words due today with spaced repetition.'
+      vi: 'Ôn chữ kanji và từ vựng của Kanji N5, N4 đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.',
+      en: 'Review the kanji and words from Kanji N5 and N4 due today with spaced repetition.'
     }
   },
   reviewRadicals: {

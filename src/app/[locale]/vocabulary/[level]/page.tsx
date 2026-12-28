@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { COURSE_LEVELS, isCourseLevel, vocabularyPath } from '@/constants/courses/levels.ts';
 import { getCourse, lessonGlossWords } from '@/constants/courses/index.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
-import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { getKanjiFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { kanjiGlossesFor } from '@/constants/kanji/tracks.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 import { pageParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -27,7 +27,7 @@ export default async function Page({ params }: PageProps<{ level: string }>) {
 
   const defaults = [
     ...getLightFlashcardDefaults(locale).collections,
-    ...getKanjiGradeFlashcards(locale).collections
+    ...getKanjiFlashcards(locale).collections
   ];
 
   const kanjiGlosses = kanjiGlossesFor(

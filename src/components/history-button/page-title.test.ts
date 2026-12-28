@@ -19,7 +19,7 @@ function t(key: string, params?: TranslationParams): string {
   return value.replace(/\{(\w+)\}/g, (_, name: string) => String(params?.[name] ?? ''));
 }
 
-const title = (path: string) => pageTitleFromPath(path, t, 'vi');
+const title = (path: string) => pageTitleFromPath(path, t);
 
 describe('pageTitleFromPath', () => {
   it('names course lessons and their practice pages', () => {
@@ -42,6 +42,7 @@ describe('pageTitleFromPath', () => {
 
   it('names flashcard collections and other pages', () => {
     expect(title('/flashcards/default-n5-lesson-4')).toBe('Flashcards / JLPT N5 - Bài 4');
+    expect(title('/flashcards/default-kanji-n4-unit-24')).toBe('Flashcards / Kanji N4 - Bài 24');
     expect(title('/flashcards?tab=mine')).toBe('Flashcards');
     expect(title('/flashcards/clip-collection')).toBe('Flashcards');
     expect(title('/alphabet/exercise/romaji')).toBe('Bảng chữ cái / Luyện tập / Điền romaji');

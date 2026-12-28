@@ -69,8 +69,6 @@ type ReviewPageProps = {
   kind: ReviewKind;
   defaults: readonly DefaultCollection[];
   extraCards: readonly ResolvableFlashcard[];
-  /** Cards added along with a card on import (a kanji's example words). */
-  relatedCardIds?: Readonly<Record<string, readonly string[]>>;
   /** Hán-Việt and meaning of the kanji in this page's words, for the answer face's kanji list (server-built). */
   kanjiGlosses?: KanjiGlossMap;
 };
@@ -138,7 +136,6 @@ function EmptyReviewList({ kind, chart = false, onAction }: EmptyReviewListProps
 
 type DailyReviewProps = {
   kind: ReviewKind;
-  relatedCardIds?: Readonly<Record<string, readonly string[]>>;
 };
 
 function subscribeToNothing() {
@@ -198,14 +195,8 @@ export function unresolvedCardIds(
   return ids.filter((id) => !resolved.has(id));
 }
 
-export function ReviewPage({
-  kind,
-  defaults,
-  extraCards,
-  relatedCardIds,
-  kanjiGlosses
-}: ReviewPageProps) {
-  const review = <DailyReview kind={kind} relatedCardIds={relatedCardIds} />;
+export function ReviewPage({ kind, defaults, extraCards, kanjiGlosses }: ReviewPageProps) {
+  const review = <DailyReview kind={kind} />;
 
   return (
     <FlashcardDefaultsProvider defaults={defaults} extraCards={extraCards}>
@@ -217,7 +208,7 @@ export function ReviewPage({
   );
 }
 
-function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
+function DailyReview({ kind }: DailyReviewProps) {
   const { t } = useTranslation();
   const { collections } = useFlashcardCollections();
   const resolveCards = useFlashcardResolver();
@@ -518,7 +509,6 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
         {!chartId && (
           <ReviewImportDialog
             kind={kind}
-            relatedCardIds={relatedCardIds}
             open={importOpen}
             onClose={() => setImportOpen(false)}
             onImported={() => {

@@ -68,7 +68,7 @@ export const REVIEW_KIND_IMPORT_ALONG: Partial<Record<ReviewKind, readonly Revie
 
 export const REVIEW_KIND_IMPORT_GROUPS: Partial<Record<ReviewKind, string>> = {
   vocab: 'n5',
-  kanji: 'grade-1',
+  kanji: 'kanji-n5',
   radical: 'radicals',
   grammar: 'n5'
 };

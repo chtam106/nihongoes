@@ -19,10 +19,8 @@ import {
   type SelectChangeEvent
 } from '@mui/material';
 import {
-  flashcardCard,
   isDefaultCollectionId,
   reviewKindOf,
-  type FlashcardCard,
   type FlashcardCollection,
   type ReviewKind
 } from '@/constants/flashcards/collections.ts';
@@ -85,8 +83,6 @@ function nameWithoutGroup(id: string, name: string) {
 type ReviewImportDialogProps = {
   /** Only cards of this kind are added: the vocabulary, kanji or grammar review list. */
   kind: ReviewKind;
-  /** Cards added along with a card (a kanji's example words), keyed by that card's id. */
-  relatedCardIds?: Readonly<Record<string, readonly string[]>>;
   open: boolean;
   onClose: () => void;
   /** Called after the cards are on the review list, so the session can start over. */
@@ -99,45 +95,12 @@ const REVIEW_IMPORT_ALONG_NOTE_KEYS: Partial<Record<ReviewKind, string>> = {
   grammar: 'flashcards.reviewImportAlongVocab'
 };
 
-/** A collection's cards of the given kinds, each followed by its related cards (a kanji's example words). */
-function importCards(
-  cards: readonly FlashcardCard[],
-  kinds: readonly ReviewKind[],
-  relatedCardIds: Readonly<Record<string, readonly string[]>> | undefined
-): FlashcardCard[] {
-  const seen = new Set<string>();
-  const result: FlashcardCard[] = [];
-
-  for (const card of cards) {
-    if (!kinds.includes(reviewKindOf(card.id))) {
-      continue;
-    }
-
-    const related = (relatedCardIds?.[card.id] ?? []).flatMap((id) => flashcardCard(id) ?? []);
-
-    for (const item of [card, ...related]) {
-      if (!seen.has(item.id) && kinds.includes(reviewKindOf(item.id))) {
-        seen.add(item.id);
-        result.push(item);
-      }
-    }
-  }
-
-  return result;
-}
-
 /**
  * Put whole lessons (collections) on the review list at once: pick a group,
  * tick one or more of its collections, then add every card, due today.
- * A kanji brings its example words along.
+ * Kanji come only from the units of Kanji N5 and Kanji N4 (per the user's choice).
  */
-export function ReviewImportDialog({
-  kind,
-  relatedCardIds,
-  open,
-  onClose,
-  onImported
-}: ReviewImportDialogProps) {
+export function ReviewImportDialog({ kind, open, onClose, onImported }: ReviewImportDialogProps) {
   const locale = usePageLocale();
   const { t } = useTranslation();
   const { collections: allCollections } = useFlashcardCollections();
@@ -150,13 +113,11 @@ export function ReviewImportDialog({
         .filter((collection) => collection.cards.some((card) => reviewKindOf(card.id) === kind))
         .map((collection) => ({
           ...collection,
-          cards: importCards(
-            collection.cards,
-            [kind, ...(REVIEW_KIND_IMPORT_ALONG[kind] ?? [])],
-            relatedCardIds
+          cards: collection.cards.filter((card) =>
+            [kind, ...(REVIEW_KIND_IMPORT_ALONG[kind] ?? [])].includes(reviewKindOf(card.id))
           )
         })),
-    [allCollections, kind, relatedCardIds]
+    [allCollections, kind]
   );
   const groups = useMemo<DefaultCollectionGroup[]>(() => {
     const withCards = collections.filter((collection) => collection.cards.length > 0);

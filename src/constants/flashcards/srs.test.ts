@@ -732,7 +732,7 @@ describe('packPools', () => {
 
     for (let i = 0; i < 150; i += 1) {
       cards[`1:${i}`] = card(T);
-      cards[`kanji:grade-1:${i}`] = card(T);
+      cards[`kanji:n5:${i}`] = card(T);
     }
 
     const packed = packPools(
@@ -855,7 +855,7 @@ describe('packPools', () => {
 
     for (let i = 0; i < 150; i += 1) {
       cards[`1:${i}`] = card(T);
-      cards[`kanji:grade-1:${i}`] = card(T);
+      cards[`kanji:n5:${i}`] = card(T);
     }
 
     const sizes: Record<string, number> = { kanji: 50 };

@@ -57,6 +57,11 @@ const OLD_ADDRESSES: SiteRedirect[] = [
     permanent: true
   },
   {
+    source: '/flashcards/:collection(default-(?:grade|kanken)-[^/]+)',
+    destination: '/flashcards',
+    permanent: true
+  },
+  {
     source: '/flashcards/review',
     destination: '/review',
     permanent: true

@@ -290,6 +290,88 @@ describe('account sync of the collections', () => {
   });
 });
 
+describe('the deleted Jōyō kanji', () => {
+  const JOYO = ['kanji:grade-1:一', 'kanji-word:一月:いちがつ'];
+  const REVIEWS = 'NIHONGOES_FLASHCARD_REVIEWS';
+  const schedule = {
+    due: 1,
+    interval: 0,
+    ease: 2.5,
+    reps: 0,
+    lapses: 0,
+    last: 0
+  };
+  const cardRow = (card_id: string) => ({
+    user_id: 'user-1',
+    card_id,
+    card: schedule,
+    updated_at: '2026-01-01T00:00:00.000Z'
+  });
+  const collectionRow = ({ id, name, cards }: ReturnType<typeof set>) => ({
+    user_id: 'user-1',
+    collection_id: id,
+    collection: {
+      name,
+      cards
+    },
+    updated_at: '2026-01-01T00:00:00.000Z'
+  });
+
+  it('is deleted from the account, and nothing else is', async () => {
+    db.clock = 24;
+    db.tables = {
+      user_data: [
+        {
+          user_id: 'user-1',
+          version: 1,
+          data: {},
+          updated_at: ''
+        }
+      ],
+      review_cards: [...JOYO, 'n5:1:私', 'kanji:学'].map(cardRow),
+      flashcard_collections: [
+        set('mine', 'n5:1:私', ...JOYO),
+        set('default-grade-1-lesson-1', ...JOYO)
+      ].map(collectionRow)
+    };
+
+    // The first opening takes the account's data, the next one sends what is gone here.
+    await openOn(await openOn({}));
+
+    const left = Object.fromEntries(
+      db.tables.review_cards.map((row) => [row.card_id, row.card !== null])
+    );
+    expect(left).toEqual({
+      [JOYO[0]]: false,
+      [JOYO[1]]: false,
+      'n5:1:私': true,
+      'kanji:学': true
+    });
+    expect(
+      db.tables.flashcard_collections.map((row) => [row.collection_id, row.collection])
+    ).toEqual([
+      [
+        'mine',
+        {
+          name: 'MINE',
+          cards: set('mine', 'n5:1:私').cards
+        }
+      ],
+      ['default-grade-1-lesson-1', null]
+    ]);
+
+    // Settled: a third opening sends nothing.
+    const laptop = await openOn(await openOn({}));
+    db.upserts = [];
+    const again = await openOn(laptop);
+    expect(db.upserts).toEqual([]);
+    expect(Object.keys((JSON.parse(again[REVIEWS]) as { cards: object }).cards).sort()).toEqual([
+      'kanji:学',
+      'n5:1:私'
+    ]);
+  });
+});
+
 describe('signing out', () => {
   const SETTING = 'NIHONGOES_FLASHCARD_AUTO_SPEAK';
   const RESULTS = 'NIHONGOES_MOCK_TEST_RESULTS';
