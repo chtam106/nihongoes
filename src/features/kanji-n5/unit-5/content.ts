@@ -163,13 +163,13 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('マイ'),
-      ja: 'いつ{日|に}{本|ほん}へ__{来|き}ました__か？',
-      meaning: b('Anh đến Nhật khi nào?', 'When did you come to Japan?')
+      ja: 'アレックスさんは__{今年|ことし}__、{日|に}{本|ほん}へ__{来|き}ました__か？',
+      meaning: b('Anh Alex, anh đến Nhật năm nay à?', 'Did you come to Japan this year, Alex?')
     },
     {
       speaker: person('アレックス'),
-      ja: '__{去|きょ}{年|ねん}__の{４月|しがつ}に__{来|き}ました__。',
-      meaning: b('Tôi đến vào tháng 4 năm ngoái.', 'I came in April last year.')
+      ja: 'いいえ、__{去|きょ}{年|ねん}__の{４月|しがつ}に__{来|き}ました__。',
+      meaning: b('Không, tôi đến vào tháng 4 năm ngoái.', 'No, I came in April last year.')
     }
   ],
   [
@@ -349,10 +349,10 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{日|にち}{曜|よう}{日|び}、{友|とも}{達|だち}と{京|きょう}{都|と}へ{行|い}きました。うちから__{駅|えき}__まで__{自|じ}{転|てん}{車|しゃ}__で{行|い}きました。__{駅|えき}__から{京|きょう}{都|と}まで__{電|でん}{車|しゃ}__で{行|い}きました。',
+      ja: '{土|ど}{曜|よう}{日|び}は__{自|じ}{転|てん}{車|しゃ}__でスーパーへ{行|い}きました。{日|にち}{曜|よう}{日|び}は{家|か}{族|ぞく}と__{電|でん}{車|しゃ}__で{美|び}{術|じゅつ}{館|かん}へ{行|い}きました。__{駅|えき}__から{美|び}{術|じゅつ}{館|かん}まで{歩|ある}いて{行|い}きました。',
       meaning: b(
-        'Chủ nhật tôi đã đi Kyoto với một người bạn. Từ nhà đến ga tôi đi xe đạp. Từ ga đến Kyoto tôi đi tàu điện.',
-        'On Sunday I went to Kyoto with a friend. From home to the station I went by bicycle. From the station to Kyoto I took the train.'
+        'Thứ bảy tôi đã đi siêu thị bằng xe đạp. Chủ nhật tôi đã đi bảo tàng mỹ thuật với gia đình bằng tàu điện. Từ ga đến bảo tàng chúng tôi đi bộ.',
+        'On Saturday I went to the supermarket by bicycle. On Sunday I went to the art museum with my family by train. We walked from the station to the museum.'
       )
     }
   ],
@@ -521,8 +521,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.station
   },
   {
-    ja: '{山|やま}{田|だ}{先|せん}{生|せい}は__自転車__でうちへ{帰|かえ}ります。',
-    meaning: b('Thầy Yamada về nhà bằng xe đạp.', 'Mr. Yamada goes home by bicycle.'),
+    ja: 'ケンさんは__自転車__でうちへ{帰|かえ}ります。',
+    meaning: b('Ken về nhà bằng xe đạp.', 'Ken goes home by bicycle.'),
     choices: ['じでんしゃ', 'じどうしゃ', 'じてんしゃ'],
     answer: 'じてんしゃ',
     word: words.bicycle

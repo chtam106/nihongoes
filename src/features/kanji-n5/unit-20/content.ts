@@ -99,8 +99,8 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.walk, words.arrive],
     notes: [
       b(
-        'Đây là hai chữ cũ. 着 đọc là き trong 着ます (mặc, Bài 17), đọc là つ trong 着きます (đến nơi). Nơi đến đi với に: 駅に着きます.',
-        'You know both kanji. 着 is き in 着ます (to wear, Unit 17) and つ in 着きます (to arrive). The place takes に: 駅に着きます.'
+        '歩きます là từ đã học ở Bài 12. Chữ 着 đọc là き trong 着ます (mặc, Bài 17), đọc là つ trong 着きます (đến nơi). Nơi đến đi với に: 駅に着きます.',
+        'You learned 歩きます in Unit 12. 着 is き in 着ます (to wear, Unit 17) and つ in 着きます (to arrive). The place takes に: 駅に着きます.'
       )
     ]
   }
@@ -400,11 +400,11 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: 'ゆっくり（　　）えてから、{答|こた}えます。',
+    ja: 'ゆっくり（　　）えてから、{書|か}きます。',
     choices: ['者', '考', '着'],
     answer: '考',
     word: words.think,
-    why: b('Tôi suy nghĩ kỹ rồi mới trả lời.', 'I think it over before I answer.')
+    why: b('Tôi suy nghĩ kỹ rồi mới viết.', 'I think it over before I write.')
   }
 ];
 
@@ -445,18 +445,18 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.classroom
   },
   {
-    ja: '__自分で__{料|りょう}{理|り}を{作|つく}ります。',
-    meaning: b('Tôi tự nấu ăn.', 'I do the cooking myself.'),
+    ja: 'この{荷|に}{物|もつ}は__自分で__{持|も}ちます。',
+    meaning: b('Hành lý này tôi tự xách.', "I'll carry this luggage myself."),
     choices: ['じぶんで', 'じふんで', 'じんぶんで'],
     answer: 'じぶんで',
     word: words.byOneself
   },
   {
-    ja: '{今日|きょう}はいい__天気__ですね。',
-    meaning: b('Hôm nay trời đẹp nhỉ.', "It's nice weather today, isn't it?"),
-    choices: ['げんき', 'てんき', 'でんき'],
-    answer: 'てんき',
-    word: words.weather
+    ja: 'あの__山__に{登|のぼ}りたいです。',
+    meaning: b('Tôi muốn leo ngọn núi kia.', 'I want to climb that mountain.'),
+    choices: ['さん', 'やま', 'かわ'],
+    answer: 'やま',
+    word: words.mountain
   },
   {
     ja: '{夏|なつ}、{友|とも}{達|だち}と__川__で{泳|およ}ぎました。',
@@ -479,11 +479,11 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
     word: words.close
   },
   {
-    reading: 'いみ',
+    reading: 'てんき',
     after: '',
-    choices: ['意味', '意妹', '音味', '思味'],
-    answer: '意味',
-    word: words.meaning
+    choices: ['元気', '天気', '大気', '人気'],
+    answer: '天気',
+    word: words.weather
   },
   {
     reading: 'うた',

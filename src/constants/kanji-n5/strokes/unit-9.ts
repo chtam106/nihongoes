@@ -41,7 +41,7 @@ export const unit9Strokes: Record<string, readonly string[]> = {
     'M58,38H92',
     'M52,49V62',
     'M52,51H98L93,62',
-    'M67,58C66,76 58,90 45,98',
+    'M67,58C66,76 61,88 52,97',
     'M81,57V86q0,9 8,9H91q7,0 8,-13'
   ],
   見: [

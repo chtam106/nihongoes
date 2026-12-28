@@ -165,8 +165,8 @@ const lookAlikesA = [
     '大 and 木 (tree, Unit 1): the middle stroke of 木 goes straight down to the bottom. In 大 it curves to the left.'
   ),
   b(
-    '小 và 水 (nước, Bài 1): 小 có hai nét chấm hai bên, tách rời nét giữa. Ở 水 các nét hai bên dài và chạm vào nét giữa.',
-    '小 and 水 (water, Unit 1): the two side strokes of 小 are short and stand apart from the middle one. In 水 they are long and touch it.'
+    '小 và 水 (nước, Bài 1): 小 chỉ có một nét ngắn ở mỗi bên, tách rời nét giữa. Ở 水, bên trái là một nét gập, bên phải là hai nét xiên chạm vào nét giữa.',
+    '小 and 水 (water, Unit 1): 小 has only one short stroke on each side, apart from the middle one. 水 has a bent stroke on the left and two slanted strokes on the right that touch the middle one.'
   ),
   b(
     '安 và 学 (học, Bài 3): trên mái của 安 chỉ có một nét chấm, trên mái của 学 có ba nét.',
@@ -536,8 +536,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.small
   },
   {
-    ja: '__新しい__パソコンを{買|か}いました。',
-    meaning: b('Tôi đã mua một chiếc máy tính cá nhân mới.', 'I bought a new computer.'),
+    ja: 'この__新しい__カメラはいくらですか？',
+    meaning: b('Chiếc máy ảnh mới này bao nhiêu tiền?', 'How much is this new camera?'),
     choices: ['あらたしい', 'あたらしい', 'しんしい'],
     answer: 'あたらしい',
     word: words.new

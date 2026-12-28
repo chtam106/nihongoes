@@ -491,8 +491,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.myWife
   },
   {
-    ja: 'わたしは__兄弟__がいません。',
-    meaning: b('Tôi không có anh chị em.', 'I have no brothers or sisters.'),
+    ja: 'わたしの__兄弟__はみんな{結|けっ}{婚|こん}しています。',
+    meaning: b('Anh chị em tôi đều đã kết hôn.', 'My brothers and sisters are all married.'),
     choices: ['きょうたい', 'あにおとうと', 'きょうだい'],
     answer: 'きょうだい',
     word: words.siblings

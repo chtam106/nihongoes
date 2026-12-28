@@ -145,8 +145,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         '聞 is read き in 聞きます and ぶん in 新聞. Since 新 (Unit 6) means new, 新聞 is literally "newly heard", a newspaper.'
       ),
       b(
-        'Tiếng Nhật chỉ dùng một từ 見ます cho cả nhìn và xem: テレビを見ます (xem tivi), 花を見ます (ngắm hoa).',
-        'Japanese uses the one word 見ます for looking, seeing and watching: テレビを見ます (watch TV), 花を見ます (look at flowers).'
+        'Tiếng Nhật chỉ dùng một từ 見ます cho cả nhìn và xem: テレビを見ます (xem tivi), 花を見ます (はなをみます, ngắm hoa).',
+        'Japanese uses the one word 見ます for looking, seeing and watching: テレビを見ます (watch TV), 花を見ます (はなをみます, look at flowers).'
       )
     ]
   },
@@ -455,13 +455,13 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Thứ bảy tôi đọc sách ở nhà.', 'On Saturday I read a book at home.')
   },
   {
-    ja: '{１１|じゅういち}{時|じ}にうちへ（　　）。',
+    ja: '{毎|まい}{晩|ばん}、{電|でん}{車|しゃ}でうちへ（　　）。',
     choices: ['帰ります', '書きます', '買います'],
     answer: '帰ります',
     word: words.goBack,
     why: b(
-      '11 giờ tôi về nhà. Nơi mình về đi với へ.',
-      'I go home at 11. The place you go back to takes へ.'
+      'Tối nào tôi cũng về nhà bằng tàu điện. Nơi mình về đi với へ.',
+      'I take the train home every evening. The place you go back to takes へ.'
     )
   },
   {
