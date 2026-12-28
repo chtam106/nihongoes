@@ -1,6 +1,7 @@
 /** What the site reads in a Google voice: course vocab, useful phrases, reference words, kanji, grammar flashcards. */
 import { getCourse, isCourseLevel } from '@/constants/courses';
 import { GOOGLE_GRAMMAR_LEVELS, KANJI_VOICE, WORD_VOICE } from '@/constants/voicevox';
+import { collectKanjiN4Speech } from '@/features/kanji-n4/spoken-texts';
 import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
 import { kanjiTracksIn } from '@/constants/kanji/tracks';
 import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
@@ -79,7 +80,7 @@ function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
 export const siteWordsVoice = (level: string): typeof WORD_VOICE =>
   level.startsWith('kanji:') ? KANJI_VOICE : WORD_VOICE;
 
-/** `level`: n5, n4, `kanji-n5` (its units) or a kanji track (`kanji:grade-1`). */
+/** `level`: n5, n4, `kanji-n5` / `kanji-n4` (their units) or a kanji track (`kanji:grade-1`). */
 export function collectSiteWords(
   level: string,
   from = 1,
@@ -123,8 +124,10 @@ export function collectSiteWords(
       ]);
   }
 
-  if (level === 'kanji-n5') {
-    return collectKanjiN5Speech(from, to).words.map(({ id, ja, siteText }) => {
+  if (level === 'kanji-n5' || level === 'kanji-n4') {
+    const collect = level === 'kanji-n5' ? collectKanjiN5Speech : collectKanjiN4Speech;
+
+    return collect(from, to).words.map(({ id, ja, siteText }) => {
       const text = spokenJapanese(rubyPlain(ja));
 
       return {
