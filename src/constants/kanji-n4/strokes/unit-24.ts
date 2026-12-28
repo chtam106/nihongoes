@@ -2,13 +2,13 @@
 export const unit24Strokes: Record<string, readonly string[]> = {
   試: [
     'M24,12L32,21',
-    'M10,30H45',
+    'M8,30H41',
     'M15,43H41',
     'M15,56H41',
     'M15,69V93',
     'M15,69H41V93',
     'M15,91H41',
-    'M48,33H99',
+    'M51,33H99',
     'M49,51H75',
     'M62,51V79',
     'M47,84L77,76',
@@ -115,7 +115,7 @@ export const unit24Strokes: Record<string, readonly string[]> = {
     'M57,73C68,84 82,92 99,96'
   ],
   研: [
-    'M9,18H49',
+    'M9,18H44',
     'M27,19C24,38 17,54 7,66',
     'M19,49V89',
     'M19,50H41V89',

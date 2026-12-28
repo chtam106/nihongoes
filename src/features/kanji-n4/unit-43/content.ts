@@ -408,17 +408,23 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: 'このスイッチを{押|お}すと、{電|でん}{気|き}が（　　）。',
-    choices: ['落ちます', '咲きます', '消えます'],
+    choices: ['落ちます', '消します', '消えます'],
     answer: '消えます',
     word: words.goOut,
-    why: b('Bấm công tắc này thì đèn tắt.', 'The light goes off when you press this switch.')
+    why: b(
+      'Bấm công tắc này thì đèn tắt. Có が nên dùng 消えます.',
+      'The light goes off when you press this switch. With が it is 消えます.'
+    )
   },
   {
     ja: '{風|かぜ}が{強|つよ}かったので、{木|き}からりんごが（　　）。',
-    choices: ['落ちました', '消えました', '咲きました'],
+    choices: ['落ちました', '落としました', '咲きました'],
     answer: '落ちました',
     word: w('{落|お}ちました', 'đã rơi', 'fell'),
-    why: b('Gió mạnh nên táo rụng khỏi cây.', 'The wind was strong, so apples fell from the tree.')
+    why: b(
+      'Gió mạnh nên táo rụng khỏi cây. Có が nên dùng 落ちます.',
+      'The wind was strong, so apples fell from the tree. With が it is 落ちます.'
+    )
   },
   {
     ja: '{空|くう}{港|こう}へ{友|とも}{達|だち}を（　　）に{行|い}きます。',
@@ -459,12 +465,12 @@ const wordQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: '（　　）ですね。プールへ{泳|およ}ぎに{行|い}きませんか？',
-    choices: ['寒い', '変', '暑い'],
+    choices: ['寒い', '熱い', '暑い'],
     answer: '暑い',
     word: words.hot,
     why: b(
-      'Nóng nhỉ. Mình đi bơi ở bể bơi đi.',
-      "It's hot, isn't it? Shall we go swimming in the pool?"
+      'Nóng nhỉ. Mình đi bơi ở bể bơi đi. Nói về thời tiết thì viết 暑い.',
+      "It's hot, isn't it? Shall we go swimming in the pool? For the weather, write 暑い."
     )
   },
   {
@@ -483,12 +489,22 @@ const wordQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: 'この{仕|し}{事|ごと}は（　　）です。{座|すわ}って{電|でん}{話|わ}を{待|ま}つだけです。',
-    choices: ['変', '楽', '寒い'],
+    choices: ['暖かい', '楽', '寒い'],
     answer: '楽',
     word: words.easy,
     why: b(
       'Công việc này nhàn. Chỉ ngồi chờ điện thoại thôi.',
       'This job is easy. You just sit and wait for the phone.'
+    )
+  },
+  {
+    ja: 'シャツを{２|に}（　　）{買|か}いました。',
+    choices: ['台', '枚', '番'],
+    answer: '枚',
+    word: w('{２|に}{枚|まい}', 'hai tờ, hai cái (vật mỏng)', 'two (thin, flat things)'),
+    why: b(
+      'Tôi đã mua hai cái áo sơ mi. 台 dùng để đếm máy móc, xe cộ.',
+      'I bought two shirts. 台 counts machines and vehicles.'
     )
   }
 ];
@@ -762,7 +778,7 @@ const lookup: LookupKanji<Bilingual>[] = [
   {
     char: '辞',
     hanViet: 'TỪ',
-    meanings: [meaningChoice.word],
+    meanings: [meaningChoice.word, b('thôi, từ bỏ', 'quit')],
     kun: ['や'],
     on: ['じ'],
     words: [words.dictionary],
@@ -947,7 +963,12 @@ const unit43Content: Unit43Content<Bilingual> = {
     },
     {
       title: b('Điền từ còn thiếu', 'Fill in the missing word'),
-      hint: taskHint('Chọn từ hợp với câu.', 'Choose the word that fits the sentence.', '43-A'),
+      hint: taskHint(
+        'Chọn từ hợp với câu.',
+        'Choose the word that fits the sentence.',
+        '43-A',
+        '43-B'
+      ),
       questions: wordQuestions
     },
     {

@@ -54,8 +54,8 @@ const words = {
   ),
   visit: w(
     '{伺|うかが}います',
-    'đến thăm, hỏi (nói khiêm nhường về mình)',
-    'to visit, to ask (humble, said of yourself)'
+    'đến thăm, hỏi, nghe (nói khiêm nhường về mình)',
+    'to visit, to ask, to hear (humble, said of yourself)'
   ),
   heart: w('{心|こころ}', 'trái tim, tấm lòng', 'heart, mind'),
   monthAfterNext: w('さ{来|らい}{月|げつ}', 'tháng sau nữa', 'the month after next'),
@@ -102,8 +102,8 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.goHumble, words.visit],
     notes: [
       b(
-        'Cả hai là 謙譲語 (khiêm nhường ngữ): chỉ nói về việc của mình hoặc người nhà mình, để tỏ lòng kính trọng. Không dùng cho việc của thầy cô, khách hay cấp trên. Với họ thì dùng いらっしゃいます.',
-        'Both are 謙譲語 (humble language): use them only for what you or your family do, to show respect. Never use them for what a teacher, a customer or your boss does. For them say いらっしゃいます.'
+        'Cả hai là 謙譲語 (けんじょうご, khiêm nhường ngữ): chỉ nói về việc của mình hoặc người nhà mình, để tỏ lòng kính trọng. Không dùng cho việc của thầy cô, khách hay cấp trên. Với họ thì dùng いらっしゃいます.',
+        'Both are 謙譲語 (けんじょうご, humble language): use them only for what you or your family do, to show respect. Never use them for what a teacher, a customer or your boss does. For them say いらっしゃいます.'
       ),
       b(
         '参ります kính trọng người đang nghe, nên đi đâu cũng dùng được: 来週大阪へ参ります.',
@@ -284,8 +284,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.guide, words.arrive, words.win],
     notes: [
       b(
-        'Khi mình dẫn khách đi thì nói ご案内します, cũng là 謙譲語. Người được dẫn đi với を, nơi đến đi với へ.',
-        'When you show a customer around, say ご案内します, which is 謙譲語 too. The person takes を and the place takes へ.'
+        'Khi mình dẫn khách đi thì nói ご案内します, cũng là 謙譲語. Dẫn ai đến đâu: người đi với を, nơi đến đi với へ. Dẫn ai đi xem chỗ nào: chỗ đó đi với を, người đi với に (友達に町を案内します).',
+        'When you show a customer around, say ご案内します, which is 謙譲語 too. Taking someone to a place: the person takes を and the place へ. Showing someone around a place: the place takes を and the person に (友達に町を案内します).'
       ),
       b(
         '到着します trang trọng hơn 着きます (Bài 20), hay nghe ở sân bay, nhà ga. Chữ 着 ở đây đọc là ちゃく.',
@@ -327,7 +327,8 @@ const humbleTable: SummaryTable<Bilingual> = {
     [{ ja: '{言|い}います' }, { ja: '{申|もう}します' }],
     [{ ja: '{見|み}ます' }, { ja: '{拝|はい}{見|けん}します' }],
     [{ ja: '{会|あ}います' }, { ja: 'お{目|め}にかかります' }],
-    [{ ja: '{知|し}っています' }, { ja: '{存|ぞん}じております' }]
+    [{ ja: '{知|し}っています' }, { ja: '{存|ぞん}じております' }],
+    [{ ja: '{聞|き}きます' }, { ja: '{伺|うかが}います' }]
   ]
 };
 
@@ -346,8 +347,8 @@ const respectTable: SummaryTable<Bilingual> = {
   ],
   notes: [
     b(
-      '尊敬語 (Bài 49) nâng người khác lên, 謙譲語 hạ mình xuống. Dùng nhầm bảng là nói sai phép lịch sự.',
-      '尊敬語 (Unit 49) raises the other person, 謙譲語 lowers yourself. Mixing up the two tables sounds rude.'
+      '尊敬語 (そんけいご, Bài 49) nâng người khác lên, 謙譲語 hạ mình xuống. Dùng nhầm bảng là nói sai phép lịch sự.',
+      '尊敬語 (そんけいご, Unit 49) raises the other person, 謙譲語 lowers yourself. Mixing up the two tables sounds rude.'
     )
   ]
 };
@@ -602,10 +603,10 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.wedding
   },
   {
-    ja: 'わたしは{来|らい}{年|ねん}{国|くに}へ{帰|かえ}って__参ります__。',
+    ja: '{来|らい}{月|げつ}、{仕|し}{事|ごと}で{北|ほっ}{海|かい}{道|どう}へ__参ります__。',
     meaning: b(
-      'Sang năm tôi sẽ về nước một chuyến rồi lại sang ạ.',
-      "I'm going home next year, and then I'll be back."
+      'Tháng sau tôi đi Hokkaido vì công việc ạ.',
+      "I'm going to Hokkaido on business next month."
     ),
     choices: ['まえります', 'さんります', 'まいります'],
     answer: 'まいります',

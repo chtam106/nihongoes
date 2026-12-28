@@ -426,10 +426,10 @@ const usageB: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: man('社員'),
-      ja: 'すみません。{鈴|すず}{木|き}は{今|いま}、__{席|せき}を{外|はず}して__いるんですが……。',
+      ja: 'すみません。{鈴|すず}{木|き}は{今|いま}、__{席|せき}を{外|はず}して__います。{１０分|じゅっぷん}ぐらいで__{戻|もど}る__と{思|おも}います。',
       meaning: b(
-        'Xin lỗi chị, bây giờ anh Suzuki không có ở chỗ...',
-        "I'm sorry, Mr. Suzuki is away from his desk right now."
+        'Xin lỗi chị, bây giờ anh Suzuki không có ở chỗ. Chắc khoảng 10 phút nữa anh ấy quay lại.',
+        "I'm sorry, Mr. Suzuki is away from his desk right now. I think he'll be back in about ten minutes."
       )
     },
     {
@@ -515,6 +515,13 @@ const signQuestions: TaskQuestion<Bilingual>[] = [
     answer: '出席',
     word: words.attend,
     why: b('Tôi sẽ dự lễ cưới của một người bạn.', "I'm going to attend a friend's wedding.")
+  },
+  {
+    ja: 'その{犬|いぬ}は{危|あぶ}ない！（　　）！',
+    choices: ['触って', '触るな', '触ります'],
+    answer: '触るな',
+    word: w('{触|さわ}るな', 'đừng sờ (dạng cấm của 触ります)', 'do not touch (from 触ります)'),
+    why: b('Con chó đó nguy hiểm! Đừng sờ!', "That dog is dangerous! Don't touch it!")
   }
 ];
 

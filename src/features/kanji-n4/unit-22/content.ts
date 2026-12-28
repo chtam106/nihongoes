@@ -50,6 +50,7 @@ const words = {
   thatPerson: w('あの{方|かた}', 'vị kia (lịch sự)', 'that person (over there; polite)'),
   stand: w('{立|た}ちます', 'đứng, đứng dậy', 'to stand, to stand up'),
   night: w('{夜|よる}', 'buổi tối, ban đêm', 'night, evening'),
+  sixthDay: w('{六|むい}{日|か}', 'ngày mùng 6', 'the sixth (day of the month)'),
   today: w('{今日|きょう}', 'hôm nay', 'today'),
   eat: w('{食|た}べます', 'ăn', 'to eat'),
   friday: w('{金|きん}{曜|よう}{日|び}', 'thứ sáu (trong tuần)', 'Friday'),
@@ -144,7 +145,7 @@ const partsA: ReviewPart<Bilingual>[] = [
     glyph: '亠',
     sense: b('Đầu: như cái nắp hay chóp mái', 'Lid: like a cover or the peak of a roof'),
     kanji: '高京方立夜六',
-    words: [words.high, words.tokyo, words.thatPerson, words.stand, words.night],
+    words: [words.high, words.tokyo, words.thatPerson, words.stand, words.night, words.sixthDay],
     notes: [
       b(
         '高 và 京 vốn vẽ một tòa nhà cao có mái. Trong 方, 立, 夜 và 六, phần này chỉ giống về hình, không gợi nghĩa.',
@@ -171,7 +172,7 @@ const partsA: ReviewPart<Bilingual>[] = [
     words: [words.tenMinutes, words.byOneself],
     notes: [
       b(
-        '分 là chia ra (八) bằng dao (刀). 八 ở đây có hai nét tách rời, không chạm nhau như 𠆢.',
+        '分 là chia ra (八) bằng dao (刀). Hai nét của 八 tách rời nhau, còn hai nét của 𠆢 chạm nhau ở đỉnh.',
         '分 is to split apart (八) with a knife (刀). The two strokes of 八 stay apart, while those of 𠆢 touch.'
       ),
       b(
@@ -222,6 +223,15 @@ const partsA: ReviewPart<Bilingual>[] = [
 ];
 
 const usageA: UsageLine<Bilingual>[][] = [
+  [
+    {
+      ja: '{会|かい}{議|ぎ}は{来|らい}{月|げつ}の__{六|むい}{日|か}__です。',
+      meaning: b(
+        'Cuộc họp vào ngày mùng 6 tháng sau.',
+        'The meeting is on the sixth of next month.'
+      )
+    }
+  ],
   [
     {
       speaker: man('社員'),
@@ -365,8 +375,8 @@ const partsB: ReviewPart<Bilingual>[] = [
         'Many kanji with 宀 are about houses: a house (家), a room (室), a window (窓), a place to sleep (寝).'
       ),
       b(
-        '安 là người phụ nữ (女) ngồi yên dưới mái nhà, nên có nghĩa là yên ổn. Trong 安い, chữ này có nghĩa là rẻ.',
-        '安 is a woman (女) sitting quietly under a roof, so it means calm. In 安い it means cheap.'
+        '安 là người phụ nữ (女) ngồi yên dưới mái nhà, nên có nghĩa là yên ổn, như trong 安心します (あんしんします, yên tâm). Trong 安い, chữ này có nghĩa là rẻ.',
+        '安 is a woman (女) sitting quietly under a roof, so it means calm, as in 安心します (あんしんします, to feel at ease). In 安い it means cheap.'
       )
     ]
   },
@@ -976,7 +986,7 @@ const partsF: ReviewPart<Bilingual>[] = [
   {
     glyph: '免',
     sense: b(
-      'Miễn: chỉ gợi âm Hán-Việt (MIỄN), không gợi nghĩa',
+      'Miễn: trong 勉, phần này chỉ gợi âm べん, không gợi nghĩa',
       'Hints only at a sound (べん), not at the meaning'
     ),
     kanji: '勉',
@@ -1113,7 +1123,7 @@ const partsG: ReviewPart<Bilingual>[] = [
         '開 and 閉 are to open and close a gate. 間 is the gap in a gate, where the sun (日) shines through.'
       ),
       b(
-        'Trong 聞, 門 chỉ gợi âm (MÔN và VĂN gần giống nhau). Nghĩa nằm ở cái tai (耳) bên trong.',
+        'Trong 聞, 門 chỉ gợi âm (もん và ぶん gần giống nhau). Nghĩa nằm ở cái tai (耳) bên trong.',
         'In 聞, 門 hints only at the sound (もん and ぶん are close). The meaning comes from the ear (耳) inside.'
       )
     ]
@@ -1141,10 +1151,10 @@ const partsG: ReviewPart<Bilingual>[] = [
 const usageG: UsageLine<Bilingual>[][] = [
   [
     {
-      ja: '{駅|えき}の{受|うけ}{付|つけ}で{町|まち}の__{地|ち}{図|ず}__をもらいました。',
+      ja: 'ホテルの{受|うけ}{付|つけ}で{町|まち}の__{地|ち}{図|ず}__をもらいました。',
       meaning: b(
-        'Tôi đã nhận được bản đồ thành phố ở quầy lễ tân của ga.',
-        'I got a map of the town at the station information desk.'
+        'Tôi đã nhận được bản đồ thành phố ở quầy lễ tân khách sạn.',
+        'I got a map of the town at the hotel reception desk.'
       )
     }
   ],
@@ -1264,7 +1274,10 @@ const partQuestions: TaskQuestion<Bilingual>[] = [
     choices: ['廴', '走', '辶'],
     answer: '辶',
     word: words.near,
-    why: b('Đường đi thì gần: 辶 có nét chấm ở trên.', 'A short road: 辶, with a dot on top.')
+    why: b(
+      'Gần là đường đi ngắn: 辶 (con đường). 辶 có nét chấm ở trên, 廴 thì không.',
+      'Near means a short way to go: 辶 (road). 辶 has a dot on top, 廴 does not.'
+    )
   },
   {
     ja: '（　　）＋日 ＝ あいだ',

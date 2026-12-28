@@ -465,7 +465,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: '（　　）の{部屋|へや}は{１０階|じゅっかい}です。',
-    choices: ['食事', '社長', '意見'],
+    choices: ['大切', '社長', '意見'],
     answer: '社長',
     word: words.president,
     why: b('Phòng của giám đốc ở tầng 10.', "The president's office is on the tenth floor.")

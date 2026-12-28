@@ -614,10 +614,10 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.case
   },
   {
-    ja: '{嫌|きら}いな{物|もの}は__無理に__{食|た}べなくてもいいです。',
+    ja: '{疲|つか}れた{日|ひ}は、__無理に__{走|はし}らなくてもいいです。',
     meaning: b(
-      'Món không thích thì không cần cố ăn.',
-      "You don't have to force yourself to eat what you don't like."
+      'Ngày nào mệt thì không cần cố chạy.',
+      "You don't have to force yourself to run on days when you are tired."
     ),
     choices: ['ぶりに', 'むりに', 'むりょうに'],
     answer: 'むりに',
@@ -876,7 +876,7 @@ const unit45Content: Unit45Content<Bilingual> = {
     ],
     windyNote: b(
       'Tấm biển ghi 花火大会 (hội bắn pháo hoa) và 中止: hôm nay không bắn nữa. Gió (風) thổi cong cả cây, còn hai người đến xem thì thấy thật đáng tiếc (残念).',
-      'The board says 花火大会 (fireworks festival) and 中止: it is called off. The wind (風) is bending the trees, and the two people who came to watch think it is a pity (残念).'
+      'The board says 花火大会 (fireworks festival) and 中止: it is called off. The wind (風) is bending the tree, and the two people who came to watch think it is a pity (残念).'
     ),
     scenesCaption: b('Điểm số, công việc và tiền bạc', 'Scores, work and money'),
     scenes: [

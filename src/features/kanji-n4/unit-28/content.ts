@@ -464,13 +464,13 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Trò chơi này được trẻ em thích.', 'This game is popular with children.')
   },
   {
-    ja: '{先|せん}{生|せい}は{漢|かん}{字|じ}の{意|い}{味|み}を（　　）してくれました。',
+    ja: '{先|せん}{生|せい}は{漢|かん}{字|じ}の{読|よ}み{方|かた}を（　　）してくれました。',
     choices: ['経験', '会話', '説明'],
     answer: '説明',
     word: words.explain,
     why: b(
-      'Thầy đã giải thích nghĩa của chữ Hán cho tôi.',
-      'The teacher explained the meaning of the kanji to me.'
+      'Thầy đã giải thích cách đọc chữ Hán cho tôi.',
+      'The teacher explained to me how to read the kanji.'
     )
   }
 ];
@@ -499,14 +499,11 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Mời anh/chị chọn hoa mình thích.', 'Please choose the flowers you like.')
   },
   {
-    ja: 'コーヒーを{飲|の}みましたから、もう（　　）くないです。',
+    ja: 'コーヒーを{飲|の}みましたから、（　　）くないです。',
     choices: ['明', '紙', '眠'],
     answer: '眠',
     word: words.sleepy,
-    why: b(
-      'Tôi uống cà phê rồi nên không còn buồn ngủ nữa.',
-      "I had some coffee, so I'm not sleepy anymore."
-    )
+    why: b('Tôi uống cà phê rồi nên không buồn ngủ.', "I had some coffee, so I'm not sleepy.")
   },
   {
     ja: '{友|とも}{達|だち}と（　　）しながら{歩|ある}きます。',
@@ -564,7 +561,7 @@ const twoReadingsQuestions: TaskQuestion<Bilingual>[] = [
     answer: 'ねっ',
     word: words.eager,
     why: b(
-      'Trong 熱心 thì 熱 đọc là ねっ. Đúng là một sinh viên chăm chỉ, nhiệt tình.',
+      'Trong 熱心 thì 熱 đọc là ねっ. Đúng là một sinh viên nhiệt tình.',
       'In 熱心, 熱 is ねっ. What an eager student.'
     )
   }
