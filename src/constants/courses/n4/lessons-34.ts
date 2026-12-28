@@ -796,7 +796,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
           after: '{運|うん}{転|てん}します。',
           distractors: ['しって', 'すて', 'しないで'],
           meaning: {
-            vi: 'Tôi thắt dây an toàn rồi lái xe.',
+            vi: 'Tôi thắt dây an toàn khi lái xe.',
             en: 'I drive with my seat belt on.'
           }
         }
@@ -827,7 +827,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         {
           ja: 'シートベルトをして{運|うん}{転|てん}します。',
           meaning: {
-            vi: 'Tôi thắt dây an toàn rồi lái xe.',
+            vi: 'Tôi thắt dây an toàn khi lái xe.',
             en: 'I drive with my seat belt on.'
           }
         }

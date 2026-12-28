@@ -1020,8 +1020,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         en: 'Finding something (ありました)'
       },
       explanation: {
-        vi: 'ありました dùng khi vừa tìm thấy thứ đang tìm, không phải "đã có" trong quá khứ. Khác với あります (bài 10) chỉ nói là có. Tìm thấy người hay con vật thì dùng いました.',
-        en: 'ありました is used when you have just found what you were looking for. Here it does not mean that something "was there" in the past. It is different from あります (Lesson 10), which only says that something is there. When you find a person or an animal, use いました.'
+        vi: 'Ngoài nghĩa "đã có" (きのう {会|かい}{議|ぎ}が ありました: hôm qua có cuộc họp), ありました còn dùng khi vừa tìm thấy thứ đang tìm. Khác với あります (bài 10) chỉ nói là có. Tìm thấy người hay con vật thì dùng いました.',
+        en: 'Besides "there was" (きのう {会|かい}{議|ぎ}が ありました: there was a meeting yesterday), ありました is also used when you have just found what you were looking for. It is different from あります (Lesson 10), which only says that something is there. When you find a person or an animal, use いました.'
       },
       examples: [
         {
@@ -1122,8 +1122,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         en: 'Somewhere (どこかで/に)'
       },
       explanation: {
-        vi: 'Ở bài 13, sau どこか và {何|なに}か có thể bỏ へ và を. Nhưng で và に thì phải giữ:\n- どこかで: nơi một việc xảy ra (đánh rơi, gặp, nghỉ).\n- どこかに: nơi có vật gì, hoặc nơi để, bỏ quên vật gì.',
-        en: 'In Lesson 13, you could leave out へ and を after どこか and {何|なに}か. But で and に must stay:\n- どこかで: the place where something happens (dropping something, meeting, resting).\n- どこかに: the place where something is, or where you put or leave something.'
+        vi: 'Ở bài 13, sau どこか và {何|なに}か có thể bỏ へ và を. Nhưng で và に với các nghĩa dưới đây thì phải giữ:\n- どこかで: nơi một việc xảy ra (đánh rơi, gặp, nghỉ).\n- どこかに: nơi có vật gì, hoặc nơi để, bỏ quên vật gì.\nRiêng に chỉ nơi đến (điểm 3) thì có thể bỏ như へ: どこかに {行|い}きます → どこか {行|い}きます.',
+        en: 'In Lesson 13, you could leave out へ and を after どこか and {何|なに}か. But で and に must stay when they have these meanings:\n- どこかで: the place where something happens (dropping something, meeting, resting).\n- どこかに: the place where something is, or where you put or leave something.\nThe に for the place you are going to (point 3) can be left out, like へ: どこかに {行|い}きます → どこか {行|い}きます.'
       },
       examples: [
         {

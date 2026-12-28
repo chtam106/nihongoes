@@ -700,8 +700,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: "Please don't ~ (V-ないでください)"
       },
       explanation: {
-        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください. Mẫu này còn dùng để nói người nghe không cần làm vậy, chẳng hạn khi bảo ai đó đừng lo.',
-        en: 'Take the ない form and add で ください to politely ask someone not to do something. It is the negative of V-て ください. You can also use it to say that the listener has no need to do something, for example when you tell someone not to worry.'
+        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください. Mẫu này còn dùng để trấn an người nghe, chẳng hạn khi bảo ai đó đừng lo. Còn muốn nói một việc không bắt buộc phải làm thì dùng V-なくても いいです (điểm 4).',
+        en: 'Take the ない form and add で ください to politely ask someone not to do something. It is the negative of V-て ください. You can also use it to reassure the listener, for example when you tell someone not to worry. To say that something does not have to be done, use V-なくても いいです (point 4).'
       },
       examples: [
         {

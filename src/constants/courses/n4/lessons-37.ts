@@ -549,8 +549,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Someone does something to you (passive)'
       },
       explanation: {
-        vi: 'Khi ai làm gì với mình, nói từ phía mình: mình đi với は (thường lược), người làm đi với に. Tùy việc tốt hay xấu mà dịch là "được" hay "bị". Người làm cũng có thể là con vật hay xe cộ.\nCách chia xem bảng bên dưới. Chia xong, động từ này đổi dạng như nhóm II ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nĐộng từ nhóm II và {来|き}ます có thể bị động giống hệt thể khả năng (bài 27), nên nhìn trợ từ và ngữ cảnh để phân biệt.',
-        en: 'When someone does something to you, say it from your side: you take は (often left out), and the one who does it takes に. It works for good things and bad things alike. The one who does it can also be an animal or a vehicle.\nSee the tables below for how to make it. The new verb then conjugates like a Group 2 verb ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nThe passive of Group 2 verbs and {来|き}ます looks exactly like the potential form (Lesson 27), so use the particles and the context to tell them apart.'
+        vi: 'Khi ai làm gì với mình, nói từ phía mình: mình đi với は (thường lược), người làm đi với に. Tùy việc tốt hay xấu mà dịch là "được" hay "bị". Người làm cũng có thể là con vật hay xe cộ. Việc được nhờ, được hỏi vẫn đi với を: {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました.\nCách chia xem bảng bên dưới. Chia xong, động từ này đổi dạng như nhóm II ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nĐộng từ nhóm II và {来|き}ます có thể bị động giống hệt thể khả năng (bài 27), nên nhìn trợ từ và ngữ cảnh để phân biệt.',
+        en: 'When someone does something to you, say it from your side: you take は (often left out), and the one who does it takes に. It works for good things and bad things alike. The one who does it can also be an animal or a vehicle. What you are asked to do, or asked about, still takes を: {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました.\nSee the tables below for how to make it. The new verb then conjugates like a Group 2 verb ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nThe passive of Group 2 verbs and {来|き}ます looks exactly like the potential form (Lesson 27), so use the particles and the context to tell them apart.'
       },
       formTables: [
         {
@@ -758,8 +758,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Passive: something is done to your belongings'
       },
       explanation: {
-        vi: 'Người khác làm gì đó với đồ vật hay bộ phận cơ thể của mình, và mình thấy phiền: mình đi với は (thường lược), người làm đi với に, đồ vật đi với を. Người làm cũng có thể là con vật.\n- Chủ đề là người bị phiền, không phải đồ vật.\nSai: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nĐúng: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- Khi được giúp và thấy biết ơn thì không dùng mẫu này, mà dùng V-て もらいます (bài 24). Ví dụ: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.',
-        en: 'Someone does something to your belongings or to a part of your body, and it bothers you: you take は (often left out), the one who does it takes に, and the thing takes を. The one who does it can also be an animal.\n- The topic is the person who is bothered, not the thing.\nWrong: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nRight: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- When someone helps you and you are grateful, do not use this pattern. Use V-て もらいます (Lesson 24) instead. Example: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.'
+        vi: 'Người khác làm gì đó với đồ vật hay bộ phận cơ thể của mình, và thường là mình thấy phiền: mình đi với は (thường lược), người làm đi với に, đồ vật đi với を. Người làm cũng có thể là con vật.\n- Chủ đề là người bị phiền, không phải đồ vật.\nSai: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nĐúng: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- Khi được giúp và thấy biết ơn thì không dùng mẫu này, mà dùng V-て もらいます (bài 24). Ví dụ: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- Riêng {褒|ほ}めます thì không có ý phiền: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (tranh của tôi được thầy khen).',
+        en: 'Someone does something to your belongings or to a part of your body, and it usually bothers you: you take は (often left out), the one who does it takes に, and the thing takes を. The one who does it can also be an animal.\n- The topic is the person who is bothered, not the thing.\nWrong: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nRight: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- When someone helps you and you are grateful, do not use this pattern. Use V-て もらいます (Lesson 24) instead. Example: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- {褒|ほ}めます is different, since it does not bother you: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (the teacher praised my picture).'
       },
       examples: [
         {
@@ -826,8 +826,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Passive for events (the doer is not named)'
       },
       explanation: {
-        vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Sự vật hay sự việc đi với が (báo tin mới) hoặc は (khi đang nói về nó). Hay gặp khi nói về sự kiện, công trình, sản phẩm.',
-        en: 'Use the passive when only the event matters and there is no need to say who did it. The thing or event takes が (when it is news) or は (when you are already talking about it). It is common when talking about events, buildings and products.'
+        vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Sự vật hay sự việc đi với が (báo tin mới) hoặc は (khi đang nói về nó). Hay gặp khi nói về sự kiện, công trình, sản phẩm. Việc đang diễn ra rộng rãi hoặc lặp lại thường xuyên thì dùng ～て います ({読|よ}まれて います).',
+        en: 'Use the passive when only the event matters and there is no need to say who did it. The thing or event takes が (when it is news) or は (when you are already talking about it). It is common when talking about events, buildings and products. For something that many people are doing or that happens again and again, use ～て います ({読|よ}まれて います).'
       },
       examples: [
         {
@@ -842,6 +842,13 @@ export const n4Lesson37: Lesson<Bilingual> = {
           meaning: {
             vi: 'Hội nghị trẻ em thế giới sẽ được tổ chức ở Hiroshima.',
             en: "The World Children's Conference will be held in Hiroshima."
+          }
+        },
+        {
+          ja: 'この{本|ほん}は{世|せ}{界|かい}{中|じゅう}で{読|よ}まれています。',
+          meaning: {
+            vi: 'Quyển sách này được đọc trên khắp thế giới.',
+            en: 'This book is read all over the world.'
           }
         }
       ]

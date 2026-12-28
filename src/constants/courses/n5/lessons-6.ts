@@ -991,8 +991,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'When to read なん and when なに'
       },
       explanation: {
-        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước を và も. Muốn hỏi "bằng gì" (phương tiện, công cụ) thì dùng なんで. Cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".',
-        en: 'なん and なに are the same word. Read it なん before です, で, の, と and before counters ({何|なん}{時|じ}, {何|なん}{番|ばん}). Read it なに before を and も. To ask what transport or tool someone uses, say なんで. You can also say なにで, so that it is not confused with the なんで that means "why".'
+        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Các trường hợp khác thường đọc なに, như khi đứng trước を và も. Muốn hỏi "bằng gì" (phương tiện, công cụ) thì dùng なんで. Cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".',
+        en: 'なん and なに are the same word. Read it なん before です, で, の, と and before counters ({何|なん}{時|じ}, {何|なん}{番|ばん}). Elsewhere it is usually なに, for example before を and も. To ask what transport or tool someone uses, say なんで. You can also say なにで, so that it is not confused with the なんで that means "why".'
       },
       examples: [],
       answers: {

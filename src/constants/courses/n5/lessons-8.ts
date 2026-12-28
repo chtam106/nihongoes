@@ -988,8 +988,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'Two contrasting ideas (が)'
       },
       explanation: {
-        vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng": một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.',
-        en: 'が connects two sentences with contrasting ideas and means "but": one side gives a good point and the other a bad point. This が comes after a whole sentence (after です or ます). The が in lesson 9 comes right after a noun and is a different particle.'
+        vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng". Khi dùng tính từ để nhận xét cùng một thứ thì thường một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.',
+        en: 'が connects two sentences with contrasting ideas and means "but". When you use adjectives to comment on one thing, one side usually gives a good point and the other a bad point. This が comes after a whole sentence (after です or ます). The が in lesson 9 comes right after a noun and is a different particle.'
       },
       examples: [
         {

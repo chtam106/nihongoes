@@ -1418,8 +1418,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Receiving from someone (に / から)'
       },
       explanation: {
-        vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu người cho bằng に hoặc から. Khi bên cho là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Người cho không thể là "tôi": khi mình cho người khác thì dùng あげます.',
-        en: 'With verbs such as もらいます, {借|か}ります and {習|なら}います, you receive something from another person. Mark the giver with に or から. When the giver is an organization (a company, a school, a bank), use から, not に. The giver cannot be "me": when you give something to someone, use あげます.'
+        vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu người cho bằng に hoặc から. Khi bên cho là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Người nhận là chủ đề, đi với は: {私|わたし}は {友|とも}{達|だち}に {花|はな}を もらいました (tôi được một người bạn tặng hoa). Khi người nhận là tôi thì thường lược {私|わたし}は. Người cho không thể là "tôi": khi mình cho người khác thì dùng あげます.',
+        en: 'With verbs such as もらいます, {借|か}ります and {習|なら}います, you receive something from another person. Mark the giver with に or から. When the giver is an organization (a company, a school, a bank), use から, not に. The receiver is the topic and takes は: {私|わたし}は {友|とも}{達|だち}に {花|はな}を もらいました (I got flowers from a friend). When the receiver is "me", {私|わたし}は is usually left out. The giver cannot be "me": when you give something to someone, use あげます.'
       },
 
       examples: [
