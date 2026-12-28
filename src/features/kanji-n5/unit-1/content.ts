@@ -100,7 +100,7 @@ const labels: Unit1Labels<Bilingual> = {
     }
   ],
   weekdayNote: {
-    vi: 'Tiếng Nhật không đánh số các ngày trong tuần như tiếng Việt, mà gọi theo mặt trời (日), mặt trăng (月) và ngũ hành: lửa (火), nước (水), cây (木), kim loại (金), đất (土).',
+    vi: 'Tiếng Nhật không đánh số các ngày trong tuần như tiếng Việt, mà gọi theo mặt trời (日), mặt trăng (月) và ngũ hành: hỏa (火), thủy (水), mộc (木), kim (金), thổ (土).',
     en: 'Two days match their English names: Sunday is the sun (日) and Monday is the moon (月). The other five are named after fire (火), water (水), wood (木), metal (金) and earth (土).'
   },
   landscape: {
