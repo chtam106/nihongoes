@@ -80,8 +80,8 @@ export const kanjiN5 = {
     en: 'Hide readings'
   },
   meaningHint: {
-    vi: 'Bấm vào chữ để xem nghĩa.',
-    en: 'Tap a character to see its meaning.'
+    vi: 'Bấm vào từng chữ kanji để xem nghĩa của chữ đó.',
+    en: 'Click any kanji to see what it means.'
   },
   usageHint: {
     vi: 'Tự đọc các từ gạch chân trước. Bấm',
@@ -114,5 +114,21 @@ export const kanjiN5 = {
   strokeOrder: {
     vi: 'Thứ tự nét chữ {char}, {count} nét',
     en: 'Stroke order of {char}, {count, plural, one {# stroke} other {# strokes}}'
+  },
+  readingQuestion: {
+    vi: 'Từ gạch chân đọc thế nào?',
+    en: 'How do you read the underlined word?'
+  },
+  kanjiQuestion: {
+    vi: 'Chọn kanji cho ô trống.',
+    en: 'Choose the kanji for the empty box.'
+  },
+  meaningQuestion: {
+    vi: 'Chữ này có nghĩa là gì?',
+    en: 'What does this kanji mean?'
+  },
+  extraWords: {
+    vi: 'Các từ nằm dưới đường nét đứt là từ mở rộng, chưa cần nhớ ngay.',
+    en: 'Words below the dashed line are extra. You do not need to remember them yet.'
   }
 };

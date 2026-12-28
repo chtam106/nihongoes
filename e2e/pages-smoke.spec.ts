@@ -255,6 +255,10 @@ const VIETNAMESE_PAGES: { name: string; path: string }[] = [
   {
     name: 'kanji N5 unit 3',
     path: '/vi/kanji-n5/unit-3'
+  },
+  {
+    name: 'kanji N5 unit 4',
+    path: '/vi/kanji-n5/unit-4'
   }
 ];
 

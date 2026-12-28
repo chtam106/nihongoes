@@ -164,7 +164,8 @@ export function WordGroups({ groups }: WordGroupsProps) {
             <WordGrid
               words={words}
               columns={{
-                xs: words.length === 3 ? 3 : 2,
+                // A word alone takes the whole row of a phone, so a long one stays on a line.
+                xs: words.length === 3 ? 3 : Math.min(words.length, 2),
                 md: words.length <= 5 ? words.length : 3
               }}
             />
