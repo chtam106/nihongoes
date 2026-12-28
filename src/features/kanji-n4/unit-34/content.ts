@@ -574,7 +574,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
   },
   {
     ja: '{友|とも}{達|だち}と{朝|あさ}まで__踊りました__。',
-    meaning: b('Tôi đã nhảy với bạn đến sáng.', 'I danced with my friends until morning.'),
+    meaning: b('Tôi đã nhảy với bạn bè đến sáng.', 'I danced with my friends until morning.'),
     choices: ['のぼりました', 'もどりました', 'おどりました'],
     answer: 'おどりました',
     word: w('{踊|おど}りました', 'đã nhảy múa', 'danced')

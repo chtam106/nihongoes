@@ -122,8 +122,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         '絵 (Unit 37) is a picture: 絵本 is a book of pictures, 絵はがき a postcard with a picture.'
       ),
       b(
-        '袋 (Bài 29) đứng một mình đọc là ふくろ. Trong 手袋 (cái túi cho bàn tay) nó thành ぶくろ. 靴下 là thứ mang ở dưới giày.',
-        '袋 (Unit 29) is ふくろ on its own. In 手袋, a "bag for the hand", it becomes ぶくろ. 靴下 is what goes under your shoes.'
+        '袋 (Bài 29) đứng một mình đọc là ふくろ. Trong 手袋 (cái túi cho bàn tay) nó thành ぶくろ. Trong 靴下, chữ 下 (Bài 7) có nghĩa là mặc bên trong: tất nằm bên trong giày.',
+        '袋 (Unit 29) is ふくろ on its own. In 手袋, a "bag for the hand", it becomes ぶくろ. In 靴下, 下 (Unit 7) means worn underneath: socks go inside your shoes.'
       ),
       b(
         'Động từ đi kèm khác nhau: 手袋をします (đeo găng tay), 靴下をはきます (đi tất).',

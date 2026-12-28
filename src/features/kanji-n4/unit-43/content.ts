@@ -408,7 +408,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: 'このスイッチを{押|お}すと、{電|でん}{気|き}が（　　）。',
-    choices: ['落ちます', '消します', '消えます'],
+    choices: ['増えます', '消します', '消えます'],
     answer: '消えます',
     word: words.goOut,
     why: b(

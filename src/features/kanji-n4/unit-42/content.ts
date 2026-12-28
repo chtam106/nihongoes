@@ -887,7 +887,7 @@ const lookup: LookupKanji<Bilingual>[] = [
   },
   {
     char: '沸',
-    hanViet: 'PHẤT',
+    hanViet: 'PHÍ',
     meanings: [meaningChoice.boil],
     kun: ['わ'],
     on: [],

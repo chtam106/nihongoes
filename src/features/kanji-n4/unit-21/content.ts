@@ -1393,6 +1393,7 @@ const unit21Content: Unit21Content<Bilingual> = {
         '21-A',
         '21-C',
         '21-D',
+        '21-E',
         '21-F'
       ),
       questions: lookAlikeQuestions

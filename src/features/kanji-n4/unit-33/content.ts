@@ -1009,7 +1009,12 @@ const unit33Content: Unit33Content<Bilingual> = {
   tasks: [
     {
       title: b('Điền từ còn thiếu', 'Fill in the missing word'),
-      hint: taskHint('Chọn từ hợp với câu.', 'Choose the word that fits the sentence.', '33-A'),
+      hint: taskHint(
+        'Chọn từ hợp với câu.',
+        'Choose the word that fits the sentence.',
+        '33-A',
+        '33-B'
+      ),
       questions: signQuestions
     },
     {

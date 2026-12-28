@@ -749,7 +749,7 @@ const lookup: LookupKanji<Bilingual>[] = [
   },
   {
     char: '隅',
-    hanViet: 'ÔI',
+    hanViet: 'NGUNG',
     meanings: [meaningChoice.corner],
     kun: ['すみ'],
     on: [],
@@ -800,9 +800,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['かた'],
     on: [],
     words: [words.tidy],
-    extraWords: [
-      w('{片|かた}{道|みち}', 'lượt đi, một chiều (vé, chuyến đi)', 'one way (ticket, trip)')
-    ]
+    extraWords: [w('{片|かた}{道|みち}', 'một chiều (vé, chuyến đi)', 'one way (ticket, trip)')]
   },
   {
     char: '復',
