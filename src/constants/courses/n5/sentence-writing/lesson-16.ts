@@ -8,7 +8,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi tắm vòi sen, ăn sáng, rồi đi làm.',
+            vi: 'Tôi tắm vòi sen, ăn sáng, rồi đi làm. (dùng 会社)',
             en: 'I take a shower, eat breakfast, and go to work. (use 会社)'
           },
           ja: 'シャワーを{浴|あ}びて、{朝|あさ}ごはんを{食|た}べて、{会|かい}{社|しゃ}へ{行|い}きます。'

@@ -85,14 +85,14 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Trong gia đình anh/chị, ai bận nhất? ...Bố tôi bận nhất.',
+            vi: 'Trong gia đình anh/chị, ai bận nhất? (dùng の中で) ...Bố tôi bận nhất.',
             en: 'Who is the busiest in your family? ...My father is the busiest. (use の中で)'
           },
           ja: '{家|か}{族|ぞく}の{中|なか}でだれがいちばん{忙|いそが}しいですか？……{父|ちち}がいちばん{忙|いそが}しいです。'
         },
         {
           prompt: {
-            vi: 'Trong các môn thể thao, anh/chị thích môn nào nhất? ...Tôi thích bóng đá nhất.',
+            vi: 'Trong các môn thể thao, anh/chị thích môn nào nhất? (dùng の中で) ...Tôi thích bóng đá nhất.',
             en: 'What sport do you like best? ...I like soccer best. (use の中で)'
           },
           ja: 'スポーツの{中|なか}で{何|なに}がいちばん{好|す}きですか？……サッカーがいちばん{好|す}きです。'

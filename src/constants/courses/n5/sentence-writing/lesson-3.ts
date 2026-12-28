@@ -65,7 +65,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Đây là giày của nước nào?',
+            vi: 'Đây là giày của nước nào? (bắt đầu bằng これは)',
             en: 'What country are these shoes from? (start with これは)'
           },
           ja: 'これはどこの{靴|くつ}ですか？'

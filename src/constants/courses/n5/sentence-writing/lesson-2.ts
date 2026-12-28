@@ -210,7 +210,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Từ nay mong được anh/chị giúp đỡ.',
+        vi: 'Từ nay mong được anh/chị giúp đỡ. (nói khi mới chuyển đến, mới vào làm, ...)',
         en: 'I look forward to your help from now on. (said when you have just moved in, started a job, ...)'
       },
       ja: 'これからお{世|せ}{話|わ}になります。'

@@ -46,7 +46,7 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bảng kế hoạch vẫn còn dán trên tường.',
+            vi: 'Bảng kế hoạch vẫn còn dán trên tường. (có người dán, dùng ～てあります)',
             en: 'The schedule is still up on the wall. (someone put it up)'
           },
           ja: '{予|よ}{定|てい}{表|ひょう}はまだ{壁|かべ}にはってあります。'

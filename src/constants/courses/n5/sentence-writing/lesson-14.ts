@@ -109,7 +109,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Ơ? Không thấy anh Tanaka đâu nhỉ.',
+        vi: 'Ơ? Không thấy anh Tanaka đâu nhỉ. (dùng が, います)',
         en: "Huh? Mr. Tanaka isn't here. (use が, ね)"
       },
       ja: 'あれ？{田|た}{中|なか}さんがいませんね。'

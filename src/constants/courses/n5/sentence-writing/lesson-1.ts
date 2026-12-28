@@ -149,7 +149,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bé Yuki là người Nhật.',
+            vi: 'Bé Yuki là người Nhật. (dùng ちゃん)',
             en: 'Yuki is Japanese. (a little girl, use ちゃん)'
           },
           ja: 'ゆきちゃんは{日|に}{本|ほん}{人|じん}です。'
@@ -167,7 +167,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Rất mong được giúp đỡ.',
+        vi: 'Rất mong được giúp đỡ. (nói sau khi tự giới thiệu)',
         en: 'I look forward to your support. (said after introducing yourself)'
       },
       ja: 'どうぞよろしくお{願|ねが}いします。'

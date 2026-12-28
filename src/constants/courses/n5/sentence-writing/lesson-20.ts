@@ -83,7 +83,7 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Cậu về nước à?',
+        vi: 'Cậu về nước à? (nói thân mật, kết thúc bằng の)',
         en: 'Are you going back to your country? (casual, ending in の)'
       },
       ja: '{国|くに}へ{帰|かえ}るの？'
@@ -111,7 +111,7 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Tôi no rồi.',
+        vi: 'Tôi no rồi. (dùng です)',
         en: "I'm full. (polite)"
       },
       ja: 'お{腹|なか}がいっぱいです。'
