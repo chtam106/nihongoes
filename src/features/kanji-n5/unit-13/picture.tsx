@@ -2,9 +2,7 @@
 
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
-import { FuriganaText } from '@/components/furigana-text';
-import { Caption, DRAWING_CARD_SX, DRAWING_SX, INK } from '@/features/kanji-n5/drawing.tsx';
-import { rubyTextParts } from '@/utils/ruby-text.ts';
+import { Caption, DRAWING_SX, DrawingCard, INK } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit13Content, Unit13Scene } from './content.ts';
 
 /** A cord, a lamp and a table with a vase, the same room by light and in the dark. */
@@ -267,39 +265,14 @@ export function Unit13Picture({ picture }: Unit13PictureProps) {
                 key={scene}
                 sx={{
                   gridColumn: index ? 3 : 1,
-                  gridRow: 1,
-                  ...DRAWING_CARD_SX,
-                  textAlign: 'center'
+                  gridRow: 1
                 }}
               >
-                <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
-                  {SCENES[scene]}
-                </Box>
-                <Box
-                  lang="ja"
-                  sx={{
-                    // Room for furigana on both cards of a pair, so the two words stay level.
-                    height: words.some((item) => item.word.includes('{')) ? '3.75rem' : '2.5rem',
-                    display: 'flex',
-                    alignItems: 'flex-end',
-                    justifyContent: 'center',
-                    fontSize: '1.5rem',
-                    lineHeight: 1.5
-                  }}
-                >
-                  <span>
-                    <FuriganaText {...rubyTextParts(word)} />
-                  </span>
-                </Box>
-                <Box
-                  sx={{
-                    px: 0.75,
-                    pb: 1,
-                    lineHeight: 1.3
-                  }}
-                >
-                  {meaning}
-                </Box>
+                <DrawingCard word={word} meaning={meaning}>
+                  <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
+                    {SCENES[scene]}
+                  </Box>
+                </DrawingCard>
               </Box>
             ))}
             <Box

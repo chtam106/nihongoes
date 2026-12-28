@@ -6,8 +6,12 @@ import {
   Caption,
   DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  PictureWord,
+  SpeakingBox,
+  WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit16Content, Unit16Scene } from './content.ts';
 
@@ -217,20 +221,7 @@ function BusLabel({ word, meaning }: BusLabelProps) {
         }
       }}
     >
-      <Box
-        lang="ja"
-        sx={{
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.5,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {word}
-      </Box>
-      <Box sx={{ lineHeight: 1.3 }}>{meaning}</Box>
+      <WordUnder word={word} meaning={meaning} />
     </Box>
   );
 }
@@ -266,8 +257,8 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
               gridTemplateColumns: 'repeat(2, minmax(0, 1fr))'
             }}
           >
-            <BusLabel word="雨が降ります" meaning={picture.rainMeaning} />
-            <BusLabel word="バスを降ります" meaning={picture.getOffMeaning} />
+            <BusLabel word="雨が{降|ふ}ります" meaning={picture.rainMeaning} />
+            <BusLabel word="バスを{降|お}ります" meaning={picture.getOffMeaning} />
           </Box>
         </Box>
         <Caption>{picture.busCaption}</Caption>
@@ -288,36 +279,11 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
           }}
         >
           {picture.scenes.map(({ scene, word, meaning }) => (
-            <Box
-              key={scene}
-              sx={{
-                ...FRAME_SX,
-                textAlign: 'center'
-              }}
-            >
+            <DrawingCard key={scene} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
                 {SCENES[scene]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  pt: 0.5,
-                  fontSize: '1.5rem',
-                  lineHeight: 1.5
-                }}
-              >
-                {word}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.75,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>
@@ -367,18 +333,17 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
                   borderColor: '#b0bec5'
                 }}
               >
-                <Box>
-                  <Box
-                    lang="ja"
+                <SpeakingBox word={label} meaning={meaning} sx={{ textAlign: 'left' }}>
+                  <PictureWord
+                    word={label}
                     sx={{
+                      minHeight: 0,
                       fontSize: '1.25rem',
-                      lineHeight: 1.4
+                      justifyContent: 'flex-start'
                     }}
-                  >
-                    {label}
-                  </Box>
+                  />
                   <Box sx={{ lineHeight: 1.3 }}>{meaning}</Box>
-                </Box>
+                </SpeakingBox>
                 {text && (
                   <Box
                     lang="ja"

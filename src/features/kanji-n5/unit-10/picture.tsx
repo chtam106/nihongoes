@@ -3,13 +3,7 @@
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DRAWING_SX,
-  FIGURE_SX,
-  INK
-} from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DRAWING_SX, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
 import type { Shop, Unit10Content } from './content.ts';
 
 type ShopDrawing = {
@@ -101,7 +95,7 @@ function ShopFront({ sign }: ShopFrontProps) {
   const { awning, window } = DRAWINGS[sign];
 
   return (
-    <Box component="svg" role="img" aria-label={sign} viewBox="0 0 160 140" sx={DRAWING_SX}>
+    <Box component="svg" aria-hidden viewBox="0 0 160 140" sx={DRAWING_SX}>
       <path d="M0 0h160v140H0z" fill="#e3f2fd" stroke="none" />
       <path d="M0 128h160v12H0z" fill="#cfd8dc" stroke="none" />
       <path d="M12 6h136v122H12z" fill="#fff8e1" />
@@ -150,25 +144,10 @@ export function Unit10Picture({ picture }: Unit10PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.shops.map(({ sign, meaning }) => (
-            <Box
-              key={sign}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {picture.shops.map(({ sign, word, meaning }) => (
+            <DrawingCard key={sign} word={word} meaning={meaning}>
               <ShopFront sign={sign} />
-              <Box
-                sx={{
-                  px: 0.5,
-                  py: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.caption}</Caption>

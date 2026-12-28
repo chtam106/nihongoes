@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,6 +20,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit17Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  places: {
+    word: string;
+    meaning: T;
+  }[];
   mapCaption: T;
   mapNote: T;
   scenesCaption: T;
@@ -73,17 +79,17 @@ const words = {
 const scenes: Unit17Scene<Bilingual>[] = [
   {
     id: 'clothes',
-    ja: '着ます',
+    ja: '{着|き}ます',
     meaning: b('mặc áo khoác', 'to put on a jacket')
   },
   {
     id: 'music',
-    ja: '音楽',
+    ja: '{音|おん}{楽|がく}',
     meaning: b('âm nhạc', 'music')
   },
   {
     id: 'bag',
-    ja: '持ちます',
+    ja: '{持|も}ちます',
     meaning: b('xách cặp', 'to carry a bag')
   }
 ];
@@ -172,15 +178,15 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'すみません。__{図|と}{書|しょ}{館|かん}__はどこですか？',
       meaning: b('Xin lỗi, thư viện ở đâu ạ?', 'Excuse me, where is the library?')
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'この__{地|ち}{図|ず}__を{見|み}てください。__{図|と}{書|しょ}{館|かん}__は__{銀|ぎん}{行|こう}__の{隣|となり}です。',
       meaning: b(
-        'Anh/chị xem bản đồ này nhé. Thư viện ở bên cạnh ngân hàng.',
+        'Chị xem bản đồ này nhé. Thư viện ở bên cạnh ngân hàng.',
         'Look at this map. The library is next to the bank.'
       )
     }
@@ -205,12 +211,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{馬|うま}に{乗|の}ったことがありますか？',
-      meaning: b('Anh/chị đã cưỡi ngựa bao giờ chưa?', 'Have you ever ridden a horse?')
+      meaning: b('Anh đã cưỡi ngựa bao giờ chưa?', 'Have you ever ridden a horse?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、__{一|いち}{度|ど}も__ありません。__{一|いち}{度|ど}__{乗|の}りたいです。',
       meaning: b(
         'Chưa, tôi chưa cưỡi lần nào. Tôi muốn cưỡi thử một lần.',
@@ -311,15 +317,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('アレックス'),
       ja: 'あしたのパーティーに{何|なに}を__{着|き}て__{行|い}きますか？',
-      meaning: b(
-        'Ngày mai anh/chị mặc gì đi dự tiệc?',
-        'What are you wearing to the party tomorrow?'
-      )
+      meaning: b('Ngày mai chị mặc gì đi dự tiệc?', 'What are you wearing to the party tomorrow?')
     },
     {
-      speaker: 'B',
+      speaker: person('佐藤'),
       ja: '__{着|き}{物|もの}__を__{着|き}て__{行|い}きます。{母|はは}の__{着|き}{物|もの}__です。',
       meaning: b(
         'Tôi mặc kimono. Đó là kimono của mẹ tôi.',
@@ -338,12 +341,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'どんな__{音|おん}{楽|がく}__をよく{聞|き}きますか？',
-      meaning: b('Anh/chị thường nghe loại nhạc nào?', 'What kind of music do you often listen to?')
+      meaning: b('Anh thường nghe loại nhạc nào?', 'What kind of music do you often listen to?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ジャズです。{CD|シーディー}をたくさん__{持|も}っています__。',
       meaning: b('Nhạc jazz. Tôi có nhiều đĩa CD lắm.', 'Jazz. I have a lot of CDs.')
     }
@@ -359,14 +362,14 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ミラー'),
       ja: '{重|おも}いかばんですね。__{持|も}ちましょう__か？',
       meaning: b('Cái cặp nặng nhỉ. Tôi xách giúp nhé?', 'That bag looks heavy. Shall I carry it?')
     },
     {
-      speaker: 'B',
+      speaker: person('木村'),
       ja: 'ありがとうございます。じゃ、お{願|ねが}いします。',
-      meaning: b('Cảm ơn anh/chị. Vậy nhờ anh/chị nhé.', 'Thank you. Yes, please.')
+      meaning: b('Cảm ơn anh. Vậy nhờ anh nhé.', 'Thank you. Yes, please.')
     }
   ],
   [
@@ -818,6 +821,24 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit17Content: Unit17Content<Bilingual> = {
   picture: {
+    places: [
+      {
+        word: '{図|と}書{館|かん}',
+        meaning: b('thư viện', 'library')
+      },
+      {
+        word: '映画{館|かん}',
+        meaning: b('rạp chiếu phim', 'movie theater')
+      },
+      {
+        word: '{銀|ぎん}行',
+        meaning: b('ngân hàng', 'bank')
+      },
+      {
+        word: '駅',
+        meaning: b('nhà ga', 'station')
+      }
+    ],
     mapCaption: b('Bản đồ một thị trấn', 'The map of a town'),
     mapNote: b(
       'Tìm trên bản đồ: 銀行 (ngân hàng), 図書館 (thư viện), 映画館 (rạp chiếu phim), 駅 (nhà ga, Bài 5). Người đứng trước ngôi nhà nói: 「この町に住んでいます。」 (Tôi sống ở thị trấn này.)',

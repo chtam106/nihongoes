@@ -2,9 +2,8 @@
 
 import type { ReactNode } from 'react';
 import { Box, Typography } from '@mui/material';
-import { FuriganaText } from '@/components/furigana-text';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import { rubyTextParts } from '@/utils/ruby-text.ts';
+import { SpeakingBox } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit2Content } from './content.ts';
 
 const VERTICAL_SX = {
@@ -72,8 +71,9 @@ export function Unit2Picture({ labels, menu, notice, coins }: Unit2PictureProps)
             }}
           >
             {menu.map(({ name, price }) => (
-              <Box
+              <SpeakingBox
                 key={name}
+                word={`${name}、${price}`}
                 sx={{
                   ...VERTICAL_SX,
                   border: 1,
@@ -90,11 +90,11 @@ export function Unit2Picture({ labels, menu, notice, coins }: Unit2PictureProps)
                   gap: 2
                 }}
               >
-                <span>{name}</span>
+                <span lang="ja">{name}</span>
                 <Box component="span" sx={{ fontWeight: 600 }}>
                   {price}
                 </Box>
-              </Box>
+              </SpeakingBox>
             ))}
           </Box>
         </Panel>
@@ -123,7 +123,7 @@ export function Unit2Picture({ labels, menu, notice, coins }: Unit2PictureProps)
                   ml: index === notice.length - 1 ? 1 : 0
                 }}
               >
-                <FuriganaText {...rubyTextParts(line)} />
+                {line}
               </Box>
             ))}
           </Box>
@@ -144,13 +144,7 @@ export function Unit2Picture({ labels, menu, notice, coins }: Unit2PictureProps)
           }}
         >
           {coins.map(({ value, digits, color }) => (
-            <Box
-              key={value}
-              sx={{
-                textAlign: 'center',
-                color: 'text.secondary'
-              }}
-            >
+            <SpeakingBox key={value} word={value} sx={{ color: 'text.secondary' }}>
               <Box
                 lang="ja"
                 sx={{
@@ -171,7 +165,7 @@ export function Unit2Picture({ labels, menu, notice, coins }: Unit2PictureProps)
                 {value}
               </Box>
               {digits}
-            </Box>
+            </SpeakingBox>
           ))}
         </Box>
       </Panel>

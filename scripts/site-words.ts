@@ -1,11 +1,13 @@
-/** What the site reads in a Google voice: course vocab, useful phrases, kanji, grammar flashcards. */
+/** What the site reads in a Google voice: course vocab, useful phrases, reference words, kanji, grammar flashcards. */
 import { getCourse, isCourseLevel } from '@/constants/courses';
 import { GOOGLE_GRAMMAR_LEVELS, KANJI_VOICE, WORD_VOICE } from '@/constants/voicevox';
+import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
 import { kanjiTracksIn } from '@/constants/kanji/tracks';
 import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
-import { parseRubyText, vocabKana } from '@/utils/ruby-text';
+import { spokenJapanese } from '@/utils/japanese-display';
+import { parseRubyText, rubyPlain, vocabKana, type RubyText } from '@/utils/ruby-text';
 import { phraseSsml, wordYomigana, yomiganaSsml } from '@/utils/yomigana';
-import type { VocabItem } from '@/types/course';
+import type { ReferenceBlock, VocabItem } from '@/types/course';
 
 export type SiteWord = {
   id: string;
@@ -40,11 +42,44 @@ const kanjiWord = (id: string, text: string, reading: string): SiteWord => ({
   ssml: yomiganaSsml(text, wordYomigana(reading))
 });
 
+/** What a reference block reads aloud: its words, the phrases of a list, the cells of a table. */
+function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
+  const phrase = (key: string, ja: RubyText, speech?: string): SiteWord => ({
+    id: `${id}.${key}`,
+    text: spokenJapanese(rubyPlain(ja)),
+    reading: speech ?? spokenJapanese(sentenceReading(ja)),
+    siteText: speech ?? rubyPlain(ja),
+    ssml: speech
+      ? yomiganaSsml(spokenJapanese(rubyPlain(ja)), wordYomigana(speech))
+      : phraseSsml(ja)
+  });
+
+  if (block.kind === 'vocab') {
+    return block.items.map((item, index) => courseWord(`${id}.${index}`, item));
+  }
+
+  if (block.kind === 'list') {
+    return block.rows.flatMap((row, index) =>
+      row.ja && !row.number ? [phrase(String(index), row.ja)] : []
+    );
+  }
+
+  if (block.kind === 'table') {
+    return block.rows.flatMap((row, rowIndex) =>
+      [row.country, row.person, ...row.languages].map((cell, index) =>
+        phrase(`${rowIndex}.${index}`, cell.ja, cell.speech)
+      )
+    );
+  }
+
+  return [];
+}
+
 /** The Google voice of a level's words. */
 export const siteWordsVoice = (level: string): typeof WORD_VOICE =>
   level.startsWith('kanji:') ? KANJI_VOICE : WORD_VOICE;
 
-/** `level`: n5, n4 or a kanji track (`kanji:grade-1`). */
+/** `level`: n5, n4, `kanji-n5` (its units) or a kanji track (`kanji:grade-1`). */
 export function collectSiteWords(
   level: string,
   from = 1,
@@ -68,6 +103,9 @@ export function collectSiteWords(
                 ssml: phraseSsml(item.word)
               };
         }),
+        ...(lesson.reference ?? []).flatMap((block, index) =>
+          referenceWords(`${lesson.number}:r${index}`, block)
+        ),
         ...(GOOGLE_GRAMMAR_LEVELS.includes(level) ? lesson.grammar : []).flatMap(
           (point, pointIndex) =>
             (point.flashcardSentences ?? []).map(({ ja }, index) => {
@@ -83,6 +121,24 @@ export function collectSiteWords(
             })
         )
       ]);
+  }
+
+  if (level === 'kanji-n5') {
+    return collectKanjiN5Speech(from, to).words.map(({ id, ja, siteText }) => {
+      const text = spokenJapanese(rubyPlain(ja));
+
+      return {
+        id,
+        text,
+        // Without [な], which is not read.
+        reading: spokenJapanese(siteText),
+        siteText,
+        // A particle は / へ stays as written; a word is sent whole, so its accent is right.
+        ssml: !/[はへ]/.test(ja.replace(/\{[^}]*\}/g, ''))
+          ? yomiganaSsml(text, wordYomigana(siteText))
+          : phraseSsml(ja)
+      };
+    });
   }
 
   const track = kanjiTracksIn('vi').find(({ slug }) => `kanji:${slug}` === level);

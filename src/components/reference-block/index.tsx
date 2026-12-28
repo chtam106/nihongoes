@@ -6,6 +6,7 @@ import type {
   ReferenceTableJpCell,
   ReferenceVocabGroup
 } from '@/constants/courses/index.ts';
+import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { WordKanjiGlossList } from '@/components/kanji-gloss';
@@ -53,7 +54,9 @@ function ReferenceTableCell({ cell, speak }: ReferenceTableCellProps) {
 
   if (speak) {
     return (
-      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)}>{content}</SpeakableTableText>
+      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)} voice={WORD_VOICE}>
+        {content}
+      </SpeakableTableText>
     );
   }
 
@@ -68,7 +71,7 @@ function ReferenceTableLanguages({ cells }: ReferenceTableLanguagesProps) {
   return (
     <Stack spacing={0.75}>
       {cells.map((cell, index) => (
-        <SpeakableTableText key={index} text={cell.speech ?? rubyPlain(cell.ja)}>
+        <SpeakableTableText key={index} text={cell.speech ?? rubyPlain(cell.ja)} voice={WORD_VOICE}>
           <Typography
             variant="body1"
             lang="ja"
@@ -159,7 +162,7 @@ function ReferenceCompareTable({ compare }: ReferenceCompareTableProps) {
               return (
                 <td key={index}>
                   {headword && (
-                    <SpeakableTableText text={item.speech ?? headword.kana}>
+                    <SpeakableTableText text={item.speech ?? headword.kana} voice={WORD_VOICE}>
                       <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                     </SpeakableTableText>
                   )}
@@ -221,6 +224,7 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
                   <SpeakableSurface
                     key={`ref-vocab-${index}-${headword.kana}`}
                     text={item.speech ?? headword.kana}
+                    voice={WORD_VOICE}
                     sx={{
                       p: 1.5,
                       display: 'flex',
@@ -343,7 +347,12 @@ export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockV
 
                   if (isPhraseRow) {
                     return (
-                      <SpeakableSurface key={index} text={rubyPlain(row.ja!)} sx={{ p: 1.5 }}>
+                      <SpeakableSurface
+                        key={index}
+                        text={rubyPlain(row.ja!)}
+                        voice={WORD_VOICE}
+                        sx={{ p: 1.5 }}
+                      >
                         <Typography
                           variant="body1"
                           lang="ja"

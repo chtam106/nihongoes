@@ -224,8 +224,8 @@ export function Unit3({ content }: Unit3Props) {
                       <th scope="row" lang="ja">
                         {rubyPlain(name)}
                       </th>
-                      <td lang="ja">{job}</td>
-                      <td lang="ja">{country}</td>
+                      <td lang="ja">{rubyPlain(job)}</td>
+                      <td lang="ja">{rubyPlain(country)}</td>
                     </tr>
                   ))}
                 </tbody>

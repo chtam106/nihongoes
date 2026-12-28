@@ -5,10 +5,11 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit17Content, Unit17Scene } from './content.ts';
 
@@ -207,6 +208,7 @@ export function Unit17Picture({ picture }: Unit17PictureProps) {
           }}
         >
           <TownMap />
+          <WordRow words={picture.places} />
         </Box>
         <Caption>{picture.mapCaption}</Caption>
       </Box>
@@ -227,40 +229,11 @@ export function Unit17Picture({ picture }: Unit17PictureProps) {
           }}
         >
           {picture.scenes.map(({ id, ja, meaning }) => (
-            <Box
-              key={id}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+            <DrawingCard key={id} word={ja} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  pt: 1,
-                  px: 0.5,
-                  fontSize: {
-                    xs: '1.125rem',
-                    sm: '1.375rem'
-                  },
-                  lineHeight: 1.4
-                }}
-              >
-                {ja}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.75,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

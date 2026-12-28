@@ -8,6 +8,7 @@ import {
   DRAWING_CARD_SX,
   FIGURE_SX,
   LINE_SX,
+  SpeakingBox,
   WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { PictureWord, Unit8Content } from './content.ts';
@@ -266,7 +267,7 @@ export function Unit8Picture({ picture }: Unit8PictureProps) {
           }}
         >
           {picture.curtains.map(({ word, meaning }, index) => (
-            <div key={word}>
+            <SpeakingBox key={word} word={word} meaning={meaning}>
               <Box
                 sx={{
                   borderTop: 6,
@@ -290,7 +291,7 @@ export function Unit8Picture({ picture }: Unit8PictureProps) {
                 </Box>
               </Box>
               {meaning}
-            </div>
+            </SpeakingBox>
           ))}
         </Box>
         <Caption>{picture.curtainCaption}</Caption>

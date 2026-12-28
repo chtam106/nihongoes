@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 /** Unit 18: the seasons, roads and buildings, health and driving. Written for this page only. */
@@ -23,7 +24,7 @@ export type Unit18Picture<T = string> = {
   seasonsCaption: T;
   scenesCaption: T;
   openingNote: T;
-  seasons: { kanji: SeasonKanji; meaning: T }[];
+  seasons: { kanji: SeasonKanji; ja: string; meaning: T }[];
   scenes: Unit18Scene<T>[];
 };
 
@@ -166,12 +167,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '__{夏|なつ}{休|やす}み__はどこへ{行|い}きますか？',
-      meaning: b('Nghỉ hè anh/chị đi đâu?', 'Where are you going for summer break?')
+      meaning: b('Nghỉ hè anh đi đâu?', 'Where are you going for summer break?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{家|か}{族|ぞく}と__{北|ほっ}{海|かい}{道|どう}__へ{行|い}きます。',
       meaning: b('Tôi đi Hokkaido với gia đình.', "I'm going to Hokkaido with my family.")
     }
@@ -187,15 +188,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'すみません。__{食|しょく}{堂|どう}__はどこですか？',
       meaning: b('Xin lỗi, nhà ăn ở đâu ạ?', 'Excuse me, where is the cafeteria?')
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'この__{道|みち}__をまっすぐ{行|い}くと、{白|しろ}い__{建|たて}{物|もの}__があります。その{中|なか}です。',
       meaning: b(
-        'Anh/chị đi thẳng đường này thì sẽ thấy một tòa nhà màu trắng. Nhà ăn ở trong đó.',
+        'Chị đi thẳng đường này thì sẽ thấy một tòa nhà màu trắng. Nhà ăn ở trong đó.',
         'Go straight down this road and you will see a white building. It is in there.'
       )
     }
@@ -277,7 +278,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'きのうから__{体|からだ}__の{調|ちょう}{子|し}が{悪|わる}いです。',
       meaning: b(
         'Từ hôm qua tôi thấy trong người không khỏe.',
@@ -285,10 +286,10 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'じゃ、{今日|きょう}は{仕|し}{事|ごと}を{休|やす}んで、__{病|びょう}{院|いん}__へ{行|い}ってください。',
       meaning: b(
-        'Vậy hôm nay anh/chị nghỉ làm rồi đi bệnh viện đi.',
+        'Vậy hôm nay chị nghỉ làm rồi đi bệnh viện đi.',
         'Then take today off and go to the hospital.'
       )
     }
@@ -310,15 +311,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{市|し}{役|やく}{所|しょ}へどうやって{行|い}きますか？',
       meaning: b('Đến tòa thị chính thì đi thế nào ạ?', 'How do I get to city hall?')
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: '{駅|えき}の{前|まえ}で{５|ご}{番|ばん}のバスに__{乗|の}って__ください。',
       meaning: b(
-        'Anh/chị lên xe buýt số 5 ở trước nhà ga.',
+        'Chị lên xe buýt số 5 ở trước nhà ga.',
         'Get on the number 5 bus in front of the station.'
       )
     }
@@ -740,35 +741,39 @@ const unit18Content: Unit18Content<Bilingual> = {
     seasons: [
       {
         kanji: '春',
+        ja: '{春|はる}',
         meaning: b('mùa xuân', 'spring')
       },
       {
         kanji: '夏',
+        ja: '{夏|なつ}',
         meaning: b('mùa hè', 'summer')
       },
       {
         kanji: '秋',
+        ja: '{秋|あき}',
         meaning: b('mùa thu', 'fall')
       },
       {
         kanji: '冬',
+        ja: '{冬|ふゆ}',
         meaning: b('mùa đông', 'winter')
       }
     ],
     scenes: [
       {
         id: 'ride',
-        ja: '乗ります',
+        ja: '{乗|の}ります',
         meaning: b('lên xe', 'to get on')
       },
       {
         id: 'drive',
-        ja: '運転します',
+        ja: '{運|うん}転します',
         meaning: b('lái xe', 'to drive')
       },
       {
         id: 'hospital',
-        ja: '病院',
+        ja: '{病|びょう}{院|いん}',
         meaning: b('bệnh viện', 'hospital')
       }
     ]

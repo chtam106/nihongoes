@@ -8,6 +8,7 @@ import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts'
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
 import { shownHanViet } from './han-viet.ts';
+import { wordSpeech } from './picture-readings.ts';
 
 export type BookWord<T = string> = {
   word: RubyText;
@@ -25,7 +26,7 @@ export function WordCard({ word, meaning, compact = false }: WordCardProps) {
   const hanViet = isVietnamese && shownHanViet(word, meaning);
   return (
     <SpeakableSurface
-      text={rubyPlain(word)}
+      text={wordSpeech(word)}
       voice={WORD_VOICE}
       label={`${rubyPlain(word)}, ${meaning}`}
       sx={

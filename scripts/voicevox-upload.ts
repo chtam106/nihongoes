@@ -20,6 +20,7 @@
  *   pnpm voicevox:upload             (upload what changed)
  *   pnpm voicevox:upload --dry-run   (list what would be uploaded)
  *   pnpm voicevox:upload --force     (upload everything again)
+ *   ... --voice ja-JP-Neural2-C      (only the clips of one voice folder)
  *   pnpm voicevox:upload --restore   (download the records from R2 into voicevox-out/)
  *   pnpm voicevox:upload --headers   (set CACHE_CONTROL again on every clip already on R2)
  *   ... --over-free                  (go on even when the run would pass the free Class A operations)
@@ -63,7 +64,8 @@ const revisionsPath = join(rootDir, 'src', 'constants', 'voicevox-revisions.json
 const META_FILES = {
   'cache.json': cachePath,
   'uploaded.json': recordPath,
-  'r2-usage.json': usagePath
+  'r2-usage.json': usagePath,
+  'timepoints.json': join(outDir, 'timepoints.json')
 };
 /**
  * The R2 free allowance: Class A operations (writes, copies) and Class B (reads) each month, and
@@ -83,6 +85,9 @@ const force = process.argv.includes('--force');
 const restore = process.argv.includes('--restore');
 const headers = process.argv.includes('--headers');
 const overFree = process.argv.includes('--over-free');
+const voiceIndex = process.argv.indexOf('--voice');
+/** The only folder of `voicevox-out/audio` to send, or '' for all. */
+const voiceFolder = voiceIndex >= 0 ? (process.argv[voiceIndex + 1] ?? '') : '';
 const prune = process.argv.includes('--prune');
 const deleteStale = process.argv.includes('--delete');
 const expectedPath = join(outDir, 'expected-paths.json');
@@ -331,6 +336,11 @@ async function restoreMeta(config: R2Config): Promise<void> {
 
     const response = await r2Request(config, 'GET', `_meta/${name}`);
 
+    if (response.status === 404) {
+      console.log(`_meta/${name} is not on R2: skipped`);
+      continue;
+    }
+
     if (!response.ok) {
       throw new Error(`GET _meta/${name}: ${response.status} ${await response.text()}`);
     }
@@ -396,7 +406,7 @@ async function main() {
   const revisions: Record<string, number> = existsSync(revisionsPath)
     ? (JSON.parse(readFileSync(revisionsPath, 'utf8')) as Record<string, number>)
     : {};
-  const pending = listFiles(audioDir)
+  const pending = listFiles(join(audioDir, voiceFolder))
     .map((path) => {
       const body = readFileSync(path);
 

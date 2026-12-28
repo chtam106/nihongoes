@@ -2,7 +2,7 @@
 
 import { Box, Typography } from '@mui/material';
 import { SheetHint } from '@/features/kanji-n5/sheet.tsx';
-import { rubyPlain } from '@/utils/ruby-text.ts';
+import { PictureWord, SpeakingBox } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit3Content } from './content.ts';
 
 const INK = '#37474f';
@@ -15,10 +15,7 @@ const MEANING_SX = {
 
 type Unit3PictureProps = Pick<Unit3Content, 'labels' | 'people'>;
 
-/**
- * Five cards: who each person is, what they do and where they are from. No furigana on a card: the
- * names were taught in Unit 1, the jobs and countries are what this unit teaches and asks.
- */
+/** Five cards: who each person is, what they do and where they are from. */
 export function Unit3Picture({ labels, people }: Unit3PictureProps) {
   return (
     <Box
@@ -68,48 +65,44 @@ export function Unit3Picture({ labels, people }: Unit3PictureProps) {
                 textAlign: 'center'
               }}
             >
-              <Box
-                lang="ja"
+              <SpeakingBox
+                word={name}
                 sx={{
                   bgcolor: color,
-                  py: 0.75,
-                  lineHeight: 2
+                  borderRadius: 0
                 }}
               >
-                {rubyPlain(name)}
-              </Box>
-              <Box
-                lang="ja"
+                <PictureWord
+                  word={name}
+                  sx={{
+                    fontSize: '1.125rem',
+                    minHeight: 0,
+                    py: 0.75
+                  }}
+                />
+              </SpeakingBox>
+              <SpeakingBox word={job} meaning={jobMeaning}>
+                <PictureWord
+                  word={job}
+                  sx={{
+                    fontSize: '1.5rem',
+                    fontWeight: 600
+                  }}
+                />
+                <Typography sx={MEANING_SX}>{jobMeaning}</Typography>
+              </SpeakingBox>
+              {/* At the foot of the card, so the countries of one row line up. */}
+              <SpeakingBox
+                word={country}
+                meaning={countryMeaning}
                 sx={{
-                  pt: 1,
-                  fontSize: '1.5rem',
-                  fontWeight: 600,
-                  lineHeight: 1.3
-                }}
-              >
-                {job}
-              </Box>
-              <Typography sx={MEANING_SX}>{jobMeaning}</Typography>
-              <Box
-                lang="ja"
-                sx={{
-                  // At the foot of the card, so the countries of one row line up.
                   mt: 'auto',
-                  pt: 1,
-                  fontSize: '1.25rem',
-                  lineHeight: 1.3
-                }}
-              >
-                {country}
-              </Box>
-              <Typography
-                sx={{
-                  ...MEANING_SX,
                   pb: 1.25
                 }}
               >
-                {countryMeaning}
-              </Typography>
+                <PictureWord word={country} sx={{ fontSize: '1.25rem' }} />
+                <Typography sx={MEANING_SX}>{countryMeaning}</Typography>
+              </SpeakingBox>
             </Box>
           ))}
         </Box>

@@ -3,13 +3,7 @@
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DRAWING_SX,
-  FIGURE_SX,
-  INK
-} from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DRAWING_SX, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
 import type { StreetSign, Unit12Content } from './content.ts';
 
 const WHITE = '#ffffff';
@@ -161,7 +155,25 @@ export function Unit12Picture({ picture }: Unit12PictureProps) {
         <Box
           sx={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+            gridTemplateColumns: {
+              xs: 'repeat(2, minmax(0, 1fr))',
+              sm: 'repeat(3, minmax(0, 1fr))'
+            },
+            // Two in a row on a phone, where a longer sign would break: the ninth stands in the middle.
+            '& > :last-child': {
+              gridColumn: {
+                xs: '1 / -1',
+                sm: 'auto'
+              },
+              justifySelf: {
+                xs: 'center',
+                sm: 'stretch'
+              },
+              width: {
+                xs: 'calc(50% - 4px)',
+                sm: 'auto'
+              }
+            },
             gap: {
               xs: 1,
               sm: 2
@@ -171,27 +183,22 @@ export function Unit12Picture({ picture }: Unit12PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.signs.map(({ sign, meaning }) => (
-            <Box
+          {picture.signs.map(({ sign, word, meaning }) => (
+            <DrawingCard
               key={sign}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
+              word={word}
+              meaning={meaning}
+              wordSx={{
+                fontSize: {
+                  xs: '1.125rem',
+                  sm: '1.375rem'
+                }
               }}
             >
-              <Box component="svg" lang="ja" viewBox="0 0 160 112" sx={DRAWING_SX}>
+              <Box component="svg" aria-hidden lang="ja" viewBox="0 0 160 112" sx={DRAWING_SX}>
                 {SIGNS[sign]}
               </Box>
-              <Box
-                sx={{
-                  px: 0.5,
-                  py: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.caption}</Caption>

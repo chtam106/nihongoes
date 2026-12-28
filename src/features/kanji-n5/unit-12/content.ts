@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -29,6 +30,7 @@ export type StreetSign<T = string> = {
     | 'soldOut'
     | 'inUse'
     | 'handmade';
+  word: string;
   meaning: T;
 };
 
@@ -67,38 +69,47 @@ const words = {
 const signs: StreetSign<Bilingual>[] = [
   {
     sign: 'in',
+    word: '{入|いり}{口|ぐち}',
     meaning: b('lối vào', 'entrance')
   },
   {
     sign: 'out',
+    word: '{出|で}{口|ぐち}',
     meaning: b('lối ra', 'exit')
   },
   {
     sign: 'stop',
+    word: '{止|と}まれ',
     meaning: b('dừng lại', 'stop')
   },
   {
     sign: 'noEntry',
+    word: '{立|たち}{入|いり}{禁|きん}{止|し}',
     meaning: b('cấm vào', 'no entry')
   },
   {
     sign: 'pedestrians',
+    word: '{歩|ほ}行者{専|せん}{用|よう}',
     meaning: b('chỉ dành cho người đi bộ', 'pedestrians only')
   },
   {
     sign: 'wait',
+    word: 'お{待|ま}ちください',
     meaning: b('xin hãy đợi', 'please wait')
   },
   {
     sign: 'soldOut',
+    word: '{売|う}り切れ',
     meaning: b('đã bán hết', 'sold out')
   },
   {
     sign: 'inUse',
+    word: '{使|し}{用|よう}中',
     meaning: b('đang có người dùng', 'in use')
   },
   {
     sign: 'handmade',
+    word: '手{作|づく}り',
     meaning: b('làm bằng tay', 'handmade')
   }
 ];
@@ -175,12 +186,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'ここで{何|なに}をしていますか？',
-      meaning: b('Anh/chị đang làm gì ở đây thế?', 'What are you doing here?')
+      meaning: b('Bạn đang làm gì ở đây thế?', 'What are you doing here?')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: '{友|とも}{達|だち}を__{待|ま}っています__。いっしょに{映|えい}{画|が}を{見|み}ます。',
       meaning: b(
         'Tôi đang đợi một người bạn. Chúng tôi sẽ cùng đi xem phim.',
@@ -190,12 +201,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{田|た}{中|なか}さんはどの{人|ひと}ですか？',
       meaning: b('Anh Tanaka là người nào?', 'Which one is Mr. Tanaka?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'あの{人|ひと}です。ドアの{近|ちか}くに__{立|た}っています__。',
       meaning: b(
         'Người kia kìa. Anh ấy đang đứng gần cửa.',
@@ -205,27 +216,27 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'すみません、ここに{車|くるま}を__{止|と}めてもいいです__か？',
       meaning: b('Xin lỗi, tôi đỗ xe ở đây được không?', 'Excuse me, may I park here?')
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'すみません。ここはちょっと...。',
       meaning: b('Xin lỗi, ở đây thì hơi khó ạ...', "I'm sorry, not here, I'm afraid...")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{雨|あめ}__が{降|ふ}っていますね。タクシーを{呼|よ}びましょうか？',
       meaning: b('Trời đang mưa nhỉ. Để tôi gọi taxi nhé?', "It's raining. Shall I call a taxi?")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ありがとうございます。でも、{駅|えき}まで__{歩|ある}いて__{５分|ごふん}ですから。',
       meaning: b(
-        'Cảm ơn anh/chị. Nhưng đi bộ đến ga chỉ mất 5 phút thôi.',
+        'Cảm ơn chị. Nhưng đi bộ đến ga chỉ mất 5 phút thôi.',
         "Thank you. But it's only five minutes to the station on foot."
       )
     }
@@ -344,7 +355,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{疲|つか}れましたね。あの{喫|きっ}{茶|さ}{店|てん}に__{入|はい}りません__か？',
       meaning: b(
         'Mệt quá nhỉ. Mình vào quán cà phê kia nhé?',
@@ -352,9 +363,9 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'ええ、そうしましょう。',
-      meaning: b('Vâng, mình vào thôi.', "Yes, let's do that.")
+      meaning: b('Ừ, mình vào thôi.', "Yes, let's do that.")
     }
   ],
   [
@@ -368,12 +379,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'すみません、{切|きっ}{手|て}はどこで__{売|う}っています__か？',
       meaning: b('Xin lỗi, tem thư bán ở đâu ạ?', 'Excuse me, where do they sell stamps?')
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'あのコンビニで__{売|う}っています__よ。',
       meaning: b(
         'Cửa hàng tiện lợi kia có bán đấy.',
@@ -383,12 +394,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'このパソコンを__{使|つか}ってもいいです__か？',
       meaning: b('Tôi dùng máy tính này được không?', 'May I use this computer?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'すみません。{今|いま}、__{使|つか}っています__。',
       meaning: b('Xin lỗi, tôi đang dùng.', "I'm sorry, I'm using it right now.")
     }

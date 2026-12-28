@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 /** Unit 19: the family, the sea, a watch. Written for this page only. */
@@ -172,19 +173,19 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{兄|きょう}{弟|だい}__がいますか？',
-      meaning: b('Anh/chị có anh chị em ruột không?', 'Do you have any brothers or sisters?')
+      meaning: b('Anh có anh chị em ruột không?', 'Do you have any brothers or sisters?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'はい、__{兄|あに}__が{１人|ひとり}います。',
       meaning: b('Có, tôi có một anh trai.', 'Yes, I have one older brother.')
     },
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__お{兄|にい}さん__はどこに{住|す}んでいますか？',
-      meaning: b('Anh trai của anh/chị sống ở đâu?', 'Where does your brother live?')
+      meaning: b('Anh trai của anh sống ở đâu?', 'Where does your brother live?')
     }
   ],
   [
@@ -321,15 +322,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'すてきな__{時|と}{計|けい}__ですね。',
       meaning: b('Đồng hồ đẹp nhỉ.', "That's a lovely watch.")
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'ありがとうございます。{誕|たん}{生|じょう}{日|び}に__{姉|あね}__がくれました。',
       meaning: b(
-        'Cảm ơn anh/chị. Chị gái tôi đã tặng tôi nhân dịp sinh nhật.',
+        'Cảm ơn chị. Chị gái tôi tặng tôi hôm sinh nhật đấy.',
         'Thank you. My older sister gave it to me for my birthday.'
       )
     }
@@ -345,12 +346,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{妹|いもうと}さん__は{何|なん}{歳|さい}ですか？',
-      meaning: b('Em gái anh/chị bao nhiêu tuổi?', 'How old is your younger sister?')
+      meaning: b('Em gái anh bao nhiêu tuổi?', 'How old is your younger sister?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{１８歳|じゅうはっさい}です。{来|らい}{年|ねん}、{大|だい}{学|がく}に{入|はい}ります。',
       meaning: b(
         'Em ấy 18 tuổi. Sang năm em ấy vào đại học.',
@@ -794,12 +795,12 @@ const unit19Content: Unit19Content<Bilingual> = {
     children: [
       {
         id: 'olderBrother',
-        ja: '兄',
+        ja: '{兄|あに}',
         meaning: b('anh trai', 'older brother')
       },
       {
         id: 'olderSister',
-        ja: '姉',
+        ja: '{姉|あね}',
         meaning: b('chị gái', 'older sister')
       },
       {
@@ -809,29 +810,29 @@ const unit19Content: Unit19Content<Bilingual> = {
       },
       {
         id: 'youngerBrother',
-        ja: '弟',
+        ja: '{弟|おとうと}',
         meaning: b('em trai', 'younger brother')
       },
       {
         id: 'youngerSister',
-        ja: '妹',
+        ja: '{妹|いもうと}',
         meaning: b('em gái', 'younger sister')
       }
     ],
     scenes: [
       {
         id: 'house',
-        ja: '家',
+        ja: '{家|いえ}',
         meaning: b('ngôi nhà', 'house')
       },
       {
         id: 'sea',
-        ja: '海',
+        ja: '{海|うみ}',
         meaning: b('biển', 'sea')
       },
       {
         id: 'watch',
-        ja: '時計',
+        ja: '{時計|とけい}',
         meaning: b('đồng hồ', 'clock')
       }
     ]
