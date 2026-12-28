@@ -61,7 +61,7 @@ export function Heading({ scale, sx, component, ...props }: HeadingProps) {
       : undefined;
   const resolvedScale = scale ?? inferredScale ?? 'page';
   const mergedSx = sx
-    ? ([HEADING_SX[resolvedScale], sx] as SxProps<Theme>)
+    ? ([HEADING_SX[resolvedScale], ...(Array.isArray(sx) ? sx : [sx])] as SxProps<Theme>)
     : HEADING_SX[resolvedScale];
 
   if (component) {
