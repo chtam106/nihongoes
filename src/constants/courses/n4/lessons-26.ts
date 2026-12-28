@@ -10,7 +10,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
     en: 'Why were you late?'
   },
   focus: {
-    vi: 'Giải thích lý do với 〜んです, nhờ vả lịch sự với 〜ていただけませんか, và hỏi lời khuyên với 〜たら いいですか.',
+    vi: 'Giải thích lý do với 〜んです, nhờ vả lịch sự với 〜ていただけませんか, và xin lời khuyên với 〜たら いいですか.',
     en: 'Explain reasons with 〜んです, make polite requests with 〜ていただけませんか, and ask for advice with 〜たら いいですか.'
   },
   vocab: [
@@ -18,16 +18,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '{見|み}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'khám (bệnh); xem giúp (xem báo cáo, máy móc có ổn không)',
-        en: 'to examine (a patient); to look over, to check (a report, a machine)'
-      }
-    },
-    {
-      word: '{探|さが}します',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'tìm (đồ, người, nhà)',
-        en: 'to look for (a thing, a person, a home)'
+        vi: 'khám (bệnh); xem giúp có ổn không (báo cáo, máy móc, ...)',
+        en: 'to examine (a patient); to look over, to check (a report, a machine, ...)'
       }
     },
     {
@@ -276,8 +268,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '{置|お}き{場|ば}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chỗ để (đồ, rác)',
-        en: 'place to put things (belongings, trash)'
+        vi: 'chỗ để (đồ, xe đạp, rác, ...)',
+        en: 'place to put things (belongings, bicycles, trash, ...)'
       }
     },
     {
@@ -300,8 +292,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '{缶|かん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lon (nước, đồ hộp)',
-        en: 'can (for drinks or food)'
+        vi: 'cái lon, hộp thiếc (đựng đồ uống, đồ ăn, ...)',
+        en: 'can (for drinks, food, ...)'
       }
     },
     {
@@ -332,8 +324,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '～{様|さま}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'ông/bà/ngài ~ (trang trọng hơn ～さん, dùng với khách hàng, đầu thư, phong bì)',
-        en: 'Mr. ~, Ms. ~ (more formal than ～さん; for customers, at the start of a letter, on envelopes)'
+        vi: 'ông/bà/ngài ~ (trang trọng hơn ～さん, dùng với khách hàng, ở đầu thư, trên phong bì, ...)',
+        en: 'Mr. ~, Ms. ~ (more formal than ～さん; for customers, at the start of a letter, on envelopes, ...)'
       }
     },
     {
@@ -391,7 +383,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: 'どうしたらいいですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi phải làm thế nào? (hỏi xin lời khuyên)',
+        vi: 'Tôi phải làm thế nào? (xin lời khuyên)',
         en: 'What should I do? (asking for advice)'
       }
     }
@@ -575,21 +567,21 @@ export const n4Lesson26: Lesson<Bilingual> = {
         {
           ja: 'どうしたんですか？',
           meaning: {
-            vi: 'Bạn sao vậy? (hỏi tình huống, giọng quan tâm)',
+            vi: 'Anh/Chị sao vậy? (hỏi tình huống, giọng quan tâm)',
             en: "What's wrong? (asking about the situation, with concern)"
           }
         },
         {
           ja: '{熱|ねつ}があるんです。',
           meaning: {
-            vi: 'Tôi bị sốt. (giải thích lý do, trả lời câu "Bạn sao vậy?")',
+            vi: 'Tôi bị sốt. (giải thích lý do, trả lời câu "Anh/Chị sao vậy?")',
             en: 'I have a fever. (explaining the reason, in answer to "What\'s wrong?")'
           }
         },
         {
           ja: 'すてきな{時|と}{計|けい}ですね。どこで{買|か}ったんですか？',
           meaning: {
-            vi: 'Đồng hồ đẹp quá. Bạn mua ở đâu thế? (thấy món đồ, muốn biết thêm)',
+            vi: 'Đồng hồ đẹp quá. Anh/Chị mua ở đâu thế? (thấy món đồ, muốn biết thêm)',
             en: "That's a nice watch. Where did you buy it? (you see it and want to know more)"
           }
         },
@@ -603,7 +595,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{明日|あした}から{旅|りょ}{行|こう}に{行|い}く',
+          before: 'あしたから{旅|りょ}{行|こう}に{行|い}く',
           answer: 'んです',
           after: '。',
           distractors: ['なんです', 'んですか', 'ます'],
@@ -628,7 +620,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
           after: 'んです。」',
           distractors: ['{来|こ}なくて', '{来|こ}なかったです', '{来|き}ませんでした'],
           meaning: {
-            vi: 'Sao bạn đến muộn vậy? - Vì xe buýt không đến.',
+            vi: 'Sao anh/chị đến muộn vậy? - Vì xe buýt không đến.',
             en: "Why were you late? - Because the bus didn't come."
           }
         }
@@ -644,7 +636,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
 
       examples: [
         {
-          ja: '{明日|あした}から{旅|りょ}{行|こう}に{行|い}くんです。',
+          ja: 'あしたから{旅|りょ}{行|こう}に{行|い}くんです。',
           meaning: {
             vi: 'Từ mai tôi đi du lịch đấy. (giải thích kế hoạch)',
             en: "I'm going on a trip starting tomorrow, you see. (explaining your plans)"
@@ -856,7 +848,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
         {
           ja: 'この{漢|かん}{字|じ}の{読|よ}み{方|かた}を{教|おし}えていただけませんか？',
           meaning: {
-            vi: 'Anh có thể chỉ cho tôi cách đọc chữ kanji này được không? (nhờ rất lịch sự)',
+            vi: 'Anh/Chị có thể chỉ cho tôi cách đọc chữ Hán này được không? (nhờ rất lịch sự)',
             en: 'Could you please tell me how to read this kanji? (a very polite request)'
           }
         }
@@ -868,7 +860,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
           after: '？',
           distractors: ['いただきませんか', 'もらいませんか', 'あげませんか'],
           meaning: {
-            vi: 'Anh/chị xem giúp tôi bản báo cáo được không ạ?',
+            vi: 'Anh/Chị xem giúp tôi bản báo cáo được không ạ?',
             en: 'Could you please look at my report?'
           }
         },
@@ -882,17 +874,21 @@ export const n4Lesson26: Lesson<Bilingual> = {
             '{紹|しょう}{介|かい}した'
           ],
           meaning: {
-            vi: 'Anh/chị giới thiệu giúp tôi một giáo viên giỏi được không ạ?',
+            vi: 'Anh/Chị giới thiệu giúp tôi một giáo viên giỏi được không ạ?',
             en: 'Could you please introduce me to a good teacher?'
           }
         },
         {
           before: '{日|に}{本|ほん}{語|ご}の{手|て}{紙|がみ}を',
-          answer: '{直|なお}して',
-          after: 'いただけませんか？',
-          distractors: ['{直|なお}しって', '{直|なお}すて', '{直|なお}した'],
+          answer: '{直|なお}していただけませんか',
+          after: '？',
+          distractors: [
+            '{直|なお}していただきませんか',
+            '{直|なお}しいただけませんか',
+            '{直|なお}すいただけませんか'
+          ],
           meaning: {
-            vi: 'Anh/chị sửa giúp tôi lá thư tiếng Nhật được không ạ?',
+            vi: 'Anh/Chị sửa giúp tôi lá thư tiếng Nhật được không ạ?',
             en: 'Could you please correct my letter in Japanese?'
           }
         }
@@ -979,7 +975,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
         {
           ja: '{駅|えき}で{買|か}ったらいいですよ。',
           meaning: {
-            vi: 'Bạn mua ở nhà ga là được. (trả lời câu "Tôi nên mua vé ở đâu?")',
+            vi: 'Anh/Chị mua ở nhà ga là được. (trả lời câu "Tôi nên mua vé ở đâu?")',
             en: 'You can buy one at the station. (answer to "Where should I buy a ticket?")'
           }
         }
@@ -1012,18 +1008,18 @@ export const n4Lesson26: Lesson<Bilingual> = {
           after: 'いいですよ。」',
           distractors: ['{買|か}いたら', '{買|か}いったら', '{買|か}ったり'],
           meaning: {
-            vi: 'Tôi nên mua vé ở đâu? - Bạn mua ở cái máy kia là được.',
+            vi: 'Tôi nên mua vé ở đâu? - Anh/Chị mua ở cái máy kia là được.',
             en: 'Where should I buy a ticket? - You can buy one at that machine over there.'
           }
         }
       ],
       title: {
-        vi: 'Hỏi lời khuyên (từ để hỏi + V-たら いいですか)',
+        vi: 'Xin lời khuyên (từ để hỏi + V-たら いいですか)',
         en: 'Asking for advice (question word + V-たら いいですか)'
       },
       explanation: {
-        vi: 'Dùng từ để hỏi (どこ, いつ, {何|なに}, どう...) + V-たら いいですか khi không biết phải làm thế nào và muốn người nghe khuyên hoặc chỉ cho mình. V-たら là thể đã học ở bài 25, nên nghĩa đen của câu hỏi là "làm gì thì được?".\nĐừng nhầm với V-ても いいですか (bài 15): V-ても いいですか là xin phép làm việc mình đã định, còn từ để hỏi + V-たら いいですか là hỏi xem nên làm thế nào.\nどうやって {行|い}きますか (bài 16) chỉ hỏi cách đi, còn どうやって {行|い}ったら いいですか là nhờ người nghe khuyên nên đi cách nào.',
-        en: 'Use a question word (どこ, いつ, {何|なに}, どう...) + V-たら いいですか when you do not know what to do and want the listener to advise you or show you. V-たら is the form from Lesson 25, so the question literally means "If I do what, will it be good?".\nDo not confuse it with V-ても いいですか (Lesson 15): V-ても いいですか asks permission for something you have already decided to do, while a question word + V-たら いいですか asks what you should do.\nどうやって {行|い}きますか (Lesson 16) only asks how to get there, while どうやって {行|い}ったら いいですか asks the listener to recommend a way to go.'
+        vi: 'Dùng từ để hỏi (どこ, いつ, {何|なに}, どう, ...) + V-たら いいですか khi không biết phải làm thế nào và muốn người nghe khuyên hoặc chỉ cho mình. V-たら là thể đã học ở bài 25, nên nghĩa đen của câu hỏi là "làm gì thì được?".\nĐừng nhầm với V-ても いいですか (bài 15): V-ても いいですか là xin phép làm việc mình đã định, còn từ để hỏi + V-たら いいですか là hỏi xem nên làm thế nào.\nどうやって {行|い}きますか (bài 16) chỉ hỏi cách đi, còn どうやって {行|い}ったら いいですか là nhờ người nghe khuyên nên đi cách nào.',
+        en: 'Use a question word (どこ, いつ, {何|なに}, どう, ...) + V-たら いいですか when you do not know what to do and want the listener to advise you or show you. V-たら is the form from Lesson 25, so the question literally means "If I do what, will it be good?".\nDo not confuse it with V-ても いいですか (Lesson 15): V-ても いいですか asks permission for something you have already decided to do, while a question word + V-たら いいですか asks what you should do.\nどうやって {行|い}きますか (Lesson 16) only asks how to get there, while どうやって {行|い}ったら いいですか asks the listener to recommend a way to go.'
       },
       examples: [],
       answers: {
@@ -1079,7 +1075,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
           after: '{好|す}きじゃないんです。」',
           distractors: ['を', 'も', 'に'],
           meaning: {
-            vi: 'Bạn có hay đi karaoke không? - Không. Karaoke thì tôi không thích. (nói về điều vừa được hỏi)',
+            vi: 'Anh/Chị có hay đi karaoke không? - Không. Karaoke thì tôi không thích. (nói về điều vừa được hỏi)',
             en: "Do you often go to karaoke? - No. I don't like karaoke. (about what was just asked)"
           }
         },

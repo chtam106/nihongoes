@@ -245,7 +245,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'speech - bài phát biểu (～を します: phát biểu)',
-        en: 'speech (～を します: give a speech)'
+        en: 'speech (～を します: to give a speech)'
       }
     },
     {

@@ -4,18 +4,18 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'V-た / V-ない + ほうが いいです',
+      pattern: 'V-た / V-ない ＋ ほうが いいです',
       items: [
         {
           prompt: {
-            vi: 'Anh nên vận động một chút mỗi ngày.',
+            vi: 'Anh/Chị nên vận động một chút mỗi ngày.',
             en: 'You should exercise a little every day.'
           },
           ja: '{毎|まい}{日|にち}{少|すこ}し{運|うん}{動|どう}したほうがいいですよ。'
         },
         {
           prompt: {
-            vi: 'Anh đang sốt nên hôm nay đừng cố quá sức thì hơn.',
+            vi: 'Anh/Chị đang sốt nên hôm nay đừng cố quá sức thì hơn.',
             en: "You have a fever, so you shouldn't push yourself too hard today."
           },
           ja: '{熱|ねつ}がありますから、{今日|きょう}は{無|む}{理|り}をしないほうがいいですよ。'
@@ -23,7 +23,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'Plain form + でしょう',
+      pattern: 'Plain form ＋ でしょう',
       items: [
         {
           prompt: {
@@ -42,7 +42,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'Plain form + かもしれません',
+      pattern: 'Plain form ＋ かもしれません',
       items: [
         {
           prompt: {
@@ -61,7 +61,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-ます + ましょう',
+      pattern: 'V-ます ＋ ましょう',
       items: [
         {
           prompt: {
@@ -80,7 +80,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'Quantifier + で',
+      pattern: 'Quantifier ＋ で',
       items: [
         {
           prompt: {
@@ -99,7 +99,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'なにか + Adj + こと',
+      pattern: 'なにか ＋ Adj ＋ こと',
       items: [
         {
           prompt: {
