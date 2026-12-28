@@ -5,8 +5,8 @@ export const seo = {
       en: 'Learn Japanese for Free: Kana, Kanji, JLPT N5-N4'
     },
     description: {
-      vi: 'Trang học tiếng Nhật miễn phí: bảng chữ cái hiragana và katakana, 2.136 chữ kanji, khóa JLPT N5 và N4 theo Minna no Nihongo, luyện nghe và đề thi thử.',
-      en: 'A free site for learning Japanese: hiragana, katakana, 2,136 kanji, JLPT N5 and N4 courses based on Minna no Nihongo, listening practice and mock tests.'
+      vi: 'Trang học tiếng Nhật miễn phí: bảng chữ cái hiragana và katakana, kanji N5 và N4, khóa JLPT N5 và N4 theo Minna no Nihongo, luyện nghe và đề thi thử.',
+      en: 'A free site for learning Japanese: hiragana, katakana, N5 and N4 kanji, JLPT N5 and N4 courses based on Minna no Nihongo, listening practice and mock tests.'
     }
   },
   notFound: {
@@ -141,16 +141,6 @@ export const seo = {
     description: {
       vi: 'Kanji N4: {count} chữ mới trong {units} bài (Bài {first} đến {last}), theo từng bài của sách Kanji Minna no Nihongo Sơ cấp II. Có cách đọc, thứ tự nét, câu ví dụ và bài kiểm tra.',
       en: 'Kanji N4: {count} new kanji in {units} units (Units {first} to {last}), following the Minna no Nihongo Elementary II Kanji book. Readings, stroke order, sentences and a quiz.'
-    }
-  },
-  kanji: {
-    title: {
-      vi: 'Học Kanji thông dụng (Jōyō) từng bước',
-      en: 'Learn Jōyō Kanji Step by Step'
-    },
-    description: {
-      vi: 'Học 2.136 chữ kanji thông dụng (Jōyō) theo thứ tự: 1.026 chữ theo lớp tiểu học, rồi 1.110 chữ theo cấp Kanken, có cách đọc, từ ví dụ, trắc nghiệm và tập viết.',
-      en: 'The 2,136 Jōyō (standard-use) kanji in order: 1,026 by school grade, then 1,110 by Kanken level, with readings, example words, quizzes and writing practice.'
     }
   },
   practice: {

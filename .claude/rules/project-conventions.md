@@ -79,7 +79,7 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 
 ## Component reuse (IMPORTANT)
 
-- ALWAYS reuse shared components instead of duplicating or re-rendering the same UI inline. Before writing a piece of UI, check whether a component already exists (e.g. `KanjiCard`, `TracingCanvas`, `SpeakableSurface`, `SpeakButton`, `Heading`, `HintText`, `PageContainer`, `ChoiceButton`, `KanjiReadingsNote`) and use it.
+- ALWAYS reuse shared components instead of duplicating or re-rendering the same UI inline. Before writing a piece of UI, check whether a component already exists (e.g. `SpeakableSurface`, `SpeakButton`, `Heading`, `HintText`, `PageContainer`, `ChoiceButton`) and use it.
 - When the same UI/logic is (or will be) used in 2+ places, extract it into a folder-based shared component under `src/components/<name>/index.tsx` (or a shared page-segment folder for page-only reuse) and import it via the `@/` alias - do NOT copy-paste. Keep a single source of truth.
 - React list keys on lesson vocab/phrases/reference must be unique even when suffix counters share the same `word` (e.g. two `〜かい` entries). Include the array index: `key={`vocab-${index}-${headword.kana}`}` (`vocab-card-grid`); do NOT key lists on the word alone.
 

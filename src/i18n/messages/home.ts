@@ -19,17 +19,13 @@ export const home = {
     vi: 'So sánh hiragana và katakana của cùng một âm.',
     en: 'Compare hiragana and katakana that share a sound.'
   },
+  exerciseTitle: {
+    vi: 'Luyện bảng chữ cái',
+    en: 'Kana practice'
+  },
   exerciseDescription: {
     vi: 'Luyện nhận mặt kana và âm đọc cho tới khi nhớ chắc.',
     en: 'Practice recognizing kana and their readings until they stick.'
-  },
-  kanjiTitle: {
-    vi: 'Kanji',
-    en: 'Kanji'
-  },
-  kanjiDescription: {
-    vi: 'Học kanji Jōyō theo từng lớp.',
-    en: 'Study Jōyō kanji grade by grade.'
   },
   radicalsTitle: {
     vi: 'Bộ thủ',
@@ -56,8 +52,8 @@ export const home = {
     en: 'Timed N5 and N4 mock tests with an explanation for every question.'
   },
   alphabetSection: {
-    vi: 'Bảng chữ cái & luyện tập',
-    en: 'Alphabet & practice'
+    vi: 'Bảng chữ cái',
+    en: 'Alphabet'
   },
   kanjiSection: {
     vi: 'Kanji & bộ thủ',
@@ -92,7 +88,7 @@ export const home = {
     en: 'Every word and set phrase from the JLPT courses.'
   },
   flashcardsDescription: {
-    vi: 'Ôn từ vựng đã lưu trong collection.',
-    en: 'Review vocabulary saved in your collections.'
+    vi: 'Flashcard có sẵn cho bài JLPT, kanji, bộ thủ và bảng chữ cái.',
+    en: 'Ready-made flashcards for JLPT lessons, kanji, radicals and kana.'
   }
 };

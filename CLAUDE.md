@@ -18,7 +18,7 @@ Course content:
 - `ruby.md`: furigana markup and how Japanese words are shown
 - `characters.md`: who the people in the lessons and in Kanji N5 are (gender, job, family)
 - `grammar.md`: grammar points, form tables
-- `kanji.md`: kanji tracks, radicals, cards, the `radical-expert` agent for the radicals page (`pnpm radicals:list`)
+- `kanji.md`: the Jōyō kanji data (no pages of its own), radicals, the `radical-expert` agent for the radicals page (`pnpm radicals:list`)
 - `kanji-n5.md`: the Kanji N5 units (`/kanji-n5`), separate from the kanji tracks, with its own review agents (`kanji-qa`, `kanji-translation-checker`, `kanji-ui-ux-reviewer`, `kanji-learner`)
 - `kanji-n4.md`: the Kanji N4 units (`/kanji-n4`), which go on from Kanji N5 with the same frame and agents
 - `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice

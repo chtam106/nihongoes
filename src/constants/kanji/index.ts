@@ -39,15 +39,7 @@ export type { Radical, RadicalConfusables, RadicalStrokeGroup };
 export { kanjiTrackMetaIn, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 export type { KanjiTrack } from './tracks.ts';
 
-export const KANJI_BASE_PATH = '/kanji';
-
-/** Show the On/Kun reading rows on kanji cards and the readings explainer (set false to hide them). */
-export const KANJI_SHOW_ON_KUN_READINGS = true;
-
-/** Show the non-radical parts row and its lesson legend. */
-export const KANJI_SHOW_COMPONENTS = false;
-
-export const KANJI_RADICALS_PATH = `${KANJI_BASE_PATH}/radicals`;
+export const KANJI_RADICALS_PATH = '/kanji/radicals';
 
 export const KANJI_RADICALS_QUIZ_PATH = `${KANJI_RADICALS_PATH}/quiz`;
 
@@ -177,20 +169,4 @@ export function standaloneKanjiReading({
   const word = examples.find(({ parts }) => parts.length === 1 && parts[0]!.text === char);
 
   return word?.parts[0]!.reading ?? null;
-}
-
-export function kanjiTrackPath(trackSlug: string): string {
-  return `${KANJI_BASE_PATH}/${trackSlug}`;
-}
-
-export function kanjiLessonPath(trackSlug: string, id: string): string {
-  return `${kanjiTrackPath(trackSlug)}/${id}`;
-}
-
-export function kanjiQuizPath(trackSlug: string, id: string): string {
-  return `${kanjiLessonPath(trackSlug, id)}/quiz`;
-}
-
-export function kanjiWritingPath(trackSlug: string, id: string): string {
-  return `${kanjiLessonPath(trackSlug, id)}/writing`;
 }

@@ -27,11 +27,20 @@ function isSavedPage(value: string | null): value is string {
   );
 }
 
+/** The kanji pages by school grade and Kanken level are gone; a page saved there has nothing to open. */
+const REMOVED_PAGE = /^\/kanji(?:$|\/(?:grade|kanken)-)/;
+
 function readLastPage() {
   try {
     const value = localStorage.getItem(LAST_PAGE_KEY);
+
+    if (!isSavedPage(value)) {
+      return null;
+    }
+
+    const path = barePath(value);
     // Older builds could save the home page itself.
-    return isSavedPage(value) && barePath(value) !== routes.home ? value : null;
+    return path === routes.home || REMOVED_PAGE.test(path) ? null : value;
   } catch {
     return null;
   }
@@ -136,11 +145,16 @@ export function RestoreSessionLink() {
     return null;
   }
 
+  // The last part says which page it is, so it is the one kept on a narrow screen.
+  const pageTitle = pageTitleFromPath(lastPage, t, locale);
+  const lastPart = pageTitle.lastIndexOf(' / ');
+
   return (
     <LinkRow
       icon={<HistoryOutlinedIcon />}
       title={t('nav.lastPage')}
-      subtitle={pageTitleFromPath(lastPage, t, locale)}
+      subtitle={lastPart < 0 ? pageTitle : pageTitle.slice(0, lastPart)}
+      ending={lastPart < 0 ? undefined : pageTitle.slice(lastPart)}
       to={lastPage}
       onClick={markHistoryUsed}
       highlight

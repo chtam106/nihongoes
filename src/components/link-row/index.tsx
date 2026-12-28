@@ -11,12 +11,21 @@ import {
   interactiveSurfaceSx
 } from '@/theme/surfaces.ts';
 
+/** `pre` keeps the space the ending starts with. */
+const ONE_LINE_SX = {
+  overflow: 'hidden',
+  textOverflow: 'ellipsis',
+  whiteSpace: 'pre'
+} as const;
+
 type LinkRowProps = {
   /** An MUI icon. */
   icon: ReactNode;
   title: ReactNode;
   /** Follows the title on the same line. Leave it out for a title-only row. */
   subtitle?: ReactNode;
+  /** The end of the line, never cut: a long title before it is shortened instead. Not for a `stacked` row. */
+  ending?: string;
   /** An app path without its language, query and hash allowed (goes through `AppLink`). */
   to: string;
   onClick?: () => void;
@@ -29,12 +38,13 @@ type LinkRowProps = {
 /**
  * One compact clickable row (icon, one line of text, forward arrow) used for the
  * shortcuts at the top of the home page, a course page and `/review`. Text that
- * does not fit ends with an ellipsis, unless the row is `stacked`. The whole row is the link.
+ * does not fit is cut with an ellipsis (before the `ending`, if any), unless the row is `stacked`. The whole row is the link.
  */
 export function LinkRow({
   icon,
   title,
   subtitle,
+  ending,
   to,
   onClick,
   highlight = false,
@@ -97,16 +107,36 @@ export function LinkRow({
             <Typography
               component="h2"
               variant="body1"
-              noWrap
               sx={{
+                display: 'flex',
                 flex: 1,
                 minWidth: 0,
                 color: titleColor,
                 fontSize: '1.125rem'
               }}
             >
-              {title}
-              {subtitle && <>: {subtitle}</>}
+              <Box
+                component="span"
+                sx={{
+                  ...ONE_LINE_SX,
+                  minWidth: 0
+                }}
+              >
+                {title}
+                {subtitle && <>: {subtitle}</>}
+              </Box>
+              {ending && (
+                <Box
+                  component="span"
+                  sx={{
+                    ...ONE_LINE_SX,
+                    flexShrink: 0,
+                    maxWidth: '75%'
+                  }}
+                >
+                  {ending}
+                </Box>
+              )}
             </Typography>
           )}
           <ArrowForwardOutlined

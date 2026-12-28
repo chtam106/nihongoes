@@ -36,7 +36,6 @@ import type { SelectChangeEvent } from '@mui/material/Select';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
 import { DetailsDialog, KanjiGlossList } from '@/components/kanji-gloss';
-import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
 import { GROUP_GAP, RadicalInfoLines } from '@/components/radical-info-lines';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
@@ -50,7 +49,6 @@ import {
   getRadicalStrokeIndex,
   groupRadicalsByStrokes,
   isCommonRadical,
-  KANJI_BASE_PATH,
   KANJI_RADICALS_QUIZ_PATH,
   radicalsIn,
   radicalsInStrokeOrder,
@@ -665,15 +663,7 @@ function KanjiRadicalsPage({ kanji, kanjiGlosses, defaults }: KanjiRadicalsPageP
       <PageContainer bottomGutter>
         <Stack spacing={4}>
           <Box>
-            <PageBreadcrumb
-              title={t('kanji.radicalsTitle')}
-              items={[
-                {
-                  label: t('kanji.overviewTitle'),
-                  to: KANJI_BASE_PATH
-                }
-              ]}
-            />
+            <Heading component="h1">{t('kanji.radicalsTitle')}</Heading>
             <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
               {t('kanji.radicalsIntro')}
             </Typography>

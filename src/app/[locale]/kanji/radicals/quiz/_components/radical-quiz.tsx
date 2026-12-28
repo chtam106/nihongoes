@@ -29,7 +29,6 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import {
   COMMON_RADICAL_NUMBERS,
   formatRadicalMeaning,
-  KANJI_BASE_PATH,
   KANJI_RADICALS_PATH,
   type Radical
 } from '@/constants/kanji/index.ts';
@@ -379,10 +378,6 @@ export function RadicalQuizFallback() {
             title={t('kanji.radicalsQuizTitle')}
             items={[
               {
-                label: t('kanji.overviewTitle'),
-                to: KANJI_BASE_PATH
-              },
-              {
                 label: t('kanji.radicals'),
                 to: KANJI_RADICALS_PATH
               }
@@ -439,10 +434,6 @@ function RadicalQuizPage() {
           <PageBreadcrumb
             title={t('kanji.radicalsQuizTitle')}
             items={[
-              {
-                label: t('kanji.overviewTitle'),
-                to: KANJI_BASE_PATH
-              },
               {
                 label: t('kanji.radicals'),
                 to: radicalListPath(pool)

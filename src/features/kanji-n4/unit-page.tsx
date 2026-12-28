@@ -12,6 +12,7 @@ import {
   type KanjiN4Unit
 } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
+import { TrackCurrentLesson } from '@/features/course/current-lesson';
 import type { Locale } from '@/i18n/locale.ts';
 
 type KanjiN4UnitPageProps = {
@@ -40,6 +41,14 @@ export async function KanjiN4UnitPage({ locale, unit, children }: KanjiN4UnitPag
 
   return (
     <PageContainer bottomGutter>
+      <TrackCurrentLesson
+        trackKey="kanji:n4"
+        course={t('kanjiN4.title')}
+        lessonId={unit.id}
+        number={unit.number}
+        title={unit.title}
+        path={kanjiN4UnitPath(unit.id)}
+      />
       <Stack spacing={3}>
         <div>
           <PageBreadcrumb
