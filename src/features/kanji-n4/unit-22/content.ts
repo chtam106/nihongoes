@@ -1065,7 +1065,7 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{毎|まい}{朝|あさ}５{時|じ}に__{起|お}きて__、{日|に}{本|ほん}{語|ご}を__{勉|べん}{強|きょう}します__。',
+      ja: '{毎|まい}{朝|あさ}{５|ご}{時|じ}に__{起|お}きて__、{日|に}{本|ほん}{語|ご}を__{勉|べん}{強|きょう}します__。',
       meaning: b(
         'Mỗi sáng tôi dậy lúc 5 giờ rồi học tiếng Nhật.',
         'Every morning I get up at 5 and study Japanese.'
