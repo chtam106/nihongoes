@@ -53,7 +53,7 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi thắt dây an toàn rồi lái.',
+            vi: 'Tôi thắt dây an toàn khi lái xe.',
             en: 'I drive with my seat belt on.'
           },
           ja: 'シートベルトをして{運|うん}{転|てん}します。'

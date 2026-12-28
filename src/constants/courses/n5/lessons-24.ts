@@ -390,8 +390,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Someone gives me something (N に N を くれます)'
       },
       explanation: {
-        vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo người nhận:\n- くれます: người nhận là tôi hoặc người nhà tôi.\n- あげます: tôi cho người khác, hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます. Ví dụ: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました (mẹ tặng tôi chiếc đồng hồ).',
-        en: 'X が {私|わたし}に N を くれます: X gives me N. English has just one verb, "give", but Japanese chooses by who receives:\n- くれます: the receiver is me or someone in my family.\n- あげます: I give to someone else, or other people give to each other.\nThe giver takes が and the receiver takes に. When the giver is the topic you are already talking about, use は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に is usually left out.\nThe same event can be told from the receiver\'s side with もらいます. For example: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました (I got a watch from my mother).'
+        vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo ai cho và ai nhận:\n- くれます: người khác cho tôi hoặc cho người nhà tôi.\n- あげます: tôi cho người khác, kể cả người nhà tôi ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます. Ví dụ: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました (mẹ tặng tôi chiếc đồng hồ).',
+        en: 'X が {私|わたし}に N を くれます: X gives me N. English has just one verb, "give", but Japanese chooses by who gives and who receives:\n- くれます: someone else gives to me or to someone in my family.\n- あげます: I give to someone else, including someone in my own family ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), or other people give to each other.\nThe giver takes が and the receiver takes に. When the giver is the topic you are already talking about, use は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に is usually left out.\nThe same event can be told from the receiver\'s side with もらいます. For example: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました (I got a watch from my mother).'
       },
 
       examples: [
@@ -466,8 +466,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Doing something for someone (V-て あげます)'
       },
       explanation: {
-        vi: 'A は B に (hoặc を, の) V-て あげます: A làm V giúp B. Người làm là chủ đề. Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nDùng mẫu này khi nói với người trên thì dễ bị hiểu là kể công. Khi đó nên dùng 〜ましょうか.',
-        en: 'A は B に (or を, の) V-て あげます: A does V for B. The person who helps is the topic. The particle for the person who is helped stays the same as in the sentence without あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nIf you say this to someone above you, it can sound as if you want credit for the favor. Use 〜ましょうか instead.'
+        vi: 'A は B に (hoặc を, の) V-て あげます: A làm V giúp B. Người làm là chủ đề. Khi người được giúp là tôi thì không dùng mẫu này mà dùng V-て くれます (điểm 4). Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nDùng mẫu này khi nói với người trên thì dễ bị hiểu là kể công. Khi đó nên dùng 〜ましょうか.',
+        en: 'A は B に (or を, の) V-て あげます: A does V for B. The person who helps is the topic. When you are the one who is helped, do not use this pattern. Use V-て くれます (point 4). The particle for the person who is helped stays the same as in the sentence without あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nIf you say this to someone above you, it can sound as if you want credit for the favor. Use 〜ましょうか instead.'
       },
       examples: [
         {
@@ -617,8 +617,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Someone does something for me (V-て くれます)'
       },
       explanation: {
-        vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が (hoặc は khi đang nói về người đó), người nhận luôn là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi.\nTrợ từ chỉ người được giúp giữ như câu không có くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (cho tôi xem ảnh).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (dẫn tôi ra ga).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (giúp tôi chuyển nhà).',
-        en: 'B が {私|わたし}に V-て くれます: B does V for me. It describes the same event as V-て もらいます, but from the side of the person who helps. For example: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (my older brother lent me a book). The person who helps takes が (or は when you are already talking about them). The receiver is always me or someone on my side, so {私|わたし}に is usually left out.\nThe particle for the person who is helped stays the same as in the sentence without くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (shows me photos).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (takes me to the station).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (helps me move).'
+        vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が (hoặc は khi đang nói về người đó), người nhận là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi.\nTrợ từ chỉ người được giúp giữ như câu không có くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (cho tôi xem ảnh).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (dẫn tôi ra ga).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (giúp tôi chuyển nhà).',
+        en: 'B が {私|わたし}に V-て くれます: B does V for me. It describes the same event as V-て もらいます, but from the side of the person who helps. For example: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (my older brother lent me a book). The person who helps takes が (or は when you are already talking about them). The receiver is me or someone on my side, so {私|わたし}に is usually left out.\nThe particle for the person who is helped stays the same as in the sentence without くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (shows me photos).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (takes me to the station).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (helps me move).'
       },
 
       examples: [
@@ -639,8 +639,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi ai đã giúp thì dùng だれが. Trả lời bằng tên người đó với が.',
-          en: "To ask who helped, use だれが. Answer with the person's name and が."
+          vi: 'Hỏi ai đã giúp thì dùng だれが. Trả lời bằng tên người đó với が. Trong câu hỏi này, người được giúp là người nghe hoặc người phía họ.',
+          en: "To ask who helped, use だれが. Answer with the person's name and が. In this question, the person who was helped is the listener or someone on their side."
         },
         examples: [
           {

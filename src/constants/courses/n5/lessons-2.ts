@@ -796,8 +796,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'この / その / あの + noun'
       },
       explanation: {
-        vi: 'Khác với これ/それ/あれ, nhóm này luôn đứng ngay trước danh từ: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
-        en: 'Unlike これ/それ/あれ, these words always come right before a noun: この{本|ほん} = "this book". You cannot say これ{本|ほん}.\nThe distances are the same as for これ, それ, あれ: この is near the speaker, その is near the listener, あの is far from both. You can use these words for people too: あの{人|ひと} (that person over there).\nTo ask "which" out of three or more, use どれ (on its own, like これ) or どの + noun (like この). For example: リンさんの {傘|かさ}は どれですか (Which one is Ms. Lin\'s umbrella?).'
+        vi: 'Khác với これ/それ/あれ, nhóm này không đứng một mình mà phải có danh từ theo sau: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
+        en: 'Unlike これ/それ/あれ, these words cannot stand alone. A noun has to follow: この{本|ほん} = "this book". You cannot say これ{本|ほん}.\nThe distances are the same as for これ, それ, あれ: この is near the speaker, その is near the listener, あの is far from both. You can use these words for people too: あの{人|ひと} (that person over there).\nTo ask "which" out of three or more, use どれ (on its own, like これ) or どの + noun (like この). For example: リンさんの {傘|かさ}は どれですか (Which one is Ms. Lin\'s umbrella?).'
       },
 
       examples: [
