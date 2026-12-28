@@ -325,7 +325,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{紅|もみ}{葉|じ}',
+      word: '{紅葉|もみじ}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'lá đỏ, lá phong',
@@ -568,7 +568,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'lin',
-          ja: '{果|くだ}{物|もの}の{中|なか}で{何|なに}がいちばん{好|す}きですか？',
+          ja: '{果物|くだもの}の{中|なか}で{何|なに}がいちばん{好|す}きですか？',
           meaning: {
             vi: 'Trong các loại hoa quả, bạn thích loại nào nhất?',
             en: 'What fruit do you like best?'
@@ -1204,7 +1204,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{家|か}{族|ぞく}でだれがいちばん{料|りょう}{理|り}が{上|じょう}{手|ず}ですか？',
+            ja: '{家|か}{族|ぞく}でだれがいちばん{料|りょう}{理|り}が{上手|じょうず}ですか？',
             meaning: {
               vi: 'Trong gia đình anh, ai nấu ăn giỏi nhất?',
               en: 'Who is the best cook in your family?'
@@ -1217,7 +1217,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{妻|つま}がいちばん{上|じょう}{手|ず}です。',
+            ja: '{妻|つま}がいちばん{上手|じょうず}です。',
             meaning: {
               vi: 'Vợ tôi giỏi nhất.',
               en: 'My wife is the best cook.'
@@ -1255,7 +1255,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「どんな{部|へ}{屋|や}がいいですか？」「',
+          before: '「どんな{部屋|へや}がいいですか？」「',
           answer: '{静|しず}かなの',
           after: 'がいいです。」',
           distractors: ['{静|しず}かの', '{静|しず}かな', '{静|しず}かくの'],

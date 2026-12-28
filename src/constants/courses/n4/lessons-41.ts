@@ -373,8 +373,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{暮|く}らします',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'sống (nói về cách sống: sống một mình, sống vui vẻ)',
-        en: 'to live (about how you live: live alone, live happily)'
+        vi: 'sống (nói về cách sống: sống một mình, sống vui vẻ, ...)',
+        en: 'to live (about how you live: live alone, live happily, ...)'
       }
     },
     {
@@ -532,7 +532,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{社|しゃ}{長|ちょう}が{私|わたし}にお{土|み}{産|やげ}を',
+          before: '{社|しゃ}{長|ちょう}が{私|わたし}にお{土産|みやげ}を',
           answer: 'くださいました',
           after: '。',
           distractors: ['いただきました', 'さしあげました', 'やりました'],
@@ -572,21 +572,21 @@ export const n4Lesson41: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: '{私|わたし}は{社|しゃ}{長|ちょう}にお{土|み}{産|やげ}をいただきました。',
+          ja: '{私|わたし}は{社|しゃ}{長|ちょう}にお{土産|みやげ}をいただきました。',
           meaning: {
             vi: 'Tôi được giám đốc tặng quà.',
             en: 'I received a souvenir from the company president.'
           }
         },
         {
-          ja: '{社|しゃ}{長|ちょう}が{私|わたし}にお{土|み}{産|やげ}をくださいました。',
+          ja: '{社|しゃ}{長|ちょう}が{私|わたし}にお{土産|みやげ}をくださいました。',
           meaning: {
             vi: 'Giám đốc tặng tôi quà.',
             en: 'The company president gave me a souvenir.'
           }
         },
         {
-          ja: '{部|ぶ}{長|ちょう}が{娘|むすめ}にお{土|み}{産|やげ}をくださいました。',
+          ja: '{部|ぶ}{長|ちょう}が{娘|むすめ}にお{土産|みやげ}をくださいました。',
           meaning: {
             vi: 'Trưởng phòng tặng quà cho con gái tôi.',
             en: 'The department manager gave my daughter a souvenir.'
@@ -815,7 +815,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       pattern: 'N に V',
       flashcardSentences: [
         {
-          ja: '{誕|たん}{生|じょう}{日|び}のお{祝|いわ}いに{時|と}{計|けい}をもらいました。',
+          ja: '{誕|たん}{生|じょう}{日|び}のお{祝|いわ}いに{時計|とけい}をもらいました。',
           meaning: {
             vi: 'Tôi được tặng đồng hồ làm quà sinh nhật.',
             en: 'I got a watch as a birthday present.'
@@ -836,7 +836,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
         {
           before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}',
           answer: 'の',
-          after: 'お{土|み}{産|やげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
+          after: 'お{土産|みやげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
           distractors: ['に', 'を', 'な'],
           meaning: {
             vi: 'Tôi mua búp bê làm quà trong chuyến du lịch Hokkaido.',
@@ -859,8 +859,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         en: 'As a gift, as a memento (N に)'
       },
       explanation: {
-        vi: 'に ở đây nghĩa là "để làm ~", nói món đồ hay việc làm đó dùng làm gì: làm quà cưới ({結|けっ}{婚|こん}の お{祝|いわ}いに), làm quà đi xa về (お{土|み}{産|やげ}に), làm kỷ niệm ({記|き}{念|ねん}に), ...\nKhác に chỉ thời gian: {誕|たん}{生|じょう}{日|び}に là "vào ngày sinh nhật", {誕|たん}{生|じょう}{日|び}の プレゼントに là "để làm quà sinh nhật".',
-        en: 'Here に means "as ~". It says what the thing or the action is for: as a wedding present ({結|けっ}{婚|こん}の お{祝|いわ}いに), as a souvenir (お{土|み}{産|やげ}に), as a memento ({記|き}{念|ねん}に), ...\nThis is not the に for time: {誕|たん}{生|じょう}{日|び}に is "on someone\'s birthday", {誕|たん}{生|じょう}{日|び}の プレゼントに is "as a birthday present".'
+        vi: 'に ở đây nghĩa là "để làm ~", nói món đồ hay việc làm đó dùng làm gì: làm quà cưới ({結|けっ}{婚|こん}の お{祝|いわ}いに), làm quà đi xa về (お{土産|みやげ}に), làm kỷ niệm ({記|き}{念|ねん}に), ...\nKhác に chỉ thời gian: {誕|たん}{生|じょう}{日|び}に là "vào ngày sinh nhật", {誕|たん}{生|じょう}{日|び}の プレゼントに là "để làm quà sinh nhật".',
+        en: 'Here に means "as ~". It says what the thing or the action is for: as a wedding present ({結|けっ}{婚|こん}の お{祝|いわ}いに), as a souvenir (お{土産|みやげ}に), as a memento ({記|き}{念|ねん}に), ...\nThis is not the に for time: {誕|たん}{生|じょう}{日|び}に is "on someone\'s birthday", {誕|たん}{生|じょう}{日|び}の プレゼントに is "as a birthday present".'
       },
       examples: [
         {
@@ -871,7 +871,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}のお{土|み}{産|やげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
+          ja: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}のお{土産|みやげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
           meaning: {
             vi: 'Tôi mua búp bê làm quà trong chuyến du lịch Hokkaido.',
             en: 'I bought a doll as a souvenir of my trip to Hokkaido.'

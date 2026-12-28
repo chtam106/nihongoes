@@ -348,7 +348,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'これは{祖|そ}{父|ふ}の{時|と}{計|けい}です。とても__{古|ふる}い__ですが、わたしはこの{時|と}{計|けい}が{好|す}きです。',
+      ja: 'これは{祖|そ}{父|ふ}の{時計|とけい}です。とても__{古|ふる}い__ですが、わたしはこの{時計|とけい}が{好|す}きです。',
       meaning: b(
         'Đây là đồng hồ của ông tôi. Nó rất cũ nhưng tôi thích chiếc đồng hồ này.',
         "This is my grandfather's watch. It's very old, but I like it."
@@ -734,7 +734,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.big, words.university, words.universityStudent],
     extraWords: [
       w('{大人|おとな}', 'người lớn', 'adult'),
-      w('{大|たい}{切|せつ} [な]', 'quan trọng, quý', 'important')
+      w('{大|たい}{切|せつ}な', 'quan trọng, quý', 'important, precious')
     ],
     note: b(
       '大人 (おとな) có cách đọc riêng cho cả từ.',

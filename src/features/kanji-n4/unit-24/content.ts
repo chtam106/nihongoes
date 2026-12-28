@@ -325,7 +325,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('小川'),
-      ja: '{古|ふる}い{時|と}{計|けい}を__{集|あつ}める__ことです。',
+      ja: '{古|ふる}い{時計|とけい}を__{集|あつ}める__ことです。',
       meaning: b('Tôi thích sưu tầm đồng hồ cổ.', 'I collect old clocks.')
     }
   ],
@@ -769,7 +769,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['けん'],
     words: [words.research, words.researcher],
     extraWords: [
-      w('{研|けん}{究|きゅう}{室|しつ}', 'phòng nghiên cứu', "research room, professor's office")
+      w(
+        '{研|けん}{究|きゅう}{室|しつ}',
+        'phòng nghiên cứu, phòng làm việc của giáo sư',
+        "research room, professor's office"
+      )
     ]
   },
   {
@@ -785,7 +789,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'ĐÀI',
     meanings: [meaningChoice.stand, b('đơn vị đếm máy, xe', 'counter for machines and vehicles')],
     kun: [],
-    on: ['だい'],
+    on: ['だい', 'たい'],
     words: [words.counter, words.twoMachines, words.threeMachines],
     extraWords: [
       w('{台|だい}{所|どころ}', 'nhà bếp', 'kitchen'),

@@ -56,7 +56,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Phòng này to hơn phòng kia nhiều.',
             en: 'This room is much bigger than that one.'
           },
-          ja: 'この{部|へ}{屋|や}はあの{部|へ}{屋|や}よりずっと{大|おお}きいです。'
+          ja: 'この{部屋|へや}はあの{部屋|へや}よりずっと{大|おお}きいです。'
         }
       ]
     },

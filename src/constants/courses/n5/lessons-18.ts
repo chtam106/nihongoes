@@ -36,7 +36,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'chơi, đánh (đàn) (ピアノを～: chơi đàn piano)',
-        en: 'to play (a piano, a guitar) (ピアノを～: play the piano)'
+        en: 'to play (a piano, a guitar, ...) (ピアノを～: play the piano)'
       }
     },
     {
@@ -687,7 +687,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{趣|しゅ}{味|み}は{古|ふる}い{時|と}{計|けい}を',
+          before: '{趣|しゅ}{味|み}は{古|ふる}い{時計|とけい}を',
           answer: '{集|あつ}める',
           after: 'ことです。',
           distractors: ['{集|あつ}めます', '{集|あつ}めて', '{集|あつ}めり'],
@@ -748,7 +748,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{古|ふる}い{時|と}{計|けい}を{集|あつ}めることです。',
+            ja: '{古|ふる}い{時計|とけい}を{集|あつ}めることです。',
             meaning: {
               vi: 'Là sưu tầm đồng hồ cổ.',
               en: 'Collecting old clocks.'

@@ -26,8 +26,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: '{見|み}つけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tìm thấy, tìm ra',
-        en: 'to find'
+        vi: 'tìm thấy, tìm ra [仕事を～: việc làm]',
+        en: 'to find [仕事を～: a job]'
       }
     },
     {
@@ -731,7 +731,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{今|こ}{年|とし}からたばこを',
+          before: '{今年|ことし}からたばこを',
           answer: '{吸|す}わない',
           after: 'つもりです。',
           distractors: ['{吸|す}いない', '{吸|す}わなく', '{吸|す}わないで'],

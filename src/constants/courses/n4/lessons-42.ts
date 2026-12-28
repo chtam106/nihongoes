@@ -162,7 +162,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: 'ミキサー',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'mixer - máy xay',
+        vi: 'mixer - máy xay sinh tố',
         en: 'blender'
       }
     },
@@ -234,7 +234,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{体|たい}{温|おん}{計|けい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nhiệt kế',
+        vi: 'nhiệt kế (đo nhiệt độ cơ thể)',
         en: 'thermometer (for body temperature)'
       }
     },
@@ -307,7 +307,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{広|ひろ}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'phổ cập, nhân rộng, mở rộng',
+        vi: 'phổ biến rộng rãi, truyền bá',
         en: 'to spread, to make widely known'
       }
     },
@@ -332,8 +332,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{注|そそ}ぎます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổ vào',
-        en: 'to pour'
+        vi: 'rót, đổ vào (nước nóng, trà, ...)',
+        en: 'to pour (hot water, tea, ...)'
       }
     }
   ],
@@ -518,8 +518,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         en: 'Purpose (〜ために)'
       },
       explanation: {
-        vi: 'V thể nguyên dạng hoặc N の ＋ ために nói mục đích: "để ~".\nN の ために còn có nghĩa "vì N, cho N", tức là vì lợi ích của N: {家|か}{族|ぞく}の ために (vì gia đình).\nKhác với ように (bài 36):\n- Trước ために là việc mình chủ ý làm: {店|みせ}を {持|も}つ ために (để mở cửa hàng, đó là mục tiêu mình đặt ra).\n- Trước ように là điều mình không tự quyết được, nên hay dùng thể khả năng hoặc thể ない: {店|みせ}が {持|も}てる ように (để có được cửa hàng, mình mong đến lúc đó).\nなります dùng được với cả hai: {弁|べん}{護|ご}{士|し}に なる ために (để trở thành luật sư), {日|に}{本|ほん}{語|ご}が {上|じょう}{手|ず}に なる ように (để giỏi tiếng Nhật).',
-        en: 'V (dictionary form) or N の ＋ ために gives a purpose: "in order to ~".\nN の ために can also mean "for N", for the good of N: {家|か}{族|ぞく}の ために (for my family).\nHow it differs from ように (Lesson 36):\n- Before ために comes something you do on purpose: {店|みせ}を {持|も}つ ために (to open a shop, a goal you set yourself).\n- Before ように comes something you cannot simply decide, so it is often the potential form or the ない form: {店|みせ}が {持|も}てる ように (so that I can have a shop, a situation you hope to reach).\nなります works with both: {弁|べん}{護|ご}{士|し}に なる ために (to become a lawyer), {日|に}{本|ほん}{語|ご}が {上|じょう}{手|ず}に なる ように (so that my Japanese gets better).'
+        vi: 'V thể nguyên dạng hoặc N の ＋ ために nói mục đích: "để ~".\nN の ために còn có nghĩa "vì N, cho N", tức là vì lợi ích của N: {家|か}{族|ぞく}の ために (vì gia đình).\nKhác với ように (bài 36):\n- Trước ために là việc mình chủ ý làm: {店|みせ}を {持|も}つ ために (để mở cửa hàng, đó là mục tiêu mình đặt ra).\n- Trước ように là điều mình không tự quyết được, nên hay dùng thể khả năng hoặc thể ない: {店|みせ}が {持|も}てる ように (để có được cửa hàng, mình mong đến lúc đó).\nなります dùng được với cả hai: {弁|べん}{護|ご}{士|し}に なる ために (để trở thành luật sư), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (để giỏi tiếng Nhật).',
+        en: 'V (dictionary form) or N の ＋ ために gives a purpose: "in order to ~".\nN の ために can also mean "for N", for the good of N: {家|か}{族|ぞく}の ために (for my family).\nHow it differs from ように (Lesson 36):\n- Before ために comes something you do on purpose: {店|みせ}を {持|も}つ ために (to open a shop, a goal you set yourself).\n- Before ように comes something you cannot simply decide, so it is often the potential form or the ない form: {店|みせ}が {持|も}てる ように (so that I can have a shop, a situation you hope to reach).\nなります works with both: {弁|べん}{護|ご}{士|し}に なる ために (to become a lawyer), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (so that my Japanese gets better).'
       },
 
       examples: [
@@ -603,7 +603,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'この{部|へ}{屋|や}は{会|かい}{議|ぎ}に{使|つか}います。',
+          ja: 'この{部屋|へや}は{会|かい}{議|ぎ}に{使|つか}います。',
           meaning: {
             vi: 'Căn phòng này dùng để họp.',
             en: 'This room is used for meetings.'

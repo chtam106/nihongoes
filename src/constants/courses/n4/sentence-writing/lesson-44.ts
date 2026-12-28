@@ -49,7 +49,7 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Vì có khách đến nên hãy dọn phòng cho sạch.',
             en: "We're having guests, so please make the room clean."
           },
-          ja: 'お{客|きゃく}さんが{来|き}ますから、{部|へ}{屋|や}をきれいにしてください。'
+          ja: 'お{客|きゃく}さんが{来|き}ますから、{部屋|へや}をきれいにしてください。'
         },
         {
           prompt: {
@@ -68,7 +68,7 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Tôi chọn phòng đơn.',
             en: "I'll take a single room."
           },
-          ja: '{部|へ}{屋|や}はシングルにします。'
+          ja: '{部屋|へや}はシングルにします。'
         },
         {
           prompt: {

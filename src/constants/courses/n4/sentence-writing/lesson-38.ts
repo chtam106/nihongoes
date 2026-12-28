@@ -18,7 +18,7 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Nằm viện một mình thật vất vả.',
             en: 'Being in the hospital alone is hard.'
           },
-          ja: '{一|ひと}{人|り}で{入|にゅう}{院|いん}するのは{大|たい}{変|へん}です。'
+          ja: '{一人|ひとり}で{入|にゅう}{院|いん}するのは{大|たい}{変|へん}です。'
         }
       ]
     },
@@ -31,7 +31,7 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Chị tôi nấu ăn giỏi.',
             en: 'My older sister is good at cooking.'
           },
-          ja: '{姉|あね}は{料|りょう}{理|り}を{作|つく}るのが{上|じょう}{手|ず}です。'
+          ja: '{姉|あね}は{料|りょう}{理|り}を{作|つく}るのが{上手|じょうず}です。'
         },
         {
           prompt: {

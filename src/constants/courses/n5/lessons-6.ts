@@ -175,7 +175,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{果|くだ}{物|もの}',
+      word: '{果物|くだもの}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'hoa quả, trái cây',
@@ -1034,7 +1034,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{果|くだ}{物|もの}を{買|か}います。',
+            ja: '{果物|くだもの}を{買|か}います。',
             meaning: {
               vi: 'Tôi mua hoa quả.',
               en: "I'll buy some fruit."

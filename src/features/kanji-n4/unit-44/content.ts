@@ -42,11 +42,11 @@ const words = {
   medicine: w('{薬|くすり}', 'thuốc (chữa bệnh)', 'medicine'),
   painful: w('{痛|いた}い', 'đau', 'painful, to hurt'),
   heal: w('{治|なお}ります', 'khỏi (bệnh)', 'to get well, to heal'),
-  sleep: w('{眠|ねむ}ります', 'ngủ', 'to sleep'),
+  sleep: w('{眠|ねむ}ります', 'ngủ, chìm vào giấc ngủ', 'to sleep, to fall asleep'),
   westernFood: w('{洋|よう}{食|しょく}', 'món ăn kiểu Tây', 'Western food'),
   thick: w('{厚|あつ}い', 'dày (sách, vải, ...)', 'thick (a book, cloth, ...)'),
   thin: w('{薄|うす}い', 'mỏng; nhạt, loãng', 'thin; weak (coffee), light (a color)'),
-  fat: w('{太|ふと}い', 'to, dày (nét, sợi dây, thân cây, ...)', 'thick (a line, a rope, a tree)'),
+  fat: w('{太|ふと}い', 'to, đậm (nét, sợi dây, thân cây, ...)', 'thick (a line, a rope, a tree)'),
   quiet: w('{静|しず}かな', 'yên tĩnh', 'quiet'),
   cry: w('{泣|な}きます', 'khóc', 'to cry'),
   laugh: w('{笑|わら}います', 'cười', 'to laugh, to smile'),
@@ -55,7 +55,7 @@ const words = {
     'vỡ (cốc, đĩa, cửa kính, ...)',
     'to break (a cup, a plate, a window, ...)'
   ),
-  times: w('〜{倍|ばい}', 'gấp ～ lần', '～ times as much'),
+  times: w('〜{倍|ばい}', 'gấp ~ lần', '~ times as much'),
   air: w('{空|くう}{気|き}', 'không khí', 'air'),
   safe: w('{安|あん}{全|ぜん}な', 'an toàn', 'safe'),
   happen: w(
@@ -79,8 +79,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         'なおります is written with 治 (Unit 42) for an illness and with 直 (Unit 41) for a broken thing: かぜが治ります, 時計が直ります.'
       ),
       b(
-        '寝ます (Bài 16) là đi ngủ, nằm xuống giường. 眠ります là ngủ say. Nằm mà không ngủ được là 眠れません.',
-        '寝ます (Unit 16) is to go to bed. 眠ります is to be asleep. When you are in bed but cannot sleep, that is 眠れません.'
+        '寝ます (Bài 16) là đi ngủ, nằm xuống giường. 眠ります là ngủ, chìm vào giấc ngủ. Nằm mà không ngủ được là 眠れません.',
+        '寝ます (Unit 16) is to go to bed. 眠ります is to sleep, to fall asleep. When you are in bed but cannot sleep, that is 眠れません.'
       )
     ]
   },

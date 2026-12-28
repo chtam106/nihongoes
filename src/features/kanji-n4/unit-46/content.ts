@@ -547,7 +547,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '（　　）は{料|りょう}{理|り}が{上|じょう}{手|ず}です。',
+    ja: '（　　）は{料|りょう}{理|り}が{上手|じょうず}です。',
     choices: ['彼', '波', '役'],
     answer: '彼',
     word: words.he,
@@ -852,7 +852,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.graduate],
     extraWords: [
       w('{授|じゅ}{業|ぎょう}', 'giờ học, tiết học', 'class, lesson'),
-      w('{工|こう}{業|ぎょう}', 'công nghiệp', 'industry')
+      w('{工|こう}{業|ぎょう}', 'công nghiệp', 'manufacturing industry')
     ]
   },
   {

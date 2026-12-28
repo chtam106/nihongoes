@@ -567,7 +567,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「この{部|へ}{屋|や}に{入|はい}ってもいいですか？」「ええ、',
+          before: '「この{部屋|へや}に{入|はい}ってもいいですか？」「ええ、',
           answer: 'いいですよ',
           after: '。」',
           distractors: ['いけません', 'いいですか', 'だめです'],
@@ -678,7 +678,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この{部|へ}{屋|や}に{入|はい}っては',
+          before: 'この{部屋|へや}に{入|はい}っては',
           answer: 'いけません',
           after: '。',
           distractors: ['いいです', 'いいですか', 'いけませんか'],
@@ -713,7 +713,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'この{部|へ}{屋|や}に{入|はい}ってはいけません。',
+          ja: 'この{部屋|へや}に{入|はい}ってはいけません。',
           meaning: {
             vi: 'Không được vào phòng này.',
             en: 'You must not go into this room.'

@@ -39,14 +39,14 @@ export type Unit20Scene<T = string> = {
 };
 
 const words = {
-  room: w('{部|へ}{屋|や}', 'căn phòng', 'room'),
+  room: w('{部屋|へや}', 'căn phòng', 'room'),
   classroom: w('{教|きょう}{室|しつ}', 'phòng học', 'classroom'),
   window: w('{窓|まど}', 'cửa sổ', 'window'),
   bookstore: w('{本|ほん}{屋|や}', 'hiệu sách', 'bookstore'),
   bakery: w('パン{屋|や}', 'tiệm bánh mì', 'bakery'),
   florist: w('{花|はな}{屋|や}', 'hiệu hoa', 'flower shop'),
-  open: w('{開|あ}けます', 'mở (cửa, cửa sổ)', 'to open (a door, a window)'),
-  close: w('{閉|し}めます', 'đóng (cửa, cửa sổ)', 'to close (a door, a window)'),
+  open: w('{開|あ}けます', 'mở (cửa, cửa sổ, ...)', 'to open (a door, a window, ...)'),
+  close: w('{閉|し}めます', 'đóng (cửa, cửa sổ, ...)', 'to close (a door, a window, ...)'),
   walk: w('{歩|ある}きます', 'đi bộ', 'to walk'),
   arrive: w('{着|つ}きます', 'đến nơi, tới nơi', 'to arrive'),
   song: w('{歌|うた}', 'bài hát', 'song'),
@@ -175,7 +175,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'この__{教|きょう}{室|しつ}__の{隣|となり}に、{先|せん}{生|せい}の__{部|へ}{屋|や}__があります。',
+      ja: 'この__{教|きょう}{室|しつ}__の{隣|となり}に、{先|せん}{生|せい}の__{部屋|へや}__があります。',
       meaning: b(
         'Bên cạnh phòng học này là phòng của thầy.',
         "The teacher's room is next to this classroom."

@@ -37,7 +37,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Chậm nhất là thứ bảy tôi sẽ dọn xong phòng.',
             en: "I'll finish tidying my room by Saturday."
           },
-          ja: '{土|ど}{曜|よう}{日|び}までに{部|へ}{屋|や}を{片|かた}づけてしまいます。'
+          ja: '{土|ど}{曜|よう}{日|び}までに{部屋|へや}を{片|かた}づけてしまいます。'
         }
       ]
     },
@@ -46,7 +46,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Nếu mất ví thì hãy đến đồn cảnh sát ngay.',
+            vi: 'Nếu mất ví thì hãy đến bốt cảnh sát ngay.',
             en: 'If you lose your wallet, please go to the police box right away.'
           },
           ja: '{財|さい}{布|ふ}を{無|な}くしたら、すぐ{交|こう}{番|ばん}に{行|い}ってください。'
@@ -84,7 +84,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Ôi, may quá. Tìm thấy ở đồn cảnh sát rồi.',
+            vi: 'Ôi, may quá. Tìm thấy ở bốt cảnh sát rồi.',
             en: 'Oh, thank goodness. I found it at the police box.'
           },
           ja: 'ああ、よかった。{交|こう}{番|ばん}にありました。'
@@ -94,7 +94,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Anh/Chị tìm thấy kính ở đâu thế?',
             en: 'Where did you find your glasses?'
           },
-          ja: '{眼|め}{鏡|がね}はどこにありましたか？'
+          ja: '{眼鏡|めがね}はどこにありましたか？'
         }
       ]
     },
@@ -110,7 +110,7 @@ export const n4Lesson29SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Có chỗ nào có đồn cảnh sát không? (dùng どこか)',
+            vi: 'Có chỗ nào có bốt cảnh sát không? (dùng どこか)',
             en: 'Is there a police box somewhere? (use どこか)'
           },
           ja: 'どこかに{交|こう}{番|ばん}がありますか？'

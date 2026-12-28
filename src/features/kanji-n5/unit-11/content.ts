@@ -54,7 +54,7 @@ const words = {
   stamp: w('{切|きっ}{手|て}', 'tem thư', 'postage stamp'),
   fiftyYenStamp: w('{５０|ごじゅう}{円|えん}{切|きっ}{手|て}', 'tem 50 yên', '50-yen stamp'),
   kind: w(
-    '{親|しん}{切|せつ} [な]',
+    '{親|しん}{切|せつ}な',
     'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
     'kind, considerate (not used for your own family)'
   ),
@@ -436,7 +436,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('佐藤'),
-      ja: '{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}ですね。どこで__{勉|べん}{強|きょう}しました__か？',
+      ja: '{日|に}{本|ほん}{語|ご}が{上手|じょうず}ですね。どこで__{勉|べん}{強|きょう}しました__か？',
       meaning: b(
         'Anh giỏi tiếng Nhật quá. Anh học ở đâu thế?',
         'Your Japanese is very good. Where did you study?'
@@ -551,7 +551,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: 'ダンスが{下|へ}{手|た}ですから、{上|じょう}{手|ず}な{人|ひと}に（　　）。',
+    ja: 'ダンスが{下手|へた}ですから、{上手|じょうず}な{人|ひと}に（　　）。',
     choices: ['教えます', '習います', '貸します'],
     answer: '習います',
     word: words.learn,
@@ -882,7 +882,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['りょ'],
     words: [words.trip, words.travel],
-    extraWords: [w('{旅|りょ}{館|かん}', 'nhà trọ kiểu Nhật', 'ryokan (traditional Japanese inn)')]
+    extraWords: [
+      w('{旅|りょ}{館|かん}', 'nhà khách kiểu Nhật truyền thống', 'traditional Japanese-style inn')
+    ]
   },
   {
     char: '教',

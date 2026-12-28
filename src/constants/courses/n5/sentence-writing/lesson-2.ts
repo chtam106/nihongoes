@@ -127,7 +127,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Đây là quà. Anh/Chị nhận nhé. (dùng どうぞ)',
             en: 'This is a souvenir. Please take it. (use どうぞ)'
           },
-          ja: 'これはお{土|み}{産|やげ}です。どうぞ。'
+          ja: 'これはお{土産|みやげ}です。どうぞ。'
         },
         {
           prompt: {

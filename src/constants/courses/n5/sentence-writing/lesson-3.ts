@@ -75,7 +75,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Đồng hồ đó của nước nào? (dùng どこのですか) ...Hàng Mỹ.',
             en: 'What country is that watch from? (near the listener, use どこのですか) ...It is an American one.'
           },
-          ja: 'その{時|と}{計|けい}はどこのですか？……アメリカのです。'
+          ja: 'その{時計|とけい}はどこのですか？……アメリカのです。'
         }
       ]
     },

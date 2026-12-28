@@ -497,7 +497,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.electricity
   },
   {
-    ja: '{隣|となり}の{部|へ}{屋|や}の{人|ひと}はとても__親切__です。',
+    ja: '{隣|となり}の{部屋|へや}の{人|ひと}はとても__親切__です。',
     meaning: b('Người ở phòng bên cạnh rất tốt bụng.', 'The person in the next room is very kind.'),
     choices: ['たいせつ', 'しんせつ', 'しんきり'],
     answer: 'しんせつ',

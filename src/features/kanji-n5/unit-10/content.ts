@@ -46,8 +46,12 @@ const words = {
   movie: w('{映|えい}{画|が}', 'phim, điện ảnh', 'movie, film'),
   americanMovie: w('アメリカ{映|えい}{画|が}', 'phim Mỹ', 'American movie'),
   shop: w('{店|みせ}', 'cửa hàng, tiệm, quán', 'shop, store, small restaurant'),
-  expensiveShop: w('{高|たか}い{店|みせ}', 'cửa hàng đắt, quán đắt', 'expensive shop'),
-  cheapShop: w('{安|やす}い{店|みせ}', 'cửa hàng rẻ, quán rẻ', 'cheap shop'),
+  expensiveShop: w(
+    '{高|たか}い{店|みせ}',
+    'cửa hàng đắt, quán đắt',
+    'expensive shop, expensive restaurant'
+  ),
+  cheapShop: w('{安|やす}い{店|みせ}', 'cửa hàng rẻ, quán rẻ', 'cheap shop, cheap restaurant'),
   cafe: w('{喫|きっ}{茶|さ}{店|てん}', 'quán giải khát, quán cà phê', 'coffee shop, cafe'),
   english: w('{英|えい}{語|ご}', 'tiếng Anh', 'English (language)'),
   chinese: w('{中|ちゅう}{国|ごく}{語|ご}', 'tiếng Trung Quốc', 'Chinese (language)'),
@@ -59,32 +63,32 @@ const shops: Shop<Bilingual>[] = [
   {
     sign: 'お茶',
     word: 'お{茶|ちゃ}',
-    meaning: b('tiệm trà', 'tea shop')
+    meaning: b('trà', 'tea')
   },
   {
     sign: '酒',
     word: '{酒|さけ}',
-    meaning: b('tiệm rượu', 'liquor store')
+    meaning: b('rượu', 'alcohol')
   },
   {
     sign: '紙',
     word: '{紙|かみ}',
-    meaning: b('tiệm giấy', 'paper shop')
+    meaning: b('giấy', 'paper')
   },
   {
     sign: '写真',
     word: '{写|しゃ}{真|しん}',
-    meaning: b('tiệm chụp ảnh', 'photo studio')
+    meaning: b('ảnh chụp', 'photograph')
   },
   {
     sign: '映画',
     word: '{映|えい}{画|が}',
-    meaning: b('rạp chiếu phim', 'movie theater')
+    meaning: b('phim', 'movie')
   },
   {
     sign: '英語',
     word: '{英|えい}{語|ご}',
-    meaning: b('lớp tiếng Anh', 'English school')
+    meaning: b('tiếng Anh', 'English')
   }
 ];
 
@@ -483,7 +487,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.paper
   },
   {
-    ja: 'ワンさんは__日本語__が{上|じょう}{手|ず}です。',
+    ja: 'ワンさんは__日本語__が{上手|じょうず}です。',
     meaning: b('Anh Wang giỏi tiếng Nhật.', 'Mr. Wang is good at Japanese.'),
     choices: ['にほんご', 'にほんわ', 'にちほんご'],
     answer: 'にほんご',

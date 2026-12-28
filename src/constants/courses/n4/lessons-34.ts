@@ -58,7 +58,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{見|み}つかります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tìm thấy [かぎが～: chìa khóa]',
+        vi: 'được tìm thấy [かぎが～: chìa khóa]',
         en: 'to be found [かぎが～: a key]'
       }
     },
@@ -291,8 +291,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{材|ざい}{料|りょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nguyên liệu',
-        en: 'ingredients, materials'
+        vi: 'nguyên liệu, vật liệu (để nấu ăn, làm đồ, ...)',
+        en: 'ingredients, materials (for cooking, making things, ...)'
       }
     },
     {
@@ -307,7 +307,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '～グラム',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'gam (đơn vị khối lượng)',
+        vi: '~ gam (đơn vị khối lượng)',
         en: '~ grams (unit of weight)'
       }
     },
@@ -315,8 +315,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '～{個|こ}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'cái (đếm vật nhỏ)',
-        en: 'counter for small objects'
+        vi: 'đơn vị đếm vật nhỏ (trứng, táo, ...)',
+        en: 'counter for small objects (eggs, apples, ...)'
       }
     },
     {
@@ -680,7 +680,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         {
           before: '{新|あたら}しいのを',
           answer: '{買|か}った',
-          after: 'あとで、なくした{時|と}{計|けい}が{見|み}つかりました。',
+          after: 'あとで、なくした{時計|とけい}が{見|み}つかりました。',
           distractors: ['{買|か}う', '{買|か}って', '{買|か}わない'],
           meaning: {
             vi: 'Sau khi mua cái mới thì tôi lại tìm thấy cái đồng hồ bị mất.',
@@ -715,7 +715,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{新|あたら}しいのを{買|か}ったあとで、なくした{時|と}{計|けい}が{見|み}つかりました。',
+          ja: '{新|あたら}しいのを{買|か}ったあとで、なくした{時計|とけい}が{見|み}つかりました。',
           meaning: {
             vi: 'Sau khi mua cái mới thì tôi tìm thấy đồng hồ đã mất.',
             en: 'After buying a new one, I found the watch I had lost.'

@@ -72,7 +72,11 @@ const words = {
   underwear: w('{下|した}{着|ぎ}', 'đồ lót', 'underwear'),
   music: w('{音|おん}{楽|がく}', 'âm nhạc', 'music'),
   fun: w('{楽|たの}しい', 'vui', 'fun, enjoyable'),
-  hold: w('{持|も}ちます', 'mang, cầm', 'to hold, to carry'),
+  hold: w(
+    '{持|も}ちます',
+    'cầm, mang, xách (hành lý, túi, ...)',
+    'to hold, to carry (luggage, a bag, ...)'
+  ),
   have: w('{持|も}っています', 'có, đang mang theo', 'to have, to own, to have with you')
 };
 
@@ -726,7 +730,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['かん'],
     words: [words.library, words.movieTheater],
     extraWords: [
-      w('{旅|りょ}{館|かん}', 'nhà trọ kiểu Nhật', 'Japanese-style inn'),
+      w('{旅|りょ}{館|かん}', 'nhà khách kiểu Nhật truyền thống', 'traditional Japanese-style inn'),
       w('{美|び}{術|じゅつ}{館|かん}', 'bảo tàng mỹ thuật', 'art museum')
     ]
   },
