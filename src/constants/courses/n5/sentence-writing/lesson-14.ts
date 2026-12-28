@@ -8,14 +8,14 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Trời nóng nên anh mở cửa sổ ra nhé.',
+            vi: 'Trời nóng nên anh/chị mở cửa sổ ra nhé.',
             en: "It's hot, so please open the window."
           },
           ja: '{暑|あつ}いですから、{窓|まど}を{開|あ}けてください。'
         },
         {
           prompt: {
-            vi: 'Không có thời gian đâu. Anh nhanh lên nhé.',
+            vi: 'Không có thời gian đâu. Anh/Chị nhanh lên nhé.',
             en: "There's no time. Please hurry."
           },
           ja: '{時|じ}{間|かん}がありません。{急|いそ}いでください。'
@@ -27,14 +27,14 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh đang làm gì vậy? ...Tôi đang xem phim.',
+            vi: 'Bạn đang làm gì vậy? ...Tôi đang xem phim.',
             en: "What are you doing? ...I'm watching a movie."
           },
           ja: '{何|なに}をしていますか？……{映|えい}{画|が}を{見|み}ています。'
         },
         {
           prompt: {
-            vi: 'Anh Tanaka không nghỉ. Anh ấy đang làm việc.',
+            vi: 'Anh Tanaka không phải đang nghỉ đâu. Anh ấy đang làm việc.',
             en: "Mr. Tanaka isn't taking a break. He's working."
           },
           ja: '{田|た}{中|なか}さんは{休|やす}んでいません。{働|はたら}いています。'
@@ -53,7 +53,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi bật điều hòa nhé?',
+            vi: 'Để tôi bật điều hòa nhé?',
             en: 'Shall I turn on the air conditioner?'
           },
           ja: 'エアコンをつけましょうか？'
@@ -72,7 +72,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'À, tàu điện đến rồi.',
+            vi: 'A, tàu điện đến rồi.',
             en: 'Oh, the train is here. (use 来ました)'
           },
           ja: 'あ、{電|でん}{車|しゃ}が{来|き}ました。'
@@ -84,14 +84,14 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Xin lỗi, anh lấy giúp tôi lọ muối với.',
+            vi: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối với.',
             en: 'Excuse me, please pass the salt.'
           },
           ja: 'すみませんが、{塩|しお}を{取|と}ってください。'
         },
         {
           prompt: {
-            vi: 'Xin lỗi, anh cho tôi biết địa chỉ của khách sạn với.',
+            vi: 'Xin lỗi, anh/chị cho tôi biết địa chỉ của khách sạn với.',
             en: 'Excuse me, please tell me the address of the hotel.'
           },
           ja: 'すみませんが、ホテルの{住|じゅう}{所|しょ}を{教|おし}えてください。'
@@ -102,17 +102,17 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Nào (thúc giục, khuyến khích)',
-        en: 'Come on, now then (urging or encouraging someone)'
+        vi: 'Nào, mình đi thôi.',
+        en: "Come on, let's go."
       },
-      ja: 'さあ。'
+      ja: 'さあ、{行|い}きましょう。'
     },
     {
       prompt: {
-        vi: 'Ơ? (ngạc nhiên khi thấy điều lạ)',
-        en: 'Huh? (surprise at something odd)'
+        vi: 'Ơ? Không thấy anh Tanaka đâu nhỉ.',
+        en: "Huh? Mr. Tanaka isn't here. (use が, ね)"
       },
-      ja: 'あれ？'
+      ja: 'あれ？{田|た}{中|なか}さんがいませんね。'
     },
     {
       prompt: {
