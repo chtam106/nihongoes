@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 44 (〜すぎます, 〜やすい/にくい, Nを Adj く/に します, Nに します). */
+/** Minna no Nihongo Shokyu II - Lesson 44 (〜すぎます, 〜やすい / にくい, N1 を 〜く / 〜に します, N に します). */
 export const n4Lesson44: Lesson<Bilingual> = {
   id: 'lesson-44',
   number: 44,
@@ -10,8 +10,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
     en: 'I ate too much cake'
   },
   focus: {
-    vi: 'Nói quá mức với 〜すぎます, mô tả dễ/khó với 〜やすい/にくい, thay đổi đối tượng với Nを Adj く/に します, và nói lựa chọn với Nに します.',
-    en: 'Say that something is too much with 〜すぎます, describe what is easy or hard to do with 〜やすい/にくい, change something with Nを Adj く/に します, and state a choice with Nに します.'
+    vi: 'Nói quá mức với 〜すぎます, nói dễ hay khó với 〜やすい / 〜にくい, nói làm cho thứ gì đó thay đổi với 〜く / 〜に します, và nói lựa chọn với N に します.',
+    en: 'Say that something is too much with 〜すぎます, describe what is easy or hard to do with 〜やすい / 〜にくい, say that you change something with 〜く / 〜に します, and state a choice with N に します.'
   },
   vocab: [
     {
@@ -31,20 +31,12 @@ export const n4Lesson44: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{眠|ねむ}ります',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'ngủ',
-        en: 'to sleep'
-      }
-    },
-    {
       word: '{乾|かわ}きます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'khô [áo sơ mi ~]',
-        en: 'to dry [a shirt ~]'
+        vi: 'khô [シャツが～: áo sơ mi khô]',
+        en: 'to dry [シャツが～: a shirt dries]'
       }
     },
     {
@@ -52,8 +44,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'ướt [áo sơ mi ~]',
-        en: 'to get wet [a shirt ~]'
+        vi: 'ướt [シャツが～: áo sơ mi ướt]',
+        en: 'to get wet [シャツが～: a shirt gets wet]'
       }
     },
     {
@@ -62,14 +54,6 @@ export const n4Lesson44: Lesson<Bilingual> = {
       meaning: {
         vi: 'bị trượt, trượt chân',
         en: 'to slip'
-      }
-    },
-    {
-      word: '{起|お}きます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'xảy ra [tai nạn ~]',
-        en: 'to happen [an accident ~]'
       }
     },
     {
@@ -86,14 +70,6 @@ export const n4Lesson44: Lesson<Bilingual> = {
       meaning: {
         vi: 'an toàn',
         en: 'safe'
-      }
-    },
-    {
-      word: '{危|き}{険|けん} [な]',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'nguy hiểm',
-        en: 'dangerous'
       }
     },
     {
@@ -116,24 +92,24 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: '{厚|あつ}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'dày (sách, vải)',
-        en: 'thick (books, cloth)'
+        vi: 'dày (sách, vải, chăn, ...)',
+        en: 'thick (books, cloth, blankets, ...)'
       }
     },
     {
       word: '{太|ふと}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'to, dày (nét, vật)',
-        en: 'thick, fat (lines, objects)'
+        vi: 'to, đậm (đường kẻ, nét chữ, sợi dây, ...)',
+        en: 'thick, bold (lines, handwriting, strings, ...)'
       }
     },
     {
       word: '{細|ほそ}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'mảnh, mỏng (nét, vật)',
-        en: 'thin, slender (lines, objects)'
+        vi: 'mảnh, nhỏ (đường kẻ, nét chữ, sợi dây, ...)',
+        en: 'thin, fine (lines, handwriting, strings, ...)'
       }
     },
     {
@@ -172,16 +148,16 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: 'おかず',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'thức ăn phụ, món ăn kèm cơm',
-        en: 'side dish (eaten with rice)'
+        vi: 'món ăn với cơm (thịt, cá, rau, ...)',
+        en: 'dish eaten with rice (meat, fish, vegetables, ...)'
       }
     },
     {
       word: '{量|りょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lượng, số lượng',
-        en: 'amount, quantity'
+        vi: 'lượng (muối, nước, cơm, ...)',
+        en: 'amount (of salt, water, rice, ...)'
       }
     },
     {
@@ -204,8 +180,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: 'ツイン',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'twin - phòng đôi',
-        en: 'twin room'
+        vi: 'twin - phòng đôi (có hai giường đơn)',
+        en: 'twin room (with two single beds)'
       }
     },
     {
@@ -228,16 +204,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: '{嫌|いや}がります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ghét, không thích',
-        en: 'to dislike, to show dislike'
-      }
-    },
-    {
-      word: 'また',
-      partOfSpeech: 'adverb',
-      meaning: {
-        vi: 'hơn nữa, lại',
-        en: 'moreover, again'
+        vi: 'tỏ ra khó chịu, không thích (nói về người khác)',
+        en: 'to show dislike (said of other people)'
       }
     },
     {
@@ -274,15 +242,6 @@ export const n4Lesson44: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{例|たと}えば',
-      partOfSpeech: 'adverb',
-      meaningPartOfSpeech: 'noun',
-      meaning: {
-        vi: 'ví dụ',
-        en: 'for example'
-      }
-    },
-    {
       word: '{別|わか}れます',
       partOfSpeech: 'verb',
       meaning: {
@@ -295,12 +254,12 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'những từ/cái này',
-        en: 'these (words, things)'
+        vi: 'những cái này, những điều này',
+        en: 'these, these things'
       }
     },
     {
-      word: '{縁|えん}{起|ぎ}が {悪|わる}い',
+      word: '{縁|えん}{起|ぎ}が{悪|わる}い',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'adjective',
       meaning: {
@@ -327,54 +286,44 @@ export const n4Lesson44: Lesson<Bilingual> = {
     },
     {
       word: 'ショート',
-      partOfSpeech: 'adjective',
-      meaningPartOfSpeech: 'verb',
+      partOfSpeech: 'noun',
       meaning: {
-        vi: 'short - ngắn (tóc)',
-        en: 'short (hair)'
+        vi: 'short - kiểu tóc ngắn',
+        en: 'short hairstyle'
       }
     }
   ],
   phrases: [
     {
-      word: 'どう なさいますか。',
+      word: 'どうなさいますか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Chị muốn làm gì?',
-        en: 'What would you like to have done?'
+        vi: 'Anh/Chị muốn làm tóc thế nào ạ? (thợ làm tóc hỏi khách)',
+        en: 'What would you like to have done? (hairdresser to a customer)'
       }
     },
     {
-      word: 'どういう ふうに なさいますか。',
+      word: 'どういうふうになさいますか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Chị muốn cắt như thế nào?',
-        en: 'How would you like it cut?'
+        vi: 'Anh/Chị muốn cắt kiểu như thế nào ạ? (thợ cắt tóc hỏi khách)',
+        en: 'How would you like it cut? (hairdresser to a customer)'
       }
     },
     {
-      word: '～ みたい に して ください。',
+      word: '～みたいにしてください。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh hãy cắt như ~.',
-        en: 'Please cut it like ~.'
+        vi: 'Anh/Chị cắt giống ~ giúp tôi nhé. (nói với thợ cắt tóc)',
+        en: 'Please cut it like ~. (to a hairdresser)'
       }
     },
     {
-      word: 'これで よろしいでしょうか。',
+      word: 'これでよろしいでしょうか？',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Như thế này được chưa ạ?',
         en: 'Is this all right? (very polite)'
-      }
-    },
-    {
-      word: '［どうも］ お{疲|つか}れさまでした。',
-      partOfSpeech: 'expression',
-      speech: 'おつかれさまでした。',
-      meaning: {
-        vi: 'Xong rồi ạ, cảm ơn chị. (nhân viên nói với khách hàng)',
-        en: 'All done. Thank you. (staff to a customer)'
       }
     }
   ],
@@ -400,7 +349,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'stylist',
-          ja: 'いらっしゃいませ。{今日|きょう}は どう なさいますか。',
+          ja: 'いらっしゃいませ。{今日|きょう}はどうなさいますか？',
           meaning: {
             vi: 'Xin chào. Hôm nay chị muốn làm gì ạ?',
             en: 'Welcome. What would you like to have done today?'
@@ -408,7 +357,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lee',
-          ja: 'カットを お{願|ねが}い します。',
+          ja: 'カットをお{願|ねが}いします。',
           meaning: {
             vi: 'Cho tôi cắt tóc.',
             en: 'A haircut, please.'
@@ -416,7 +365,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: 'かしこまりました。まず シャンプーから どうぞ。',
+          ja: 'かしこまりました。まずシャンプーからどうぞ。',
           meaning: {
             vi: 'Vâng ạ. Trước tiên mời chị gội đầu.',
             en: "Certainly. Let's start with a shampoo. This way, please."
@@ -424,7 +373,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: 'どういう ふうに なさいますか。',
+          ja: 'どういうふうになさいますか？',
           meaning: {
             vi: 'Chị muốn cắt như thế nào ạ?',
             en: 'How would you like it cut?'
@@ -432,15 +381,15 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lee',
-          ja: 'ショートが {好|す}きです。この {写|しゃ}{真|しん}みたいに して ください。',
+          ja: 'ショートが{好|す}きです。この{写|しゃ}{真|しん}みたいにしてください。',
           meaning: {
-            vi: 'Tôi thích cắt ngắn. Anh hãy cắt như trong tấm ảnh này.',
+            vi: 'Tôi thích kiểu tóc ngắn. Chị cắt giống trong ảnh này giúp tôi nhé.',
             en: 'I like it short. Please cut it like in this photo.'
           }
         },
         {
           speakerId: 'stylist',
-          ja: 'いい スタイルですね。',
+          ja: 'いいスタイルですね。',
           meaning: {
             vi: 'Kiểu tóc đẹp đấy.',
             en: "That's a nice style."
@@ -448,7 +397,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: '{前|まえ}の {長|なが}さは これで よろしいでしょうか。',
+          ja: '{前|まえ}の{長|なが}さはこれでよろしいでしょうか？',
           meaning: {
             vi: 'Độ dài phía trước như thế này được chưa ạ?',
             en: 'Is this length all right in the front?'
@@ -456,7 +405,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lee',
-          ja: 'もう {少|すこ}し {短|みじか}く してください。',
+          ja: 'もう{少|すこ}し{短|みじか}くしてください。',
           meaning: {
             vi: 'Cắt ngắn thêm một chút nữa nhé.',
             en: 'Please cut it a little shorter.'
@@ -464,7 +413,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: 'できました。どうも お{疲|つか}れさまでした。',
+          ja: 'できました。どうもお{疲|つか}れさまでした。',
           meaning: {
             vi: 'Xong rồi ạ. Cảm ơn chị.',
             en: 'All done. Thank you.'
@@ -472,9 +421,9 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lee',
-          ja: 'ありがとう ございました。',
+          ja: 'ありがとうございました。',
           meaning: {
-            vi: 'Cảm ơn anh nhiều.',
+            vi: 'Cảm ơn chị nhiều.',
             en: 'Thank you very much.'
           }
         }
@@ -483,17 +432,17 @@ export const n4Lesson44: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'V-ます すぎます / Adj すぎます',
+      pattern: 'V-ます / Adj ＋ すぎます',
       flashcardSentences: [
         {
-          ja: 'この {靴|くつ}は {大|おお}きすぎます。',
+          ja: 'この{靴|くつ}は{大|おお}きすぎます。',
           meaning: {
             vi: 'Đôi giày này to quá.',
             en: 'These shoes are too big.'
           }
         },
         {
-          ja: 'ゆうべ お{酒|さけ}を {飲|の}みすぎました。',
+          ja: 'ゆうべお{酒|さけ}を{飲|の}みすぎました。',
           meaning: {
             vi: 'Tối qua tôi uống quá nhiều rượu.',
             en: 'I drank too much alcohol last night.'
@@ -502,7 +451,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'ゆうべ お{酒|さけ}を ',
+          before: 'ゆうべお{酒|さけ}を',
           answer: '{飲|の}み',
           after: 'すぎました。',
           distractors: ['{飲|の}む', '{飲|の}んで', '{飲|の}んだ'],
@@ -512,7 +461,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この セーターは ',
+          before: 'このセーターは',
           answer: '{大|おお}き',
           after: 'すぎます。',
           distractors: ['{大|おお}きい', '{大|おお}きく', '{大|おお}きな'],
@@ -522,12 +471,12 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{最|さい}{近|きん}の {車|くるま}は {操|そう}{作|さ}が {簡|かん}{単|たん}',
+          before: '{最|さい}{近|きん}の{車|くるま}は{操|そう}{作|さ}が{簡|かん}{単|たん}',
           answer: 'すぎて',
-          after: '、{運|うん}{転|てん}が おもしろくないです。',
+          after: '、{運|うん}{転|てん}がおもしろくないです。',
           distractors: ['なすぎて', 'すぎで', 'くすぎて'],
           meaning: {
-            vi: 'Xe ô tô gần đây thao tác đơn giản quá nên lái chẳng thú vị.',
+            vi: 'Ô tô gần đây thao tác đơn giản quá nên lái chẳng thú vị.',
             en: "Cars these days are too simple to operate, so driving isn't fun."
           }
         }
@@ -537,55 +486,97 @@ export const n4Lesson44: Lesson<Bilingual> = {
         en: 'Too much (〜すぎます)'
       },
       explanation: {
-        vi: 'Động từ thể ます + すぎます, tính từ い (bỏ い) + すぎます, hoặc tính từ な (bỏ な) + すぎます cho thấy hành động hoặc trạng thái vượt quá mức thích hợp, thường là điều không mong muốn.',
-        en: 'A verb in the ます form (without ます) + すぎます, an い-adjective (without い) + すぎます, or a な-adjective (without な) + すぎます shows that an action or a state goes beyond what is right. It is usually something you do not want.'
+        vi: '〜すぎます nói một việc hay một trạng thái quá mức cần thiết, nên thường mang ý không tốt.\n- Động từ: bỏ ます ({飲|の}みます → {飲|の}みすぎます).\n- Tính từ い: bỏ い ({大|おお}きい → {大|おお}きすぎます). Riêng いい thành よすぎます.\n- Tính từ な: bỏ な ({簡|かん}{単|たん}な → {簡|かん}{単|たん}すぎます).\nすぎます chia như động từ nhóm II: {飲|の}みすぎる, {飲|の}みすぎない, {飲|の}みすぎた, {飲|の}みすぎて.\nKhen "ngon quá" thì nói とても おいしいです, không dùng すぎます.',
+        en: '〜すぎます says that an action or a state goes beyond what is right, so it usually means something bad.\n- Verbs: drop ます ({飲|の}みます → {飲|の}みすぎます).\n- い-adjectives: drop い ({大|おお}きい → {大|おお}きすぎます). The exception is いい, which becomes よすぎます.\n- な-adjectives: drop な ({簡|かん}{単|たん}な → {簡|かん}{単|たん}すぎます).\nすぎます conjugates like a Group II verb: {飲|の}みすぎる, {飲|の}みすぎない, {飲|の}みすぎた, {飲|の}みすぎて.\nTo praise food as "so good", say とても おいしいです, not すぎます.'
       },
 
       examples: [
         {
-          ja: 'ゆうべ お{酒|さけ}を {飲|の}みすぎました。',
+          ja: 'ゆうべお{酒|さけ}を{飲|の}みすぎました。',
           meaning: {
             vi: 'Tối qua tôi uống quá nhiều rượu.',
             en: 'I drank too much alcohol last night.'
           }
         },
         {
-          ja: 'この セーターは {大|おお}きすぎます。',
+          ja: 'このセーターは{大|おお}きすぎます。',
           meaning: {
             vi: 'Cái áo len này rộng quá.',
             en: 'This sweater is too large.'
           }
         },
         {
-          ja: '{最|さい}{近|きん}の {車|くるま}は {操|そう}{作|さ}が {簡|かん}{単|たん}すぎて、{運|うん}{転|てん}が おもしろくないです。',
+          ja: '{最|さい}{近|きん}の{車|くるま}は{操|そう}{作|さ}が{簡|かん}{単|たん}すぎて、{運|うん}{転|てん}がおもしろくないです。',
           meaning: {
-            vi: 'Ô tô gần đây thao tác đơn giản quá, nên việc lái xe không thú vị.',
-            en: "Recent cars are too simple to operate, so driving them isn't interesting."
+            vi: 'Ô tô gần đây thao tác đơn giản quá nên lái chẳng thú vị.',
+            en: "Cars these days are too simple to operate, so driving isn't fun."
+          }
+        },
+        {
+          ja: 'いくら{好|す}きでも、{飲|の}みすぎると、{体|からだ}に{悪|わる}いですよ。',
+          meaning: {
+            vi: 'Dù thích đến mấy, uống nhiều quá cũng không tốt cho sức khỏe đâu.',
+            en: 'No matter how much you like it, drinking too much is bad for your health.'
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{泣|な}いているんですか？',
+            meaning: {
+              vi: 'Chị đang khóc à?',
+              en: 'Are you crying?'
+            },
+            dialogueGroup: 'qa-44-1-1',
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
+          },
+          {
+            ja: 'いいえ、{笑|わら}いすぎて、{涙|なみだ}が{出|で}たんです。',
+            meaning: {
+              vi: 'Không, tôi cười nhiều quá nên chảy cả nước mắt.',
+              en: 'No, I laughed so hard that tears came out.'
+            },
+            dialogueGroup: 'qa-44-1-1',
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
+          }
+        ]
+      }
     },
     {
-      pattern: 'V-ます やすい / V-ます にくい',
+      pattern: 'V-ます ＋ やすい / にくい',
       flashcardSentences: [
         {
-          ja: 'この ペンは {書|か}きやすいです。',
+          ja: 'このペンは{書|か}きやすいです。',
           meaning: {
             vi: 'Cây bút này dễ viết.',
             en: 'This pen is easy to write with.'
           }
         },
         {
-          ja: 'この コップは {割|わ}れやすいです。',
+          ja: 'このコップは{割|わ}れやすいです。',
           meaning: {
             vi: 'Cái cốc này dễ vỡ.',
             en: 'This glass breaks easily.'
+          }
+        },
+        {
+          ja: 'この{薬|くすり}は{飲|の}みにくいです。',
+          meaning: {
+            vi: 'Thuốc này khó uống.',
+            en: 'This medicine is hard to take.'
           }
         }
       ],
       clozes: [
         {
-          before: 'この パソコンは ',
+          before: 'このパソコンは',
           answer: '{使|つか}い',
           after: 'やすいです。',
           distractors: ['{使|つか}う', '{使|つか}って', '{使|つか}え'],
@@ -595,140 +586,120 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{白|しろ}い シャツは {汚|よご}れ',
-          answer: 'やすい',
-          after: 'です。',
-          distractors: ['にくい', 'たい', 'ながら'],
+          before: 'この{薬|くすり}は{砂|さ}{糖|とう}を{入|い}れると、{飲|の}み',
+          answer: 'やすく',
+          after: 'なりますよ。',
+          distractors: ['やすい', 'やすくて', 'やすいに'],
           meaning: {
-            vi: 'Áo sơ mi trắng dễ bẩn.',
-            en: 'White shirts get dirty easily.'
+            vi: 'Thuốc này cho thêm đường vào thì sẽ dễ uống đấy.',
+            en: 'This medicine gets easier to take if you add sugar.'
           }
         },
         {
-          before: 'この {本|ほん}は {字|じ}が {大|おお}きくて、',
-          answer: '{読|よ}み',
-          after: 'やすいです。',
-          distractors: ['{読|よ}む', '{読|よ}め', '{読|よ}んで'],
+          before: 'このコップは{割|わ}れ',
+          answer: 'にくくて',
+          after: '、{安|あん}{全|ぜん}ですよ。',
+          distractors: ['にくいて', 'にくいで', 'にくいくて'],
           meaning: {
-            vi: 'Cuốn sách này chữ to nên dễ đọc.',
-            en: "The print in this book is large, so it's easy to read."
+            vi: 'Cái cốc này khó vỡ nên an toàn đấy.',
+            en: "This glass doesn't break easily, so it's safe."
           }
         }
       ],
       title: {
-        vi: 'Dễ ~ (〜やすい)',
-        en: 'Easy to ~ (〜やすい)'
+        vi: 'Dễ ~, khó ~ (〜やすい, 〜にくい)',
+        en: 'Easy to ~, hard to ~ (〜やすい, 〜にくい)'
       },
       explanation: {
-        vi: 'Gốc ます + やすい: với động từ ý chí nghĩa "dễ làm", với động từ không ý chí nghĩa "dễ xảy ra". Chia như tính từ い.',
-        en: 'The ます stem + やすい: with verbs for things you do on purpose, it means "easy to do". With verbs for things that just happen, it means "happens easily". It conjugates like an い-adjective.'
+        vi: 'Bỏ ます rồi thêm やすい (dễ) hoặc にくい (khó): {使|つか}います → {使|つか}いやすい, {使|つか}いにくい.\n- Việc mình chủ động làm ({使|つか}います, {住|す}みます): làm việc đó dễ hay khó.\n- Việc tự xảy ra ({汚|よご}れます, {乾|かわ}きます): việc đó dễ hay khó xảy ra.\nやすい và にくい chia như tính từ い: {割|わ}れにくくて, {飲|の}みやすく なります.',
+        en: 'Drop ます and add やすい (easy) or にくい (hard): {使|つか}います → {使|つか}いやすい, {使|つか}いにくい.\n- Things you do on purpose ({使|つか}います, {住|す}みます): easy or hard to do.\n- Things that happen by themselves ({汚|よご}れます, {乾|かわ}きます): happen easily, or do not happen easily.\nやすい and にくい conjugate like い-adjectives: {割|わ}れにくくて, {飲|の}みやすく なります.'
       },
 
       examples: [
         {
-          ja: 'この パソコンは {使|つか}いやすいです。',
+          ja: 'このパソコンは{使|つか}いやすいです。',
           meaning: {
             vi: 'Cái máy vi tính này dễ sử dụng.',
             en: 'This computer is easy to use.'
           }
         },
         {
-          ja: '{白|しろ}い シャツは {汚|よご}れやすいです。',
-          meaning: {
-            vi: 'Áo sơ mi trắng dễ bẩn.',
-            en: 'White shirts get dirty easily.'
-          }
-        }
-      ]
-    },
-    {
-      pattern: 'V-ます にくい',
-      flashcardSentences: [
-        {
-          ja: 'この {薬|くすり}は {飲|の}みにくいです。',
-          meaning: {
-            vi: 'Thuốc này khó uống.',
-            en: 'This medicine is hard to take.'
-          }
-        }
-      ],
-      clozes: [
-        {
-          before: '{雨|あめ}の {日|ひ}は {洗|せん}{濯|たく}{物|もの}が {乾|かわ}き',
-          answer: 'にくい',
-          after: 'です。',
-          distractors: ['やすい', 'たい', 'ながら'],
-          meaning: {
-            vi: 'Ngày mưa quần áo giặt khó khô.',
-            en: "Laundry doesn't dry easily on rainy days."
-          }
-        },
-        {
-          before: 'この コップは {割|わ}れ',
-          answer: 'にくくて',
-          after: '、{安|あん}{全|ぜん}ですよ。',
-          distractors: ['にくいて', 'にくいで', 'にくく'],
-          meaning: {
-            vi: 'Cái cốc này khó vỡ nên an toàn đấy.',
-            en: "This glass doesn't break easily, so it's safe."
-          }
-        },
-        {
-          before: 'この {薬|くすり}は {苦|にが}くて ',
-          answer: '{飲|の}み',
-          after: 'にくいです。',
-          distractors: ['{飲|の}む', '{飲|の}んで', '{飲|の}め'],
-          meaning: {
-            vi: 'Thuốc này đắng nên khó uống.',
-            en: "This medicine is bitter, so it's hard to take."
-          }
-        }
-      ],
-      title: {
-        vi: 'Khó ~ (〜にくい)',
-        en: 'Hard to ~ (〜にくい)'
-      },
-      explanation: {
-        vi: 'Gốc ます + にくい: khó làm, hoặc khó xảy ra. Ví dụ: {読|よ}みます -> {読|よ}みにくい (khó đọc), {割|わ}れます -> {割|わ}れにくい (khó vỡ). Ngược với 〜やすい. Chia như tính từ い ({読|よ}みにくくて, {読|よ}みにくかった) và đứng được trước danh từ.',
-        en: 'The ます stem + にくい: hard to do, or does not happen easily. For example: {読|よ}みます -> {読|よ}みにくい (hard to read), {割|わ}れます -> {割|わ}れにくい (does not break easily). It is the opposite of 〜やすい. It conjugates like an い-adjective ({読|よ}みにくくて, {読|よ}みにくかった) and can go before a noun.'
-      },
-
-      examples: [
-        {
-          ja: '{東|とう}{京|きょう}は {住|す}みにくいです。',
+          ja: '{東|とう}{京|きょう}は{住|す}みにくいです。',
           meaning: {
             vi: 'Tokyo khó sống.',
             en: 'Tokyo is a hard place to live.'
           }
         },
         {
-          ja: '{雨|あめ}の {日|ひ}は {洗|せん}{濯|たく}{物|もの}が {乾|かわ}きにくいです。',
+          ja: '{白|しろ}いシャツは{汚|よご}れやすいです。',
+          meaning: {
+            vi: 'Áo sơ mi trắng dễ bẩn.',
+            en: 'White shirts get dirty easily.'
+          }
+        },
+        {
+          ja: '{雨|あめ}の{日|ひ}は{洗|せん}{濯|たく}{物|もの}が{乾|かわ}きにくいです。',
           meaning: {
             vi: 'Ngày mưa thì quần áo giặt khó khô.',
             en: "On rainy days, laundry doesn't dry easily."
           }
         },
         {
-          ja: 'この コップは {割|わ}れにくくて、{安|あん}{全|ぜん}ですよ。',
+          ja: 'この{薬|くすり}は{砂|さ}{糖|とう}を{入|い}れると、{飲|の}みやすくなりますよ。',
           meaning: {
-            vi: 'Cái cốc này khó vỡ nên an toàn lắm.',
-            en: "This glass is hard to break, so it's safe."
+            vi: 'Thuốc này cho thêm đường vào thì sẽ dễ uống đấy.',
+            en: 'This medicine gets easier to take if you add sugar.'
+          }
+        },
+        {
+          ja: 'このコップは{割|わ}れにくくて、{安|あん}{全|ぜん}ですよ。',
+          meaning: {
+            vi: 'Cái cốc này khó vỡ nên an toàn đấy.',
+            en: "This glass doesn't break easily, so it's safe."
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{田|いな}{舎|か}と{町|まち}とどちらが{住|す}みやすいですか？',
+            meaning: {
+              vi: 'Ở quê và ở phố, nơi nào dễ sống hơn?',
+              en: 'Which is easier to live in, the country or the city?'
+            },
+            dialogueGroup: 'qa-44-2-1',
+            speaker: {
+              name: 'マリア',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{田|いな}{舎|か}のほうが{住|す}みやすいです。{物|ぶっ}{価|か}も{安|やす}いし、{空|くう}{気|き}もきれいですから。',
+            meaning: {
+              vi: 'Ở quê dễ sống hơn. Giá cả rẻ mà không khí cũng trong lành.',
+              en: 'The country is easier to live in. Prices are low, and the air is clean too.'
+            },
+            dialogueGroup: 'qa-44-2-1',
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     },
     {
-      pattern: 'N を Adj く/に します',
+      pattern: 'N1 を い-adj-く / な-adj に / N2 に します',
       flashcardSentences: [
         {
-          ja: '{部|へ}{屋|や}を きれいに します。',
+          ja: '{部|へ}{屋|や}をきれいにします。',
           meaning: {
             vi: 'Tôi dọn phòng cho sạch sẽ.',
             en: "I'm going to clean up the room."
           }
         },
         {
-          ja: '{音|おと}を {小|ちい}さく して ください。',
+          ja: '{音|おと}を{小|ちい}さくしてください。',
           meaning: {
             vi: 'Hãy vặn nhỏ tiếng lại.',
             en: 'Please turn the sound down.'
@@ -737,9 +708,9 @@ export const n4Lesson44: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{音|おと}を ',
+          before: '{音|おと}を',
           answer: '{大|おお}きく',
-          after: ' して ください。',
+          after: 'してください。',
           distractors: ['{大|おお}きい', '{大|おお}きに', '{大|おお}きな'],
           meaning: {
             vi: 'Hãy vặn to âm thanh lên.',
@@ -747,9 +718,9 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{部|へ}{屋|や}を ',
+          before: '{部|へ}{屋|や}を',
           answer: 'きれいに',
-          after: ' します。',
+          after: 'します。',
           distractors: ['きれいく', 'きれいな', 'きれい'],
           meaning: {
             vi: 'Tôi dọn phòng cho sạch.',
@@ -757,9 +728,9 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{塩|しお}の {量|りょう}を {半|はん}{分|ぶん}',
+          before: '{塩|しお}の{量|りょう}を{半|はん}{分|ぶん}',
           answer: 'に',
-          after: ' しました。',
+          after: 'しました。',
           distractors: ['く', 'で', 'を'],
           meaning: {
             vi: 'Tôi đã giảm lượng muối xuống còn một nửa.',
@@ -768,43 +739,71 @@ export const n4Lesson44: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm cho ~ (N を Adj く/に します)',
-        en: 'Make something ~ (N を Adj く/に します)'
+        vi: 'Làm cho N1 thay đổi (〜く / 〜に します)',
+        en: 'Make N1 change (〜く / 〜に します)'
       },
       explanation: {
-        vi: 'Khác với 〜く/に なります (chủ thể tự thay đổi), N を tính từ い く します hoặc N を tính từ な に します là làm cho đối tượng thay đổi. N を N に します là đổi thành một mức, một số lượng nào đó.',
-        en: 'With 〜く/に なります, something changes by itself. With N を い-adjective (い -> く) します or N を な-adjective に します, someone makes it change. N を N に します changes something to a certain level or amount.'
+        vi: '〜く / 〜に なります (bài 19) nói N1 tự thay đổi. 〜く / 〜に します nói có người làm cho N1 thay đổi.\n- Tính từ い: đổi い thành く ({大|おお}きい → {大|おお}きく します).\n- Tính từ な: thay な bằng に (きれいな → きれいに します).\n- Danh từ: thêm に để nói đổi N1 thành N2, hay gặp với số lượng ({半|はん}{分|ぶん}に します).',
+        en: '〜く / 〜に なります (Lesson 19) says that N1 changes by itself. 〜く / 〜に します says that someone makes N1 change.\n- い-adjectives: change い to く ({大|おお}きい → {大|おお}きく します).\n- な-adjectives: replace な with に (きれいな → きれいに します).\n- Nouns: add に to say that N1 is changed into N2, often an amount ({半|はん}{分|ぶん}に します).'
       },
 
       examples: [
         {
-          ja: '{音|おと}を {大|おお}きく します。',
+          ja: '{音|おと}を{大|おお}きくします。',
           meaning: {
             vi: 'Tôi chỉnh âm thanh to hơn.',
             en: "I'm going to turn the sound up."
           }
         },
         {
-          ja: '{部|へ}{屋|や}を きれいに します。',
+          ja: '{部|へ}{屋|や}をきれいにします。',
           meaning: {
             vi: 'Tôi làm sạch phòng.',
             en: "I'm going to clean the room."
           }
         },
         {
-          ja: '{塩|しお}の {量|りょう}を {半|はん}{分|ぶん}に しました。',
+          ja: '{塩|しお}の{量|りょう}を{半|はん}{分|ぶん}にしました。',
           meaning: {
             vi: 'Tôi giảm lượng muối xuống còn một nửa.',
             en: 'I reduced the amount of salt to half.'
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: 'もう{夜|よる}{遅|おそ}いですから、{静|しず}かにしていただけませんか？',
+            meaning: {
+              vi: 'Đã khuya rồi, anh làm ơn giữ yên lặng được không ạ?',
+              en: "It's late at night, so could you please be quiet?"
+            },
+            dialogueGroup: 'qa-44-3-1',
+            speaker: {
+              name: '受付',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'はい。すみません。',
+            meaning: {
+              vi: 'Vâng. Tôi xin lỗi.',
+              en: "Yes. I'm sorry."
+            },
+            dialogueGroup: 'qa-44-3-1',
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'N に します',
       flashcardSentences: [
         {
-          ja: '{飲|の}み{物|もの}は コーヒーに します。',
+          ja: '{飲|の}み{物|もの}はコーヒーにします。',
           meaning: {
             vi: 'Đồ uống thì tôi chọn cà phê.',
             en: "For my drink, I'll have coffee."
@@ -813,30 +812,30 @@ export const n4Lesson44: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{部|へ}{屋|や}は シングル',
+          before: '{部|へ}{屋|や}はシングル',
           answer: 'に',
-          after: ' しますか、ツインに しますか。',
+          after: 'しますか、ツインにしますか？',
           distractors: ['で', 'を', 'が'],
           meaning: {
-            vi: 'Bạn chọn phòng đơn hay phòng đôi?',
+            vi: 'Anh/Chị chọn phòng đơn hay phòng đôi?',
             en: 'Would you like a single room or a twin room?'
           }
         },
         {
-          before: '{会|かい}{議|ぎ}は あした',
-          answer: 'に',
-          after: ' します。',
-          distractors: ['で', 'を', 'が'],
+          before: '{会|かい}{議|ぎ}はあしたに',
+          answer: 'します',
+          after: '。',
+          distractors: ['{言|い}います', '{思|おも}います', '{行|い}きます'],
           meaning: {
-            vi: 'Cuộc họp tôi quyết định để vào ngày mai.',
+            vi: 'Tôi quyết định họp vào ngày mai.',
             en: "I've decided to have the meeting tomorrow."
           }
         },
         {
-          before: '{飲|の}み{物|もの}は コーヒーに ',
-          answer: 'します',
-          after: '。',
-          distractors: ['なります', 'あります', 'できます'],
+          before: '{飲|の}み{物|もの}',
+          answer: 'は',
+          after: 'コーヒーにします。',
+          distractors: ['で', 'に', 'へ'],
           meaning: {
             vi: 'Đồ uống thì tôi chọn cà phê.',
             en: "For my drink, I'll have coffee."
@@ -844,30 +843,58 @@ export const n4Lesson44: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chọn/quyết định ~ (N に します)',
+        vi: 'Chọn, quyết định ~ (N に します)',
         en: 'Choose or decide on ~ (N に します)'
       },
       explanation: {
-        vi: 'N に します biểu thị sự lựa chọn hoặc quyết định: loại phòng, đồ uống, ngày họp, v.v.',
-        en: 'N に します expresses a choice or a decision: a type of room, a drink, the day of a meeting, etc.'
+        vi: 'N に します: chọn hoặc quyết định N, hay dùng khi gọi món, chọn phòng, chọn ngày, ...\nThứ được đem ra chọn thường đi với は: {飲|の}み{物|もの}は コーヒーに します.\nKhác với N1 を N2 に します ở điểm trên: ở đây không làm cho gì thay đổi, chỉ chọn N.',
+        en: 'N に します: choose or decide on N, often used when you order food, pick a room, set a day, ...\nWhat you are choosing for usually takes は: {飲|の}み{物|もの}は コーヒーに します.\nThis is different from N1 を N2 に します in the point above: here nothing is changed, you only choose N.'
       },
 
       examples: [
         {
-          ja: '{部|へ}{屋|や}は シングルに しますか、ツインに しますか。',
+          ja: '{会|かい}{議|ぎ}はあしたにします。',
           meaning: {
-            vi: 'Anh/chị dùng phòng đơn hay phòng đôi ạ?',
-            en: 'Will you take a single room or a twin room?'
+            vi: 'Tôi quyết định họp vào ngày mai.',
+            en: "I've decided to have the meeting tomorrow."
           }
         },
         {
-          ja: '{会|かい}{議|ぎ}は あしたに します。',
+          ja: '{飲|の}み{物|もの}はコーヒーにします。',
           meaning: {
-            vi: 'Cuộc họp để ngày mai.',
-            en: "We'll have the meeting tomorrow."
+            vi: 'Đồ uống thì tôi chọn cà phê.',
+            en: "For my drink, I'll have coffee."
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{部|へ}{屋|や}はシングルにしますか、ツインにしますか？',
+            meaning: {
+              vi: 'Anh chọn phòng đơn hay phòng đôi?',
+              en: 'Will you take a single room or a twin room?'
+            },
+            dialogueGroup: 'qa-44-4-1',
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'シングルにします。',
+            meaning: {
+              vi: 'Tôi chọn phòng đơn.',
+              en: "I'll take a single room."
+            },
+            dialogueGroup: 'qa-44-4-1',
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     }
   ]
 };

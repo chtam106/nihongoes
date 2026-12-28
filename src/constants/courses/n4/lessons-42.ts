@@ -10,7 +10,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
     en: "I'm saving money for a trip"
   },
   focus: {
-    vi: 'Nói mục đích với 〜ために, mô tả công dụng/phù hợp với 〜のに, nhấn mức lượng với は/も, và chỉ tác nhân bị động với 〜によって.',
+    vi: 'Nói mục đích với 〜ために, nói một vật dùng để làm gì hay tốt cho việc gì với 〜のに, nhấn mạnh số lượng với は/も, và nói một thứ do ai làm ra với 〜によって.',
     en: 'State a purpose with 〜ために, say what something is used for or good for with 〜のに, stress an amount with は/も, and say who created something with 〜によって in passive sentences.'
   },
   vocab: [
@@ -63,14 +63,6 @@ export const n4Lesson42: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'アパート',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'apartment - phòng trọ',
-        en: 'apartment'
-      }
-    },
-    {
       word: '{弁|べん}{護|ご}{士|し}',
       partOfSpeech: 'noun',
       meaning: {
@@ -84,14 +76,6 @@ export const n4Lesson42: Lesson<Bilingual> = {
       meaning: {
         vi: 'nhạc sĩ, người hoạt động trong lĩnh vực âm nhạc',
         en: 'musician'
-      }
-    },
-    {
-      word: '{子|こ}どもたち',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'những đứa trẻ, bọn trẻ',
-        en: 'children'
       }
     },
     {
@@ -124,14 +108,6 @@ export const n4Lesson42: Lesson<Bilingual> = {
       meaning: {
         vi: 'xã hội',
         en: 'society'
-      }
-    },
-    {
-      word: '{政|せい}{治|じ}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'chính trị',
-        en: 'politics'
       }
     },
     {
@@ -263,31 +239,6 @@ export const n4Lesson42: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{材|ざい}{料|りょう}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'nguyên liệu',
-        en: 'ingredients, materials'
-      }
-    },
-    {
-      word: 'ある～',
-      partOfSpeech: 'determiner',
-      meaning: {
-        vi: 'một ~ nọ',
-        en: 'a certain ~'
-      }
-    },
-    {
-      word: '{一|いっ}{生|しょう}{懸|けん}{命|めい}',
-      partOfSpeech: 'adverb',
-      meaningPartOfSpeech: 'adjective',
-      meaning: {
-        vi: 'chăm chỉ, gắng hết sức',
-        en: "hard, with all one's effort"
-      }
-    },
-    {
       word: 'なぜ',
       partOfSpeech: 'adverb',
       meaning: {
@@ -296,19 +247,11 @@ export const n4Lesson42: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'どのくらい',
-      partOfSpeech: 'adverb',
-      meaning: {
-        vi: 'bao nhiêu',
-        en: 'how much, about how much'
-      }
-    },
-    {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có [thưởng]',
-        en: 'to be paid out [a bonus ~]'
+        vi: 'được phát [ボーナスが～: được phát tiền thưởng]',
+        en: 'to be paid out [ボーナスが～: a bonus is paid out]'
       }
     },
     {
@@ -350,14 +293,6 @@ export const n4Lesson42: Lesson<Bilingual> = {
       meaning: {
         vi: 'bởi ~',
         en: 'by ~'
-      }
-    },
-    {
-      word: 'どんぶり',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'bát tô lớn',
-        en: 'large bowl'
       }
     },
     {
@@ -430,7 +365,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'suzuki',
-          ja: '{林|はやし}さん、ボーナスは いつ {出|で}ますか。',
+          ja: '{林|はやし}さん、ボーナスはいつ{出|で}ますか？',
           meaning: {
             vi: 'Chị Hayashi ơi, bao giờ thì chị có tiền thưởng?',
             en: 'Ms. Hayashi, when do you get your bonus?'
@@ -438,7 +373,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: '{来|らい}{週|しゅう}です。{鈴|すず}{木|き}さんの {会|かい}{社|しゃ}は どうですか。',
+          ja: '{来|らい}{週|しゅう}です。{鈴|すず}{木|き}さんの{会|かい}{社|しゃ}はどうですか？',
           meaning: {
             vi: 'Tuần sau. Còn công ty của anh Suzuki thì thế nào?',
             en: 'Next week. How about your company, Mr. Suzuki?'
@@ -454,7 +389,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: 'そうですね。{鈴|すず}{木|き}さんは {何|なに}に {使|つか}いますか。',
+          ja: 'そうですね。{鈴|すず}{木|き}さんは{何|なに}に{使|つか}いますか？',
           meaning: {
             vi: 'Vâng. Thế anh Suzuki sẽ dùng vào việc gì?',
             en: "Yes, it's exciting. What will you use it for, Mr. Suzuki?"
@@ -462,7 +397,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: 'まず {自|じ}{転|てん}{車|しゃ}を {買|か}います。それから {旅|りょ}{行|こう}に {行|い}きます……。',
+          ja: 'まず{自|じ}{転|てん}{車|しゃ}を{買|か}います。それから{旅|りょ}{行|こう}に{行|い}きます……。',
           meaning: {
             vi: 'Trước hết tôi sẽ mua một chiếc xe đạp, sau đó sẽ đi du lịch...',
             en: "First I'll buy a bicycle. Then I'll go on a trip..."
@@ -470,7 +405,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ogawa',
-          ja: '{貯|ちょ}{金|きん}しないんですか。',
+          ja: '{貯|ちょ}{金|きん}しないんですか？',
           meaning: {
             vi: 'Anh không để dành tiền à?',
             en: "Aren't you going to save any?"
@@ -478,7 +413,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: 'あまり {貯|ちょ}{金|きん}の ことは {考|かんが}えません。',
+          ja: 'あまり{貯|ちょ}{金|きん}のことは{考|かんが}えません。',
           meaning: {
             vi: 'Tôi ít khi nghĩ tới chuyện để dành.',
             en: "I don't think about saving much."
@@ -486,15 +421,15 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: '{私|わたし}は {半|はん}{分|ぶん} {貯|ちょ}{金|きん}する つもりです。',
+          ja: '{私|わたし}は{半|はん}{分|ぶん}は{貯|ちょ}{金|きん}するつもりです。',
           meaning: {
-            vi: 'Tôi thì định sẽ để dành một nửa.',
-            en: 'I plan to save half.'
+            vi: 'Tôi thì định để dành ít nhất một nửa.',
+            en: 'I plan to save at least half.'
           }
         },
         {
           speakerId: 'suzuki',
-          ja: 'えっ、{半|はん}{分|ぶん}も {貯|ちょ}{金|きん}するんですか。',
+          ja: 'えっ、{半|はん}{分|ぶん}も{貯|ちょ}{金|きん}するんですか？',
           meaning: {
             vi: 'Hả..., chị để dành đến một nửa luôn á?',
             en: "What? You're saving as much as half?"
@@ -502,7 +437,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: 'はい。いつか イギリスに {留|りゅう}{学|がく}する ためにです。',
+          ja: 'はい。いつかイギリスに{留|りゅう}{学|がく}するためにです。',
           meaning: {
             vi: 'Vâng, vì tôi đang định lúc nào đó sẽ đi du học ở Anh.',
             en: "Yes. It's so that I can study in the UK someday."
@@ -510,7 +445,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ogawa',
-          ja: '{独|どく}{身|しん}は いいですね。{全|ぜん}{部|ぶ} {自|じ}{分|ぶん}の ために {使|つか}えますね。',
+          ja: '{独|どく}{身|しん}はいいですね。{全|ぜん}{部|ぶ}、{自|じ}{分|ぶん}のために{使|つか}えますね。',
           meaning: {
             vi: 'Ồ, người độc thân sướng nhỉ. Có thể dùng tất cả tiền cho bản thân mình.',
             en: 'It must be nice to be single. You can use all your money for yourself.'
@@ -518,7 +453,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ogawa',
-          ja: '{私|わたし}は {住|じゅう}{宅|たく}ローンを {払|はら}って、{子|こ}どもの {教|きょう}{育|いく}{費|ひ}も {貯|ちょ}{金|きん}しなければ なりません。ほとんど {残|のこ}りませんよ。',
+          ja: '{私|わたし}は{住|じゅう}{宅|たく}ローンを{払|はら}って、{子|こ}どもの{教|きょう}{育|いく}{費|ひ}も{貯|ちょ}{金|きん}しなければなりません。ほとんど{残|のこ}りませんよ。',
           meaning: {
             vi: 'Tôi thì phải trả tiền trả góp mua nhà, rồi phải để dành tiền chi phí cho việc học hành của con, hầu như chẳng còn lại tí nào cả.',
             en: "I have to pay off my home loan and save for my child's education too. There's almost nothing left."
@@ -532,14 +467,14 @@ export const n4Lesson42: Lesson<Bilingual> = {
       pattern: 'V-dict / N の ＋ ために、～',
       flashcardSentences: [
         {
-          ja: '{家|いえ}を {買|か}う ために、{貯|ちょ}{金|きん}して います。',
+          ja: '{家|いえ}を{買|か}うために、{貯|ちょ}{金|きん}しています。',
           meaning: {
             vi: 'Tôi đang tiết kiệm tiền để mua nhà. (mục đích là một hành động chủ ý)',
             en: "I'm saving money to buy a house. (the goal is a deliberate action)"
           }
         },
         {
-          ja: '{家|か}{族|ぞく}の ために、{毎|まい}{日|にち} {働|はたら}いて います。',
+          ja: '{家|か}{族|ぞく}のために、{毎|まい}{日|にち}{働|はたら}いています。',
           meaning: {
             vi: 'Tôi làm việc mỗi ngày vì gia đình.',
             en: 'I work every day for my family.'
@@ -548,10 +483,10 @@ export const n4Lesson42: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{私|わたし}は {自|じ}{分|ぶん}の {店|みせ}を {持|も}つ ',
+          before: '{私|わたし}は{自|じ}{分|ぶん}の{店|みせ}を{持|も}つ',
           answer: 'ために',
           after: '、{貯|ちょ}{金|きん}しています。',
-          distractors: ['ように', 'のに', 'ので'],
+          distractors: ['ように', 'のを', 'ことに'],
           meaning: {
             vi: 'Tôi đang tiết kiệm tiền để có cửa hàng riêng. (mục đích có chủ ý)',
             en: "I'm saving money to have my own shop. (a deliberate goal)"
@@ -560,18 +495,18 @@ export const n4Lesson42: Lesson<Bilingual> = {
         {
           before: '{引|ひ}っ{越|こ}し',
           answer: 'の',
-          after: ' ために、{車|くるま}を {借|か}ります。',
-          distractors: ['な', 'に', 'する'],
+          after: 'ために、{車|くるま}を{借|か}ります。',
+          distractors: ['な', 'に', 'を'],
           meaning: {
             vi: 'Tôi thuê xe để chuyển nhà.',
-            en: "I'm going to rent a car to move house."
+            en: "I'm going to rent a car to move."
           }
         },
         {
-          before: '{弁|べん}{護|ご}{士|し}に ',
+          before: '{弁|べん}{護|ご}{士|し}に',
           answer: 'なる',
-          after: ' ために、{法|ほう}{律|りつ}を {勉|べん}{強|きょう}しています。',
-          distractors: ['なれる', 'なった', 'なり'],
+          after: 'ために、{法|ほう}{律|りつ}を{勉|べん}{強|きょう}しています。',
+          distractors: ['なれる', 'なって', 'なり'],
           meaning: {
             vi: 'Tôi đang học luật để trở thành luật sư.',
             en: "I'm studying law to become a lawyer."
@@ -583,60 +518,92 @@ export const n4Lesson42: Lesson<Bilingual> = {
         en: 'Purpose (〜ために)'
       },
       explanation: {
-        vi: 'Thể từ điển hoặc N+の + ために biểu thị mục đích: "để ~", "vì ~". N+のために còn có nghĩa "vì lợi ích của N". Khác với 〜ように (Bài 36): ために đứng sau động từ có chủ ý, còn ように đứng sau động từ không chủ ý hoặc thể khả năng.',
-        en: 'The dictionary form or N+の + ために expresses a purpose: "in order to ~", "for ~". N+のために can also mean "for the benefit of N". It differs from 〜ように (Lesson 36): ために follows verbs for things you do on purpose, while ように follows verbs for things you do not control, or the potential form.'
+        vi: 'V thể nguyên dạng hoặc N の ＋ ために nói mục đích: "để ~".\nN の ために còn có nghĩa "vì N, cho N", tức là vì lợi ích của N: {家|か}{族|ぞく}の ために (vì gia đình).\nKhác với ように (bài 36):\n- Trước ために là việc mình chủ ý làm: {店|みせ}を {持|も}つ ために (để mở cửa hàng, đó là mục tiêu mình đặt ra).\n- Trước ように là điều mình không tự quyết được, nên hay dùng thể khả năng hoặc thể ない: {店|みせ}が {持|も}てる ように (để có được cửa hàng, mình mong đến lúc đó).\nなります dùng được với cả hai: {弁|べん}{護|ご}{士|し}に なる ために (để trở thành luật sư), {日|に}{本|ほん}{語|ご}が {上|じょう}{手|ず}に なる ように (để giỏi tiếng Nhật).',
+        en: 'V (dictionary form) or N の ＋ ために gives a purpose: "in order to ~".\nN の ために can also mean "for N", for the good of N: {家|か}{族|ぞく}の ために (for my family).\nHow it differs from ように (Lesson 36):\n- Before ために comes something you do on purpose: {店|みせ}を {持|も}つ ために (to open a shop, a goal you set yourself).\n- Before ように comes something you cannot simply decide, so it is often the potential form or the ない form: {店|みせ}が {持|も}てる ように (so that I can have a shop, a situation you hope to reach).\nなります works with both: {弁|べん}{護|ご}{士|し}に なる ために (to become a lawyer), {日|に}{本|ほん}{語|ご}が {上|じょう}{手|ず}に なる ように (so that my Japanese gets better).'
       },
 
       examples: [
         {
-          ja: '{私|わたし}は {自|じ}{分|ぶん}の {店|みせ}を {持|も}つ ために、{貯|ちょ}{金|きん}しています。',
+          ja: '{私|わたし}は{自|じ}{分|ぶん}の{店|みせ}を{持|も}つために、{貯|ちょ}{金|きん}しています。',
           meaning: {
             vi: 'Tôi để dành tiền để mở cửa hàng riêng của mình.',
             en: "I'm saving money to open my own shop."
           }
         },
         {
-          ja: '{引|ひ}っ{越|こ}しの ために、{車|くるま}を {借|か}ります。',
+          ja: '{引|ひ}っ{越|こ}しのために、{車|くるま}を{借|か}ります。',
           meaning: {
-            vi: 'Tôi mượn ô tô để chuyển nhà.',
-            en: "I'm going to borrow a car to move house."
+            vi: 'Tôi thuê xe để chuyển nhà.',
+            en: "I'm going to rent a car to move."
           }
         },
         {
-          ja: '{健|けん}{康|こう}の ために、{毎|まい}{朝|あさ} {走|はし}って います。',
+          ja: '{健|けん}{康|こう}のために、{毎|まい}{朝|あさ}{走|はし}っています。',
           meaning: {
             vi: 'Mỗi sáng tôi chạy vì sức khỏe.',
             en: 'I run every morning for my health.'
           }
         },
         {
-          ja: '{家|か}{族|ぞく}の ために、{家|いえ}を {建|た}てます。',
+          ja: '{家|か}{族|ぞく}のために、{家|いえ}を{建|た}てます。',
           meaning: {
             vi: 'Tôi xây nhà cho gia đình.',
             en: "I'm going to build a house for my family."
           }
         },
         {
-          ja: '{弁|べん}{護|ご}{士|し}に なる ために、{法|ほう}{律|りつ}を {勉|べん}{強|きょう}しています。',
+          ja: '{弁|べん}{護|ご}{士|し}になるために、{法|ほう}{律|りつ}を{勉|べん}{強|きょう}しています。',
           meaning: {
             vi: 'Tôi học luật để trở thành luật sư.',
             en: "I'm studying law in order to become a lawyer."
           }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Hỏi mục đích: {何|なん}の ために ～か. Trả lời bằng ために.',
+          en: 'To ask about a purpose, say {何|なん}の ために ～か. Answer with ために.'
+        },
+        examples: [
+          {
+            ja: '{何|なん}のために{貯|ちょ}{金|きん}しているんですか？',
+            meaning: {
+              vi: 'Chị tiết kiệm tiền để làm gì vậy?',
+              en: 'What are you saving money for?'
+            },
+            dialogueGroup: 'qa-42-1-1',
+            speaker: {
+              name: '鈴木',
+              gender: 'male'
+            }
+          },
+          {
+            ja: '{留|りゅう}{学|がく}するために、{貯|ちょ}{金|きん}しているんです。',
+            meaning: {
+              vi: 'Tôi tiết kiệm tiền để đi du học.',
+              en: "I'm saving money to study abroad."
+            },
+            dialogueGroup: 'qa-42-1-1',
+            speaker: {
+              name: '林',
+              gender: 'female'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'V-dict の / N ＋ に ～',
       flashcardSentences: [
         {
-          ja: 'この {本|ほん}は {漢|かん}{字|じ}を {覚|おぼ}えるのに {便|べん}{利|り}です。',
+          ja: 'この{本|ほん}は{漢|かん}{字|じ}を{覚|おぼ}えるのに{便|べん}{利|り}です。',
           meaning: {
             vi: 'Cuốn sách này rất tiện để nhớ chữ Hán.',
             en: 'This book is handy for memorizing kanji.'
           }
         },
         {
-          ja: 'この {部|へ}{屋|や}は {会|かい}{議|ぎ}に {使|つか}います。',
+          ja: 'この{部|へ}{屋|や}は{会|かい}{議|ぎ}に{使|つか}います。',
           meaning: {
             vi: 'Căn phòng này dùng để họp.',
             en: 'This room is used for meetings.'
@@ -645,30 +612,30 @@ export const n4Lesson42: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'この はさみは {花|はな}を {切|き}る',
+          before: 'このはさみは{花|はな}を{切|き}る',
           answer: 'のに',
-          after: ' {使|つか}います。',
-          distractors: ['ので', 'のは', 'ように'],
+          after: '{使|つか}います。',
+          distractors: ['のを', 'のは', 'ように'],
           meaning: {
             vi: 'Cái kéo này dùng để cắt hoa.',
             en: 'These scissors are used for cutting flowers.'
           }
         },
         {
-          before: 'この かばんは {大|おお}きくて、{旅|りょ}{行|こう}',
+          before: 'このかばんは{大|おお}きくて、{旅|りょ}{行|こう}',
           answer: 'に',
-          after: ' {便|べん}{利|り}です。',
-          distractors: ['で', 'のに', 'を'],
+          after: '{便|べん}{利|り}です。',
+          distractors: ['へ', 'のに', 'を'],
           meaning: {
             vi: 'Cái túi này to nên tiện cho việc đi du lịch.',
             en: "This bag is big, so it's handy for traveling."
           }
         },
         {
-          before: '{電|でん}{話|わ}{番|ばん}{号|ごう}を {調|しら}べる',
-          answer: 'のに',
-          after: ' {時|じ}{間|かん}が かかりました。',
-          distractors: ['ので', 'のは', 'から'],
+          before: '{電|でん}{話|わ}{番|ばん}{号|ごう}を',
+          answer: '{調|しら}べる',
+          after: 'のに{時|じ}{間|かん}がかかりました。',
+          distractors: ['{調|しら}べて', '{調|しら}べ', '{調|しら}べます'],
           meaning: {
             vi: 'Tôi mất nhiều thời gian để tra số điện thoại.',
             en: 'It took me a long time to look up the phone number.'
@@ -680,65 +647,121 @@ export const n4Lesson42: Lesson<Bilingual> = {
         en: 'Use or suitability (〜のに / N に)'
       },
       explanation: {
-        vi: 'V-thể từ điển + の hoặc danh từ + に chỉ mục đích sử dụng hoặc sự phù hợp. Vị ngữ hay gặp: {使|つか}います, いいです, {便|べん}{利|り}です, {役|やく}に{立|た}ちます, {時|じ}{間|かん}/お{金|かね}が かかります, {適|てき}しています.',
-        en: 'A verb in the dictionary form + の, or a noun, followed by に says what something is used for or good for. These often come after it: {使|つか}います, いいです, {便|べん}{利|り}です, {役|やく}に{立|た}ちます, {時|じ}{間|かん}/お{金|かね}が かかります, {適|てき}しています.'
+        vi: 'V thể nguyên dạng の hoặc N, rồi thêm に. Mẫu này nói một vật dùng để làm gì, tốt hay tiện cho việc gì, hoặc một việc tốn bao nhiêu thời gian, tiền bạc.\nHay đi với: {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます, {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nKhác với ために: ために nói mình làm một việc để đạt mục đích gì, còn mẫu này nói về công dụng, sự tiện lợi hoặc thời gian, tiền bạc phải bỏ ra.',
+        en: 'V (dictionary form) の, or N, followed by に. This pattern says what something is used for, what it is good or handy for, or how much time or money something takes.\nIt often comes with: {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます, {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nHow it differs from ために: ために says you do something to reach a goal, while this pattern is about what something is used for, how handy it is, or the time and money it takes.'
       },
 
       examples: [
         {
-          ja: 'この はさみは {花|はな}を {切|き}るのに {使|つか}います。',
+          ja: 'このはさみは{花|はな}を{切|き}るのに{使|つか}います。',
           meaning: {
             vi: 'Cái kéo này dùng để cắt hoa.',
             en: 'These scissors are used for cutting flowers.'
           }
         },
         {
-          ja: 'この かばんは {大|おお}きくて、{旅|りょ}{行|こう}に {便|べん}{利|り}です。',
+          ja: 'このかばんは{大|おお}きくて、{旅|りょ}{行|こう}に{便|べん}{利|り}です。',
           meaning: {
             vi: 'Cái túi này to nên rất tiện cho du lịch.',
             en: "This bag is big, so it's convenient for traveling."
           }
         },
         {
-          ja: 'この {靴|くつ}は {山|やま}を {歩|ある}くのに {適|てき}しています。',
+          ja: 'この{靴|くつ}は{山|やま}を{歩|ある}くのにいいです。',
           meaning: {
-            vi: 'Đôi giày này thích hợp cho đi bộ trên núi.',
-            en: 'These shoes are suitable for walking in the mountains.'
+            vi: 'Đôi giày này rất hợp để đi bộ trên núi.',
+            en: 'These shoes are good for walking in the mountains.'
           }
         },
         {
-          ja: '{電|でん}{話|わ}{番|ばん}{号|ごう}を {調|しら}べるのに {時|じ}{間|かん}が かかりました。',
+          ja: '{電|でん}{話|わ}{番|ばん}{号|ごう}を{調|しら}べるのに{時|じ}{間|かん}がかかりました。',
           meaning: {
             vi: 'Tôi đã mất thời gian để tìm số điện thoại.',
             en: 'It took me time to find the phone number.'
           }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Hỏi dùng để làm gì: {何|なに}に {使|つか}いますか. Hỏi tốn bao nhiêu thời gian, tiền bạc: ～のに どのくらい かかりますか.',
+          en: 'To ask what something is used for, say {何|なに}に {使|つか}いますか. To ask how much time or money something takes, say ～のに どのくらい かかりますか.'
+        },
+        examples: [
+          {
+            ja: 'これは{何|なに}に{使|つか}うんですか？',
+            meaning: {
+              vi: 'Cái này dùng để làm gì vậy?',
+              en: 'What is this used for?'
+            },
+            dialogueGroup: 'qa-42-2-1',
+            speaker: {
+              name: '高橋',
+              gender: 'male'
+            }
+          },
+          {
+            ja: '{缶|かん}{詰|づめ}を{開|あ}けるのに{使|つか}います。',
+            meaning: {
+              vi: 'Dùng để mở đồ hộp.',
+              en: "It's used for opening cans."
+            },
+            dialogueGroup: 'qa-42-2-1',
+            speaker: {
+              name: '林',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{家|いえ}を{建|た}てるのにどのくらいかかりますか？',
+            meaning: {
+              vi: 'Xây nhà thì mất khoảng bao lâu?',
+              en: 'How long does it take to build a house?'
+            },
+            dialogueGroup: 'qa-42-2-2',
+            speaker: {
+              name: '渡辺',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{１|いち}{年|ねん}ぐらいかかります。',
+            meaning: {
+              vi: 'Mất khoảng một năm.',
+              en: 'It takes about a year.'
+            },
+            dialogueGroup: 'qa-42-2-2',
+            speaker: {
+              name: 'シュミット',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'Quantifier ＋ は / も',
       flashcardSentences: [
         {
-          ja: '{駅|えき}まで {歩|ある}いて {３０分|さんじゅっぷん}は かかります。',
+          ja: '{駅|えき}まで{歩|ある}いて{３０分|さんじゅっぷん}はかかります。',
           meaning: {
             vi: 'Đi bộ đến ga mất ít nhất 30 phút.',
             en: 'It takes at least 30 minutes to walk to the station.'
           }
         },
         {
-          ja: 'その かばんは {２０|にじゅう}{万|まん}{円|えん}も しました。',
+          ja: '{引|ひ}っ{越|こ}しに{２０|にじゅう}{万|まん}{円|えん}もかかりました。',
           meaning: {
-            vi: 'Cái cặp đó giá tận 200.000 yên.',
-            en: 'That bag cost as much as 200,000 yen.'
+            vi: 'Chuyển nhà tốn tới tận 200.000 yên.',
+            en: 'Moving cost as much as 200,000 yen.'
           }
         }
       ],
       clozes: [
         {
-          before: '{私|わたし}は ボーナスの {半|はん}{分|ぶん}',
+          before: '{私|わたし}はボーナスの{半|はん}{分|ぶん}',
           answer: 'は',
-          after: ' {貯|ちょ}{金|きん}する つもりです。',
-          distractors: ['も', 'が', 'を'],
+          after: '{貯|ちょ}{金|きん}するつもりです。',
+          distractors: ['も', 'が', 'に'],
           meaning: {
             vi: 'Tôi định để dành ít nhất một nửa tiền thưởng. (mức tối thiểu)',
             en: 'I plan to save at least half of my bonus. (a minimum)'
@@ -747,18 +770,22 @@ export const n4Lesson42: Lesson<Bilingual> = {
         {
           before: 'えっ、{半|はん}{分|ぶん}',
           answer: 'も',
-          after: ' {貯|ちょ}{金|きん}するんですか。',
-          distractors: ['は', 'が', 'を'],
+          after: '{貯|ちょ}{金|きん}するんですか？',
+          distractors: ['は', 'が', 'に'],
           meaning: {
-            vi: 'Hả, bạn để dành những một nửa cơ à? (ngạc nhiên vì nhiều)',
+            vi: 'Hả, anh/chị để dành những một nửa cơ à? (ngạc nhiên vì nhiều)',
             en: "What, you're saving as much as half? (surprised that it is so much)"
           }
         },
         {
-          before: 'この {仕|し}{事|ごと}は {少|すく}なくても {１週|いっしゅう}{間|かん}',
-          answer: 'は',
-          after: ' かかります。',
-          distractors: ['も', 'が', 'を'],
+          before: 'この{仕|し}{事|ごと}は',
+          answer: '{１週|いっしゅう}{間|かん}は',
+          after: 'かかります。',
+          distractors: [
+            '{１週|いっしゅう}{間|かん}がは',
+            '{１週|いっしゅう}{間|かん}をは',
+            '{１週|いっしゅう}{間|かん}には'
+          ],
           meaning: {
             vi: 'Công việc này ít nhất cũng mất 1 tuần.',
             en: 'This job will take at least one week.'
@@ -766,27 +793,44 @@ export const n4Lesson42: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhấn mức lượng (は / も)',
+        vi: 'Nhấn mạnh số lượng (は / も)',
         en: 'Stressing an amount (は / も)'
       },
       explanation: {
-        vi: 'Sau lượng từ, は nêu mức tối thiểu: {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}する (để dành ít nhất một nửa). も cho thấy người nói thấy con số lớn: {半|はん}{分|ぶん}も {貯|ちょ}{金|きん}する (để dành tới tận một nửa).',
-        en: 'After an amount, は gives a minimum: {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}する (to save at least half). も shows that the speaker feels the amount is large: {半|はん}{分|ぶん}も {貯|ちょ}{金|きん}する (to save as much as half).'
+        vi: 'Thêm は hoặc も ngay sau số lượng:\n- は nghĩa là "ít nhất": {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}します (để dành ít nhất một nửa).\n- も nghĩa là "tới tận", người nói thấy như vậy là nhiều: {半|はん}{分|ぶん}も {貯|ちょ}{金|きん}します (để dành tới tận một nửa).',
+        en: 'Put は or も right after an amount:\n- は means "at least": {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}します (to save at least half).\n- も means "as much as" or "as many as". The speaker feels it is a lot: {半|はん}{分|ぶん}も {貯|ちょ}{金|きん}します (to save as much as half).'
       },
 
       examples: [
         {
-          ja: '{私|わたし}は ボーナスの {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}する つもりです。',
+          ja: 'きのうは{１０|じゅう}{時|じ}{間|かん}も{寝|ね}ました。',
           meaning: {
-            vi: 'Tôi định tiết kiệm ít nhất một nửa tiền thưởng.',
-            en: 'I plan to save at least half of my bonus.'
+            vi: 'Hôm qua tôi ngủ tới tận 10 tiếng.',
+            en: 'I slept for as long as ten hours yesterday.'
           }
         },
         {
-          ja: '……えっ、{半|はん}{分|ぶん}も {貯|ちょ}{金|きん}するんですか。',
+          ja: '{私|わたし}はボーナスの{半|はん}{分|ぶん}は{貯|ちょ}{金|きん}するつもりです。',
           meaning: {
-            vi: '...Ôi, anh/chị để tiết kiệm một nửa luôn á?',
-            en: "...What? You're saving as much as half?"
+            vi: 'Tôi định để dành ít nhất một nửa tiền thưởng.',
+            en: 'I plan to save at least half of my bonus.'
+          },
+          dialogueGroup: 'qa-42-3-1',
+          speaker: {
+            name: '林',
+            gender: 'female'
+          }
+        },
+        {
+          ja: 'えっ、{半|はん}{分|ぶん}も{貯|ちょ}{金|きん}するんですか？',
+          meaning: {
+            vi: 'Ủa, chị để dành tới tận một nửa cơ à?',
+            en: "What? You're saving as much as half?"
+          },
+          dialogueGroup: 'qa-42-3-1',
+          speaker: {
+            name: '鈴木',
+            gender: 'male'
           }
         }
       ]
@@ -795,7 +839,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       pattern: 'N ＋ によって',
       flashcardSentences: [
         {
-          ja: 'この {絵|え}は ピカソによって {描|えが}かれました。',
+          ja: 'この{絵|え}はピカソによって{描|か}かれました。',
           meaning: {
             vi: 'Bức tranh này do Picasso vẽ.',
             en: 'This picture was painted by Picasso.'
@@ -804,18 +848,18 @@ export const n4Lesson42: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'チキンラーメンは １９５８{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}',
+          before:
+            'チキンラーメンは{１９５８|せんきゅうひゃくごじゅうはち}{年|ねん}に{安|あん}{藤|どう}{百|もも}{福|ふく}',
           answer: 'によって',
-          after: ' {発|はつ}{明|めい}されました。',
+          after: '{発|はつ}{明|めい}されました。',
           distractors: ['に', 'から', 'で'],
           meaning: {
-            vi: 'Mì gà ăn liền được Ando Momofuku phát minh năm 1958.',
-            en: 'Chicken Ramen (an instant noodle) was invented by Momofuku Ando in 1958.'
+            vi: 'Mì ăn liền Chicken Ramen do Ando Momofuku phát minh năm 1958.',
+            en: 'Chicken Ramen instant noodles were invented by Momofuku Ando in 1958.'
           }
         },
         {
-          before:
-            '「{源|げん}{氏|じ}{物|もの}{語|がたり}」は {紫|むらさき}{式|しき}{部|ぶ}によって ',
+          before: '「{源|げん}{氏|じ}{物|もの}{語|がたり}」は{紫|むらさき}{式|しき}{部|ぶ}によって',
           answer: '{書|か}かれました',
           after: '。',
           distractors: ['{書|か}きました', '{書|か}けました', '{書|か}かせました'],
@@ -825,31 +869,31 @@ export const n4Lesson42: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{電|でん}{話|わ}は ベル',
-          answer: 'によって',
-          after: ' {発|はつ}{明|めい}されました。',
-          distractors: ['に', 'から', 'で'],
+          before: 'ベルによって{電|でん}{話|わ}',
+          answer: 'が',
+          after: '{発|はつ}{明|めい}されました。',
+          distractors: ['を', 'に', 'で'],
           meaning: {
-            vi: 'Điện thoại được Bell phát minh.',
+            vi: 'Điện thoại do Bell phát minh.',
             en: 'The telephone was invented by Bell.'
           }
         }
       ],
       title: {
-        vi: 'Tác nhân bị động sáng tạo (〜によって)',
-        en: 'Who created it, in passive sentences (〜によって)'
+        vi: 'Do ai làm ra (〜によって)',
+        en: 'Who made it (〜によって)'
       },
       explanation: {
-        vi: 'Với động từ bị động biểu thị sáng tạo/phát minh ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, v.v.), tác nhân dùng によって thay cho に.',
-        en: 'When a passive verb is about creating, inventing or discovering something ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, etc.), the person who did it takes によって instead of に.'
+        vi: 'Khi câu bị động nói về việc sáng tác, phát minh, phát hiện ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), người làm ra đi với によって, không dùng に như ở bài 37.',
+        en: 'When a passive sentence is about writing, inventing or discovering something ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), the person who did it takes によって, not に as in Lesson 37.'
       },
 
       examples: [
         {
-          ja: 'チキンラーメンは １９５８{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}によって {発|はつ}{明|めい}されました。',
+          ja: 'チキンラーメンは{１９５８|せんきゅうひゃくごじゅうはち}{年|ねん}に{安|あん}{藤|どう}{百|もも}{福|ふく}によって{発|はつ}{明|めい}されました。',
           meaning: {
-            vi: 'Ramen vị gà được Ando Momofuku sáng chế ra vào năm 1958.',
-            en: 'Chicken Ramen was invented by Momofuku Ando in 1958.'
+            vi: 'Mì ăn liền Chicken Ramen do Ando Momofuku phát minh năm 1958.',
+            en: 'Chicken Ramen instant noodles were invented by Momofuku Ando in 1958.'
           }
         }
       ]

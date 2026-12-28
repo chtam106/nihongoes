@@ -11,14 +11,14 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Trưởng phòng làm ở công ty này bao nhiêu năm rồi ạ?',
             en: 'How many years have you worked at this company? (to the department manager, respectful)'
           },
-          ja: '{部|ぶ}{長|ちょう}は {何|なん}{年|ねん} この {会|かい}{社|しゃ}に {勤|つと}められていますか。'
+          ja: '{部|ぶ}{長|ちょう}は{何|なん}{年|ねん}この{会|かい}{社|しゃ}に{勤|つと}められていますか？'
         },
         {
           prompt: {
             vi: 'Thầy đã về rồi ạ.',
             en: 'The teacher has already gone home. (respectful)'
           },
-          ja: '{先|せん}{生|せい}は もう {帰|かえ}られました。'
+          ja: '{先|せん}{生|せい}はもう{帰|かえ}られました。'
         }
       ]
     },
@@ -30,14 +30,14 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Giám đốc đã về nhà rồi.',
             en: 'The company president has already gone home. (respectful)'
           },
-          ja: '{社|しゃ}{長|ちょう}は もう お{帰|かえ}りに なりました。'
+          ja: '{社|しゃ}{長|ちょう}はもうお{帰|かえ}りになりました。'
         },
         {
           prompt: {
             vi: 'Trưởng phòng khoảng mấy giờ thì về ạ?',
             en: 'Around what time will the department manager be back? (respectful)'
           },
-          ja: '{部|ぶ}{長|ちょう}は {何|なん}{時|じ}ごろ お{戻|もど}りに なりますか。'
+          ja: '{部|ぶ}{長|ちょう}は{何|なん}{時|じ}ごろお{戻|もど}りになりますか？'
         }
       ]
     },
@@ -49,52 +49,109 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Có cô Ito ở đó không ạ?',
             en: 'Is Ms. Ito there? (she is a teacher, respectful)'
           },
-          ja: '{伊|い}{藤|とう}{先|せん}{生|せい}は いらっしゃいますか。'
+          ja: '{伊|い}{藤|とう}{先|せん}{生|せい}はいらっしゃいますか？'
         },
         {
           prompt: {
             vi: 'Xin hỏi quý danh là gì ạ? ...Tôi tên là Yamanaka.',
-            en: 'May I ask your name? ...My name is Yamanaka. (respectful question, humble answer)'
+            en: 'May I ask your name? ...My name is Yamanaka. (respectful question, ordinary verb in the answer)'
           },
-          ja: 'お{名|な}{前|まえ}は {何|なん}と おっしゃいますか。……{山|やま}{中|なか}と {申|もう}します。'
+          ja: 'お{名|な}{前|まえ}は{何|なん}とおっしゃいますか？……{山|やま}{中|なか}といいます。'
         }
       ]
     },
     {
-      pattern: 'お/ご 〜 ください',
+      pattern: 'お／ご ～ ください',
       items: [
         {
           prompt: {
             vi: 'Xin mời vào.',
             en: 'Please come in. (respectful)'
           },
-          ja: 'どうぞ お{入|はい}り ください。'
+          ja: 'どうぞお{入|はい}りください。'
         },
         {
           prompt: {
             vi: 'Xin mời xem tài liệu này.',
             en: 'Please take a look at these materials. (respectful)'
           },
-          ja: 'こちらの {資|し}{料|りょう}を ご{覧|らん} ください。'
+          ja: 'こちらの{資|し}{料|りょう}をご{覧|らん}ください。'
         }
       ]
     },
     {
-      pattern: 'お/ご prefixes',
+      pattern: 'お／ご ＋ N / Adj',
       items: [
         {
           prompt: {
             vi: 'Gia đình thầy có khỏe không ạ?',
             en: 'Is your family well, Professor? (respectful)'
           },
-          ja: '{先|せん}{生|せい}の ご{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。'
+          ja: '{先|せん}{生|せい}のご{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？'
         },
         {
           prompt: {
-            vi: 'Cảm ơn anh đã dành thời gian dù đang bận.',
+            vi: 'Cảm ơn anh/chị đã dành thời gian dù đang bận.',
             en: 'Thank you for your time when you are so busy. (respectful)'
           },
-          ja: 'お{忙|いそが}しい ところ、ありがとう ございます。'
+          ja: 'お{忙|いそが}しいところ、ありがとうございます。'
+        }
+      ]
+    },
+    {
+      pattern: 'いらっしゃる (plain form)',
+      items: [
+        {
+          prompt: {
+            vi: 'Trưởng phòng về rồi à? (kính ngữ, nói với bạn thân, dùng お～になる)',
+            en: 'Has the department manager gone home already? (respectful, to a close friend, use お～になる)'
+          },
+          ja: '{部|ぶ}{長|ちょう}はもうお{帰|かえ}りになった？'
+        },
+        {
+          prompt: {
+            vi: 'Giám đốc đang ở phòng họp đấy. (kính ngữ, nói với bạn thân)',
+            en: 'The company president is in the meeting room. (respectful, to a close friend)'
+          },
+          ja: '{社|しゃ}{長|ちょう}は{会|かい}{議|ぎ}{室|しつ}にいらっしゃるよ。'
+        }
+      ]
+    },
+    {
+      pattern: 'V-まして、～',
+      items: [
+        {
+          prompt: {
+            vi: 'Có tai nạn nên tàu bị trễ ạ. (rất lịch sự, dùng ～まして)',
+            en: 'There was an accident, so the train was late. (very polite, use ～まして)'
+          },
+          ja: '{事|じ}{故|こ}がありまして、{電|でん}{車|しゃ}が{遅|おく}れました。'
+        },
+        {
+          prompt: {
+            vi: 'Tôi bị cảm nên đã nghỉ làm ạ. (rất lịch sự, dùng ～まして)',
+            en: 'I caught a cold, so I took time off work. (very polite, use ～まして)'
+          },
+          ja: '{風邪|かぜ}をひきまして、{会|かい}{社|しゃ}を{休|やす}みました。'
+        }
+      ]
+    },
+    {
+      pattern: 'V-ますので、～',
+      items: [
+        {
+          prompt: {
+            vi: 'Lát nữa tôi sẽ gọi điện, nên xin anh/chị đợi ở nhà ạ. (rất lịch sự, dùng ～ますので)',
+            en: "I'll call you later, so please wait at home. (very polite, use ～ますので)"
+          },
+          ja: 'あとで{電|でん}{話|わ}しますので、うちでお{待|ま}ちください。'
+        },
+        {
+          prompt: {
+            vi: 'Tôi có việc bận nên xin phép về ạ. (rất lịch sự, dùng ～ますので)',
+            en: "I have something to do, so I'll be leaving now. (very polite, use ～ますので)"
+          },
+          ja: '{用|よう}{事|じ}がありますので、{失|しつ}{礼|れい}します。'
         }
       ]
     }
@@ -102,31 +159,31 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Lớp 1 năm thứ nhất',
-        en: 'First grade, Class 1'
+        vi: 'Lớp 2 khối 5',
+        en: 'Fifth grade, Class 2'
       },
-      ja: '{一|いち}{年|ねん}{一|いっ}{組|くみ}'
+      ja: '{５|ご}{年|ねん}{２|に}{組|くみ}'
     },
     {
       prompt: {
         vi: 'Bị sốt',
         en: 'To come down with a fever'
       },
-      ja: '{熱|ねつ}を {出|だ}します'
+      ja: '{熱|ねつ}を{出|だ}します'
     },
     {
       prompt: {
         vi: 'Cho tôi gửi lời hỏi thăm.',
         en: 'Please give my regards.'
       },
-      ja: 'よろしく お{伝|つた}え ください。'
+      ja: 'よろしくお{伝|つた}えください。'
     },
     {
       prompt: {
-        vi: 'Xin phép tôi cúp máy ạ.',
-        en: 'Goodbye. (humble, said before hanging up the phone)'
+        vi: 'Tôi xin phép ạ. (nói trước khi cúp máy, lịch sự hơn しつれいします)',
+        en: 'Goodbye. (said before hanging up the phone, more polite than しつれいします)'
       },
-      ja: '{失|しつ}{礼|れい} いたします。'
+      ja: '{失|しつ}{礼|れい}いたします。'
     }
   ]
 };

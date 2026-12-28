@@ -15,7 +15,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
   },
   vocab: [
     {
-      word: '{降|お}ろします、{下|お}ろします',
+      word: '{降|お}ろします／{下|お}ろします',
       reading: 'おろします',
       partOfSpeech: 'verb',
       meaning: {
@@ -32,36 +32,11 @@ export const n4Lesson48: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{世|せ}{話|わ}を します',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'chăm sóc',
-        en: 'to take care of'
-      }
-    },
-    {
-      word: '{録|ろく}{音|おん}',
-      partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'verb',
-      meaning: {
-        vi: 'ghi âm',
-        en: 'audio recording'
-      }
-    },
-    {
       word: '{録|ろく}{音|おん}します',
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ghi âm',
         en: 'to record (audio)'
-      }
-    },
-    {
-      word: '{嫌|いや} [な]',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'chán, không thích',
-        en: 'unpleasant, not liked'
       }
     },
     {
@@ -89,19 +64,11 @@ export const n4Lesson48: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{自|じ}{由|ゆう}に',
-      partOfSpeech: 'adverb',
-      meaning: {
-        vi: 'một cách tự do, thoải mái',
-        en: 'freely'
-      }
-    },
-    {
-      word: '〜{間|かん}',
+      word: '～{間|かん}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'trong khoảng ~',
-        en: 'for ~ (a length of time)'
+        vi: 'trong ~ (khoảng thời gian, ３日間: trong 3 ngày)',
+        en: 'for ~ (a length of time, ３日間: for 3 days)'
       }
     },
     {
@@ -117,16 +84,16 @@ export const n4Lesson48: Lesson<Bilingual> = {
       word: 'それまでに',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'cho đến lúc đấy, trước thời điểm đó',
-        en: 'by then, before that time'
+        vi: 'trước lúc đó',
+        en: 'by then'
       }
     },
     {
       word: '{楽|たの}しみます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tận hưởng, vui vẻ',
-        en: 'to enjoy, to have fun'
+        vi: 'tận hưởng',
+        en: 'to enjoy'
       }
     },
     {
@@ -146,11 +113,11 @@ export const n4Lesson48: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'パーセント',
+      word: '～パーセント',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'percent - phần trăm',
-        en: 'percent'
+        vi: '~ phần trăm',
+        en: '~ percent'
       }
     },
     {
@@ -181,7 +148,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
   ],
   phrases: [
     {
-      word: 'お{忙|いそが}しい ですか。',
+      word: 'お{忙|いそが}しいですか？',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Anh/Chị có bận không ạ? (hỏi người trên)',
@@ -197,7 +164,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'いい ことですね。',
+      word: 'いいことですね。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Điều đó hay quá nhỉ!',
@@ -227,7 +194,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'miller',
-          ja: '{部|ぶ}{長|ちょう}、{今|いま} お{忙|いそが}しいですか。',
+          ja: '{部|ぶ}{長|ちょう}、{今|いま}お{忙|いそが}しいですか？',
           meaning: {
             vi: 'Trưởng phòng, bây giờ chị có bận không ạ?',
             en: 'Ms. Nakamura, are you busy right now?'
@@ -235,7 +202,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'nakamura',
-          ja: 'いいえ。どうぞ。',
+          ja: 'いいえ、どうぞ。',
           meaning: {
             vi: 'Không. Mời cậu.',
             en: 'No. Go ahead.'
@@ -243,7 +210,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: '{実|じつ}は お{願|ねが}いが あって……',
+          ja: '{実|じつ}はお{願|ねが}いがあって……',
           meaning: {
             vi: 'Thực ra tôi có chuyện muốn xin phép...',
             en: 'Actually, I have a favor to ask...'
@@ -251,7 +218,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'nakamura',
-          ja: '{何|なん}ですか。',
+          ja: '{何|なん}ですか？',
           meaning: {
             vi: 'Chuyện gì thế?',
             en: 'What is it?'
@@ -259,7 +226,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: '{来|らい}{月|げつ}の {７日|なのか}から {１０日|とおか}{間|かん} {休|やす}ませて いただけませんか。',
+          ja: '{来|らい}{月|げつ}の{７日|なのか}から、{１０日|とおか}{間|かん}{休|やす}ませていただけませんか？',
           meaning: {
             vi: 'Từ ngày mồng 7 tháng sau, cho tôi xin phép nghỉ 10 ngày có được không ạ?',
             en: 'Could you let me take 10 days off, starting on the 7th of next month?'
@@ -275,7 +242,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい。アメリカの {友|とも}{達|だち}が {結|けっ}{婚|こん}{式|しき}を しますので。',
+          ja: 'はい。アメリカの{友|とも}{達|だち}が{結|けっ}{婚|こん}{式|しき}をしますので。',
           meaning: {
             vi: 'Vâng. Bạn tôi ở Mỹ sắp lập gia đình.',
             en: 'Yes. A friend of mine in the US is getting married.'
@@ -283,9 +250,9 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'nakamura',
-          ja: 'そうですか。{来|らい}{月|げつ} {２０日|はつか}に {営|えい}{業|ぎょう}の {会|かい}{議|ぎ}が あります。それまでに {帰|かえ}って {来|こ}られますか。',
+          ja: 'そうですか。{来|らい}{月|げつ}の{２０日|はつか}に{営|えい}{業|ぎょう}の{会|かい}{議|ぎ}があります。それまでに{帰|かえ}って{来|こ}られますか？',
           meaning: {
-            vi: 'Thế à. Tháng sau ngày 20 có cuộc họp về kinh doanh, cậu có thể trở lại trước thời điểm đó được chứ?',
+            vi: 'Vậy à. Tháng sau ngày 20 có cuộc họp về kinh doanh, cậu có thể trở lại trước thời điểm đó được chứ?',
             en: "I see. There's a sales meeting on the 20th of next month. Can you be back by then?"
           }
         },
@@ -299,7 +266,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'nakamura',
-          ja: 'それなら かまいません。{楽|たの}しい {旅|りょ}{行|こう}を。',
+          ja: 'それならかまいません。{楽|たの}しい{旅|りょ}{行|こう}を。',
           meaning: {
             vi: 'Thế thì không có vấn đề gì. Chúc cậu có một chuyến đi vui vẻ.',
             en: "In that case, it's fine. Have a nice trip."
@@ -307,7 +274,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'ありがとう ございます。',
+          ja: 'ありがとうございます。',
           meaning: {
             vi: 'Cảm ơn trưởng phòng.',
             en: 'Thank you very much.'
@@ -321,7 +288,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       pattern: 'V-させる',
       flashcardSentences: [
         {
-          ja: '{母|はは}は {弟|おとうと}に {野|や}{菜|さい}を {食|た}べさせました。',
+          ja: '{母|はは}は{弟|おとうと}に{野|や}{菜|さい}を{食|た}べさせました。',
           meaning: {
             vi: 'Mẹ bắt em trai tôi ăn rau.',
             en: 'My mother made my younger brother eat vegetables.'
@@ -330,7 +297,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{部|ぶ}{長|ちょう}は ミラーさんを アメリカへ {出|しゅっ}{張|ちょう}',
+          before: '{部|ぶ}{長|ちょう}はミラーさんをアメリカへ{出|しゅっ}{張|ちょう}',
           answer: 'させます',
           after: '。',
           distractors: ['されます', 'しせます', 'させられます'],
@@ -340,7 +307,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'わたしは {娘|むすめ}を {自|じ}{由|ゆう}に ',
+          before: '{私|わたし}は{娘|むすめ}を{自|じ}{由|ゆう}に',
           answer: '{遊|あそ}ばせました',
           after: '。',
           distractors: ['{遊|あそ}びせました', '{遊|あそ}ばれました', '{遊|あそ}ばさせました'],
@@ -350,10 +317,10 @@ export const n4Lesson48: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{母|はは}は {弟|おとうと}に {野|や}{菜|さい}を ',
+          before: '{母|はは}は{弟|おとうと}に{野|や}{菜|さい}を',
           answer: '{食|た}べさせました',
           after: '。',
-          distractors: ['{食|た}べせました', '{食|た}べられました', '{食|た}べさせられました'],
+          distractors: ['{食|た}べせました', '{食|た}べらせました', '{食|た}べされました'],
           meaning: {
             vi: 'Mẹ bắt em trai tôi ăn rau.',
             en: 'My mother made my younger brother eat vegetables.'
@@ -365,20 +332,20 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Causative form (V-させる)'
       },
       explanation: {
-        vi: 'Thể sai khiến: bắt hoặc cho ai làm gì. Sau khi đổi, động từ chia tiếp như nhóm II. Người cấp dưới không dùng sai khiến với cấp trên - dùng 〜て いただきます hoặc 〜て もらいます.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).',
-        en: 'The causative form means to make or let someone do something. The new verb then conjugates like a Group 2 verb. Do not use the causative form when you get someone above you to do something: use 〜て いただきます or 〜て もらいます.\n- Group 1: change the sound before ます from the い row to the あ row, then add せます (かきます → かかせます). The sound い itself becomes わ (かいます → かわせます).\n- Group 2: drop ます and add させます (たべます → たべさせます).\n- Group 3: します → させます, {来|き}ます → {来|こ}させます (read こさせます).'
+        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, anh chị với em, cấp trên với cấp dưới, ... Phải dựa vào ngữ cảnh để biết là bắt hay cho phép.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).\nSau khi đổi, động từ chia tiếp như nhóm II: かかせます → かかせる, かかせない, かかせて.\nKhông dùng thể này khi người trên làm gì cho mình. Khi đó dùng V-て いただきます (bài 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (Tôi được trưởng phòng giải thích cho). Với bạn bè hoặc người dưới thì dùng V-て もらいます (bài 24).\nĐừng nhầm với thể bị động (bài 37): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
+        en: 'Used when someone makes or lets a person below them do something: parents with children, older with younger brothers and sisters, a boss with staff. The context tells you whether it means make or let.\n- Group 1: change the sound before ます from the い row to the あ row, then add せます (かきます → かかせます). The sound い itself becomes わ (かいます → かわせます).\n- Group 2: drop ます and add させます (たべます → たべさせます).\n- Group 3: します → させます, {来|き}ます → {来|こ}させます (read こさせます).\nThe new verb then conjugates like a Group 2 verb: かかせます → かかせる, かかせない, かかせて.\nDo not use this form when someone above you does something for you. Use V-て いただきます (Lesson 41) instead: {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (The department manager explained it to me). With friends or people below you, use V-て もらいます (Lesson 24).\nDo not mix it up with the passive form (Lesson 37): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
       },
 
       examples: [
         {
-          ja: '{部|ぶ}{長|ちょう}は ミラーさんを アメリカへ {出|しゅっ}{張|ちょう}させます。',
+          ja: '{部|ぶ}{長|ちょう}はミラーさんをアメリカへ{出|しゅっ}{張|ちょう}させます。',
           meaning: {
             vi: 'Trưởng phòng phân công anh Miller đi công tác ở Mỹ.',
             en: 'The department manager is having Mr. Miller go on a business trip to the US.'
           }
         },
         {
-          ja: 'わたしは {娘|むすめ}を {自|じ}{由|ゆう}に {遊|あそ}ばせました。',
+          ja: '{私|わたし}は{娘|むすめ}を{自|じ}{由|ゆう}に{遊|あそ}ばせました。',
           meaning: {
             vi: 'Tôi đã để con gái chơi tự do.',
             en: 'I let my daughter play freely.'
@@ -390,7 +357,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       pattern: 'N を / N に (causee)',
       flashcardSentences: [
         {
-          ja: '{先|せん}{生|せい}は {学|がく}{生|せい}を {立|た}たせました。',
+          ja: '{先|せん}{生|せい}は{学|がく}{生|せい}を{立|た}たせました。',
           meaning: {
             vi: 'Thầy giáo bắt học sinh đứng dậy.',
             en: 'The teacher made the students stand up.'
@@ -401,17 +368,17 @@ export const n4Lesson48: Lesson<Bilingual> = {
         {
           before: '{娘|むすめ}',
           answer: 'に',
-          after: ' {朝|あさ}ごはんの {準|じゅん}{備|び}を {手|て}{伝|つだ}わせます。',
-          distractors: ['を', 'が', 'で'],
+          after: '{朝|あさ}ごはんの{準|じゅん}{備|び}を{手|て}{伝|つだ}わせます。',
+          distractors: ['を', 'へ', 'で'],
           meaning: {
             vi: 'Tôi cho con gái phụ chuẩn bị bữa sáng.',
             en: 'I have my daughter help make breakfast.'
           }
         },
         {
-          before: '{部|ぶ}{長|ちょう}は ミラーさん',
+          before: '{部|ぶ}{長|ちょう}はミラーさん',
           answer: 'を',
-          after: ' {大|おお}{阪|さか}へ {出|しゅっ}{張|ちょう}させました。',
+          after: '{大|おお}{阪|さか}へ{出|しゅっ}{張|ちょう}させました。',
           distractors: ['が', 'で', 'へ'],
           meaning: {
             vi: 'Trưởng phòng cho anh Miller đi công tác ở Osaka.',
@@ -419,13 +386,13 @@ export const n4Lesson48: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{先|せん}{生|せい}は {生|せい}{徒|と}に {自|じ}{由|ゆう}に {意|い}{見|けん}',
-          answer: 'を',
-          after: ' {言|い}わせました。',
-          distractors: ['に', 'が', 'で'],
+          before: '{私|わたし}は',
+          answer: '{子|こ}どもに',
+          after: '{道|みち}の{右|みぎ}{側|がわ}を{歩|ある}かせます。',
+          distractors: ['{子|こ}どもを', '{子|こ}どもが', '{子|こ}どもで'],
           meaning: {
-            vi: 'Thầy giáo cho học sinh tự do nêu ý kiến.',
-            en: 'The teacher let the students give their opinions freely.'
+            vi: 'Tôi bắt con đi bộ ở bên phải đường.',
+            en: 'I make my child walk on the right side of the road.'
           }
         }
       ],
@@ -434,22 +401,29 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Particles for the person who is made or allowed to act (を / に)'
       },
       explanation: {
-        vi: 'Với nội động từ, người bị sai khiến dùng を. Với ngoại động từ, người dùng に, tân ngữ dùng を. Nếu câu đã có を chỉ nơi đi qua, người bị sai khiến dùng に.',
-        en: 'With an intransitive verb, the person who is made or allowed to act takes を. With a transitive verb, the person takes に and the object takes を. If the sentence already has を for a place someone passes through, the person takes に.'
+        vi: 'Người bị bắt hoặc được cho phép làm đi với を hay に, tùy động từ:\n- Nội động từ: người + を.\n- Ngoại động từ: người + に, tân ngữ + を.\n- Nội động từ có nơi đi qua + を ({道|みち}を {歩|ある}きます): người + に, để câu không có hai を.',
+        en: 'The person who is made or allowed to act takes を or に, depending on the verb:\n- Intransitive verb: person + を.\n- Transitive verb: person + に, object + を.\n- Intransitive verb with a place passed through + を ({道|みち}を {歩|ある}きます): person + に, so that the sentence does not have two を.'
       },
       examples: [
         {
-          ja: '{朝|あさ}は {忙|いそが}しいので、{娘|むすめ}に {朝|あさ}ごはんの {準|じゅん}{備|び}を {手|て}{伝|つだ}わせます。',
+          ja: '{朝|あさ}は{忙|いそが}しいので、{娘|むすめ}に{朝|あさ}ごはんの{準|じゅん}{備|び}を{手|て}{伝|つだ}わせます。',
           meaning: {
             vi: 'Buổi sáng bận nên tôi sai con gái giúp chuẩn bị bữa sáng.',
             en: "I'm busy in the morning, so I have my daughter help make breakfast."
           }
         },
         {
-          ja: '{先|せん}{生|せい}は {生|せい}{徒|と}に {自|じ}{由|ゆう}に {意|い}{見|けん}を {言|い}わせました。',
+          ja: '{先|せん}{生|せい}は{生|せい}{徒|と}に{自|じ}{由|ゆう}に{意|い}{見|けん}を{言|い}わせました。',
           meaning: {
             vi: 'Thầy giáo cho học sinh tự do phát biểu ý kiến.',
             en: 'The teacher let the students express their opinions freely.'
+          }
+        },
+        {
+          ja: '{私|わたし}は{子|こ}どもに{道|みち}の{右|みぎ}{側|がわ}を{歩|ある}かせます。',
+          meaning: {
+            vi: 'Tôi bắt con đi bộ ở bên phải đường.',
+            en: 'I make my child walk on the right side of the road.'
           }
         }
       ]
@@ -458,7 +432,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       pattern: 'V-させて いただけませんか',
       flashcardSentences: [
         {
-          ja: '{少|すこ}し {休|やす}ませて いただけませんか。',
+          ja: '{少|すこ}し{休|やす}ませていただけませんか？',
           meaning: {
             vi: 'Cho phép tôi nghỉ một chút được không ạ?',
             en: 'Could you let me rest a little?'
@@ -467,29 +441,29 @@ export const n4Lesson48: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'すみません。ここに {車|くるま}を {止|と}め',
+          before: 'すみません。ここに{車|くるま}を{止|と}め',
           answer: 'させて',
-          after: ' いただけませんか。',
-          distractors: ['て', 'られて', 'せて'],
+          after: 'いただけませんか？',
+          distractors: ['らせて', 'られて', 'せて'],
           meaning: {
             vi: 'Xin lỗi, cho phép tôi đỗ xe ở đây được không ạ?',
             en: 'Excuse me, could you let me park my car here?'
           }
         },
         {
-          before: '{友|とも}{達|だち}の {結|けっ}{婚|こん}{式|しき}が あるので、{早|はや}く ',
+          before: '{友|とも}{達|だち}の{結|けっ}{婚|こん}{式|しき}があるので、{早|はや}く',
           answer: '{帰|かえ}らせて',
-          after: ' いただけませんか。',
-          distractors: ['{帰|かえ}って', '{帰|かえ}らせられて', '{帰|かえ}させて'],
+          after: 'いただけませんか？',
+          distractors: ['{帰|かえ}られて', '{帰|かえ}らせられて', '{帰|かえ}させて'],
           meaning: {
             vi: 'Tôi có đám cưới của bạn nên cho tôi về sớm được không ạ?',
             en: "I have a friend's wedding, so could you let me leave early?"
           }
         },
         {
-          before: '{熱|ねつ}が あるので、きょうは {休|やす}ませて ',
+          before: '{熱|ねつ}があるので、きょうは{休|やす}ませて',
           answer: 'いただけませんか',
-          after: '。',
+          after: '？',
           distractors: ['いただきませんか', 'くださいましたか', 'さしあげませんか'],
           meaning: {
             vi: 'Tôi bị sốt nên hôm nay cho tôi nghỉ được không ạ?',
@@ -502,17 +476,17 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Could you let me ~? (V-させて いただけませんか)'
       },
       explanation: {
-        vi: 'V-させて いただけませんか xin phép cấp trên cho mình được làm. So với bài 26 〜て いただけませんか (nhờ người khác làm), đây là xin phép cho bản thân được làm.',
-        en: 'Use V-させて いただけませんか to ask someone above you for permission to do something yourself. Compare it with 〜て いただけませんか in Lesson 26: there you ask the other person to do something, here you ask to be allowed to do it.'
+        vi: 'Dùng để xin phép người nghe cho mình làm gì, một cách rất lịch sự.\n- V-て いただけませんか (bài 26): nhờ người nghe làm.\n- V-させて いただけませんか: người nói xin được làm.\nV-ても いいですか (bài 15) cũng là xin phép nhưng không lịch sự bằng.',
+        en: 'A very polite way to ask the listener for permission to do something yourself.\n- V-て いただけませんか (Lesson 26): you ask the listener to do it.\n- V-させて いただけませんか: you ask to be allowed to do it.\nV-ても いいですか (Lesson 15) also asks for permission, but it is less polite.'
       },
       examples: [],
       answers: {
         examples: [
           {
-            ja: 'すみません。ここに {車|くるま}を {止|と}めさせて いただけませんか。',
+            ja: 'すみません。しばらくここに{車|くるま}を{止|と}めさせていただけませんか？',
             meaning: {
               vi: 'Xin lỗi, làm ơn cho tôi để xe ở đây một lát có được không ạ?',
-              en: 'Excuse me, could you let me park my car here?'
+              en: 'Excuse me, could you let me park my car here for a while?'
             },
 
             dialogueGroup: 'qa-48-3-1',
@@ -522,7 +496,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
             }
           },
           {
-            ja: 'すみませんが、ここは ちょっと……。',
+            ja: 'すみませんが、ここはちょっと……。',
             meaning: {
               vi: 'Xin lỗi, chỗ này thì hơi khó...',
               en: "I'm sorry, but this spot is a little..."
@@ -534,7 +508,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{友|とも}{達|だち}の {結|けっ}{婚|こん}{式|しき}が あるので、{早|はや}く {帰|かえ}らせて いただけませんか。',
+            ja: '{友|とも}{達|だち}の{結|けっ}{婚|こん}{式|しき}があるので、{早|はや}く{帰|かえ}らせていただけませんか？',
             meaning: {
               vi: 'Tôi phải đi dự đám cưới của một người bạn nên cho phép tôi về sớm có được không?',
               en: "I have a friend's wedding, so could you let me leave early?"
