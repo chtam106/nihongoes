@@ -16,11 +16,13 @@ type SpeakableTableTextProps = {
   text: string;
   /** Voice of the clip (WORD_VOICE for a word); defaults to READING_VOICE. */
   voice?: SpeechVoice;
+  /** What a screen reader calls the text; defaults to the general play label. */
+  label?: string;
   children: ReactNode;
 };
 
 /** Clickable Japanese text for table cells - no card/button chrome. */
-export function SpeakableTableText({ text, voice, children }: SpeakableTableTextProps) {
+export function SpeakableTableText({ text, voice, label, children }: SpeakableTableTextProps) {
   const { t } = useTranslation();
   const canSpeak = useSpeechEnabled();
   const spokenText = formatJapaneseDisplay(text);
@@ -40,7 +42,7 @@ export function SpeakableTableText({ text, voice, children }: SpeakableTableText
       ref={preloadRef}
       role={canSpeak ? 'button' : undefined}
       tabIndex={canSpeak ? 0 : undefined}
-      aria-label={canSpeak ? t('common.playAudio') : undefined}
+      aria-label={canSpeak ? (label ?? t('common.playAudio')) : undefined}
       onPointerDown={canSpeak ? speechClick.onPointerDown : undefined}
       onClick={canSpeak ? speechClick.onClick : undefined}
       onKeyDown={canSpeak ? handleKeyDown : undefined}

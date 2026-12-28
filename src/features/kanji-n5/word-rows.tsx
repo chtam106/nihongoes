@@ -101,15 +101,13 @@ export function WordRows({ rows }: WordRowsProps) {
 type WordColumnsProps = {
   /** Columns of the same length: row n holds the n-th word of each. */
   columns: readonly (readonly BookWord[])[];
-  /** Widths of the columns on a phone (`0.8fr 1fr 1.3fr`); even by default. */
-  phoneWidths?: string;
 };
 
 /**
- * Words side by side as a table, so a row compares them: いち, いちがつ, ついたち. A phone shows
+ * Words side by side as a table, so a row compares them: 三百 with 三千. A phone shows
  * the columns as given; a wide screen turns each column into a row.
  */
-export function WordColumns({ columns, phoneWidths }: WordColumnsProps) {
+function WordColumns({ columns }: WordColumnsProps) {
   const length = columns[0]?.length ?? 0;
 
   return (
@@ -125,13 +123,10 @@ export function WordColumns({ columns, phoneWidths }: WordColumnsProps) {
           md: 'none'
         },
         gridTemplateColumns: {
-          xs: phoneWidths ?? `repeat(${columns.length}, 1fr)`,
+          xs: `repeat(${columns.length}, 1fr)`,
           md: `repeat(${length}, 1fr)`
         },
-        gap: {
-          xs: phoneWidths ? 1 : CARD_GAP,
-          md: CARD_GAP
-        }
+        gap: CARD_GAP
       }}
     >
       {columns.flatMap((words, column) =>
