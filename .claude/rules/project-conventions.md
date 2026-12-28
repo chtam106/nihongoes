@@ -19,6 +19,7 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 - After a merge the user confirmed, delete that PR's head branch on origin (`git push origin --delete <branch>`) and locally (`git switch` to another branch, then `git branch -d <branch>`). Do NOT delete protected branches: `master` and `release-*` (GitHub ruleset "Protect branch"). Do not force-delete (`-D`) a branch that is not fully merged.
 - Before a deploy, run the simple checks only (per the user's choice): `pnpm run check`, the unit tests (`pnpm test`) and the content audits the change touches (`audit-ruby`, `audit-vi`). Do NOT run `pnpm build` or the e2e tests each time: CI builds on the PR into `release-production`. Run them locally only when the user asks, or when a change is risky for the build itself (routing, `next.config.ts`, dependencies).
 - Do not wait for Vercel before merging. When the user asks to merge or deploy, merge without polling the Vercel check; if a branch ruleset blocks the merge, wait only for the required GitHub CI checks.
+- A deploy ends when both PRs are merged and the branch is deleted: do not wait for the Vercel build or check the production site afterwards, unless the user asks (per the user's choice).
 
 ## Choices for the user (IMPORTANT)
 
