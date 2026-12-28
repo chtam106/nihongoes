@@ -50,7 +50,7 @@ const words = {
   narrow: w('{狭|せま}い', 'hẹp, chật', 'narrow, small (of a space)'),
   electricityBill: w('{電|でん}{気|き}{代|だい}', 'tiền điện', 'electricity bill'),
   rent: w('{部屋|へや}{代|だい}', 'tiền phòng', 'rent, room charge'),
-  complicated: w('{複|ふく}{雑|ざつ}な', 'phức tạp', 'complicated'),
+  complicated: w('{複|ふく}{雑|ざつ} [な]', 'phức tạp', 'complicated'),
   dirty: w('{汚|きたな}い', 'bẩn', 'dirty'),
   embarrassed: w('{恥|は}ずかしい', 'xấu hổ, ngượng', 'embarrassed, embarrassing'),
   inTrouble: w('{困|こま}ります', 'gặp khó khăn, khó xử', 'to be in trouble, to be at a loss'),

@@ -47,7 +47,7 @@ const words = {
   thick: w('{厚|あつ}い', 'dày (sách, vải, ...)', 'thick (a book, cloth, ...)'),
   thin: w('{薄|うす}い', 'mỏng; nhạt, loãng', 'thin; weak (coffee), light (a color)'),
   fat: w('{太|ふと}い', 'to, đậm (nét, sợi dây, thân cây, ...)', 'thick (a line, a rope, a tree)'),
-  quiet: w('{静|しず}かな', 'yên tĩnh', 'quiet'),
+  quiet: w('{静|しず}か [な]', 'yên tĩnh', 'quiet'),
   cry: w('{泣|な}きます', 'khóc', 'to cry'),
   laugh: w('{笑|わら}います', 'cười', 'to laugh, to smile'),
   break: w(
@@ -57,7 +57,7 @@ const words = {
   ),
   times: w('〜{倍|ばい}', 'gấp ~ lần', '~ times as much'),
   air: w('{空|くう}{気|き}', 'không khí', 'air'),
-  safe: w('{安|あん}{全|ぜん}な', 'an toàn', 'safe'),
+  safe: w('{安|あん}{全|ぜん} [な]', 'an toàn', 'safe'),
   happen: w(
     '{起|お}きます',
     'xảy ra (tai nạn, động đất, ...)',
@@ -601,7 +601,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   },
   {
     reading: 'あんぜん',
-    after: 'な',
+    after: '',
     choices: ['安金', '案全', '安全', '女全'],
     answer: '安全',
     word: words.safe
@@ -811,7 +811,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['しず'],
     on: ['せい'],
     words: [words.quiet],
-    extraWords: [w('{冷|れい}{静|せい}な', 'bình tĩnh', 'calm')]
+    extraWords: [w('{冷|れい}{静|せい} [な]', 'bình tĩnh', 'calm')]
   },
   {
     char: '泣',

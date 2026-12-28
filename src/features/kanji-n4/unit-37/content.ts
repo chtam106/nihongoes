@@ -57,7 +57,7 @@ const words = {
   request: w('{頼|たの}みます', 'nhờ (ai làm việc gì)', 'to ask (someone to do something)'),
   warn: w('{注|ちゅう}{意|い}します', 'nhắc nhở; chú ý', 'to warn, to tell off; to be careful'),
   invite: w('{招|しょう}{待|たい}します', 'mời (trang trọng)', 'to invite (formal)'),
-  tough: w('{大|たい}{変|へん}な', 'vất vả, khó khăn', 'hard, tough'),
+  tough: w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough'),
   makeDirty: w('{汚|よご}します', 'làm bẩn', 'to make dirty'),
   hold: w('{行|おこな}います', 'tổ chức, tiến hành', 'to hold, to carry out'),
   allJapan: w('{日|に}{本|ほん}{中|じゅう}', 'khắp nước Nhật', 'all over Japan'),

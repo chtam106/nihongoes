@@ -897,7 +897,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.excuse],
     extraWords: [
       w('お{礼|れい}', 'lời cảm ơn, quà cảm ơn', 'thanks, a thank-you gift'),
-      w('{失|しつ}{礼|れい}な', 'thất lễ, vô lễ', 'rude')
+      w('{失|しつ}{礼|れい} [な]', 'thất lễ, vô lễ', 'rude')
     ]
   }
 ];

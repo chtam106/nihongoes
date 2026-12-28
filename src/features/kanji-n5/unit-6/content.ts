@@ -734,7 +734,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.big, words.university, words.universityStudent],
     extraWords: [
       w('{大人|おとな}', 'người lớn', 'adult'),
-      w('{大|たい}{切|せつ}な', 'quan trọng, quý', 'important, precious')
+      w('{大|たい}{切|せつ} [な]', 'quan trọng, quý', 'important, precious')
     ],
     note: b(
       '大人 (おとな) có cách đọc riêng cho cả từ.',

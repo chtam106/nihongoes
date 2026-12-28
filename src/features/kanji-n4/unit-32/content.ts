@@ -55,7 +55,7 @@ const words = {
   inTime: w('{間|ま}に{合|あ}います', 'kịp giờ, đến kịp', 'to be in time'),
   crowded: w('{込|こ}みます', 'đông (đường, tàu, ...)', 'to get crowded'),
   waterSupply: w('{水|すい}{道|どう}', 'nước máy', 'running water, water supply'),
-  enough: w('{十|じゅう}{分|ぶん}な', 'đủ, đầy đủ', 'enough'),
+  enough: w('{十|じゅう}{分|ぶん} [な]', 'đủ, đầy đủ', 'enough'),
   chill: w('{冷|ひ}やします', 'làm mát, làm lạnh', 'to chill, to cool'),
   practice: w('{練|れん}{習|しゅう}します', 'luyện tập', 'to practice'),
   win: w('{勝|か}ちます', 'thắng', 'to win'),

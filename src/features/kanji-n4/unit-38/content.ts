@@ -62,7 +62,7 @@ const words = {
   small: w('{小|ちい}さな', 'nhỏ, bé (đứng trước danh từ)', 'small (before a noun)'),
   big: w('{大|おお}きな', 'to, lớn (đứng trước danh từ)', 'big (before a noun)'),
   firstTime: w('{初|はじ}めて', 'lần đầu tiên', 'for the first time'),
-  unreasonable: w('{無|む}{理|り}な', 'quá sức', 'unreasonable, beyond your limits'),
+  unreasonable: w('{無|む}{理|り} [な]', 'quá sức', 'unreasonable, beyond your limits'),
   difficult: w('{難|むずか}しい', 'khó', 'difficult'),
   fast: w('{速|はや}い', 'nhanh (tốc độ)', 'fast, quick'),
   raise: w('{育|そだ}てます', 'nuôi (con), trồng (cây)', 'to raise (a child), to grow (plants)'),
@@ -667,7 +667,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   },
   {
     reading: 'むり',
-    after: 'な',
+    after: '',
     choices: ['無理', '黒理', '無料', '熱理'],
     answer: '無理',
     word: words.unreasonable

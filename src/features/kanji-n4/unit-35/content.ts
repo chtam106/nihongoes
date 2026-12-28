@@ -961,7 +961,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.change],
     extraWords: [
       w('{変|か}えます', 'đổi, thay đổi (giờ hẹn, địa chỉ, ...)', 'to change (a time, an address)'),
-      w('{大|たい}{変|へん}な', 'vất vả, khó khăn', 'hard, tough')
+      w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough')
     ]
   },
   {
