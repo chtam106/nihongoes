@@ -12,6 +12,7 @@
  *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: its example words)
  *   pnpm voicevox:audio --level mock        (the JLPT mock tests' listening: one clip per tape line, fixed voices)
  *   pnpm voicevox:audio --level kanji-n5    (the sentences and dialogues of the Kanji N5 units)
+ *   pnpm voicevox:audio --level kanji-n4    (the same of the Kanji N4 units, 21 to 50)
  *   pnpm voicevox:audio --level listening   (the listening exercises: one clip per line, fixed voices, mora timings)
  *   pnpm voicevox:audio --list-speakers
  *   pnpm voicevox:audio --samples           (one sentence per character; --all-styles for every style)
@@ -63,6 +64,7 @@ import {
 } from '@/utils/spoken-reading';
 import { encodeM4a, ENCODE_VERSION } from './encode-audio';
 import { addTimepoints } from './timepoints';
+import { collectKanjiN4Speech } from '@/features/kanji-n4/spoken-texts';
 import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
 import { collectSiteWords, siteWordsVoice } from './site-words';
 
@@ -507,7 +509,7 @@ function collectListeningCards(): Card[] {
  * voice shares its clip (same text, same name), so it keeps the plain reading of that clip.
  */
 function listeningCardsToMake(cards: Card[]): Card[] {
-  const others = clipPathsOf([...LESSON_LEVELS, 'kanji-n5', 'mock']);
+  const others = clipPathsOf([...LESSON_LEVELS, 'kanji-n5', 'kanji-n4', 'mock']);
 
   return cards.map((card) => {
     if (!others.has(voicevoxAudioPath(card.siteText, card.voice))) {
@@ -540,9 +542,11 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
     return kinds.has('listening') ? collectListeningCards() : [];
   }
 
-  if (level === 'kanji-n5') {
+  if (level === 'kanji-n5' || level === 'kanji-n4') {
+    const collect = level === 'kanji-n5' ? collectKanjiN5Speech : collectKanjiN4Speech;
+
     return kinds.has('dialogue')
-      ? collectKanjiN5Speech(from, to).sentences.map(({ id, voice, ...sentence }) =>
+      ? collect(from, to).sentences.map(({ id, voice, ...sentence }) =>
           sentenceCard(id, 'dialogue', Number(id.split(':')[0]), sentence, voice)
         )
       : [];
@@ -882,11 +886,11 @@ function clipPathsOf(levels: readonly string[]): Set<string> {
  * Written to `voicevox-out/expected-paths.json` for `pnpm voicevox:prune`.
  */
 function listExpectedPaths() {
-  const levels = [...LESSON_LEVELS, 'kanji-n5', 'mock', 'listening'];
+  const levels = [...LESSON_LEVELS, 'kanji-n5', 'kanji-n4', 'mock', 'listening'];
   const paths = clipPathsOf(levels);
 
   // The Google clips (pnpm google:audio). The VOICEVOX clips of the same words stay as fallback.
-  for (const level of [...LESSON_LEVELS, 'kanji-n5']) {
+  for (const level of [...LESSON_LEVELS, 'kanji-n5', 'kanji-n4']) {
     for (const word of collectSiteWords(level)) {
       paths.add(voicevoxAudioPath(word.siteText, siteWordsVoice(level)));
     }

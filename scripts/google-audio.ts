@@ -7,6 +7,7 @@
  *   pnpm google:audio --level n5 --from 1 --to 25     (vocab, useful phrases, reference words, grammar flashcards)
  *   pnpm google:audio --level kanji:grade-1           (a kanji track: readings + example words)
  *   pnpm google:audio --level kanji-n5 --from 1 --to 20   (the words of the Kanji N5 units)
+ *   pnpm google:audio --level kanji-n4 --from 21 --to 50  (the words of the Kanji N4 units)
  *   ... --reference                               (a JLPT level: only its reference blocks)
  *   ... --limit N, --dry-run                          (first N words; print the words, no request)
  *
