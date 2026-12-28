@@ -136,7 +136,7 @@ function measure() {
   }
 
   // A drawing and the words under it are one card: no line between them (Units 5, 13, 14, 16 had one).
-  for (const drawing of main.querySelectorAll('figure svg')) {
+  for (const drawing of main.querySelectorAll('figure img')) {
     const under = drawing.nextElementSibling;
 
     if (

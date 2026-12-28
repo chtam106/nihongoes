@@ -1,47 +1,21 @@
 'use client';
 
-import { Fragment, type ReactNode } from 'react';
+import { Fragment } from 'react';
 import { Box } from '@mui/material';
 import { ClockFace } from '@/features/kanji-n5/clock-face.tsx';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import { PICTURE_LINES } from '@/features/kanji-n5/picture-lines.ts';
 import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
-import { Caption, DRAWING_SX, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
+import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit4Content } from './content.ts';
 
-const HOUSE = <path d="M36 84V60h40v24zM30 62l26-22 26 22z" fill="#ffffff" />;
-
 /** The same house under the morning, noon and evening sky. */
-const SKIES: Record<string, ReactNode> = {
-  朝: (
-    <>
-      <path d="M0 0h160v84H0z" fill="#ffe0b2" stroke="none" />
-      <circle cx="122" cy="84" r="17" fill="#ffb74d" />
-      <path d="M122 60v-9M101 68l-7-7M143 68l7-7" />
-      <path d="M0 84h160v24H0z" fill="#c5e1a5" />
-      {HOUSE}
-    </>
-  ),
-  昼: (
-    <>
-      <path d="M0 0h160v84H0z" fill="#b3e5fc" stroke="none" />
-      <circle cx="116" cy="25" r="12" fill="#ffd54f" />
-      <path d="M116 7V4M116 46v-3M95 25h3M134 25h3M101 10l2 2M129 38l2 2M131 10l-2 2M103 38l-2 2" />
-      <path d="M0 84h160v24H0z" fill="#c5e1a5" />
-      {HOUSE}
-    </>
-  ),
-  晩: (
-    <>
-      <path d="M0 0h160v84H0z" fill="#5c6bc0" stroke="none" />
-      <path d="M124 10a15 15 0 1 0 8 26a17 17 0 0 1-8-26z" fill="#fff59d" />
-      <path d="M18 18h.1M44 12h.1M78 22h.1M96 10h.1M146 54h.1M20 46h.1" stroke="#ffffff" />
-      <path d="M0 84h160v24H0z" fill="#7e9a5f" />
-      {HOUSE}
-      <path d="M49 66h14v10H49z" fill="#ffd54f" />
-    </>
-  )
+const SKIES: Record<string, string> = {
+  朝: 'morning',
+  昼: 'noon',
+  晩: 'evening'
 };
 
 type Unit4PictureProps = {
@@ -76,9 +50,7 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
         >
           {scenes.map(({ word, meaning }) => (
             <DrawingCard key={word} word={word} meaning={meaning}>
-              <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
-                {SKIES[rubyPlain(word)]}
-              </Box>
+              <UnitImage unit={4} name={SKIES[rubyPlain(word)]} />
             </DrawingCard>
           ))}
         </Box>
@@ -150,9 +122,9 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
             gap: 3
           }}
         >
-          <SpeakingPerson line={PICTURE_LINES[4][0]} color="#f8bbd0" />
+          <SpeakingPerson line={PICTURE_LINES[4][0]} />
           <ClockFace hour={3} minute={30} label={`${picture.clockLabel} 3:30`} />
-          <SpeakingPerson line={PICTURE_LINES[4][1]} color="#90caf9" />
+          <SpeakingPerson line={PICTURE_LINES[4][1]} />
         </Box>
       </Box>
     </Box>
