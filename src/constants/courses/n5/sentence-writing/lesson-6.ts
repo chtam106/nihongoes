@@ -142,7 +142,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Ngày mai tôi đi ngắm hoa anh đào. ...Ngắm hoa à? Hay quá nhỉ.',
+            vi: 'Ngày mai tôi đi ngắm hoa anh đào. (dùng します) ...Ngắm hoa à? Hay quá nhỉ.',
             en: 'I am going cherry blossom viewing tomorrow. (use します) ...Cherry blossom viewing? How nice.'
           },
           ja: 'あしたお{花|はな}{見|み}をします。……お{花|はな}{見|み}ですか。いいですね。'

@@ -65,7 +65,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Dù đợi bao lâu cũng không ai đến.',
+            vi: 'Dù đợi bao lâu cũng không ai đến. (dùng いくら)',
             en: 'No matter how long I wait, no one comes. (use いくら)'
           },
           ja: 'いくら{待|ま}っても、だれも{来|き}ません。'

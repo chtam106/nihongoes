@@ -84,7 +84,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bài tập thì tôi nộp rồi.',
+            vi: 'Bài tập thì tôi nộp rồi. (dùng もう)',
             en: 'I already handed in the homework. (topic: the homework)'
           },
           ja: '{宿|しゅく}{題|だい}はもう{出|だ}しました。'
@@ -135,7 +135,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Giữ gìn sức khỏe nhé.',
+        vi: 'Giữ gìn sức khỏe nhé. (nói với người đang ốm)',
         en: 'Take care of yourself. (to someone who is sick)'
       },
       ja: 'お{大|だい}{事|じ}に。'

@@ -15,7 +15,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh/Chị đi nhặt rác à? ...Vâng, tôi là tình nguyện viên mà.',
+            vi: 'Anh/Chị đi nhặt rác à? ...Vâng, tôi là tình nguyện viên mà. (dùng んです)',
             en: "Are you going to pick up trash? ...Yes, I'm a volunteer. (use んです)"
           },
           ja: 'ごみを{拾|ひろ}いに{行|い}くんですか？……はい、ボランティアなんです。'
@@ -66,7 +66,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Chai thì tôi nên đem ra đâu?',
+            vi: 'Chai thì tôi nên đem ra đâu? (dùng 出します)',
             en: 'Where should I put out the bottles? (make the bottles the topic)'
           },
           ja: '{瓶|びん}はどこに{出|だ}したらいいですか？'
@@ -110,7 +110,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Tôi phải làm thế nào?',
+        vi: 'Tôi phải làm thế nào? (xin lời khuyên, dùng ～たら)',
         en: 'What should I do? (asking for advice)'
       },
       ja: 'どうしたらいいですか？'

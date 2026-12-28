@@ -86,14 +86,14 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tem cổ thì khó mà mua được.',
+            vi: 'Tem cổ thì khó mà mua được. (dùng なかなか)',
             en: 'Old stamps are hard to buy. (use なかなか)'
           },
           ja: '{古|ふる}い{切|きっ}{手|て}はなかなか{買|か}うことができません。'
         },
         {
           prompt: {
-            vi: 'Tôi mãi không ngủ được.',
+            vi: 'Tôi mãi không ngủ được. (dùng なかなか)',
             en: "I just can't get to sleep. (use なかなか)"
           },
           ja: 'なかなか{寝|ね}ることができません。'
@@ -112,7 +112,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Nhất định anh/chị phải đến Nhật nhé.',
+            vi: 'Nhất định anh/chị phải đến Nhật nhé. (dùng ぜひ)',
             en: 'Please do come to Japan. (use ぜひ)'
           },
           ja: 'ぜひ{日|に}{本|ほん}へ{来|き}てください。'
