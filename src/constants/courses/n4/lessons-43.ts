@@ -231,10 +231,10 @@ export const n4Lesson43: Lesson<Bilingual> = {
         },
         {
           speakerId: 'schmidt',
-          ja: 'ハンスです。うちの{子|こ}どもです。この{写|しゃ}{真|しん}は{体|たい}{育|いく}の{大|たい}{会|かい}のときです。',
+          ja: 'ハンスです。うちの{子|こ}どもです。これは{運|うん}{動|どう}{会|かい}の{写|しゃ}{真|しん}です。',
           meaning: {
-            vi: 'Là Hans, con trai tôi đấy. Tấm ảnh này chụp trong hội thi thể thao.',
-            en: "That's Hans, our son. This photo was taken at a sports meet."
+            vi: 'Là Hans, con trai tôi đấy. Đây là ảnh chụp ở ngày hội thể thao.',
+            en: "That's Hans, our son. This photo is from his school's sports day."
           }
         },
         {

@@ -468,7 +468,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ito',
-          ja: '{心|しん}{配|ぱい}しないでください。クラスでとても{人|にん}{気|き}ですよ。',
+          ja: '{心|しん}{配|ぱい}しないでください。クラスでとても{人|にん}{気|き}がありますよ。',
           meaning: {
             vi: 'Đừng lo. Ở lớp em Hans rất được các bạn quý.',
             en: "Please don't worry. He is very popular in class."
@@ -476,18 +476,18 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'それなら{安|あん}{心|しん}です。{勉|べん}{強|きょう}はどうですか？',
+          ja: 'それを{聞|き}いて、{安|あん}{心|しん}しました。{勉|べん}{強|きょう}はどうでしょうか？',
           meaning: {
-            vi: 'Thế thì tôi yên tâm rồi. Việc học tập thì sao ạ?',
-            en: "That's a relief. How are his studies?"
+            vi: 'Nghe cô nói vậy tôi yên tâm rồi. Còn việc học thì sao ạ?',
+            en: "I'm relieved to hear that. And how are his studies?"
           }
         },
         {
           speakerId: 'ito',
-          ja: '{毎|まい}{日|にち}テストがあって、{成|せい}{績|せき}もいいです。{算|さん}{数|すう}が{特|とく}に{上|じょう}{手|ず}ですね。',
+          ja: '{成|せい}{績|せき}もいいですよ。{毎|まい}{日|にち}テストがありますが、いつも{頑|がん}{張|ば}っています。{特|とく}に{英|えい}{語|ご}が{上|じょう}{手|ず}です。',
           meaning: {
-            vi: 'Hàng ngày có bài kiểm tra, kết quả của em cũng tốt. Đặc biệt giỏi toán.',
-            en: 'We have tests every day, and his grades are good too. He is especially good at math.'
+            vi: 'Kết quả học tập của em cũng tốt. Ngày nào cũng có bài kiểm tra nhưng em luôn cố gắng. Em đặc biệt giỏi tiếng Anh.',
+            en: 'His grades are good too. There is a test every day, but he always works hard. He is especially good at English.'
           }
         },
         {
@@ -500,9 +500,9 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ito',
-          ja: 'もちろんです。ぜひ{来|き}てハンスの{様|よう}{子|す}を{見|み}てください。',
+          ja: 'もちろんです。ぜひ{来|き}て、ハンス{君|くん}の{様|よう}{子|す}を{見|み}てください。',
           meaning: {
-            vi: 'Tất nhiên. Xin mời đến xem em Hans thế nào nhé.',
+            vi: 'Tất nhiên rồi. Mời anh nhà đến xem em Hans thế nào nhé.',
             en: 'Of course. Please do come and see how Hans is doing.'
           }
         }

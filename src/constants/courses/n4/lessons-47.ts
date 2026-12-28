@@ -264,10 +264,10 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'takahashi',
-          ja: '{渡|わた}{辺|なべ}さん、{最|さい}{近|きん}、{早|はや}く{帰|かえ}りますね。どうも{恋|こい}{人|びと}ができたようです。',
+          ja: 'あ、{行|い}ってしまいました……。{林|はやし}さん、{渡|わた}{辺|なべ}さんは{最|さい}{近|きん}、{早|はや}く{帰|かえ}りますね。どうも{恋|こい}{人|びと}ができたようです。',
           meaning: {
-            vi: 'Chị Watanabe dạo này về sớm nhỉ. Có vẻ như chị ấy mới có người yêu.',
-            en: "Ms. Watanabe has been going home early lately, hasn't she? It seems she has a new boyfriend."
+            vi: 'Ơ, đi mất rồi... Chị Hayashi này, chị Watanabe dạo này về sớm nhỉ. Có vẻ như chị ấy mới có người yêu.',
+            en: "Oh, she's gone... You know, Ms. Hayashi, Ms. Watanabe has been going home early lately. It seems she has a new boyfriend."
           }
         },
         {

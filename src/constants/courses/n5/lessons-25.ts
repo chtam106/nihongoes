@@ -233,26 +233,10 @@ export const n5Lesson25: Lesson<Bilingual> = {
         },
         {
           speakerId: 'yamada',
-          ja: 'そうですね。もし{時|じ}{間|かん}があったら、{今|こん}{晩|ばん}、{一|いっ}{杯|ぱい}{飲|の}みましょう。',
+          ja: 'そうですね。{大|おお}{阪|さか}へ{行|い}っても、{頑|がん}{張|ば}ってください。',
           meaning: {
-            vi: 'Đúng vậy nhỉ. Nếu có thời gian thì tối nay mình uống một ly nhé.',
-            en: "That's true. If you have time, let's have a drink tonight."
-          }
-        },
-        {
-          speakerId: 'miller',
-          ja: 'いいですね。{仕|し}{事|ごと}が{終|お}わったら、すぐ{行|い}きます。',
-          meaning: {
-            vi: 'Hay đấy. Xong việc là tôi đi ngay.',
-            en: "Sounds good. I'll come as soon as I finish work."
-          }
-        },
-        {
-          speakerId: 'yamada',
-          ja: '{大|おお}{阪|さか}へ{行|い}っても、{頑|がん}{張|ば}ってください。',
-          meaning: {
-            vi: 'Đến Osaka rồi anh cũng cố gắng nhé.',
-            en: 'Keep doing your best in Osaka too.'
+            vi: 'Đúng vậy nhỉ. Đến Osaka rồi anh cũng cố gắng nhé.',
+            en: "That's true. Keep doing your best in Osaka too."
           }
         },
         {
@@ -261,6 +245,22 @@ export const n5Lesson25: Lesson<Bilingual> = {
           meaning: {
             vi: 'Cảm ơn anh. Tôi sẽ cố gắng.',
             en: "Thank you. I'll do my best."
+          }
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'もし{時|じ}{間|かん}があったら、{今|こん}{晩|ばん}、{駅|えき}の{前|まえ}の{店|みせ}で{一|いっ}{杯|ぱい}{飲|の}みましょう。',
+          meaning: {
+            vi: 'Nếu có thời gian thì tối nay mình uống một ly ở quán trước ga nhé.',
+            en: "If you have time, let's have a drink tonight at a place in front of the station."
+          }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'いいですね。{仕|し}{事|ごと}が{終|お}わったら、すぐ{行|い}きます。',
+          meaning: {
+            vi: 'Hay đấy. Xong việc là tôi đi ngay.',
+            en: "Sounds good. I'll come as soon as I finish work."
           }
         }
       ]

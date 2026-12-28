@@ -288,17 +288,17 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'まだ{来|き}ていらっしゃいません……',
+          ja: 'すみません、まだ{来|き}ていないんです。',
           meaning: {
-            vi: 'Cô ấy chưa đến ạ...',
-            en: "She isn't here yet..."
+            vi: 'Xin lỗi chị, cô ấy vẫn chưa đến ạ.',
+            en: "I'm sorry, she isn't here yet."
           }
         },
         {
           speakerId: 'klara',
-          ja: 'それでは、{伊|い}{藤|とう}{先|せん}{生|せい}にお{伝|つた}えいただけませんか？',
+          ja: 'では、{伊|い}{藤|とう}{先|せん}{生|せい}に{伝|つた}えていただけませんか？',
           meaning: {
-            vi: 'Thế thì nhờ cô nhắn lại với cô Ito có được không ạ?',
+            vi: 'Vậy nhờ cô nhắn lại với cô Ito giúp tôi được không ạ?',
             en: 'Then could you please give Ms. Ito a message?'
           }
         },

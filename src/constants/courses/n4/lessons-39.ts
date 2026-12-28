@@ -436,7 +436,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'すみません。{携|けい}{帯|たい}{電|でん}{話|わ}を{家|うち}に{忘|わす}れてしまって……。',
+          ja: 'すみません。ケータイを{家|うち}に{忘|わす}れてしまって……。',
           meaning: {
             vi: 'Xin lỗi. Tôi để quên điện thoại ở nhà...',
             en: "I'm sorry. I left my cell phone at home..."
@@ -446,7 +446,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
           speakerId: 'nakamura',
           ja: 'わかりました。では、{会|かい}{議|ぎ}を{始|はじ}めましょう。',
           meaning: {
-            vi: 'Được rồi. Thôi, chúng ta bắt đầu cuộc họp thôi.',
+            vi: 'Tôi hiểu rồi. Vậy chúng ta bắt đầu cuộc họp nhé.',
             en: "I see. Well then, let's start the meeting."
           }
         }

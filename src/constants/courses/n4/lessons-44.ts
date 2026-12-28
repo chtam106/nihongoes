@@ -365,18 +365,10 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: 'かしこまりました。まずシャンプーからどうぞ。',
+          ja: 'かしこまりました。どういうふうになさいますか？',
           meaning: {
-            vi: 'Vâng ạ. Trước tiên mời chị gội đầu.',
-            en: "Certainly. Let's start with a shampoo. This way, please."
-          }
-        },
-        {
-          speakerId: 'stylist',
-          ja: 'どういうふうになさいますか？',
-          meaning: {
-            vi: 'Chị muốn cắt như thế nào ạ?',
-            en: 'How would you like it cut?'
+            vi: 'Vâng ạ. Chị muốn cắt như thế nào ạ?',
+            en: 'Certainly. How would you like it cut?'
           }
         },
         {
@@ -389,10 +381,34 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: 'いいスタイルですね。',
+          ja: 'すてきですね。では、まずシャンプーからどうぞ。',
           meaning: {
-            vi: 'Kiểu tóc đẹp đấy.',
-            en: "That's a nice style."
+            vi: 'Kiểu này đẹp quá ạ. Vậy mời chị gội đầu trước ạ.',
+            en: "That's lovely. Let's start with a shampoo, then. This way, please."
+          }
+        },
+        {
+          speakerId: 'lee',
+          ja: 'はい。',
+          meaning: {
+            vi: 'Vâng.',
+            en: 'All right.'
+          }
+        },
+        {
+          speakerId: 'stylist',
+          ja: 'シャンプーが{終|お}わりました。これからカットを{始|はじ}めます。',
+          meaning: {
+            vi: 'Gội đầu xong rồi ạ. Giờ tôi bắt đầu cắt nhé.',
+            en: "The shampoo is done. I'll start cutting now."
+          }
+        },
+        {
+          speakerId: 'lee',
+          ja: 'お{願|ねが}いします。',
+          meaning: {
+            vi: 'Vâng, nhờ chị.',
+            en: 'Yes, please.'
           }
         },
         {
@@ -413,10 +429,10 @@ export const n4Lesson44: Lesson<Bilingual> = {
         },
         {
           speakerId: 'stylist',
-          ja: 'できました。どうもお{疲|つか}れさまでした。',
+          ja: 'かしこまりました。……はい、できました。どうもお{疲|つか}れさまでした。',
           meaning: {
-            vi: 'Xong rồi ạ. Cảm ơn chị.',
-            en: 'All done. Thank you.'
+            vi: 'Vâng ạ... Xong rồi ạ. Cảm ơn chị.',
+            en: 'Certainly... All done. Thank you.'
           }
         },
         {

@@ -453,10 +453,10 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ogawa',
-          ja: '{私|わたし}は{住|じゅう}{宅|たく}ローンを{払|はら}って、{子|こ}どもの{教|きょう}{育|いく}{費|ひ}も{貯|ちょ}{金|きん}しなければなりません。ほとんど{残|のこ}りませんよ。',
+          ja: '{私|わたし}は{家|いえ}のローンを{払|はら}って、{子|こ}どもの{教|きょう}{育|いく}のためにも{貯|ちょ}{金|きん}しなければなりません。ほとんど{残|のこ}りませんよ。',
           meaning: {
-            vi: 'Tôi thì phải trả tiền trả góp mua nhà, rồi phải để dành tiền chi phí cho việc học hành của con, hầu như chẳng còn lại tí nào cả.',
-            en: "I have to pay off my home loan and save for my child's education too. There's almost nothing left."
+            vi: 'Tôi thì phải trả tiền vay mua nhà, lại phải để dành tiền cho con ăn học nữa. Hầu như chẳng còn lại đồng nào.',
+            en: "I have to pay my home loan and save for my child's education too. There's almost nothing left."
           }
         }
       ]
