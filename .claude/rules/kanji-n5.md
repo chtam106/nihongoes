@@ -62,3 +62,7 @@ paths:
 - In the reference part on a computer the ON and KUN readings stand close to their labels (per the user's choice): the label column is as wide as the longer label of the language (`ReadingRow`).
 - A word taught in an earlier unit that comes again is headed `Ôn lại từ của Bài N`, not "mới". In English a kanji already learned is a "known kanji", never an "old kanji".
 - A short dialogue drawn in an opening picture (`SpeakingPerson`) has no translation under it (per the user's choice). The translation toggle of `使い方` stays.
+- The name of the book is only in the meta tags, never on the page: see the Kanji N5 rule in `seo.md`.
+- The heading tag of a part holds both its Japanese label and its name in the language of the page (`SheetHeader`, `SheetSection`), and the translation of a `使い方` sentence is always in the page, hidden with CSS while closed.
+- In a drawing card of ANY unit no line separates the picture from the word under it (per the user's choice; Units 5, 13, 14 and 16 had one): no `borderTop` on the word, no `borderBottom` on the drawing. The colored background of the picture and the space are enough. A line that is part of what is drawn stays (a curtain rail, a family tree, a notebook table, the bar between two words side by side). `pnpm kanji-n5:ui` reports it (`line`).
+- A word in an opening picture whose kanji the unit does not teach (狭い, 遅い in Unit 13) has furigana, while the unit's own words stay bare (per the user's choice).

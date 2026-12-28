@@ -263,3 +263,9 @@ export const KANJI_N5_SITEMAP_PATHS: string[] = [
   KANJI_N5_PATH,
   ...kanjiN5Units.map((unit) => kanjiN5UnitPath(unit.id))
 ];
+
+/** How many kanji the whole series teaches. */
+export const KANJI_N5_KANJI_COUNT = kanjiN5Units.reduce(
+  (total, { kanji }) => total + kanji.length,
+  0
+);

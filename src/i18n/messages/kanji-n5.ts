@@ -4,8 +4,21 @@ export const kanjiN5 = {
     en: 'Kanji N5'
   },
   intro: {
-    vi: 'Học kanji qua những từ và mẫu câu đã gặp trong khóa JLPT N5.',
-    en: 'Learn kanji through words and sentences you have already met in the JLPT N5 course.'
+    vi: '{count} chữ kanji trong {units} bài, học qua những từ và mẫu câu đã gặp trong khóa JLPT N5.',
+    en: '{count} kanji in {units} units, learned through words and sentence patterns you have already met in the JLPT N5 course.'
+  },
+  /** Meta tags only: the page never names the book (`seo.md`). */
+  unitMetaTitle: {
+    vi: 'Theo sách Kanji Minna no Nihongo | Kanji N5 Bài {number}: {title}',
+    en: 'Following the Minna no Nihongo Kanji Book | Kanji N5 Unit {number}: {title}'
+  },
+  unitMeta: {
+    vi: '{count} chữ kanji {kanji} theo bài {number} của sách Kanji Minna no Nihongo. Có cách đọc, thứ tự nét, câu ví dụ và bài kiểm tra.',
+    en: '{count} kanji ({kanji}), following the Minna no Nihongo Kanji book, Unit {number}. Readings, stroke order, sentences and a quiz.'
+  },
+  unitMetaAfter: {
+    vi: 'Học sau bài {lesson} của khóa JLPT N5.',
+    en: 'Study after JLPT N5 Lesson {lesson}.'
   },
   unitLabel: {
     vi: 'Bài {number}',
@@ -16,8 +29,8 @@ export const kanjiN5 = {
     en: 'Unit {number}: {title}'
   },
   afterLesson: {
-    vi: 'Học sau bài {lesson} của khóa N5',
-    en: 'Study after Lesson {lesson} of the N5 course'
+    vi: 'Học sau <link>bài {lesson} của khóa N5</link>',
+    en: 'Study after <link>Lesson {lesson} of the N5 course</link>'
   },
   kanjiCount: {
     vi: '{count} chữ kanji',

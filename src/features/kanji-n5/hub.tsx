@@ -4,7 +4,12 @@ import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
-import { kanjiN5UnitPath, kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
+import {
+  KANJI_N5_KANJI_COUNT,
+  kanjiN5UnitPath,
+  kanjiN5Units,
+  kanjiN5UnitsIn
+} from '@/constants/kanji-n5/index.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import { interactiveSurfaceSx } from '@/theme/surfaces.ts';
 
@@ -25,7 +30,10 @@ export async function KanjiN5Hub({ locale }: KanjiN5HubProps) {
         <Box>
           <Heading component="h1">{t('title')}</Heading>
           <Typography color="text.secondary" sx={{ mt: 1 }}>
-            {t('intro')}
+            {t('intro', {
+              count: KANJI_N5_KANJI_COUNT,
+              units: kanjiN5Units.length
+            })}
           </Typography>
         </Box>
         <Stack spacing={1.5}>
@@ -37,7 +45,7 @@ export async function KanjiN5Hub({ locale }: KanjiN5HubProps) {
                 sx={{ userSelect: 'text' }}
               >
                 <CardContent>
-                  <Heading component="h3">
+                  <Heading component="h2" scale="card">
                     {t('unitTitle', {
                       number: unit.number,
                       title: unit.title
@@ -64,7 +72,10 @@ export async function KanjiN5Hub({ locale }: KanjiN5HubProps) {
                     }}
                   >
                     {t('kanjiCount', { count: unit.kanji.length })} -{' '}
-                    {t('afterLesson', { lesson: unit.afterLesson })}
+                    {t.markup('afterLesson', {
+                      lesson: unit.afterLesson,
+                      link: (text) => text
+                    })}
                   </Typography>
                 </CardContent>
               </CardActionArea>
