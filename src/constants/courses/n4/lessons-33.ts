@@ -1051,8 +1051,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Explaining a meaning (〜という意味です)'
       },
       explanation: {
-        vi: 'Dùng để giải thích nghĩa của một từ, ký hiệu hay biển báo. Y là câu ở thể thường, thể mệnh lệnh hoặc thể cấm chỉ, không dùng です, ます. という vốn là と {言|い}います ở thể nguyên dạng (と {言|い}う), nhưng trong mẫu này viết bằng hiragana.',
-        en: 'Used to explain what a word, symbol or sign means. Y is a sentence in the plain form, the imperative form or the prohibitive form, never with です or ます. という comes from the dictionary form of と {言|い}います (と {言|い}う), but in this pattern it is written in hiragana.'
+        vi: 'Dùng để giải thích nghĩa của một từ, ký hiệu hay biển báo. Y là câu ở thể thường, thể mệnh lệnh hoặc thể cấm chỉ, không dùng です, ます. Y cũng có thể chỉ là một từ. Khi đó đặt từ ấy trong 「」, không thêm だ. Ví dụ: 「ブック」は 「{本|ほん}」という {意|い}{味|み}です ("ブック" nghĩa là "sách"). という vốn là と {言|い}います ở thể nguyên dạng (と {言|い}う), nhưng trong mẫu này viết bằng hiragana.',
+        en: 'Used to explain what a word, symbol or sign means. Y is a sentence in the plain form, the imperative form or the prohibitive form, never with です or ます. Y can also be a single word. Put it in 「」 and do not add だ. For example: 「ブック」は 「{本|ほん}」という {意|い}{味|み}です ("ブック" means "book"). という comes from the dictionary form of と {言|い}います (と {言|い}う), but in this pattern it is written in hiragana.'
       },
       examples: [
         {
