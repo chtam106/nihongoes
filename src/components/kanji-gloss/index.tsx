@@ -40,10 +40,21 @@ export const DETAILS_TOOLTIP_SX = {
   maxWidth: 320
 } as const;
 
+/** A tooltip that holds a whole card. */
+const WIDE_TOOLTIP_SX = {
+  // The card's text size, not the tooltip's small one.
+  typography: 'body1',
+  p: 2,
+  width: 520,
+  maxWidth: 'calc(100vw - 32px)'
+} as const;
+
 type DetailsTriggerProps = {
   /** The hover tooltip's content (a mouse only; touch opens the modal instead). */
   title: ReactNode;
   onOpen: () => void;
+  /** Room for a whole card in the tooltip. */
+  wide?: boolean;
   sx?: SxProps<Theme>;
   children: ReactNode;
 };
@@ -53,7 +64,7 @@ type DetailsTriggerProps = {
  * modal on a click, tap, Enter or Space (no link). It stops the event so the
  * card around it does not speak or open its own menu.
  */
-export function DetailsTrigger({ title, onOpen, sx, children }: DetailsTriggerProps) {
+export function DetailsTrigger({ title, onOpen, wide = false, sx, children }: DetailsTriggerProps) {
   const open = (event: MouseEvent | KeyboardEvent) => {
     if ('key' in event && event.key !== 'Enter' && event.key !== ' ') {
       return;
@@ -68,7 +79,7 @@ export function DetailsTrigger({ title, onOpen, sx, children }: DetailsTriggerPr
       title={title}
       disableTouchListener
       placement="bottom-start"
-      slotProps={{ tooltip: { sx: DETAILS_TOOLTIP_SX } }}
+      slotProps={{ tooltip: { sx: [DETAILS_TOOLTIP_SX, wide && WIDE_TOOLTIP_SX] } }}
     >
       <Box
         component="span"
@@ -101,6 +112,8 @@ type DetailsDialogProps = {
    * them, and the modal is wider from `sm`.
    */
   title?: string;
+  /** Room for a whole card: wider from `sm`, with no gutter beside the close button. */
+  wide?: boolean;
   children: ReactNode;
 };
 
@@ -109,14 +122,21 @@ function stopPropagation(event: SyntheticEvent) {
 }
 
 /** The small modal a `DetailsTrigger` opens, with a close button top-right. */
-export function DetailsDialog({ open, onClose, label, title, children }: DetailsDialogProps) {
+export function DetailsDialog({
+  open,
+  onClose,
+  label,
+  title,
+  wide = false,
+  children
+}: DetailsDialogProps) {
   const { t } = useTranslation();
 
   return (
     <Dialog
       open={open}
       onClose={onClose}
-      maxWidth={title ? 'sm' : 'xs'}
+      maxWidth={title || wide ? 'sm' : 'xs'}
       fullWidth
       // A portal still bubbles React events to the card around the trigger:
       // without this, a click or key in the modal (closing it too) speaks the word.
@@ -130,7 +150,7 @@ export function DetailsDialog({ open, onClose, label, title, children }: Details
           sx: {
             borderRadius: 4,
             p: title ? 0 : 3,
-            pr: title ? 0 : 7,
+            pr: title ? 0 : wide ? 3 : 7,
             position: 'relative'
           }
         }
