@@ -47,6 +47,10 @@ function collectionLabel(id: string, t: TranslateFn, locale: Locale): string | u
     return t('nav.katakana');
   }
 
+  if (id === 'default-radicals-common') {
+    return t('kanji.radicalsCommonName');
+  }
+
   const radicals = /^default-radicals-(\d+)-(\d+)$/.exec(id);
 
   return radicals ? `${t('nav.pages.radicals')} ${radicals[1]}-${radicals[2]}` : undefined;
