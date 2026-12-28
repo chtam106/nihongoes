@@ -295,7 +295,7 @@ const tablesB: SummaryTable<Bilingual>[] = [
     columns: [b('Tuổi', 'Age'), b('Cách nói', 'How to say it')],
     rows: [
       [b('1 tuổi', '1 year old'), { ja: '{１歳|いっさい}' }],
-      [b('3 tuổi', '3 years old'), { ja: '{３|さん}{歳|さい}' }],
+      [b('3 tuổi', '3 years old'), { ja: '{３歳|さんさい}' }],
       [b('8 tuổi', '8 years old'), { ja: '{８歳|はっさい}' }],
       [b('10 tuổi', '10 years old'), { ja: '{１０歳|じゅっさい}' }],
       [b('20 tuổi', '20 years old'), { ja: '{２０歳|はたち}' }]
@@ -562,7 +562,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
       'Tuần trước tôi tham quan Tòa nhà Quốc hội.',
       'I visited the National Diet Building last week.'
     ),
-    choices: ['こくかいぎじどう', 'こっかいぎじどう', 'こっかいぎしどう'],
+    choices: ['こくかいぎじどう', 'こっかいぎじどう', 'こっかいきじどう'],
     answer: 'こっかいぎじどう',
     word: words.diet
   },

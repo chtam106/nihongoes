@@ -230,10 +230,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'ホテルの{窓|まど}から{海|うみ}が__{見|み}えます__。{今日|きょう}は__{波|なみ}__が{高|たか}いです。',
+      ja: 'このレストランから{海|うみ}が__{見|み}えます__。{今日|きょう}は__{波|なみ}__が{高|たか}いです。',
       meaning: b(
-        'Từ cửa sổ khách sạn nhìn thấy biển. Hôm nay sóng to.',
-        'You can see the sea from the hotel window. The waves are high today.'
+        'Từ nhà hàng này nhìn thấy biển. Hôm nay sóng to.',
+        'You can see the sea from this restaurant. The waves are high today.'
       )
     }
   ],

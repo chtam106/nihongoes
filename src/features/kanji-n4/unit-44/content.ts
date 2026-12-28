@@ -496,11 +496,11 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Tôi muốn sống ở nơi yên tĩnh.', 'I want to live in a quiet place.')
   },
   {
-    ja: '{映|えい}{画|が}を{見|み}て、（　　）きました。',
+    ja: '{子|こ}どものとき、よく（　　）きました。',
     choices: ['注', '洋', '泣'],
     answer: '泣',
     word: words.cry,
-    why: b('Tôi xem phim rồi khóc.', 'I cried at a movie.')
+    why: b('Hồi nhỏ tôi hay khóc.', 'I often cried when I was a child.')
   },
   {
     ja: 'かぜが（　　）りました。',
@@ -759,7 +759,8 @@ const lookup: LookupKanji<Bilingual>[] = [
     extraWords: [
       w('{薬|くすり}{屋|や}', 'hiệu thuốc', 'pharmacy'),
       w('{目|め}{薬|ぐすり}', 'thuốc nhỏ mắt', 'eye drops')
-    ]
+    ],
+    note: b('Trong 目薬, くすり đọc thành ぐすり.', 'In 目薬, くすり becomes ぐすり.')
   },
   {
     char: '洋',

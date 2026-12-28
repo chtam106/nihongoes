@@ -202,7 +202,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('クララ'),
-      ja: '{伊|い}{藤|とう}{先|せん}{生|せい}の{電|でん}{話|わ}{番|ばん}{号|ごう}を__ご{存|ぞん}じですか__？',
+      ja: '{伊|い}{藤|とう}{先|せん}{生|せい}の{電|でん}{話|わ}{番|ばん}{号|ごう}を__ご{存|ぞん}じです__か？',
       meaning: b(
         'Anh có biết số điện thoại của cô Ito không ạ?',
         "Do you know Ms. Ito's phone number?"

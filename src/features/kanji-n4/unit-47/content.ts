@@ -663,7 +663,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   {
     reading: 'な',
     after: 'くなります',
-    choices: ['忘', '立', '亡', '失'],
+    choices: ['忘', '立', '亡', '死'],
     answer: '亡',
     word: words.passAway
   },

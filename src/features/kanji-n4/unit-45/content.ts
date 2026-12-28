@@ -650,7 +650,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   {
     reading: 'てん',
     after: '',
-    choices: ['点', '店', '無', '黒'],
+    choices: ['点', '熱', '無', '黒'],
     answer: '点',
     word: words.score
   },

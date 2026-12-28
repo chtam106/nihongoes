@@ -918,8 +918,8 @@ const partsF: ReviewPart<Bilingual>[] = [
     words: [words.friend, words.right, words.left],
     notes: [
       b(
-        'Phần này vốn vẽ một bàn tay. 右 và 左 chỉ khác phần dưới: 右 có 口, 左 có 工.',
-        'This part was once a picture of a hand. 右 and 左 differ only below it: 右 has 口, 左 has 工.'
+        'Phần này vốn vẽ một bàn tay. Bên dưới nó, 右 có 口, 左 có 工. Nét đầu tiên cũng khác: 右 viết nét phẩy trước, 左 và 友 viết nét ngang trước. 有 (Bài 14) cũng có phần này và viết nét phẩy trước như 右.',
+        'This part was once a picture of a hand. Below it, 右 has 口 and 左 has 工. The first stroke differs too: 右 starts with the slanted stroke, 左 and 友 with the horizontal line. 有 (Unit 14) has this part too and starts with the slanted stroke, like 右.'
       )
     ]
   },
