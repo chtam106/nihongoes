@@ -1,7 +1,7 @@
 'use client';
 
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   Box,
   FormControl,
@@ -144,6 +144,9 @@ function RadicalQuiz({ pool: quizPool }: RadicalQuizProps) {
   const [missedQuestions, setMissedQuestions] = useState<typeof questions>([]);
   const [finished, setFinished] = useState(false);
 
+  const choicesRef = useRef<HTMLDivElement>(null);
+  const answeredByKeyboard = useRef(false);
+
   const total = questions.length;
   const question = questions[index];
   const isLast = index === total - 1;
@@ -167,12 +170,22 @@ function RadicalQuiz({ pool: quizPool }: RadicalQuizProps) {
     return () => window.clearTimeout(timer);
   }, [correctPicked, isLast]);
 
+  // The answered choice leaves the page with its question, and the focus with it: a learner using
+  // the keyboard goes on from the first choice of the next question.
+  useEffect(() => {
+    if (answeredByKeyboard.current) {
+      answeredByKeyboard.current = false;
+      choicesRef.current?.querySelector<HTMLElement>('[role="button"]')?.focus();
+    }
+  }, [index]);
+
   const handleSelect = (choiceId: string) => {
     if (!question || correctPicked || wrongIds.includes(choiceId)) {
       return;
     }
 
     if (choiceId === question.correctId) {
+      answeredByKeyboard.current = Boolean(document.activeElement?.matches(':focus-visible'));
       const firstTry = wrongIds.length === 0;
       setCorrectPicked(true);
       setResults((previous) => [...previous, firstTry ? 'correct' : 'incorrect']);
@@ -317,6 +330,7 @@ function RadicalQuiz({ pool: quizPool }: RadicalQuizProps) {
       </Box>
 
       <Box
+        ref={choicesRef}
         sx={{
           display: 'grid',
           gridTemplateColumns: {
@@ -443,7 +457,16 @@ function RadicalQuizPage() {
               mt: 2
             }}
           >
-            <FormControl size="small" sx={{ minWidth: 220 }}>
+            <FormControl
+              size="small"
+              sx={{
+                minWidth: 220,
+                flex: {
+                  xs: '1 1 100%',
+                  md: 'none'
+                }
+              }}
+            >
               <InputLabel id="radical-quiz-scope-label">{t('kanji.radicalsQuizScope')}</InputLabel>
               <Select<RadicalQuizScope>
                 labelId="radical-quiz-scope-label"
@@ -458,8 +481,26 @@ function RadicalQuizPage() {
               </Select>
             </FormControl>
             {!pool.common && (
-              <Stack direction="row" spacing={1.5}>
-                <FormControl size="small" sx={{ minWidth: 120 }}>
+              <Stack
+                direction="row"
+                spacing={1.5}
+                sx={{
+                  flex: {
+                    xs: '1 1 100%',
+                    md: 'none'
+                  }
+                }}
+              >
+                <FormControl
+                  size="small"
+                  sx={{
+                    minWidth: 120,
+                    flex: {
+                      xs: 1,
+                      md: 'none'
+                    }
+                  }}
+                >
                   <InputLabel id="radical-quiz-from-label">
                     {t('kanji.radicalsQuizFrom')}
                   </InputLabel>
@@ -477,7 +518,16 @@ function RadicalQuizPage() {
                     ))}
                   </Select>
                 </FormControl>
-                <FormControl size="small" sx={{ minWidth: 120 }}>
+                <FormControl
+                  size="small"
+                  sx={{
+                    minWidth: 120,
+                    flex: {
+                      xs: 1,
+                      md: 'none'
+                    }
+                  }}
+                >
                   <InputLabel id="radical-quiz-to-label">{t('kanji.radicalsQuizTo')}</InputLabel>
                   <Select<number>
                     labelId="radical-quiz-to-label"
