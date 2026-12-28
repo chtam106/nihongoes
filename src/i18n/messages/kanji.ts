@@ -44,8 +44,8 @@ export const kanji = {
     en: 'Learn kanji through vocabulary - real words in context - rather than memorizing characters in isolation.'
   },
   tipsRadicals: {
-    vi: 'Phân tách mỗi kanji thành các bộ thủ (thành phần cấu tạo). Nhớ 休 là "người 亻 + cây 木" dễ hơn nhiều so với nhớ từng nét.',
-    en: 'Break each kanji into its radicals (component parts); it is far easier to remember 休 as "person 亻 + tree 木" than as separate strokes.'
+    vi: 'Tách mỗi kanji thành các phần nhỏ. Nhớ 休 là "người 亻 + cây 木" dễ hơn nhiều so với nhớ từng nét.',
+    en: 'Break each kanji into smaller parts. 休 is far easier to remember as "person 亻 + tree 木" than as separate strokes.'
   },
   tipsReview: {
     vi: 'Luyện cả hai chiều - nhận diện nghĩa và nhớ lại chữ - và ôn lại thường xuyên để nhớ cách đọc.',
@@ -200,8 +200,8 @@ export const kanji = {
     en: 'The building blocks used to form kanji.'
   },
   radicalsIntro: {
-    vi: 'Bộ thủ (bushu) là các thành phần cấu tạo nên chữ kanji. Phần lớn gợi ý ý nghĩa - ví dụ 氵(nước) xuất hiện trong 海 (biển) và 泳 (bơi). Học bộ thủ giúp phân tích, ghi nhớ và tra cứu kanji dễ hơn.',
-    en: 'Radicals (bushu) are the component parts that make up kanji. Most hint at a meaning - e.g. 氵(water) appears in 海 (sea) and 泳 (swim). Learning them makes kanji easier to break down, remember, and look up.'
+    vi: 'Mỗi kanji chỉ được xếp vào một trong 214 bộ thủ (bushu), thường là phần gợi nghĩa của chữ: 氵 (nước) có trong 海 (biển) và 泳 (bơi). Bạn không cần học hết 214 bộ: khoảng 60 bộ thông dụng nhất đã là bộ thủ chính của chừng 80% số kanji thường dùng.',
+    en: 'Every kanji is filed under one of 214 radicals (bushu), usually the part that hints at its meaning: 氵 (water) is in 海 (sea) and 泳 (swim). You do not need to learn all 214: the 60 or so most common ones are the main radical of about 80% of the kanji in everyday use.'
   },
   radicalsStrokesGroup: {
     vi: '{count} nét',
@@ -209,15 +209,15 @@ export const kanji = {
   },
   radicalsCount: {
     vi: '{count} bộ thủ',
-    en: '{count} radicals'
+    en: '{count, plural, one {# radical} other {# radicals}}'
   },
   radicalsSortLabel: {
     vi: 'Sắp xếp',
     en: 'Sort'
   },
   radicalsSortDefault: {
-    vi: 'Mặc định',
-    en: 'Default'
+    vi: 'Theo số nét',
+    en: 'By stroke count'
   },
   radicalsSortUsage: {
     vi: 'Theo độ thông dụng',
@@ -244,24 +244,60 @@ export const kanji = {
     en: 'Other variant forms'
   },
   radicalsUsageCount: {
-    vi: 'trong {count} kanji',
-    en: 'in {count} kanji'
+    vi: 'Bộ thủ chính của {count} kanji',
+    en: 'Main radical of {count} kanji'
+  },
+  radicalKanjiLabel: {
+    vi: 'Kanji thuộc bộ này',
+    en: 'Kanji under this radical'
+  },
+  radicalKanjiAll: {
+    vi: 'Xem cả {count} kanji',
+    en: 'See all {count} kanji'
+  },
+  radicalKanjiDialogTitle: {
+    vi: 'Kanji thuộc bộ {char}',
+    en: 'Kanji under the radical {char}'
+  },
+  radicalConfusableLabel: {
+    vi: 'Dễ nhầm với',
+    en: 'Easily confused with'
+  },
+  radicalsCommonName: {
+    vi: 'Bộ thủ thông dụng',
+    en: 'Common radicals'
+  },
+  radicalsCommonTag: {
+    vi: 'Thông dụng',
+    en: 'Common'
+  },
+  radicalsSearchLabel: {
+    vi: 'Tìm bộ thủ',
+    en: 'Search radicals'
+  },
+  radicalsSearchEmpty: {
+    vi: 'Không tìm thấy bộ thủ nào.',
+    en: 'No radicals found.'
+  },
+  radicalsStrokeJumpLabel: {
+    vi: 'Số nét',
+    en: 'Strokes'
   },
   radicalsLegendHeading: {
     vi: 'Cách đọc thẻ bộ thủ',
     en: 'How to read a radical card'
   },
   radicalsLegendNumber: {
-    vi: 'Nhãn góc trên trái - số thứ tự trong danh sách mặc định (1-214), gom theo số nét. Khoảng Từ/Đến ở trang trắc nghiệm dùng cùng các số này.',
-    en: "Top-left tag - the radical's index in the default list (1-214), grouped by stroke count. The quiz From/To uses the same indexes."
+    vi: 'Số ở góc trên trái - số thứ tự của bộ khi xếp theo số nét (1-214). Ô Từ và Đến ở trang trắc nghiệm cũng dùng số này.',
+    en: "Top-left tag - the radical's number when sorted by stroke count (1-214). The From/To range in the quiz uses the same numbers."
   },
   radicalsLegendChar: {
     vi: 'Chữ lớn - bộ thủ ở dạng đứng riêng.',
     en: 'Large character - the radical in its standalone form.'
   },
   radicalsLegendVariant: {
-    vi: 'Chữ nhỏ bên phải chữ lớn - biến thể của bộ (nếu có): dạng khi nằm trong chữ khác (犬 -> 犭, 人 -> 亻) hoặc dạng giản thể (龜 -> 亀). Bài trắc nghiệm cũng hỏi các dạng này.',
-    en: 'Smaller character(s) to the right of the large one - variant forms of the radical when present: the form used inside other kanji (犬 -> 犭, 人 -> 亻) or a simplified form (龜 -> 亀). The quiz also asks these forms.'
+    vi: 'Chữ nhỏ hơn - biến thể của bộ (nếu có): dạng khi nằm trong chữ khác (犬 -> 犭, 人 -> 亻) hoặc dạng dùng trong tiếng Nhật (龜 -> 亀). Bài trắc nghiệm cũng hỏi các dạng này.',
+    en: 'Smaller character(s) - variant forms of the radical, if any: the form used inside other kanji (犬 -> 犭, 人 -> 亻) or the form used in Japanese (龜 -> 亀). The quiz also asks about these forms.'
   },
   radicalsQuizBody: {
     vi: 'Tự kiểm tra nghĩa bộ thủ.',
@@ -282,6 +318,18 @@ export const kanji = {
   radicalsQuizPrompt: {
     vi: 'Bộ thủ này là gì?',
     en: 'What is this radical?'
+  },
+  radicalsQuizScope: {
+    vi: 'Phạm vi',
+    en: 'Scope'
+  },
+  radicalsQuizScopeCommon: {
+    vi: 'Bộ thông dụng ({count})',
+    en: 'Common radicals ({count})'
+  },
+  radicalsQuizScopeRange: {
+    vi: 'Theo số thứ tự',
+    en: 'By number'
   },
   radicalsQuizFrom: {
     vi: 'Từ',

@@ -16,7 +16,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Khách sạn hôm qua không yên tĩnh lắm.',
-            en: "Yesterday's hotel wasn't very quiet."
+            en: "The hotel yesterday wasn't very quiet."
           },
           ja: 'きのうのホテルはあまり{静|しず}かじゃありませんでした。'
         }
@@ -28,7 +28,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Món sukiyaki hôm qua không ngọt lắm.',
-            en: "Yesterday's sukiyaki wasn't very sweet."
+            en: "The sukiyaki yesterday wasn't very sweet."
           },
           ja: 'きのうのすき{焼|や}きはあまり{甘|あま}くなかったです。'
         },
@@ -72,7 +72,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bia và rượu vang, anh thích loại nào hơn? ...Tôi thích cả hai.',
+            vi: 'Bia và rượu vang, bạn thích loại nào hơn? ...Tôi thích cả hai.',
             en: 'Which do you like better, beer or wine? ...I like both.'
           },
           ja: 'ビールとワインとどちらが{好|す}きですか？……どちらも{好|す}きです。'
@@ -92,7 +92,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Trong các môn thể thao, anh thích môn nào nhất? ...Tôi thích bóng đá nhất.',
+            vi: 'Trong các môn thể thao, bạn thích môn nào nhất? ...Tôi thích bóng đá nhất.',
             en: 'What sport do you like best? ...I like soccer best. (use の中で)'
           },
           ja: 'スポーツの{中|なか}で{何|なに}がいちばん{好|す}きですか？……サッカーがいちばん{好|す}きです。'
@@ -112,7 +112,7 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Cho tôi cái nhẹ.',
-            en: 'A light one, please.'
+            en: 'A light one, please. (not heavy)'
           },
           ja: '{軽|かる}いのをください。'
         }
@@ -122,15 +122,15 @@ export const n5Lesson12SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Tôi về rồi đây. (nói khi về nhà)',
-        en: "I'm home. (said when you come home)"
+        vi: 'Tôi về rồi đây. (nói khi vừa đi đâu về: về nhà, về công ty, ...)',
+        en: "I'm back. (said when you come back to your home, your office, ...)"
       },
       ja: 'ただいま。'
     },
     {
       prompt: {
-        vi: 'Anh/Chị về rồi đấy à. (nói với người vừa về nhà)',
-        en: 'Welcome back. (said to someone who has just come home)'
+        vi: 'Anh/Chị về rồi đấy à. (nói với người vừa đi đâu về: về nhà, về công ty, ...)',
+        en: 'Welcome back. (said to someone who has just come back to their home, their office, ...)'
       },
       ja: 'お{帰|かえ}りなさい。'
     },

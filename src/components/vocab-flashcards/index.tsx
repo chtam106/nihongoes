@@ -340,6 +340,11 @@ function FlashcardFace({
   // variants), left-aligned at the card's size; a variant first names the radical it is a form of.
   const radical = item.radicalNumber ? getRadicalByNumber(item.radicalNumber, locale) : undefined;
   if (radical) {
+    // As the question (meaning in front) the lines must not show the glyph asked for: the
+    // radical's own card hides every form of it, a variant card only its own glyph.
+    const ownGlyphs = item.variantOf ? [item.kana] : [radical.char, ...(radical.variants ?? [])];
+    const hiddenGlyphs = isFront ? ownGlyphs : undefined;
+
     return (
       <Stack
         spacing={1}
@@ -356,7 +361,12 @@ function FlashcardFace({
             {t('flashcards.radicalVariantOf', { char: item.variantOf })}
           </Typography>
         )}
-        <RadicalInfoLines radical={radical} showVariants shownGlyph={item.kana} />
+        <RadicalInfoLines
+          radical={radical}
+          variants={isFront && !item.variantOf ? 'none' : 'all'}
+          shownGlyph={item.kana}
+          hiddenGlyphs={hiddenGlyphs}
+        />
       </Stack>
     );
   }

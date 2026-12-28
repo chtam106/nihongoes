@@ -338,7 +338,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: 'ええと……。きょうは{牛|ぎゅう}どんが{食|た}べたいです。トムさんは？',
           meaning: {
-            vi: 'Ừm... Hôm nay tôi muốn ăn cơm thịt bò. Còn bạn?',
+            vi: 'Ừm... Hôm nay tôi muốn ăn cơm thịt bò. Còn Tom?',
             en: 'Um... Today I want to eat a beef bowl. How about you, Tom?'
           }
         },

@@ -1,12 +1,19 @@
 import {
+  COMMON_RADICAL_MIN_KANJI,
+  COMMON_RADICAL_NUMBERS,
+  commonRadicalsInStrokeOrder,
+  confusableRadicalsOf,
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
   getRadicalStrokeIndex,
   groupRadicalsByStrokes,
+  isCommonRadical,
   RADICAL_COUNT,
+  radicalLooksLike,
   radicalsIn,
   radicalsInStrokeOrder,
   type Radical,
+  type RadicalConfusables,
   type RadicalStrokeGroup
 } from './radicals.ts';
 import type { Locale } from '@/i18n/locale.ts';
@@ -14,15 +21,21 @@ import type { KanjiComponent, KanjiEntry } from './types.ts';
 
 export * from './types.ts';
 export {
+  COMMON_RADICAL_MIN_KANJI,
+  COMMON_RADICAL_NUMBERS,
+  commonRadicalsInStrokeOrder,
+  confusableRadicalsOf,
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
+  isCommonRadical,
   RADICAL_COUNT,
+  radicalLooksLike,
   radicalsIn,
   radicalsInStrokeOrder,
   groupRadicalsByStrokes,
   getRadicalStrokeIndex
 };
-export type { Radical, RadicalStrokeGroup };
+export type { Radical, RadicalConfusables, RadicalStrokeGroup };
 export { kanjiTrackMetaIn, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 export type { KanjiTrack } from './tracks.ts';
 

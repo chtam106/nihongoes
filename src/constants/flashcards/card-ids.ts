@@ -109,6 +109,7 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'grammar:n5:11:1週間に3回泳ぎます。': 'grammar:n5:11:1週間に2回スーパーへ行きます。',
   'grammar:n5:11:子供が何人いますか。': 'grammar:n5:11:お子さんが何人いますか？',
   'grammar:n5:11:休みは日曜日だけです。': 'grammar:n5:11:朝はコーヒーだけ飲みます。',
+  'grammar:n5:12:旅行は楽しかったです。': 'grammar:n5:12:先週の旅行はとても楽しかったです。',
   'grammar:n5:11:りんごをいくつ買いましたか。': 'grammar:n5:11:卵をいくつ買いましたか？',
   'grammar:n5:11:切手を5枚ください。': 'grammar:n5:11:シャツを2枚買いました。',
   'grammar:n5:12:家族の中でだれがいちばん背が高いですか。':
