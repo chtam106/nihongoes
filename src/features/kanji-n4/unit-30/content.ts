@@ -265,7 +265,7 @@ const groupsB: WordGroup<Bilingual>[] = [
         '予約 is 予 (beforehand) + 約 (promise). It takes を: ホテルを予約します.'
       ),
       b(
-        '連絡します đi với に cho người nhận: 会社に連絡します. Âm Hán Việt của 連絡 chính là "liên lạc".',
+        '連絡します đi với に cho người nhận: 会社に連絡します.',
         '連絡します takes に for the person you contact: 会社に連絡します.'
       ),
       b(
@@ -596,7 +596,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   {
     reading: 'お',
     after: 'きます',
-    choices: ['起', '置', '真', '買'],
+    choices: ['四', '置', '真', '買'],
     answer: '置',
     word: words.put
   },

@@ -280,8 +280,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.tea],
     notes: [
       b(
-        'Chữ 茶 (Bài 10) đọc là さ trong 茶道, đọc là ちゃ trong お茶. 道 (con đường) ở đây đọc là どう.',
-        '茶 (Unit 10) is read さ in 茶道 and ちゃ in お茶. 道 (way) is read どう here.'
+        'Chữ 茶 (Bài 10) đọc là さ trong 茶道, đọc là ちゃ trong お茶. 道 (con đường) ở đây đọc là どう. Cái bát uống trà là お茶碗 (おちゃわん).',
+        '茶 (Unit 10) is read さ in 茶道 and ちゃ in お茶. 道 (way) is read どう here. The tea bowl is お茶碗 (おちゃわん).'
       )
     ]
   }
@@ -375,7 +375,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{茶|さ}{道|どう}__では、お{茶|ちゃ}を{飲|の}むまえに、おちゃわんを{手|て}で__{回|まわ}します__。',
+      ja: '__{茶|さ}{道|どう}__では、お{茶|ちゃ}を{飲|の}むまえに、お{茶|ちゃ}{碗|わん}を{手|て}で__{回|まわ}します__。',
       meaning: b(
         'Trong trà đạo, trước khi uống trà, người ta dùng tay xoay bát trà.',
         'In the tea ceremony, you turn the bowl with your hands before you drink the tea.'

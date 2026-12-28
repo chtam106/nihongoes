@@ -80,8 +80,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         '忘年会 is 忘 (forget, Unit 29) + 年 (year) + 会 (gathering): forgetting the hard times of the old year together. Here 忘 is read ぼう, while in 忘れます it is わす.'
       ),
       b(
-        '二次会 là "buổi thứ hai": ăn xong bữa tiệc thì rủ nhau đi tiếp chỗ khác.',
-        '二次会 is "the second gathering": after the party, people go on to another place.'
+        '二次会 là "buổi thứ hai": ăn xong bữa tiệc thì rủ nhau đi tiếp chỗ khác. Chữ 次 (Bài 34) ở đây đọc là じ, không phải つぎ như trong 次に.',
+        '二次会 is "the second gathering": after the party, people go on to another place. Here 次 (Unit 34) is read じ, not つぎ as in 次に.'
       ),
       b(
         '都合がいい là lúc đó tiện, đi được. 都合が悪い là lúc đó không tiện, một cách từ chối lịch sự. Ở đây 都 đọc là つ, 合 đọc là ごう.',
@@ -166,8 +166,8 @@ const lookAlikesA = [
     'The inside of 返 is like the right side of 飯 (Unit 25).'
   ),
   b(
-    'Bên trái của 靴 là 革 (da thuộc): giày làm bằng da. Góc bên phải giống bên phải của 北 (Bài 15).',
-    'The left of 靴 is 革 (leather): shoes are made of leather. Its far right is like the right side of 北 (Unit 15).'
+    'Bên trái của 靴 là 革 (da thuộc): giày làm bằng da. Bên phải giống phần dưới của 花 (Bài 11).',
+    'The left of 靴 is 革 (leather): shoes are made of leather. Its right side is like the bottom of 花 (Unit 11).'
   ),
   b(
     '確 là 石 (Bài 37) ở bên trái. Bên phải giống bên phải của 難 (Bài 38), thêm một cái mái nhỏ.',
@@ -247,10 +247,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{大|おお}{阪|さか}からの__{１０７|ひゃくなな}{便|びん}__が{何|なん}{時|じ}に{着|つ}くか、{調|しら}べてください。',
+      ja: '{大|おお}{阪|さか}から{来|く}る__{２５|にじゅうご}{便|びん}__はもう{着|つ}いたかどうか、わかりますか？',
       meaning: b(
-        'Hãy tra xem chuyến bay 107 từ Osaka mấy giờ đến nơi.',
-        'Please find out what time flight 107 from Osaka arrives.'
+        'Anh/Chị có biết chuyến bay số 25 từ Osaka đã đến chưa?',
+        'Do you know whether flight 25 from Osaka has arrived yet?'
       )
     }
   ],
@@ -463,6 +463,16 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
       'Hãy đếm xem trong phòng học có bao nhiêu sinh viên.',
       'Please count how many students are in the classroom.'
     )
+  },
+  {
+    ja: 'ドアを{閉|し}めた（　　）、{覚|おぼ}えていません。',
+    choices: ['かどうか', 'から', 'ので'],
+    answer: 'かどうか',
+    word: w('{閉|し}めたかどうか', 'đã đóng hay chưa', 'whether I closed it or not'),
+    why: b(
+      'Tôi không nhớ đã đóng cửa hay chưa.',
+      "I don't remember whether I closed the door or not."
+    )
   }
 ];
 
@@ -592,8 +602,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.yearEndParty
   },
   {
-    ja: 'あしたの{天|てん}{気|き}が__心配__です。',
-    meaning: b('Tôi lo về thời tiết ngày mai.', "I'm worried about tomorrow's weather."),
+    ja: '{来|らい}{週|しゅう}の{試|し}{験|けん}が__心配__です。',
+    meaning: b('Tôi lo về kỳ thi tuần sau.', "I'm worried about next week's exam."),
     choices: ['しんはい', 'しんぱい', 'しんばい'],
     answer: 'しんぱい',
     word: w('{心|しん}{配|ぱい}', 'lo lắng', 'worried')
@@ -635,7 +645,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   {
     reading: 'くつ',
     after: '',
-    choices: ['都', '銀', '靴', '北'],
+    choices: ['都', '花', '靴', '北'],
     answer: '靴',
     word: words.shoes
   },

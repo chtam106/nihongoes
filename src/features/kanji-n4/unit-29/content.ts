@@ -105,7 +105,7 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.bag, words.stationWorker],
     notes: [
       b(
-        '袋 là túi giấy, túi ni lông để đựng đồ. かばん là cặp, túi xách. ポケット là túi trên quần áo.',
+        '袋 là túi giấy, túi ni lông để đựng đồ. かばん là cặp, túi xách. ポケット là túi nhỏ may liền vào quần áo, cặp.',
         '袋 is a paper or plastic bag for putting things in. かばん is a bag you carry, such as a briefcase, and ポケット a pocket.'
       )
     ]
@@ -251,8 +251,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.attached],
     notes: [
       b(
-        '付きます đi với が và hay gặp ở dạng 付いています: ポケットが付いています (có túi), 顔に何か付いています (trên mặt dính thứ gì đó).',
-        '付きます takes が and is mostly used as 付いています: ポケットが付いています (it has a pocket), 顔に何か付いています (there is something on your face).'
+        '付きます đi với が và hay gặp ở dạng 付いています: ポケットが付いています (có túi), 顔に何か付いています (trên mặt dính thứ gì đó; 顔 đọc là かお).',
+        '付きます takes が and is mostly used as 付いています: ポケットが付いています (it has a pocket), 顔に何か付いています (there is something on your face; 顔 is read かお).'
       ),
       b(
         '着きます (đến nơi, Bài 20) cũng đọc là つきます. Nhìn chữ Hán là phân biệt được.',
@@ -269,8 +269,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         '覚えます is to learn by heart. "I remember" is 覚えています and "I don\'t remember" 覚えていません. The opposite is 忘れます.'
       ),
       b(
-        '調べます đi với を cho điều cần biết, với で cho thứ dùng để tra: 辞書で言葉を調べます.',
-        '調べます takes を for what you want to know and で for what you use: 辞書で言葉を調べます.'
+        '調べます đi với を cho điều cần biết, với で cho thứ dùng để tra: 辞書で言葉を調べます (tra từ bằng từ điển; 辞書 đọc là じしょ, 言葉 đọc là ことば).',
+        '調べます takes を for what you want to know and で for what you use: 辞書で言葉を調べます (to look up a word in a dictionary; 辞書 is read じしょ, 言葉 is read ことば).'
       ),
       b(
         '取ります là lấy. "Chụp ảnh" cũng đọc là とります nhưng viết bằng chữ khác: 写真を撮ります.',

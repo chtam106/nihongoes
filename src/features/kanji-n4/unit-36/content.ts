@@ -70,6 +70,10 @@ const groupsA: WordGroup<Bilingual>[] = [
       b(
         '船 đi với に khi lên tàu (船に乗ります) và đi với で khi nói phương tiện (船で行きます).',
         '船 takes に when you get on (船に乗ります) and で for the means of travel (船で行きます).'
+      ),
+      b(
+        'Trong 船便 (ふなびん, gửi bằng đường biển), chữ 船 đọc là ふな, không phải ふね.',
+        'In 船便 (ふなびん, sea mail), 船 is read ふな, not ふね.'
       )
     ]
   },
@@ -118,7 +122,8 @@ const kiTable: SummaryTable<Bilingual> = {
     [{ ja: '{気|き}{分|ぶん}がいい' }, b('thấy trong người dễ chịu', 'to feel well')],
     [{ ja: '{気|き}{持|も}ちがいい' }, b('dễ chịu, thoải mái', 'pleasant, to feel good')],
     [{ ja: '{気|き}が{長|なが}い' }, b('kiên nhẫn', 'patient')],
-    [{ ja: '{気|き}が{短|みじか}い' }, b('nóng tính', 'short-tempered')]
+    [{ ja: '{気|き}が{短|みじか}い' }, b('nóng tính', 'short-tempered')],
+    [{ ja: '{人|にん}{気|き}があります' }, b('được nhiều người thích', 'to be popular')]
   ],
   notes: [
     b(
@@ -310,7 +315,7 @@ const lookAlikesB = [
     '別 and 利 (Unit 14) have the same right side (刂, a knife). To remember it: a knife cuts things apart.'
   ),
   b(
-    '慣 và 質 (Bài 34) có phần dưới bên phải giống nhau (貝). Bên trái của 慣 là 忄, một dạng hẹp của 心. Để dễ nhớ: quen rồi thì trong lòng thấy yên.',
+    '慣 và 質 (Bài 34) đều có phần 貝: ở 慣 nằm dưới bên phải, ở 質 chiếm cả phần dưới. Bên trái của 慣 là 忄, một dạng hẹp của 心. Để dễ nhớ: quen rồi thì trong lòng thấy yên.',
     '慣 and 質 (Unit 34) share the part 貝. The left of 慣 is 忄, a narrow form of 心. To remember it: once you are used to something, your heart is calm.'
   ),
   b(

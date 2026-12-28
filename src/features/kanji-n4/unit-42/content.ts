@@ -326,8 +326,8 @@ const groupsB: WordGroup<Bilingual>[] = [
 
 const lookAlikesB = [
   b(
-    '欲, 飲 (Bài 7) và 歌 (Bài 20) có bên phải giống nhau. Bên trái của 欲 có 口 ở dưới, phía trên là hai cặp nét xiên.',
-    '欲, 飲 (Unit 7) and 歌 (Unit 20) have the same right side. The left of 欲 has 口 at the bottom and two pairs of slanted strokes above it.'
+    '欲, 飲 (Bài 7) và 歌 (Bài 20) có bên phải giống nhau. Bên trái của 欲 có 口 ở dưới, phía trên là hai cặp nét xiên. Phần bên trái đó cũng là bên phải của 浴 (Bài 34).',
+    '欲, 飲 (Unit 7) and 歌 (Unit 20) have the same right side. The left of 欲 has 口 at the bottom and two pairs of slanted strokes above it. That left part is also the right side of 浴 (Unit 34).'
   ),
   b(
     '要 có phần trên gần giống 西 (Bài 15) và phần dưới là 女 (Bài 8). Trong 要, hai nét giữa đi thẳng xuống, không cong như trong 西.',
@@ -447,10 +447,13 @@ const actionQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: 'チケットを{買|か}うために、{１|いち}{時|じ}{間|かん}（　　）。',
-    choices: ['並びました', '払いました', '沸かしました'],
+    choices: ['並びました', '並べました', '払いました'],
     answer: '並びました',
     word: w('{並|なら}びました', 'đã xếp hàng', 'stood in line'),
-    why: b('Tôi đã xếp hàng một tiếng để mua vé.', 'I stood in line for an hour to buy a ticket.')
+    why: b(
+      'Tôi đã xếp hàng một tiếng để mua vé. 並べます là xếp đồ vật.',
+      'I stood in line for an hour to buy a ticket. 並べます is to put things in a row.'
+    )
   },
   {
     ja: '{結|けっ}{婚|こん}のお{祝|いわ}いのお{金|かね}は、（　　）に{入|い}れます。',
@@ -493,11 +496,11 @@ const nounQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '（　　）は{二人|ふたり}とも{元|げん}{気|き}です。',
+    ja: '（　　）は{東|とう}{京|きょう}に{住|す}んでいます。',
     choices: ['両親', '社会', '文化'],
     answer: '両親',
     word: words.parents,
-    why: b('Bố mẹ tôi cả hai đều khỏe.', 'My parents are both well.')
+    why: b('Bố mẹ tôi sống ở Tokyo.', 'My parents live in Tokyo.')
   },
   {
     ja: 'りんごを{一|ひと}つだけ{買|か}ったので、{弟|おとうと}と（　　）ずつ{食|た}べました。',
@@ -550,6 +553,26 @@ const readingTask: TaskQuestion<Bilingual>[] = [
     why: b(
       '家 đọc là いえ khi đứng một mình, đọc là か trong 音楽家.',
       '家 is いえ on its own and か in 音楽家.'
+    )
+  },
+  {
+    ja: '{歌|か}__手__',
+    choices: ['て', 'しゅ', 'た'],
+    answer: 'しゅ',
+    word: w('{歌|か}{手|しゅ}', 'ca sĩ', 'singer'),
+    why: b(
+      '手 đọc là て khi đứng một mình, đọc là しゅ trong 歌手.',
+      '手 is て on its own and しゅ in 歌手.'
+    )
+  },
+  {
+    ja: 'のし__袋__',
+    choices: ['ふくろ', 'ぶくろ', 'たい'],
+    answer: 'ぶくろ',
+    word: words.giftEnvelope,
+    why: b(
+      '袋 đứng một mình đọc là ふくろ, sau một từ khác thì thành ぶくろ.',
+      '袋 is ふくろ on its own and ぶくろ after another word.'
     )
   }
 ];

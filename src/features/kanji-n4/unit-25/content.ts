@@ -62,7 +62,7 @@ const words = {
     'tàu tốc hành đặc biệt (nhanh hơn, dừng ít ga hơn tàu tốc hành)',
     'limited express (faster, with fewer stops than an express)'
   ),
-  hurry: w('{急|いそ}ぎます', 'vội, gấp', 'to hurry'),
+  hurry: w('{急|いそ}ぎます', 'vội, làm nhanh lên', 'to hurry'),
   especially: w('{特|とく}に', 'đặc biệt là', 'especially'),
   prefecture: w('{県|けん}', 'tỉnh (đơn vị hành chính)', 'prefecture'),
   low: w('{低|ひく}い', 'thấp', 'low, short'),
@@ -244,8 +244,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.especially],
     notes: [
       b(
-        '特に đọc là とくに. Từ này nhấn vào một thứ trong nhiều thứ vừa nói: 果物が好きです。特にみかんが好きです。',
-        '特に is read とくに. It picks out one thing among those just mentioned: 果物が好きです。特にみかんが好きです。'
+        '特に đọc là とくに. Từ này nhấn vào một thứ trong nhiều thứ vừa nói: 果物が好きです。特にみかんが好きです。 (Tôi thích hoa quả. Đặc biệt là quýt. 果物 đọc là くだもの.)',
+        '特に is read とくに. It picks out one thing among those just mentioned: 果物が好きです。特にみかんが好きです。 (I like fruit, especially mandarin oranges. 果物 is read くだもの.)'
       )
     ]
   },
@@ -268,8 +268,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         '低い is the opposite of 高い (high) and 弱い of 強い (strong). お酒に弱い means that someone cannot drink much.'
       ),
       b(
-        '不 nghĩa là không: 不便 là không 便利 (Bài 14). Đây là tính từ な: 不便な所, 不便です.',
-        '不 means not: 不便 is not 便利 (Unit 14). It is a な-adjective: 不便な所, 不便です.'
+        '不 nghĩa là không: 不便 là không 便利 (Bài 14). Đây là tính từ な: 不便な所 (chỗ bất tiện; 所 đọc là ところ), 不便です.',
+        '不 means not: 不便 is not 便利 (Unit 14). It is a な-adjective: 不便な所 (an inconvenient place; 所 is read ところ), 不便です.'
       )
     ]
   }
@@ -310,8 +310,8 @@ const lookAlikesB = [
     '不 and 木 (Unit 1): in 不 nothing sticks out above the horizontal line.'
   ),
   b(
-    'Phía trên của 県 là 目 (mắt, Bài 15), phía dưới là ba nét giống 小 (Bài 6).',
-    'The top of 県 is 目 (eye, Unit 15) and the bottom has three strokes like 小 (Unit 6).'
+    'Phía trên của 県 là 目 (mắt, Bài 15), có một nét gấp góc ôm bên trái và bên dưới. Dưới cùng là ba nét gần giống 小 (Bài 6).',
+    'The top of 県 is 目 (eye, Unit 15), with a bent stroke around its left and bottom. Below are three strokes much like 小 (Unit 6).'
   )
 ];
 
