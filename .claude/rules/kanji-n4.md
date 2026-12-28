@@ -11,6 +11,7 @@ paths:
 - Kanji N4 goes on from Kanji N5 and follows every rule of `kanji-n5.md` (look, sentences, notes, quiz, review agents). Only what differs is written here.
 - A unit keeps the number of the workbook (per the user's choice): the series starts at Unit 21, and from Unit 26 on the number is also that of the N4 lesson it follows.
 - The raw text of the book is in `D:/Code/nihongoes-sources/minna-n4-kanji/` (`external-sources.md`).
+- The pictures are PNG files like those of Kanji N5 (see `kanji-n5.md`), one folder per unit: `public/kanji-n4/unit-N/<name>.png` (per the user's choice, so they are easy to find). `UnitImage` picks the series from the unit number.
 - Shared pieces (`SheetSection`, `UsageSection`, `ChoiceLine`, `unit-parts.tsx`...) are imported from `src/features/kanji-n5/`, never copied. The messages of a unit page are those of `kanjiN5`; `kanjiN4` holds only what is its own.
 - Units 21 and 22 teach no new kanji: they sort the kanji of Kanji N5 by a part they share (left and right, then top, bottom and frame). Such a unit is data in the shape of `ReviewContent` (`review-content.ts`), laid out by `ReviewSheets`, checked by `checkReviewContent`: every word of a page is used in one of its sentences.
 - `pnpm kanji-n5:ui --series n4 --url <dev server>` measures the layout of these pages.

@@ -1,106 +1,41 @@
 'use client';
 
-import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import { PICTURE_LINES } from '@/features/kanji-n5/picture-lines.ts';
 import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
 import { WordRow } from '@/features/kanji-n5/drawing.tsx';
+import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit1Labels } from './content.ts';
 
-const INK = '#37474f';
-
-type PictogramProps = {
-  children: ReactNode;
-};
-
-function Pictogram({ children }: PictogramProps) {
-  return (
-    <Box
-      component="svg"
-      aria-hidden
-      viewBox="0 0 48 48"
-      sx={{
-        width: '100%',
-        maxWidth: 44,
-        mx: 'auto',
-        display: 'block',
-        fill: 'none',
-        stroke: INK,
-        strokeWidth: 2,
-        strokeLinecap: 'round',
-        strokeLinejoin: 'round'
-      }}
-    >
-      {children}
-    </Box>
-  );
-}
-
-const DAYS: { kanji: string; picture: ReactNode }[] = [
+const DAYS = [
   {
     kanji: '日',
-    picture: (
-      <>
-        <circle cx="24" cy="24" r="9" fill="#ffd54f" />
-        <path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.5 10.5l3.5 3.5M34 34l3.5 3.5M37.5 10.5L34 14M14 34l-3.5 3.5" />
-      </>
-    )
+    picture: 'sun'
   },
   {
     kanji: '月',
-    picture: <path d="M31 7a18 18 0 1 0 0 34A21 21 0 0 1 31 7z" fill="#fff59d" />
+    picture: 'moon'
   },
   {
     kanji: '火',
-    picture: (
-      <>
-        <path
-          d="M24 5c2 8 12 12 12 24a12 12 0 0 1-24 0c0-6 4-8 5-13 3 2 4 5 4 7 3-4 4-11 3-18z"
-          fill="#ffab91"
-        />
-        <path d="M24 41c-4 0-6-3-6-6 0-4 4-5 6-9 2 4 6 5 6 9 0 3-2 6-6 6z" fill="#ffe082" />
-      </>
-    )
+    picture: 'fire'
   },
   {
     kanji: '水',
-    picture: (
-      <>
-        <path d="M24 5c6 9 12 15 12 24a12 12 0 0 1-24 0c0-9 6-15 12-24z" fill="#b3e5fc" />
-        <path d="M18 30a6 6 0 0 0 5 6" />
-      </>
-    )
+    picture: 'water'
   },
   {
     kanji: '木',
-    picture: (
-      <>
-        <path d="M21 28h6v15h-6z" fill="#bcaaa4" />
-        <path d="M24 5L10 30h28z" fill="#a5d6a7" />
-        <path d="M24 30v-8M24 26l4-3" />
-      </>
-    )
+    picture: 'tree'
   },
   {
     kanji: '金',
-    picture: (
-      <>
-        <path d="M14 14h12l4 12H10z" fill="#ffe082" transform="translate(4 -3)" />
-        <path d="M8 27h12l4 12H4z" fill="#ffd54f" />
-        <path d="M28 27h12l4 12H24z" fill="#ffd54f" />
-      </>
-    )
+    picture: 'gold'
   },
   {
     kanji: '土',
-    picture: (
-      <>
-        <path d="M5 34c6-6 32-6 38 0v8H5z" fill="#d7ccc8" />
-        <path d="M24 30V16M24 20c-7 0-9-4-9-8 6 0 9 3 9 8zM24 18c0-6 4-8 9-8 0 5-3 8-9 8z" />
-        <path d="M14 38h2M24 37h2M33 39h2" />
-      </>
-    )
+    picture: 'soil'
   }
 ];
 
@@ -165,7 +100,7 @@ function Calendar({ labels }: LabelsProps) {
               pb: 0.5
             }}
           >
-            <Pictogram>{picture}</Pictogram>
+            <UnitImage unit={1} name={picture} size={[48, 48]} maxWidth={44} />
             <Box
               lang="ja"
               sx={{
@@ -201,48 +136,6 @@ function Calendar({ labels }: LabelsProps) {
   );
 }
 
-/** Mountains, a river and a rice field, each with its kanji drawn into it. */
-function Landscape({ labels }: LabelsProps) {
-  return (
-    <Box
-      component="svg"
-      role="img"
-      aria-label={labels.landscape}
-      viewBox="0 0 640 300"
-      sx={{
-        width: '100%',
-        maxWidth: 640,
-        mx: 'auto',
-        display: 'block',
-        fill: 'none',
-        stroke: INK,
-        strokeWidth: 2.5,
-        strokeLinecap: 'round',
-        strokeLinejoin: 'round'
-      }}
-    >
-      <path d="M4 172L90 78l88 94z" fill="#dcedc8" />
-      <path d="M470 172l86-88 80 88z" fill="#dcedc8" />
-      <path d="M110 176L214 40l34 44L300 14l54 72 30-40 108 130z" fill="#c5e1a5" />
-      <path d="M4 172h632v122H4z" fill="#f1f8e9" />
-      <path d="M326 172c0 40-6 80-26 122h140c-14-42-20-82-22-122z" fill="#b3e5fc" />
-      <path
-        d="M346 188c1 40-4 66-18 92M371 194v66M396 188c1 34 4 62 10 94"
-        stroke="#0277bd"
-        strokeWidth="6"
-      />
-      <path d="M60 196h186v84H60z" fill="#e6ee9c" />
-      <path d="M60 238h186M153 196v84" strokeWidth="6" />
-      <path
-        d="M80 214v8M104 214v8M128 214v8M178 214v8M202 214v8M226 214v8M80 256v8M104 256v8M128 256v8M178 256v8M202 256v8M226 256v8"
-        stroke="#7cb342"
-      />
-      <path d="M300 62v80M250 98v44h100V98" strokeWidth="7" />
-      <path d="M520 214h70v56h-70zM510 216l45-34 45 34M546 270v-26h18v26" fill="#ffffff" />
-    </Box>
-  );
-}
-
 export function Unit1Picture({ labels }: LabelsProps) {
   return (
     <Box
@@ -255,7 +148,13 @@ export function Unit1Picture({ labels }: LabelsProps) {
       <Calendar labels={labels} />
       <SheetNote lines={[labels.weekdayNote]} />
       <div>
-        <Landscape labels={labels} />
+        <UnitImage
+          unit={1}
+          name="landscape"
+          size={[640, 300]}
+          maxWidth={640}
+          alt={labels.landscape}
+        />
         <WordRow words={labels.landscapeWords} />
       </div>
       <Box
@@ -266,8 +165,8 @@ export function Unit1Picture({ labels }: LabelsProps) {
           gap: 3
         }}
       >
-        <SpeakingPerson line={PICTURE_LINES[1][0]} color="#90caf9" />
-        <SpeakingPerson line={PICTURE_LINES[1][1]} color="#f8bbd0" />
+        <SpeakingPerson line={PICTURE_LINES[1][0]} />
+        <SpeakingPerson line={PICTURE_LINES[1][1]} />
       </Box>
       <SheetNote lines={[labels.surnameNote]} />
     </Box>
