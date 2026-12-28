@@ -253,7 +253,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{午|ご}{後|ご}__２{時|じ}に__{銀|ぎん}{行|こう}__の{前|まえ}で__{待|ま}って__いてください。',
+      ja: '__{午|ご}{後|ご}__{２|に}{時|じ}に__{銀|ぎん}{行|こう}__の{前|まえ}で__{待|ま}って__いてください。',
       meaning: b(
         'Hãy đợi tôi trước ngân hàng lúc 2 giờ chiều nhé.',
         'Please wait for me in front of the bank at 2 p.m.'
@@ -928,7 +928,7 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{夏|なつ}は、__{朝|あさ}__５{時|じ}ごろ__{明|あか}るく__なります。',
+      ja: '{夏|なつ}は、__{朝|あさ}__{５|ご}{時|じ}ごろ__{明|あか}るく__なります。',
       meaning: b(
         'Mùa hè, khoảng 5 giờ sáng là trời đã sáng.',
         'In summer it gets light at about 5 in the morning.'
