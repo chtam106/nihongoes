@@ -18,7 +18,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Hôm qua tôi dọn phòng. (nói thân mật)',
             en: 'I cleaned my room yesterday. (casual)'
           },
-          ja: 'きのう{部|へ}{屋|や}を{掃|そう}{除|じ}した。'
+          ja: 'きのう{部屋|へや}を{掃|そう}{除|じ}した。'
         }
       ]
     },
@@ -76,7 +76,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Anh Miller giỏi tiếng Nhật lên rồi.',
             en: 'Mr. Miller has gotten good at Japanese.'
           },
-          ja: 'ミラーさんは{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}になりました。'
+          ja: 'ミラーさんは{日|に}{本|ほん}{語|ご}が{上手|じょうず}になりました。'
         }
       ]
     }

@@ -78,7 +78,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Anh/Chị đi với ai? ...Tôi đi một mình.',
             en: 'Who are you going with? ...I am going alone.'
           },
-          ja: 'だれと{行|い}きますか？……{一|ひと}{人|り}で{行|い}きます。'
+          ja: 'だれと{行|い}きますか？……{一人|ひとり}で{行|い}きます。'
         }
       ]
     },

@@ -58,9 +58,9 @@ const words = {
   shower: w('{浴|あ}びます', 'tắm (vòi sen)', 'to take (a shower)'),
   dance: w('{踊|おど}ります', 'nhảy múa', 'to dance'),
   ask: w('{質|しつ}{問|もん}します', 'hỏi, đặt câu hỏi', 'to ask a question'),
-  beFound: w('{見|み}つかります', 'tìm thấy (đồ, việc làm, ...)', 'to be found'),
+  beFound: w('{見|み}つかります', 'được tìm thấy (đồ, việc làm, ...)', 'to be found'),
   turn: w('{回|まわ}します', 'xoay, vặn', 'to turn, to rotate'),
-  times: w('〜{回|かい}', '〜 lần', '~ times'),
+  times: w('〜{回|かい}', 'đơn vị đếm số lần', 'counter for times'),
   next: w('{次|つぎ}に', 'tiếp theo (bước sau)', 'next (the following step)'),
   ahead: w('{先|さき}に', 'trước (làm trước, đi trước)', 'first, ahead'),
   tea: w('{茶|さ}{道|どう}', 'trà đạo', 'tea ceremony')
@@ -757,7 +757,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     char: '組',
     hanViet: 'TỔ',
     meanings: [meaningChoice.group],
-    kun: ['く', 'くみ'],
+    kun: ['く', 'ぐみ'],
     on: [],
     words: [words.program, words.assemble]
   },
@@ -768,7 +768,8 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['は'],
     on: [],
     words: [words.tooth, words.dentist],
-    extraWords: [w('{虫|むし}{歯|ば}', 'răng sâu', 'cavity, decayed tooth')]
+    extraWords: [w('{虫|むし}{歯|ば}', 'răng sâu', 'cavity, decayed tooth')],
+    note: b('Trong 虫歯, は đọc thành ば.', 'In 虫歯, は becomes ば.')
   },
   {
     char: '菓',

@@ -172,7 +172,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('トム'),
-      ja: 'ええ。{早|はや}く__{暖|あたた}かい__{部|へ}{屋|や}に{入|はい}りましょう。',
+      ja: 'ええ。{早|はや}く__{暖|あたた}かい__{部屋|へや}に{入|はい}りましょう。',
       meaning: b('Vâng. Mình mau vào phòng ấm đi.', "Yes. Let's hurry into a warm room.")
     }
   ],

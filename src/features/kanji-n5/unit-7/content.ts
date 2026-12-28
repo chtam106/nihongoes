@@ -58,12 +58,12 @@ const words = {
   child: w('{子|こ}ども', 'con cái; trẻ em', 'child, children'),
   hand: w('{手|て}', 'tay', 'hand'),
   good: w(
-    '{上|じょう}{手|ず} [な]',
+    '{上手|じょうず}な',
     'giỏi, khéo (hát, vẽ, nấu ăn, ...)',
     'good at (singing, cooking, ...)'
   ),
-  bad: w('{下|へ}{手|た} [な]', 'kém, dở (hát, vẽ, nấu ăn, ...)', 'bad at (singing, cooking, ...)'),
-  like: w('{好|す}き [な]', 'thích', 'to like'),
+  bad: w('{下手|へた}な', 'kém, dở (hát, vẽ, nấu ăn, ...)', 'bad at (singing, cooking, ...)'),
+  like: w('{好|す}きな', 'thích', 'to like'),
   favoriteThing: w('{好|す}きな{物|もの}', 'món mình thích, thứ mình thích', 'something you like'),
   tree: w('{木|き}', 'cây, gỗ', 'tree, wood'),
   bigTree: w('{大|おお}きい{木|き}', 'cây to', 'big tree'),
@@ -163,9 +163,9 @@ const handTable: SummaryTable<Bilingual> = {
     b('Từ có nghĩa giỏi, kém', 'Words for good and bad at')
   ],
   rows: [
-    [{ ja: '上' }, { ja: '{上|うえ}' }, { ja: '{上|じょう}{手|ず}' }],
-    [{ ja: '下' }, { ja: '{下|した}' }, { ja: '{下|へ}{手|た}' }],
-    [{ ja: '手' }, { ja: '{手|て}' }, { ja: '{上|じょう}{手|ず}、{下|へ}{手|た}' }]
+    [{ ja: '上' }, { ja: '{上|うえ}' }, { ja: '{上手|じょうず}' }],
+    [{ ja: '下' }, { ja: '{下|した}' }, { ja: '{下手|へた}' }],
+    [{ ja: '手' }, { ja: '{手|て}' }, { ja: '{上手|じょうず}、{下手|へた}' }]
   ]
 };
 
@@ -226,7 +226,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{母|はは}__は{料|りょう}{理|り}が__{上|じょう}{手|ず}__です。わたしは__{下|へ}{手|た}__ですが、{料|りょう}{理|り}が__{好|す}き__です。',
+      ja: '__{母|はは}__は{料|りょう}{理|り}が__{上手|じょうず}__です。わたしは__{下手|へた}__ですが、{料|りょう}{理|り}が__{好|す}き__です。',
       meaning: b(
         'Mẹ tôi nấu ăn giỏi. Tôi thì nấu kém nhưng thích nấu ăn.',
         "My mother is a good cook. I'm not, but I like cooking."
@@ -256,7 +256,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{弟|おとうと}は{５|ご}{歳|さい}です。__{手|て}__は{小|ちい}さいですが、{絵|え}が__{上|じょう}{手|ず}__です。',
+      ja: '{弟|おとうと}は{５|ご}{歳|さい}です。__{手|て}__は{小|ちい}さいですが、{絵|え}が__{上手|じょうず}__です。',
       meaning: b(
         'Em trai tôi 5 tuổi. Tay em ấy nhỏ nhưng vẽ giỏi.',
         'My little brother is 5. His hands are small, but he is good at drawing.'
@@ -807,7 +807,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['て'],
     on: [],
     words: [words.hand, words.good, words.bad],
-    extraWords: [w('{手|て}{紙|がみ}', 'lá thư', 'letter')]
+    extraWords: [w('{手|て}{紙|がみ}', 'lá thư', 'letter (mail)')]
   },
   {
     char: '好',
@@ -816,7 +816,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['す'],
     on: [],
     words: [words.like, words.favoriteThing],
-    extraWords: [w('{大|だい}{好|す}き [な]', 'rất thích', 'to love, to like very much')]
+    extraWords: [w('{大|だい}{好|す}きな', 'rất thích', 'to love, to like very much')]
   },
   {
     char: '主',

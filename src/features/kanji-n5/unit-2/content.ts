@@ -288,8 +288,8 @@ const notesA = [
     'Japanese months have no names, only numbers: 一月 is "month 1", January. Each is a number + 月 (がつ). Watch out for 四月 (しがつ) and 七月 (しちがつ): they use し and しち, not よん and なな.'
   ),
   b(
-    'Ngày mùng 1 đến mùng 10 không đọc bằng số thường (いち, に, さん) mà bằng cách đếm thuần Nhật (âm KUN). Từ mùng 2 đến mùng 10, chữ 日 đọc là か. Bạn đã gặp các ngày này ở bài 5 của khóa N5, ở đây bạn học cách viết chúng bằng kanji.',
-    'The 1st to the 10th of the month are not read with the usual numbers (いち, に, さん) but with the native Japanese ones (KUN readings). From the 2nd to the 10th, 日 is read か. You met these dates in Lesson 5 of the N5 course. Here you learn to write them in kanji.'
+    'Ngày mùng 1 đến mùng 10 không đọc bằng số thường (いち, に, さん) mà bằng cách đếm thuần Nhật (âm KUN). Từ mùng 2 đến mùng 10, chữ 日 đọc là か. Bạn đã gặp các ngày này ở bài 5 của khóa N5, ở đây bạn học cách viết chúng bằng kanji. Từ 二日 đến 十日 còn dùng để đếm số ngày: 二日 (ふつか) cũng là 2 ngày.',
+    'The 1st to the 10th of the month are not read with the usual numbers (いち, に, さん) but with the native Japanese ones (KUN readings). From the 2nd to the 10th, 日 is read か. You met these dates in Lesson 5 of the N5 course. Here you learn to write them in kanji. The words from 二日 to 十日 also count days: 二日 (ふつか) is also two days.'
   ),
   b(
     '一日 (ついたち) có cách đọc riêng cho cả từ, không tách được theo từng chữ. Khi có nghĩa là một ngày (khoảng thời gian), 一日 đọc là いちにち. 二日 (ふつか) cũng nên nhớ cả từ: 二 chỉ đọc là ふつ trong từ này.',
@@ -505,7 +505,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('マリア'),
-      ja: 'この{時|と}{計|けい}はいくらですか？',
+      ja: 'この{時計|とけい}はいくらですか？',
       meaning: b('Cái đồng hồ này giá bao nhiêu?', 'How much is this watch?')
     },
     {

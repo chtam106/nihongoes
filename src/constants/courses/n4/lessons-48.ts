@@ -59,7 +59,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       word: 'ファイル',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'file - fai tài liệu, kẹp tài liệu',
+        vi: 'file - bìa đựng tài liệu, kẹp tài liệu',
         en: 'file, folder (for documents)'
       }
     },

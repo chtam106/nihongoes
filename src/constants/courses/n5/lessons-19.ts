@@ -97,7 +97,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{相|す}{撲|もう}',
+      word: '{相撲|すもう}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'vật Sumo (～を します: đấu vật Sumo)',
@@ -342,7 +342,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
         },
         {
           speakerId: 'kimura',
-          ja: 'ええ、{少|すこ}し{難|むずか}しいです。でも、だんだん{上|じょう}{手|ず}になりますよ。',
+          ja: 'ええ、{少|すこ}し{難|むずか}しいです。でも、だんだん{上手|じょうず}になりますよ。',
           meaning: {
             vi: 'Ừ, hơi khó. Nhưng rồi sẽ giỏi dần lên thôi.',
             en: "Yes, it's a little difficult. But you'll gradually get better at it."
@@ -389,7 +389,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{相|す}{撲|もう}を',
+          before: '{相撲|すもう}を',
           answer: '{見|み}た',
           after: '。',
           distractors: ['{見|み}った', '{見|み}て', '{見|み}る'],
@@ -437,14 +437,14 @@ export const n5Lesson19: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: '{相|す}{撲|もう}を{見|み}ました。',
+          ja: '{相撲|すもう}を{見|み}ました。',
           meaning: {
             vi: 'Tôi đã xem vật Sumo. (nói lịch sự)',
             en: 'I watched sumo. (polite)'
           }
         },
         {
-          ja: '{相|す}{撲|もう}を{見|み}た。',
+          ja: '{相撲|すもう}を{見|み}た。',
           meaning: {
             vi: 'Tôi đã xem vật Sumo. (nói thân mật)',
             en: 'I watched sumo. (casual)'
@@ -701,7 +701,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{部|へ}{屋|や}がきれいになりました。',
+          ja: '{部屋|へや}がきれいになりました。',
           meaning: {
             vi: 'Căn phòng đã sạch sẽ rồi.',
             en: 'The room is clean now.'

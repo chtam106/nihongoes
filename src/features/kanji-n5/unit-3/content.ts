@@ -924,7 +924,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['あ'],
     on: ['かい'],
     words: [words.company, words.companyEmployee],
-    extraWords: [w('{会|あ}います', 'gặp', 'to meet')]
+    extraWords: [w('{会|あ}います', 'gặp (ai đó)', 'to meet (someone)')]
   },
   {
     char: '社',

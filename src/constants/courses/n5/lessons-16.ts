@@ -626,7 +626,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
         },
         {
           speakerId: 'yuki',
-          ja: 'トムさんは{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}ですね。すごいですね。',
+          ja: 'トムさんは{日|に}{本|ほん}{語|ご}が{上手|じょうず}ですね。すごいですね。',
           meaning: {
             vi: 'Tom giỏi tiếng Nhật nhỉ. Đáng nể thật!',
             en: "Your Japanese is good, Tom. That's amazing!"
@@ -766,7 +766,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'この{部|へ}{屋|や}は',
+          before: 'この{部屋|へや}は',
           answer: '{明|あか}るくて',
           after: '、{広|ひろ}いです。',
           distractors: ['{明|あか}るいで', '{明|あか}るいて', '{明|あか}るで'],
@@ -806,7 +806,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: 'この{部|へ}{屋|や}は{明|あか}るくて、{広|ひろ}いです。',
+          ja: 'この{部屋|へや}は{明|あか}るくて、{広|ひろ}いです。',
           meaning: {
             vi: 'Căn phòng này sáng và rộng.',
             en: 'This room is bright and spacious.'
@@ -868,7 +868,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この{部|へ}{屋|や}は',
+          before: 'この{部屋|へや}は',
           answer: 'きれいで',
           after: '、{広|ひろ}いです。',
           distractors: ['きれくて', 'きれいくて', 'きれいな'],
@@ -1127,8 +1127,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Leaving a place (N を 出ます)'
       },
       explanation: {
-        vi: 'Với {出|で}ます (ra khỏi) và {降|お}ります (xuống xe), を chỉ nơi hoặc xe mà mình rời đi. Nơi xuống xe thì dùng で. Chiều ngược lại dùng に ({電|でん}{車|しゃ}に {乗|の}ります, {部|へ}{屋|や}に {入|はい}ります).',
-        en: 'With {出|で}ます (to leave) and {降|お}ります (to get off), を marks the place or vehicle that you leave. The place where you get off takes で. For the opposite direction, use に ({電|でん}{車|しゃ}に {乗|の}ります, {部|へ}{屋|や}に {入|はい}ります).'
+        vi: 'Với {出|で}ます (ra khỏi) và {降|お}ります (xuống xe), を chỉ nơi hoặc xe mà mình rời đi. Nơi xuống xe thì dùng で. Chiều ngược lại dùng に ({電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります).',
+        en: 'With {出|で}ます (to leave) and {降|お}ります (to get off), を marks the place or vehicle that you leave. The place where you get off takes で. For the opposite direction, use に ({電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります).'
       },
       examples: [
         {

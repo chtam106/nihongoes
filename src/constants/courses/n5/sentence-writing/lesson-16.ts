@@ -56,7 +56,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Anh Tom là sinh viên, giỏi tiếng Nhật.',
             en: 'Tom is a student, and his Japanese is good.'
           },
-          ja: 'トムさんは{学|がく}{生|せい}で、{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}です。'
+          ja: 'トムさんは{学|がく}{生|せい}で、{日|に}{本|ほん}{語|ご}が{上手|じょうず}です。'
         }
       ]
     },

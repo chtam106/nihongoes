@@ -59,7 +59,11 @@ const words = {
     'to take (a person) along'
   ),
   trainNumber: w('{１２|じゅうに}{号|ごう}', 'số 12 (số hiệu chuyến tàu)', 'No. 12 (a train)'),
-  frontSide: w('{前|まえ}の{方|ほう}', 'phía trước', 'toward the front'),
+  frontSide: w(
+    '{前|まえ}の{方|ほう}',
+    'phía đầu, phần phía trước (sân ga, lớp học, ...)',
+    'the front part (of a platform, a classroom, ...)'
+  ),
   plan: w('{予|よ}{定|てい}', 'dự định, kế hoạch', 'plan, schedule'),
   face: w('{顔|かお}', 'khuôn mặt', 'face'),
   takeExam: w('{受|う}けます', 'dự (thi)', 'to take (an exam)'),
@@ -268,7 +272,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       speaker: man('駅員'),
       ja: 'このホームです。__{前|まえ}の{方|ほう}__で{待|ま}ってください。',
       meaning: b(
-        'Ở sân ga này. Chị đợi ở phía trước nhé.',
+        'Ở sân ga này. Chị đợi ở phía đầu nhé.',
         'On this platform. Please wait toward the front.'
       )
     }
@@ -797,7 +801,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['き'],
     words: [words.airplane],
-    extraWords: [w('{機|き}{会|かい}', 'cơ hội', 'chance, opportunity')]
+    extraWords: [w('{機|き}{会|かい}', 'cơ hội, dịp', 'chance, opportunity')]
   },
   {
     char: '将',

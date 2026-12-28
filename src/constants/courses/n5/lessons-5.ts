@@ -175,7 +175,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{一|ひと}{人|り}で',
+      word: '{一人|ひとり}で',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'adverb',
       meaning: {
@@ -240,7 +240,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{今|こ}{年|とし}',
+      word: '{今年|ことし}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'năm nay',
@@ -290,7 +290,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{一|つい}{日|たち}',
+      word: '{一日|ついたち}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'ngày mồng 1 (1 ngày thì đọc là いちにち)',
@@ -378,7 +378,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{二|は}{十|つ}{日|か}',
+      word: '{二十日|はつか}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'ngày 20, 20 ngày',
@@ -780,7 +780,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lin',
-          ja: '{一|ひと}{人|り}で{帰|かえ}ります。',
+          ja: '{一人|ひとり}で{帰|かえ}ります。',
           meaning: {
             vi: 'Tôi về một mình.',
             en: "I'm going back alone."
@@ -1052,7 +1052,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           before: '{駅|えき}から',
           answer: '{歩|ある}いて',
           after: '{帰|かえ}りました。',
-          distractors: ['{歩|ある}いてで', '{電|でん}{車|しゃ}で', '{一|ひと}{人|り}で'],
+          distractors: ['{歩|ある}いてで', '{電|でん}{車|しゃ}で', '{一人|ひとり}で'],
           meaning: {
             vi: 'Tôi đã đi bộ từ ga về nhà.',
             en: 'I walked home from the station.'
@@ -1160,7 +1160,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{一|ひと}{人|り}で{行|い}きます。',
+          ja: '{一人|ひとり}で{行|い}きます。',
           meaning: {
             vi: 'Tôi đi một mình.',
             en: "I'm going alone."
@@ -1180,9 +1180,9 @@ export const n5Lesson5: Lesson<Bilingual> = {
         },
         {
           before: '',
-          answer: '{一|ひと}{人|り}で',
+          answer: '{一人|ひとり}で',
           after: '{東|とう}{京|きょう}へ{行|い}きます。',
-          distractors: ['{一|ひと}{人|り}と', '{一|ひと}{人|り}へ', '{一|ひと}{人|り}の'],
+          distractors: ['{一人|ひとり}と', '{一人|ひとり}へ', '{一人|ひとり}の'],
           meaning: {
             vi: 'Tôi đi Tokyo một mình.',
             en: "I'm going to Tokyo alone."
@@ -1204,8 +1204,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Who you go with (と)'
       },
       explanation: {
-        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Ở bài 4, と nối hai danh từ, nghĩa là "và", còn ở đây nghĩa là "với". Nếu làm một mình, dùng {一|ひと}{人|り}で - không dùng と.',
-        en: 'と after a person (or an animal) shows who you do something with. In lesson 4, と joined two nouns and meant "and"; here it means "with". If you do it alone, use {一|ひと}{人|り}で, not と.'
+        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Ở bài 4, と nối hai danh từ, nghĩa là "và", còn ở đây nghĩa là "với". Nếu làm một mình, dùng {一人|ひとり}で - không dùng と.',
+        en: 'と after a person (or an animal) shows who you do something with. In lesson 4, と joined two nouns and meant "and"; here it means "with". If you do it alone, use {一人|ひとり}で, not と.'
       },
 
       examples: [
@@ -1217,7 +1217,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{一|ひと}{人|り}で{東|とう}{京|きょう}へ{行|い}きます。',
+          ja: '{一人|ひとり}で{東|とう}{京|きょう}へ{行|い}きます。',
           meaning: {
             vi: 'Tôi đi Tokyo một mình.',
             en: "I'm going to Tokyo alone."
@@ -1319,8 +1319,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Asking when (いつ)'
       },
       explanation: {
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau). Riêng năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. Giờ đứng sau các từ như あした, {毎|まい}{朝|あさ} cũng không cần の: あした {６|ろく}{時|じ}に {起|お}きます.\n- Cách đọc đặc biệt: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
-        en: 'いつ asks "when" in general. To ask for something more exact, use {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び} or {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Do not add に after いつ or after words that depend on when you are speaking: {先|せん}{週|しゅう} (last week), {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今|こ}{年|とし} (this year)...\n- To put two time words together, say the larger one first and join them with の: {去|きょ}{年|ねん}の {４月|しがつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (Friday next week). Years, months and days written as numbers simply follow each other, with no の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. A clock time after a word such as あした or {毎|まい}{朝|あさ} needs no の either: あした {６|ろく}{時|じ}に {起|お}きます.\n- Special readings: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- The 1st to the 10th, the 14th, the 20th and the 24th are read as in the vocabulary list. The other days are number + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.'
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今年|ことし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau). Riêng năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. Giờ đứng sau các từ như あした, {毎|まい}{朝|あさ} cũng không cần の: あした {６|ろく}{時|じ}に {起|お}きます.\n- Cách đọc đặc biệt: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
+        en: 'いつ asks "when" in general. To ask for something more exact, use {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び} or {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Do not add に after いつ or after words that depend on when you are speaking: {先|せん}{週|しゅう} (last week), {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今年|ことし} (this year)...\n- To put two time words together, say the larger one first and join them with の: {去|きょ}{年|ねん}の {４月|しがつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (Friday next week). Years, months and days written as numbers simply follow each other, with no の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. A clock time after a word such as あした or {毎|まい}{朝|あさ} needs no の either: あした {６|ろく}{時|じ}に {起|お}きます.\n- Special readings: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- The 1st to the 10th, the 14th, the 20th and the 24th are read as in the vocabulary list. The other days are number + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.'
       },
 
       examples: [],

@@ -48,7 +48,7 @@ const words = {
   atFirst: w('{初|はじ}め', 'phần đầu, lúc đầu', 'the beginning, at first'),
   music: w('{曲|きょく}', 'ca khúc, bản nhạc', 'song, piece of music'),
   feeling: w('{気|き}{持|も}ち', 'cảm xúc, tâm trạng', 'feeling, mood'),
-  special: w('{特|とく}{別|べつ}[な]', 'đặc biệt', 'special'),
+  special: w('{特|とく}{別|べつ}な', 'đặc biệt', 'special'),
   cross: w(
     '{渡|わた}ります',
     'băng qua (đường, cầu, sông)',
@@ -174,7 +174,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}になるように、{毎|まい}{晩|ばん}__{日|にっ}{記|き}__を{書|か}いています。',
+      ja: '{日|に}{本|ほん}{語|ご}が{上手|じょうず}になるように、{毎|まい}{晩|ばん}__{日|にっ}{記|き}__を{書|か}いています。',
       meaning: b(
         'Để giỏi tiếng Nhật, mỗi tối tôi đều viết nhật ký.',
         'I write in my diary every night so that my Japanese will get better.'
@@ -422,7 +422,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Đến nơi thì nhất định phải gọi điện nhé.', 'Be sure to call me when you arrive.')
   },
   {
-    ja: '（　　）めは{下|へ}{手|た}でしたが、{上|じょう}{手|ず}になりました。',
+    ja: '（　　）めは{下手|へた}でしたが、{上手|じょうず}になりました。',
     choices: ['社', '切', '初'],
     answer: '初',
     word: words.atFirst,
@@ -510,7 +510,7 @@ const readingQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'この{歌|か}{手|しゅ}は{学|がく}{生|せい}に__人気__があります。',
     choices: ['にんき', 'じんき', 'ひとき'],
     answer: 'にんき',
-    word: w('{人|にん}{気|き}', 'được yêu thích', 'popularity'),
+    word: w('{人|にん}{気|き}', 'sự yêu thích của nhiều người', 'popularity'),
     why: b('Ca sĩ này được sinh viên yêu thích.', 'This singer is popular with students.')
   },
   {
@@ -864,7 +864,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['かなら'],
     on: ['ひつ'],
     words: [words.surely],
-    extraWords: [w('{必|ひつ}{要|よう}[な]', 'cần thiết', 'necessary')]
+    extraWords: [w('{必|ひつ}{要|よう}な', 'cần thiết', 'necessary')]
   }
 ];
 

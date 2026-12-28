@@ -34,24 +34,24 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xuất phát, rời bến [xe buýt ~]',
-        en: 'to leave, to depart [a bus ~]'
+        vi: 'xuất phát, rời bến [バスが～: xe buýt xuất phát]',
+        en: 'to leave, to depart [バスが～: a bus leaves]'
       }
     },
     {
       word: '{届|とど}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đến, được giao [hành lý ~]',
-        en: 'to arrive, to be delivered [a package ~]'
+        vi: 'đến, được giao [荷物が～: đồ gửi được giao đến]',
+        en: 'to arrive, to be delivered [荷物が～: a package arrives]'
       }
     },
     {
       word: '{入|にゅう}{学|がく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhập học [đại học ~]',
-        en: 'to enter [~ a university]'
+        vi: 'nhập học [大学に～: vào đại học]',
+        en: 'to enter (a school) [大学に～: to enter a university]'
       }
     },
     {
@@ -66,8 +66,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{焼|や}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chín (khi nướng) [bánh mì ~ / thịt ~]',
-        en: 'to be baked, to be grilled [bread ~ / meat ~]'
+        vi: 'chín (khi nướng) [パンが～: bánh mì chín, 肉が～: thịt chín]',
+        en: 'to be baked, to be grilled [パンが～: bread is baked, 肉が～: meat is grilled]'
       }
     },
     {
@@ -139,7 +139,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: 'ガスサービスセンター',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'gas service center - trung tâm dịch vụ ga',
+        vi: 'gas service center - trung tâm dịch vụ khí ga',
         en: 'gas service center'
       }
     },
@@ -155,8 +155,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{具|ぐ}{合|あい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tình trạng, trạng thái',
-        en: 'condition, state'
+        vi: 'tình trạng tốt hay xấu (của máy móc, sức khỏe, ...; gần nghĩa với 調子)',
+        en: "condition, good or bad (of a machine, one's health, ...; close to 調子)"
       }
     },
     {
@@ -187,8 +187,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{転|ころ}びます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ngã',
-        en: 'to fall down'
+        vi: 'ngã, vấp ngã (người, khi đang đi, chạy, ...)',
+        en: 'to fall down, to trip and fall (a person walking, running, ...)'
       }
     },
     {
@@ -283,7 +283,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
           speakerId: 'staff',
           ja: 'ガスサービスセンターです。',
           meaning: {
-            vi: 'Trung tâm dịch vụ ga nghe đây ạ.',
+            vi: 'Trung tâm dịch vụ khí ga nghe đây ạ.',
             en: 'Hello, gas service center.'
           }
         },
@@ -347,7 +347,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
           speakerId: 'staff',
           ja: 'はい、ガスサービスセンターです。',
           meaning: {
-            vi: 'Vâng, trung tâm dịch vụ ga nghe đây ạ.',
+            vi: 'Vâng, trung tâm dịch vụ khí ga nghe đây ạ.',
             en: 'Hello, gas service center.'
           }
         },
@@ -651,8 +651,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         en: 'Should be, supposed to be (はずです)'
       },
       explanation: {
-        vi: 'Người nói tin chắc một điều vì có căn cứ (đã nghe báo trước, đã xem lịch, ...): "chắc chắn là". Khác với でしょう (bài 32) chỉ là phỏng đoán, はずです phải có lý do rõ ràng.\n- Động từ: thể thường ({来|く}る はずです, {飲|の}まない はずです).\n- Tính từ い: giữ nguyên ({忙|いそが}しい はずです).\n- Tính từ な: giữ な ({上|じょう}{手|ず}な はずです).\n- Danh từ: thêm の ({留|る}{守|す}の はずです).\n- Tính từ な và danh từ ở dạng phủ định hoặc quá khứ: thể thường ({上|じょう}{手|ず}じゃない はずです, {留|る}{守|す}だった はずです).\nKhông dùng はずです cho việc mình tự quyết định. "Ngày mai tôi chắc chắn sẽ đi" là あした {必|かなら}ず {行|い}きます, không nói {行|い}く はずです.\nはずでした, はずだったんですが: đáng lẽ là vậy, nhưng thực tế lại khác.\nMuốn nói "không thể nào có chuyện đó" thì dùng はずが ありません.',
-        en: 'The speaker is sure of something because there is a reason (they were told in advance, they checked the schedule, ...): "should be". でしょう (Lesson 32) is only a guess, while はずです needs a clear reason.\n- Verbs: plain form ({来|く}る はずです, {飲|の}まない はずです).\n- い-adjectives: no change ({忙|いそが}しい はずです).\n- な-adjectives: keep な ({上|じょう}{手|ず}な はずです).\n- Nouns: add の ({留|る}{守|す}の はずです).\n- な-adjectives and nouns in the negative or the past: plain form ({上|じょう}{手|ず}じゃない はずです, {留|る}{守|す}だった はずです).\nDo not use はずです for something you decide yourself. "I will definitely go tomorrow" is あした {必|かなら}ず {行|い}きます, not {行|い}く はずです.\nはずでした, はずだったんですが: it was supposed to be so, but things turned out differently.\nTo say "there is no way that ~", use はずが ありません.'
+        vi: 'Người nói tin chắc một điều vì có căn cứ (đã nghe báo trước, đã xem lịch, ...): "chắc chắn là". Khác với でしょう (bài 32) chỉ là phỏng đoán, はずです phải có lý do rõ ràng.\n- Động từ: thể thường ({来|く}る はずです, {飲|の}まない はずです).\n- Tính từ い: giữ nguyên ({忙|いそが}しい はずです).\n- Tính từ な: giữ な ({上手|じょうず}な はずです).\n- Danh từ: thêm の ({留|る}{守|す}の はずです).\n- Tính từ な và danh từ ở dạng phủ định hoặc quá khứ: thể thường ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nKhông dùng はずです cho việc mình tự quyết định. "Ngày mai tôi chắc chắn sẽ đi" là あした {必|かなら}ず {行|い}きます, không nói {行|い}く はずです.\nはずでした, はずだったんですが: đáng lẽ là vậy, nhưng thực tế lại khác.\nMuốn nói "không thể nào có chuyện đó" thì dùng はずが ありません.',
+        en: 'The speaker is sure of something because there is a reason (they were told in advance, they checked the schedule, ...): "should be". でしょう (Lesson 32) is only a guess, while はずです needs a clear reason.\n- Verbs: plain form ({来|く}る はずです, {飲|の}まない はずです).\n- い-adjectives: no change ({忙|いそが}しい はずです).\n- な-adjectives: keep な ({上手|じょうず}な はずです).\n- Nouns: add の ({留|る}{守|す}の はずです).\n- な-adjectives and nouns in the negative or the past: plain form ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nDo not use はずです for something you decide yourself. "I will definitely go tomorrow" is あした {必|かなら}ず {行|い}きます, not {行|い}く はずです.\nはずでした, はずだったんですが: it was supposed to be so, but things turned out differently.\nTo say "there is no way that ~", use はずが ありません.'
       },
       examples: [
         {
@@ -670,7 +670,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{課|か}{長|ちょう}はアメリカに{５|ご}{年|ねん}{住|す}んでいましたから、{英|えい}{語|ご}が{上|じょう}{手|ず}なはずです。',
+          ja: '{課|か}{長|ちょう}はアメリカに{５|ご}{年|ねん}{住|す}んでいましたから、{英|えい}{語|ご}が{上手|じょうず}なはずです。',
           meaning: {
             vi: 'Tổ trưởng đã sống ở Mỹ 5 năm nên chắc chắn giỏi tiếng Anh.',
             en: 'The section chief lived in the US for five years, so he should be good at English.'

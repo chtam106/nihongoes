@@ -75,8 +75,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: '{脱|ぬ}ぎます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cởi (quần áo, giày) (靴を～: cởi giày)',
-        en: 'to take off (clothes, shoes) (靴を～: take off shoes)'
+        vi: 'cởi (quần áo, giày, ...) (靴を～: cởi giày)',
+        en: 'to take off (clothes, shoes, ...) (靴を～: take off shoes)'
       }
     },
     {
@@ -560,7 +560,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lin',
-          ja: 'そうですか。じゃ、{私|わたし}は{果|くだ}{物|もの}を{持|も}って{行|い}きます。',
+          ja: 'そうですか。じゃ、{私|わたし}は{果物|くだもの}を{持|も}って{行|い}きます。',
           meaning: {
             vi: 'Vậy à. Thế tôi mang hoa quả sang cho anh ấy.',
             en: "I see. Then I'll take him some fruit."

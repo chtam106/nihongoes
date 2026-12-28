@@ -122,7 +122,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: 'スケジュール',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'schedule - lịch làm việc',
+        vi: 'schedule - lịch trình, lịch làm việc',
         en: 'schedule'
       }
     },
@@ -171,7 +171,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{賞|しょう}{金|きん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tiền thưởng',
+        vi: 'tiền thưởng (khi đoạt giải cuộc thi, ...)',
         en: 'prize money'
       }
     },
@@ -195,15 +195,15 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{叶|かな}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thành hiện thực [mơ ước ~]',
-        en: 'to come true [a dream ~]'
+        vi: 'thành hiện thực [夢が～: mơ ước thành hiện thực]',
+        en: 'to come true [夢が～: a dream comes true]'
       }
     },
     {
       word: '{応|おう}{援|えん}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'động viên',
+        vi: 'cổ vũ, ủng hộ',
         en: 'to support, to cheer on'
       }
     },
@@ -370,7 +370,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
           speakerId: 'miller',
           ja: 'はい。とてもうれしいです。{応|おう}{援|えん}してくださった{皆|みな}さんに、{心|こころ}から{感|かん}{謝|しゃ}いたします。ありがとうございました。',
           meaning: {
-            vi: 'Vâng. Tôi rất vui. Từ đáy lòng mình tôi xin cảm ơn tất cả mọi người đã động viên tôi. Xin cảm ơn mọi người.',
+            vi: 'Vâng. Tôi rất vui. Từ đáy lòng mình tôi xin cảm ơn tất cả mọi người đã ủng hộ tôi. Xin cảm ơn mọi người.',
             en: "Yes. I'm very happy. From the bottom of my heart, I'd like to thank everyone who supported me. Thank you very much."
           }
         }

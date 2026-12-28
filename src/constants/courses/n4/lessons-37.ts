@@ -90,8 +90,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{行|おこな}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tổ chức',
-        en: 'to hold (an event)'
+        vi: 'tổ chức (cuộc họp, lễ hội, ...)',
+        en: 'to hold (a meeting, a festival, ...)'
       }
     },
     {
@@ -162,8 +162,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{原|げん}{料|りょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nguyên liệu',
-        en: 'raw material'
+        vi: 'nguyên liệu thô (để sản xuất: lúa mạch làm bia, dầu mỏ làm nhựa, ...)',
+        en: 'raw material (for production: barley for beer, oil for plastic, ...)'
       }
     },
     {
@@ -1028,7 +1028,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{窓|まど}の{近|ちか}くに{机|つくえ}があります。{眼|め}{鏡|がね}はその{上|うえ}',
+          before: '{窓|まど}の{近|ちか}くに{机|つくえ}があります。{眼鏡|めがね}はその{上|うえ}',
           answer: 'に',
           after: 'あります。',
           distractors: ['で', 'を', 'へ'],
@@ -1058,7 +1058,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: '{窓|まど}の{近|ちか}くに{机|つくえ}があります。{眼|め}{鏡|がね}はその{上|うえ}にあります。',
+          ja: '{窓|まど}の{近|ちか}くに{机|つくえ}があります。{眼鏡|めがね}はその{上|うえ}にあります。',
           meaning: {
             vi: 'Gần cửa sổ có một cái bàn. Kính ở trên đó.',
             en: 'There is a desk near the window. The glasses are on it.'

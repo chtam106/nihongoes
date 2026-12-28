@@ -839,7 +839,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'BÁO',
     meanings: [meaningChoice.report],
     kun: [],
-    on: ['ほう'],
+    on: ['ほう', 'ぽう'],
     words: [words.forecast],
     extraWords: [w('{電|でん}{報|ぽう}', 'điện báo', 'telegram')]
   },
@@ -848,7 +848,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'THỰC',
     meanings: [meaningChoice.real],
     kun: [],
-    on: ['じつ'],
+    on: ['じつ', 'じっ'],
     words: [words.experiment],
     extraWords: [w('{実|じつ}は', 'thực ra, chuyện là', 'actually, the fact is')]
   },
@@ -898,7 +898,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'THẤT',
     meanings: [meaningChoice.lose],
     kun: [],
-    on: ['しつ'],
+    on: ['しつ', 'しっ'],
     words: [words.fail],
     extraWords: [w('{失|しつ}{礼|れい}な', 'bất lịch sự', 'rude')]
   },
@@ -907,7 +907,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'BẠI',
     meanings: [meaningChoice.defeat],
     kun: [],
-    on: ['はい'],
+    on: ['はい', 'ぱい'],
     words: [words.fail]
   },
   {

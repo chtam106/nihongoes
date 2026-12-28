@@ -68,7 +68,7 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Trong phòng, tôi đã trưng mấy thứ như búp bê, hoa.',
             en: 'I displayed things like dolls and flowers in my room.'
           },
-          ja: '{部|へ}{屋|や}に{人|にん}{形|ぎょう}とか{花|はな}とかを{飾|かざ}りました。'
+          ja: '{部屋|へや}に{人|にん}{形|ぎょう}とか{花|はな}とかを{飾|かざ}りました。'
         },
         {
           prompt: {

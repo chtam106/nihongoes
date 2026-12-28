@@ -868,7 +868,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['じ'],
     words: [words.one, words.seven, words.whatTime],
-    extraWords: [w('{時|と}{計|けい}', 'đồng hồ', 'watch, clock')],
+    extraWords: [w('{時計|とけい}', 'đồng hồ', 'watch, clock')],
     note: b(
       'Trong 時計 (とけい), chữ 時 có cách đọc riêng là と.',
       'In 時計 (とけい), 時 has a special reading, と.'

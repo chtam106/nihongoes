@@ -139,7 +139,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '{経|けい}{歴|れき}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lí lịch',
+        vi: 'lý lịch, quá trình học tập và làm việc',
         en: 'personal history, career background'
       }
     },
@@ -179,8 +179,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '{開|かい}{発|はつ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'phát triển',
-        en: 'to develop (something new)'
+        vi: 'phát triển, nghiên cứu làm ra (sản phẩm, kỹ thuật mới, ...)',
+        en: 'to develop (a new product, new technology, ...)'
       }
     },
     {
@@ -211,7 +211,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '{講|こう}{演|えん}{会|かい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'buổi nói chuyện',
+        vi: 'buổi nói chuyện, diễn thuyết (trước nhiều người)',
         en: 'lecture, talk'
       }
     },
@@ -834,8 +834,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Respectful prefixes お／ご'
       },
       explanation: {
-        vi: 'Thêm お hoặc ご vào trước danh từ, tính từ, phó từ để kính trọng người có vật đó, hoặc người đang ở trạng thái đó.\nお thường đi với từ thuần Nhật, ご thường đi với từ gốc Hán. Nhưng có ngoại lệ (お{元|げん}{気|き}, お{電|でん}{話|わ}, ...), nên hãy học theo từng từ:\n- Danh từ: お{国|くに}, お{名|な}{前|まえ}, お{仕|し}{事|ごと}, お{約|やく}{束|そく}; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{旅|りょ}{行|こう}.\n- Tính từ な: お{上|じょう}{手|ず}, お{暇|ひま}; ご{熱|ねっ}{心|しん}, ご{親|しん}{切|せつ}.\n- Tính từ い: お{忙|いそが}しい, お{若|わか}い.\n- Phó từ: ご{自|じ}{由|ゆう}に.\nKhi dùng kính ngữ, các từ khác trong câu cũng thường đổi theo, chứ không riêng động từ: {部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに {行|い}かれます ({奥|おく}さん → {奥|おく}{様|さま}, いっしょに → ごいっしょに).',
-        en: 'Add お or ご before a noun, adjective or adverb to show respect for the person who has that thing or is in that state.\nお usually goes with native Japanese words and ご with words of Chinese origin. There are exceptions (お{元|げん}{気|き}, お{電|でん}{話|わ}, ...), so learn them word by word:\n- Nouns: お{国|くに}, お{名|な}{前|まえ}, お{仕|し}{事|ごと}, お{約|やく}{束|そく}; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{旅|りょ}{行|こう}.\n- な-adjectives: お{上|じょう}{手|ず}, お{暇|ひま}; ご{熱|ねっ}{心|しん}, ご{親|しん}{切|せつ}.\n- い-adjectives: お{忙|いそが}しい, お{若|わか}い.\n- Adverbs: ご{自|じ}{由|ゆう}に.\nIn respectful speech, other words in the sentence usually change too, not only the verb: {部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに {行|い}かれます ({奥|おく}さん → {奥|おく}{様|さま}, いっしょに → ごいっしょに).'
+        vi: 'Thêm お hoặc ご vào trước danh từ, tính từ, phó từ để kính trọng người có vật đó, hoặc người đang ở trạng thái đó.\nお thường đi với từ thuần Nhật, ご thường đi với từ gốc Hán. Nhưng có ngoại lệ (お{元|げん}{気|き}, お{電|でん}{話|わ}, ...), nên hãy học theo từng từ:\n- Danh từ: お{国|くに}, お{名|な}{前|まえ}, お{仕|し}{事|ごと}, お{約|やく}{束|そく}; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{旅|りょ}{行|こう}.\n- Tính từ な: お{上手|じょうず}, お{暇|ひま}; ご{熱|ねっ}{心|しん}, ご{親|しん}{切|せつ}.\n- Tính từ い: お{忙|いそが}しい, お{若|わか}い.\n- Phó từ: ご{自|じ}{由|ゆう}に.\nKhi dùng kính ngữ, các từ khác trong câu cũng thường đổi theo, chứ không riêng động từ: {部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに {行|い}かれます ({奥|おく}さん → {奥|おく}{様|さま}, いっしょに → ごいっしょに).',
+        en: 'Add お or ご before a noun, adjective or adverb to show respect for the person who has that thing or is in that state.\nお usually goes with native Japanese words and ご with words of Chinese origin. There are exceptions (お{元|げん}{気|き}, お{電|でん}{話|わ}, ...), so learn them word by word:\n- Nouns: お{国|くに}, お{名|な}{前|まえ}, お{仕|し}{事|ごと}, お{約|やく}{束|そく}; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{旅|りょ}{行|こう}.\n- な-adjectives: お{上手|じょうず}, お{暇|ひま}; ご{熱|ねっ}{心|しん}, ご{親|しん}{切|せつ}.\n- い-adjectives: お{忙|いそが}しい, お{若|わか}い.\n- Adverbs: ご{自|じ}{由|ゆう}に.\nIn respectful speech, other words in the sentence usually change too, not only the verb: {部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに {行|い}かれます ({奥|おく}さん → {奥|おく}{様|さま}, いっしょに → ごいっしょに).'
       },
 
       examples: [
@@ -1187,7 +1187,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           ja: '{七夕|たなばた}',
 
           meaning: {
-            vi: 'Tanabata',
+            vi: 'Lễ Thất tịch (Tanabata)',
             en: 'Tanabata (Star Festival)'
           },
           note: {

@@ -817,7 +817,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
         },
         {
           speakerId: 'tom',
-          ja: '{失|しつ}{礼|れい}します。これ、{京|きょう}{都|と}のお{土|み}{産|やげ}です。どうぞ。',
+          ja: '{失|しつ}{礼|れい}します。これ、{京|きょう}{都|と}のお{土産|みやげ}です。どうぞ。',
           meaning: {
             vi: 'Tôi xin phép vào nhé. Đây là quà Kyoto, tặng bạn.',
             en: "Excuse me. This is a souvenir from Kyoto. It's for you."
@@ -1367,7 +1367,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
       pattern: 'N1 に / から N2 を もらいます',
       flashcardSentences: [
         {
-          ja: '{私|わたし}は{父|ちち}に{時|と}{計|けい}をもらいました。',
+          ja: '{私|わたし}は{父|ちち}に{時計|とけい}をもらいました。',
           meaning: {
             vi: 'Tôi được bố tặng đồng hồ.',
             en: 'I got a watch from my father.'
@@ -1604,7 +1604,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
       pattern: 'N [は] / N [を]',
       flashcardSentences: [
         {
-          ja: 'この{時|と}{計|けい}、すてきですね。',
+          ja: 'この{時計|とけい}、すてきですね。',
           meaning: {
             vi: 'Cái đồng hồ này đẹp nhỉ. (lời khen khi trò chuyện)',
             en: 'This watch is lovely. (a compliment, said in conversation)'

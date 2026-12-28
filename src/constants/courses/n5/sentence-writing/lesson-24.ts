@@ -87,7 +87,7 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Chiếc đồng hồ này là bố tôi tặng. (dùng くれました)',
             en: 'My father gave me this watch. (make the watch the topic)'
           },
-          ja: 'この{時|と}{計|けい}は{父|ちち}がくれました。'
+          ja: 'この{時計|とけい}は{父|ちち}がくれました。'
         },
         {
           prompt: {

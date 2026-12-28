@@ -50,8 +50,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: '{植|う}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trồng',
-        en: 'to plant'
+        vi: 'trồng (đặt cây, hoa xuống đất)',
+        en: 'to plant (put a tree or flowers in the ground)'
       }
     },
     {
@@ -170,7 +170,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: '{予|よ}{定|てい}{表|ひょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bảng kế hoạch, lịch làm việc',
+        vi: 'bảng kế hoạch, bảng ghi lịch làm việc',
         en: 'schedule (a chart of plans)'
       }
     },
@@ -850,7 +850,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{朝|あさ}はパンとか{果|くだ}{物|もの}とか',
+          before: '{朝|あさ}はパンとか{果物|くだもの}とか',
           answer: 'を',
           after: '{食|た}べます。',
           distractors: ['が', 'に', 'で'],
