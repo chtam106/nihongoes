@@ -456,11 +456,11 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{銀|ぎん}{行|こう}の{前|まえ}に{車|くるま}を（　　）。',
+    ja: '{喫|きっ}{茶|さ}{店|てん}の{近|ちか}くに{車|くるま}を（　　）。',
     choices: ['止めました', '歩きました', '立ちました'],
     answer: '止めました',
     word: w('{止|と}めました', 'đã dừng, đã đỗ', 'stopped, parked'),
-    why: b('Tôi đỗ xe trước ngân hàng.', 'I parked the car in front of the bank.')
+    why: b('Tôi đỗ xe gần quán cà phê.', 'I parked the car near a café.')
   },
   {
     ja: '{椅|い}{子|す}がありませんから、みんな（　　）。',
@@ -579,16 +579,6 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     choices: ['つくっています', 'つかっています', 'うっています'],
     answer: 'つかっています',
     word: w('{使|つか}っています', 'đang dùng, vẫn dùng', 'is using, uses')
-  },
-  {
-    ja: 'この{電|でん}{話|わ}の__使い方__を{教|おし}えてください。',
-    meaning: b(
-      'Hãy chỉ cho tôi cách dùng cái điện thoại này.',
-      'Please show me how to use this phone.'
-    ),
-    choices: ['つかいかた', 'つくいかた', 'つかいがた'],
-    answer: 'つかいかた',
-    word: words.howToUse
   },
   {
     ja: 'コーヒーにミルクを__入れて__ください。',
@@ -753,7 +743,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'BỘ',
     meanings: [meaningChoice.walk],
     kun: ['ある'],
-    on: ['ぽ'],
+    on: ['ほ', 'ぽ'],
     words: [words.walk, words.onFoot],
     extraWords: [w('{散|さん}{歩|ぽ}します', 'đi dạo', 'to take a walk')]
   },
@@ -778,7 +768,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'CHỈ',
     meanings: [meaningChoice.stop],
     kun: ['と'],
-    on: [],
+    on: ['し'],
     words: [words.stop, words.parkCar],
     extraWords: [
       w(

@@ -147,6 +147,10 @@ const groupsA: WordGroup<Bilingual>[] = [
         '貸 and 借 are both read か but mean opposite things. Look at the hiragana that follows: かします is to lend, かります is to borrow.'
       ),
       b(
+        'Cả hai động từ đều đi với に sau người, nên phải nhìn động từ mới biết ai cho ai mượn: 友達に貸します là cho một người bạn mượn, 友達に借ります là mượn của một người bạn.',
+        'Both verbs take に after the person, so look at the verb to see who lends: 友達に貸します is to lend to a friend, 友達に借ります is to borrow from a friend.'
+      ),
+      b(
         'Để dễ nhớ: chữ 貸 có 貝 (vỏ sò, ngày xưa là tiền) ở dưới, người có tiền thì cho vay.',
         'To remember them: 貸 has 貝 (shell, once used as money) at the bottom, and the one who has money lends it.'
       )
@@ -541,13 +545,13 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{姉|あね}は{学|がっ}{校|こう}で{働|はたら}いています。{毎|まい}{日|にち}、{子|こ}どもに{英|えい}{語|ご}を（　　）。',
+    ja: '{姉|あね}は{学|がっ}{校|こう}で{働|はたら}いています。{毎|まい}{日|にち}、{学|がく}{生|せい}に{中|ちゅう}{国|ごく}{語|ご}を（　　）。',
     choices: ['習っています', '借りています', '教えています'],
     answer: '教えています',
     word: w('{教|おし}えています', 'đang dạy, làm nghề dạy học', 'is teaching, teaches (as a job)'),
     why: b(
-      'Chị gái tôi làm việc ở trường học. Ngày nào chị ấy cũng dạy tiếng Anh cho trẻ em.',
-      'My older sister works at a school. She teaches English to children every day.'
+      'Chị gái tôi làm việc ở trường học. Ngày nào chị ấy cũng dạy tiếng Trung Quốc cho học sinh.',
+      'My older sister works at a school. She teaches Chinese to students every day.'
     )
   },
   {
@@ -679,8 +683,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: w('{習|なら}いたいです', 'muốn học (có người dạy)', 'want to learn (from someone)')
   },
   {
-    ja: '{弟|おとうと}は__外国__に{住|す}んでいます。',
-    meaning: b('Em trai tôi sống ở nước ngoài.', 'My younger brother lives abroad.'),
+    ja: '{夏|なつ}{休|やす}みに__外国__へ{行|い}きたいです。',
+    meaning: b(
+      'Kỳ nghỉ hè tôi muốn đi nước ngoài.',
+      'I want to go abroad during the summer break.'
+    ),
     choices: ['そとくに', 'がいごく', 'がいこく'],
     answer: 'がいこく',
     word: words.abroad

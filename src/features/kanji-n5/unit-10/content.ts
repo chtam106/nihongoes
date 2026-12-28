@@ -412,11 +412,11 @@ const nounQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Tôi đã xem phim Mỹ với bạn bè.', 'I watched an American movie with friends.')
   },
   {
-    ja: '{白|しろ}い（　　）に{絵|え}をかきます。',
-    choices: ['紙', '店', '英語'],
+    ja: 'この（　　）に{名|な}{前|まえ}を{書|か}きます。',
+    choices: ['紙', 'お茶', '映画'],
     answer: '紙',
     word: words.paper,
-    why: b('Tôi vẽ tranh lên giấy trắng.', 'I draw a picture on white paper.')
+    why: b('Tôi viết tên lên tờ giấy này.', 'I write my name on this paper.')
   },
   {
     ja: '{父|ちち}と{母|はは}に（　　）を{書|か}きます。',

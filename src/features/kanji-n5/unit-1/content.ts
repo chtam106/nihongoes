@@ -22,12 +22,13 @@ export type Unit1Content<T = string> = {
   usageA: UsageLine<T>[][];
   wordsB: BookWord<T>[][];
   notesB: T[];
+  lookAlikes: T[];
   usageB: UsageLine<T>[][];
   nameReadings: NameReading<T>[];
   week: { day: string; place: RubyText }[];
   dayWords: Record<string, BookWord<T>>;
   weekQuestions: SentenceQuestion<T>[];
-  readingQuiz: SentenceQuestion<T>[];
+  readingQuiz: (SentenceQuestion<T> & { word: BookWord<T> })[];
   kanjiQuiz: KanjiQuestion<T>[];
   meaningQuiz: MeaningQuestion<T>[];
   lookup: LookupKanji<T>[];
@@ -153,8 +154,8 @@ const labels: Unit1Labels<Bilingual> = {
     }
   },
   scheduleTask: {
-    vi: 'Lịch của anh Yamakawa',
-    en: "Mr. Yamakawa's schedule"
+    vi: 'Lịch của anh Miller',
+    en: "Mr. Miller's schedule"
   },
   scheduleHint: {
     vi: 'Lịch chỉ ghi chữ đầu của tên thứ: 日 là 日曜日. Đọc câu hỏi, tìm thứ trong lịch rồi chọn cách đọc của thứ đó.',
@@ -442,6 +443,17 @@ const notesA = [
   }
 ];
 
+const lookAlikes = [
+  {
+    vi: 'Dễ nhầm: 日 (mặt trời), 月 (mặt trăng) và 田 (ruộng). 日 và 田 đóng kín đáy, 月 hở đáy. Bên trong 日 có một nét ngang, bên trong 田 là một dấu cộng.',
+    en: 'Easy to mix up: 日 (sun), 月 (moon) and 田 (rice field). 日 and 田 are closed at the bottom, 月 is open. 日 has one horizontal line inside, 田 has a plus sign.'
+  },
+  {
+    vi: '木 (cây) có một nét ngang dài cắt qua nét dọc. 水 (nước) không có nét ngang đó, nét giữa có móc ở chân. 火 (lửa) có một nét ngắn ở mỗi bên.',
+    en: '木 (tree) has a long horizontal line across the vertical one. 水 (water) does not have that line, and its middle stroke ends in a hook. 火 (fire) has a short stroke on each side.'
+  }
+];
+
 const notesB = [
   {
     vi: 'Tên người Nhật hay dùng âm KUN: 山田 (やまだ).',
@@ -541,7 +553,7 @@ const nameReadings = [
   }
 ];
 
-/** One week of 山川さん; an empty place is a free day. */
+/** One week of ミラーさん; an empty place is a free day. */
 const week = [
   {
     day: '月',
@@ -652,7 +664,14 @@ const readingQuiz = [
       en: 'Tomorrow is Thursday.'
     },
     choices: ['もくようび', 'きんようび', 'すいようび'],
-    answer: 'もくようび'
+    answer: 'もくようび',
+    word: {
+      word: '{木|もく}{曜|よう}{日|び}',
+      meaning: {
+        vi: 'thứ năm (trong tuần)',
+        en: 'Thursday'
+      }
+    }
   },
   {
     ja: 'デパートの{休|やす}みは__火曜日__です。',
@@ -661,16 +680,30 @@ const readingQuiz = [
       en: 'The department store is closed on Tuesdays.'
     },
     choices: ['すいようび', 'かようび', 'どようび'],
-    answer: 'かようび'
+    answer: 'かようび',
+    word: {
+      word: '{火|か}{曜|よう}{日|び}',
+      meaning: {
+        vi: 'thứ ba (trong tuần)',
+        en: 'Tuesday'
+      }
+    }
   },
   {
-    ja: '__月曜日__から{金|きん}{曜|よう}{日|び}まで{勉|べん}{強|きょう}します。',
+    ja: '__月曜日__の{夜|よる}、{友|とも}{達|だち}と{勉|べん}{強|きょう}します。',
     meaning: {
-      vi: 'Tôi học từ thứ hai đến thứ sáu.',
-      en: 'I study from Monday to Friday.'
+      vi: 'Tối thứ hai tôi học với bạn bè.',
+      en: 'On Monday evening I study with my friends.'
     },
     choices: ['がつようび', 'にちようび', 'げつようび'],
-    answer: 'げつようび'
+    answer: 'げつようび',
+    word: {
+      word: '{月|げつ}{曜|よう}{日|び}',
+      meaning: {
+        vi: 'thứ hai (trong tuần)',
+        en: 'Monday'
+      }
+    }
   },
   {
     ja: '__中川__さんと{美|び}{術|じゅつ}{館|かん}へ{行|い}きました。',
@@ -679,7 +712,14 @@ const readingQuiz = [
       en: 'I went to the art museum with Ms. Nakagawa.'
     },
     choices: ['なかがわ', 'なかかわ', 'やまかわ'],
-    answer: 'なかがわ'
+    answer: 'なかがわ',
+    word: {
+      word: '{中|なか}{川|がわ}さん',
+      meaning: {
+        vi: 'anh/chị Nakagawa',
+        en: 'Mr./Ms. Nakagawa'
+      }
+    }
   }
 ];
 
@@ -1268,6 +1308,7 @@ const unit1Content: Unit1Content<Bilingual> = {
   usageA,
   wordsB,
   notesB,
+  lookAlikes,
   usageB,
   nameReadings,
   week,

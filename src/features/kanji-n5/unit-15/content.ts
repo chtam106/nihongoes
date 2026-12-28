@@ -333,8 +333,8 @@ const lookAlikesB = [
     'Easy to mix up: 目 has two lines inside, 日 (Unit 1) has one and 口 has none. 自 (Unit 5) is 目 with a short stroke on top, 見 (Unit 9) is 目 with two legs.'
   ),
   b(
-    '料 và 理 luôn đi với nhau trong 料理. Bên trái 料 giống chữ 木 thêm hai chấm ở trên, bên trái 理 có ba nét ngang và một nét dọc.',
-    '料 and 理 go together in 料理. The left of 料 looks like 木 with two dots above, the left of 理 has three lines and a vertical one.'
+    'Trong 料理, chữ 料 đứng trước, chữ 理 đứng sau. Bên trái 料 giống chữ 木 thêm hai chấm ở trên, bên trái 理 có ba nét ngang và một nét dọc.',
+    'In 料理, 料 comes first and 理 second. The left of 料 looks like 木 with two dots above, the left of 理 has three lines and a vertical one.'
   ),
   b(
     '曜, 時, 晩 (Bài 4) và 明, 暗 (Bài 13) đều có 日 ở bên trái. 曜 nhiều nét nhất: 18 nét.',
@@ -531,7 +531,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.west
   },
   {
-    ja: 'タイの__料理__は{辛|から}いですが、おいしいです。',
+    ja: 'タイ__料理__は{辛|から}いですが、おいしいです。',
     meaning: b('Món ăn Thái Lan cay nhưng ngon.', 'Thai food is spicy, but delicious.'),
     choices: ['りょうり', 'りょり', 'しょうり'],
     answer: 'りょうり',

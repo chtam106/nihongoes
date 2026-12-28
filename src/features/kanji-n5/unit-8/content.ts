@@ -169,10 +169,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{朝|あさ}は__{時|じ}{間|かん}__がありませんから、いつも{牛|ぎゅう}{乳|にゅう}だけ{飲|の}みます。',
+      ja: '{今|こん}{晩|ばん}は__{時|じ}{間|かん}__がありませんから、{料|りょう}{理|り}をしません。',
       meaning: b(
-        'Buổi sáng tôi không có thời gian nên lúc nào cũng chỉ uống sữa.',
-        "I don't have time in the morning, so I always just drink milk."
+        'Tối nay tôi không có thời gian nên không nấu ăn.',
+        "I don't have time tonight, so I'm not going to cook."
       )
     }
   ],
@@ -397,7 +397,7 @@ const oppositeQuestions: TaskQuestion<Bilingual>[] = [
 const pictureQuestions: TaskQuestion<Bilingual>[] = [
   {
     figure: 'dog-between',
-    ja: '{犬|いぬ}は{木|き}と{木|き}の（　　）にいます。',
+    ja: '犬は{木|き}と{木|き}の（　　）にいます。',
     choices: ['右', '間', '後ろ'],
     answer: '間',
     word: words.between,
@@ -405,7 +405,7 @@ const pictureQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     figure: 'dog-right',
-    ja: '{犬|いぬ}は{木|き}の（　　）にいます。',
+    ja: '犬は{木|き}の（　　）にいます。',
     choices: ['右', '左', '上'],
     answer: '右',
     word: words.right,
@@ -416,7 +416,7 @@ const pictureQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     figure: 'dog-in',
-    ja: '{犬|いぬ}は{箱|はこ}の（　　）にいます。',
+    ja: '犬は{箱|はこ}の（　　）にいます。',
     choices: ['外', '下', '中'],
     answer: '中',
     word: words.inside,
@@ -424,7 +424,7 @@ const pictureQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     figure: 'dog-behind',
-    ja: '{犬|いぬ}は{木|き}の（　　）にいます。',
+    ja: '犬は{木|き}の（　　）にいます。',
     choices: ['前', '後ろ', '上'],
     answer: '後ろ',
     word: words.behind,
@@ -435,7 +435,7 @@ const pictureQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     figure: 'dog-left',
-    ja: '{犬|いぬ}は{箱|はこ}の（　　）にいます。',
+    ja: '犬は{箱|はこ}の（　　）にいます。',
     choices: ['左', '中', '右'],
     answer: '左',
     word: words.left,
@@ -446,7 +446,7 @@ const pictureQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     figure: 'dog-front',
-    ja: '{犬|いぬ}は{木|き}の（　　）にいます。',
+    ja: '犬は{木|き}の（　　）にいます。',
     choices: ['後ろ', '中', '前'],
     answer: '前',
     word: words.front,
@@ -492,23 +492,9 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
   {
     ja: '__外__は{暑|あつ}いです。',
     meaning: b('Bên ngoài nóng.', "It's hot outside."),
-    choices: ['なか', 'ほか', 'そと'],
+    choices: ['なか', 'がい', 'そと'],
     answer: 'そと',
     word: words.outside
-  },
-  {
-    ja: 'あの__男の人__は{医|い}{者|しゃ}です。',
-    meaning: b('Người đàn ông kia là bác sĩ.', 'That man is a doctor.'),
-    choices: ['おんなのひと', 'おとこのひと', 'おとこのこ'],
-    answer: 'おとこのひと',
-    word: words.man
-  },
-  {
-    ja: '__女の子__は{木|き}の{下|した}にいます。',
-    meaning: b('Bé gái ở dưới cây.', 'The girl is under the tree.'),
-    choices: ['おんなのこ', 'おんなのひと', 'おとこのこ'],
-    answer: 'おんなのこ',
-    word: words.girl
   },
   {
     ja: 'かばんの__中__に{本|ほん}があります。',

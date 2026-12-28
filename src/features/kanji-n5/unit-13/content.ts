@@ -515,8 +515,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.many
   },
   {
-    ja: 'このスカートはちょっと__長い__です。',
-    meaning: b('Chiếc váy này hơi dài.', 'This skirt is a bit long.'),
+    ja: 'この{映|えい}{画|が}はちょっと__長い__です。',
+    meaning: b('Bộ phim này hơi dài.', 'This movie is a bit long.'),
     choices: ['ひろい', 'ながい', 'たかい'],
     answer: 'ながい',
     word: words.long
@@ -725,7 +725,7 @@ const lookup: LookupKanji<Bilingual>[] = [
   },
   {
     char: '少',
-    hanViet: 'THIẾU',
+    hanViet: 'THIỂU, THIẾU',
     meanings: [meaningChoice.few],
     kun: ['すく', 'すこ'],
     on: [],

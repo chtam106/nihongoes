@@ -43,6 +43,7 @@ export function Unit1({ content }: Unit1Props) {
     usageA,
     wordsB,
     notesB,
+    lookAlikes,
     usageB,
     nameReadings,
     week,
@@ -120,6 +121,7 @@ export function Unit1({ content }: Unit1Props) {
           </SheetSection>
           <SheetSection numeral="Ⅱ" title="{書|か}き{方|かた}" meaning={t('kanjiN5.writing')}>
             <StrokeTable kanji="金土山川田" />
+            <SheetNote lines={lookAlikes} />
           </SheetSection>
           <UsageSection items={usageB} />
         </Sheet>
@@ -155,7 +157,7 @@ export function Unit1({ content }: Unit1Props) {
           </SheetSection>
           <SheetSection
             numeral="Ⅱ"
-            title="タスク：{山|やま}{川|かわ}さんの{予|よ}{定|てい}"
+            title="タスク：ミラーさんの{予|よ}{定|てい}"
             meaning={labels.scheduleTask}
           >
             <SheetNote lines={[labels.scheduleHint]} />
@@ -212,13 +214,14 @@ export function Unit1({ content }: Unit1Props) {
         <Sheet id="quiz">
           <SheetHeader labelPrefix="ユニット１" label="クイズ" title={t('kanjiN5.quiz')} />
           <SheetSection numeral="Ⅰ" title="{読|よ}み{方|かた}" meaning={labels.readingQuestion}>
-            {readingQuiz.map(({ ja, meaning, choices, answer }, index) => (
+            {readingQuiz.map(({ ja, meaning, choices, answer, word }, index) => (
               <ChoiceLine
                 key={quiz.questionKey(`quiz-1-${index + 1}`)}
                 {...quiz.question(`quiz-1-${index + 1}`)}
                 number={index + 1}
                 choices={choices}
                 answer={answer}
+                solution={word}
                 translation={meaning}
               >
                 <TargetLine ja={ja} />

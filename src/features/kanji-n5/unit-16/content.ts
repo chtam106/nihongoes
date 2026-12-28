@@ -348,8 +348,8 @@ const usageB: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('木村'),
-      ja: 'あの__{方|かた}__を__{知|し}って__いますか？',
-      meaning: b('Anh có biết vị kia không?', 'Do you know that person over there?')
+      ja: 'あの__{方|かた}__のお{名|な}{前|まえ}を__{知|し}って__いますか？',
+      meaning: b('Anh có biết tên vị kia không?', "Do you know that person's name?")
     },
     {
       speaker: person('ミラー'),
@@ -371,10 +371,10 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'この__{自|じ}{動|どう}{車|しゃ}__は{電|でん}{気|き}で__{動|うご}きます__。とても{静|しず}かです。',
+      ja: '{兄|あに}の__{自|じ}{動|どう}{車|しゃ}__は{電|でん}{気|き}で__{動|うご}きます__。{私|わたし}も{欲|ほ}しいです。',
       meaning: b(
-        'Ô tô này chạy bằng điện. Nó rất êm.',
-        'This car runs on electricity. It is very quiet.'
+        'Ô tô của anh trai tôi chạy bằng điện. Tôi cũng muốn có một chiếc.',
+        "My older brother's car runs on electricity. I want one too."
       )
     }
   ],
@@ -473,13 +473,13 @@ const fitQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: 'この漢字の（　　）がわかりません。',
+    ja: '{新|あたら}しい漢字の（　　）を{習|なら}いました。',
     choices: ['読み方', '読む方', '読みます方'],
     answer: '読み方',
     word: words.howToRead,
     why: b(
-      'Tôi không biết cách đọc chữ Hán này. Bỏ ます rồi thêm 方.',
-      "I don't know how to read this kanji. Drop ます and add 方."
+      'Tôi đã học cách đọc chữ Hán mới. Bỏ ます rồi thêm 方.',
+      'I learned how to read a new kanji. Drop ます and add 方.'
     )
   },
   {
@@ -513,13 +513,6 @@ const fitQuestions: TaskQuestion<Bilingual>[] = [
 
 const readingQuiz: WordQuestion<Bilingual>[] = [
   {
-    ja: '{毎|まい}{日|にち}、__漢字__を{練|れん}{習|しゅう}しています。',
-    meaning: b('Ngày nào tôi cũng luyện chữ Hán.', 'I practice kanji every day.'),
-    choices: ['がんじ', 'かんじ', 'かんし'],
-    answer: 'かんじ',
-    word: words.kanji
-  },
-  {
     ja: '{仕|し}{事|ごと}は{何|なん}{時|じ}に__終わります__か？',
     meaning: b('Mấy giờ anh/chị xong việc?', 'What time do you finish work?'),
     choices: ['おわります', 'かわります', 'まわります'],
@@ -546,13 +539,6 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     choices: ['おなじ', 'どうじ', 'おなし'],
     answer: 'おなじ',
     word: words.same
-  },
-  {
-    ja: 'このカメラの__使い方__を{教|おし}えてください。',
-    meaning: b('Hãy chỉ cho tôi cách dùng máy ảnh này.', 'Please show me how to use this camera.'),
-    choices: ['つかいほう', 'つくりかた', 'つかいかた'],
-    answer: 'つかいかた',
-    word: words.howToUse
   },
   {
     ja: '{子|こ}どもはもう__寝ました__。',
