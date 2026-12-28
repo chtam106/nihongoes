@@ -20,10 +20,34 @@ type WordCardProps = BookWord & {
   compact?: boolean;
 };
 
-/** Every vocabulary word of a unit sits in this card: a click reads it with the word voice. */
-export function WordCard({ word, meaning, compact = false }: WordCardProps) {
+/** The word with its furigana and, under it, its meaning: what a card or a table cell shows. */
+export function WordText({ word, meaning, compact = false }: WordCardProps) {
   const isVietnamese = usePageLocale() === 'vi';
   const hanViet = isVietnamese && shownHanViet(word, meaning);
+
+  return (
+    <>
+      <Typography
+        component="div"
+        lang="ja"
+        sx={{
+          fontWeight: compact ? 400 : 600,
+          fontSize: compact ? '1.125rem' : WORD_CARD_JA_FONT_SIZE,
+          lineHeight: 1.3
+        }}
+      >
+        <FuriganaText {...rubyTextParts(word)} />
+      </Typography>
+      <Typography variant="body2" sx={{ mt: 0.5 }}>
+        {hanViet && `[${hanViet}] `}
+        {meaning}
+      </Typography>
+    </>
+  );
+}
+
+/** Every vocabulary word of a unit sits in this card (or in a cell of `WordTable`): a click reads it with the word voice. */
+export function WordCard({ word, meaning, compact = false }: WordCardProps) {
   return (
     <SpeakableSurface
       text={wordSpeech(word)}
@@ -44,21 +68,7 @@ export function WordCard({ word, meaning, compact = false }: WordCardProps) {
             }
       }
     >
-      <Typography
-        component="div"
-        lang="ja"
-        sx={{
-          fontWeight: compact ? 400 : 600,
-          fontSize: compact ? '1.125rem' : WORD_CARD_JA_FONT_SIZE,
-          lineHeight: 1.3
-        }}
-      >
-        <FuriganaText {...rubyTextParts(word)} />
-      </Typography>
-      <Typography variant="body2" sx={{ mt: 0.5 }}>
-        {hanViet && `[${hanViet}] `}
-        {meaning}
-      </Typography>
+      <WordText word={word} meaning={meaning} compact={compact} />
     </SpeakableSurface>
   );
 }

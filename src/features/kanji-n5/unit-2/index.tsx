@@ -20,7 +20,8 @@ import { StrokeTable } from '@/features/kanji-n5/stroke-table.tsx';
 import { TargetLine } from '@/features/kanji-n5/target-line.tsx';
 import { UsageSection } from '@/features/kanji-n5/usage-section.tsx';
 import { WordCard } from '@/features/kanji-n5/word-card.tsx';
-import { WordColumns, WordGroupTitle, WordGroups } from '@/features/kanji-n5/word-rows.tsx';
+import { WordGroupTitle, WordGroups } from '@/features/kanji-n5/word-rows.tsx';
+import { WordTable } from '@/features/kanji-n5/word-table.tsx';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { rubyTextParts } from '@/utils/ruby-text.ts';
@@ -104,7 +105,7 @@ export function Unit2({ content }: Unit2Props) {
         <Sheet id="2-a">
           <SheetHeader label="2-A" kanji={lookup.slice(0, 7)} />
           <SheetSection numeral="Ⅰ" title="{読|よ}み{方|かた}" meaning={t('kanjiN5.reading')}>
-            <WordColumns columns={columnsA} phoneWidths="0.8fr 1fr 1.3fr" />
+            <WordTable heads={labels.columnsA} columns={columnsA} />
             <SheetNote lines={notesA} />
           </SheetSection>
           <SheetSection numeral="Ⅱ" title="{書|か}き{方|かた}" meaning={t('kanjiN5.writing')}>
