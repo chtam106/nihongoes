@@ -149,8 +149,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
       word: '{優|ゆう}{勝|しょう}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chiến thắng, vô địch',
-        en: 'to win, to become the champion'
+        vi: 'vô địch, giành giải nhất',
+        en: 'to win first place, to become the champion'
       }
     },
     {
@@ -170,14 +170,6 @@ export const n4Lesson45: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{目|め}が{覚|さ}めます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'tỉnh giấc, thức giấc',
-        en: 'to wake up'
-      }
-    },
-    {
       word: '{大|だい}{学|がく}{生|せい}',
       partOfSpeech: 'noun',
       meaning: {
@@ -189,8 +181,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
       word: '{回|かい}{答|とう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'câu trả lời (～します: trả lời)',
-        en: 'answer, reply (～します: to answer)'
+        vi: 'câu trả lời (cho khảo sát, thư hỏi ý kiến, ...) (～します: trả lời)',
+        en: 'response (to a survey, a letter asking for advice, ...) (～します: to respond)'
       }
     },
     {
@@ -283,13 +275,13 @@ export const n4Lesson45: Lesson<Bilingual> = {
           speakerId: 'staff',
           ja: '{皆|みな}さん、{今日|きょう}のマラソンは{健|けん}{康|こう}のための{大|たい}{会|かい}です。{無|む}{理|り}に{走|はし}らないでください。{体|たい}{調|ちょう}が{悪|わる}い{場|ば}{合|あい}は、{係|かかり}{員|いん}に{知|し}らせてください。',
           meaning: {
-            vi: 'Ai thấy trong người không khỏe thì hãy báo cho người phụ trách nhé.',
+            vi: 'Thưa các bạn, cuộc thi marathon hôm nay là để rèn luyện sức khỏe. Xin đừng cố chạy quá sức. Ai thấy trong người không khỏe thì hãy báo cho người phụ trách nhé.',
             en: "Everyone, today's marathon is an event for your health. Please don't push yourselves too hard. If you feel unwell, please tell a staff member."
           }
         },
         {
           speakerId: 'p1',
-          ja: 'すみません。コースを{間|ま}{違|ちが}えた{場|ば}{合|あい}は、どうしますか？',
+          ja: 'すみません。コースを{間|ま}{違|ちが}えた{場|ば}{合|あい}は、どうしたらいいですか？',
           meaning: {
             vi: 'Xin lỗi, trường hợp nhầm đường chạy thì phải làm thế nào?',
             en: 'Excuse me. What should we do if we go the wrong way?'
@@ -305,7 +297,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
         },
         {
           speakerId: 'p2',
-          ja: '{途|と}{中|ちゅう}でやめたい{場|ば}{合|あい}は、どうしますか？',
+          ja: '{途|と}{中|ちゅう}でやめたい{場|ば}{合|あい}は、どうしたらいいですか？',
           meaning: {
             vi: 'Nếu muốn bỏ cuộc giữa chừng thì sao?',
             en: 'What should we do if we want to quit partway?'
@@ -418,6 +410,13 @@ export const n4Lesson45: Lesson<Bilingual> = {
 
       examples: [
         {
+          ja: '{時|じ}{間|かん}に{遅|おく}れた{場|ば}{合|あい}は、{会|かい}{場|じょう}に{入|はい}れません。',
+          meaning: {
+            vi: 'Nếu đến muộn thì sẽ không vào hội trường được.',
+            en: 'If you are late, you will not be able to enter the hall.'
+          }
+        },
+        {
           ja: '{地|じ}{震|しん}で{電|でん}{車|しゃ}が{動|うご}かない{場|ば}{合|あい}は、{無|む}{理|り}に{帰|かえ}らないで、{会|かい}{社|しゃ}に{泊|と}まってください。',
           meaning: {
             vi: 'Nếu tàu điện không chạy vì động đất thì đừng cố về nhà mà hãy ngủ lại công ty.',
@@ -524,8 +523,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
         en: 'Even though ~ (〜のに)'
       },
       explanation: {
-        vi: 'A のに、B: A là thật, nhưng B lại trái với điều A khiến người ta chờ đợi. のに thường mang cảm xúc của người nói: tiếc, bực hoặc bất ngờ.\n- Động từ: thể thường ({約|やく}{束|そく}を した のに).\n- Tính từ い: thể thường ({高|たか}い のに, おいしくない のに).\n- Tính từ な: giữ な ({暇|ひま}な のに).\n- Danh từ: thêm な ({休|やす}みな のに), không thêm の.\nVế B không thể là lời nhờ hay mong muốn.\nKhi vế B đã rõ thì câu có thể dừng ở のに. Ví dụ: もう {１０|じゅう}{月|がつ}なのに (đã tháng 10 rồi mà).\nKhác với các mẫu dễ nhầm:\n- が / けど: chỉ nêu hai ý trái nhau, không có cảm xúc như のに.\n- ても (bài 25): dùng được cho việc mới giả sử, còn のに chỉ nói việc có thật. Ví dụ: あした {雨|あめ}が {降|ふ}っても、サッカーを します (mai dù có mưa tôi vẫn đá bóng). Câu này không dùng {降|ふ}るのに.\n- のに ở bài 42 ({花|はな}を {切|き}るのに {使|つか}います): là mẫu khác, chỉ mục đích.',
-        en: "A のに、B: A is true, but B is the opposite of what A would lead you to expect. のに usually carries the speaker's feelings: disappointed, annoyed or surprised.\n- Verbs: plain form ({約|やく}{束|そく}を した のに).\n- い-adjectives: plain form ({高|たか}い のに, おいしくない のに).\n- な-adjectives: keep な ({暇|ひま}な のに).\n- Nouns: add な ({休|やす}みな のに), not の.\nB cannot be a request or a wish.\nWhen B is already clear, the sentence can stop at のに. For example: もう {１０|じゅう}{月|がつ}なのに (it is already October, and yet...).\nHow it differs from patterns that are easy to mix up:\n- が / けど: only show a contrast, without the feeling of のに.\n- ても (Lesson 25): can be about something you only imagine, while のに is only about facts. For example: あした {雨|あめ}が {降|ふ}っても、サッカーを します (even if it rains tomorrow, I will play soccer). {降|ふ}るのに cannot be used here.\n- のに in Lesson 42 ({花|はな}を {切|き}るのに {使|つか}います): a different pattern that shows a purpose."
+        vi: 'A のに、B: A là thật, nhưng B lại trái với điều A khiến người ta chờ đợi. のに thường mang cảm xúc của người nói: tiếc, bực hoặc bất ngờ.\n- Động từ: thể thường ({約|やく}{束|そく}を した のに).\n- Tính từ い: thể thường ({高|たか}い のに, おいしくない のに).\n- Tính từ な: giữ な ({暇|ひま}な のに).\n- Danh từ: thêm な ({休|やす}みな のに), không thêm の.\nChỉ だ mới đổi thành な. Phủ định và quá khứ giữ nguyên ({休|やす}みじゃ ない のに, {休|やす}みだった のに).\nVế B không thể là lời nhờ hay mong muốn.\nKhi vế B đã rõ thì câu có thể dừng ở のに. Ví dụ: もう {１０|じゅう}{月|がつ}なのに (đã tháng 10 rồi mà).\nKhác với các mẫu dễ nhầm:\n- が / けど: chỉ nêu hai ý trái nhau, không có cảm xúc như のに.\n- ても (bài 25): dùng được cho việc mới giả sử, còn のに chỉ nói việc có thật. Ví dụ: あした {雨|あめ}が {降|ふ}っても、サッカーを します (mai dù có mưa tôi vẫn đá bóng). Câu này không dùng {降|ふ}るのに.\n- のに ở bài 42 ({花|はな}を {切|き}るのに {使|つか}います): là mẫu khác, chỉ mục đích.',
+        en: "A のに、B: A is true, but B is the opposite of what A would lead you to expect. のに usually carries the speaker's feelings: disappointed, annoyed or surprised.\n- Verbs: plain form ({約|やく}{束|そく}を した のに).\n- い-adjectives: plain form ({高|たか}い のに, おいしくない のに).\n- な-adjectives: keep な ({暇|ひま}な のに).\n- Nouns: add な ({休|やす}みな のに), not の.\nOnly だ changes to な. The negative and the past stay as they are ({休|やす}みじゃ ない のに, {休|やす}みだった のに).\nB cannot be a request or a wish.\nWhen B is already clear, the sentence can stop at のに. For example: もう {１０|じゅう}{月|がつ}なのに (it is already October, and yet...).\nHow it differs from patterns that are easy to mix up:\n- が / けど: only show a contrast, without the feeling of のに.\n- ても (Lesson 25): can be about something you only imagine, while のに is only about facts. For example: あした {雨|あめ}が {降|ふ}っても、サッカーを します (even if it rains tomorrow, I will play soccer). {降|ふ}るのに cannot be used here.\n- のに in Lesson 42 ({花|はな}を {切|き}るのに {使|つか}います): a different pattern that shows a purpose."
       },
 
       examples: [

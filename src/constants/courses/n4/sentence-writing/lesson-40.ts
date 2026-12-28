@@ -15,7 +15,7 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Vì tuyết nên vẫn chưa biết máy bay có cất cánh được không.',
+            vi: 'Vì tuyết nên vẫn chưa biết máy bay có bay hay không.',
             en: "Because of the snow, we don't know yet whether the plane will fly."
           },
           ja: '{雪|ゆき}で{飛|ひ}{行|こう}{機|き}が{飛|と}ぶかどうか、まだわかりません。'

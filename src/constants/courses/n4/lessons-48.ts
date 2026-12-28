@@ -51,8 +51,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
       word: '{生|せい}{徒|と}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'học sinh',
-        en: 'student, pupil'
+        vi: 'học sinh (cấp 2, cấp 3, lớp học thêm, ...)',
+        en: 'student, pupil (junior high, high school, private lessons, ...)'
       }
     },
     {
@@ -100,8 +100,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
       word: '{親|おや}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bố mẹ',
-        en: 'parent, parents'
+        vi: 'bố mẹ, bố hoặc mẹ (nói chung)',
+        en: 'parent, parents (in general)'
       }
     },
     {
@@ -300,7 +300,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
           before: '{部|ぶ}{長|ちょう}はミラーさんをアメリカへ{出|しゅっ}{張|ちょう}',
           answer: 'させます',
           after: '。',
-          distractors: ['されます', 'しせます', 'させられます'],
+          distractors: ['されます', 'しせます', 'します'],
           meaning: {
             vi: 'Trưởng phòng cho anh Miller đi công tác ở Mỹ.',
             en: 'The department manager is sending Mr. Miller on a business trip to the US.'
@@ -332,8 +332,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Causative form (V-させる)'
       },
       explanation: {
-        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, anh chị với em, cấp trên với cấp dưới, ... Phải dựa vào ngữ cảnh để biết là bắt hay cho phép.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).\nSau khi đổi, động từ chia tiếp như nhóm II: かかせます → かかせる, かかせない, かかせて.\nKhông dùng thể này khi người trên làm gì cho mình. Khi đó dùng V-て いただきます (bài 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (Tôi được trưởng phòng giải thích cho). Với bạn bè hoặc người dưới thì dùng V-て もらいます (bài 24).\nĐừng nhầm với thể bị động (bài 37): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
-        en: 'Used when someone makes or lets a person below them do something: parents with children, older with younger brothers and sisters, a boss with staff. The context tells you whether it means make or let.\n- Group 1: change the sound before ます from the い row to the あ row, then add せます (かきます → かかせます). The sound い itself becomes わ (かいます → かわせます).\n- Group 2: drop ます and add させます (たべます → たべさせます).\n- Group 3: します → させます, {来|き}ます → {来|こ}させます (read こさせます).\nThe new verb then conjugates like a Group 2 verb: かかせます → かかせる, かかせない, かかせて.\nDo not use this form when someone above you does something for you. Use V-て いただきます (Lesson 41) instead: {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (The department manager explained it to me). With friends or people below you, use V-て もらいます (Lesson 24).\nDo not mix it up with the passive form (Lesson 37): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
+        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, anh chị với em, cấp trên với cấp dưới, ... Phải dựa vào ngữ cảnh để biết là bắt hay cho phép.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).\nSau khi đổi, động từ chia tiếp như nhóm II: かかせます → かかせる, かかせない, かかせて.\nKhông dùng thể này để kể việc người khác giúp mình. Người trên giúp thì dùng V-て いただきます (bài 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (Tôi được trưởng phòng giải thích cho). Bạn bè hoặc người dưới giúp thì dùng V-て もらいます (bài 24).\nĐừng nhầm với thể bị động (bài 37): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
+        en: 'Used when someone makes or lets a person below them do something: parents with children, older with younger brothers and sisters, a boss with staff. The context tells you whether it means make or let.\n- Group 1: change the sound before ます from the い row to the あ row, then add せます (かきます → かかせます). The sound い itself becomes わ (かいます → かわせます).\n- Group 2: drop ます and add させます (たべます → たべさせます).\n- Group 3: します → させます, {来|き}ます → {来|こ}させます (read こさせます).\nThe new verb then conjugates like a Group 2 verb: かかせます → かかせる, かかせない, かかせて.\nDo not use this form to say that someone helped you. When someone above you helps, use V-て いただきます (Lesson 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (The department manager explained it to me). When a friend or someone below you helps, use V-て もらいます (Lesson 24).\nDo not mix it up with the passive form (Lesson 37): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
       },
 
       examples: [

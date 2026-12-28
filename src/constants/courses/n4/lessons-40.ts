@@ -60,8 +60,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{到|とう}{着|ちゃく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đến nơi, tới nơi',
-        en: 'to arrive'
+        vi: 'đến nơi, tới nơi (trang trọng hơn 着きます, hay nói về máy bay, tàu)',
+        en: 'to arrive (more formal than 着きます; often for planes and trains)'
       }
     },
     {
@@ -134,16 +134,16 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{発|はっ}{表|ぴょう}{会|かい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'buổi phát biểu',
-        en: 'presentation, recital'
+        vi: 'buổi thuyết trình, buổi biểu diễn (của lớp học, câu lạc bộ, ...)',
+        en: 'presentation event, recital (by a class, a club, ...)'
       }
     },
     {
       word: '{大|たい}{会|かい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hội thi, cuộc thi',
-        en: 'competition, tournament'
+        vi: 'giải đấu, cuộc thi lớn (マラソン大会: giải chạy marathon)',
+        en: 'tournament, big competition (マラソン大会: a marathon race)'
       }
     },
     {

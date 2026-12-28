@@ -27,15 +27,15 @@ export const n4Lesson37SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Kẻ trộm lấy cắp túi của tôi.',
-            en: 'A thief stole my bag. (passive)'
+            vi: 'Tôi bị kẻ trộm lấy cắp túi.',
+            en: 'I had my bag stolen by a thief.'
           },
           ja: '{泥|どろ}{棒|ぼう}にかばんをとられました。'
         },
         {
           prompt: {
-            vi: 'Ai đó dẫm vào chân tôi.',
-            en: 'Someone stepped on my foot. (passive)'
+            vi: 'Tôi bị ai đó dẫm vào chân.',
+            en: 'I had my foot stepped on by someone.'
           },
           ja: 'だれかに{足|あし}を{踏|ふ}まれました。'
         }
@@ -66,7 +66,7 @@ export const n4Lesson37SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bia được làm từ lúa mạch.',
+            vi: 'Bia được làm từ lúa mạch. (dùng thể bị động)',
             en: 'Beer is made from barley. (passive)'
           },
           ja: 'ビールは{麦|むぎ}から{造|つく}られます。'

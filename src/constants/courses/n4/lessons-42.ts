@@ -58,8 +58,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{丈|じょう}{夫|ぶ} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'chắc chắn',
-        en: 'sturdy, durable'
+        vi: 'chắc chắn, bền (đồ vật)',
+        en: 'sturdy, durable (of things)'
       }
     },
     {
@@ -242,8 +242,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: 'なぜ',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'tại sao',
-        en: 'why'
+        vi: 'tại sao (trang trọng hơn どうして)',
+        en: 'why (more formal than どうして)'
       }
     },
     {
@@ -437,10 +437,10 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: 'はい。いつかイギリスに{留|りゅう}{学|がく}するためにです。',
+          ja: 'はい。いつかイギリスに{留|りゅう}{学|がく}するために、{貯|ちょ}{金|きん}しているんです。',
           meaning: {
-            vi: 'Vâng, vì tôi đang định lúc nào đó sẽ đi du học ở Anh.',
-            en: "Yes. It's so that I can study in the UK someday."
+            vi: 'Vâng, tôi đang để dành tiền để một ngày nào đó đi du học ở Anh.',
+            en: "Yes. I'm saving up so that I can study in the UK someday."
           }
         },
         {
@@ -779,13 +779,9 @@ export const n4Lesson42: Lesson<Bilingual> = {
         },
         {
           before: 'この{仕|し}{事|ごと}は',
-          answer: '{１週|いっしゅう}{間|かん}は',
-          after: 'かかります。',
-          distractors: [
-            '{１週|いっしゅう}{間|かん}がは',
-            '{１週|いっしゅう}{間|かん}をは',
-            '{１週|いっしゅう}{間|かん}には'
-          ],
+          answer: '{１週|いっしゅう}{間|かん}',
+          after: 'はかかります。',
+          distractors: ['{１|いち}{時|じ}', '{１|いち}{月|がつ}', '{１|いち}{番|ばん}'],
           meaning: {
             vi: 'Công việc này ít nhất cũng mất 1 tuần.',
             en: 'This job will take at least one week.'

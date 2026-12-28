@@ -9,7 +9,7 @@ export const n4Lesson45SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Trường hợp máy tính bị hỏng, hãy xuất trình phiếu bảo hành này.',
+            vi: 'Trường hợp máy tính bị hỏng, hãy xuất trình phiếu bảo hành này. (dùng 場合)',
             en: 'If the computer breaks down, please show this warranty card. (use 場合)'
           },
           ja: 'パソコンが{故|こ}{障|しょう}した{場|ば}{合|あい}は、この{保|ほ}{証|しょう}{書|しょ}を{見|み}せてください。'

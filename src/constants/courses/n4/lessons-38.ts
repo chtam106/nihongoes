@@ -93,8 +93,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       partOfSpeech: 'determiner',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: '~ lớn, ~ to',
-        en: 'big ~, large ~'
+        vi: 'lớn, to (chỉ đứng ngay trước danh từ)',
+        en: 'big, large (only right before a noun)'
       }
     },
     {
@@ -102,8 +102,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       partOfSpeech: 'determiner',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: '~ bé, ~ nhỏ',
-        en: 'small ~, little ~'
+        vi: 'bé, nhỏ (chỉ đứng ngay trước danh từ)',
+        en: 'small, little (only right before a noun)'
       }
     },
     {
@@ -255,8 +255,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{押|お}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đóng [dấu]',
-        en: 'to stamp [a seal]'
+        vi: 'đóng [はんこを～: con dấu]',
+        en: 'to stamp [はんこを～: a seal]'
       }
     },
     {
@@ -269,7 +269,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{姉|しま}{妹|い}',
+      word: '{姉|し}{妹|まい}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'chị em',
@@ -380,7 +380,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{整|せい}{理|り}するのが{好|す}きなんです。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi thích dọn dẹp.',
+        vi: 'Tôi thích sắp xếp đồ đạc.',
         en: 'I like organizing things.'
       }
     },
@@ -441,7 +441,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
           speakerId: 'watt',
           ja: '{整|せい}{理|り}するのが{好|す}きなんです。{本|ほん}もきちんと{並|なら}べています。',
           meaning: {
-            vi: 'Tôi thích dọn dẹp. Sách cũng được xếp ngay ngắn.',
+            vi: 'Tôi thích sắp xếp đồ đạc. Sách cũng được xếp ngay ngắn.',
             en: 'I like organizing things. I keep my books lined up neatly too.'
           }
         },
@@ -759,13 +759,13 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           before:
-            '「{田|た}{中|なか}さんが{結|けっ}{婚|こん}したのを{知|し}っていますか？」「いいえ、',
+            '「{田|た}{中|なか}さんが{結|けっ}{婚|こん}するのを{知|し}っていますか？」「いいえ、',
           answer: '{知|し}りませんでした',
           after: '。」',
           distractors: ['{知|し}っていませんでした', '{知|し}っています', '{知|し}っていました'],
           meaning: {
-            vi: 'Anh/Chị có biết anh Tanaka đã kết hôn không? - Không, tôi không biết. (nghe hỏi mới biết)',
-            en: "Do you know that Mr. Tanaka got married? - No, I didn't. (learning it from the question)"
+            vi: 'Anh/Chị có biết anh Tanaka sắp kết hôn không? - Không, tôi không biết. (nghe hỏi mới biết)',
+            en: "Do you know that Mr. Tanaka is getting married? - No, I didn't. (learning it from the question)"
           }
         }
       ],

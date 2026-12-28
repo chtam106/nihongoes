@@ -230,8 +230,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{申|もう}し{訳|わけ}ありません。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Xin lỗi.',
-        en: "I'm very sorry."
+        vi: 'Thành thật xin lỗi ạ. (rất trang trọng, hay nói với khách)',
+        en: "I'm very sorry. (formal)"
       }
     },
     {
@@ -446,8 +446,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         {
           ja: 'たった{今|いま}{帰|かえ}ったところです。',
           meaning: {
-            vi: 'Tôi vừa mới về xong.',
-            en: 'I just got back.'
+            vi: 'Tôi vừa mới về đến nhà.',
+            en: 'I got home just now.'
           }
         }
       ],

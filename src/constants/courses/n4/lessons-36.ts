@@ -106,8 +106,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: 'このごろ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'dạo này',
-        en: 'these days'
+        vi: 'dạo này (tình trạng kéo dài, không nói việc chỉ xảy ra một lần)',
+        en: 'these days (an ongoing situation, not a one-time event)'
       }
     },
     {
@@ -277,8 +277,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: '{利|り}{用|よう}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'sử dụng',
-        en: 'to use, to make use of'
+        vi: 'sử dụng, tận dụng (dịch vụ, phương tiện, cơ hội, ...)',
+        en: 'to use, to make use of (a service, transportation, a chance, ...)'
       }
     }
   ],
