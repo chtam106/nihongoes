@@ -22,9 +22,11 @@ import {
 import { getCourse } from '@/constants/courses/index.ts';
 import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import {
+  COMMON_RADICALS_COLLECTION_ID,
   getLightFlashcardDefaults,
   RADICALS_PER_FLASHCARD_COLLECTION
 } from '@/constants/flashcards/light-defaults.ts';
+import { COMMON_RADICAL_NUMBERS } from '@/constants/kanji/index.ts';
 
 describe('sanitizeFlashcardCollections', () => {
   it('drops malformed entries and duplicate ids', () => {
@@ -483,7 +485,10 @@ describe('built-in collections', () => {
     const hiragana = light.collections.find((collection) => collection.id === 'default-hiragana');
     const katakana = light.collections.find((collection) => collection.id === 'default-katakana');
     const radicalCollections = light.collections.filter((collection) =>
-      collection.id.startsWith('default-radicals-')
+      /^default-radicals-\d+-\d+$/.test(collection.id)
+    );
+    const commonRadicals = light.collections.find(
+      (collection) => collection.id === COMMON_RADICALS_COLLECTION_ID
     );
     const n5Lesson1 = light.collections.find(
       (collection) => collection.id === 'default-n5-lesson-1'
@@ -499,6 +504,19 @@ describe('built-in collections', () => {
       light.collections.filter((collection) => collection.id.startsWith('default-n4-'))
     ).toHaveLength(n4Lessons);
     expect(n5Lesson1?.cards.some((card) => card.type === 'vocab')).toBe(true);
+    // The common radicals come first, each with its variant cards (人, then 亻), all of them
+    // also in their block of 20.
+    expect(commonRadicals?.cards.filter((card) => /^radical:\d+$/.test(card.id))).toHaveLength(
+      COMMON_RADICAL_NUMBERS.length
+    );
+    expect(commonRadicals?.cards.map((card) => card.id)).toEqual(
+      expect.arrayContaining(['radical:9', 'radical:9:亻', 'radical:85'])
+    );
+    expect(
+      light.collections.findIndex((collection) => collection.id === COMMON_RADICALS_COLLECTION_ID)
+    ).toBeLessThan(
+      light.collections.findIndex((collection) => collection.id === 'default-radicals-1-20')
+    );
     expect(radicalCollections[0]?.id).toBe('default-radicals-1-20');
     expect(radicalCollections.at(-1)?.id).toBe('default-radicals-201-214');
     expect(radicalCollections).toHaveLength(Math.ceil(214 / RADICALS_PER_FLASHCARD_COLLECTION));

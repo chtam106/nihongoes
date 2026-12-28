@@ -1,5 +1,12 @@
 import { storageKey } from '@/constants/site.ts';
-import { RADICAL_COUNT, radicalsInStrokeOrder, type Radical } from '@/constants/kanji/index.ts';
+import {
+  commonRadicalsInStrokeOrder,
+  confusableRadicalsOf,
+  RADICAL_COUNT,
+  radicalLooksLike,
+  radicalsInStrokeOrder,
+  type Radical
+} from '@/constants/kanji/index.ts';
 import type { Locale } from '@/i18n/locale.ts';
 
 /** How far apart the selectable range endpoints are. The last radical is always a "to" option. */
@@ -84,6 +91,29 @@ export function sanitizeRadicalQuizRange(value: unknown): RadicalQuizRange {
   return DEFAULT_RADICAL_QUIZ_RANGE;
 }
 
+/** What the quiz asks: the common radicals, or a range of the list (kept for when `common` is off). */
+export type RadicalQuizPool = RadicalQuizRange & {
+  common: boolean;
+};
+
+/** A first visit starts on the common radicals, not on all 214. */
+export const DEFAULT_RADICAL_QUIZ_POOL: RadicalQuizPool = {
+  common: true,
+  ...DEFAULT_RADICAL_QUIZ_RANGE
+};
+
+/** A range stored before the common radicals existed has no `common`: it stays a range. */
+export function sanitizeRadicalQuizPool(value: unknown): RadicalQuizPool {
+  if (!value || typeof value !== 'object') {
+    return DEFAULT_RADICAL_QUIZ_POOL;
+  }
+
+  return {
+    common: (value as Record<string, unknown>).common === true,
+    ...sanitizeRadicalQuizRange(value)
+  };
+}
+
 /**
  * Radicals at 1-based positions `from`..`to` in the default stroke-grouped list
  * (same order as the radicals page), not by Kangxi number.
@@ -92,6 +122,11 @@ export function radicalsForQuizRange(range: RadicalQuizRange, locale: Locale): R
   const { from, to } = sanitizeRadicalQuizRange(range);
 
   return radicalsInStrokeOrder(locale).slice(from - 1, to);
+}
+
+/** The radicals a pool asks, in the order of the radicals page. */
+export function radicalsForQuizPool(pool: RadicalQuizPool, locale: Locale): Radical[] {
+  return pool.common ? commonRadicalsInStrokeOrder(locale) : radicalsForQuizRange(pool, locale);
 }
 
 /** One quiz prompt glyph: the standalone form and each combining variant. */
@@ -115,4 +150,28 @@ export function radicalQuizPrompts(pool: Radical[]): RadicalQuizPrompt[] {
       glyph
     }))
   ]);
+}
+
+/**
+ * The three wrong answers of a prompt, from the same pool. Never a radical that could be taken
+ * for the glyph shown (阝 is 邑 and 阜; ⺼ looks like 月): the question must have one answer.
+ * Radicals easily confused with the right one come first, so the learner has to look closely.
+ */
+export function radicalQuizDistractors(
+  pool: Radical[],
+  { radical, glyph }: RadicalQuizPrompt,
+  locale: Locale,
+  shuffle: <T>(items: T[]) => T[]
+): Radical[] {
+  const candidates = pool.filter(
+    (item) => item.number !== radical.number && !radicalLooksLike(item, glyph)
+  );
+  const confusable = new Set(
+    confusableRadicalsOf(radical, locale)?.radicals.map((item) => item.number)
+  );
+
+  return [
+    ...shuffle(candidates.filter((item) => confusable.has(item.number))),
+    ...shuffle(candidates.filter((item) => !confusable.has(item.number)))
+  ].slice(0, 3);
 }
