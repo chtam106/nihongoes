@@ -47,6 +47,7 @@ function lessonSortKey(collectionId: string): number {
   return match ? Number(match[1]) : 0;
 }
 
+/** The common radicals (`default-radicals-common`) come first, then the blocks by their first number. */
 function radicalBlockSortKey(collectionId: string): number {
   if (collectionId === 'default-radicals') {
     return 0;

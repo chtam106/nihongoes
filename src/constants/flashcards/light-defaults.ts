@@ -9,7 +9,11 @@ import {
   type DefaultCollection
 } from '@/constants/flashcards/collections.ts';
 import type { CourseLevel } from '@/types/course.ts';
-import { formatRadicalMeaning, radicalsInStrokeOrder } from '@/constants/kanji/index.ts';
+import {
+  formatRadicalMeaning,
+  isCommonRadical,
+  radicalsInStrokeOrder
+} from '@/constants/kanji/index.ts';
 import { perLocale, type Locale } from '@/i18n/locale.ts';
 
 export type LightFlashcardDefaults = {
@@ -42,22 +46,27 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
 
 export const RADICALS_PER_FLASHCARD_COLLECTION = 20;
 
+/** The common radicals (`COMMON_RADICAL_NUMBERS`) in one collection, the first of the radical group. */
+export const COMMON_RADICALS_COLLECTION_ID = 'default-radicals-common';
+
 /** The words the built-in collections are named with. */
 export const COLLECTION_NAMES: Record<
   Locale,
-  { lesson: string; hiragana: string; katakana: string; radicals: string }
+  { lesson: string; hiragana: string; katakana: string; radicals: string; commonRadicals: string }
 > = {
   en: {
     lesson: 'Lesson',
     hiragana: 'Hiragana alphabet',
     katakana: 'Katakana alphabet',
-    radicals: 'Kanji radicals'
+    radicals: 'Kanji radicals',
+    commonRadicals: 'Common radicals'
   },
   vi: {
     lesson: 'Bài',
     hiragana: 'Bảng chữ cái Hiragana',
     katakana: 'Bảng chữ cái Katakana',
-    radicals: 'Bộ thủ kanji'
+    radicals: 'Bộ thủ kanji',
+    commonRadicals: 'Bộ thủ thông dụng'
   }
 };
 
@@ -83,10 +92,25 @@ function radicalCardGroups(locale: Locale): ResolvableFlashcard[][] {
   });
 }
 
-/** Blocks of 20 radicals; a radical's variant cards stay in its block. */
+/**
+ * The common radicals first, the ones to learn before the rest, then blocks of 20 radicals; a
+ * radical's variant cards stay with it. A common radical is in both its block and that collection.
+ */
 function radicalCollections(groups: ResolvableFlashcard[][], locale: Locale): DefaultCollection[] {
-  const { radicals } = COLLECTION_NAMES[locale];
-  const collections: DefaultCollection[] = [];
+  const { radicals, commonRadicals } = COLLECTION_NAMES[locale];
+  const collections: DefaultCollection[] = [
+    {
+      id: COMMON_RADICALS_COLLECTION_ID,
+      name: commonRadicals,
+      cards: groups
+        .filter(([card]) => card && isCommonRadical({ number: card.item.radicalNumber ?? 0 }))
+        .flat()
+        .map((card) => ({
+          id: card.id,
+          type: card.type
+        }))
+    }
+  ];
 
   for (let start = 0; start < groups.length; start += RADICALS_PER_FLASHCARD_COLLECTION) {
     const chunk = groups.slice(start, start + RADICALS_PER_FLASHCARD_COLLECTION).flat();
@@ -120,7 +144,7 @@ function jlptLessonCollections(level: CourseLevel, locale: Locale): DefaultColle
 
 /**
  * SERVER ONLY. Built-in collections that do not need the kanji lesson dataset: the kana
- * charts, one JLPT collection per lesson (N5, N4), and radicals in blocks of 20.
+ * charts, one JLPT collection per lesson (N5, N4), the common radicals, and radicals in blocks of 20.
  */
 export const getLightFlashcardDefaults = perLocale((locale): LightFlashcardDefaults => {
   const names = COLLECTION_NAMES[locale];

@@ -198,10 +198,18 @@ function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsPr
   );
 }
 
+/** The items join the caller's own flex row. */
+const INLINE_SX = { display: 'contents' } as const;
+
 type KanjiGlossListProps = {
   kanji: KanjiExampleKanji[];
   /** On a flashcard's answer face: centered, with no dashed line (per the user's choice). */
   flashcard?: boolean;
+  /**
+   * Inside a line of text the caller lays out (the kanji of a radical card): the kanji alone, at
+   * the text's own size, with no box, line or margin of their own.
+   */
+  inline?: boolean;
   /**
    * The word card's padding. The list pulls the card's bottom edge up to 8px under the kanji, the
    * same gap as between the dashed line and the kanji (per the user's choice).
@@ -229,6 +237,7 @@ function pullToGap(padding: ResponsiveSpacing): ResponsiveSpacing {
 export function KanjiGlossList({
   kanji,
   flashcard = false,
+  inline = false,
   cardPadding = 1.5
 }: KanjiGlossListProps) {
   const [open, setOpen] = useState<{ char: string; meaning: string } | null>(null);
@@ -242,30 +251,35 @@ export function KanjiGlossList({
     // the old gap (`pt: 1`) between the meaning and the dashed line.
     <Box
       sx={
-        flashcard
-          ? { mt: 1.5 }
-          : {
-              mt: 'auto',
-              pt: 1,
-              mb: pullToGap(cardPadding)
-            }
+        inline
+          ? INLINE_SX
+          : flashcard
+            ? { mt: 1.5 }
+            : {
+                mt: 'auto',
+                pt: 1,
+                mb: pullToGap(cardPadding)
+              }
       }
     >
       <Box
-        sx={{
-          display: 'flex',
-          flexWrap: 'wrap',
-          justifyContent: flashcard ? 'center' : 'flex-start',
-          columnGap: 2,
-          rowGap: 0.5,
-          pt: flashcard ? 0 : 1,
-          // On a word card the list is 13px, under the 16px floor (per the user's choice); a flashcard
-          // keeps its size.
-          fontSize: flashcard ? undefined : '0.8125rem',
-          borderTopWidth: flashcard ? 0 : 1,
-          borderTopStyle: 'dashed',
-          borderColor: 'divider'
-        }}
+        sx={[
+          {
+            display: 'flex',
+            flexWrap: 'wrap',
+            justifyContent: flashcard ? 'center' : 'flex-start',
+            columnGap: 2,
+            rowGap: 0.5,
+            pt: flashcard ? 0 : 1,
+            // On a word card the list is 13px, under the 16px floor (per the user's choice); a flashcard
+            // keeps its size.
+            fontSize: flashcard || inline ? undefined : '0.8125rem',
+            borderTopWidth: flashcard ? 0 : 1,
+            borderTopStyle: 'dashed',
+            borderColor: 'divider'
+          },
+          inline && INLINE_SX
+        ]}
       >
         {kanji.map((item) => {
           const meaning = glossMeaning(item);

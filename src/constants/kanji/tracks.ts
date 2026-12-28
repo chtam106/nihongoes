@@ -136,23 +136,37 @@ export function getKanjiLesson(
   return getKanjiTrack(trackSlug, locale)?.lessons.find((lesson) => lesson.id === id);
 }
 
-/** How many kanji across all lessons are headed by each radical (keyed by radical number). */
-export function computeRadicalUsage(): Record<number, number> {
-  const usage: Record<number, number> = {};
+/**
+ * The kanji filed under each radical (keyed by radical number), in the order the site teaches
+ * them: grade 1 first, the Kanken levels last.
+ */
+export function kanjiByRadical(): Record<number, string[]> {
+  const byRadical: Record<number, string[]> = {};
 
   for (const track of kanjiTracksIn('vi')) {
     for (const lesson of track.lessons) {
       for (const kanji of lesson.kanji) {
         for (const part of kanji.parts) {
           if (part.role === 'radical') {
-            usage[part.radical] = (usage[part.radical] ?? 0) + 1;
+            const list = (byRadical[part.radical] ??= []);
+
+            if (!list.includes(kanji.char)) {
+              list.push(kanji.char);
+            }
           }
         }
       }
     }
   }
 
-  return usage;
+  return byRadical;
+}
+
+/** How many kanji across all lessons are headed by each radical (keyed by radical number). */
+export function computeRadicalUsage(): Record<number, number> {
+  return Object.fromEntries(
+    Object.entries(kanjiByRadical()).map(([number, kanji]) => [number, kanji.length])
+  );
 }
 
 export const KANJI_SITEMAP_PATHS: string[] = [

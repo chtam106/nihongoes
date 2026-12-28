@@ -1,14 +1,14 @@
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import {
-  DEFAULT_RADICAL_QUIZ_RANGE,
+  DEFAULT_RADICAL_QUIZ_POOL,
   RADICAL_QUIZ_POOL_STORAGE_KEY,
-  sanitizeRadicalQuizRange
+  sanitizeRadicalQuizPool
 } from './radical-quiz-pool.ts';
 
-export function useRadicalQuizRange() {
+export function useRadicalQuizPool() {
   return usePersistentState(
     RADICAL_QUIZ_POOL_STORAGE_KEY,
-    DEFAULT_RADICAL_QUIZ_RANGE,
-    sanitizeRadicalQuizRange
+    DEFAULT_RADICAL_QUIZ_POOL,
+    sanitizeRadicalQuizPool
   );
 }

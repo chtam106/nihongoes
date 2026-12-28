@@ -22,9 +22,12 @@ import { QuizProgressBar, type QuizSegmentResult } from '@/components/quiz-progr
 import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import { PageContainer } from '@/components/page-container';
 import { ChoiceButton } from '@/features/course/choice-button';
+import { radicalVariantCardId } from '@/constants/flashcards/collections.ts';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
+import type { Locale } from '@/i18n/locale.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
+  COMMON_RADICAL_NUMBERS,
   formatRadicalMeaning,
   KANJI_BASE_PATH,
   KANJI_RADICALS_PATH,
@@ -32,14 +35,15 @@ import {
 } from '@/constants/kanji/index.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import {
+  radicalQuizDistractors,
   radicalQuizFromOptions,
   radicalQuizPrompts,
   radicalQuizToAfterFrom,
   radicalQuizToOptions,
-  radicalsForQuizRange,
-  type RadicalQuizRange
+  radicalsForQuizPool,
+  type RadicalQuizPool
 } from './radical-quiz-pool.ts';
-import { useRadicalQuizRange } from './use-radical-quiz-pool.ts';
+import { useRadicalQuizPool } from './use-radical-quiz-pool.ts';
 
 function shuffle<T>(items: T[]): T[] {
   const copy = [...items];
@@ -60,6 +64,12 @@ type QuizChoice = {
 type QuizQuestion = {
   id: string;
   prompt: string;
+  /** Says which radical a shared or look-alike glyph is (阝: on the right of a kanji). */
+  note?: string;
+  /** The radical a variant glyph is a form of (乙 for 乚). */
+  variantOf?: string;
+  /** The flashcard of the glyph asked: a variant form has its own card. */
+  cardId: string;
   choices: QuizChoice[];
   correctId: string;
 };
@@ -70,7 +80,7 @@ function radicalChoice(question: QuizQuestion, choiceId: string) {
   return { text: choice?.label ?? '' };
 }
 
-function radicalMiss(question: QuizQuestion, index: number): QuizMiss {
+function radicalMiss(question: QuizQuestion, index: number, variantNote?: string): QuizMiss {
   return {
     id: `${index}:${question.id}`,
     prompt: [
@@ -79,22 +89,29 @@ function radicalMiss(question: QuizQuestion, index: number): QuizMiss {
         japanese: true
       }
     ],
-    answer: radicalChoice(question, question.correctId),
+    answer: {
+      ...radicalChoice(question, question.correctId),
+      note: variantNote
+    },
     card: {
-      id: `radical:${question.correctId}`,
+      id: question.cardId,
       type: 'radical'
     }
   };
 }
 
-function buildQuestions(pool: Radical[]): QuizQuestion[] {
-  return shuffle(radicalQuizPrompts(pool)).map(({ radical, glyph }) => {
-    const distractors = shuffle(pool.filter((item) => item.number !== radical.number)).slice(0, 3);
-    const options = shuffle([radical, ...distractors]);
+function buildQuestions(pool: Radical[], locale: Locale): QuizQuestion[] {
+  return shuffle(radicalQuizPrompts(pool)).map((prompt) => {
+    const { radical, glyph } = prompt;
+    const options = shuffle([radical, ...radicalQuizDistractors(pool, prompt, locale, shuffle)]);
+    const isVariant = glyph !== radical.char;
 
     return {
       id: `${radical.number}:${glyph}`,
       prompt: glyph,
+      note: radical.variantNotes?.[glyph],
+      variantOf: isVariant ? radical.char : undefined,
+      cardId: isVariant ? radicalVariantCardId(radical.number, glyph) : `radical:${radical.number}`,
       choices: options.map((item) => ({
         id: String(item.number),
         label: formatRadicalMeaning(item)
@@ -104,15 +121,20 @@ function buildQuestions(pool: Radical[]): QuizQuestion[] {
   });
 }
 
+/** Back to the list at the first radical just practised (the top for the common ones). */
+function radicalListPath(pool: RadicalQuizPool): string {
+  return pool.common ? KANJI_RADICALS_PATH : `${KANJI_RADICALS_PATH}#radical-${pool.from}`;
+}
+
 type RadicalQuizProps = {
-  range: RadicalQuizRange;
+  pool: RadicalQuizPool;
 };
 
-function RadicalQuiz({ range }: RadicalQuizProps) {
+function RadicalQuiz({ pool: quizPool }: RadicalQuizProps) {
   const { t } = useTranslation();
   const locale = usePageLocale();
-  const pool = radicalsForQuizRange(range, locale);
-  const [questions, setQuestions] = useState(() => buildQuestions(pool));
+  const pool = radicalsForQuizPool(quizPool, locale);
+  const [questions, setQuestions] = useState(() => buildQuestions(pool, locale));
   const [index, setIndex] = useState(0);
   const [wrongIds, setWrongIds] = useState<string[]>([]);
   const [correctPicked, setCorrectPicked] = useState(false);
@@ -158,7 +180,10 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
       if (firstTry) {
         setScore((previous) => previous + 1);
       } else {
-        setMisses((previous) => [...previous, radicalMiss(question, index)]);
+        const variantNote = question.variantOf
+          ? t('flashcards.radicalVariantOf', { char: question.variantOf })
+          : undefined;
+        setMisses((previous) => [...previous, radicalMiss(question, index, variantNote)]);
         setMissedQuestions((previous) => [...previous, question]);
       }
     } else {
@@ -177,7 +202,7 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
     setMisses([]);
     setFinished(false);
   };
-  const handleRetry = () => startRound(buildQuestions(pool));
+  const handleRetry = () => startRound(buildQuestions(pool, locale));
   const handleRetryMisses = () => startRound(missedQuestions);
 
   const ratio = total === 0 ? 0 : score / total;
@@ -219,7 +244,7 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
         <QuizMissList misses={misses} />
         <ResultNavLinks
           review={{
-            to: `${KANJI_RADICALS_PATH}#radical-${range.to}`,
+            to: radicalListPath(quizPool),
             label: t('kanji.radicalsQuizReview')
           }}
         />
@@ -258,7 +283,7 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
         >
           {t('kanji.radicalsQuizPrompt')}
         </Typography>
-        <SaveableCard cardId={`radical:${question.correctId}`} cardType="radical">
+        <SaveableCard cardId={question.cardId} cardType="radical">
           <Paper
             elevation={0}
             sx={[
@@ -282,6 +307,11 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
             >
               {question.prompt}
             </Typography>
+            {question.note && (
+              <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
+                ({question.note})
+              </Typography>
+            )}
           </Paper>
         </SaveableCard>
       </Box>
@@ -318,6 +348,8 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
   );
 }
 
+type RadicalQuizScope = 'common' | 'range';
+
 /**
  * Breadcrumb and heading alone: what the server HTML holds while `ClientOnly` waits for the
  * browser, which knows the range of radicals the learner picked (`seo.md`).
@@ -350,30 +382,38 @@ export function RadicalQuizFallback() {
 
 function RadicalQuizPage() {
   const { t } = useTranslation();
-  const [range, setRange] = useRadicalQuizRange();
+  const [pool, setPool] = useRadicalQuizPool();
   const fromOptions = radicalQuizFromOptions();
-  const toOptions = radicalQuizToOptions().filter((option) => option >= range.from);
+  const toOptions = radicalQuizToOptions().filter((option) => option >= pool.from);
+
+  const handleScopeChange = (event: SelectChangeEvent<RadicalQuizScope>) => {
+    setPool({
+      ...pool,
+      common: event.target.value === 'common'
+    });
+  };
 
   const handleFromChange = (event: SelectChangeEvent<number>) => {
     const from = Number(event.target.value);
 
-    if (from > range.to) {
-      setRange({
+    if (from > pool.to) {
+      setPool({
+        ...pool,
         from,
         to: radicalQuizToAfterFrom(from)
       });
       return;
     }
 
-    setRange({
-      ...range,
+    setPool({
+      ...pool,
       from
     });
   };
 
   const handleToChange = (event: SelectChangeEvent<number>) => {
-    setRange({
-      ...range,
+    setPool({
+      ...pool,
       to: Number(event.target.value)
     });
   };
@@ -391,47 +431,74 @@ function RadicalQuizPage() {
               },
               {
                 label: t('kanji.radicals'),
-                to: `${KANJI_RADICALS_PATH}#radical-${range.to}`
+                to: radicalListPath(pool)
               }
             ]}
           />
-          <Stack direction="row" spacing={1.5} sx={{ mt: 2 }}>
-            <FormControl size="small" sx={{ minWidth: 120 }}>
-              <InputLabel id="radical-quiz-from-label">{t('kanji.radicalsQuizFrom')}</InputLabel>
-              <Select<number>
-                labelId="radical-quiz-from-label"
-                value={range.from}
-                label={t('kanji.radicalsQuizFrom')}
-                onChange={handleFromChange}
-                MenuProps={{ slotProps: { paper: { sx: { maxHeight: 320 } } } }}
+          <Box
+            sx={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              gap: 1.5,
+              mt: 2
+            }}
+          >
+            <FormControl size="small" sx={{ minWidth: 220 }}>
+              <InputLabel id="radical-quiz-scope-label">{t('kanji.radicalsQuizScope')}</InputLabel>
+              <Select<RadicalQuizScope>
+                labelId="radical-quiz-scope-label"
+                value={pool.common ? 'common' : 'range'}
+                label={t('kanji.radicalsQuizScope')}
+                onChange={handleScopeChange}
               >
-                {fromOptions.map((option) => (
-                  <MenuItem key={option} value={option}>
-                    {option}
-                  </MenuItem>
-                ))}
+                <MenuItem value="common">
+                  {t('kanji.radicalsQuizScopeCommon', { count: COMMON_RADICAL_NUMBERS.length })}
+                </MenuItem>
+                <MenuItem value="range">{t('kanji.radicalsQuizScopeRange')}</MenuItem>
               </Select>
             </FormControl>
-            <FormControl size="small" sx={{ minWidth: 120 }}>
-              <InputLabel id="radical-quiz-to-label">{t('kanji.radicalsQuizTo')}</InputLabel>
-              <Select<number>
-                labelId="radical-quiz-to-label"
-                value={range.to}
-                label={t('kanji.radicalsQuizTo')}
-                onChange={handleToChange}
-                MenuProps={{ slotProps: { paper: { sx: { maxHeight: 320 } } } }}
-              >
-                {toOptions.map((option) => (
-                  <MenuItem key={option} value={option}>
-                    {option}
-                  </MenuItem>
-                ))}
-              </Select>
-            </FormControl>
-          </Stack>
+            {!pool.common && (
+              <Stack direction="row" spacing={1.5}>
+                <FormControl size="small" sx={{ minWidth: 120 }}>
+                  <InputLabel id="radical-quiz-from-label">
+                    {t('kanji.radicalsQuizFrom')}
+                  </InputLabel>
+                  <Select<number>
+                    labelId="radical-quiz-from-label"
+                    value={pool.from}
+                    label={t('kanji.radicalsQuizFrom')}
+                    onChange={handleFromChange}
+                    MenuProps={{ slotProps: { paper: { sx: { maxHeight: 320 } } } }}
+                  >
+                    {fromOptions.map((option) => (
+                      <MenuItem key={option} value={option}>
+                        {option}
+                      </MenuItem>
+                    ))}
+                  </Select>
+                </FormControl>
+                <FormControl size="small" sx={{ minWidth: 120 }}>
+                  <InputLabel id="radical-quiz-to-label">{t('kanji.radicalsQuizTo')}</InputLabel>
+                  <Select<number>
+                    labelId="radical-quiz-to-label"
+                    value={pool.to}
+                    label={t('kanji.radicalsQuizTo')}
+                    onChange={handleToChange}
+                    MenuProps={{ slotProps: { paper: { sx: { maxHeight: 320 } } } }}
+                  >
+                    {toOptions.map((option) => (
+                      <MenuItem key={option} value={option}>
+                        {option}
+                      </MenuItem>
+                    ))}
+                  </Select>
+                </FormControl>
+              </Stack>
+            )}
+          </Box>
         </Box>
 
-        <RadicalQuiz key={`${range.from}:${range.to}`} range={range} />
+        <RadicalQuiz key={`${pool.common}:${pool.from}:${pool.to}`} pool={pool} />
       </Stack>
     </PageContainer>
   );
