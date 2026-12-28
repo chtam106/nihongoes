@@ -6,16 +6,19 @@ import { wordSpeech } from './picture-readings.ts';
 import { withoutTargets } from './target-text.ts';
 import type { UsageLine } from './usage-section.tsx';
 
-const CONTENTS: ((locale: 'vi') => unknown)[] = Object.values(KANJI_N5_CONTENTS);
+/** The content of one unit in Vietnamese: only its Japanese is read here. */
+export type KanjiContent = (locale: 'vi') => unknown;
 
-type KanjiN5Word = {
+const CONTENTS: KanjiContent[] = Object.values(KANJI_N5_CONTENTS);
+
+type KanjiWord = {
   id: string;
   ja: RubyText;
   /** What the page passes to `speakJapanese`: names the clip. */
   siteText: string;
 };
 
-type KanjiN5Sentence = {
+type KanjiSentence = {
   id: string;
   ja: RubyText;
   meaning: string;
@@ -23,19 +26,25 @@ type KanjiN5Sentence = {
   voice: number;
 };
 
+export type KanjiSpeech = { words: KanjiWord[]; sentences: KanjiSentence[] };
+
 /**
  * Everything the units read aloud: the words of their cards and pictures (Google), and their
- * sentences and dialogues (VOICEVOX), as in the JLPT courses.
+ * sentences and dialogues (VOICEVOX), as in the JLPT courses. `firstUnit` is the number of the first
+ * content: Kanji N4 (`src/features/kanji-n4/spoken-texts.ts`) goes on from 21.
  */
-export function collectKanjiN5Speech(
+export function collectKanjiSpeech(
+  contents: readonly KanjiContent[],
+  firstUnit: number,
+  pictureLines: Readonly<Record<number, PictureLine[]>>,
   from = 1,
-  to = CONTENTS.length
-): { words: KanjiN5Word[]; sentences: KanjiN5Sentence[] } {
-  const words: KanjiN5Word[] = [];
-  const sentences: KanjiN5Sentence[] = [];
+  to = Number.MAX_SAFE_INTEGER
+): KanjiSpeech {
+  const words: KanjiWord[] = [];
+  const sentences: KanjiSentence[] = [];
 
-  CONTENTS.forEach((getContent, index) => {
-    const number = index + 1;
+  contents.forEach((getContent, index) => {
+    const number = firstUnit + index;
 
     if (number < from || number > to) {
       return;
@@ -102,7 +111,7 @@ export function collectKanjiN5Speech(
     };
 
     walk(getContent('vi'), '');
-    ((PICTURE_LINES as Record<number, PictureLine[]>)[number] ?? []).forEach(addLine);
+    (pictureLines[number] ?? []).forEach(addLine);
   });
 
   return {
@@ -110,3 +119,6 @@ export function collectKanjiN5Speech(
     sentences
   };
 }
+
+export const collectKanjiN5Speech = (from?: number, to?: number): KanjiSpeech =>
+  collectKanjiSpeech(CONTENTS, 1, PICTURE_LINES, from, to);
