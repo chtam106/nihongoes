@@ -178,8 +178,6 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
                 xs: 'repeat(2, 1fr)',
                 sm: 'repeat(4, 1fr)'
               },
-              borderTop: 1,
-              borderColor: INK,
               textAlign: 'center',
               py: 1,
               rowGap: 1

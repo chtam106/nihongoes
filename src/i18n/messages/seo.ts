@@ -125,12 +125,12 @@ export const seo = {
   },
   kanjiN5: {
     title: {
-      vi: 'Kanji N5 theo bài học',
-      en: 'Kanji N5 by Lesson'
+      vi: 'Kanji N5: {count} chữ theo sách Kanji Minna no Nihongo',
+      en: 'Kanji N5: {count} Kanji Following the Minna no Nihongo Kanji Book'
     },
     description: {
-      vi: 'Học kanji N5 qua từ và mẫu câu đã gặp: cách đọc, cách viết, câu ví dụ và bài tập.',
-      en: 'Learn the N5 kanji through words and sentences you already know: readings, stroke order, example sentences and exercises.'
+      vi: 'Kanji N5: {count} chữ trong {units} bài, theo từng bài của sách Kanji Minna no Nihongo Sơ cấp I. Mỗi bài có cách đọc, thứ tự nét, câu ví dụ và bài kiểm tra.',
+      en: 'Kanji N5: {count} kanji in {units} units, following the Minna no Nihongo Elementary I Kanji book. Each unit has readings, stroke order, example sentences and a quiz.'
     }
   },
   kanji: {

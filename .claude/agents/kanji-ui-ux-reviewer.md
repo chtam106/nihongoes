@@ -82,5 +82,6 @@ Bằng tiếng Việt, gọn, không khen:
 
 ## Lỗi từng bị sót
 
+- Đường kẻ ngang giữa tranh và chữ bên dưới trong thẻ hình (Bài 5, 13, 14, 16): người dùng thấy thừa và đã bỏ hết. `pnpm kanji-n5:ui` đo lỗi này, không đề nghị thêm lại.
 - Furigana của tên sát viền trên của dải màu (tranh mở đầu Bài 3). Agent báo lỗi này ở bảng bài tập nhưng không nhìn sang tranh: thấy một lỗi thì tìm nó ở mọi khối khác.
 - Tên nước trên các thẻ cạnh nhau cao thấp khác nhau vì một thẻ có nghề dài hai dòng (tranh mở đầu Bài 3). Lỗi sinh ra từ chính cách sửa agent đề nghị.

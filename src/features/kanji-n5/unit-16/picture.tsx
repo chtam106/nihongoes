@@ -263,9 +263,7 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
           <Box
             sx={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
-              borderTop: 1,
-              borderColor: INK
+              gridTemplateColumns: 'repeat(2, minmax(0, 1fr))'
             }}
           >
             <BusLabel word="雨が降ります" meaning={picture.rainMeaning} />
@@ -303,8 +301,6 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
               <Box
                 lang="ja"
                 sx={{
-                  borderTop: 1,
-                  borderColor: INK,
                   pt: 0.5,
                   fontSize: '1.5rem',
                   lineHeight: 1.5
