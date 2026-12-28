@@ -10,8 +10,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
     en: 'Let me carry your bag'
   },
   focus: {
-    vi: 'Hạ thấp hành động của mình bằng お/ご 〜 します, động từ khiêm nhường đặc biệt, và 謙譲語 II như 参る, 申す.',
-    en: 'Speak humbly about your own actions with お/ご 〜 します, special humble verbs, and 謙譲語 II (humble language II) such as 参る and 申す.'
+    vi: 'Hạ thấp hành động của mình bằng お／ご ～ します, động từ khiêm nhường đặc biệt, và khiêm nhường ngữ II như 参ります, 申します.',
+    en: 'Speak humbly about your own actions with お／ご ～ します, special humble verbs, and humble language II such as 参ります and 申します.'
   },
   vocab: [
     {
@@ -74,24 +74,16 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{伺|うかが}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hỏi, đến thăm (khiêm nhường ngữ của ききます, いきます)',
-        en: 'to ask, to visit (humble form of ききます, いきます)'
+        vi: 'hỏi, nghe, đến thăm (khiêm nhường ngữ của ききます, いきます)',
+        en: 'to ask, to hear, to visit (humble form of ききます, いきます)'
       }
     },
     {
-      word: 'お{目|め}に かかります',
+      word: 'お{目|め}にかかります',
       partOfSpeech: 'verb',
       meaning: {
         vi: 'gặp (khiêm nhường ngữ của あいます)',
         en: 'to meet (humble form of あいます)'
-      }
-    },
-    {
-      word: 'いれます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'pha [cà phê]',
-        en: 'to make [coffee]'
       }
     },
     {
@@ -195,8 +187,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: 'ころ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lúc, thời (nhỏ ~)',
-        en: 'the time when ~ (as in "when I was little")'
+        vi: 'lúc, thời (子どものころ: hồi nhỏ)',
+        en: 'the time when ~ (子どものころ: when I was little)'
       }
     },
     {
@@ -234,14 +226,13 @@ export const n4Lesson50: Lesson<Bilingual> = {
     {
       word: 'お{礼|れい}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'cảm ơn, lời cảm ơn',
+        vi: 'lời cảm ơn',
         en: 'thanks, words of thanks'
       }
     },
     {
-      word: '{迷|めい}{惑|わく}を かけます',
+      word: '{迷|めい}{惑|わく}をかけます',
       partOfSpeech: 'verb',
       meaning: {
         vi: 'làm phiền',
@@ -259,7 +250,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
   ],
   phrases: [
     {
-      word: 'お{元|げん}{気|き}で いらっしゃいますか。',
+      word: 'お{元|げん}{気|き}でいらっしゃいますか？',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Anh/Chị có khỏe không ạ? (kính ngữ của お元気ですか)',
@@ -289,7 +280,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'host',
-          ja: '{優|ゆう}{勝|しょう} おめでとう ございます。スピーチ、とても よかったです。',
+          ja: '{優|ゆう}{勝|しょう}おめでとうございます。スピーチ、とてもよかったです。',
           meaning: {
             vi: 'Xin chúc mừng anh đã giành giải nhất. Bài nói chuyện của anh rất tuyệt vời.',
             en: 'Congratulations on winning first prize. Your speech was wonderful.'
@@ -297,15 +288,15 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'ありがとう ございます。',
+          ja: 'ありがとうございます。',
           meaning: {
-            vi: 'Cảm ơn anh.',
+            vi: 'Cảm ơn chị.',
             en: 'Thank you.'
           }
         },
         {
           speakerId: 'host',
-          ja: 'その とき、{緊|きん}{張|ちょう}しましたか。',
+          ja: 'そのとき、{緊|きん}{張|ちょう}しましたか？',
           meaning: {
             vi: 'Lúc đó anh có hồi hộp lắm không?',
             en: 'Were you nervous then?'
@@ -313,7 +304,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい、とても {緊|きん}{張|ちょう}しました。',
+          ja: 'はい、とても{緊|きん}{張|ちょう}しました。',
           meaning: {
             vi: 'Có, tôi đã rất hồi hộp.',
             en: 'Yes, I was very nervous.'
@@ -321,7 +312,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{練|れん}{習|しゅう}は {大|たい}{変|へん} でしたか。',
+          ja: '{練|れん}{習|しゅう}は{大|たい}{変|へん}でしたか？',
           meaning: {
             vi: 'Anh luyện tập có vất vả không?',
             en: 'Was it hard to practice?'
@@ -329,7 +320,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい。{仕|し}{事|ごと}が {忙|いそが}しいので、あまり {時|じ}{間|かん}が ありませんでした。',
+          ja: 'はい。{仕|し}{事|ごと}が{忙|いそが}しいので、あまり{時|じ}{間|かん}がありませんでした。',
           meaning: {
             vi: 'Vâng. Vì công việc bận nên không có mấy thời gian để luyện tập.',
             en: "Yes. I was busy with work, so I didn't have much time."
@@ -337,7 +328,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{賞|しょう}{金|きん}は {何|なに}に {使|つか}いますか。',
+          ja: '{賞|しょう}{金|きん}は{何|なに}に{使|つか}いますか？',
           meaning: {
             vi: 'Anh sẽ dùng tiền thưởng vào việc gì?',
             en: 'What will you use the prize money for?'
@@ -345,7 +336,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'ええと…… {動|どう}{物|ぶつ}が {好|す}きで、{小|ちい}さい ころから アフリカへ {行|い}きたいと {思|おも}っていました。',
+          ja: 'ええと……{動|どう}{物|ぶつ}が{好|す}きで、{小|ちい}さいころからアフリカへ{行|い}きたいと{思|おも}っていました。',
           meaning: {
             vi: 'À... Tôi thích động vật, và từ nhỏ tôi đã mơ ước được đi châu Phi.',
             en: "Well... I like animals, and I've wanted to go to Africa since I was little."
@@ -353,7 +344,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: 'アフリカへ {行|い}かれるんですね。',
+          ja: 'アフリカへ{行|い}かれるんですね。',
           meaning: {
             vi: 'Thế là anh sẽ đi châu Phi à?',
             en: "So you're going to Africa?"
@@ -361,7 +352,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい。{自|し}{然|ぜん}の {中|なか}で きりんや ゾウを {見|み}たいです。',
+          ja: 'はい。{自|し}{然|ぜん}の{中|なか}できりんやゾウを{見|み}たいです。',
           meaning: {
             vi: 'Vâng. Tôi muốn được ngắm hươu cao cổ và voi trong khung cảnh thiên nhiên ở châu Phi.',
             en: 'Yes. I want to see giraffes and elephants in the wild.'
@@ -369,7 +360,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{子|こ}どもの ころの {夢|ゆめ}が {叶|かな}いますね。',
+          ja: '{子|こ}どものころの{夢|ゆめ}が{叶|かな}いますね。',
           meaning: {
             vi: 'Ước mơ thời nhỏ của anh sẽ trở thành hiện thực nhỉ.',
             en: 'Your childhood dream is going to come true.'
@@ -377,7 +368,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい。とても うれしいです。{心|こころ}から {応|おう}{援|えん}して くださった {皆|みな}さんに {感|かん}{謝|しゃ} いたします。ありがとう ございました。',
+          ja: 'はい。とてもうれしいです。{応|おう}{援|えん}してくださった{皆|みな}さんに、{心|こころ}から{感|かん}{謝|しゃ}いたします。ありがとうございました。',
           meaning: {
             vi: 'Vâng. Tôi rất vui. Từ đáy lòng mình tôi xin cảm ơn tất cả mọi người đã động viên tôi. Xin cảm ơn mọi người.',
             en: "Yes. I'm very happy. From the bottom of my heart, I'd like to thank everyone who supported me. Thank you very much."
@@ -388,19 +379,26 @@ export const n4Lesson50: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'お/ご 〜 します (kenjougo I)',
+      pattern: 'お／ご ～ します (kenjougo I)',
       flashcardSentences: [
         {
-          ja: '{荷|に}{物|もつ}を お{持|も}ち します。',
+          ja: '{荷|に}{物|もつ}をお{持|も}ちします。',
           meaning: {
             vi: 'Để tôi mang hành lý giúp ạ. (khiêm nhường)',
             en: 'Let me carry your luggage. (humble)'
+          }
+        },
+        {
+          ja: '{私|わたくし}が{駅|えき}までご{案|あん}{内|ない}します。',
+          meaning: {
+            vi: 'Tôi sẽ dẫn anh/chị đến tận ga ạ. (khiêm nhường)',
+            en: 'I will show you the way to the station. (humble)'
           }
         }
       ],
       clozes: [
         {
-          before: '{江|え}{戸|ど}{東|とう}{京|きょう}{博|はく}{物|ぶつ}{館|かん}へ ',
+          before: '{江|え}{戸|ど}{東|とう}{京|きょう}{博|はく}{物|ぶつ}{館|かん}へ',
           answer: 'ご',
           after: '{案|あん}{内|ない}します。',
           distractors: ['お', 'おご', 'おん'],
@@ -412,7 +410,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
         {
           before: '{重|おも}そうですね。お',
           answer: '{持|も}ち',
-          after: ' しましょうか。',
+          after: 'しましょうか？',
           distractors: ['{持|も}って', '{持|も}つ', '{持|も}た'],
           meaning: {
             vi: 'Trông nặng nhỉ. Để tôi xách giúp nhé? (khiêm nhường)',
@@ -420,7 +418,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{初|はじ}めに、きょうの スケジュールを ご{説|せつ}{明|めい}',
+          before: '{初|はじ}めに、きょうのスケジュールをご{説|せつ}{明|めい}',
           answer: 'します',
           after: '。',
           distractors: ['なります', 'ください', 'されます'],
@@ -431,36 +429,50 @@ export const n4Lesson50: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Khiêm nhường ngữ I (お/ご 〜 します)',
-        en: 'Humble language I (お/ご 〜 します)'
+        vi: 'Khiêm nhường ngữ I (お／ご ～ します)',
+        en: 'Humble language I (お／ご ～ します)'
       },
       explanation: {
-        vi: '{謙|けん}{譲|じょう}{語|ご} I hạ thấp hành động của mình với người nghe: nhóm I/II dùng お + thân ます + します, nhóm III dùng ご + danh từ + します. Không dùng với thân một âm tiết (みます) hoặc động từ có dạng khiêm nhường riêng. Một số nhóm III dùng お ({電|でん}{話|わ}します, {約|やく}{束|そく}します).',
-        en: '{謙|けん}{譲|じょう}{語|ご} I (humble language I) lowers your own action to show respect to the person it is for. Group 1 and 2 verbs use お + ます stem + します, and Group 3 verbs use ご + noun + します. Do not use it with stems of one syllable (みます) or with verbs that have their own humble form. Some Group 3 verbs take お ({電|でん}{話|わ}します, {約|やく}{束|そく}します).'
+        vi: 'Khiêm nhường ngữ I ({謙|けん}{譲|じょう}{語|ご} I) hạ thấp hành động của mình hoặc của người phía mình (gia đình, đồng nghiệp, ...), để tỏ lòng kính trọng với người nghe hoặc người mà hành động đó hướng tới.\n- Động từ nhóm I, II: お + V-ます (bỏ ます) + します ({持|も}ちます → お{持|も}ちします).\n- Động từ nhóm III (N + します): ご + N + します ({案|あん}{内|ない}します → ご{案|あん}{内|ない}します). Riêng {電|でん}{話|わ}します, {約|やく}{束|そく}します, ... dùng お (お{電|でん}{話|わ}します).\nKhông dùng mẫu này khi phần trước ます chỉ có một âm tiết, như みます, います.\nĐừng nhầm với お V-ます (bỏ ます) に なります (bài 49): mẫu đó nói về hành động của người mình kính trọng, còn mẫu này nói về hành động của mình.',
+        en: 'Humble language I ({謙|けん}{譲|じょう}{語|ご} I) lowers your own action, or that of someone on your side (family, coworkers, ...), to show respect to the listener or to the person the action is for.\n- Group 1 and 2 verbs: お + V-ます (without ます) + します ({持|も}ちます → お{持|も}ちします).\n- Group 3 verbs (N + します): ご + N + します ({案|あん}{内|ない}します → ご{案|あん}{内|ない}します). A few, such as {電|でん}{話|わ}します and {約|やく}{束|そく}します, take お (お{電|でん}{話|わ}します).\nDo not use this pattern when the part before ます is a single syllable, as in みます and います.\nDo not mix it up with お V-ます (without ます) に なります (Lesson 49): that pattern is about the action of someone you respect, while this one is about your own action.'
       },
 
       examples: [
         {
-          ja: '{江|え}{戸|ど}{東|とう}{京|きょう} {博|はく}{物|ぶつ}{館|かん}へ ご{案|あん}{内|ない}します。',
+          ja: '{江|え}{戸|ど}{東|とう}{京|きょう}{博|はく}{物|ぶつ}{館|かん}へご{案|あん}{内|ない}します。',
           meaning: {
             vi: 'Chúng tôi sẽ dẫn các vị đến Bảo tàng Edo-Tokyo.',
             en: 'We will take you to the Edo-Tokyo Museum.'
           }
         },
         {
-          ja: '{初|はじ}めに、きょうの スケジュールを ご{説|せつ}{明|めい}します。',
+          ja: '{初|はじ}めに、きょうのスケジュールをご{説|せつ}{明|めい}します。',
           meaning: {
             vi: 'Trước hết, tôi sẽ giải thích lịch làm việc hôm nay.',
             en: "First, I will explain today's schedule."
+          }
+        },
+        {
+          ja: '{兄|あに}が{車|くるま}でお{送|おく}りします。',
+          meaning: {
+            vi: 'Anh trai tôi sẽ đưa anh/chị đi bằng ô tô ạ.',
+            en: 'My older brother will take you by car.'
+          }
+        },
+        {
+          ja: '{私|わたくし}が{社|しゃ}{長|ちょう}にスケジュールをお{知|し}らせします。',
+          meaning: {
+            vi: 'Tôi sẽ báo lịch làm việc cho giám đốc ạ.',
+            en: 'I will let the company president know the schedule.'
           }
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{重|おも}そうですね。お{持|も}ち しましょうか。',
+            ja: '{重|おも}そうですね。お{持|も}ちしましょうか？',
             meaning: {
-              vi: 'Trông có vẻ nặng quá nhỉ. Để tôi mang giúp anh/chị nhé?',
+              vi: 'Trông có vẻ nặng quá nhỉ. Để tôi mang giúp chị nhé?',
               en: 'That looks heavy. Shall I carry it for you?'
             },
 
@@ -490,14 +502,14 @@ export const n4Lesson50: Lesson<Bilingual> = {
       pattern: 'Special humble verbs',
       flashcardSentences: [
         {
-          ja: '{先|せん}{生|せい}の {写|しゃ}{真|しん}を {拝|はい}{見|けん}しました。',
+          ja: '{先|せん}{生|せい}の{写|しゃ}{真|しん}を{拝|はい}{見|けん}しました。',
           meaning: {
             vi: 'Tôi đã được xem ảnh của thầy. (khiêm nhường)',
             en: "I saw the teacher's photos. (humble)"
           }
         },
         {
-          ja: 'あした {先|せん}{生|せい}の お{宅|たく}に {伺|うかが}います。',
+          ja: 'あした{先|せん}{生|せい}のお{宅|たく}に{伺|うかが}います。',
           meaning: {
             vi: 'Ngày mai tôi sẽ đến thăm nhà thầy. (khiêm nhường)',
             en: "I will visit the teacher's home tomorrow. (humble)"
@@ -506,7 +518,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{社|しゃ}{長|ちょう}の {奥|おく}{様|さま}に お{目|め}に ',
+          before: '{社|しゃ}{長|ちょう}の{奥|おく}{様|さま}にお{目|め}に',
           answer: 'かかりました',
           after: '。',
           distractors: ['なりました', 'いたしました', 'いらっしゃいました'],
@@ -516,24 +528,20 @@ export const n4Lesson50: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'あした {手|て}{伝|つだ}いに ',
+          before: 'あした{手|て}{伝|つだ}いに',
           answer: '{伺|うかが}います',
           after: '。',
-          distractors: ['いらっしゃいます', 'おいでに なります', '{召|め}し{上|あ}がります'],
+          distractors: ['いらっしゃいます', 'おいでになります', '{召|め}し{上|あ}がります'],
           meaning: {
             vi: 'Ngày mai tôi sẽ đến giúp ạ. (khiêm nhường)',
             en: 'I will come to help tomorrow. (humble)'
           }
         },
         {
-          before: '{先|せん}{生|せい}の {本|ほん}を ',
+          before: '{先|せん}{生|せい}の{本|ほん}を',
           answer: '{拝|はい}{見|けん}しました',
           after: '。',
-          distractors: [
-            'ご{覧|らん}に なりました',
-            '{見|み}られました',
-            'お{見|み}えに なりました'
-          ],
+          distractors: ['ご{覧|らん}になりました', '{見|み}られました', 'お{見|み}えになりました'],
           meaning: {
             vi: 'Tôi đã được xem sách của thầy. (khiêm nhường)',
             en: "I looked at the teacher's book. (humble)"
@@ -545,46 +553,60 @@ export const n4Lesson50: Lesson<Bilingual> = {
         en: 'Special humble verbs'
       },
       explanation: {
-        vi: 'Một số động từ có dạng khiêm nhường riêng: あいます→お{目|め}にかかります, いきます/きます/ききます→{伺|うかが}います, みます→{拝|はい}{見|けん}します, しります→{存|ぞん}じます, たべます/のみます/もらいます→いただきます.',
-        en: 'Some verbs have their own humble form: あいます→お{目|め}にかかります, いきます/きます/ききます→{伺|うかが}います, みます→{拝|はい}{見|けん}します, しります→{存|ぞん}じます, たべます/のみます/もらいます→いただきます.'
+        vi: 'Một số động từ có dạng khiêm nhường riêng:\n- あいます → お{目|め}に かかります\n- みます → {拝|はい}{見|けん}します\n- ききます → {伺|うかが}います\n- いきます, きます (đến chỗ người mình kính trọng) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nKhi nơi đến không liên quan tới người mình kính trọng thì không dùng {伺|うかが}います mà dùng {参|まい}ります (điểm ngữ pháp tiếp theo).',
+        en: 'Some verbs have their own humble form:\n- あいます → お{目|め}に かかります\n- みます → {拝|はい}{見|けん}します\n- ききます → {伺|うかが}います\n- いきます, きます (to the place of someone you respect) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nWhen the place has nothing to do with someone you respect, use {参|まい}ります (the next grammar point), not {伺|うかが}います.'
       },
 
       examples: [
         {
-          ja: '{社|しゃ}{長|ちょう}の {奥|おく}{様|さま}に お{目|め}に かかりました。',
+          ja: '{社|しゃ}{長|ちょう}の{奥|おく}{様|さま}にお{目|め}にかかりました。',
           meaning: {
             vi: 'Tôi đã gặp vợ giám đốc.',
             en: "I met the company president's wife."
           }
         },
         {
-          ja: 'あした {手|て}{伝|つだ}いに {伺|うかが}います。',
+          ja: 'あした{手|て}{伝|つだ}いに{伺|うかが}います。',
           meaning: {
             vi: 'Ngày mai tôi sẽ đến giúp ạ.',
             en: 'I will come to help tomorrow.'
+          }
+        },
+        {
+          ja: '{来|らい}{月|げつ}の{会|かい}{議|ぎ}のことは{存|ぞん}じております。',
+          meaning: {
+            vi: 'Tôi biết về cuộc họp tháng sau rồi ạ.',
+            en: "I know about next month's meeting."
+          }
+        },
+        {
+          ja: '{先|せん}{生|せい}の{新|あたら}しいメールアドレスは{存|ぞん}じません。',
+          meaning: {
+            vi: 'Tôi không biết địa chỉ email mới của thầy ạ.',
+            en: "I don't know the teacher's new email address."
           }
         }
       ]
     },
     {
-      pattern: 'Kenjougo II ({参|まい}る, {申|もう}す, いたす, おります)',
+      pattern: 'Kenjougo II ({参|まい}ります / {申|もう}します / いたします / おります)',
       flashcardSentences: [
         {
-          ja: '{私|わたし}は {東|とう}{京|きょう}に {住|す}んで おります。',
+          ja: '{私|わたくし}は{東|とう}{京|きょう}に{住|す}んでおります。',
           meaning: {
             vi: 'Tôi sống ở Tokyo ạ. (khiêm nhường)',
             en: 'I live in Tokyo. (humble)'
           }
         },
         {
-          ja: '{私|わたし}は ミラーと {申|もう}します。',
+          ja: '{私|わたくし}はミラーと{申|もう}します。',
           meaning: {
             vi: 'Tôi tên là Miller. (khiêm nhường)',
             en: 'My name is Miller. (humble)'
           }
         },
         {
-          ja: '{来|らい}{週|しゅう} {東|とう}{京|きょう}へ {参|まい}ります。',
+          ja: '{来|らい}{週|しゅう}、{東|とう}{京|きょう}へ{参|まい}ります。',
           meaning: {
             vi: 'Tuần sau tôi sẽ đi đến Tokyo. (khiêm nhường)',
             en: 'I will go to Tokyo next week. (humble)'
@@ -594,7 +616,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
 
       clozes: [
         {
-          before: 'わたくしは ミラーと ',
+          before: '{私|わたくし}はミラーと',
           answer: '{申|もう}します',
           after: '。',
           distractors: ['おっしゃいます', '{言|い}われます', 'いたします'],
@@ -604,17 +626,17 @@ export const n4Lesson50: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'アメリカから ',
+          before: 'アメリカから',
           answer: '{参|まい}りました',
           after: '。',
-          distractors: ['いらっしゃいました', '{来|こ}られました', 'おいでに なりました'],
+          distractors: ['いらっしゃいました', '{来|こ}られました', 'おいでになりました'],
           meaning: {
             vi: 'Tôi đến từ Mỹ. (khiêm nhường)',
             en: "I'm from the US. (humble)"
           }
         },
         {
-          before: '{父|ちち}は いま {大|おお}{阪|さか}に ',
+          before: '{父|ちち}はいま{大|おお}{阪|さか}に',
           answer: 'おります',
           after: '。',
           distractors: ['いらっしゃいます', 'ございます', 'まいります'],
@@ -625,31 +647,38 @@ export const n4Lesson50: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Khiêm nhường ngữ II (参る, 申す)',
-        en: 'Humble language II (参る, 申す)'
+        vi: 'Khiêm nhường ngữ II ({参|まい}ります, {申|もう}します)',
+        en: 'Humble language II ({参|まい}ります, {申|もう}します)'
       },
       explanation: {
-        vi: '{謙|けん}{譲|じょう}{語|ご} II mô tả lịch sự hành vi của bản thân với người nghe: いきます/きます→{参|まい}ります, いいます→{申|もう}します, します→いたします, います→おります. Dùng khi nói về mình với người cần kính trọng.',
-        en: '{謙|けん}{譲|じょう}{語|ご} II (humble language II) describes your own actions politely to the listener: いきます/きます→{参|まい}ります, いいます→{申|もう}します, します→いたします, います→おります. Use it when you talk about yourself to someone you should show respect to.'
+        vi: 'Khiêm nhường ngữ II ({謙|けん}{譲|じょう}{語|ご} II) cũng nói về hành động của mình hoặc của người phía mình, nhưng chỉ để nói lịch sự với người nghe. Khác với khiêm nhường ngữ I, hành động không cần hướng tới ai. Hay dùng khi tự giới thiệu.\n- いきます, きます → {参|まい}ります\n- いいます → {申|もう}します\n- します → いたします, N + します → N + いたします ({感|かん}{謝|しゃ}いたします)\n- います → おります, V-て います → V-て おります\nKhông dùng những từ này cho hành động của người nghe. Khi đó dùng tôn kính ngữ (bài 49).',
+        en: "Humble language II ({謙|けん}{譲|じょう}{語|ご} II) is also about your own action or that of someone on your side, but it only makes your speech polite to the listener. Unlike humble language I, the action does not have to be for anyone. It is common when you introduce yourself.\n- いきます, きます → {参|まい}ります\n- いいます → {申|もう}します\n- します → いたします, N + します → N + いたします ({感|かん}{謝|しゃ}いたします)\n- います → おります, V-て います → V-て おります\nDo not use these words for the listener's actions. Use respectful language (Lesson 49) for those."
       },
 
       examples: [
         {
-          ja: 'わたくしは ミラーと {申|もう}します。',
+          ja: '{私|わたくし}はミラーと{申|もう}します。',
           meaning: {
             vi: 'Tôi tên là Miller.',
             en: 'My name is Miller.'
           }
         },
         {
-          ja: 'アメリカから {参|まい}りました。',
+          ja: 'アメリカから{参|まい}りました。',
           meaning: {
             vi: 'Tôi đến từ Mỹ.',
             en: "I'm from the US."
           }
         },
         {
-          ja: '{失|しつ}{礼|れい} いたします。',
+          ja: '{私|わたくし}は{IMC|アイエムシー}に{勤|つと}めております。',
+          meaning: {
+            vi: 'Tôi đang làm việc ở công ty IMC ạ.',
+            en: 'I work for IMC.'
+          }
+        },
+        {
+          ja: '{失|しつ}{礼|れい}いたします。',
           meaning: {
             vi: 'Xin phép ạ.',
             en: 'Excuse me. (humble)'

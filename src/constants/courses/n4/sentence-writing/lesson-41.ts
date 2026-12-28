@@ -4,78 +4,78 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson41SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'N を あげます / N を くれます / N を もらいます',
+      pattern: 'N を いただきます / N を くださいます / N を やります',
       items: [
         {
           prompt: {
-            vi: 'Trưởng ban đã tặng tôi chiếc khăn tay nhân dịp sinh nhật.',
-            en: 'The section chief gave me a handkerchief on my birthday. (respectful)'
+            vi: 'Tổ trưởng đã tặng tôi chiếc khăn tay vào ngày sinh nhật. (dùng くださいます)',
+            en: 'The section chief gave me a handkerchief on my birthday. (use くださいます)'
           },
-          ja: '{課|か}{長|ちょう}が {誕|たん}{生|じょう}{日|び}に ハンカチを くださいました。'
+          ja: '{課|か}{長|ちょう}が{誕|たん}{生|じょう}{日|び}にハンカチをくださいました。'
         },
         {
           prompt: {
-            vi: 'Dịp Tết tôi được bà cho tiền mừng tuổi.',
-            en: "At New Year's, I received New Year's gift money from my grandmother. (humble)"
+            vi: 'Dịp Tết tôi cho cháu tiền mừng tuổi. (dùng やります)',
+            en: "At New Year's, I gave my grandchild New Year's gift money. (use やります)"
           },
-          ja: 'お{正|しょう}{月|がつ}に {祖|そ}{母|ぼ}から お{年|とし}{玉|だま}を いただきました。'
+          ja: 'お{正|しょう}{月|がつ}に{孫|まご}にお{年|とし}{玉|だま}をやりました。'
         }
       ]
     },
     {
-      pattern: '～て あげます / ～て もらいます / ～て くれます',
+      pattern: '～て いただきます / ～て くださいます / ～て やります',
       items: [
         {
           prompt: {
-            vi: 'Tôi đọc sách tranh cho em gái.',
-            en: 'I read picture books to my younger sister. (use あげる)'
+            vi: 'Tôi đã đọc sách tranh cho con trai. (dùng やります)',
+            en: 'I read a picture book to my son. (use やります)'
           },
-          ja: '{私|わたし}は {妹|いもうと}に {絵|え}{本|ほん}を {読|よ}んで あげます。'
+          ja: '{息|むす}{子|こ}に{絵|え}{本|ほん}を{読|よ}んでやりました。'
         },
         {
           prompt: {
-            vi: 'Tôi được đàn anh chỉ cách làm việc.',
-            en: 'I had a senior coworker teach me how to do the job.'
+            vi: 'Tôi được thầy giáo sửa phát âm cho. (dùng いただきます)',
+            en: 'My teacher corrected my pronunciation for me. (use いただきます)'
           },
-          ja: '{先|せん}{輩|ぱい}に {仕|し}{事|ごと}の やり{方|かた}を {教|おし}えて もらいました。'
+          ja: '{先|せん}{生|せい}に{発|はつ}{音|おん}を{直|なお}していただきました。'
         }
       ]
     },
     {
-      pattern: '～て ください / ～ていただけませんか',
+      pattern: '～て くださいませんか',
       items: [
         {
           prompt: {
-            vi: 'Anh/chị bật máy lạnh giúp được không?',
-            en: 'Could you please turn on the air conditioner for me? (very polite)'
+            vi: 'Anh/Chị tăng nhiệt độ máy sưởi giúp tôi được không ạ? (dùng くださいませんか)',
+            en: 'Could you please raise the temperature of the heater? (use くださいませんか)'
           },
-          ja: '{冷|れい}{房|ぼう}を つけて いただけませんか。'
+          ja: '{暖|だん}{房|ぼう}の{温|おん}{度|ど}を{上|あ}げてくださいませんか？'
         },
         {
           prompt: {
-            vi: 'Nếu có quyển sách nào hay thì cho tôi mượn nhé.',
-            en: 'If you have an interesting book, please lend it to me.'
+            vi: 'Anh/Chị nói chậm hơn một chút được không ạ? (dùng くださいませんか)',
+            en: 'Could you please speak a little more slowly? (use くださいませんか)'
           },
-          ja: 'おもしろい {本|ほん}が あったら、{貸|か}して ください。'
+          ja: 'もう{少|すこ}しゆっくり{話|はな}してくださいませんか？'
         }
       ]
     },
     {
-      pattern: 'N に V-て あげます (commemorative)',
+      pattern: 'N に V',
       items: [
         {
           prompt: {
             vi: 'Tôi tặng đĩa làm quà cưới.',
             en: "I'll give a plate as a wedding present."
           },
-          ja: '{結|けっ}{婚|こん}の お{祝|いわ}いに {皿|さら}を あげます。'
+          ja: '{結|けっ}{婚|こん}のお{祝|いわ}いに{皿|さら}をあげます。'
         },
         {
           prompt: {
             vi: 'Cả lớp chụp ảnh chung làm kỷ niệm tốt nghiệp.',
             en: 'We all took a photo together as a memento of our graduation.'
           },
-          ja: '{卒|そつ}{業|ぎょう}の {記|き}{念|ねん}に みんなで {写|しゃ}{真|しん}を {撮|と}りました。'
+          ja: '{卒|そつ}{業|ぎょう}の{記|き}{念|ねん}にみんなで{写|しゃ}{真|しん}を{撮|と}りました。'
         }
       ]
     }
@@ -86,14 +86,14 @@ export const n4Lesson41SentenceWriting: LessonSentenceWriting<Bilingual> = {
         vi: 'Chúc mừng đám cưới.',
         en: 'Congratulations on your marriage.'
       },
-      ja: '{結|けっ}{婚|こん} おめでとう ございます。'
+      ja: 'ご{結|けっ}{婚|こん}おめでとうございます。'
     },
     {
       prompt: {
         vi: 'Chúc hai người hạnh phúc.',
         en: 'I wish you both every happiness.'
       },
-      ja: 'どうぞ お{幸|しあわ}せに。'
+      ja: 'どうぞお{幸|しあわ}せに。'
     }
   ]
 };

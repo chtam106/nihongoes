@@ -11,7 +11,10 @@ import { sentenceReading, wordReading } from '@/utils/spoken-reading.ts';
  */
 const CONVERTED: Partial<Record<CourseLevel, readonly number[]>> = {
   n5: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25],
-  n4: [26, 27, 28, 29, 30, 31, 32, 33]
+  n4: [
+    26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49,
+    50
+  ]
 };
 
 /** Kana and full-width Japanese punctuation: what the furigana of a spoken text must spell. */
@@ -22,7 +25,7 @@ const SPOKEN_KANA = /^[ぁ-ゖァ-ヺー、。？！・「」…]+$/u;
  * reply of a `N ですか` point, alone or before いいですね or the next question.
  */
 const ECHO =
-  /(?:^|……|「|」)(?:京都|お花見|テニス|写真|ハワイ|大阪|ビール|デパート|花屋|電池|猫|庭|郵便局|アジアストア|ATM|ナンプラー|田中さん|トイレ)ですか。/g;
+  /(?:^|……|「|」)(?:京都|お花見|テニス|写真|ハワイ|大阪|ビール|デパート|花屋|電池|猫|庭|郵便局|アジアストア|ATM|ナンプラー|田中さん|トイレ|２位|１０日間)ですか。/g;
 
 type Spoken = { text: RubyText; reading: string };
 

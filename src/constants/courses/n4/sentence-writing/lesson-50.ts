@@ -4,21 +4,21 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson50SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'お/ご 〜 します (kenjougo I)',
+      pattern: 'お／ご ～ します (kenjougo I)',
       items: [
         {
           prompt: {
             vi: 'Trước hết, tôi sẽ giải thích lịch hôm nay.',
             en: "First, I will explain today's schedule. (humble)"
           },
-          ja: '{初|はじ}めに、きょうの スケジュールを ご{説|せつ}{明|めい}します。'
+          ja: '{初|はじ}めに、きょうのスケジュールをご{説|せつ}{明|めい}します。'
         },
         {
           prompt: {
-            vi: 'Tôi mang cà phê đến cho anh nhé?',
+            vi: 'Tôi mang cà phê đến cho anh/chị nhé?',
             en: 'Shall I bring you some coffee? (humble)'
           },
-          ja: 'コーヒーを お{持|も}ち しましょうか。'
+          ja: 'コーヒーをお{持|も}ちしましょうか？'
         }
       ]
     },
@@ -27,22 +27,22 @@ export const n4Lesson50SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Ngày mai 3 giờ tôi sẽ đến chỗ anh.',
+            vi: '3 giờ ngày mai tôi sẽ đến chỗ anh/chị ạ.',
             en: 'I will visit your place at 3:00 tomorrow. (humble)'
           },
-          ja: 'あした ３{時|じ}に そちらへ {伺|うかが}います。'
+          ja: 'あした{３|さん}{時|じ}にそちらへ{伺|うかが}います。'
         },
         {
           prompt: {
             vi: 'Tôi xem tài liệu này được không ạ?',
             en: 'May I look at these materials? (humble)'
           },
-          ja: 'この {資|し}{料|りょう}を {拝|はい}{見|けん}しても よろしいですか。'
+          ja: 'この{資|し}{料|りょう}を{拝|はい}{見|けん}してもよろしいですか？'
         }
       ]
     },
     {
-      pattern: 'Kenjougo II ({参|まい}る, {申|もう}す, いたす, おります)',
+      pattern: 'Kenjougo II ({参|まい}ります / {申|もう}します / いたします / おります)',
 
       items: [
         {
@@ -50,14 +50,14 @@ export const n4Lesson50SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Rất hân hạnh. Tôi tên là Tanaka.',
             en: 'Nice to meet you. My name is Tanaka. (humble)'
           },
-          ja: '{初|はじ}めまして。{田|た}{中|なか}と {申|もう}します。'
+          ja: '{初|はじ}めまして。{田|た}{中|なか}と{申|もう}します。'
         },
         {
           prompt: {
             vi: 'Bây giờ tôi xin đến công ty.',
             en: 'I am going to the office now. (humble)'
           },
-          ja: 'これから {会|かい}{社|しゃ}へ {参|まい}ります。'
+          ja: 'これから{会|かい}{社|しゃ}へ{参|まい}ります。'
         }
       ]
     }
@@ -65,10 +65,10 @@ export const n4Lesson50SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Anh chị có khỏe không ạ?',
+        vi: 'Anh/Chị có khỏe không ạ? (kính ngữ)',
         en: 'How are you? (respectful)'
       },
-      ja: 'お{元|げん}{気|き}で いらっしゃいますか。'
+      ja: 'お{元|げん}{気|き}でいらっしゃいますか？'
     }
   ]
 };
