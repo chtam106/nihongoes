@@ -328,6 +328,10 @@ const lookAlikesB = [
   b(
     '怖 và 慣 (Bài 36) đều có 忄 (trái tim) ở bên trái.',
     '怖 and 慣 (Unit 36) both have 忄 (heart) on the left.'
+  ),
+  b(
+    '失 gần giống bên trái của 知 (Bài 16) và 短 (Bài 13), nhưng nét dài ở giữa của 失 nhô lên trên nét ngang đầu tiên.',
+    '失 is close to the left side of 知 (Unit 16) and 短 (Unit 13), but its long middle stroke sticks out above the first horizontal line.'
   )
 ];
 
@@ -819,7 +823,8 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.science],
     extraWords: [
       w('{教|きょう}{科|か}{書|しょ}', 'sách giáo khoa', 'textbook'),
-      w('{内|ない}{科|か}', 'khoa nội', 'internal medicine')
+      w('{内|ない}{科|か}', 'khoa nội', 'internal medicine'),
+      w('{科|か}{学|がく}{者|しゃ}', 'nhà khoa học', 'scientist')
     ]
   },
   {

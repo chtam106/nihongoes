@@ -62,7 +62,7 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.exam, words.problem, words.answer],
     notes: [
       b(
-        '試験 có âm Hán-Việt là "thí nghiệm", nhưng trong tiếng Nhật, từ này nghĩa là bài thi, kỳ thi. Có bài thi là 試験があります.',
+        '試験 là bài thi, kỳ thi, không phải thí nghiệm: 試 là thử, 験 là kiểm chứng. Có bài thi là 試験があります.',
         '試験 is an exam: 試 means to try and 験 to check. To have an exam is 試験があります.'
       ),
       b(
@@ -110,8 +110,8 @@ const bodyTable: SummaryTable<Bilingual> = {
   ],
   notes: [
     b(
-      'Nói ai đó có mắt, tai, chân thế nào thì dùng は và が: 象は耳が大きいです (voi có đôi tai to).',
-      'To say what eyes, ears or legs are like, use は and が: 象は耳が大きいです (elephants have big ears).'
+      'Nói ai đó có mắt, tai, chân thế nào thì dùng は và が: 象は耳が大きいです (voi có đôi tai to; 象 đọc là ぞう).',
+      'To say what eyes, ears or legs are like, use は and が: 象は耳が大きいです (elephants have big ears; 象 is read ぞう).'
     )
   ]
 };
@@ -160,10 +160,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{弟|おとうと}は{毎|まい}{晩|ばん}{遅|おそ}くまで__{試|し}{験|けん}__の{勉|べん}{強|きょう}をしています。',
+      ja: '{弟|おとうと}は{毎|まい}{晩|ばん}{１１|じゅういち}{時|じ}まで__{試|し}{験|けん}__の{勉|べん}{強|きょう}をしています。',
       meaning: b(
-        'Tối nào em trai tôi cũng học thi đến khuya.',
-        'My younger brother studies for his exams until late every night.'
+        'Tối nào em trai tôi cũng học thi đến 11 giờ.',
+        'My younger brother studies for his exams until 11 every night.'
       )
     }
   ],
@@ -223,8 +223,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.start, words.collect],
     notes: [
       b(
-        'Hai từ này đi với を: 会議を始めます (bắt đầu cuộc họp), 切手を集めます (sưu tầm tem). Trái nghĩa của 始 là 終: 始めます là bắt đầu một việc, 終わります là việc đó kết thúc.',
-        'Both take を: 会議を始めます (to start a meeting), 切手を集めます (to collect stamps). The opposite of 始 is 終: 始めます is to start something, 終わります is when it ends.'
+        'Hai từ này đi với を: 会議を始めます (bắt đầu cuộc họp; 会議 đọc là かいぎ), 切手を集めます (sưu tầm tem). Trái nghĩa của 始 là 終: 始めます là bắt đầu một việc, 終わります là việc đó kết thúc.',
+        'Both take を: 会議を始めます (to start a meeting; 会議 is read かいぎ), 切手を集めます (to collect stamps). The opposite of 始 is 終: 始めます is to start something, 終わります is when it ends.'
       ),
       b(
         'Để dễ nhớ: ngày xưa 集 vẽ những con chim đậu lại trên một cái cây (木).',
@@ -237,8 +237,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.research, words.researcher],
     notes: [
       b(
-        '研究 + します là động từ, 研究 + 者 (người, như trong 医者) là người làm việc đó. Điều được nghiên cứu đi với を: 経済を研究します.',
-        '研究 + します is the verb, and 研究 + 者 (person, as in 医者) is someone who does it. What you study takes を: 経済を研究します.'
+        '研究 + します là động từ, 研究 + 者 (người, như trong 医者) là người làm việc đó. Điều được nghiên cứu đi với を: 経済を研究します (nghiên cứu kinh tế; 経済 đọc là けいざい).',
+        '研究 + します is the verb, and 研究 + 者 (person, as in 医者) is someone who does it. What you study takes を: 経済を研究します (to research the economy; 経済 is read けいざい).'
       )
     ]
   },
@@ -350,7 +350,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('中川'),
-      ja: 'うちに{自|じ}{転|てん}{車|しゃ}が__{何|なん}{台|だい}__ありますか？',
+      ja: '{先|せん}{生|せい}のうちに{自|じ}{転|てん}{車|しゃ}が__{何|なん}{台|だい}__ありますか？',
       meaning: b('Nhà thầy có mấy chiếc xe đạp ạ?', 'How many bicycles do you have at home?')
     },
     {
@@ -785,7 +785,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'ĐÀI',
     meanings: [meaningChoice.stand, b('đơn vị đếm máy, xe', 'counter for machines and vehicles')],
     kun: [],
-    on: ['だい'],
+    on: ['だい', 'たい'],
     words: [words.counter, words.twoMachines, words.threeMachines],
     extraWords: [
       w('{台|だい}{所|どころ}', 'nhà bếp', 'kitchen'),

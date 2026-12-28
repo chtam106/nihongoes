@@ -181,8 +181,8 @@ const lookAlikesA = [
     '神 and 社 (Unit 3) have the same left side. The right side of 神 is 日 with a long vertical line through it.'
   ),
   b(
-    '園, 国 (Bài 3) và 図 (Bài 17) đều có khung vuông bao quanh. Bên trong 園, phần trên cùng là 土.',
-    '園, 国 (Unit 3) and 図 (Unit 17) are all closed in by a square frame. Inside 園, the part at the top is 土.'
+    '園, 国 (Bài 3) và 図 (Bài 17) đều có khung vuông bao quanh. Phần bên trong của 園 cũng có trong 遠 (Bài 26), trên cùng là 土.',
+    '園, 国 (Unit 3) and 図 (Unit 17) are all closed in by a square frame. The inside of 園 is also in 遠 (Unit 26), with 土 at the top.'
   ),
   b(
     '将 và 付 (Bài 29) có phần cuối bên phải giống nhau. Bên trái của 将 là một nét dọc dài với hai nét ngắn.',
@@ -328,8 +328,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.novel, words.find, words.late, words.wayBack, words.perMonth],
     notes: [
       b(
-        '見つけます là đã tìm ra. Khi còn đang đi tìm thì dùng 探します.',
-        '見つけます means you have found it. While you are still looking, use 探します.'
+        '見つけます là đã tìm ra. Khi còn đang đi tìm thì dùng 探します (さがします).',
+        '見つけます means you have found it. While you are still looking, use 探します (さがします).'
       ),
       b(
         '遅い có hai nghĩa: chậm (足が遅いです) và muộn (時間が遅いです). Chữ 遅 đọc là おく trong 遅れます (Bài 26).',

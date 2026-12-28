@@ -178,8 +178,8 @@ const lookAlikesA = [
     '空, 窓 (Unit 20) and 究 (Unit 24) have the same top. The bottom of 窓 has 心, that of 究 is 九 (Unit 2), and that of 空 is two horizontal lines joined by a vertical one.'
   ),
   b(
-    '夕 nằm trong nhiều chữ đã biết: 外 (Bài 8) có 夕 ở bên trái, 名 (Bài 14) có 夕 ở trên, 多 (Bài 13) là hai chữ 夕.',
-    '夕 is part of several kanji you know: 外 (Unit 8) has it on the left, 名 (Unit 14) on top, and 多 (Unit 13) is 夕 twice.'
+    '夕 nằm trong nhiều chữ đã biết: 外 (Bài 8) có 夕 ở bên trái, 名 (Bài 14) có 夕 ở trên, 多 (Bài 13) là hai chữ 夕. 夕 cũng rất giống chữ katakana タ (ta), nhưng trong 夕方 nó là kanji, đọc là ゆう.',
+    '夕 is part of several kanji you know: 外 (Unit 8) has it on the left, 名 (Unit 14) on top, and 多 (Unit 13) is 夕 twice. 夕 also looks very much like the katakana タ (ta), but in 夕方 it is a kanji, read ゆう.'
   ),
   b(
     '星 là 日 (Bài 1) ở trên và 生 (Bài 3) ở dưới. 早 (Bài 13) cũng có 日 ở trên.',
@@ -208,7 +208,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     {
       ja: '{田舎|いなか}では__{星|ほし}__がたくさん{見|み}えますが、{東|とう}{京|きょう}ではあまり{見|み}えません。',
       meaning: b(
-        'Ở quê thì nhìn thấy nhiều sao, nhưng ở Tokyo thì ít khi thấy.',
+        'Ở quê thì nhìn thấy nhiều sao, nhưng ở Tokyo thì không thấy được mấy.',
         'You can see a lot of stars in the country, but not many in Tokyo.'
       )
     }
@@ -295,8 +295,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         '練習, 予習 and 復習 (Unit 30) all have 習 (しゅう). 練習 is doing something again and again to get good at it: ピアノを練習します.'
       ),
       b(
-        '勝ちます đi với に: 試合に勝ちます (thắng trận đấu). Trái nghĩa là 負けます (thua).',
-        '勝ちます takes に: 試合に勝ちます (win a match). The opposite is 負けます (to lose).'
+        '勝ちます đi với に: 試合に勝ちます (thắng trận đấu). Trái nghĩa là 負けます (まけます, thua).',
+        '勝ちます takes に: 試合に勝ちます (win a match). The opposite is 負けます (まけます, to lose).'
       ),
       b(
         '運動 là 運 (Bài 18) + 動 (Bài 16). 運動します là vận động cơ thể, chơi thể thao cho khỏe.',
@@ -331,8 +331,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         '調 (Unit 29) is ちょう in 調子 and しら in 調べます. Common phrases: 体の調子 (how your body feels), 車の調子 (how the car is running).'
       ),
       b(
-        '国際 đứng ngay trước danh từ, không cần の: 国際電話, 国際結婚 (kết hôn giữa hai người khác quốc tịch).',
-        '国際 comes right before a noun, with no の: 国際電話, 国際結婚 (marriage between people of two countries).'
+        '国際 đứng ngay trước danh từ, không cần の: 国際電話, 国際結婚 (こくさいけっこん, kết hôn giữa hai người khác quốc tịch).',
+        '国際 comes right before a noun, with no の: 国際電話, 国際結婚 (こくさいけっこん, marriage between people of two countries).'
       )
     ]
   }
@@ -605,6 +605,13 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     choices: ['ゆうがた', 'ゆうほう', 'ゆうかた'],
     answer: 'ゆうがた',
     word: words.evening
+  },
+  {
+    ja: 'お{金|かね}は__十分に__あります。',
+    meaning: b('Tiền thì có đủ.', 'There is enough money.'),
+    choices: ['じゅっぷんに', 'じゅうぶんに', 'じゅうふんに'],
+    answer: 'じゅうぶんに',
+    word: w('{十|じゅう}{分|ぶん}に', 'đủ, đầy đủ (trước động từ)', 'enough (before a verb)')
   },
   {
     ja: '{日|に}{本|ほん}の__経済__を{勉|べん}{強|きょう}しています。',

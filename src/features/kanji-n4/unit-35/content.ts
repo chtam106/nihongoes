@@ -294,8 +294,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.change, words.exchange],
     notes: [
       b(
-        'Hai chữ 変 và 換 ở đây đều đọc là か. 変わります đi với が: thứ gì đó tự đổi khác. 換えます đi với を: đưa một thứ để lấy thứ khác.',
-        '変 and 換 are both read か here. 変わります takes が: something becomes different. 換えます takes を: you give one thing for another.'
+        'Hai chữ 変 và 換 ở đây đều đọc là か. 変わります đi với が: thứ gì đó tự đổi khác. 換えます đi với を: đưa một thứ để lấy thứ khác, như 円をドルに換えます (đổi yên sang đô la).',
+        '変 and 換 are both read か here. 変わります takes が: something becomes different. 換えます takes を: you give one thing for another, as in 円をドルに換えます (to change yen into dollars).'
       )
     ]
   },
@@ -612,6 +612,13 @@ const readingQuestions: TaskQuestion<Bilingual>[] = [
     answer: 'あつい',
     word: words.hot,
     why: b('Tôi muốn uống trà nóng.', "I'd like to drink hot tea.")
+  },
+  {
+    ja: '__夜行__バスで{大|おお}{阪|さか}へ{行|い}きました。',
+    choices: ['よるこう', 'やこう', 'よるいき'],
+    answer: 'やこう',
+    word: words.nightBus,
+    why: b('Tôi đã đi Osaka bằng xe buýt đêm.', 'I went to Osaka by overnight bus.')
   }
 ];
 
@@ -953,7 +960,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.change],
     extraWords: [
       w('{変|か}えます', 'đổi, thay đổi (giờ hẹn, địa chỉ, ...)', 'to change (a time, an address)'),
-      w('{大|たい}{変|へん}[な]', 'vất vả, khó khăn', 'hard, tough')
+      w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough')
     ]
   },
   {

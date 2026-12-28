@@ -92,15 +92,15 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.know],
     notes: [
       b(
-        'ご存じです là kính ngữ (尊敬語) của 知っています. Chỉ dùng khi nói về người nghe hoặc người mình kính trọng: 先生はご存じですか.',
-        'ご存じです is the respectful form (尊敬語) of 知っています. Use it only for the listener or someone you respect: 先生はご存じですか.'
+        'ご存じです là kính ngữ (尊敬語, そんけいご) của 知っています. Chỉ dùng khi nói về người nghe hoặc người mình kính trọng: 先生はご存じですか.',
+        'ご存じです is the respectful form (尊敬語, そんけいご) of 知っています. Use it only for the listener or someone you respect: 先生はご存じですか.'
       ),
       b(
         'Không dùng cho mình. Khi được hỏi ご存じですか, trả lời はい、知っています.',
         'Never use it for yourself. When asked ご存じですか, answer はい、知っています.'
       ),
       b(
-        'Viết じ, không viết ます: ご存じ không chia như động từ mà đi với です.',
+        'ご存じ đi với です, không đi với ます, vì nó không chia như động từ.',
         'It takes です, not ます: ご存じ does not change like a verb.'
       )
     ]
@@ -138,8 +138,8 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.class],
     notes: [
       b(
-        '組 đọc là くみ. Số lớp đứng ngay trước nó: ２組 (にくみ), ３組 (さんくみ), riêng １組 còn đọc là いっくみ.',
-        '組 is read くみ. The number of the class comes right before it: ２組 (にくみ), ３組 (さんくみ), and １組 is also read いっくみ.'
+        '組 đọc là くみ. Số lớp đứng ngay trước nó: ２組 (にくみ), ３組 (さんくみ). １組 thường đọc là いちくみ, cũng có người đọc いっくみ.',
+        '組 is read くみ. The number of the class comes right before it: ２組 (にくみ), ３組 (さんくみ). １組 is usually いちくみ, though some people say いっくみ.'
       )
     ]
   }
@@ -420,7 +420,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('高橋'),
-      ja: 'お{疲|つか}れさまでした。',
+      ja: '__お{疲|つか}れさまでした__。',
       meaning: b('Chị vất vả rồi. Chị về nhé.', 'See you. Thanks for your hard work.')
     }
   ],
@@ -572,6 +572,16 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     why: b(
       'Khi nào đến ga thì anh/chị liên lạc nhé. Bên trái của 絡 là 糸.',
       'Please get in touch when you arrive at the station. The left of 絡 is 糸.'
+    )
+  },
+  {
+    ja: '{来|らい}{月|げつ}、{駅|えき}の{近|ちか}くに{引|ひ}っ（　　）しします。',
+    choices: ['起', '越', '走'],
+    answer: '越',
+    word: words.moveHouse,
+    why: b(
+      'Tháng sau tôi chuyển nhà đến gần ga. Cả ba chữ đều có 走.',
+      "I'm moving to a place near the station next month. All three kanji contain 走."
     )
   }
 ];

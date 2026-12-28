@@ -462,13 +462,13 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{駐|ちゅう}{車|しゃ}{場|じょう}の（　　）に{切|きっ}{符|ぷ}を{見|み}せました。',
+    ja: '{美|び}{術|じゅつ}{館|かん}の（　　）に{切|きっ}{符|ぷ}を{見|み}せました。',
     choices: ['係員', '半年', '彼女'],
     answer: '係員',
     word: words.staff,
     why: b(
-      'Tôi đã cho người phụ trách bãi đỗ xe xem vé.',
-      'I showed my ticket to the parking attendant.'
+      'Tôi đã cho người phụ trách ở bảo tàng mỹ thuật xem vé.',
+      'I showed my ticket to the attendant at the art museum.'
     )
   },
   {
@@ -510,7 +510,10 @@ const pairQuestions: TaskQuestion<Bilingual>[] = [
     choices: ['渡しました', '渡りました', '届きました'],
     answer: '渡しました',
     word: w('{渡|わた}しました', 'đã đưa', 'handed over'),
-    why: b('Tôi đã đưa quyển vở cho một người bạn.', 'I handed the notebook to a friend.')
+    why: b(
+      'Tôi đã đưa quyển vở cho một người bạn. Đưa một vật thì dùng 渡します.',
+      'I handed the notebook to a friend. Handing something over is 渡します.'
+    )
   },
   {
     ja: '{使|つか}ったお{皿|さら}を（　　）。',
@@ -528,8 +531,8 @@ const pairQuestions: TaskQuestion<Bilingual>[] = [
     answer: '渡りました',
     word: w('{渡|わた}りました', 'đã băng qua', 'crossed'),
     why: b(
-      'Đèn chuyển xanh rồi tôi mới sang đường.',
-      'I crossed the street after the light turned green.'
+      'Đèn chuyển xanh rồi tôi mới sang đường. Băng qua đường thì dùng 渡ります.',
+      'I crossed the street after the light turned green. Crossing is 渡ります.'
     )
   }
 ];
@@ -907,8 +910,8 @@ const unit46Content: Unit46Content<Bilingual> = {
   picture: {
     gardenCaption: b('Một ngày nắng ngoài vườn', 'A sunny day in the garden'),
     gardenNote: b(
-      'Nhìn tranh từ trái sang phải: áo khô dưới nắng, người đàn ông nướng cá, hai chị em bàn chuyện với nhau, còn ngoài cổng thì hàng vừa đến.',
-      'From left to right: shirts are drying in the sun, a man is grilling fish, two sisters are talking something over, and a parcel has just arrived at the gate.'
+      'Nhìn tranh từ trái sang phải: áo và khăn đang khô dần dưới nắng, người đàn ông nướng cá, hai người bàn chuyện với nhau, còn ngoài cổng thì hàng vừa đến.',
+      'From left to right: a shirt and a towel are drying in the sun, a man is grilling fish, two people are talking something over, and a parcel has just arrived at the gate.'
     ),
     garden: [
       {
@@ -979,8 +982,8 @@ const unit46Content: Unit46Content<Bilingual> = {
     {
       title: b('Các cặp động từ', 'Verbs in pairs'),
       hint: taskHint(
-        'Chọn động từ đúng, để ý を hay が.',
-        'Choose the right verb, and watch for を or が.',
+        'Chọn động từ đúng, để ý trợ từ và danh từ đứng trước.',
+        'Choose the right verb, and watch the particle and the noun before it.',
         '46-A',
         '46-B'
       ),

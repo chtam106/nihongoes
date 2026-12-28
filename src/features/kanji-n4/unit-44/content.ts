@@ -79,7 +79,7 @@ const groupsA: WordGroup<Bilingual>[] = [
         'なおります is written with 治 (Unit 42) for an illness and with 直 (Unit 41) for a broken thing: かぜが治ります, 時計が直ります.'
       ),
       b(
-        '寝ます (Bài 16) là đi ngủ, nằm xuống giường. 眠ります là ngủ say. Nằm mà không ngủ được là 眠れません.',
+        '寝ます (Bài 16) là đi ngủ, nằm xuống giường. 眠ります là đã vào giấc, đang ngủ thật. Nằm mà không ngủ được là 眠れません.',
         '寝ます (Unit 16) is to go to bed. 眠ります is to be asleep. When you are in bed but cannot sleep, that is 眠れません.'
       )
     ]
@@ -360,7 +360,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     {
       ja: '{駅|えき}の{近|ちか}くのアパートは{高|たか}いです。{家|や}{賃|ちん}はここの__{２|に}{倍|ばい}__です。',
       meaning: b(
-        'Căn hộ gần ga thì đắt. Tiền thuê gấp đôi ở đây.',
+        'Căn hộ gần ga thì đắt. Tiền thuê ở đó gấp đôi ở đây.',
         'Apartments near the station are expensive. The rent is twice what it is here.'
       )
     }
@@ -456,6 +456,16 @@ const fillQuestions: TaskQuestion<Bilingual>[] = [
     answer: '起きました',
     word: w('{起|お}きました', 'đã xảy ra', 'happened'),
     why: b('Trên đường đã xảy ra tai nạn.', 'There was an accident on the road.')
+  },
+  {
+    ja: '（　　）{本|ほん}を{読|よ}んでいます。',
+    choices: ['暑い', '熱い', '厚い'],
+    answer: '厚い',
+    word: words.thick,
+    why: b(
+      'Tôi đang đọc một quyển sách dày. 暑い là trời nóng, 熱い là đồ vật nóng.',
+      'I am reading a thick book. 暑い is hot weather, 熱い is a hot thing.'
+    )
   }
 ];
 
@@ -494,10 +504,10 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: 'かぜが（　　）りました。',
-    choices: ['始', '治', '法'],
+    choices: ['始', '治', '直'],
     answer: '治',
     word: w('{治|なお}りました', 'đã khỏi (bệnh)', 'got well'),
-    why: b('Tôi khỏi cảm rồi.', 'My cold is gone.')
+    why: b('Tôi khỏi cảm rồi. 直 dùng cho đồ hỏng.', 'My cold is gone. 直 is for broken things.')
   }
 ];
 
@@ -569,11 +579,11 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
     word: words.thin
   },
   {
-    reading: 'ふと',
+    reading: 'あつ',
     after: 'い',
-    choices: ['太', '大', '犬', '天'],
-    answer: '太',
-    word: words.fat
+    choices: ['原', '厚', '県', '星'],
+    answer: '厚',
+    word: words.thick
   },
   {
     reading: 'ようしょく',
@@ -618,7 +628,7 @@ const meaningChoice = {
   cry: b('khóc', 'cry'),
   laugh: b('cười', 'laugh'),
   split: b('chia, vỡ', 'split, break'),
-  double: b('gấp lên', 'times, double'),
+  double: b('gấp đôi, gấp mấy lần', 'times, double'),
   face: b('khuôn mặt', 'face'),
   friend: b('bạn', 'friend'),
   fun: b('vui, dễ chịu', 'fun, ease'),
@@ -746,7 +756,10 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['くすり'],
     on: [],
     words: [words.medicine],
-    extraWords: [w('{薬|くすり}{屋|や}', 'hiệu thuốc', 'pharmacy')]
+    extraWords: [
+      w('{薬|くすり}{屋|や}', 'hiệu thuốc', 'pharmacy'),
+      w('{目|め}{薬|ぐすり}', 'thuốc nhỏ mắt', 'eye drops')
+    ]
   },
   {
     char: '洋',

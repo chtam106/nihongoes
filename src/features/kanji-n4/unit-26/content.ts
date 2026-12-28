@@ -103,8 +103,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         'To wear a hat is 帽子をかぶります. 子 is read し in 帽子.'
       ),
       b(
-        '横 chỉ phía bên trái hoặc bên phải: 銀行の横. 隣 cũng là bên cạnh, nhưng thường dùng cho hai thứ cùng loại, như hai ngôi nhà hoặc hai người.',
-        '横 is the left or right side of something: 銀行の横. 隣 is also "next to", but usually for two things of the same kind, such as two houses or two people.'
+        '横 chỉ phía bên trái hoặc bên phải: 銀行の横. 隣 (となり) cũng là bên cạnh, nhưng thường dùng cho hai thứ cùng loại, như hai ngôi nhà hoặc hai người.',
+        '横 is the left or right side of something: 銀行の横. 隣 (となり) is also "next to", but usually for two things of the same kind, such as two houses or two people.'
       )
     ]
   }
@@ -555,6 +555,16 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     choices: ['しやくしょ', 'いちやくしょ', 'しやくじょ'],
     answer: 'しやくしょ',
     word: words.cityHall
+  },
+  {
+    ja: '{先|せん}{週|しゅう}、__国会議事堂__を{見|けん}{学|がく}しました。',
+    meaning: b(
+      'Tuần trước tôi tham quan Tòa nhà Quốc hội.',
+      'I visited the National Diet Building last week.'
+    ),
+    choices: ['こくかいぎじどう', 'こっかいぎじどう', 'こっかいぎしどう'],
+    answer: 'こっかいぎじどう',
+    word: words.diet
   },
   {
     ja: 'この__場所__を{知|し}っていますか？',

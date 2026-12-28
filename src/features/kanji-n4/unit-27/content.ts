@@ -160,8 +160,8 @@ const lookAlikesA = [
     'The right side of 妹 (Unit 19) and 味 (Unit 20) looks much like 末 too. In 末 the top line is the longer one, in the other part it is the shorter one.'
   ),
   b(
-    '具 và 県 (Bài 25) đều có 目 (mắt) ở trên. Dưới 目, 具 có một nét ngang dài và hai nét xòe ra.',
-    '具 and 県 (Unit 25) both have 目 (eye) on top. Below it 具 has a long horizontal line and two strokes that spread out.'
+    '具 và 県 (Bài 25) đều có 目 (mắt) ở trên. Dưới 目, 具 có một nét ngang dài và hai nét xòe ra. Phần dưới của 員 (Bài 3) và 買 (Bài 9) là 貝, cũng gần giống 具 nhưng không có nét ngang dài đó.',
+    '具 and 県 (Unit 25) both have 目 (eye) on top. Below it 具 has a long horizontal line and two strokes that spread out. The bottom of 員 (Unit 3) and 買 (Unit 9) is 貝, which looks much like 具 but has no such long line.'
   ),
   b(
     '鳥 giống bên trái của 駅 (Bài 5) ở phần dưới, nhưng trên đầu có thêm một nét phẩy ngắn.',
@@ -261,8 +261,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         'Where you sit and what you climb both take に: いすに座ります, 山に登ります.'
       ),
       b(
-        '走ります đi với を khi nói chạy ở đâu, qua đâu: 公園を走ります.',
-        '走ります takes を for the place you run through: 公園を走ります.'
+        '走ります đi với を khi nói chạy ở đâu, qua đâu: 公園を走ります (chạy trong công viên; 公園 đọc là こうえん).',
+        '走ります takes を for the place you run through: 公園を走ります (to run in the park; 公園 is read こうえん).'
       )
     ]
   },

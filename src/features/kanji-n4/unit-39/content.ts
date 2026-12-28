@@ -261,7 +261,7 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.fall, words.die],
     notes: [
       b(
-        '倒れます dùng cho cây, tòa nhà bị đổ và cả người bị ngã. Nguyên nhân đi với で: 地震で倒れました.',
+        '倒れます dùng cho cây, tòa nhà bị đổ và cả người ngã gục xuống (vì ốm, vì mệt). Nguyên nhân đi với で: 地震で倒れました.',
         '倒れます is used for trees and buildings that fall, and for people who collapse. The cause takes で: 地震で倒れました.'
       ),
       b(
@@ -339,8 +339,8 @@ const lookAlikesB = [
     'The lower right of 死 is like the right side of 北 (Unit 15).'
   ),
   b(
-    '倒, 利 (Bài 14) và 別 (Bài 36) đều có hai nét dọc ở bên phải. Chỉ 倒 có hình người đứng ở bên trái.',
-    '倒, 利 (Unit 14) and 別 (Unit 36) all have two vertical strokes on the right. Only 倒 has a standing person on the left.'
+    'Dễ nhầm: 倒 và 側 (Bài 29) đều có hình người đứng ở bên trái và hai nét dọc ở bên phải. Phần giữa của 倒 giống phần dưới của 室 (Bài 20), của 側 là 貝. 利 (Bài 14) và 別 (Bài 36) cũng có hai nét dọc nhưng không có hình người.',
+    'Easy to mix up: 倒 and 側 (Unit 29) both have a standing person on the left and two vertical strokes on the right. The middle of 倒 is like the bottom of 室 (Unit 20), that of 側 is 貝. 利 (Unit 14) and 別 (Unit 36) have the two strokes too, but no person.'
   ),
   b(
     '途 và 送 (Bài 11) có nét kéo dài ở dưới giống nhau. Phần bên trong của 途 có mái nhọn giống 金 (Bài 1).',
@@ -470,13 +470,34 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
   },
   {
     ja: '{父|ちち}が{退|たい}{院|いん}して、（　　）しました。',
-    choices: ['安心', '注意', '散歩'],
+    choices: ['安心', '注意', '修理'],
     answer: '安心',
     word: w('{安|あん}{心|しん}しました', 'đã yên tâm', 'was relieved'),
     why: b(
       'Bố tôi ra viện rồi nên tôi yên tâm.',
       'My father left the hospital, and I was relieved.'
     )
+  },
+  {
+    ja: '{旅|りょ}{行|こう}（　　）途中で、お{金|かね}がなくなりました。',
+    choices: ['の', 'を', 'に'],
+    answer: 'の',
+    word: w(
+      '{旅|りょ}{行|こう}の{途|と}{中|ちゅう}で',
+      'giữa chuyến đi',
+      'in the middle of a trip'
+    ),
+    why: b(
+      'Giữa chuyến đi tôi hết tiền. Danh từ đi với の rồi đến 途中で.',
+      'I ran out of money in the middle of my trip. A noun takes の before 途中で.'
+    )
+  },
+  {
+    ja: '{犬|いぬ}が（　　）、とても{悲|かな}しいです。',
+    choices: ['死んで', '死にて', '死って'],
+    answer: '死んで',
+    word: w('{死|し}んで', 'chết (dạng て của 死にます)', 'dying (て form of 死にます)'),
+    why: b('Con chó của tôi chết nên tôi rất buồn.', 'My dog died, and I am very sad.')
   }
 ];
 

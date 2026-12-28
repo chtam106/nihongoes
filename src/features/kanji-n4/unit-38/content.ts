@@ -269,8 +269,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.difficult, words.unreasonable, words.dangerous],
     notes: [
       b(
-        '無 là "không có", 理 (Bài 15) là "lý lẽ": 無理な là quá mức hợp lý, quá sức. 無 cũng có trong 無料 (miễn phí): không mất 料, tức là tiền phí.',
-        '無 is "without" and 理 (Unit 15) is "reason", so 無理な is beyond what is reasonable. 無 is also in 無料 (free of charge): without 料, a fee.'
+        '無 là "không có", 理 (Bài 15) là "lý lẽ": 無理な là quá mức hợp lý, quá sức. 無 cũng có trong 無料 (むりょう, miễn phí): không mất 料, tức là tiền phí. Trái nghĩa là 有料 (ゆうりょう, phải trả tiền), vì 有 (Bài 14) là "có".',
+        '無 is "without" and 理 (Unit 15) is "reason", so 無理な is beyond what is reasonable. 無 is also in 無料 (むりょう, free of charge): without 料, a fee. The opposite is 有料 (ゆうりょう, not free), since 有 (Unit 14) means "to have".'
       ),
       b(
         '危 đọc là あぶ trong 危ない, đọc là き trong 危険 (Bài 33). Hai từ này nghĩa gần như nhau.',
@@ -311,8 +311,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         'In 散歩, 歩 (Unit 12) is read ぽ, not ある. The place you walk around takes を: 海岸を散歩します.'
       ),
       b(
-        '習慣 là 習 (quen dần do lặp lại, Bài 11) + 慣 trong 慣れます (Bài 36).',
-        '習慣 is 習 (to learn by repeating, Unit 11) + 慣 from 慣れます (Unit 36).'
+        '習慣 là 習 (học, tập, Bài 11) + 慣 (quen, trong 慣れます, Bài 36): việc tập nhiều thành quen.',
+        '習慣 is 習 (learn, practice, Unit 11) + 慣 (get used to, from 慣れます, Unit 36): what you practice until you are used to it.'
       )
     ]
   }
@@ -487,6 +487,16 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     why: b(
       'Tôi đã nói chuyện với thầy ở phòng nghiên cứu của trường đại học.',
       'I talked with my professor in his office at the university.'
+    )
+  },
+  {
+    ja: '{来|らい}{月|げつ}から、{会|かい}{議|ぎ}の{時|じ}{間|かん}が（　　）。',
+    choices: ['変えます', '変わります', '続けます'],
+    answer: '変わります',
+    word: w('{変|か}わります', 'thay đổi, khác đi', 'to change (by itself)'),
+    why: b(
+      'Từ tháng sau giờ họp sẽ thay đổi. Có が nên dùng 変わります.',
+      'The meeting time will change starting next month. With が it is 変わります.'
     )
   }
 ];

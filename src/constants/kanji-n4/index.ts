@@ -114,7 +114,7 @@ export const kanjiN4Units: readonly KanjiN4Unit<Bilingual>[] = [
     id: 'unit-29',
     number: 29,
     title: {
-      vi: 'Đồ để quên, giặt rửa và tra cứu',
+      vi: 'Đồ bỏ quên, giặt rửa và tra cứu',
       en: 'Lost things, washing and looking things up'
     },
     kanji: '番号袋忘落汚洗付覚調取辺側',

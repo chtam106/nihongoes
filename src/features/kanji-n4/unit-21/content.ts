@@ -253,7 +253,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{午|ご}{後|ご}__２{時|じ}に__{銀|ぎん}{行|こう}__の{前|まえ}で__{待|ま}って__いてください。',
+      ja: '__{午|ご}{後|ご}__{２|に}{時|じ}に__{銀|ぎん}{行|こう}__の{前|まえ}で__{待|ま}って__いてください。',
       meaning: b(
         'Hãy đợi tôi trước ngân hàng lúc 2 giờ chiều nhé.',
         'Please wait for me in front of the bank at 2 p.m.'
@@ -485,13 +485,7 @@ const partsC: ReviewPart<Bilingual>[] = [
       'Looks like 月 (moon), but gives no hint'
     ),
     kanji: '服',
-    words: [words.clothes],
-    notes: [
-      b(
-        'Trong 服, phần này trông giống chữ 月 (mặt trăng) nhưng không liên quan đến mặt trăng.',
-        'In 服 this part looks like 月 (moon), but it has nothing to do with the moon.'
-      )
-    ]
+    words: [words.clothes]
   },
   {
     glyph: '禾',
@@ -779,8 +773,8 @@ const partsE: ReviewPart<Bilingual>[] = [
   {
     glyph: '丁',
     sense: b(
-      'Đinh: trong 町, phần này chỉ gợi âm Hán-Việt (ĐINH), không gợi nghĩa',
-      'In 町 it hints only at a sound (ちょう), not at the meaning'
+      'Đinh: trong 町, phần này chỉ gợi âm ちょう (một cách đọc khác của 町), không gợi nghĩa',
+      'In 町 it hints only at a sound (ちょう, another reading of 町), not at the meaning'
     ),
     kanji: '町',
     words: [words.town]
@@ -804,8 +798,8 @@ const partsE: ReviewPart<Bilingual>[] = [
     words: [words.new, words.near],
     notes: [
       b(
-        'Trong 近, 斤 nằm trong phần bao và chỉ gợi âm Hán-Việt (CÂN, CẬN), không liên quan đến cái rìu.',
-        'In 近, 斤 sits inside the part that wraps around the left and bottom. It hints only at the sound きん and has nothing to do with an ax.'
+        'Trong 近, 斤 nằm trong phần bao và chỉ gợi âm きん (một cách đọc khác của 近), không liên quan đến cái rìu.',
+        'In 近, 斤 sits inside the part that wraps around the left and bottom. It hints only at the sound きん (another reading of 近) and has nothing to do with an ax.'
       )
     ]
   }
@@ -928,7 +922,7 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{夏|なつ}は、__{朝|あさ}__５{時|じ}ごろ__{明|あか}るく__なります。',
+      ja: '{夏|なつ}は、__{朝|あさ}__{５|ご}{時|じ}ごろ__{明|あか}るく__なります。',
       meaning: b(
         'Mùa hè, khoảng 5 giờ sáng là trời đã sáng.',
         'In summer it gets light at about 5 in the morning.'

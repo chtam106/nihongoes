@@ -149,8 +149,8 @@ const lookAlikesA = [
     'The easiest to mix up: 徒 and 待 (Unit 12) have the same left side. On the right, 徒 has 走 (Unit 27) and 待 has 寺 (Unit 37).'
   ),
   b(
-    '牛 và 午 (Bài 4): nét dọc của 牛 nhô lên trên nét ngang, còn nét dọc của 午 thì không.',
-    '牛 and 午 (Unit 4): the vertical line of 牛 sticks out above the top horizontal line, that of 午 does not.'
+    '牛 và 午 (Bài 4): nét dọc của 牛 nhô lên trên nét ngang, còn nét dọc của 午 thì không. 生 (trong 生徒) thì có thêm một nét ngang dài ở dưới cùng.',
+    '牛 and 午 (Unit 4): the vertical line of 牛 sticks out above the top horizontal line, that of 午 does not. 生 (in 生徒) has one more long horizontal line at the very bottom.'
   ),
   b(
     '君, 名 (Bài 14) và 右 (Bài 8) đều có 口 ở dưới. Phần trên của 君 có ba nét ngang, nét giữa dài nhất, và một nét phẩy dài.',

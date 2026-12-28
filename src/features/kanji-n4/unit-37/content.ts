@@ -466,6 +466,16 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
       'Thế vận hội được tổ chức bốn năm một lần.',
       'The Olympics are held once every four years.'
     )
+  },
+  {
+    ja: '{雨|あめ}の{日|ひ}に{歩|ある}いて、{靴|くつ}が（　　）。',
+    choices: ['汚しました', '汚れました', '行いました'],
+    answer: '汚れました',
+    word: w('{汚|よご}れました', 'đã bị bẩn', 'got dirty'),
+    why: b(
+      'Tôi đi bộ hôm trời mưa nên giày bị bẩn. Có が nên dùng 汚れます.',
+      'I walked on a rainy day and my shoes got dirty. With が it is 汚れます.'
+    )
   }
 ];
 
@@ -580,11 +590,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.rawMaterial
   },
   {
-    ja: '__金色__の{折|お}り{紙|がみ}で{星|ほし}を{作|つく}りました。',
-    meaning: b(
-      'Tôi đã gấp ngôi sao bằng giấy origami màu vàng kim.',
-      'I made a star out of gold origami paper.'
-    ),
+    ja: '__金色__の{紙|かみ}で{星|ほし}を{作|つく}りました。',
+    meaning: b('Tôi đã làm ngôi sao bằng giấy màu vàng kim.', 'I made a star out of gold paper.'),
     choices: ['かねいろ', 'きんいろ', 'ぎんいろ'],
     answer: 'きんいろ',
     word: words.golden
@@ -892,8 +899,8 @@ const unit37Content: Unit37Content<Bilingual> = {
     ],
     templeCaption: b('Một ngôi chùa bên ao', 'A temple by a pond'),
     templeNote: b(
-      'Tòa nhà màu vàng kim (金色) là chùa (お寺). Trước chùa có cái ao (池) với mấy hòn đá (石) ở giữa.',
-      'The golden (金色) building is a temple (お寺). In front of it is a pond (池) with some stones (石) in the middle.'
+      'Tòa nhà màu vàng kim là chùa (お寺). Trước chùa có cái ao (池), trong ao có mấy hòn đá (石).',
+      'The golden building is a temple (お寺). In front of it is a pond (池) with some stones (石) in it.'
     ),
     scenesCaption: b('Xuất khẩu, gọi, mời và nhắc nhở', 'Exporting, calling, inviting and warning'),
     scenes: [

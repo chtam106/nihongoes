@@ -155,8 +155,8 @@ const familyTable: SummaryTable<Bilingual> = {
 
 const lookAlikesA = [
   b(
-    '祝 và 祖 có bên trái giống 社 (Bài 3). Bên phải của 祝 là 兄 (Bài 19). Bên phải của 祖 là một khung cao chia ba ngăn, đứng trên một nét ngang dài.',
-    '祝 and 祖 have the left side of 社 (Unit 3). The right side of 祝 is 兄 (Unit 19). The right side of 祖 is a tall frame with three spaces, standing on a long line.'
+    '祝 và 祖 có bên trái giống 社 (Bài 3). Bên phải của 祝 là 兄 (Bài 19). Bên phải của 祖 giống hệt bên phải của 組 (Bài 34): một khung cao chia ba ngăn, đứng trên một nét ngang dài.',
+    '祝 and 祖 have the left side of 社 (Unit 3). The right side of 祝 is 兄 (Unit 19). The right side of 祖 is the same as that of 組 (Unit 34): a tall frame with three spaces, standing on a long line.'
   ),
   b(
     '娘, 妹 và 姉 (Bài 19) đều có 女 ở bên trái. Bên phải của 娘 giống phần dưới của 食 (Bài 7).',
@@ -455,14 +455,24 @@ const fillQuestions: TaskQuestion<Bilingual>[] = [
     answer: '作文',
     word: words.composition,
     why: b('Tôi đã viết bài văn có tên "Gia đình tôi".', 'I wrote an essay called "My Family".')
+  },
+  {
+    ja: '{古|ふる}い{皿|さら}を{新|あたら}しいの（　　）とりかえます。',
+    choices: ['と', 'を', 'が'],
+    answer: 'と',
+    word: w('{新|あたら}しいのととりかえます', 'thay bằng cái mới', 'to replace with a new one'),
+    why: b(
+      'Tôi thay cái đĩa cũ bằng cái mới. Thay bằng cái gì thì dùng と.',
+      'I replace the old plate with a new one. The new one takes と.'
+    )
   }
 ];
 
-/** The choices share a part: 礻, 女, 心, the roof, 直 or 日. */
+/** The choices share a part: 礻, 且, 女, 心, the roof, 直 or 日. */
 const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
   {
     ja: '（　　）{母|ぼ}は{９０歳|きゅうじゅっさい}です。',
-    choices: ['祝', '社', '祖'],
+    choices: ['祝', '組', '祖'],
     answer: '祖',
     word: words.grandmother,
     why: b('Bà tôi 90 tuổi.', 'My grandmother is 90.')
@@ -509,7 +519,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
 
 const readingTask: TaskQuestion<Bilingual>[] = [
   {
-    ja: '文__法__',
+    ja: '{文|ぶん}__法__',
     choices: ['ほう', 'ぽう', 'ぼう'],
     answer: 'ぽう',
     word: words.grammar,
@@ -782,6 +792,17 @@ const meaningQuiz: MeaningQuestion<Bilingual>[] = [
     ],
     answer: meaningChoice.dance,
     word: words.getWell
+  },
+  {
+    kanji: '産',
+    choices: [
+      meaningChoice.stand,
+      meaningChoice.produce,
+      meaningChoice.lodging,
+      meaningChoice.rare
+    ],
+    answer: meaningChoice.produce,
+    word: words.souvenir
   }
 ];
 
