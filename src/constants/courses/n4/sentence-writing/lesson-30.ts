@@ -42,7 +42,7 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'まだ + affirmative',
+      pattern: 'まだ ＋ affirmative',
       items: [
         {
           prompt: {
@@ -80,7 +80,7 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'Particle + も',
+      pattern: 'Particle ＋ も',
       items: [
         {
           prompt: {

@@ -129,14 +129,6 @@ export const n4Lesson27: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{家|いえ}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'ngôi nhà (căn nhà để ở, như trong: xây nhà, mua nhà, ...)',
-        en: 'house (the building you live in, as in building a house, buying a house, ...)'
-      }
-    },
-    {
       word: 'マンション',
       partOfSpeech: 'noun',
       meaning: {
@@ -205,8 +197,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: 'はっきり',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'rõ, rõ ràng (nhìn, nghe, nói)',
-        en: 'clearly (seeing, hearing, speaking)'
+        vi: 'rõ, rõ ràng (nhìn, nghe, nói, ...)',
+        en: 'clearly (seeing, hearing, speaking, ...)'
       }
     },
     {
@@ -237,16 +229,16 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{建|た}てます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xây dựng, xây (nhà)',
-        en: 'to build (a house)'
+        vi: 'xây dựng, xây (nhà, tòa nhà, ...)',
+        en: 'to build (a house, a building, ...)'
       }
     },
     {
       word: 'すばらしい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'tuyệt vời (ước mơ, tác phẩm, cảnh đẹp)',
-        en: 'wonderful (a dream, a work of art, a view)'
+        vi: 'tuyệt vời (ước mơ, tác phẩm, cảnh đẹp, ...)',
+        en: 'wonderful (a dream, a work of art, a view, ...)'
       }
     },
     {
@@ -294,8 +286,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: 'ポケット',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'pocket - túi (trên quần áo)',
-        en: 'pocket (on clothes)'
+        vi: 'pocket - túi (trên quần áo, cặp, ...)',
+        en: 'pocket (on clothes, a bag, ...)'
       }
     },
     {
@@ -311,8 +303,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{付|つ}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gắn, đính',
-        en: 'to attach'
+        vi: 'gắn, đính [ポケットを～: túi]',
+        en: 'to attach [ポケットを～: a pocket]'
       }
     },
     {
@@ -369,7 +361,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{何|なん}でもできますね。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/chị cái gì cũng làm được nhỉ.',
+        vi: 'Anh/Chị cái gì cũng làm được nhỉ.',
         en: "You can do anything, can't you?"
       }
     },
@@ -500,21 +492,21 @@ export const n4Lesson27: Lesson<Bilingual> = {
         {
           ja: 'トムさんは{漢|かん}{字|じ}が{書|か}けます。',
           meaning: {
-            vi: 'Anh Tom viết được chữ kanji. (nói gọn bằng một động từ)',
+            vi: 'Anh Tom viết được chữ Hán. (nói gọn bằng một động từ)',
             en: 'Tom can write kanji. (said with just one verb)'
           }
         },
         {
           ja: 'いいえ、{泳|およ}げません。',
           meaning: {
-            vi: 'Không, tôi không bơi được. (trả lời câu "Bạn có bơi được không?")',
+            vi: 'Không, tôi không bơi được. (trả lời câu "Anh/Chị có bơi được không?")',
             en: 'No, I can\'t swim. (answer to "Can you swim?")'
           }
         },
         {
           ja: '{泳|およ}げますか？',
           meaning: {
-            vi: 'Bạn có bơi được không?',
+            vi: 'Anh/Chị có bơi được không?',
             en: 'Can you swim?'
           }
         }
@@ -526,7 +518,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
           after: '。',
           distractors: ['きられます', 'きえます', 'きます'],
           meaning: {
-            vi: 'Anh Tanaka có thể đến dự bữa tiệc ngày mai.',
+            vi: 'Bữa tiệc ngày mai anh Tanaka đến dự được.',
             en: 'Mr. Tanaka can come to the party tomorrow.'
           }
         },
@@ -546,7 +538,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{読|よ}みません', '{読|よ}まれません', '{読|よ}めます'],
           meaning: {
-            vi: 'Bạn có đọc được báo tiếng Nhật không? - Không, tôi không đọc được.',
+            vi: 'Anh/Chị có đọc được báo tiếng Nhật không? - Không, tôi không đọc được.',
             en: "Can you read Japanese newspapers? - No, I can't."
           }
         }
@@ -806,7 +798,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
           before: '{鳥|とり}の{声|こえ}が',
           answer: '{聞|き}こえます',
           after: '。',
-          distractors: ['{聞|き}けます', '{聞|き}きます', '{聞|き}かれます'],
+          distractors: ['{聞|き}けます', '{聞|き}きます', '{聞|き}かせます'],
           meaning: {
             vi: 'Nghe thấy tiếng chim hót. (tự nhiên lọt vào tai)',
             en: 'You can hear birds singing. (the sound reaches your ears by itself)'
@@ -901,7 +893,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
         {
           ja: 'パンはもうすぐできます。',
           meaning: {
-            vi: 'Bánh mì sắp làm xong rồi.',
+            vi: 'Bánh mì sắp xong rồi.',
             en: 'The bread will be ready soon.'
           }
         }
@@ -918,10 +910,10 @@ export const n4Lesson27: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{晩|ばん}ごはんが',
-          answer: 'できました',
-          after: 'よ。',
-          distractors: ['できます', 'しました', 'なりました'],
+          before: '{晩|ばん}ごはん',
+          answer: 'が',
+          after: 'できましたよ。',
+          distractors: ['を', 'に', 'で'],
           meaning: {
             vi: 'Cơm tối xong rồi đấy.',
             en: 'Dinner is ready.'
@@ -1102,7 +1094,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
         {
           ja: 'ひらがなは{読|よ}めますが、{漢|かん}{字|じ}は{読|よ}めません。',
           meaning: {
-            vi: 'Hiragana thì tôi đọc được, còn kanji thì không.',
+            vi: 'Hiragana thì tôi đọc được, còn chữ Hán thì không.',
             en: "I can read hiragana, but I can't read kanji."
           }
         }
@@ -1119,10 +1111,10 @@ export const n4Lesson27: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{平|へい}{日|じつ}は{忙|いそが}しいですが、{週|しゅう}{末|まつ}',
-          answer: 'は',
-          after: '{暇|ひま}です。',
-          distractors: ['が', 'も', 'に'],
+          before: '{平|へい}{日|じつ}は{忙|いそが}しいですが、{週|しゅう}{末|まつ}は',
+          answer: '{暇|ひま}です',
+          after: '。',
+          distractors: ['{暇|ひま}じゃありません', '{忙|いそが}しいです', 'にぎやかです'],
           meaning: {
             vi: 'Ngày thường thì tôi bận, còn cuối tuần thì rảnh.',
             en: "I'm busy on weekdays, but I'm free on weekends."
@@ -1202,7 +1194,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
           after: '{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
           distractors: ['には', 'からは', 'へは'],
           meaning: {
-            vi: 'Ở chung cư này chỉ được nuôi mấy con như chim, cá nhỏ.',
+            vi: 'Ở chung cư này chỉ nuôi được mấy con như chim, cá nhỏ.',
             en: 'In this apartment building, you can only keep pets like birds and small fish.'
           }
         }
@@ -1234,7 +1226,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
         {
           ja: 'このマンションでは{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
           meaning: {
-            vi: 'Ở chung cư này chỉ được nuôi mấy con như chim, cá nhỏ.',
+            vi: 'Ở chung cư này chỉ nuôi được mấy con như chim, cá nhỏ.',
             en: 'In this apartment building, you can only keep pets like birds and small fish.'
           }
         }

@@ -15,7 +15,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh đi nhặt rác à? ...Vâng, tôi là tình nguyện viên mà.',
+            vi: 'Anh/Chị đi nhặt rác à? ...Vâng, tôi là tình nguyện viên mà.',
             en: "Are you going to pick up trash? ...Yes, I'm a volunteer. (use んです)"
           },
           ja: 'ごみを{拾|ひろ}いに{行|い}くんですか？……はい、ボランティアなんです。'
@@ -27,7 +27,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Nước nóng không chảy ra, anh liên lạc với công ty khí ga giúp tôi được không?',
+            vi: 'Nước nóng không chảy ra, anh/chị liên lạc với công ty khí ga giúp tôi được không?',
             en: "The hot water isn't coming out. Could you please contact the gas company for me?"
           },
           ja: 'お{湯|ゆ}が{出|で}ないんですが、ガス{会|がい}{社|しゃ}に{連|れん}{絡|らく}していただけませんか？'
@@ -46,14 +46,14 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh chỉ giúp tôi địa điểm trên bản đồ này được không? (dùng 地図で)',
+            vi: 'Anh/Chị chỉ giúp tôi địa điểm trên bản đồ này được không? (dùng 地図で)',
             en: 'Could you please show me the place on this map? (use 地図で)'
           },
           ja: 'この{地|ち}{図|ず}で{場|ば}{所|しょ}を{教|おし}えていただけませんか？'
         },
         {
           prompt: {
-            vi: 'Chai và lon thì anh mang đến chỗ để rác giúp tôi được không?',
+            vi: 'Chai và lon thì anh/chị mang đến chỗ để rác giúp tôi được không?',
             en: 'Could you please take the bottles and cans to the trash area for me? (make the bottles and cans the topic)'
           },
           ja: '{瓶|びん}と{缶|かん}はごみ{置|お}き{場|ば}へ{持|も}って{行|い}っていただけませんか？'
@@ -73,7 +73,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bản báo cáo này tôi phải làm thế nào? ...Anh mang trực tiếp đến văn phòng nhé.',
+            vi: 'Bản báo cáo này tôi phải làm thế nào? ...Anh/Chị mang trực tiếp đến văn phòng nhé.',
             en: 'What should I do with this report? ...Please take it directly to the office.'
           },
           ja: 'このレポートはどうしたらいいですか？……{事|じ}{務|む}{所|しょ}へ{直|ちょく}{接|せつ}{持|も}って{行|い}ってください。'
@@ -85,7 +85,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh có hiểu giọng Osaka không? ...Không, giọng Osaka thì tôi không hiểu.',
+            vi: 'Anh/Chị có hiểu giọng Osaka không? ...Không, giọng Osaka thì tôi không hiểu.',
             en: "Do you understand Osaka dialect? ...No, I don't understand Osaka dialect. (make it the topic in the answer)"
           },
           ja: '{大|おお}{阪|さか}{弁|べん}がわかりますか？……いいえ、{大|おお}{阪|さか}{弁|べん}はわかりません。'
@@ -103,7 +103,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Anh sao vậy? (thấy có vẻ khác thường, muốn nghe giải thích)',
+        vi: 'Anh/Chị sao vậy? (thấy có vẻ khác thường, muốn nghe giải thích)',
         en: "What's the matter? (the person seems different from usual and you want an explanation)"
       },
       ja: 'どうしたんですか？'

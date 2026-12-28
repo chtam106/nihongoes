@@ -373,8 +373,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
       word: '{違|ちが}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'không phải, sai rồi; khác nhau',
-        en: "that's not right, wrong; to be different"
+        vi: 'không phải, sai rồi',
+        en: "that's not right, wrong"
       }
     },
     {

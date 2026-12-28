@@ -631,7 +631,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
         {
           ja: 'この {本|ほん}は {漢|かん}{字|じ}を {覚|おぼ}えるのに {便|べん}{利|り}です。',
           meaning: {
-            vi: 'Cuốn sách này rất tiện để nhớ chữ kanji.',
+            vi: 'Cuốn sách này rất tiện để nhớ chữ Hán.',
             en: 'This book is handy for memorizing kanji.'
           }
         },

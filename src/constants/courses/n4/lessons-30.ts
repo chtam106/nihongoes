@@ -18,16 +18,16 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: 'はります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dán (giấy, áp phích)',
-        en: 'to put up, to stick (paper, a poster)'
+        vi: 'dán (giấy, áp phích, ...)',
+        en: 'to put up, to stick (paper, a poster, ...)'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'treo (lên tường, giá)',
-        en: 'to hang (on a wall, a rack)'
+        vi: 'treo (lên tường, lên giá, ...)',
+        en: 'to hang (on a wall, a rack, ...)'
       }
     },
     {
@@ -74,8 +74,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: 'しまいます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cất vào (tủ, ngăn kéo) [引き出しに～: cất vào ngăn kéo]',
-        en: 'to put away (in a closet, a drawer) [引き出しに～: to put in a drawer]'
+        vi: 'cất vào (tủ, ngăn kéo, ...) [引き出しに～: cất vào ngăn kéo]',
+        en: 'to put away (in a closet, a drawer, ...) [引き出しに～: to put in a drawer]'
       }
     },
     {
@@ -140,14 +140,6 @@ export const n4Lesson30: Lesson<Bilingual> = {
       meaning: {
         vi: 'dự định, kế hoạch',
         en: 'plan'
-      }
-    },
-    {
-      word: 'お{知|し}らせ',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'bản thông báo, tin thông báo',
-        en: 'notice, announcement'
       }
     },
     {
@@ -239,14 +231,6 @@ export const n4Lesson30: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{壁|かべ}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'tường',
-        en: 'wall'
-      }
-    },
-    {
       word: '{池|いけ}',
       partOfSpeech: 'noun',
       meaning: {
@@ -283,8 +267,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: '{隅|すみ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'góc (phòng)',
-        en: 'corner (of a room)'
+        vi: 'góc (phòng, bàn, ...)',
+        en: 'corner (of a room, a desk, ...)'
       }
     },
     {
@@ -379,8 +363,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: '{嫌|いや} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'khó chịu, không ưa, không muốn',
-        en: 'unpleasant; not liking, not wanting (something)'
+        vi: 'khó chịu, không muốn (trước một việc cụ thể)',
+        en: 'unpleasant; not wanting (a particular thing)'
       }
     },
     {
@@ -678,8 +662,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         en: 'Doing ahead of time, leaving as it is (V-ておきます)'
       },
       explanation: {
-        vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます. {窓|まど}を {開|あ}けて おきます cũng có thể là cứ để cửa sổ mở.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhác với V-て しまいます (bài 29): V-て しまいます nhấn mạnh làm cho xong hết, V-て おきます nhấn mạnh làm trước để chuẩn bị.\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.',
-        en: 'V-て おきます has three uses:\n- To finish something necessary before a certain time.\n- After using something, to do what is needed for the next time, or to deal with something for the time being.\n- To leave something in its present state, often in その ままに して おきます. {窓|まど}を {開|あ}けて おきます can also mean leaving the window open.\nV-て おきます is about the action you do in advance ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります is about the state after it is done ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nIt is also different from V-て しまいます (Lesson 29): V-て しまいます stresses getting something completely finished, and V-て おきます stresses doing it ahead of time to be ready.\nIn conversation, 〜て おきます is shortened to 〜ときます, and 〜で おきます to 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
+        vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます (để nguyên như thế) và この ままに して おきます (để nguyên thế này). {窓|まど}を {開|あ}けて おきます cũng có thể là cứ để cửa sổ mở.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhác với V-て しまいます (bài 29): V-て しまいます nhấn mạnh làm cho xong hết, V-て おきます nhấn mạnh làm trước để chuẩn bị.\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.',
+        en: 'V-て おきます has three uses:\n- To finish something necessary before a certain time.\n- After using something, to do what is needed for the next time, or to deal with something for the time being.\n- To leave something in its present state, often in その ままに して おきます (leave it as it is) and この ままに して おきます (leave it like this). {窓|まど}を {開|あ}けて おきます can also mean leaving the window open.\nV-て おきます is about the action you do in advance ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります is about the state after it is done ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nIt is also different from V-て しまいます (Lesson 29): V-て しまいます stresses getting something completely finished, and V-て おきます stresses doing it ahead of time to be ready.\nIn conversation, 〜て おきます is shortened to 〜ときます, and 〜で おきます to 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
       },
       examples: [
         {
@@ -738,7 +722,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'まだ + affirmative',
+      pattern: 'まだ ＋ affirmative',
       flashcardSentences: [
         {
           ja: '{子|こ}どもはまだ{寝|ね}ています。',
@@ -760,10 +744,10 @@ export const n4Lesson30: Lesson<Bilingual> = {
           }
         },
         {
-          before: '',
-          answer: 'まだ',
-          after: '{使|つか}っていますから、そのままにしておいてください。',
-          distractors: ['もう', 'また', 'あとで'],
+          before: 'まだ',
+          answer: '{使|つか}って',
+          after: 'いますから、そのままにしておいてください。',
+          distractors: ['{使|つか}いて', '{使|つか}った', '{使|つか}いって'],
           meaning: {
             vi: 'Tôi vẫn đang dùng nên cứ để nguyên đấy nhé.',
             en: "I'm still using them, so please leave them as they are."
@@ -851,7 +835,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
           after: 'をしています。」',
           distractors: ['や', 'と', 'も'],
           meaning: {
-            vi: 'Bạn chơi môn thể thao nào? - Tôi chơi mấy môn như quần vợt, bóng đá.',
+            vi: 'Anh/Chị chơi môn thể thao nào? - Tôi chơi mấy môn như quần vợt, bóng đá.',
             en: 'What sports do you play? - I play things like tennis and soccer.'
           }
         },
@@ -861,7 +845,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
           after: 'てんぷらとか……。」',
           distractors: ['など', 'も', 'は'],
           meaning: {
-            vi: 'Bạn nấu được món gì? - Mấy món như cà ri, tempura...',
+            vi: 'Anh/Chị nấu được món gì? - Mấy món như cà ri, tempura...',
             en: 'What dishes can you make? - Things like curry and tempura...'
           }
         },
@@ -898,7 +882,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
           {
             ja: 'どんなスポーツをしていますか？',
             meaning: {
-              vi: 'Bạn chơi môn thể thao nào?',
+              vi: 'Anh chơi môn thể thao nào?',
               en: 'What sports do you play?'
             },
             dialogueGroup: 'qa-30-4-1',
@@ -923,7 +907,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'Particle + も',
+      pattern: 'Particle ＋ も',
       flashcardSentences: [
         {
           ja: 'きのうはだれとも{話|はな}しませんでした。',

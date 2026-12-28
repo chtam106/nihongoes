@@ -8,14 +8,14 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Mệt rồi nhỉ. Nghỉ giải lao thôi.',
+            vi: 'Mệt rồi nhỉ. Nghỉ giải lao thôi. (nói thân mật)',
             en: "I'm tired, aren't you? Let's take a break. (casual)"
           },
           ja: '{疲|つか}れたね。{休|きゅう}{憩|けい}しよう。'
         },
         {
           prompt: {
-            vi: 'Muộn rồi, mình về thôi.',
+            vi: 'Muộn rồi, mình về thôi. (nói thân mật)',
             en: "It's late, so let's go home. (casual)"
           },
           ja: 'もう{遅|おそ}いから、{帰|かえ}ろう。'
@@ -27,14 +27,14 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi định dự kỳ thi đầu vào cao học.',
+            vi: 'Tôi định dự kỳ thi đầu vào cao học. (đang dự tính)',
             en: "I'm thinking of taking the graduate school entrance exam."
           },
           ja: '{大|だい}{学|がく}{院|いん}の{入|にゅう}{学|がく}{試|し}{験|けん}を{受|う}けようと{思|おも}っています。'
         },
         {
           prompt: {
-            vi: 'Kỳ nghỉ dài này tôi định đi suối nước nóng với gia đình.',
+            vi: 'Kỳ nghỉ dài này tôi định đi suối nước nóng với gia đình. (đang dự tính)',
             en: "I'm thinking of going to a hot spring with my family over the long holiday."
           },
           ja: '{連|れん}{休|きゅう}は{家|か}{族|ぞく}と{温|おん}{泉|せん}へ{行|い}こうと{思|おも}っています。'
@@ -42,18 +42,18 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-dictionary / V-ない + つもりです',
+      pattern: 'V-dictionary / V-ない ＋ つもりです',
       items: [
         {
           prompt: {
-            vi: 'Nghỉ hè tôi định về nước.',
+            vi: 'Nghỉ hè tôi định về nước. (đã quyết chắc)',
             en: 'I intend to go back to my home country for summer vacation.'
           },
           ja: '{夏|なつ}{休|やす}みは{国|くに}へ{帰|かえ}るつもりです。'
         },
         {
           prompt: {
-            vi: 'Hôm nay tôi định không làm thêm giờ.',
+            vi: 'Hôm nay tôi định không làm thêm giờ. (đã quyết chắc)',
             en: "I don't intend to work overtime today."
           },
           ja: '{今日|きょう}は{残|ざん}{業|ぎょう}しないつもりです。'
@@ -61,7 +61,7 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-dictionary / N の + {予|よ}{定|てい}です',
+      pattern: 'V-dictionary / N の ＋ {予|よ}{定|てい}です',
       items: [
         {
           prompt: {
@@ -121,7 +121,7 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Nghỉ một chút nhé?',
+        vi: 'Nghỉ một chút không? (nói thân mật)',
         en: 'Shall we rest a bit? (casual)'
       },
       ja: 'ちょっと{休|やす}まない？'

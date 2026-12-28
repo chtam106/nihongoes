@@ -67,8 +67,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{曇|くも}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trời nhiều mây, trở nên âm u',
-        en: 'to be cloudy, to cloud over'
+        vi: 'trời kéo mây, trở nên âm u',
+        en: 'to cloud over, to become cloudy'
       }
     },
     {
@@ -133,8 +133,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{十|じゅう}{分|ぶん} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đủ, đầy đủ (không thiếu gì)',
-        en: 'enough, sufficient (nothing is lacking)'
+        vi: 'đủ, đầy đủ [～な時間: đủ thời gian]',
+        en: 'enough, sufficient [～な時間: enough time]'
       }
     },
     {
@@ -392,7 +392,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{牡|おう}{牛|し}{座|ざ}',
+      word: '{牡|お}{牛|うし}{座|ざ}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'cung Kim Ngưu',
@@ -597,19 +597,19 @@ export const n4Lesson32: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'V-た / V-ない + ほうが いいです',
+      pattern: 'V-た / V-ない ＋ ほうが いいです',
       flashcardSentences: [
         {
           ja: '{早|はや}く{寝|ね}たほうがいいですよ。',
           meaning: {
-            vi: 'Bạn nên đi ngủ sớm.',
+            vi: 'Anh/Chị nên đi ngủ sớm.',
             en: 'You should go to bed early.'
           }
         },
         {
           ja: 'たばこを{吸|す}わないほうがいいですよ。',
           meaning: {
-            vi: 'Bạn không nên hút thuốc.',
+            vi: 'Anh/Chị không nên hút thuốc.',
             en: "You shouldn't smoke."
           }
         }
@@ -621,7 +621,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
           after: 'ほうがいいです。',
           distractors: ['します', 'して', 'しない'],
           meaning: {
-            vi: 'Bạn nên vận động mỗi ngày.',
+            vi: 'Anh/Chị nên vận động mỗi ngày.',
             en: 'You should exercise every day.'
           }
         },
@@ -631,17 +631,17 @@ export const n4Lesson32: Lesson<Bilingual> = {
           after: 'ほうがいいですよ。',
           distractors: ['{入|はい}った', '{入|はい}らなかった', '{入|はい}りない'],
           meaning: {
-            vi: 'Khi bị sốt thì bạn không nên tắm bồn.',
+            vi: 'Khi bị sốt thì anh/chị không nên tắm bồn.',
             en: "When you have a fever, you shouldn't take a bath."
           }
         },
         {
-          before: '「{風|か}{邪|ぜ}をひいたんです。」「じゃ、{早|はや}く{帰|かえ}った',
+          before: '「{風邪|かぜ}をひいたんです。」「じゃ、{早|はや}く{帰|かえ}った',
           answer: 'ほうがいいです',
           after: 'よ。」',
           distractors: ['ほうです', 'ことがいいです', 'ほうがほしいです'],
           meaning: {
-            vi: 'Tôi bị cảm rồi. - Vậy anh nên về sớm đi.',
+            vi: 'Tôi bị cảm rồi. - Vậy anh/chị nên về sớm đi.',
             en: "I've caught a cold. - Then you should go home early."
           }
         }
@@ -658,7 +658,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
         {
           ja: '{毎|まい}{日|にち}{運|うん}{動|どう}したほうがいいです。',
           meaning: {
-            vi: 'Bạn nên vận động mỗi ngày.',
+            vi: 'Anh/Chị nên vận động mỗi ngày.',
             en: 'You should exercise every day.'
           }
         },
@@ -689,7 +689,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'Plain form + でしょう',
+      pattern: 'Plain form ＋ でしょう',
       flashcardSentences: [
         {
           ja: 'あしたは{晴|は}れるでしょう。',
@@ -782,7 +782,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'Plain form + かもしれません',
+      pattern: 'Plain form ＋ かもしれません',
       flashcardSentences: [
         {
           ja: '{午|ご}{後|ご}は{雨|あめ}が{降|ふ}るかもしれません。',
@@ -818,13 +818,13 @@ export const n4Lesson32: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{夕|ゆう}{方|がた}から{雨|あめ}が{降|ふ}る',
-          answer: 'かもしれません',
-          after: '。',
-          distractors: ['でしょうか', 'ほうがいいです', 'つもりです'],
+          before: 'あしたは',
+          answer: '{寒|さむ}い',
+          after: 'かもしれません。',
+          distractors: ['{寒|さむ}いだ', '{寒|さむ}く', '{寒|さむ}いです'],
           meaning: {
-            vi: 'Có thể từ chiều tối trời sẽ mưa. (không chắc lắm)',
-            en: 'It might start raining in the early evening. (not very sure)'
+            vi: 'Ngày mai trời có thể sẽ lạnh.',
+            en: 'It might be cold tomorrow.'
           }
         }
       ],
@@ -871,7 +871,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-ます + ましょう',
+      pattern: 'V-ます ＋ ましょう',
       flashcardSentences: [
         {
           ja: 'じゃ、{私|わたし}が{調|しら}べましょう。',
@@ -949,7 +949,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'Quantifier + で',
+      pattern: 'Quantifier ＋ で',
       flashcardSentences: [
         {
           ja: 'この{仕|し}{事|ごと}は{１|いち}{時|じ}{間|かん}で{終|お}わります。',
@@ -961,13 +961,13 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{駅|えき}まで{３０分|さんじゅっぷん}',
-          answer: 'で',
+          before: '{駅|えき}まで',
+          answer: '{何|なん}{分|ぷん}で',
           after: '{行|い}けますか？',
-          distractors: ['に', 'を', 'が'],
+          distractors: ['{何|なん}{分|ぷん}に', '{何|なん}{分|ぷん}を', '{何|なん}{分|ぷん}が'],
           meaning: {
-            vi: '30 phút có đến được ga không?',
-            en: 'Can we get to the station in 30 minutes?'
+            vi: 'Mất mấy phút thì đến được ga?',
+            en: 'How many minutes will it take us to get to the station?'
           }
         },
         {
@@ -1042,7 +1042,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'なにか + Adj + こと',
+      pattern: 'なにか ＋ Adj ＋ こと',
       flashcardSentences: [
         {
           ja: '{何|なに}か{楽|たの}しいことがありましたか？',
@@ -1059,7 +1059,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
           after: 'ことがあるんですか？',
           distractors: ['の', 'だ', 'に'],
           meaning: {
-            vi: 'Bạn có chuyện gì lo lắng à?',
+            vi: 'Anh/Chị có chuyện gì lo lắng à?',
             en: 'Is something worrying you?'
           }
         },

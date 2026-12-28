@@ -6,7 +6,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
   id: 'lesson-36',
   number: 36,
   title: {
-    vi: 'Tôi đã đọc được chữ kanji rồi',
+    vi: 'Tôi đã đọc được chữ Hán rồi',
     en: 'I can read kanji now'
   },
   focus: {

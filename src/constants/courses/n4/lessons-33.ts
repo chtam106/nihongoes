@@ -127,14 +127,6 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{同|おな}じ',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'giống nhau, cùng một (同じ 本: cùng một cuốn sách)',
-        en: 'the same (同じ 本: the same book)'
-      }
-    },
-    {
       word: '{警|けい}{察|さつ}',
       partOfSpeech: 'noun',
       meaning: {
@@ -146,7 +138,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       word: '{席|せき}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chỗ ngồi, ghế ngồi',
+        vi: 'chỗ ngồi (trong lớp, trong phòng họp, trên tàu, ...)',
         en: 'seat'
       }
     },
@@ -243,15 +235,6 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{無|む}{料|りょう}',
-      partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'adjective',
-      meaning: {
-        vi: 'miễn phí',
-        en: 'free of charge'
-      }
-    },
-    {
       word: '{割|わり}{引|びき}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
@@ -283,8 +266,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'đang tuyển (người làm, học viên)',
-        en: 'now recruiting (workers, students)'
+        vi: 'đang tuyển (người làm, học viên, ...)',
+        en: 'now recruiting (workers, students, ...)'
       }
     },
     {
@@ -301,14 +284,6 @@ export const n4Lesson33: Lesson<Bilingual> = {
       meaning: {
         vi: '~ gì, ~ như thế nào (どういう 意味: nghĩa là gì)',
         en: 'what ~, what kind of ~ (どういう 意味ですか: what does it mean?)'
-      }
-    },
-    {
-      word: 'いくら',
-      partOfSpeech: 'adverb',
-      meaning: {
-        vi: 'dù ~ bao nhiêu đi nữa [いくら ～ても]',
-        en: 'no matter how much ~ [いくら ～ても]'
       }
     },
     {
@@ -350,14 +325,6 @@ export const n4Lesson33: Lesson<Bilingual> = {
       meaning: {
         vi: 'tiền phạt',
         en: 'fine (money you pay as a penalty)'
-      }
-    },
-    {
-      word: '{地|じ}{震|しん}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'động đất',
-        en: 'earthquake'
       }
     },
     {
@@ -413,8 +380,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
       word: '{相|あい}{手|て}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'đối phương (người mình nói chuyện, thi đấu cùng)',
-        en: 'the other person (someone you talk to or compete against)'
+        vi: 'đối phương (trong cuộc nói chuyện, trận đấu, ...)',
+        en: 'the other person (in a conversation, a match, ...)'
       }
     },
     {
@@ -436,7 +403,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{頑|がん}{張|ば}れ。',
+      word: '{頑|がん}{張|ば}れ！',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Cố lên!',
@@ -612,10 +579,10 @@ export const n4Lesson33: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{頑|がん}{張|ば}れ！',
+          ja: 'もっと{速|はや}く{走|はし}れ！',
           meaning: {
-            vi: 'Cố lên! (cổ vũ, nói thân mật)',
-            en: 'Come on! You can do it! (cheering someone on, casual)'
+            vi: 'Chạy nhanh nữa lên! (cổ vũ, nói thân mật)',
+            en: 'Run faster! (cheering someone on, casual)'
           }
         }
       ],
@@ -877,7 +844,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
           before: '{早|はや}く{勉|べん}{強|きょう}',
           answer: 'しなさい',
           after: '。',
-          distractors: ['しろなさい', 'するなさい', 'してなさい'],
+          distractors: ['しろなさい', 'するなさい', 'したなさい'],
           meaning: {
             vi: 'Mau học bài đi con.',
             en: 'Hurry up and study. (a parent to a child)'
@@ -897,7 +864,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
           before: '{野|や}{菜|さい}も',
           answer: '{食|た}べ',
           after: 'なさい。',
-          distractors: ['{食|た}べる', '{食|た}べて', '{食|た}べろ'],
+          distractors: ['{食|た}べる', '{食|た}べた', '{食|た}べろ'],
           meaning: {
             vi: 'Con ăn cả rau nữa đi.',
             en: 'Eat your vegetables too. (a parent to a child)'
@@ -984,7 +951,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'What it says, how it is read'
       },
       explanation: {
-        vi: 'Trợ từ と đứng sau nội dung được viết hoặc cách đọc, giống と trong ～と {言|い}います (bài 21).\n- Nơi chốn に ～と {書|か}いて あります: ở đâu có viết gì.\n- Chữ は ～と {読|よ}みます: chữ nào đọc là gì.\nỞ bài 30, N が {書|か}いて あります cho biết có N (tên, số...) được viết ở đó. Còn ～と {書|か}いて あります cho biết nguyên văn những gì được viết.',
+        vi: 'Trợ từ と đứng sau nội dung được viết hoặc cách đọc, giống と trong ～と {言|い}います (bài 21).\n- Nơi chốn に ～と {書|か}いて あります: ở đâu có viết gì.\n- Chữ は ～と {読|よ}みます: chữ nào đọc là gì.\nỞ bài 30, N が {書|か}いて あります cho biết có N (tên, số, ...) được viết ở đó. Còn ～と {書|か}いて あります cho biết nguyên văn những gì được viết.',
         en: 'The particle と comes after what is written or how it is read, like the と in ～と {言|い}います (Lesson 21).\n- Place に ～と {書|か}いて あります: it says ... at a place.\n- Word は ～と {読|よ}みます: a word is read ...\nIn Lesson 30, N が {書|か}いて あります told you that N (a name, a number, ...) is written there. ～と {書|か}いて あります gives the exact words that are written.'
       },
       examples: [
@@ -1052,7 +1019,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
           before: '「{立|たち}{入|いり}{禁|きん}{止|し}」は{入|はい}るな',
           answer: 'という',
           after: '{意|い}{味|み}です。',
-          distractors: ['と', 'といって', 'の'],
+          distractors: ['と', 'といって', 'とか'],
           meaning: {
             vi: '"立入禁止" nghĩa là cấm vào.',
             en: '"立入禁止" means "do not enter".'
@@ -1130,7 +1097,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '「～」/ Plain form + と {言|い}って いました',
+      pattern: '「～」/ Plain form ＋ と {言|い}って いました',
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんはあした{来|こ}られないと{言|い}っていました。',
@@ -1254,7 +1221,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '「～」/ Plain form + と {伝|つた}えて いただけませんか',
+      pattern: '「～」/ Plain form ＋ と {伝|つた}えて いただけませんか',
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{３|さん}{時|じ}からだと{伝|つた}えていただけませんか？',
@@ -1286,14 +1253,13 @@ export const n4Lesson33: Lesson<Bilingual> = {
           }
         },
         {
-          before:
-            '「{課|か}{長|ちょう}に{電|でん}{話|わ}があったと{伝|つた}えていただけませんか？」「わかりました。{伝|つた}えて',
-          answer: 'おきます',
-          after: '。」',
-          distractors: ['あります', 'しまいます', 'ください'],
+          before: '{課|か}{長|ちょう}に{電|でん}{話|わ}があったと',
+          answer: '{伝|つた}えて',
+          after: 'いただけませんか？',
+          distractors: ['{伝|つた}え', '{伝|つた}える', '{伝|つた}えた'],
           meaning: {
-            vi: 'Anh/Chị nhắn giúp tổ trưởng là có điện thoại gọi đến được không ạ? - Vâng, tôi sẽ nhắn lại.',
-            en: "Could you please tell the section chief that there was a phone call? - Certainly. I'll pass it on."
+            vi: 'Anh/Chị nhắn giúp tổ trưởng là có điện thoại gọi đến được không ạ?',
+            en: 'Could you please tell the section chief that there was a phone call?'
           }
         }
       ],
