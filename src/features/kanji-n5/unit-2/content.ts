@@ -42,6 +42,8 @@ export type Unit2Labels<T = string> = {
   noticeCaption: T;
   coinCaption: T;
   kanjiNumbersNote: T;
+  /** Column heads of the word table of page A. */
+  columnsA: T[];
   summary: T;
   summaryHint: T;
   /** Column heads of a place table: place, digits, kanji, reading. */
@@ -125,6 +127,7 @@ const labels: Unit2Labels<Bilingual> = {
     'Người Nhật thường viết số bằng chữ số Ả Rập (１, ２, ３). Còn số viết bằng kanji thì hay gặp ở những chỗ viết dọc (bảng giá của quán ăn, thông báo, thiệp mừng, tiểu thuyết) và trên tiền xu.',
     'Japanese people usually write numbers with Arabic numerals (１, ２, ３). Numbers in kanji are common in vertical writing (restaurant price lists, notices, greeting cards, novels) and on coins.'
   ),
+  columnsA: [b('Số', 'Number'), b('Tháng', 'Month'), b('Ngày', 'Day')],
   summary: b('Tóm tắt: ghép số lớn', 'Summary: building big numbers'),
   summaryHint: b(
     'Đọc số lớn theo từng hàng, từ hàng lớn nhất xuống. Hàng nào là 0 thì bỏ qua. Từ mười nghìn trở lên, đếm xem có mấy vạn rồi đọc số đó trước 万: 150.000 là 15 vạn, tức 十五万.',
