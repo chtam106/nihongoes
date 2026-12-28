@@ -162,7 +162,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{青|あお}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'màu xanh (danh từ)',
+        vi: 'màu xanh da trời (danh từ)',
         en: 'blue (noun)'
       }
     },
@@ -635,7 +635,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         {
           ja: '{説|せつ}{明|めい}{書|しょ}のとおりに、{家|か}{具|ぐ}を{組|く}み{立|た}てました。',
           meaning: {
-            vi: 'Tôi lắp đồ nội thất theo sách hướng dẫn.',
+            vi: 'Tôi đã lắp đồ nội thất theo đúng sách hướng dẫn.',
             en: 'I assembled the furniture according to the instruction manual.'
           }
         },

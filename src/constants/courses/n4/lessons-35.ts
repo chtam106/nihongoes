@@ -31,14 +31,6 @@ export const n4Lesson35: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{困|こま}ります',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'gặp khó khăn, lúng túng',
-        en: 'to be in trouble, to be at a loss'
-      }
-    },
-    {
       word: '{付|つ}けます',
       partOfSpeech: 'verb',
       meaning: {
@@ -401,10 +393,10 @@ export const n4Lesson35: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: '{JR|ジェーアール}の{電|でん}{車|しゃ}で{行|い}くか、{夜|や}{行|こう}バスで{行|い}くと{安|やす}いですよ。',
+          ja: '{JR|ジェーアール}の{電|でん}{車|しゃ}か{夜|や}{行|こう}バスで{行|い}けますよ。',
           meaning: {
-            vi: 'Anh có thể đi bằng tàu điện JR, hoặc đi bằng xe buýt đêm thì rẻ hơn.',
-            en: 'You can go by JR train, or you can take an overnight bus, which is cheap.'
+            vi: 'Anh đi bằng tàu điện JR hoặc xe buýt đêm đều được.',
+            en: 'You can go by JR train or by overnight bus.'
           }
         },
         {

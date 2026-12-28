@@ -23,14 +23,6 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{燃|も}えます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'cháy [rác ~]',
-        en: 'to burn [garbage ~]'
-      }
-    },
-    {
       word: '{亡|な}くなります',
       partOfSpeech: 'verb',
       meaning: {
@@ -161,14 +153,6 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{大|だい}{統|とう}{領|りょう}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'tổng thống',
-        en: 'president (of a country)'
-      }
-    },
-    {
       word: '～によると',
       partOfSpeech: 'expression',
       meaning: {
@@ -290,7 +274,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
           speakerId: 'hayashi',
           ja: 'えっ、{知|し}らないんですか？{最|さい}{近|きん}、{婚|こん}{約|やく}したそうですよ。',
           meaning: {
-            vi: 'Ô, anh không biết à. Gần đây nghe nói chị ấy mới đính hôn đấy.',
+            vi: 'Ô, anh không biết à? Nghe nói chị ấy mới đính hôn gần đây đấy.',
             en: "Oh, you didn't know? I hear she got engaged recently."
           }
         },
@@ -298,7 +282,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
           speakerId: 'takahashi',
           ja: '{本|ほん}{当|とう}ですか？{相|あい}{手|て}はだれですか？',
           meaning: {
-            vi: 'Vậy à? Ai là đối phương?',
+            vi: 'Thật à? Chị ấy đính hôn với ai thế?',
             en: 'Really? Who is she engaged to?'
           }
         },
@@ -320,7 +304,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: '{高|たか}{橋|はし}さん、あなたはどうですか？',
+          ja: '{高|たか}{橋|はし}さんはどうですか？',
           meaning: {
             vi: 'Anh Takahashi, thế còn anh thì thế nào?',
             en: 'What about you, Mr. Takahashi?'
@@ -328,10 +312,10 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'takahashi',
-          ja: '{私|わたし}ですか？{私|わたし}にとって{仕|し}{事|ごと}が{恋|こい}{人|びと}です。',
+          ja: '{私|わたし}ですか？{私|わたし}の{恋|こい}{人|びと}は{仕|し}{事|ごと}です。',
           meaning: {
-            vi: 'Tôi ấy à? Đối với tôi thì công việc là người yêu.',
-            en: 'Me? For me, my job is my girlfriend.'
+            vi: 'Tôi ấy à? Người yêu của tôi là công việc.',
+            en: 'Me? My girlfriend is my job.'
           }
         }
       ]
@@ -478,8 +462,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         en: 'It seems ~ (～ようです)'
       },
       explanation: {
-        vi: 'Người nói đoán dựa vào điều mình thấy, nghe hoặc cảm nhận được: "hình như". Hay đi với どうも, cho biết người nói không dám khẳng định chắc.\n- Động từ: thể thường (いる ようです, {降|ふ}った ようです).\n- Tính từ い: giữ nguyên ({寒|さむ}い ようです).\n- Tính từ な: giữ な ({好|す}きな ようです).\n- Danh từ: thêm の ({事|じ}{故|こ}の ようです).\nSo với hai mẫu そうです:\n- {忙|いそが}しい ようです: đoán từ tình huống, ví dụ gọi mãi không được nên nghĩ là đang bận.\n- {忙|いそが}しそうです (bài 43): chỉ tả vẻ bề ngoài, trông có vẻ bận.\n- {忙|いそが}しい そうです (điểm 1): nghe người khác nói là bận.',
-        en: 'The speaker makes a guess from what they see, hear or sense: "it seems". It often goes with どうも, which shows that the speaker cannot say so for certain.\n- Verbs: plain form (いる ようです, {降|ふ}った ようです).\n- い-adjectives: no change ({寒|さむ}い ようです).\n- な-adjectives: keep な ({好|す}きな ようです).\n- Nouns: add の ({事|じ}{故|こ}の ようです).\nCompared with the two そうです patterns:\n- {忙|いそが}しい ようです: a guess from the situation. For example, you keep calling and get no answer, so you think the person is busy.\n- {忙|いそが}しそうです (Lesson 43): only describes how the person looks: they look busy.\n- {忙|いそが}しい そうです (point 1): you heard from someone that the person is busy.'
+        vi: 'Người nói đoán dựa vào điều mình thấy, nghe hoặc cảm nhận được: "hình như". Hay đi với どうも, cho biết người nói không dám khẳng định chắc.\n- Động từ: thể thường (いる ようです, {降|ふ}った ようです).\n- Tính từ い: giữ nguyên ({寒|さむ}い ようです).\n- Tính từ な: giữ な ({好|す}きな ようです).\n- Danh từ: thêm の ({事|じ}{故|こ}の ようです).\n- Tính từ な, danh từ ở quá khứ hoặc phủ định: thể thường ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nSo với hai mẫu そうです:\n- {忙|いそが}しい ようです: đoán từ tình huống, ví dụ gọi mãi không được nên nghĩ là đang bận.\n- {忙|いそが}しそうです (bài 43): chỉ tả vẻ bề ngoài, trông có vẻ bận.\n- {忙|いそが}しい そうです (điểm 1): nghe người khác nói là bận.',
+        en: 'The speaker makes a guess from what they see, hear or sense: "it seems". It often goes with どうも, which shows that the speaker cannot say so for certain.\n- Verbs: plain form (いる ようです, {降|ふ}った ようです).\n- い-adjectives: no change ({寒|さむ}い ようです).\n- な-adjectives: keep な ({好|す}きな ようです).\n- Nouns: add の ({事|じ}{故|こ}の ようです).\n- な-adjectives and nouns in the past or negative: plain form ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nCompared with the two そうです patterns:\n- {忙|いそが}しい ようです: a guess from the situation. For example, you keep calling and get no answer, so you think the person is busy.\n- {忙|いそが}しそうです (Lesson 43): only describes how the person looks: they look busy.\n- {忙|いそが}しい そうです (point 1): you heard from someone that the person is busy.'
       },
       examples: [
         {

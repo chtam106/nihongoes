@@ -26,8 +26,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ngồi xuống [いすに～: ghế]',
-        en: 'to sit down [いすに～: on a chair]'
+        vi: 'ngồi xuống [いすに～: ghế] (chỉ ngồi lên ghế, lịch sự hơn すわります)',
+        en: 'to sit down [いすに～: on a chair] (only on a seat, more polite than すわります)'
       }
     },
     {
@@ -115,8 +115,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: 'たまに',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'thi thoảng',
-        en: 'once in a while, occasionally'
+        vi: 'thi thoảng (thưa hơn ときどき)',
+        en: 'once in a while (less often than ときどき)'
       }
     },
     {
@@ -338,7 +338,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           speakerId: 'teacher',
           ja: 'わかりました。お{大|だい}{事|じ}に。',
           meaning: {
-            vi: 'Vâng, được rồi ạ. Mong cháu mau khỏe bệnh.',
+            vi: 'Vâng, được rồi ạ. Mong cháu mau khỏi bệnh.',
             en: 'All right. I hope he gets well soon.'
           }
         },
@@ -387,13 +387,14 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{先|せん}{生|せい}はいつ{日|に}{本|ほん}へ',
-          answer: '{戻|もど}られますか',
-          after: '？',
-          distractors: ['{戻|もど}れますか', '{戻|もど}らせますか', '{戻|もど}りられますか'],
+          before:
+            '{部|ぶ}{長|ちょう}は{来|らい}{週|しゅう}、{大|おお}{阪|さか}へ{出|しゅっ}{張|ちょう}',
+          answer: 'されます',
+          after: '。',
+          distractors: ['しられます', 'すられます', 'せられます'],
           meaning: {
-            vi: 'Khi nào thầy quay lại Nhật ạ? (kính ngữ)',
-            en: 'When will you return to Japan, Professor? (respectful)'
+            vi: 'Tuần sau trưởng phòng đi công tác ở Osaka. (kính ngữ)',
+            en: 'The department manager is going to Osaka on business next week. (respectful)'
           }
         }
       ],
@@ -402,8 +403,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Passive form as respectful language'
       },
       explanation: {
-        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình. Bài 50 học khiêm nhường ngữ ({謙|けん}{譲|じょう}{語|ご}).\nCách thứ nhất là dùng động từ giống hệt thể bị động (bài 37), rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
-        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you do yourself. Lesson 50 covers humble language ({謙|けん}{譲|じょう}{語|ご}).\nThe first way is a verb form that looks exactly like the passive (Lesson 37) and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
+        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình hay của người nhà mình. Bài 50 học khiêm nhường ngữ ({謙|けん}{譲|じょう}{語|ご}).\nCách thứ nhất là dùng động từ giống hệt thể bị động (bài 37), rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
+        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you or your own family do. Lesson 50 covers humble language ({謙|けん}{譲|じょう}{語|ご}).\nThe first way is a verb form that looks exactly like the passive (Lesson 37) and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
       },
 
       examples: [
@@ -565,8 +566,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         {
           ja: 'クララさんの{住|じゅう}{所|しょ}をご{存|ぞん}じですか？',
           meaning: {
-            vi: 'Anh/Chị có biết địa chỉ của chị Clara không ạ? (kính ngữ)',
-            en: "Do you know Clara's address? (respectful)"
+            vi: 'Anh/Chị có biết địa chỉ của chị Klara không ạ? (kính ngữ)',
+            en: "Do you know Klara's address? (respectful)"
           }
         }
       ],
@@ -702,7 +703,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       pattern: 'お／ご ～ ください',
       flashcardSentences: [
         {
-          ja: 'どうぞお{座|すわ}りください。',
+          ja: 'どうぞお{掛|か}けください。',
           meaning: {
             vi: 'Xin mời ngồi. (kính ngữ)',
             en: 'Please have a seat. (respectful)'
@@ -722,22 +723,22 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           before: '{忘|わす}れ{物|もの}に',
-          answer: 'ご',
-          after: '{注|ちゅう}{意|い}ください。',
-          distractors: ['お', 'ごく', 'おご'],
+          answer: 'ご{注|ちゅう}{意|い}',
+          after: 'ください。',
+          distractors: ['お{注|ちゅう}{意|い}', 'ご{注|ちゅう}{意|い}し', '{注|ちゅう}{意|い}し'],
           meaning: {
             vi: 'Xin quý khách chú ý đừng để quên đồ.',
             en: 'Please be careful not to leave anything behind.'
           }
         },
         {
-          before: 'どうぞお',
-          answer: '{入|はい}り',
+          before: 'またいつでも',
+          answer: 'いらっしゃって',
           after: 'ください。',
-          distractors: ['{入|はい}って', '{入|はい}る', '{入|はい}れ'],
+          distractors: ['いらっしゃり', 'おいらっしゃり', 'いらっしゃる'],
           meaning: {
-            vi: 'Xin mời vào.',
-            en: 'Please come in.'
+            vi: 'Mời anh/chị lại đến bất cứ lúc nào ạ. (kính ngữ)',
+            en: 'Please come again anytime. (respectful)'
           }
         }
       ],
@@ -795,9 +796,13 @@ export const n4Lesson49: Lesson<Bilingual> = {
       clozes: [
         {
           before: '',
-          answer: 'ご',
-          after: '{両|りょう}{親|しん}はお{元|げん}{気|き}ですか？',
-          distractors: ['お', 'おご', 'おん'],
+          answer: 'ご{両|りょう}{親|しん}',
+          after: 'はお{元|げん}{気|き}ですか？',
+          distractors: [
+            'お{両|りょう}{親|しん}',
+            'ご{両|りょう}{親|しん}さん',
+            '{両|りょう}{親|しん}さん'
+          ],
           meaning: {
             vi: 'Bố mẹ anh/chị có khỏe không ạ?',
             en: 'Are your parents well?'
@@ -814,13 +819,13 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '',
-          answer: 'お',
-          after: '{国|くに}はどちらですか？',
-          distractors: ['ご', 'おご', 'おん'],
+          before: '{先|せん}{生|せい}、いま',
+          answer: 'お{忙|いそが}しい',
+          after: 'ですか？',
+          distractors: ['ご{忙|いそが}しい', 'お{忙|いそが}しいな', 'お{忙|いそが}しく'],
           meaning: {
-            vi: 'Anh/chị đến từ nước nào ạ?',
-            en: 'What country are you from?'
+            vi: 'Thầy ơi, bây giờ thầy có bận không ạ? (kính ngữ)',
+            en: 'Are you busy now, Professor? (respectful)'
           }
         }
       ],

@@ -154,8 +154,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{初|はじ}めに',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'trước hết, đầu tiên',
-        en: 'first, to begin with'
+        vi: 'trước hết, đầu tiên (mở đầu buổi nói chuyện, buổi họp, ...)',
+        en: 'first, to begin with (opening a talk, a meeting, ...)'
       }
     },
     {
@@ -399,9 +399,9 @@ export const n4Lesson50: Lesson<Bilingual> = {
       clozes: [
         {
           before: '{江|え}{戸|ど}{東|とう}{京|きょう}{博|はく}{物|ぶつ}{館|かん}へ',
-          answer: 'ご',
-          after: '{案|あん}{内|ない}します。',
-          distractors: ['お', 'おご', 'おん'],
+          answer: 'ご{案|あん}{内|ない}',
+          after: 'します。',
+          distractors: ['お{案|あん}{内|ない}', 'ご{案|あん}{内|ない}に', 'お{案|あん}{内|ない}に'],
           meaning: {
             vi: 'Tôi xin dẫn quý khách đến bảo tàng Edo-Tokyo. (khiêm nhường)',
             en: 'I will take you to the Edo-Tokyo Museum. (humble)'
@@ -553,8 +553,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
         en: 'Special humble verbs'
       },
       explanation: {
-        vi: 'Một số động từ có dạng khiêm nhường riêng:\n- あいます → お{目|め}に かかります\n- みます → {拝|はい}{見|けん}します\n- ききます → {伺|うかが}います\n- いきます, きます (đến chỗ người mình kính trọng) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nKhi nơi đến không liên quan tới người mình kính trọng thì không dùng {伺|うかが}います mà dùng {参|まい}ります (điểm ngữ pháp tiếp theo).',
-        en: 'Some verbs have their own humble form:\n- あいます → お{目|め}に かかります\n- みます → {拝|はい}{見|けん}します\n- ききます → {伺|うかが}います\n- いきます, きます (to the place of someone you respect) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nWhen the place has nothing to do with someone you respect, use {参|まい}ります (the next grammar point), not {伺|うかが}います.'
+        vi: 'Một số động từ có dạng khiêm nhường riêng, dùng thay cho お／ご ～ します (không nói お{行|い}きします, お{食|た}べします). Riêng あいます, ききます dùng được cả hai cách: お{会|あ}いします, お{聞|き}きします.\nCác dạng riêng:\n- あいます → お{目|め}に かかります\n- みます → {拝|はい}{見|けん}します\n- ききます → {伺|うかが}います\n- いきます, きます (đến chỗ người mình kính trọng) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nKhi nơi đến không liên quan tới người mình kính trọng thì không dùng {伺|うかが}います mà dùng {参|まい}ります (điểm ngữ pháp tiếp theo).',
+        en: 'Some verbs have their own humble form, used instead of お／ご ～ します (do not say お{行|い}きします or お{食|た}べします). あいます and ききます can take either: お{会|あ}いします, お{聞|き}きします.\nTheir own forms:\n- あいます → お{目|め}に かかります\n- みます → {拝|はい}{見|けん}します\n- ききます → {伺|うかが}います\n- いきます, きます (to the place of someone you respect) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nWhen the place has nothing to do with someone you respect, use {参|まい}ります (the next grammar point), not {伺|うかが}います.'
       },
 
       examples: [

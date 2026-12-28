@@ -46,10 +46,10 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi bật điều hòa cho phòng dễ chịu.',
-            en: 'I made the room comfortable with the air conditioner.'
+            vi: 'Vì có khách đến nên hãy dọn phòng cho sạch.',
+            en: "We're having guests, so please make the room clean."
           },
-          ja: 'エアコンで{部|へ}{屋|や}を{快|かい}{適|てき}にしました。'
+          ja: 'お{客|きゃく}さんが{来|き}ますから、{部|へ}{屋|や}をきれいにしてください。'
         },
         {
           prompt: {
@@ -90,14 +90,14 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Cắt tóc.',
+        vi: 'Cho tôi cắt tóc.',
         en: 'A haircut, please.'
       },
       ja: 'カットをお{願|ねが}いします。'
     },
     {
       prompt: {
-        vi: 'Xin gội đầu giúp.',
+        vi: 'Cho tôi gội đầu.',
         en: 'A shampoo, please.'
       },
       ja: 'シャンプーをお{願|ねが}いします。'
@@ -111,21 +111,21 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Cắt cho tôi kiểu tóc ngắn nhé.',
+        vi: 'Cắt cho tôi kiểu tóc ngắn nhé. (dùng ショート)',
         en: 'Please make it short. (use ショート)'
       },
       ja: 'ショートにしてください。'
     },
     {
       prompt: {
-        vi: 'Xin cắt như tấm ảnh này.',
+        vi: 'Cắt giống trong ảnh này giúp tôi nhé.',
         en: 'Please make it like this photo.'
       },
       ja: 'この{写|しゃ}{真|しん}みたいにしてください。'
     },
     {
       prompt: {
-        vi: 'Như thế này được chưa ạ?',
+        vi: 'Như thế này được chưa ạ? (rất lịch sự)',
         en: 'Is this all right? (very polite)'
       },
       ja: 'これでよろしいでしょうか？'

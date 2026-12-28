@@ -212,8 +212,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '～{中|じゅう}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'toàn ~',
-        en: 'all over ~, the whole ~'
+        vi: 'khắp ~, cả ~ (世界中: khắp thế giới)',
+        en: 'all over ~, the whole ~ (世界中: all over the world)'
       }
     },
     {
@@ -252,8 +252,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{焼|や}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cháy [nhà ~]',
-        en: 'to burn [a house ~]'
+        vi: 'cháy, bị cháy [うちが～: nhà bị cháy]',
+        en: 'to burn, to burn down [うちが～: a house burns down]'
       }
     },
     {
@@ -317,8 +317,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{美|うつく}しい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đẹp',
-        en: 'beautiful'
+        vi: 'đẹp (trang trọng hơn きれい, hay dùng khi viết)',
+        en: 'beautiful (more formal than きれい, common in writing)'
       }
     },
     {
@@ -534,13 +534,13 @@ export const n4Lesson37: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{先|せん}{生|せい}に',
-          answer: 'しかられました',
-          after: '。',
-          distractors: ['しかりました', 'しかれました', 'しからせました'],
+          before: '{弟|おとうと}',
+          answer: 'は',
+          after: '{犬|いぬ}にかまれました。',
+          distractors: ['に', 'で', 'へ'],
           meaning: {
-            vi: 'Tôi bị thầy mắng.',
-            en: 'I was scolded by my teacher.'
+            vi: 'Em trai tôi bị chó cắn.',
+            en: 'My younger brother was bitten by a dog.'
           }
         }
       ],
@@ -743,13 +743,13 @@ export const n4Lesson37: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{電|でん}{車|しゃ}の{中|なか}で{足|あし}を',
-          answer: '{踏|ふ}まれました',
-          after: '。',
-          distractors: ['{踏|ふ}みました', '{踏|ふ}めました', '{踏|ふ}ませました'],
+          before: '{私|わたし}はだれか',
+          answer: 'に',
+          after: '{傘|かさ}をまちがえられました。',
+          distractors: ['が', 'を', 'で'],
           meaning: {
-            vi: 'Tôi bị giẫm vào chân trên tàu điện.',
-            en: 'I had my foot stepped on in the train.'
+            vi: 'Tôi bị ai đó cầm nhầm ô.',
+            en: 'Someone took my umbrella by mistake.'
           }
         }
       ],
@@ -811,10 +811,10 @@ export const n4Lesson37: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この{車|くるま}は{世|せ}{界|かい}{中|じゅう}',
-          answer: 'に',
-          after: '{輸|ゆ}{出|しゅつ}されています。',
-          distractors: ['を', 'が', 'で'],
+          before: 'この{車|くるま}',
+          answer: 'は',
+          after: '{世|せ}{界|かい}{中|じゅう}に{輸|ゆ}{出|しゅつ}されています。',
+          distractors: ['に', 'で', 'へ'],
           meaning: {
             vi: 'Chiếc xe này được xuất khẩu đi khắp thế giới.',
             en: 'This car is exported all over the world.'
@@ -882,8 +882,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
           after: '{作|つく}りました。',
           distractors: ['から', 'に', 'を'],
           meaning: {
-            vi: 'Cái bàn này được làm bằng gỗ. (nhìn ra chất liệu)',
-            en: 'This desk is made of wood. (you can see the material)'
+            vi: 'Tôi đã đóng cái bàn này bằng gỗ. (nhìn ra chất liệu)',
+            en: 'I made this desk out of wood. (you can see the material)'
           }
         },
         {

@@ -8,17 +8,17 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Lắp đồ nội thất theo sách hướng dẫn.',
+            vi: 'Tôi lắp đồ nội thất theo sách hướng dẫn.',
             en: 'I assemble the furniture according to the instruction manual.'
           },
           ja: '{説|せつ}{明|めい}{書|しょ}のとおりに、{家|か}{具|ぐ}を{組|く}み{立|た}てます。'
         },
         {
           prompt: {
-            vi: 'Anh thử làm đúng như tôi vừa làm xem.',
-            en: 'Please try doing it exactly as I did.'
+            vi: 'Anh/Chị hãy làm đúng như tôi vừa làm.',
+            en: 'Please do it exactly as I did.'
           },
-          ja: '{私|わたし}がやったとおりに、やってみてください。'
+          ja: '{私|わたし}がやったとおりに、やってください。'
         }
       ]
     },
@@ -65,17 +65,17 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi lỡ ra ngoài mà không mang ô.',
+            vi: 'Tôi lỡ ra ngoài mà không mang ô. (dùng ～てしまう)',
             en: 'I accidentally went out without taking an umbrella. (use 〜てしまう)'
           },
           ja: '{傘|かさ}を{持|も}たないで{出|で}かけてしまいました。'
         },
         {
           prompt: {
-            vi: 'Vỏ rau đừng vứt đi, dùng để nấu canh.',
-            en: "I don't throw away the vegetable peels but use them in soup."
+            vi: 'Tôi không đi xe buýt mà đi bộ đến ga.',
+            en: 'I walk to the station instead of taking the bus.'
           },
-          ja: '{野|や}{菜|さい}の{皮|かわ}は{捨|す}てないで、スープに{使|つか}います。'
+          ja: 'バスに{乗|の}らないで、{駅|えき}まで{歩|ある}いて{行|い}きます。'
         }
       ]
     }
@@ -90,7 +90,7 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Như thế nào ạ?',
+        vi: 'Như thế nào ạ? (lịch sự)',
         en: 'How is it? (polite)'
       },
       ja: 'いかがですか？'
