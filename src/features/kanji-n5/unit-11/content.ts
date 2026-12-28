@@ -54,7 +54,7 @@ const words = {
   stamp: w('{切|きっ}{手|て}', 'tem thư', 'postage stamp'),
   fiftyYenStamp: w('{５０|ごじゅう}{円|えん}{切|きっ}{手|て}', 'tem 50 yên', '50-yen stamp'),
   kind: w(
-    '{親|しん}{切|せつ}な',
+    '{親|しん}{切|せつ} [な]',
     'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
     'kind, considerate (not used for your own family)'
   ),

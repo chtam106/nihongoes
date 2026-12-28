@@ -58,12 +58,12 @@ const words = {
   child: w('{子|こ}ども', 'con cái; trẻ em', 'child, children'),
   hand: w('{手|て}', 'tay', 'hand'),
   good: w(
-    '{上手|じょうず}な',
+    '{上手|じょうず} [な]',
     'giỏi, khéo (hát, vẽ, nấu ăn, ...)',
     'good at (singing, cooking, ...)'
   ),
-  bad: w('{下手|へた}な', 'kém, dở (hát, vẽ, nấu ăn, ...)', 'bad at (singing, cooking, ...)'),
-  like: w('{好|す}きな', 'thích', 'to like'),
+  bad: w('{下手|へた} [な]', 'kém, dở (hát, vẽ, nấu ăn, ...)', 'bad at (singing, cooking, ...)'),
+  like: w('{好|す}き [な]', 'thích', 'to like'),
   favoriteThing: w('{好|す}きな{物|もの}', 'món mình thích, thứ mình thích', 'something you like'),
   tree: w('{木|き}', 'cây, gỗ', 'tree, wood'),
   bigTree: w('{大|おお}きい{木|き}', 'cây to', 'big tree'),
@@ -816,7 +816,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['す'],
     on: [],
     words: [words.like, words.favoriteThing],
-    extraWords: [w('{大|だい}{好|す}きな', 'rất thích', 'to love, to like very much')]
+    extraWords: [w('{大|だい}{好|す}き [な]', 'rất thích', 'to love, to like very much')]
   },
   {
     char: '主',

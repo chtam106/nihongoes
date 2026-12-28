@@ -94,7 +94,7 @@ export function checkReviewContent(number: number, getContent: (locale: Locale) 
       }
 
       for (const { answer, after, word } of vietnamese.kanjiQuiz) {
-        expect(rubyPlain(word.word)).toBe(`${answer}${rubyPlain(after)}`);
+        expect(rubyPlain(word.word).replace(' [な]', '')).toBe(`${answer}${rubyPlain(after)}`);
       }
     });
 

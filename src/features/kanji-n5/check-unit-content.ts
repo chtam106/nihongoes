@@ -4,6 +4,9 @@ import { rubyPlain, rubyReading } from '@/utils/ruby-text.ts';
 import type { UnitContent } from './unit-content.ts';
 import type { Locale } from '@/i18n/locale.ts';
 
+/** A na-adjective as it stands before a noun: `静か [な]` -> `静かな`. */
+const naBeforeNoun = (text: string) => text.replace(' [な]', 'な');
+
 /** The checks of every unit laid out by `UnitSheets`, called by its `content.test.ts`. */
 export function checkUnitContent(
   number: number,
@@ -58,16 +61,17 @@ export function checkUnitContent(
 
     it('answers a task with the reading or the writing of its word', () => {
       for (const { answer, word } of tasks) {
-        const plain = rubyPlain(word.word);
-        expect(rubyReading(word.word).includes(answer) || plain.includes(answer), answer).toBe(
-          true
-        );
+        const plain = naBeforeNoun(rubyPlain(word.word));
+        expect(
+          naBeforeNoun(rubyReading(word.word)).includes(answer) || plain.includes(answer),
+          answer
+        ).toBe(true);
       }
     });
 
     it('fills the kanji quiz with the kanji of its word', () => {
       for (const { answer, after, word } of vietnamese.kanjiQuiz) {
-        expect(rubyPlain(word.word)).toBe(`${answer}${rubyPlain(after)}`);
+        expect(rubyPlain(word.word).replace(' [な]', '')).toBe(`${answer}${rubyPlain(after)}`);
       }
     });
 

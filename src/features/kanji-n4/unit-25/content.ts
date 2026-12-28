@@ -67,7 +67,7 @@ const words = {
   prefecture: w('{県|けん}', 'tỉnh (đơn vị hành chính)', 'prefecture'),
   low: w('{低|ひく}い', 'thấp', 'low, short'),
   weak: w('{弱|よわ}い', 'yếu', 'weak'),
-  inconvenient: w('{不|ふ}{便|べん}な', 'bất tiện', 'inconvenient')
+  inconvenient: w('{不|ふ}{便|べん} [な]', 'bất tiện', 'inconvenient')
 };
 
 const groupsA: WordGroup<Bilingual>[] = [
@@ -625,7 +625,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   },
   {
     reading: 'ふべん',
-    after: 'な',
+    after: '',
     choices: ['木便', '不便', '不使', '不作'],
     answer: '不便',
     word: words.inconvenient
@@ -801,7 +801,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['とく', 'とっ'],
     words: [words.limited, words.especially],
-    extraWords: [w('{特|とく}{別|べつ}な', 'đặc biệt', 'special')]
+    extraWords: [w('{特|とく}{別|べつ} [な]', 'đặc biệt', 'special')]
   },
   {
     char: '県',
@@ -837,7 +837,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['ふ'],
     words: [words.inconvenient],
     extraWords: [
-      w('{不|ふ}{安|あん}な', 'bất an, lo lắng', 'uneasy, anxious'),
+      w('{不|ふ}{安|あん} [な]', 'bất an, lo lắng', 'uneasy, anxious'),
       w('{不|ふ}{足|そく}', 'sự thiếu', 'shortage')
     ]
   }

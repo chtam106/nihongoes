@@ -306,7 +306,7 @@ const readingsTable: SummaryTable<Bilingual> = {
   columns: [b('Chữ', 'Kanji'), b('Cách đọc', 'Reading'), b('Từ', 'Words')],
   rows: [
     [{ ja: '楽' }, { ja: 'たの' }, { ja: '{楽|たの}しい、{楽|たの}しみます' }],
-    [{ ja: '楽' }, { ja: 'らく' }, { ja: '{楽|らく}な' }],
+    [{ ja: '楽' }, { ja: 'らく' }, { ja: '{楽|らく} [な]' }],
     [{ ja: '楽' }, { ja: 'がく' }, { ja: '{音|おん}{楽|がく}' }],
     [{ ja: '実' }, { ja: 'じつ' }, { ja: '{実|じつ}は' }],
     [{ ja: '実' }, { ja: 'じっ' }, { ja: '{実|じっ}{験|けん}' }]

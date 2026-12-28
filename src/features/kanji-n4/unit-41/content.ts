@@ -910,7 +910,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.fix],
     extraWords: [
       w('{直|なお}ります', 'được sửa xong (đồ hỏng)', 'to be fixed (a broken thing)'),
-      w('{正|しょう}{直|じき}な', 'thật thà', 'honest')
+      w('{正|しょう}{直|じき} [な]', 'thật thà', 'honest')
     ]
   },
   {

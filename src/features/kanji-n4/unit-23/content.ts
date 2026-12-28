@@ -44,7 +44,7 @@ const words = {
   day: w('{日|ひ}', 'ngày', 'day'),
   rainyDay: w('{雨|あめ}の{日|ひ}', 'ngày mưa', 'a rainy day'),
   letter: w('{字|じ}', 'chữ viết', 'letter, character, handwriting'),
-  important: w('{大|たい}{切|せつ}な', 'quan trọng, quý', 'important, precious'),
+  important: w('{大|たい}{切|せつ} [な]', 'quan trọng, quý', 'important, precious'),
   importantTalk: w(
     '{大|たい}{切|せつ}な{話|はなし}',
     'chuyện quan trọng (cần nói)',
@@ -68,7 +68,7 @@ const words = {
   big: w('{大|おお}きい', 'to, lớn', 'big'),
   university: w('{大|だい}{学|がく}', 'trường đại học', 'university'),
   cut: w('{切|き}ります', 'cắt', 'to cut'),
-  kind: w('{親|しん}{切|せつ}な', 'tốt bụng, chu đáo', 'kind, considerate'),
+  kind: w('{親|しん}{切|せつ} [な]', 'tốt bụng, chu đáo', 'kind, considerate'),
   think: w('{思|おも}います', 'nghĩ, thấy (nêu ý kiến)', 'to think (to have an opinion)'),
   takeOut: w('{出|だ}します', 'lấy ra, đưa ra', 'to take out'),
   leave: w('{出|で}ます', 'ra, ra khỏi', 'to leave, to go out of'),
@@ -352,8 +352,12 @@ const tableB: SummaryTable<Bilingual> = {
     b('Từ đã biết', 'Known words')
   ],
   rows: [
-    [{ ja: '大' }, { ja: '{大|たい}{切|せつ}な' }, { ja: '{大|おお}きい、{大|だい}{学|がく}' }],
-    [{ ja: '切' }, { ja: '{大|たい}{切|せつ}な' }, { ja: '{切|き}ります、{親|しん}{切|せつ}な' }],
+    [{ ja: '大' }, { ja: '{大|たい}{切|せつ} [な]' }, { ja: '{大|おお}きい、{大|だい}{学|がく}' }],
+    [
+      { ja: '切' },
+      { ja: '{大|たい}{切|せつ} [な]' },
+      { ja: '{切|き}ります、{親|しん}{切|せつ} [な]' }
+    ],
     [{ ja: '思' }, { ja: '{思|おも}い{出|だ}します' }, { ja: '{思|おも}います' }],
     [{ ja: '出' }, { ja: '{思|おも}い{出|だ}します' }, { ja: '{出|だ}します、{出|で}ます' }],
     [
@@ -655,7 +659,7 @@ const kanjiQuiz: KanjiQuestion<Bilingual>[] = [
   },
   {
     reading: 'たいせつ',
-    after: 'な',
+    after: '',
     choices: ['大切', '犬切', '大刀', '天切'],
     answer: '大切',
     word: words.important

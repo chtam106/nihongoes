@@ -39,9 +39,9 @@ export type Unit14Picture<T = string> = {
 export type Unit14Content<T = string> = UnitContent<T> & { picture: Unit14Picture<T> };
 
 const words = {
-  handy: w('{便|べん}{利|り}な', 'tiện lợi', 'convenient'),
+  handy: w('{便|べん}{利|り} [な]', 'tiện lợi', 'convenient'),
   handyThing: w('{便|べん}{利|り}な{物|もの}', 'đồ vật tiện lợi', 'a handy thing'),
-  well: w('{元|げん}{気|き}な', 'khỏe, khỏe mạnh', 'healthy, well'),
+  well: w('{元|げん}{気|き} [な]', 'khỏe, khỏe mạnh', 'healthy, well'),
   wellPerson: w(
     '{元|げん}{気|き}な{人|ひと}',
     'người khỏe mạnh, hoạt bát',
@@ -50,11 +50,11 @@ const words = {
   electricity: w('{電|でん}{気|き}', 'điện, đèn điện', 'electricity, electric light'),
   weather: w('{天|てん}{気|き}', 'thời tiết', 'weather'),
   illness: w('{病|びょう}{気|き}', 'bệnh, việc bị ốm', 'illness, being sick'),
-  kind: w('{親|しん}{切|せつ}な', 'tốt bụng, chu đáo', 'kind, considerate'),
+  kind: w('{親|しん}{切|せつ} [な]', 'tốt bụng, chu đáo', 'kind, considerate'),
   kindPerson: w('{親|しん}{切|せつ}な{人|ひと}', 'người tốt bụng', 'a kind person'),
   parents: w('{両|りょう}{親|しん}', 'bố mẹ (của tôi)', 'parents (my own)'),
   goOut: w('{出|で}かけます', 'ra ngoài, đi khỏi nhà', 'to go out, to leave home'),
-  famous: w('{有|ゆう}{名|めい}な', 'nổi tiếng', 'famous'),
+  famous: w('{有|ゆう}{名|めい} [な]', 'nổi tiếng', 'famous'),
   famousTemple: w('{有|ゆう}{名|めい}なお{寺|てら}', 'ngôi chùa nổi tiếng', 'a famous temple'),
   name: w('{名|な}{前|まえ}', 'tên', 'name'),
   companyName: w('{会|かい}{社|しゃ}の{名|な}{前|まえ}', 'tên công ty', 'the name of a company'),

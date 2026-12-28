@@ -44,7 +44,7 @@ const words = {
   rest: w('{休|やす}みます', 'nghỉ, nghỉ ngơi', 'to rest, to take time off'),
   what: w('{何|なに}', 'gì, cái gì', 'what'),
   make: w('{作|つく}ります', 'làm, nấu', 'to make, to cook'),
-  convenient: w('{便|べん}{利|り}な', 'tiện lợi', 'convenient'),
+  convenient: w('{便|べん}{利|り} [な]', 'tiện lợi', 'convenient'),
   borrow: w(
     '{借|か}ります',
     'mượn, vay, thuê (nhà, xe, ...)',
@@ -72,7 +72,7 @@ const words = {
   study: w('{勉|べん}{強|きょう}します', 'học, học bài (nói chung)', 'to study (in general)'),
   olderSister: w('{姉|あね}', 'chị gái (của tôi)', 'older sister (my own)'),
   youngerSister: w('{妹|いもうと}', 'em gái (của tôi)', 'younger sister (my own)'),
-  like: w('{好|す}きな', 'thích', 'to like, favorite'),
+  like: w('{好|す}き [な]', 'thích', 'to like, favorite'),
   meaning: w('{意|い}{味|み}', 'nghĩa, ý nghĩa', 'meaning'),
   hold: w('{持|も}ちます', 'mang, cầm', 'to hold, to carry'),
   thing: w('{物|もの}', 'vật, đồ vật', 'thing'),
