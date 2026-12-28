@@ -47,14 +47,14 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Hôm qua anh làm gì? ...Tôi chơi quần vợt.',
+            vi: 'Hôm qua anh/chị làm gì? ...Tôi chơi quần vợt.',
             en: 'What did you do yesterday? ...I played tennis.'
           },
           ja: 'きのう{何|なに}をしましたか？……テニスをしました。'
         },
         {
           prompt: {
-            vi: 'Chủ nhật anh làm gì? ...Không làm gì cả. (không dùng に)',
+            vi: 'Chủ nhật anh/chị làm gì? ...Không làm gì cả. (không dùng に)',
             en: 'What will you do on Sunday? ...I will not do anything. (without に)'
           },
           ja: '{日|にち}{曜|よう}{日|び}、{何|なに}をしますか？……{何|なに}もしません。'
@@ -73,7 +73,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bạn mua gì?',
+            vi: 'Anh/Chị mua gì?',
             en: 'What will you buy?'
           },
           ja: '{何|なに}を{買|か}いますか？'
@@ -104,7 +104,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bạn đi Kyoto cùng tôi không?',
+            vi: 'Anh/Chị đi Kyoto cùng tôi không?',
             en: 'Would you like to go to Kyoto together?'
           },
           ja: 'いっしょに{京|きょう}{都|と}へ{行|い}きませんか？'
@@ -130,7 +130,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bạn có muốn cùng xem video không? ...Vâng, mình xem nhé.',
+            vi: 'Anh/Chị có muốn cùng xem video không? ...Vâng, mình xem nhé.',
             en: "Would you like to watch a video together? ...Yes, let's watch one."
           },
           ja: 'いっしょにビデオを{見|み}ませんか？……ええ、{見|み}ましょう。'
@@ -149,7 +149,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Chủ nhật tôi đi cửa hàng bách hóa. ...Cửa hàng bách hóa à? Anh mua gì? (không dùng に)',
+            vi: 'Chủ nhật tôi đi cửa hàng bách hóa. ...Cửa hàng bách hóa à? Anh/Chị mua gì? (không dùng に)',
             en: 'I am going to the department store on Sunday. ...The department store? What will you buy? (without に)'
           },
           ja: '{日|にち}{曜|よう}{日|び}デパートへ{行|い}きます。……デパートですか。{何|なに}を{買|か}いますか？'

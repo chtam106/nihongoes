@@ -811,14 +811,14 @@ export const n5Lesson5: Lesson<Bilingual> = {
         {
           ja: 'スーパーへ{行|い}きます。',
           meaning: {
-            vi: 'Tôi đi siêu thị. (trả lời câu "Chủ nhật bạn đi đâu?")',
+            vi: 'Tôi đi siêu thị. (trả lời câu "Chủ nhật anh/chị đi đâu?")',
             en: 'I\'m going to the supermarket. (answer to "Where are you going on Sunday?")'
           }
         },
         {
           ja: '{日|にち}{曜|よう}{日|び}どこへ{行|い}きますか？',
           meaning: {
-            vi: 'Chủ nhật bạn đi đâu?',
+            vi: 'Chủ nhật anh/chị đi đâu?',
             en: 'Where are you going on Sunday?'
           }
         }
@@ -1024,7 +1024,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
         {
           ja: '{東|とう}{京|きょう}へ{何|なん}で{行|い}きますか？',
           meaning: {
-            vi: 'Bạn đi Tokyo bằng gì?',
+            vi: 'Anh/Chị đi Tokyo bằng gì?',
             en: 'How are you getting to Tokyo?'
           }
         },
@@ -1064,7 +1064,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           after: '{東|とう}{京|きょう}へ{行|い}きますか？',
           distractors: ['だれと', 'いつ', 'どこへ'],
           meaning: {
-            vi: 'Bạn đi Tokyo bằng gì?',
+            vi: 'Anh/Chị đi Tokyo bằng gì?',
             en: 'How are you getting to Tokyo?'
           }
         }
@@ -1155,7 +1155,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
         {
           ja: 'だれと{行|い}きますか？',
           meaning: {
-            vi: 'Bạn đi với ai?',
+            vi: 'Anh/Chị đi với ai?',
             en: 'Who are you going with?'
           }
         },
@@ -1194,7 +1194,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           after: '{東|とう}{京|きょう}へ{行|い}きますか？',
           distractors: ['だれの', 'だれへ', 'だれも'],
           meaning: {
-            vi: 'Bạn đi Tokyo với ai?',
+            vi: 'Anh/Chị đi Tokyo với ai?',
             en: 'Who are you going to Tokyo with?'
           }
         }
@@ -1263,21 +1263,21 @@ export const n5Lesson5: Lesson<Bilingual> = {
         {
           ja: 'いつ{国|くに}へ{帰|かえ}りますか？',
           meaning: {
-            vi: 'Khi nào bạn về nước?',
+            vi: 'Khi nào anh/chị về nước?',
             en: 'When are you going back to your country?'
           }
         },
         {
           ja: '{５|ご}{月|がつ}{３日|みっか}です。',
           meaning: {
-            vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")',
+            vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật anh/chị là khi nào?")',
             en: 'It\'s May 3rd. (answer to "When is your birthday?")'
           }
         },
         {
           ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
           meaning: {
-            vi: 'Sinh nhật bạn là khi nào?',
+            vi: 'Sinh nhật anh/chị là khi nào?',
             en: 'When is your birthday?'
           }
         }
@@ -1299,7 +1299,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           after: 'ですか？',
           distractors: ['どこ', 'だれ', '{何|なん}'],
           meaning: {
-            vi: 'Sinh nhật bạn là khi nào?',
+            vi: 'Sinh nhật anh/chị là khi nào?',
             en: 'When is your birthday?'
           }
         },

@@ -47,10 +47,10 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi đã hẹn với Yuki đi Kyoto.',
+            vi: 'Tôi đã hẹn đi Kyoto với chị Yuki.',
             en: 'I made plans to go to Kyoto with Yuki.'
           },
-          ja: 'ゆきさんと{京|きょう}{都|と}へ{行|い}く{約|やく}{束|そく}をしました。'
+          ja: 'ユキさんと{京|きょう}{都|と}へ{行|い}く{約|やく}{束|そく}をしました。'
         },
         {
           prompt: {
@@ -118,7 +118,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Anh đang tìm căn hộ phải không ạ? (nhân viên hỏi khách rất lịch sự)',
+        vi: 'Anh/Chị đang tìm căn hộ phải không ạ? (nhân viên hỏi khách rất lịch sự)',
         en: 'Are you looking for an apartment? (staff to a customer, very polite)'
       },
       ja: 'アパートをお{探|さが}しですか？'

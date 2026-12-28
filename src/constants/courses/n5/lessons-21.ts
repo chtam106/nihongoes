@@ -76,8 +76,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: '{動|うご}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chuyển động, chạy (đồng hồ, máy móc)',
-        en: 'to move, to run (a clock, a machine)'
+        vi: 'chuyển động, chạy (đồng hồ, máy móc, ...)',
+        en: 'to move, to run (a clock, a machine, ...)'
       }
     },
     {
@@ -172,8 +172,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: '{放|ほう}{送|そう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc phát sóng, buổi phát sóng (tivi, radio)',
-        en: 'broadcast (TV, radio)'
+        vi: 'việc phát sóng, buổi phát sóng (tivi, radio, ...)',
+        en: 'broadcast (TV, radio, ...)'
       }
     },
     {
@@ -588,14 +588,14 @@ export const n5Lesson21: Lesson<Bilingual> = {
         {
           ja: 'この{町|まち}についてどう{思|おも}いますか？',
           meaning: {
-            vi: 'Bạn nghĩ thế nào về thị trấn này?',
+            vi: 'Anh/Chị nghĩ thế nào về thị trấn này?',
             en: 'What do you think about this town?'
           }
         },
         {
           ja: 'にぎやかで、{楽|たの}しいと{思|おも}います。',
           meaning: {
-            vi: 'Tôi thấy ở đây nhộn nhịp và vui. (trả lời câu "Bạn nghĩ thế nào về thị trấn này?")',
+            vi: 'Tôi thấy ở đây nhộn nhịp và vui. (trả lời câu "Anh/Chị nghĩ thế nào về thị trấn này?")',
             en: 'I think it\'s lively and fun. (answer to "What do you think about this town?")'
           }
         },
@@ -689,7 +689,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
           {
             ja: 'この{町|まち}についてどう{思|おも}いますか？',
             meaning: {
-              vi: 'Bạn nghĩ thế nào về thị trấn này?',
+              vi: 'Anh nghĩ thế nào về thị trấn này?',
               en: 'What do you think about this town?'
             },
 
@@ -754,8 +754,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         {
           ja: '{寝|ね}る{前|まえ}に「おやすみなさい」と{言|い}います。',
           meaning: {
-            vi: 'Trước khi đi ngủ, người ta nói "Oyasuminasai".',
-            en: 'Before going to bed, people say "Oyasuminasai" (good night).'
+            vi: 'Trước khi đi ngủ, người ta nói: "Chúc ngủ ngon."',
+            en: 'Before going to bed, people say "Good night."'
           }
         },
         {
@@ -870,7 +870,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
         {
           ja: 'パーティーに{行|い}くでしょう？',
           meaning: {
-            vi: 'Bạn sẽ đi dự tiệc đúng không? (hỏi để xác nhận, lên giọng cuối câu)',
+            vi: 'Anh/Chị sẽ đi dự tiệc đúng không? (hỏi để xác nhận, lên giọng cuối câu)',
             en: "You're going to the party, right? (checking, with a rising voice at the end)"
           }
         },
@@ -889,7 +889,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
           after: '？',
           distractors: ['ですか', 'ましょう', 'ません'],
           meaning: {
-            vi: 'Bạn sẽ đi dự tiệc đúng không?',
+            vi: 'Anh/Chị sẽ đi dự tiệc đúng không?',
             en: "You're going to the party, right?"
           }
         },
@@ -909,7 +909,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
           after: 'よ。」',
           distractors: ['{行|い}くでしょう', '{行|い}きましょう', '{行|い}きません'],
           meaning: {
-            vi: 'Bạn sẽ đi dự tiệc đúng không? - Vâng, tôi đi chứ.',
+            vi: 'Anh/Chị sẽ đi dự tiệc đúng không? - Vâng, tôi đi chứ.',
             en: "You're going to the party, right? - Yes, I'm going."
           }
         }
@@ -937,7 +937,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
           {
             ja: 'パーティーに{行|い}くでしょう？',
             meaning: {
-              vi: 'Bạn sẽ đi dự tiệc đúng không?',
+              vi: 'Anh sẽ đi dự tiệc đúng không?',
               en: "You're going to the party, right?"
             },
 
@@ -976,7 +976,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
           {
             ja: 'いいえ、そんなに{暑|あつ}くなかったです。',
             meaning: {
-              vi: 'Không, cũng không nóng lắm.',
+              vi: 'Không, không nóng đến thế đâu.',
               en: "No, it wasn't that hot."
             },
 

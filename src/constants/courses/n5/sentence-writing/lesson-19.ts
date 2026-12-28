@@ -28,14 +28,14 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh đã từng trượt tuyết chưa? ...Rồi, một lần.',
+            vi: 'Anh/Chị đã từng trượt tuyết chưa? ...Rồi, một lần.',
             en: 'Have you ever skied? ...Yes, once.'
           },
           ja: 'スキーをしたことがありますか？……はい、{一|いち}{度|ど}あります。'
         },
         {
           prompt: {
-            vi: 'Anh đã từng cưỡi ngựa chưa? ...Chưa, chưa lần nào.',
+            vi: 'Anh/Chị đã từng cưỡi ngựa chưa? ...Chưa, chưa lần nào.',
             en: 'Have you ever ridden a horse? ...No, never.'
           },
           ja: '{馬|うま}に{乗|の}ったことがありますか？……いいえ、{一|いち}{度|ど}もありません。'

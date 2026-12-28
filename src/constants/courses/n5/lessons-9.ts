@@ -778,7 +778,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         {
           ja: 'どんな{音|おん}{楽|がく}が{好|す}きですか？',
           meaning: {
-            vi: 'Bạn thích loại nhạc nào?',
+            vi: 'Anh/Chị thích loại nhạc nào?',
             en: 'What kind of music do you like?'
           }
         },
@@ -798,7 +798,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: 'スポーツが{好|す}きですか？',
           distractors: ['どう', 'どれ', 'どこ'],
           meaning: {
-            vi: 'Bạn thích môn thể thao nào?',
+            vi: 'Anh/Chị thích môn thể thao nào?',
             en: 'What kind of sports do you like?'
           }
         },
@@ -808,7 +808,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: '{好|す}きですか？',
           distractors: ['を', 'に', 'で'],
           meaning: {
-            vi: 'Bạn thích loại nhạc nào?',
+            vi: 'Anh/Chị thích loại nhạc nào?',
             en: 'What kind of music do you like?'
           }
         },
@@ -819,7 +819,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{嫌|きら}いです', '{好|す}きじゃありません', '{上|じょう}{手|ず}です'],
           meaning: {
-            vi: 'Bạn thích món gì? - Tôi thích món Nhật.',
+            vi: 'Anh/Chị thích món gì? - Tôi thích món Nhật.',
             en: 'What kind of food do you like? - I like Japanese food.'
           }
         }
@@ -1041,7 +1041,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['が', 'ね', 'よ'],
           meaning: {
-            vi: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian. (nêu lý do)',
+            vi: 'Anh/Chị có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian. (nêu lý do)',
             en: "Do you read the newspaper every morning? - No, I don't. I don't have time. (giving the reason)"
           }
         }
@@ -1100,14 +1100,14 @@ export const n5Lesson9: Lesson<Bilingual> = {
         {
           ja: 'どうして、きのう{来|き}ませんでしたか？',
           meaning: {
-            vi: 'Sao hôm qua bạn không đến? (cách hỏi lý do thông dụng nhất)',
+            vi: 'Sao hôm qua anh/chị không đến? (cách hỏi lý do thông dụng nhất)',
             en: "Why didn't you come yesterday? (the most common way to ask why)"
           }
         },
         {
           ja: '{用|よう}{事|じ}がありましたから。',
           meaning: {
-            vi: 'Vì hôm qua tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")',
+            vi: 'Vì hôm qua tôi có việc bận. (trả lời câu "Sao hôm qua anh/chị không đến?")',
             en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")'
           }
         }
@@ -1119,7 +1119,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: '{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みませんか？',
           distractors: ['どう', 'どんな', 'どこ'],
           meaning: {
-            vi: 'Tại sao buổi sáng bạn không đọc báo?',
+            vi: 'Tại sao buổi sáng anh/chị không đọc báo?',
             en: "Why don't you read the newspaper in the morning? (asking the reason)"
           }
         },
@@ -1140,7 +1140,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['が', 'ね', 'と'],
           meaning: {
-            vi: 'Tại sao bạn về sớm? - Vì hôm nay là sinh nhật con tôi.',
+            vi: 'Tại sao anh/chị về sớm? - Vì hôm nay là sinh nhật con tôi.',
             en: "Why are you going home early? - Because it's my child's birthday."
           }
         }

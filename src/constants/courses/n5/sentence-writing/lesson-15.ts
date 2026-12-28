@@ -46,7 +46,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh có biết số điện thoại của anh Yamada không? ...Không, tôi không biết.',
+            vi: 'Anh/Chị có biết số điện thoại của anh Yamada không? ...Không, tôi không biết.',
             en: "Do you know Mr. Yamada's phone number? ...No, I don't."
           },
           ja: '{山|やま}{田|だ}さんの{電|でん}{話|わ}{番|ばん}{号|ごう}を{知|し}っていますか？……いいえ、{知|し}りません。'
@@ -110,7 +110,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh viết địa chỉ vào đây nhé.',
+            vi: 'Anh/Chị viết địa chỉ vào đây nhé.',
             en: 'Please write your address here.'
           },
           ja: 'ここに{住|じゅう}{所|しょ}を{書|か}いてください。'

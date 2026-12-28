@@ -58,8 +58,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
       word: '{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'lấy ra, đưa ra (カードを～: lấy thẻ ra); gửi (thư)',
-        en: 'to take out (カードを～: take out a card); to send (a letter)'
+        vi: 'lấy ra, đưa ra (カードを～: lấy thẻ ra); gửi (手紙を～: gửi thư)',
+        en: 'to take out (カードを～: take out a card); to send (手紙を～: send a letter)'
       }
     },
     {
@@ -82,8 +82,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ra khỏi; tốt nghiệp (大学を～: tốt nghiệp đại học)',
-        en: 'to leave; to graduate from (大学を～: graduate from a university)'
+        vi: 'tốt nghiệp, ra trường (大学を～: tốt nghiệp đại học)',
+        en: 'to graduate (大学を～: graduate from a university)'
       }
     },
     {
@@ -154,7 +154,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       word: '{明|あか}るい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'sáng; vui vẻ (tính cách)',
+        vi: 'sáng, nhiều ánh sáng; vui vẻ (tính cách)',
         en: 'bright (light); cheerful (personality)'
       }
     },
@@ -378,7 +378,6 @@ export const n5Lesson16: Lesson<Bilingual> = {
     {
       word: '{確|かく}{認|にん}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'verb',
       meaning: {
         vi: 'sự xác nhận',
         en: 'confirmation'
@@ -629,7 +628,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'とてもきれいでした。これは{友|とも}{達|だち}の{写|しゃ}{真|しん}です。マリアさんもいますよ。',
           meaning: {
-            vi: 'Đẹp lắm. Đây là ảnh bạn bè tôi. Có cả Maria nữa.',
+            vi: 'Đẹp lắm. Đây là ảnh bạn bè tôi. Có cả chị Maria nữa.',
             en: 'It was very beautiful. This is a photo of my friends. Maria is in it too.'
           }
         },
@@ -637,7 +636,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
           speakerId: 'yuki',
           ja: 'どの{人|ひと}がマリアさんですか？',
           meaning: {
-            vi: 'Người nào là Maria?',
+            vi: 'Người nào là chị Maria?',
             en: 'Which person is Maria?'
           }
         },
@@ -779,13 +778,13 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この{喫|きっ}{茶|さ}{店|てん}は',
-          answer: '{暗|くら}くて',
-          after: '、{狭|せま}いです。',
-          distractors: ['{暗|くら}いで', '{暗|くら}いて', '{暗|くら}で'],
+          before: '{今日|きょう}は{天|てん}{気|き}が',
+          answer: 'よくて',
+          after: '、{暖|あたた}かいです。',
+          distractors: ['いくて', 'いいくて', 'いいで'],
           meaning: {
-            vi: 'Quán cà phê này tối và chật.',
-            en: 'This café is dark and cramped.'
+            vi: 'Hôm nay trời đẹp và ấm.',
+            en: 'The weather is nice and warm today.'
           }
         }
       ],
@@ -861,13 +860,13 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{兄|あに}はエンジニア',
-          answer: 'で',
-          after: '、{東|とう}{京|きょう}に{住|す}んでいます。',
-          distractors: ['て', 'くて', 'の'],
+          before: 'この{部|へ}{屋|や}は',
+          answer: 'きれいで',
+          after: '、{広|ひろ}いです。',
+          distractors: ['きれくて', 'きれいくて', 'きれいな'],
           meaning: {
-            vi: 'Anh trai tôi là kỹ sư và sống ở Tokyo.',
-            en: 'My older brother is an engineer and lives in Tokyo.'
+            vi: 'Căn phòng này sạch và rộng.',
+            en: 'This room is clean and spacious.'
           }
         }
       ],
@@ -936,10 +935,14 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'お{寺|てら}を{見|けん}{学|がく}し',
-          answer: 'てから',
-          after: '、{神|じん}{社|じゃ}へ{行|い}きます。',
-          distractors: ['から', 'ますから', 'てまで'],
+          before: 'お{寺|てら}を',
+          answer: '{見|けん}{学|がく}して',
+          after: 'から、{神|じん}{社|じゃ}へ{行|い}きます。',
+          distractors: [
+            '{見|けん}{学|がく}し',
+            '{見|けん}{学|がく}します',
+            '{見|けん}{学|がく}しって'
+          ],
           meaning: {
             vi: 'Tham quan chùa xong, tôi đi đền.',
             en: "After touring the temple, I'll go to the shrine."
@@ -1018,13 +1021,13 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この{女|おんな}の{子|こ}は{目|め}が{大|おお}きくて、{口|くち}',
-          answer: 'が',
-          after: '{小|ちい}さいです。',
-          distractors: ['を', 'で', 'に'],
+          before: '{大|おお}{阪|さか}',
+          answer: 'は',
+          after: '{食|た}べ{物|もの}がおいしいです。',
+          distractors: ['を', 'に', 'で'],
           meaning: {
-            vi: 'Cô bé này mắt to, miệng nhỏ.',
-            en: 'This girl has big eyes and a small mouth.'
+            vi: 'Osaka thì đồ ăn ngon.',
+            en: 'Osaka has delicious food.'
           }
         }
       ],
@@ -1091,10 +1094,10 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{梅|うめ}{田|だ}で{電|でん}{車|しゃ}',
-          answer: 'を',
-          after: '{降|お}ります。',
-          distractors: ['に', 'で', 'へ'],
+          before: '{梅|うめ}{田|だ}',
+          answer: 'で',
+          after: '{電|でん}{車|しゃ}を{降|お}ります。',
+          distractors: ['に', 'を', 'へ'],
           meaning: {
             vi: 'Tôi xuống tàu điện ở Umeda.',
             en: 'I get off the train at Umeda.'
@@ -1317,10 +1320,10 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: '',
-          answer: 'どの',
-          after: '{人|ひと}が{田|た}{中|なか}さんですか？',
-          distractors: ['どれ', 'どんな', 'どう'],
+          before: 'どの{人|ひと}',
+          answer: 'が',
+          after: '{田|た}{中|なか}さんですか？',
+          distractors: ['は', 'を', 'の'],
           meaning: {
             vi: 'Người nào là anh Tanaka?',
             en: 'Which person is Mr. Tanaka?'

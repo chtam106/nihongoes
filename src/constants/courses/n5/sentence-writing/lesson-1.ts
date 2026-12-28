@@ -160,7 +160,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Rất vui được gặp bạn. (lần đầu gặp)',
+        vi: 'Rất vui được gặp anh/chị. (lần đầu gặp)',
         en: 'Nice to meet you. (when meeting for the first time)'
       },
       ja: 'はじめまして。'
@@ -174,7 +174,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Bạn tên là gì?',
+        vi: 'Anh/Chị tên là gì?',
         en: 'What is your name?'
       },
       ja: 'お{名|な}{前|まえ}は{何|なん}ですか？'
@@ -195,7 +195,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Bạn đến từ đâu?',
+        vi: 'Anh/Chị đến từ đâu?',
         en: 'Where are you from?'
       },
       ja: 'どこから{来|き}ましたか？'

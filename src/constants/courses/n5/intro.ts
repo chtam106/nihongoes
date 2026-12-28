@@ -121,7 +121,7 @@ const n5IntroArticles: ReferenceArticle<Bilingual>[] = [
       {
         ja: '{分|わ}かりますか。',
         meaning: {
-          vi: 'Anh/chị có hiểu không?',
+          vi: 'Anh/Chị có hiểu không?',
           en: 'Do you understand?'
         }
       },
