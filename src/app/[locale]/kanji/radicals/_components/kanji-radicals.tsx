@@ -20,11 +20,9 @@ import {
   Card,
   CardActionArea,
   CardContent,
-  Divider,
   FormControl,
   InputAdornment,
   InputLabel,
-  Link,
   MenuItem,
   Paper,
   Select,
@@ -35,9 +33,8 @@ import {
 import type { SelectChangeEvent } from '@mui/material/Select';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
-import { DetailsDialog, KanjiGlossList } from '@/components/kanji-gloss';
 import { PageContainer } from '@/components/page-container';
-import { GROUP_GAP, RadicalInfoLines } from '@/components/radical-info-lines';
+import { RadicalCardContent, RadicalKanjiContext } from '@/components/radical-info-lines';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
 import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { ScrollButton } from '@/components/scroll-button';
@@ -45,7 +42,6 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { radicalAskContext } from '@/features/flashcards/study-menu.ts';
 import {
   COMMON_RADICAL_NUMBERS,
-  formatKanjiMeaning,
   getRadicalStrokeIndex,
   groupRadicalsByStrokes,
   isCommonRadical,
@@ -131,314 +127,6 @@ const RadicalCard = memo(function RadicalCard({
     </SaveableCard>
   );
 });
-
-/** How many kanji a radical card lists before its See all link. */
-const RADICAL_KANJI_SHOWN = 8;
-
-/**
- * On a phone, a kanji line with a See more link is two lines of running text with the link in the
- * bottom-right corner. The empty float keeps that corner free: its shape lets the first line run
- * the whole width and stops the second one before the link. Kanji past the second line are cut off.
- */
-const KANJI_ROW_PX = 32;
-const twoLinesWithLinkSx = {
-  display: {
-    xs: 'block',
-    md: 'flex'
-  },
-  position: 'relative',
-  maxHeight: {
-    xs: 2 * KANJI_ROW_PX,
-    md: 'none'
-  },
-  overflow: {
-    xs: 'clip',
-    md: 'visible'
-  },
-  lineHeight: {
-    xs: `${KANJI_ROW_PX}px`,
-    md: 'inherit'
-  },
-  '&::before': {
-    content: '""',
-    display: {
-      xs: 'block',
-      md: 'none'
-    },
-    float: 'right',
-    width: '5.5em',
-    height: 2 * KANJI_ROW_PX,
-    shapeOutside: `inset(${KANJI_ROW_PX}px 0 0 0)`
-  },
-  '& [role="button"]': {
-    mr: {
-      xs: 1.5,
-      md: 0
-    },
-    py: 0
-  }
-} as const;
-
-type RadicalKanjiLineProps = {
-  radical: Radical;
-  kanji: readonly string[];
-  glosses: KanjiGlossMap;
-};
-
-/**
- * The first kanji filed under a radical, as a `Label: text` line: each shows its own meaning on
- * hover or click (`KanjiGlossList`), and a link opens the whole list when there are more.
- */
-function RadicalKanjiLine({ radical, kanji, glosses }: RadicalKanjiLineProps) {
-  const { t } = useTranslation();
-  const [open, setOpen] = useState(false);
-  const title = t('kanji.radicalKanjiDialogTitle', { char: radical.char });
-  const hasMore = kanji.length > RADICAL_KANJI_SHOWN;
-
-  const list = (
-    <KanjiGlossList
-      inline
-      kanji={kanji.slice(0, RADICAL_KANJI_SHOWN).map((char) => glosses[char] ?? { char })}
-    />
-  );
-
-  return (
-    <Box
-      sx={[
-        {
-          display: 'flex',
-          flexWrap: {
-            xs: 'wrap',
-            md: hasMore ? 'nowrap' : 'wrap'
-          },
-          alignItems: 'baseline',
-          columnGap: 1.5,
-          rowGap: {
-            xs: 0,
-            md: 0.5
-          },
-          // On a phone the kanji's own padding makes most of the gap.
-          mt: {
-            xs: 1,
-            md: GROUP_GAP
-          }
-        },
-        hasMore && twoLinesWithLinkSx
-      ]}
-    >
-      <Typography
-        component="span"
-        variant="body1"
-        sx={{
-          flexShrink: 0,
-          fontWeight: 600,
-          lineHeight: hasMore ? { xs: 'inherit' } : undefined,
-          mr: hasMore
-            ? {
-                xs: 1.5,
-                md: 0
-              }
-            : 0
-        }}
-      >
-        {t('kanji.radicalKanjiLabel')}:
-      </Typography>
-      {!hasMore && list}
-      {/* From `md` the kanji keep to the label's line with the link at its end: those that do not fit
-          wrap to a second line, which is cut off. */}
-      {hasMore && (
-        <Box
-          sx={{
-            typography: 'body1',
-            display: {
-              xs: 'contents',
-              md: 'flex'
-            },
-            alignItems: 'baseline',
-            columnGap: 1.5,
-            minWidth: 0
-          }}
-        >
-          <Box
-            sx={{
-              display: {
-                xs: 'contents',
-                md: 'flex'
-              },
-              flexWrap: 'wrap',
-              columnGap: 1.5,
-              minWidth: 0,
-              maxHeight: '1lh',
-              overflow: 'clip'
-            }}
-          >
-            {list}
-          </Box>
-          <Link
-            component="button"
-            type="button"
-            variant="body1"
-            underline="hover"
-            aria-haspopup="dialog"
-            aria-label={`${t('kanji.radicalKanjiAll')}: ${title}`}
-            onClick={() => setOpen(true)}
-            sx={{
-              flexShrink: 0,
-              lineHeight: {
-                xs: `${KANJI_ROW_PX}px`,
-                md: 'inherit'
-              },
-              position: {
-                xs: 'absolute',
-                md: 'static'
-              },
-              right: 0,
-              bottom: 0
-            }}
-          >
-            {t('kanji.radicalKanjiAll')}
-          </Link>
-        </Box>
-      )}
-      <DetailsDialog open={open} onClose={() => setOpen(false)} title={title}>
-        {open && (
-          <Box
-            sx={{
-              display: 'grid',
-              gridTemplateColumns: {
-                xs: 'minmax(0, 1fr)',
-                sm: 'repeat(2, minmax(0, 1fr))'
-              },
-              columnGap: 3,
-              rowGap: 1
-            }}
-          >
-            {kanji.map((char) => (
-              <Box
-                key={char}
-                sx={{
-                  display: 'flex',
-                  alignItems: 'baseline',
-                  gap: 2
-                }}
-              >
-                <Typography
-                  lang="ja"
-                  sx={{
-                    fontSize: 24,
-                    fontWeight: 600,
-                    lineHeight: 1.3
-                  }}
-                >
-                  {char}
-                </Typography>
-                <Typography variant="body1">
-                  {formatKanjiMeaning(glosses[char]?.meaning ?? '')}
-                </Typography>
-              </Box>
-            ))}
-          </Box>
-        )}
-      </DetailsDialog>
-    </Box>
-  );
-}
-
-type RadicalCardContentProps = {
-  radical: Radical;
-  /** The tag in the top-left corner: the radical's place in the list shown. */
-  position: number;
-  /** The kanji filed under the radical. */
-  kanji: readonly string[];
-  kanjiGlosses: KanjiGlossMap;
-};
-
-/**
- * The body of a radical card, two blocks with a divider between them. On top the radical,
- * with the Hán-Việt reading (Vietnamese only), the meaning and the variant forms beside it from
- * `md`, under it on a phone. Below, over the card's whole width, the sense as a
- * building block, the look-alikes and the kanji filed under it.
- */
-function RadicalCardContent({ radical, position, kanji, kanjiGlosses }: RadicalCardContentProps) {
-  const { t } = useTranslation();
-
-  return (
-    <Box
-      sx={{
-        position: 'relative',
-        // Room for the #N tag in the top-left corner.
-        pt: 2.5
-      }}
-    >
-      <Box
-        sx={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          display: 'flex',
-          columnGap: 1,
-          fontSize: 14,
-          lineHeight: 1,
-          fontWeight: 600
-        }}
-      >
-        <Box component="span" sx={{ color: 'text.secondary' }}>
-          #{position}
-        </Box>
-        {isCommonRadical(radical) && (
-          <Box component="span" sx={{ color: 'primary.main' }}>
-            {t('kanji.radicalsCommonTag')}
-          </Box>
-        )}
-      </Box>
-      <Box
-        sx={{
-          display: 'flex',
-          flexDirection: {
-            xs: 'column',
-            md: 'row'
-          },
-          alignItems: {
-            xs: 'flex-start',
-            md: 'center'
-          },
-          gap: {
-            xs: 1.5,
-            md: 3
-          }
-        }}
-      >
-        <Typography
-          lang="ja"
-          sx={{
-            flexShrink: 0,
-            fontWeight: 600,
-            fontSize: {
-              xs: 40,
-              md: 56
-            },
-            lineHeight: 1.1
-          }}
-        >
-          {radical.char}
-        </Typography>
-        <RadicalInfoLines radical={radical} part="head" variants="all" sx={{ minWidth: 0 }} />
-      </Box>
-      <Divider
-        sx={{
-          my: 1.5,
-          borderStyle: 'dashed',
-          borderBottomWidth: 1,
-          opacity: 0.8
-        }}
-      />
-      <RadicalInfoLines radical={radical} part="details" />
-      {kanji.length > 0 && (
-        <RadicalKanjiLine radical={radical} kanji={kanji} glosses={kanjiGlosses} />
-      )}
-    </Box>
-  );
-}
 
 type KanjiRadicalsPageProps = {
   /** The kanji filed under each radical, keyed by radical number (computed server-side). */
@@ -638,6 +326,14 @@ function KanjiRadicalsPage({ kanji, kanjiGlosses, defaults }: KanjiRadicalsPageP
     () => new Map(ordered.map((radical, place) => [radical.number, place + 1])),
     [ordered]
   );
+  const kanjiData = useMemo(
+    () => ({
+      kanji,
+      glosses: kanjiGlosses,
+      positions
+    }),
+    [kanji, kanjiGlosses, positions]
+  );
   const found = useMemo(
     () =>
       query
@@ -660,208 +356,210 @@ function KanjiRadicalsPage({ kanji, kanjiGlosses, defaults }: KanjiRadicalsPageP
 
   return (
     <SaveCardScope defaults={defaults}>
-      <PageContainer bottomGutter>
-        <Stack spacing={4}>
-          <Box>
-            <Heading component="h1">{t('kanji.radicalsTitle')}</Heading>
-            <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-              {t('kanji.radicalsIntro')}
-            </Typography>
-          </Box>
-
-          <Stack spacing={1.5}>
-            <Box
-              sx={{
-                display: 'flex',
-                flexWrap: 'wrap',
-                gap: 1.5
-              }}
-            >
-              <RadicalSearchField onSearch={setSearch} />
-              <FormControl
-                size="small"
-                sx={{
-                  flex: {
-                    xs: '1 1 100%',
-                    md: '0 0 240px'
-                  }
-                }}
-              >
-                <InputLabel id="radical-sort-label">{t('kanji.radicalsSortLabel')}</InputLabel>
-                <Select<RadicalSort>
-                  labelId="radical-sort-label"
-                  value={shown}
-                  label={t('kanji.radicalsSortLabel')}
-                  onChange={handleSortChange}
-                >
-                  <MenuItem value="default">{t('kanji.radicalsSortDefault')}</MenuItem>
-                  <MenuItem value="usage">{t('kanji.radicalsSortUsage')}</MenuItem>
-                  <MenuItem value="common">
-                    {t('kanji.radicalsQuizScopeCommon', { count: COMMON_RADICAL_NUMBERS.length })}
-                  </MenuItem>
-                </Select>
-              </FormControl>
+      <RadicalKanjiContext.Provider value={kanjiData}>
+        <PageContainer bottomGutter>
+          <Stack spacing={4}>
+            <Box>
+              <Heading component="h1">{t('kanji.radicalsTitle')}</Heading>
+              <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
+                {t('kanji.radicalsIntro')}
+              </Typography>
             </Box>
 
-            {!query && shown === 'default' && (
+            <Stack spacing={1.5}>
               <Box
-                component="nav"
-                aria-label={t('kanji.radicalsStrokeJumpLabel')}
                 sx={{
-                  // Seven even columns under the label on a phone, one wrapping row from `md`.
-                  display: {
-                    xs: 'grid',
-                    md: 'flex'
-                  },
-                  gridTemplateColumns: 'repeat(7, 1fr)',
+                  display: 'flex',
                   flexWrap: 'wrap',
-                  alignItems: 'center'
+                  gap: 1.5
                 }}
               >
-                <Typography
-                  variant="body1"
-                  color="text.secondary"
+                <RadicalSearchField onSearch={setSearch} />
+                <FormControl
+                  size="small"
                   sx={{
-                    gridColumn: '1 / -1',
-                    mr: 0.5
+                    flex: {
+                      xs: '1 1 100%',
+                      md: '0 0 240px'
+                    }
                   }}
                 >
-                  {t('kanji.radicalsStrokeJumpLabel')}:
-                </Typography>
-                {groups.map((group) => (
-                  <Button
-                    key={group.strokes}
-                    component="a"
-                    href={`#strokes-${group.strokes}`}
-                    size="small"
-                    aria-label={t('kanji.radicalsStrokesGroup', { count: group.strokes })}
+                  <InputLabel id="radical-sort-label">{t('kanji.radicalsSortLabel')}</InputLabel>
+                  <Select<RadicalSort>
+                    labelId="radical-sort-label"
+                    value={shown}
+                    label={t('kanji.radicalsSortLabel')}
+                    onChange={handleSortChange}
+                  >
+                    <MenuItem value="default">{t('kanji.radicalsSortDefault')}</MenuItem>
+                    <MenuItem value="usage">{t('kanji.radicalsSortUsage')}</MenuItem>
+                    <MenuItem value="common">
+                      {t('kanji.radicalsQuizScopeCommon', { count: COMMON_RADICAL_NUMBERS.length })}
+                    </MenuItem>
+                  </Select>
+                </FormControl>
+              </Box>
+
+              {!query && shown === 'default' && (
+                <Box
+                  component="nav"
+                  aria-label={t('kanji.radicalsStrokeJumpLabel')}
+                  sx={{
+                    // Seven even columns under the label on a phone, one wrapping row from `md`.
+                    display: {
+                      xs: 'grid',
+                      md: 'flex'
+                    },
+                    gridTemplateColumns: 'repeat(7, 1fr)',
+                    flexWrap: 'wrap',
+                    alignItems: 'center'
+                  }}
+                >
+                  <Typography
+                    variant="body1"
+                    color="text.secondary"
                     sx={{
-                      minWidth: 40,
-                      minHeight: {
-                        xs: 44,
-                        md: 36
-                      },
-                      px: 1,
-                      fontSize: '1rem'
+                      gridColumn: '1 / -1',
+                      mr: 0.5
                     }}
                   >
-                    {group.strokes}
-                  </Button>
-                ))}
-              </Box>
-            )}
-            {/* Always here, so a screen reader hears it change. */}
-            <Box role="status" sx={{ display: 'contents' }}>
-              {query && (
-                <Typography variant="body1" color="text.secondary">
-                  {found.length > 0
-                    ? t('kanji.radicalsCount', { count: found.length })
-                    : t('kanji.radicalsSearchEmpty')}
-                </Typography>
+                    {t('kanji.radicalsStrokeJumpLabel')}:
+                  </Typography>
+                  {groups.map((group) => (
+                    <Button
+                      key={group.strokes}
+                      component="a"
+                      href={`#strokes-${group.strokes}`}
+                      size="small"
+                      aria-label={t('kanji.radicalsStrokesGroup', { count: group.strokes })}
+                      sx={{
+                        minWidth: 40,
+                        minHeight: {
+                          xs: 44,
+                          md: 36
+                        },
+                        px: 1,
+                        fontSize: '1rem'
+                      }}
+                    >
+                      {group.strokes}
+                    </Button>
+                  ))}
+                </Box>
               )}
-            </Box>
-          </Stack>
+              {/* Always here, so a screen reader hears it change. */}
+              <Box role="status" sx={{ display: 'contents' }}>
+                {query && (
+                  <Typography variant="body1" color="text.secondary">
+                    {found.length > 0
+                      ? t('kanji.radicalsCount', { count: found.length })
+                      : t('kanji.radicalsSearchEmpty')}
+                  </Typography>
+                )}
+              </Box>
+            </Stack>
 
-          {/* Out of the way of the results while searching. */}
-          {!query && (
-            <Stack spacing={2}>
-              <Card elevation={0} sx={tonalSurfaceSx}>
-                <CardActionArea
-                  component={RouterLink}
-                  to={KANJI_RADICALS_QUIZ_PATH}
-                  sx={{
-                    userSelect: 'text',
-                    width: '100%'
-                  }}
-                >
-                  <CardContent
+            {/* Out of the way of the results while searching. */}
+            {!query && (
+              <Stack spacing={2}>
+                <Card elevation={0} sx={tonalSurfaceSx}>
+                  <CardActionArea
+                    component={RouterLink}
+                    to={KANJI_RADICALS_QUIZ_PATH}
                     sx={{
-                      p: {
-                        xs: 2,
-                        md: 2.5
-                      },
-                      '&:last-child': {
-                        pb: {
+                      userSelect: 'text',
+                      width: '100%'
+                    }}
+                  >
+                    <CardContent
+                      sx={{
+                        p: {
                           xs: 2,
                           md: 2.5
+                        },
+                        '&:last-child': {
+                          pb: {
+                            xs: 2,
+                            md: 2.5
+                          }
                         }
-                      }
-                    }}
-                  >
-                    <Box
-                      sx={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: 2,
-                        width: '100%'
                       }}
                     >
                       <Box
                         sx={{
-                          flex: '1 1 auto',
-                          minWidth: 0
+                          display: 'flex',
+                          alignItems: 'center',
+                          gap: 2,
+                          width: '100%'
                         }}
                       >
-                        <Heading scale="subsection" component="h2">
-                          {t('kanji.radicalsQuizTitle')}
-                        </Heading>
-                        <Typography variant="body1" color="text.secondary">
-                          {t('kanji.radicalsQuizBody')}
-                        </Typography>
+                        <Box
+                          sx={{
+                            flex: '1 1 auto',
+                            minWidth: 0
+                          }}
+                        >
+                          <Heading scale="subsection" component="h2">
+                            {t('kanji.radicalsQuizTitle')}
+                          </Heading>
+                          <Typography variant="body1" color="text.secondary">
+                            {t('kanji.radicalsQuizBody')}
+                          </Typography>
+                        </Box>
+                        <ArrowForwardIcon color="primary" aria-hidden sx={{ flex: '0 0 auto' }} />
                       </Box>
-                      <ArrowForwardIcon color="primary" aria-hidden sx={{ flex: '0 0 auto' }} />
-                    </Box>
-                  </CardContent>
-                </CardActionArea>
-              </Card>
-            </Stack>
-          )}
+                    </CardContent>
+                  </CardActionArea>
+                </Card>
+              </Stack>
+            )}
 
-          {query && (
-            <RadicalCardGrid
-              items={found}
-              positions={positions}
-              activeIndex={activeIndex}
-              kanji={kanji}
-              kanjiGlosses={kanjiGlosses}
-            />
-          )}
+            {query && (
+              <RadicalCardGrid
+                items={found}
+                positions={positions}
+                activeIndex={activeIndex}
+                kanji={kanji}
+                kanjiGlosses={kanjiGlosses}
+              />
+            )}
 
-          {!query && shown !== 'default' && (
-            <RadicalCardGrid
-              items={shown === 'usage' ? byUsage : byUsage.filter(isCommonRadical)}
-              positions={positions}
-              activeIndex={activeIndex}
-              kanji={kanji}
-              kanjiGlosses={kanjiGlosses}
-            />
-          )}
+            {!query && shown !== 'default' && (
+              <RadicalCardGrid
+                items={shown === 'usage' ? byUsage : byUsage.filter(isCommonRadical)}
+                positions={positions}
+                activeIndex={activeIndex}
+                kanji={kanji}
+                kanjiGlosses={kanjiGlosses}
+              />
+            )}
 
-          {!query &&
-            shown === 'default' &&
-            groups.map((group) => (
-              <Box key={group.strokes}>
-                <Heading
-                  scale="subsection"
-                  component="h2"
-                  id={`strokes-${group.strokes}`}
-                  sx={[scrollMarginTopSx, { mb: 1.5 }]}
-                >
-                  {t('kanji.radicalsStrokesGroup', { count: group.strokes })}
-                </Heading>
-                <RadicalCardGrid
-                  items={group.items}
-                  positions={positions}
-                  activeIndex={activeIndex}
-                  kanji={kanji}
-                  kanjiGlosses={kanjiGlosses}
-                />
-              </Box>
-            ))}
-        </Stack>
+            {!query &&
+              shown === 'default' &&
+              groups.map((group) => (
+                <Box key={group.strokes}>
+                  <Heading
+                    scale="subsection"
+                    component="h2"
+                    id={`strokes-${group.strokes}`}
+                    sx={[scrollMarginTopSx, { mb: 1.5 }]}
+                  >
+                    {t('kanji.radicalsStrokesGroup', { count: group.strokes })}
+                  </Heading>
+                  <RadicalCardGrid
+                    items={group.items}
+                    positions={positions}
+                    activeIndex={activeIndex}
+                    kanji={kanji}
+                    kanjiGlosses={kanjiGlosses}
+                  />
+                </Box>
+              ))}
+          </Stack>
 
-        <ScrollButton />
-      </PageContainer>
+          <ScrollButton />
+        </PageContainer>
+      </RadicalKanjiContext.Provider>
     </SaveCardScope>
   );
 }
