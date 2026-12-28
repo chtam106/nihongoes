@@ -59,6 +59,25 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting<Bilingual> = {
           ja: 'ビザは{要|い}らないけど、パスポートは{要|い}る。'
         }
       ]
+    },
+    {
+      pattern: 'V-て(い)る',
+      items: [
+        {
+          prompt: {
+            vi: 'Anh trai tôi đang ngủ. (nói thân mật, bỏ い)',
+            en: 'My older brother is sleeping. (casual, drop い)'
+          },
+          ja: '{兄|あに}は{寝|ね}てる。'
+        },
+        {
+          prompt: {
+            vi: 'Cậu có biết anh Miller không? (nói thân mật, bỏ trợ từ và い)',
+            en: 'Do you know Mr. Miller? (casual, drop the particle and い)'
+          },
+          ja: 'ミラーさん{知|し}ってる？'
+        }
+      ]
     }
   ],
   phrases: [

@@ -27,7 +27,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Đừng quên báo cáo.',
+            vi: 'Đừng quên bản báo cáo.',
             en: "Please don't forget the report."
           },
           ja: 'レポートを{忘|わす}れないでください。'

@@ -47,14 +47,14 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tối qua anh có học bài không? (tối qua: きのうの晩) ...Có, tôi có học.',
+            vi: 'Tối qua anh/chị có học bài không? (tối qua: きのうの晩) ...Có, tôi có học.',
             en: 'Did you study last night? (last night: きのうの晩) ...Yes, I studied.'
           },
           ja: 'きのうの{晩|ばん}、{勉|べん}{強|きょう}しましたか？……はい、{勉|べん}{強|きょう}しました。'
         },
         {
           prompt: {
-            vi: 'Thứ bảy anh cũng làm việc à? ...Không, tôi không làm việc.',
+            vi: 'Thứ bảy anh/chị cũng làm việc à? ...Không, tôi không làm việc.',
             en: 'Do you work on Saturdays too? ...No, I do not work.'
           },
           ja: '{土|ど}{曜|よう}{日|び}も{働|はたら}きますか？……いいえ、{働|はたら}きません。'

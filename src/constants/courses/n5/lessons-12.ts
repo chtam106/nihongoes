@@ -996,14 +996,14 @@ export const n5Lesson12: Lesson<Bilingual> = {
         {
           ja: 'コーヒーと{紅|こう}{茶|ちゃ}とどちらが{好|す}きですか？',
           meaning: {
-            vi: 'Bạn thích cà phê hay trà đen hơn?',
+            vi: 'Anh/Chị thích cà phê hay trà đen hơn?',
             en: 'Which do you like better, coffee or black tea?'
           }
         },
         {
           ja: '{紅|こう}{茶|ちゃ}のほうが{好|す}きです。',
           meaning: {
-            vi: 'Tôi thích trà đen hơn. (trả lời câu "Bạn thích cà phê hay trà đen hơn?")',
+            vi: 'Tôi thích trà đen hơn. (trả lời câu "Anh/Chị thích cà phê hay trà đen hơn?")',
             en: 'I like black tea better. (answer to "Which do you like better, coffee or black tea?")'
           }
         }
@@ -1035,7 +1035,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
           after: '{好|す}きです。」',
           distractors: ['どちらが', 'どれも', 'どちら'],
           meaning: {
-            vi: 'Bạn thích biển hay núi hơn? - Tôi thích cả hai.',
+            vi: 'Anh/Chị thích biển hay núi hơn? - Tôi thích cả hai.',
             en: 'Which do you like better, the sea or the mountains? - I like both.'
           }
         }
@@ -1116,14 +1116,14 @@ export const n5Lesson12: Lesson<Bilingual> = {
         {
           ja: '{家|か}{族|ぞく}の{中|なか}でだれがいちばん{忙|いそが}しいですか？',
           meaning: {
-            vi: 'Trong gia đình bạn, ai bận nhất?',
+            vi: 'Trong gia đình anh/chị, ai bận nhất?',
             en: 'Who is the busiest in your family?'
           }
         },
         {
           ja: '{父|ちち}がいちばん{忙|いそが}しいです。',
           meaning: {
-            vi: 'Bố tôi bận nhất. (trả lời câu "Trong gia đình bạn, ai bận nhất?")',
+            vi: 'Bố tôi bận nhất. (trả lời câu "Trong gia đình anh/chị, ai bận nhất?")',
             en: 'My father is the busiest. (answer to "Who is the busiest in your family?")'
           }
         }
@@ -1260,7 +1260,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
           after: 'がいいです。」',
           distractors: ['{静|しず}かの', '{静|しず}かな', '{静|しず}かくの'],
           meaning: {
-            vi: 'Bạn thích phòng như thế nào? - Tôi thích phòng yên tĩnh.',
+            vi: 'Anh/Chị thích phòng như thế nào? - Tôi thích phòng yên tĩnh.',
             en: "What kind of room would you like? - I'd like a quiet one."
           }
         },

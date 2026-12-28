@@ -771,7 +771,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           after: '？」「{本|ほん}を{読|よ}んでいます。」',
           distractors: ['しますか', 'しましたか', 'しませんか'],
           meaning: {
-            vi: 'Bây giờ bạn đang làm gì? - Tôi đang đọc sách.',
+            vi: 'Bây giờ anh/chị đang làm gì? - Tôi đang đọc sách.',
             en: "What are you doing now? - I'm reading a book."
           }
         }

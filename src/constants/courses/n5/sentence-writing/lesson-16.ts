@@ -53,7 +53,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tom là sinh viên, giỏi tiếng Nhật.',
+            vi: 'Anh Tom là sinh viên, giỏi tiếng Nhật.',
             en: 'Tom is a student, and his Japanese is good.'
           },
           ja: 'トムさんは{学|がく}{生|せい}で、{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}です。'
@@ -84,7 +84,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Yuki tóc dài.',
+            vi: 'Chị Yuki tóc dài.',
             en: 'Yuki has long hair.'
           },
           ja: 'ユキさんは{髪|かみ}が{長|なが}いです。'
@@ -141,7 +141,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh/chị lên xe buýt nào?',
+            vi: 'Anh/Chị lên xe buýt nào?',
             en: 'Which bus do you take?'
           },
           ja: 'どのバスに{乗|の}りますか？'
@@ -173,8 +173,8 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Anh/Chị rút tiền phải không?',
-        en: 'Are you withdrawing money?'
+        vi: 'Anh/Chị rút tiền phải không? (nhân viên ngân hàng hỏi khách, nói lịch sự)',
+        en: 'Are you withdrawing money? (a bank clerk politely asking a customer)'
       },
       ja: 'お{引|ひ}き{出|だ}しですか？'
     }

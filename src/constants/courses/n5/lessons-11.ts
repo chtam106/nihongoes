@@ -826,7 +826,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
         {
           ja: '{卵|たまご}をいくつ{買|か}いましたか？',
           meaning: {
-            vi: 'Bạn đã mua mấy quả trứng?',
+            vi: 'Anh/Chị đã mua mấy quả trứng?',
             en: 'How many eggs did you buy?'
           }
         },
@@ -840,7 +840,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
         {
           ja: '{５|いつ}つ{買|か}いました。',
           meaning: {
-            vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả trứng?")',
+            vi: 'Tôi đã mua 5 quả. (trả lời câu "Anh/Chị đã mua mấy quả trứng?")',
             en: 'I bought five. (answer to "How many eggs did you buy?")'
           }
         }
@@ -1122,7 +1122,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           after: '{国|くに}へ{帰|かえ}りますか？',
           distractors: ['{何|なん}{人|にん}', '{何|なん}{台|だい}', 'いくつ'],
           meaning: {
-            vi: 'Mỗi năm bạn về nước mấy lần?',
+            vi: 'Mỗi năm anh/chị về nước mấy lần?',
             en: 'How many times a year do you go back to your country?'
           }
         }

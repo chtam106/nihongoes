@@ -124,8 +124,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
       word: '{調|ちょう}{子|し}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tình trạng (sức khỏe, máy móc)',
-        en: "condition (of one's health, a machine)"
+        vi: 'tình trạng (sức khỏe, máy móc, ...)',
+        en: "condition (of one's health, a machine, ...)"
       }
     },
     {
@@ -166,14 +166,6 @@ export const n5Lesson19: Lesson<Bilingual> = {
       meaning: {
         vi: 'nhờ trời, nhờ mọi người (nói khi báo tin tốt về mình, để cảm ơn người đã hỏi thăm)',
         en: 'thank you for asking, thankfully (said when you share good news about yourself, to thank someone for their concern)'
-      }
-    },
-    {
-      word: 'でも',
-      partOfSpeech: 'conjunction',
-      meaning: {
-        vi: 'nhưng, tuy nhiên (thường đứng đầu câu để nêu ý trái ngược)',
-        en: 'but, however (often starts a sentence to introduce a contrast)'
       }
     },
     {
@@ -473,21 +465,21 @@ export const n5Lesson19: Lesson<Bilingual> = {
         {
           ja: 'はい、{２|に}{回|かい}あります。',
           meaning: {
-            vi: 'Rồi, 2 lần. (trả lời câu "Bạn đã từng leo núi Phú Sĩ chưa?")',
+            vi: 'Rồi, 2 lần. (trả lời câu "Anh/Chị đã từng leo núi Phú Sĩ chưa?")',
             en: 'Yes, twice. (answer to "Have you ever climbed Mount Fuji?")'
           }
         },
         {
           ja: 'いいえ、{一|いち}{度|ど}もありません。',
           meaning: {
-            vi: 'Chưa, chưa lần nào. (trả lời câu "Bạn đã từng leo núi Phú Sĩ chưa?")',
+            vi: 'Chưa, chưa lần nào. (trả lời câu "Anh/Chị đã từng leo núi Phú Sĩ chưa?")',
             en: 'No, never. (answer to "Have you ever climbed Mount Fuji?")'
           }
         },
         {
           ja: '{富|ふ}{士|じ}{山|さん}に{登|のぼ}ったことがありますか？',
           meaning: {
-            vi: 'Bạn đã từng leo núi Phú Sĩ chưa?',
+            vi: 'Anh/Chị đã từng leo núi Phú Sĩ chưa?',
             en: 'Have you ever climbed Mount Fuji?'
           }
         }
@@ -500,7 +492,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           after: 'ことがありますか？',
           distractors: ['{行|い}いた', '{行|い}きた', '{行|い}く'],
           meaning: {
-            vi: 'Bạn đã từng đi Hokkaido chưa?',
+            vi: 'Anh/Chị đã từng đi Hokkaido chưa?',
             en: 'Have you ever been to Hokkaido?'
           }
         },
@@ -510,7 +502,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           after: 'がありますか？',
           distractors: ['の', 'もの', 'が'],
           meaning: {
-            vi: 'Bạn đã từng cưỡi ngựa chưa?',
+            vi: 'Anh/Chị đã từng cưỡi ngựa chưa?',
             en: 'Have you ever ridden a horse?'
           }
         },
@@ -520,7 +512,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           after: 'ありません。」',
           distractors: ['{一|いち}{度|ど}', 'もう', 'いつも'],
           meaning: {
-            vi: 'Bạn đã từng cưỡi ngựa chưa? - Chưa, chưa lần nào.',
+            vi: 'Anh/Chị đã từng cưỡi ngựa chưa? - Chưa, chưa lần nào.',
             en: 'Have you ever ridden a horse? - No, never.'
           }
         }
@@ -627,7 +619,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           before: '{休|やす}みの{日|ひ}はテニスを',
           answer: 'したり',
           after: '、{散|さん}{歩|ぽ}したりします。',
-          distractors: ['して', 'した', 'しり'],
+          distractors: ['するたり', 'した', 'しり'],
           meaning: {
             vi: 'Ngày nghỉ tôi chơi quần vợt, đi dạo, v.v.',
             en: 'On my days off I do things like playing tennis and taking walks.'
@@ -721,7 +713,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           before: 'だんだん',
           answer: '{暖|あたた}かく',
           after: 'なります。',
-          distractors: ['{暖|あたた}かい', '{暖|あたた}かに', '{暖|あたた}かくて'],
+          distractors: ['{暖|あたた}かい', '{暖|あたた}かいに', '{暖|あたた}かくて'],
           meaning: {
             vi: 'Trời sẽ ấm dần lên.',
             en: 'It will gradually get warmer.'

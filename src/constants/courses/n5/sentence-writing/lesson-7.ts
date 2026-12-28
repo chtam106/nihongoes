@@ -85,14 +85,14 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh ăn tối chưa? ...Rồi, tôi ăn rồi. (câu đáp dùng もう)',
+            vi: 'Anh/Chị ăn tối chưa? ...Rồi, tôi ăn rồi. (câu đáp dùng もう)',
             en: 'Have you had dinner yet? ...Yes, I have already had it. (use もう in the answer)'
           },
           ja: 'もう{晩|ばん}ごはんを{食|た}べましたか？……はい、もう{食|た}べました。'
         },
         {
           prompt: {
-            vi: 'Anh gửi báo cáo chưa? ...Chưa. Bây giờ tôi gửi đây. (dùng これから)',
+            vi: 'Anh/Chị gửi báo cáo chưa? ...Chưa. Bây giờ tôi gửi đây. (dùng これから)',
             en: "Have you sent the report yet? ...No, not yet. I'm going to send it now. (use これから)"
           },
           ja: 'もうレポートを{送|おく}りましたか？……いいえ、まだです。これから{送|おく}ります。'
@@ -111,7 +111,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bạn uống cà phê không? (lược を)',
+            vi: 'Anh/Chị uống cà phê không? (lược を)',
             en: 'Will you drink some coffee? (drop を)'
           },
           ja: 'コーヒー、{飲|の}みますか？'

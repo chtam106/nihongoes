@@ -42,8 +42,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       word: '{送|おく}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đưa, tiễn (人を～: đưa ai ra ga, về nhà)',
-        en: 'to see off, to take home (人を～: take someone to the station or home)'
+        vi: 'đưa, tiễn (人を～: đưa ai ra ga, về nhà, ...)',
+        en: 'to see off, to take home (人を～: take someone to the station, home, ...)'
       }
     },
     {
@@ -74,8 +74,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       word: '{直|なお}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'sửa (đồ hỏng, lỗi sai)',
-        en: 'to fix, to correct (something broken, a mistake)'
+        vi: 'sửa (đồ hỏng, lỗi sai, ...)',
+        en: 'to fix, to correct (something broken, a mistake, ...)'
       }
     },
     {
@@ -605,7 +605,7 @@ export const n5Lesson24: Lesson<Bilingual> = {
           before: '「すてきな{傘|かさ}ですね。」「ええ、{田|た}{中|なか}さんが{貸|か}して',
           answer: 'くれました',
           after: '。」',
-          distractors: ['あげました', 'もらいました', 'くれます'],
+          distractors: ['あげました', 'もらいました', 'くれません'],
           meaning: {
             vi: 'Cái ô đẹp quá nhỉ. - Vâng, anh Tanaka cho tôi mượn đấy.',
             en: "That's a lovely umbrella. - Yes, Mr. Tanaka lent it to me."

@@ -27,7 +27,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bạn đang làm gì vậy? ...Tôi đang xem phim.',
+            vi: 'Anh/Chị đang làm gì vậy? ...Tôi đang xem phim.',
             en: "What are you doing? ...I'm watching a movie."
           },
           ja: '{何|なに}をしていますか？……{映|えい}{画|が}を{見|み}ています。'

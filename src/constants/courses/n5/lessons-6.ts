@@ -799,21 +799,21 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: '{日|にち}{曜|よう}{日|び}、{何|なに}をしますか？',
           meaning: {
-            vi: 'Chủ nhật bạn làm gì?',
+            vi: 'Chủ nhật anh/chị làm gì?',
             en: 'What will you do on Sunday?'
           }
         },
         {
           ja: 'ビデオを{見|み}ます。',
           meaning: {
-            vi: 'Tôi xem video. (trả lời câu "Chủ nhật bạn làm gì?")',
+            vi: 'Tôi xem video. (trả lời câu "Chủ nhật anh/chị làm gì?")',
             en: 'I\'ll watch a video. (answer to "What will you do on Sunday?")'
           }
         },
         {
           ja: '{何|なに}もしません。',
           meaning: {
-            vi: 'Tôi không làm gì cả. (trả lời câu "Chủ nhật bạn làm gì?")',
+            vi: 'Tôi không làm gì cả. (trả lời câu "Chủ nhật anh/chị làm gì?")',
             en: 'I won\'t do anything. (answer to "What will you do on Sunday?")'
           }
         }
@@ -826,7 +826,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: 'をしましたか？',
           distractors: ['だれ', 'どこ', 'いつ'],
           meaning: {
-            vi: 'Hôm qua bạn làm gì?',
+            vi: 'Hôm qua anh/chị làm gì?',
             en: 'What did you do yesterday?'
           }
         },
@@ -836,7 +836,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '',
           distractors: ['しましたか？', 'します。', 'しませんか？'],
           meaning: {
-            vi: 'Ngày mai bạn làm gì?',
+            vi: 'Ngày mai anh/chị làm gì?',
             en: 'What are you doing tomorrow?'
           }
         },
@@ -846,7 +846,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: 'しませんでした。」',
           distractors: ['を', 'は', 'が'],
           meaning: {
-            vi: 'Hôm qua bạn làm gì? - Tôi không làm gì cả.',
+            vi: 'Hôm qua anh/chị làm gì? - Tôi không làm gì cả.',
             en: "What did you do yesterday? - I didn't do anything."
           }
         }
@@ -942,14 +942,14 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: '{何|なに}を{飲|の}みますか？',
           meaning: {
-            vi: 'Bạn uống gì?',
+            vi: 'Anh/Chị uống gì?',
             en: 'What will you drink?'
           }
         },
         {
           ja: 'コーヒーを{飲|の}みます。',
           meaning: {
-            vi: 'Tôi uống cà phê. (trả lời câu "Bạn uống gì?")',
+            vi: 'Tôi uống cà phê. (trả lời câu "Anh/Chị uống gì?")',
             en: 'I\'ll have coffee. (answer to "What will you drink?")'
           }
         }
@@ -971,7 +971,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: 'を{食|た}べますか？',
           distractors: ['なん', 'だれ', 'どこ'],
           meaning: {
-            vi: 'Bạn ăn gì?',
+            vi: 'Anh/Chị ăn gì?',
             en: 'What will you eat?'
           }
         },
@@ -1061,14 +1061,14 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: '{駅|えき}で{買|か}いました。',
           meaning: {
-            vi: 'Tôi mua ở nhà ga. (trả lời câu "Bạn mua cái cặp này ở đâu?")',
+            vi: 'Tôi mua ở nhà ga. (trả lời câu "Anh/Chị mua cái cặp này ở đâu?")',
             en: 'I bought it at the station. (answer to "Where did you buy this bag?")'
           }
         },
         {
           ja: 'このかばんをどこで{買|か}いましたか？',
           meaning: {
-            vi: 'Bạn mua cái cặp này ở đâu?',
+            vi: 'Anh/Chị mua cái cặp này ở đâu?',
             en: 'Where did you buy this bag?'
           }
         }
@@ -1100,7 +1100,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '{写|しゃ}{真|しん}を{撮|と}りましたか？',
           distractors: ['に', 'を', 'へ'],
           meaning: {
-            vi: 'Bạn đã chụp ảnh ở đâu?',
+            vi: 'Anh/Chị đã chụp ảnh ở đâu?',
             en: 'Where did you take photos?'
           }
         }
@@ -1182,21 +1182,21 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: 'いっしょにお{茶|ちゃ}を{飲|の}みませんか？',
           meaning: {
-            vi: 'Bạn có muốn cùng uống trà không?',
+            vi: 'Anh/Chị có muốn cùng uống trà không?',
             en: 'Would you like to have some tea together?'
           }
         },
         {
           ja: 'ええ、いいですね。',
           meaning: {
-            vi: 'Ừ, hay đấy. (trả lời câu "Bạn có muốn cùng uống trà không?")',
+            vi: 'Vâng, hay đấy. (trả lời câu "Anh/Chị có muốn cùng uống trà không?")',
             en: 'Sure, sounds good. (answer to "Would you like to have some tea together?")'
           }
         },
         {
           ja: 'すみません、{今日|きょう}はちょっと……。',
           meaning: {
-            vi: 'Xin lỗi, hôm nay thì hơi khó... (trả lời câu "Bạn có muốn cùng uống trà không?")',
+            vi: 'Xin lỗi, hôm nay thì hơi khó... (trả lời câu "Anh/Chị có muốn cùng uống trà không?")',
             en: 'Sorry, today is a little... (answer to "Would you like to have some tea together?")'
           }
         }
@@ -1208,7 +1208,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '',
           distractors: ['しません。', 'しましたか？', 'しませんでしたか？'],
           meaning: {
-            vi: 'Bạn có muốn cùng chơi quần vợt không? (lời mời)',
+            vi: 'Anh/Chị có muốn cùng chơi quần vợt không? (lời mời)',
             en: 'Would you like to play tennis together? (an invitation)'
           }
         },
@@ -1218,7 +1218,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '',
           distractors: ['ません。', 'ましたか？', 'ませんでしたか？'],
           meaning: {
-            vi: 'Bạn có muốn cùng ăn trưa không? (lời mời)',
+            vi: 'Anh/Chị có muốn cùng ăn trưa không? (lời mời)',
             en: 'Would you like to have lunch together? (an invitation)'
           }
         },
@@ -1228,7 +1228,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '',
           distractors: ['ません。', 'ましたか？', 'ます。'],
           meaning: {
-            vi: 'Chủ nhật bạn có muốn cùng đi Kyoto không? (lời mời)',
+            vi: 'Chủ nhật anh/chị có muốn cùng đi Kyoto không? (lời mời)',
             en: 'Would you like to go to Kyoto together on Sunday? (an invitation)'
           }
         }
@@ -1338,7 +1338,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['します', 'しません', 'しました'],
           meaning: {
-            vi: 'Bạn có muốn cùng chơi quần vợt không? - Ừ, mình chơi nhé. (nhận lời mời)',
+            vi: 'Anh/Chị có muốn cùng chơi quần vợt không? - Vâng, mình chơi nhé. (nhận lời mời)',
             en: "Would you like to play tennis together? - Yes, let's. (accepting the invitation)"
           }
         }

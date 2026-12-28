@@ -11,8 +11,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
     en: 'You have to take your medicine'
   },
   focus: {
-    vi: 'Mô tả triệu chứng, dùng thể ない cho phủ định và bắt buộc, và nêu hạn với ～までに.',
-    en: 'Describe symptoms, use the ない form for negatives and for things you have to do, and give deadlines with ～までに.'
+    vi: 'Nói về triệu chứng khi ốm, nói đừng làm, phải làm hay không cần làm gì bằng thể ない, và nêu hạn chót với ～までに.',
+    en: "Talk about symptoms when you are ill, use the ない form to say what not to do, what you have to do and what you don't have to do, and give deadlines with ～までに."
   },
   vocab: [
     {
@@ -163,8 +163,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: '{問|もん}{題|だい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vấn đề, câu hỏi',
-        en: 'problem, question'
+        vi: 'câu hỏi (trong bài thi, bài tập, ...); vấn đề',
+        en: 'question (on a test, in an exercise, ...); problem'
       }
     },
     {
@@ -308,7 +308,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: 'のど',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'họng',
+        vi: 'họng, cổ họng',
         en: 'throat'
       }
     }
@@ -618,8 +618,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'The negative form (ない form)'
       },
       explanation: {
-        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.',
-        en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use ～ません. The ない form is also the base for the patterns ないでください, なければなりません and なくてもいいです in this lesson.'
+        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ～ないで ください, ～なければ なりません, ～なくても いいです trong bài này.',
+        en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use ～ません. The ない form is also the base for the patterns ～ないで ください, ～なければ なりません and ～なくても いいです in this lesson.'
       },
       link: {
         href: `${routes.practice.verbs.nai}#guide`,
@@ -775,8 +775,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Have to ~ (V-なければなりません)'
       },
       explanation: {
-        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない → {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Câu có ない và ません nhưng không phải câu phủ định. Cách nói khác cùng nghĩa: V-ないと いけません.',
-        en: 'V-なければ なりません means that you have to do something. Take the ない form, drop the final い and add ければ なりません. For example: {書|か}かない → {書|か}かなければ なりません (have to write). Literally it means "if you don\'t do it, it won\'t do". The pattern contains ない and ません, but the sentence is not negative. Another way to say the same thing is V-ないと いけません.'
+        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない → {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Mẫu này làm từ thể ない và kết thúc bằng ません, nhưng câu không có nghĩa phủ định. Cách nói khác cùng nghĩa: V-ないと いけません.',
+        en: 'V-なければ なりません means that you have to do something. Take the ない form, drop the final い and add ければ なりません. For example: {書|か}かない → {書|か}かなければ なりません (have to write). Literally it means "if you don\'t do it, it won\'t do". The pattern is built on the ない form and ends in ません, but the sentence is not negative. Another way to say the same thing is V-ないと いけません.'
       },
 
       examples: [
@@ -843,7 +843,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
         {
           ja: 'あしたは{来|こ}なくてもいいです。',
           meaning: {
-            vi: 'Ngày mai bạn không cần đến.',
+            vi: 'Ngày mai anh/chị không cần đến.',
             en: "You don't have to come tomorrow."
           }
         },

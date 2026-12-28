@@ -18,6 +18,11 @@ export function isPositionCardId(id: string): boolean {
  */
 export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'n5:8:良い': 'n5:8:いい',
+  'n5:19:でも': 'n5:17:でも',
+  'n5:23:動きます': 'n5:21:動きます',
+  'n5:23:～屋': 'n5:10:～屋',
+  'n5:25:足ります': 'n5:21:足ります',
+  'grammar:n5:22:駅の前にある店で買いました。': 'grammar:n5:22:これは駅の前にある店で買いました。',
   'n4:33:もうだめです。走れません。': 'n4:33:だめです。もう走れません。',
   'grammar:n4:33:この漢字はどういう意味ですか。': 'grammar:n4:33:この漢字はどういう意味ですか？',
   'grammar:n4:33:田中さんに会議は3時からだと伝えていただけませんか。':

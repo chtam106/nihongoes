@@ -16,7 +16,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Bạn có muốn một chiếc xe hơi mới không? ...Không, tôi không muốn.',
+            vi: 'Anh/Chị có muốn một chiếc xe hơi mới không? ...Không, tôi không muốn.',
             en: "Do you want a new car? ...No, I don't."
           },
           ja: '{新|あたら}しい{車|くるま}が{欲|ほ}しいですか？……いいえ、{欲|ほ}しくないです。'
@@ -68,7 +68,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bạn có muốn cùng đi đâu đó không?',
+            vi: 'Anh/Chị có muốn cùng đi đâu đó không?',
             en: 'Would you like to go somewhere with me? (use いっしょに)'
           },
           ja: 'いっしょにどこか{行|い}きませんか？'

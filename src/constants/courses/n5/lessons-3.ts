@@ -375,7 +375,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
       word: 'すみません。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Xin lỗi. / Anh/chị ơi. (khi xin lỗi, gọi nhân viên, bắt chuyện với người lạ, ...)',
+        vi: 'Xin lỗi. / Anh/Chị ơi. (khi xin lỗi, gọi nhân viên, bắt chuyện với người lạ, ...)',
         en: "I'm sorry. / Excuse me. (when apologizing, calling a clerk, speaking to a stranger, ...)"
       }
     },
@@ -1057,7 +1057,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
         {
           ja: 'お{名|な}{前|まえ}は{何|なん}ですか？',
           meaning: {
-            vi: 'Bạn tên là gì?',
+            vi: 'Anh/Chị tên là gì?',
             en: 'What is your name?'
           }
         }
@@ -1069,7 +1069,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
           after: '{国|くに}はどちらですか？',
           distractors: ['ご', 'の', 'も'],
           meaning: {
-            vi: 'Anh/chị là người nước nào ạ?',
+            vi: 'Anh/Chị là người nước nào ạ?',
             en: 'What country are you from? (polite)'
           }
         },
@@ -1089,7 +1089,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
           after: '{国|くに}はアメリカですか？',
           distractors: ['ご', 'の', 'も'],
           meaning: {
-            vi: 'Anh/chị là người Mỹ phải không ạ?',
+            vi: 'Anh/Chị là người Mỹ phải không ạ?',
             en: 'Are you from the US? (polite)'
           }
         }

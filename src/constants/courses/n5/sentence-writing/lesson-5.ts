@@ -9,7 +9,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Ngày mai mấy giờ anh ra ga?',
+            vi: 'Ngày mai mấy giờ anh/chị ra ga?',
             en: 'What time are you going to the station tomorrow?'
           },
           ja: 'あした{何|なん}{時|じ}に{駅|えき}へ{行|い}きますか？'
@@ -36,7 +36,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Hôm chủ nhật anh đi đâu? ...Tôi không đi đâu cả. (dùng どこも)',
+            vi: 'Hôm chủ nhật anh/chị đi đâu? ...Tôi không đi đâu cả. (dùng どこも)',
             en: 'Where did you go on Sunday? ...I did not go anywhere. (use どこも)'
           },
           ja: '{日|にち}{曜|よう}{日|び}どこへ{行|い}きましたか？……どこも{行|い}きませんでした。'
@@ -75,7 +75,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh đi với ai? ...Tôi đi một mình.',
+            vi: 'Anh/Chị đi với ai? ...Tôi đi một mình.',
             en: 'Who are you going with? ...I am going alone.'
           },
           ja: 'だれと{行|い}きますか？……{一|ひと}{人|り}で{行|い}きます。'
@@ -87,14 +87,14 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Sinh nhật anh là khi nào? ...Ngày 3 tháng 3.',
+            vi: 'Sinh nhật anh/chị là khi nào? ...Ngày 3 tháng 3.',
             en: 'When is your birthday? ...It is March 3rd.'
           },
           ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{３|さん}{月|がつ}{３日|みっか}です。'
         },
         {
           prompt: {
-            vi: 'Anh đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.',
+            vi: 'Anh/Chị đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.',
             en: 'When did you come to Japan? ...I came in April last year.'
           },
           ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{４月|しがつ}に{来|き}ました。'

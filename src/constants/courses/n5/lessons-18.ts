@@ -59,8 +59,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
       word: '{捨|す}てます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'vứt, bỏ đi',
-        en: 'to throw away'
+        vi: 'vứt, bỏ (rác, đồ cũ, ...)',
+        en: 'to throw away (trash, old things, ...)'
       }
     },
     {
@@ -566,7 +566,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
           after: 'できますか？',
           distractors: ['を', 'に', 'で'],
           meaning: {
-            vi: 'Bạn có biết lái xe không?',
+            vi: 'Anh/Chị có biết lái xe không?',
             en: 'Can you drive?'
           }
         }
@@ -598,7 +598,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Trả lời ngắn: はい、できます (có, được) hoặc いいえ、できません (không, không được). Nhân viên từ chối khách thì xin lỗi rồi nói cách khác.',
+          vi: 'Trả lời ngắn: はい、できます (có, được) hoặc いいえ、できません (không, không được). Nhân viên từ chối khách thì xin lỗi rồi gợi ý cách khác.',
           en: "Short answers: はい、できます (yes, I can / yes, you can) or いいえ、できません (no, I can't / no, you can't). When staff have to say no to a customer, they apologize and then suggest another way."
         },
         examples: [
@@ -698,9 +698,9 @@ export const n5Lesson18: Lesson<Bilingual> = {
         },
         {
           before: '{私|わたし}の{趣|しゅ}{味|み}はピアノを',
-          answer: '{弾|ひ}く',
-          after: 'ことです。',
-          distractors: ['{弾|ひ}きます', '{弾|ひ}いて', '{弾|ひ}かない'],
+          answer: '{弾|ひ}くことです',
+          after: '。',
+          distractors: ['{弾|ひ}くです', '{弾|ひ}きます', '{弾|ひ}くことができます'],
           meaning: {
             vi: 'Sở thích của tôi là chơi piano.',
             en: 'My hobby is playing the piano.'
@@ -800,13 +800,13 @@ export const n5Lesson18: Lesson<Bilingual> = {
           }
         },
         {
-          before: '',
-          answer: '{寝|ね}る',
-          after: '{前|まえ}に、{本|ほん}を{読|よ}みます。',
-          distractors: ['{寝|ね}ます', '{寝|ね}て', '{寝|ね}ない'],
+          before: '{田|た}{中|なか}さんは{１|いち}{時|じ}{間|かん}',
+          answer: '{前|まえ}に',
+          after: '{出|で}かけました。',
+          distractors: ['の{前|まえ}に', '{前|まえ}の', 'までに'],
           meaning: {
-            vi: 'Trước khi đi ngủ, tôi đọc sách.',
-            en: 'Before going to bed, I read a book.'
+            vi: 'Anh Tanaka ra ngoài cách đây 1 tiếng.',
+            en: 'Mr. Tanaka went out an hour ago.'
           }
         },
         {
@@ -825,8 +825,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         en: 'Before (～{前|まえ}に)'
       },
       explanation: {
-        vi: 'A {前|まえ}に、B: việc B làm trước, việc A làm sau. Thì nằm ở động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (１{時|じ}{間|かん} {前|まえ}に: cách đây 1 tiếng).',
-        en: 'A {前|まえ}に、B: B happens first, and A happens after it. The verb at the end of the sentence shows the tense.\n- Verb: dictionary form, even when you talk about the past ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Noun for an activity or event: add の ({食|しょく}{事|じ}の {前|まえ}に: before a meal).\n- Length of time: no の, and it means "ago" (１{時|じ}{間|かん} {前|まえ}に: an hour ago).'
+        vi: 'A {前|まえ}に、B: việc B làm trước, việc A làm sau. Muốn biết là chuyện đã qua hay chưa thì nhìn động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (１{時|じ}{間|かん} {前|まえ}に: cách đây 1 tiếng).',
+        en: 'A {前|まえ}に、B: B happens first, and A happens after it. To tell whether it has already happened, look at the verb at the end of the sentence.\n- Verb: dictionary form, even when you talk about the past ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Noun for an activity or event: add の ({食|しょく}{事|じ}の {前|まえ}に: before a meal).\n- Length of time: no の, and it means "ago" (１{時|じ}{間|かん} {前|まえ}に: an hour ago).'
       },
 
       examples: [
@@ -883,10 +883,10 @@ export const n5Lesson18: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{忙|いそが}しいですから、なかなか{日|にっ}{記|き}を{書|か}くことができ',
-          answer: 'ません',
+          before: '{忙|いそが}しいですから、なかなか{日|にっ}{記|き}を{書|か}くことが',
+          answer: 'できません',
           after: '。',
-          distractors: ['ます', 'ました', 'ましょう'],
+          distractors: ['できます', 'できました', 'あります'],
           meaning: {
             vi: 'Tôi bận nên khó mà viết nhật ký được.',
             en: "I'm busy, so it's hard to find time to write in my diary."
@@ -941,10 +941,10 @@ export const n5Lesson18: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '',
-          answer: 'ぜひ',
-          after: '{北|ほっ}{海|かい}{道|どう}へ{行|い}きたいです。',
-          distractors: ['なかなか', 'あまり', '{全|ぜん}{然|ぜん}'],
+          before: 'ぜひ{北|ほっ}{海|かい}{道|どう}へ',
+          answer: '{行|い}きたいです',
+          after: '。',
+          distractors: ['{行|い}きたくないです', '{行|い}きません', '{行|い}きました'],
           meaning: {
             vi: 'Tôi rất muốn đi Hokkaido.',
             en: "I'd really love to go to Hokkaido."
@@ -964,11 +964,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
           before: 'ぜひ{私|わたし}の{家|うち}へ{遊|あそ}びに',
           answer: '{来|き}てください',
           after: '。',
-          distractors: [
-            '{来|こ}ないでください',
-            '{来|こ}なければなりません',
-            '{来|こ}なくてもいいです'
-          ],
+          distractors: ['{来|こ}ないでください', '{来|き}ません', '{来|こ}なくてもいいです'],
           meaning: {
             vi: 'Nhất định anh/chị phải đến nhà tôi chơi nhé.',
             en: 'Please do come and visit me at my house.'

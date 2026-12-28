@@ -124,14 +124,14 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Đây là quà. Anh/chị nhận nhé. (dùng どうぞ)',
+            vi: 'Đây là quà. Anh/Chị nhận nhé. (dùng どうぞ)',
             en: 'This is a souvenir. Please take it. (use どうぞ)'
           },
           ja: 'これはお{土|み}{産|やげ}です。どうぞ。'
         },
         {
           prompt: {
-            vi: 'Bạn tên là gì?',
+            vi: 'Anh/Chị tên là gì?',
             en: 'What is your name?'
           },
           ja: 'お{名|な}{前|まえ}は{何|なん}ですか？'
@@ -189,7 +189,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Mời bạn. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)',
+        vi: 'Mời anh/chị. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)',
         en: 'Here you are. / Please, go ahead. (when inviting someone to do something, handing something over, ...)'
       },
       ja: 'どうぞ。'

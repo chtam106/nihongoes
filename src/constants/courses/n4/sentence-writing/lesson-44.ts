@@ -72,7 +72,7 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Hãy vặn nhỏ tiếng ti vi.',
+            vi: 'Hãy vặn nhỏ tiếng tivi.',
             en: 'Please turn down the sound on the TV.'
           },
           ja: 'テレビの {音|おと}を {小|ちい}さく して ください。'

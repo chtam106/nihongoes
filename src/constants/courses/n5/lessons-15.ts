@@ -26,8 +26,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{作|つく}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm, chế tạo, sản xuất',
-        en: 'to make, to produce'
+        vi: 'làm (đồ vật, món ăn, phần mềm, ...), chế tạo, sản xuất',
+        en: 'to make (things, food, software, ...), to produce'
       }
     },
     {
@@ -42,8 +42,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{知|し}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'biết (trạng thái: 知っています / 知りません)',
-        en: 'to get to know (state: 知っています / 知りません)'
+        vi: 'biết (người, số điện thoại, ...; 知っています: biết, 知りません: không biết)',
+        en: "to get to know (a person, a phone number, ...; 知っています: know, 知りません: don't know)"
       }
     },
     {
@@ -75,7 +75,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'kính ngữ của います / 行きます / 来ます (ở, đi, đến), dùng cho khách, người trên, không dùng cho mình (先生は いらっしゃいますか: Thầy/Cô có ở đây không ạ?)',
+        vi: 'kính ngữ của います / 行きます / 来ます (có, ở, đi, đến), dùng cho khách, người trên, không dùng cho mình (先生は いらっしゃいますか: Thầy/Cô có ở đây không ạ?)',
         en: 'respectful form of います / 行きます / 来ます (to be, to go, to come), used for customers and people above you, never for yourself (先生は いらっしゃいますか: Is the teacher here?)'
       }
     },
@@ -99,8 +99,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{時|じ}{刻|こく}{表|ひょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bảng giờ chạy tàu',
-        en: 'train timetable'
+        vi: 'bảng giờ chạy (tàu, xe buýt, ...)',
+        en: 'timetable (trains, buses, ...)'
       }
     },
     {
@@ -187,8 +187,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: 'プレイガイド',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'play guide - đại lý bán vé (ca nhạc, thể thao)',
-        en: 'ticket agency (concerts, sports)'
+        vi: 'play guide - đại lý bán vé (ca nhạc, thể thao, ...)',
+        en: 'ticket agency (concerts, sports, ...)'
       }
     },
     {
@@ -532,7 +532,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
         {
           ja: 'すみません、{外|そと}で{吸|す}ってください。',
           meaning: {
-            vi: 'Xin lỗi, bạn ra ngoài hút nhé. (trả lời câu "Tôi hút thuốc ở đây được không?", từ chối nhẹ nhàng)',
+            vi: 'Xin lỗi, anh/chị ra ngoài hút nhé. (trả lời câu "Tôi hút thuốc ở đây được không?", từ chối nhẹ nhàng)',
             en: 'I\'m sorry, please smoke outside. (answer to "May I smoke here?"; a gentle refusal)'
           }
         }
@@ -741,7 +741,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{知|し}っていません', '{知|し}りませんでした', '{知|し}っています'],
           meaning: {
-            vi: 'Bạn có biết người đó không? - Xin lỗi, tôi không biết.',
+            vi: 'Anh/Chị có biết người đó không? - Xin lỗi, tôi không biết.',
             en: "Do you know that person? - Sorry, I don't."
           }
         },
@@ -962,10 +962,10 @@ export const n5Lesson15: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{会|かい}{議|ぎ}{室|しつ}',
-          answer: 'に',
-          after: '{入|はい}ってください。',
-          distractors: ['を', 'で', 'が'],
+          before: '{会|かい}{議|ぎ}{室|しつ}に',
+          answer: '{入|はい}って',
+          after: 'ください。',
+          distractors: ['{出|で}て', '{座|すわ}って', '{入|はい}りて'],
           meaning: {
             vi: 'Mời anh/chị vào phòng họp.',
             en: 'Please go into the meeting room.'
@@ -1052,7 +1052,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
         en: 'Putting something in or on a place (N1 に N2 を V)'
       },
       explanation: {
-        vi: 'N1 に N2 を V: đặt, đỗ hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ đỗ, chỗ viết. Đỗ xe để lại ở đâu thì dùng に: ここに {車|くるま}を {止|と}めます. Còn chỉ dừng lại ở đâu đó, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nNơi làm một việc cũng dùng で như bài 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. So sánh: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (viết tên lên giấy, tên nằm trên giấy) và {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở trong phòng họp). Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.',
+        vi: 'N1 に N2 を V: đặt, đỗ hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ đỗ, chỗ viết. Đỗ xe rồi để xe ở đó thì dùng に: ここに {車|くるま}を {止|と}めます. Còn chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nNơi làm một việc cũng dùng で như bài 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. So sánh: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (viết tên lên giấy, tên nằm trên giấy) và {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở trong phòng họp). Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.',
         en: 'N1 に N2 を V: put, park or write N2 in or on N1. に marks the place where it is put, parked or written. When you park a car and leave it somewhere, use に: ここに {車|くるま}を {止|と}めます. When you only stop somewhere, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nThe place where you do something also takes で, as in lesson 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. Compare {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (write a name on paper; the name ends up on the paper) and {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room). Entering, sitting and living somewhere still take に, as in the points above.'
       },
       examples: [

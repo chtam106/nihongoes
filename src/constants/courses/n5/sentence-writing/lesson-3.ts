@@ -53,7 +53,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh/chị làm ở công ty nào ạ? (lịch sự)',
+            vi: 'Anh/Chị làm ở công ty nào ạ? (lịch sự)',
             en: 'What company do you work for? (polite; use 会社は)'
           },
           ja: '{会|かい}{社|しゃ}はどちらですか？'
@@ -84,7 +84,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh/chị là người nước nào ạ? (lịch sự, dùng お国) ...Brazil.',
+            vi: 'Anh/Chị là người nước nào ạ? (lịch sự, dùng お国) ...Brazil.',
             en: 'What country are you from? (polite, use お国) ...Brazil.'
           },
           ja: 'お{国|くに}はどちらですか？……ブラジルです。'
@@ -137,7 +137,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Xin lỗi. / Anh/chị ơi. (khi xin lỗi, gọi nhân viên, bắt chuyện với người lạ, ...)',
+        vi: 'Xin lỗi. / Anh/Chị ơi. (khi xin lỗi, gọi nhân viên, bắt chuyện với người lạ, ...)',
         en: "I'm sorry. / Excuse me. (when apologizing, calling a clerk, speaking to a stranger, ...)"
       },
       ja: 'すみません。'

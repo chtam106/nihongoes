@@ -34,16 +34,16 @@ export const n5Lesson23: Lesson<Bilingual> = {
       word: '{引|ひ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'kéo (cửa, dây, ngăn kéo)',
-        en: 'to pull (a door, a cord, a drawer)'
+        vi: 'kéo (cửa, dây, ngăn kéo, ...)',
+        en: 'to pull (a door, a cord, a drawer, ...)'
       }
     },
     {
       word: '{変|か}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổi, thay đổi (địa chỉ, giờ hẹn)',
-        en: 'to change (an address, an appointment time)'
+        vi: 'đổi, thay đổi (địa chỉ, giờ hẹn, ...)',
+        en: 'to change (an address, an appointment time, ...)'
       }
     },
     {
@@ -60,14 +60,6 @@ export const n5Lesson23: Lesson<Bilingual> = {
       meaning: {
         vi: 'ra (お釣りが～: tiền thừa ra từ máy)',
         en: 'to come out (お釣りが～: change comes out of a machine)'
-      }
-    },
-    {
-      word: '{動|うご}きます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'chuyển động, chạy (máy)',
-        en: 'to move, to run (of a machine)'
       }
     },
     {
@@ -108,14 +100,6 @@ export const n5Lesson23: Lesson<Bilingual> = {
       meaning: {
         vi: 'cửa hàng điện máy',
         en: 'electronics store'
-      }
-    },
-    {
-      word: '～{屋|や}',
-      partOfSpeech: 'suffix',
-      meaning: {
-        vi: 'cửa hàng bán ... (đứng sau tên món hàng, 本屋: hiệu sách)',
-        en: '~ store, ~ shop (added after what it sells; 本屋: bookstore)'
       }
     },
     {
@@ -591,13 +575,13 @@ export const n5Lesson23: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{春|はる}になる',
-          answer: 'と',
-          after: '、{暖|あたた}かくなります。',
-          distractors: ['が', 'を', 'に'],
+          before: 'このボタンを',
+          answer: '{押|お}さない',
+          after: 'と、{機|き}{械|かい}が{動|うご}きません。',
+          distractors: ['{押|お}す', '{押|お}しない', '{押|お}さなくて'],
           meaning: {
-            vi: 'Cứ đến mùa xuân là trời ấm lên.',
-            en: 'When spring comes, it gets warm.'
+            vi: 'Không bấm nút này thì máy không chạy.',
+            en: "If you don't press this button, the machine doesn't run."
           }
         },
         {
@@ -688,7 +672,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
           after: '{暗|くら}いですから、{気|き}をつけてください。',
           distractors: ['を', 'で', 'に'],
           meaning: {
-            vi: 'Đường tối nên anh cẩn thận nhé.',
+            vi: 'Đường tối đấy, cẩn thận nhé.',
             en: 'The road is dark, so please be careful.'
           }
         }
@@ -706,7 +690,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
         {
           ja: 'テレビの{音|おと}が{小|ちい}さいですね。',
           meaning: {
-            vi: 'Tiếng ti vi nhỏ nhỉ.',
+            vi: 'Tiếng tivi nhỏ nhỉ.',
             en: "The sound on the TV is low, isn't it?"
           }
         },
