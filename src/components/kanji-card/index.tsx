@@ -9,6 +9,7 @@ import {
   GLYPH_TEXT_SX,
   KanjiGlossList
 } from '@/components/kanji-gloss';
+import { radicalVariantText } from '@/components/radical-info-lines';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { KANJI_VOICE } from '@/constants/voicevox.ts';
@@ -155,6 +156,10 @@ type RadicalTooltipProps = {
 /** A component radical's glyph, variants, meaning and component sense (hover tooltip and modal). */
 function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
   const componentMeaning = formatRadicalComponentMeaning(radical);
+  // Where a variant form stands in a kanji, for the forms that have such a note.
+  const notedVariants = (radical.variants ?? []).filter(
+    (variant) => radical.variantNotes?.[variant]
+  );
 
   return (
     <Box
@@ -194,6 +199,11 @@ function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
         {componentMeaning && (
           <Typography variant="body2" color="text.secondary">
             {componentMeaning}
+          </Typography>
+        )}
+        {notedVariants.length > 0 && (
+          <Typography variant="body2" color="text.secondary">
+            {radicalVariantText(radical, notedVariants)}
           </Typography>
         )}
       </Box>

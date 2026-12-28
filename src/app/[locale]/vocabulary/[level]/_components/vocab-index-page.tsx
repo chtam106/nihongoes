@@ -35,7 +35,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { useVocabIndexPreferences } from './use-vocab-index-preferences.ts';
 import { VocabPrintSheets } from './vocab-print-sheets.tsx';
 import { matchesRomaji, romajiKeys, romajiQuery } from './romaji-search.ts';
-import { halfwidthDigits } from '@/utils/japanese-digits.ts';
+import { searchKey } from '@/utils/search-key.ts';
 
 type VocabIndexPageProps = {
   level: CourseLevel;
@@ -55,15 +55,6 @@ function cachedRomajiKeys(kana: string): string[] {
     romajiKeysByKana.set(kana, keys);
   }
   return keys;
-}
-
-function searchKey(text: string) {
-  return halfwidthDigits(text)
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'D')
-    .toLowerCase();
 }
 
 function lessonVocabItems(lesson: Lesson) {
