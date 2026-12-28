@@ -43,7 +43,11 @@ const words = {
   temple: w('お{寺|てら}', 'chùa', 'Buddhist temple'),
   pond: w('{池|いけ}', 'cái ao, hồ nhỏ', 'pond'),
   oil: w('{石|せき}{油|ゆ}', 'dầu mỏ', 'oil, petroleum'),
-  rawMaterial: w('{原|げん}{料|りょう}', 'nguyên liệu', 'raw material, ingredient'),
+  rawMaterial: w(
+    '{原|げん}{料|りょう}',
+    'nguyên liệu thô (để sản xuất)',
+    'raw material (for production)'
+  ),
   export: w('{輸|ゆ}{出|しゅつ}します', 'xuất khẩu', 'to export'),
   import: w('{輸|ゆ}{入|にゅう}します', 'nhập khẩu', 'to import'),
   gold: w('{金|きん}', 'vàng (kim loại quý)', 'gold (the metal)'),
@@ -193,12 +197,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('佐藤'),
-      ja: 'その__{金|きん}{色|いろ}__の{時|と}{計|けい}、__{本|ほん}{物|もの}__の__{金|きん}__ですか？',
+      ja: 'その__{金|きん}{色|いろ}__の{時計|とけい}、__{本|ほん}{物|もの}__の__{金|きん}__ですか？',
       meaning: b('Cái đồng hồ màu vàng kim đó là vàng thật à anh?', 'Is that gold watch real gold?')
     },
     {
       speaker: person('アレックス'),
-      ja: 'いいえ、{違|ちが}います。{３,０００|さんぜん}{円|えん}の{時|と}{計|けい}ですよ。',
+      ja: 'いいえ、{違|ちが}います。{３,０００|さんぜん}{円|えん}の{時計|とけい}ですよ。',
       meaning: b(
         'Không phải đâu. Đồng hồ 3.000 yên thôi mà.',
         "No, it isn't. It's a 3,000-yen watch."
@@ -532,7 +536,7 @@ const readingQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: 'この{時|と}{計|けい}は__金__でできています。',
+    ja: 'この{時計|とけい}は__金__でできています。',
     choices: ['かね', 'ぎん', 'きん'],
     answer: 'きん',
     word: words.gold,
@@ -597,7 +601,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.golden
   },
   {
-    ja: '{日|に}{本|ほん}は{果|くだ}{物|もの}を__輸入しています__。',
+    ja: '{日|に}{本|ほん}は{果物|くだもの}を__輸入しています__。',
     meaning: b('Nhật Bản nhập khẩu trái cây.', 'Japan imports fruit.'),
     choices: ['ゆにゅうしています', 'ゆしゅつしています', 'ゆうにゅうしています'],
     answer: 'ゆにゅうしています',

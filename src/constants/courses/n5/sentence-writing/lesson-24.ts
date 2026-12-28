@@ -11,7 +11,7 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Mẹ đã cho tôi cơm hộp.',
             en: 'My mother gave me a boxed lunch.'
           },
-          ja: '{母|はは}が{私|わたし}に{弁|べん}{当|とう}をくれました。'
+          ja: '{母|はは}が{私|わたし}にお{弁|べん}{当|とう}をくれました。'
         },
         {
           prompt: {
@@ -87,7 +87,7 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Chiếc đồng hồ này là bố tôi tặng. (dùng くれました)',
             en: 'My father gave me this watch. (make the watch the topic)'
           },
-          ja: 'この{時|と}{計|けい}は{父|ちち}がくれました。'
+          ja: 'この{時計|とけい}は{父|ちち}がくれました。'
         },
         {
           prompt: {

@@ -203,7 +203,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: 'ボーナス',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bonus - tiền thưởng',
+        vi: 'bonus - tiền thưởng (công ty trả thêm cho nhân viên)',
         en: 'bonus (extra pay)'
       }
     },
@@ -497,7 +497,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
         },
         {
           speakerId: 'sato',
-          ja: 'ええ。ミラーさんは{歌|うた}も{上|じょう}{手|ず}だし、ピアノも{弾|ひ}けるし……。',
+          ja: 'ええ。ミラーさんは{歌|うた}も{上手|じょうず}だし、ピアノも{弾|ひ}けるし……。',
           meaning: {
             vi: 'Vâng. Anh vừa hát hay, vừa chơi được piano nữa...',
             en: 'Yes. You sing well, and you can play the piano too...'
@@ -562,7 +562,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
         {
           before: '{本|ほん}を{読|よ}むとき',
           answer: 'は',
-          after: '、{眼|め}{鏡|がね}をかけます。',
+          after: '、{眼鏡|めがね}をかけます。',
           distractors: ['が', 'を', 'で'],
           meaning: {
             vi: 'Khi đọc sách thì tôi đeo kính.',
@@ -600,7 +600,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: '{本|ほん}を{読|よ}むときは、{眼|め}{鏡|がね}をかけます。',
+          ja: '{本|ほん}を{読|よ}むときは、{眼鏡|めがね}をかけます。',
           meaning: {
             vi: 'Khi đọc sách thì tôi đeo kính.',
             en: 'When I read books, I wear glasses.'
@@ -886,7 +886,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{部|へ}{屋|や}も{広|ひろ}いし、{駅|えき}も{近|ちか}いし、とてもいいです。',
+          ja: '{部屋|へや}も{広|ひろ}いし、{駅|えき}も{近|ちか}いし、とてもいいです。',
           meaning: {
             vi: 'Phòng rộng, ga lại gần, rất tốt. (trả lời câu "Căn hộ mới thế nào?")',
             en: 'The rooms are spacious, and the station is close too, so it\'s great. (answer to "How is your new apartment?")'
@@ -904,7 +904,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
         {
           before: 'ワンさんは{親|しん}{切|せつ}',
           answer: 'だし',
-          after: '、{英|えい}{語|ご}も{上|じょう}{手|ず}だし、それに{料|りょう}{理|り}もできます。',
+          after: '、{英|えい}{語|ご}も{上手|じょうず}だし、それに{料|りょう}{理|り}もできます。',
           distractors: ['し', 'なし', 'くて'],
           meaning: {
             vi: 'Anh Wang tốt bụng, tiếng Anh giỏi, hơn nữa lại biết nấu ăn.',
@@ -943,7 +943,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: 'ワンさんは{親|しん}{切|せつ}だし、{英|えい}{語|ご}も{上|じょう}{手|ず}だし、それに{料|りょう}{理|り}もできます。',
+          ja: 'ワンさんは{親|しん}{切|せつ}だし、{英|えい}{語|ご}も{上手|じょうず}だし、それに{料|りょう}{理|り}もできます。',
           meaning: {
             vi: 'Anh Wang tốt bụng, tiếng Anh giỏi, hơn nữa lại biết nấu ăn.',
             en: "Mr. Wang is kind, he's good at English, and on top of that he can cook."
@@ -980,7 +980,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{近|ちか}いし、{上|じょう}{手|ず}だし……。',
+            ja: '{近|ちか}いし、{上手|じょうず}だし……。',
             meaning: {
               vi: 'Vì gần, lại làm khéo nữa...',
               en: "It's close, and they're good at what they do..."

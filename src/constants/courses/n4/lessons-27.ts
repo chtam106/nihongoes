@@ -278,8 +278,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{不|ふ}{思|し}{議|ぎ} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'kỳ lạ',
-        en: 'strange, mysterious'
+        vi: 'kỳ lạ, kỳ diệu (khó giải thích)',
+        en: 'strange, mysterious (hard to explain)'
       }
     },
     {
@@ -396,7 +396,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'miller',
-          ja: 'いい{部|へ}{屋|や}ですね。{窓|まど}から{海|うみ}が{見|み}えますね。',
+          ja: 'いい{部屋|へや}ですね。{窓|まど}から{海|うみ}が{見|み}えますね。',
           meaning: {
             vi: 'Phòng đẹp quá. Từ cửa sổ nhìn thấy cả biển nhỉ.',
             en: 'What a nice room. You can see the sea from the window.'
@@ -736,7 +736,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{一|ひと}{人|り}で{病|びょう}{院|いん}へ{行|い}けますか？',
+            ja: '{一人|ひとり}で{病|びょう}{院|いん}へ{行|い}けますか？',
             meaning: {
               vi: 'Anh đi bệnh viện một mình được không?',
               en: 'Can you go to the hospital by yourself?'

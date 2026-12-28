@@ -127,7 +127,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{一|ひと}{人|り}',
+      word: '{一人|ひとり}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'một người',
@@ -135,7 +135,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{二|ふた}{人|り}',
+      word: '{二人|ふたり}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'hai người',

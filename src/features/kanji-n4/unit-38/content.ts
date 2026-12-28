@@ -51,7 +51,7 @@ const words = {
   ),
   laboratory: w(
     '{研|けん}{究|きゅう}{室|しつ}',
-    'phòng nghiên cứu',
+    'phòng nghiên cứu, phòng làm việc của giáo sư',
     "laboratory, professor's office"
   ),
   visit: w(
@@ -213,7 +213,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('林'),
-      ja: 'その{時|と}{計|けい}、どこの{国|くに}のですか？',
+      ja: 'その{時計|とけい}、どこの{国|くに}のですか？',
       meaning: b('Đồng hồ đó của nước nào vậy anh?', 'Where is that watch from?')
     },
     {

@@ -207,8 +207,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{会|かい}{場|じょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hội trường',
-        en: 'hall, venue'
+        vi: 'hội trường, nơi tổ chức (tiệc, cuộc thi, ...)',
+        en: 'hall, venue (for a party, a contest, ...)'
       }
     },
     {
@@ -223,8 +223,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: 'フロント',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'front - lễ tân',
-        en: 'front desk, reception'
+        vi: 'front - quầy lễ tân (khách sạn)',
+        en: 'front desk (of a hotel)'
       }
     },
     {
@@ -353,8 +353,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: 'お{疲|つか}れさまでした。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/Chị vất vả rồi. (nói với đồng nghiệp khi xong việc, lúc ra về, ...)',
-        en: 'Thank you for your hard work. (to a coworker when the work is done, when leaving, ...)'
+        vi: 'Anh/Chị vất vả rồi. (nói với đồng nghiệp khi xong việc, lúc ra về, ...; thợ cắt tóc nói với khách khi làm xong)',
+        en: 'Thank you for your hard work. (to a coworker when the work is done, when leaving, ...; also a hairdresser to a customer when finished)'
       }
     },
     {

@@ -390,9 +390,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
         vi: 'và (nối hai câu)',
         en: 'and (connects two sentences)'
       }
-    }
-  ],
-  phrases: [
+    },
     {
       word: '〜が、〜',
       partOfSpeech: 'particle',
@@ -401,7 +399,9 @@ export const n5Lesson8: Lesson<Bilingual> = {
         vi: '~, nhưng ~ (nối hai câu)',
         en: '~, but ~ (connects two sentences)'
       }
-    },
+    }
+  ],
+  phrases: [
     {
       word: 'お{元|げん}{気|き}ですか？',
       partOfSpeech: 'expression',
@@ -944,7 +944,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
       pattern: 'A が、 B',
       flashcardSentences: [
         {
-          ja: 'この{部|へ}{屋|や}は{小|ちい}さいですが、きれいです。',
+          ja: 'この{部屋|へや}は{小|ちい}さいですが、きれいです。',
           meaning: {
             vi: 'Phòng này nhỏ nhưng sạch.',
             en: 'This room is small, but clean.'

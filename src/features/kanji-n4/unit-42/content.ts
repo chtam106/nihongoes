@@ -58,7 +58,7 @@ const words = {
     'phong bì dùng để bỏ tiền mừng',
     'envelope for a gift of money'
   ),
-  pleasure: w('{楽|たの}しみ', 'niềm vui, điều mong chờ', 'something to look forward to'),
+  pleasure: w('{楽|たの}しみ', 'niềm vui, điều mong chờ', 'pleasure, something to look forward to'),
   queue: w('{並|なら}びます', 'xếp hàng', 'to line up, to stand in line')
 };
 
@@ -880,7 +880,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     char: '包',
     hanViet: 'BAO',
     meanings: [meaningChoice.wrap],
-    kun: ['つつ', 'づつ'],
+    kun: ['つつ', 'づつみ'],
     on: [],
     words: [words.wrap],
     extraWords: [w('{小|こ}{包|づつみ}', 'bưu kiện', 'parcel')]

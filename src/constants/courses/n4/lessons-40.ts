@@ -35,8 +35,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{確|たし}かめます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'kiểm tra cho chắc, xác nhận',
-        en: 'to make sure, to confirm'
+        vi: 'kiểm tra cho chắc (tự xem, hỏi hoặc thử lại)',
+        en: 'to make sure (by looking, asking or trying)'
       }
     },
     {
@@ -126,7 +126,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{二|に}{次|じ}{会|かい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tăng hai, hiệp hai',
+        vi: 'tăng hai (đi chơi tiếp sau bữa tiệc)',
         en: 'after-party'
       }
     },
@@ -230,8 +230,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{高|たか}さ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chiều cao',
-        en: 'height'
+        vi: 'chiều cao, độ cao (núi, tòa nhà, ...)',
+        en: 'height (of a mountain, a building, ...)'
       }
     },
     {
@@ -246,8 +246,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '～{便|びん}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'chuyến ~',
-        en: 'flight ~'
+        vi: 'chuyến ~ (máy bay, ...)',
+        en: 'flight ~ (also a ferry or bus trip, ...)'
       }
     },
     {
@@ -484,7 +484,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ito',
-          ja: '{成|せい}{績|せき}もいいですよ。{毎|まい}{日|にち}テストがありますが、いつも{頑|がん}{張|ば}っています。{特|とく}に{英|えい}{語|ご}が{上|じょう}{手|ず}です。',
+          ja: '{成|せい}{績|せき}もいいですよ。{毎|まい}{日|にち}テストがありますが、いつも{頑|がん}{張|ば}っています。{特|とく}に{英|えい}{語|ご}が{上手|じょうず}です。',
           meaning: {
             vi: 'Kết quả học tập của em cũng tốt. Ngày nào cũng có bài kiểm tra nhưng em luôn cố gắng. Em đặc biệt giỏi tiếng Anh.',
             en: 'His grades are good too. There is a test every day, but he always works hard. He is especially good at English.'

@@ -852,7 +852,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['おく', 'おそ'],
     on: [],
     words: [words.late],
-    extraWords: [w('{遅|おそ}い', 'chậm, muộn', 'slow, late')]
+    extraWords: [w('{遅|おそ}い', 'chậm; muộn', 'slow; late')]
   },
   {
     char: '遠',

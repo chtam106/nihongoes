@@ -76,16 +76,16 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: '{濃|こ}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đặc, đậm',
-        en: 'strong, thick, dark (drinks, taste, color)'
+        vi: 'đặc, đậm (đồ uống, vị, màu, ...)',
+        en: 'strong, thick, dark (drinks, taste, color, ...)'
       }
     },
     {
       word: '{薄|うす}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'loãng, nhạt, mỏng',
-        en: 'weak, bland, pale, thin'
+        vi: 'loãng, nhạt (đồ uống, vị, màu, ...); mỏng (sách, vải, ...)',
+        en: 'weak, bland, pale (drinks, taste, color, ...); thin (books, cloth, ...)'
       }
     },
     {
@@ -188,7 +188,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: '{洗|せん}{濯|たく}{物|もの}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'áo quần giặt',
+        vi: 'quần áo giặt, đồ giặt',
         en: 'laundry'
       }
     },
@@ -237,7 +237,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: '{表|ひょう}{現|げん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'biểu hiện, cách nói',
+        vi: 'cách diễn đạt, cách nói',
         en: 'expression, way of saying something'
       }
     },
@@ -678,7 +678,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       answers: {
         examples: [
           {
-            ja: '{田|いな}{舎|か}と{町|まち}とどちらが{住|す}みやすいですか？',
+            ja: '{田舎|いなか}と{町|まち}とどちらが{住|す}みやすいですか？',
             meaning: {
               vi: 'Ở quê và ở phố, nơi nào dễ sống hơn?',
               en: 'Which is easier to live in, the country or the city?'
@@ -690,7 +690,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{田|いな}{舎|か}のほうが{住|す}みやすいです。{物|ぶっ}{価|か}も{安|やす}いし、{空|くう}{気|き}もきれいですから。',
+            ja: '{田舎|いなか}のほうが{住|す}みやすいです。{物|ぶっ}{価|か}も{安|やす}いし、{空|くう}{気|き}もきれいですから。',
             meaning: {
               vi: 'Ở quê dễ sống hơn. Giá cả rẻ mà không khí cũng trong lành.',
               en: 'The country is easier to live in. Prices are low, and the air is clean too.'
@@ -708,7 +708,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       pattern: 'N1 を い-adj-く / な-adj に / N2 に します',
       flashcardSentences: [
         {
-          ja: '{部|へ}{屋|や}をきれいにします。',
+          ja: '{部屋|へや}をきれいにします。',
           meaning: {
             vi: 'Tôi dọn phòng cho sạch sẽ.',
             en: "I'm going to clean up the room."
@@ -734,7 +734,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{部|へ}{屋|や}を',
+          before: '{部屋|へや}を',
           answer: 'きれいに',
           after: 'します。',
           distractors: ['きれいく', 'きれいな', 'きれい'],
@@ -772,7 +772,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{部|へ}{屋|や}をきれいにします。',
+          ja: '{部屋|へや}をきれいにします。',
           meaning: {
             vi: 'Tôi làm sạch phòng.',
             en: "I'm going to clean the room."
@@ -828,7 +828,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{部|へ}{屋|や}はシングル',
+          before: '{部屋|へや}はシングル',
           answer: 'に',
           after: 'しますか、ツインにしますか？',
           distractors: ['で', 'を', 'が'],
@@ -886,7 +886,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       answers: {
         examples: [
           {
-            ja: '{部|へ}{屋|や}はシングルにしますか、ツインにしますか？',
+            ja: '{部屋|へや}はシングルにしますか、ツインにしますか？',
             meaning: {
               vi: 'Anh chọn phòng đơn hay phòng đôi?',
               en: 'Will you take a single room or a twin room?'

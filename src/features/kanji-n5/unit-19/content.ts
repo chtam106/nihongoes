@@ -85,7 +85,7 @@ const words = {
     "younger sister (someone else's)"
   ),
   sea: w('{海|うみ}', 'biển, đại dương', 'sea, ocean'),
-  watch: w('{時|と}{計|けい}', 'đồng hồ', 'watch, clock'),
+  watch: w('{時計|とけい}', 'đồng hồ', 'watch, clock'),
   sound: w('{音|おと}', 'âm thanh, tiếng', 'sound'),
   shopping: w('{買|か}い{物|もの}', 'việc mua sắm', 'shopping'),
   shop: w('{買|か}い{物|もの}します', 'mua sắm, mua hàng', 'to shop, to do some shopping')
@@ -323,7 +323,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('佐藤'),
-      ja: 'すてきな__{時|と}{計|けい}__ですね。',
+      ja: 'すてきな__{時計|とけい}__ですね。',
       meaning: b('Đồng hồ đẹp nhỉ.', "That's a lovely watch.")
     },
     {
@@ -361,7 +361,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'この{古|ふる}い__{時|と}{計|けい}__は__{音|おと}__が{大|おお}きいです。',
+      ja: 'この{古|ふる}い__{時計|とけい}__は__{音|おと}__が{大|おお}きいです。',
       meaning: b('Cái đồng hồ cũ này kêu to.', 'This old clock makes a loud sound.')
     }
   ],
@@ -399,7 +399,7 @@ const familyQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{先|せん}{生|せい}の（　　）は{歌|うた}が{上|じょう}{手|ず}です。',
+    ja: '{先|せん}{生|せい}の（　　）は{歌|うた}が{上手|じょうず}です。',
     choices: ['家内', '姉', '奥さん'],
     answer: '奥さん',
     word: words.wife,

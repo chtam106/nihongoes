@@ -222,7 +222,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: man('係員'),
-      ja: 'すみません。ここはちょっと...。',
+      ja: 'すみません。ここはちょっと……。',
       meaning: b('Xin lỗi, ở đây thì hơi khó ạ...', "I'm sorry, not here, I'm afraid...")
     }
   ],

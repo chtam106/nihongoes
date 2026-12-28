@@ -853,7 +853,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['おもて'],
     on: ['ひょう', 'ぴょう'],
     words: [words.front, words.present, words.recital],
-    extraWords: [w('{予|よ}{定|てい}{表|ひょう}', 'bảng kế hoạch, lịch trình', 'schedule')]
+    extraWords: [
+      w('{予|よ}{定|てい}{表|ひょう}', 'bảng kế hoạch, bảng ghi lịch làm việc', 'schedule')
+    ]
   },
   {
     char: '発',

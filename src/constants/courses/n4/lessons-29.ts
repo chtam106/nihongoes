@@ -236,8 +236,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{交|こう}{番|ばん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'đồn cảnh sát, bốt cảnh sát',
-        en: 'police box, small police station'
+        vi: 'bốt cảnh sát, đồn cảnh sát nhỏ (trong khu phố, gần ga, ...)',
+        en: 'police box, small police station (in a neighborhood, near a station, ...)'
       }
     },
     {
@@ -737,7 +737,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
           after: '{行|い}かないと。',
           distractors: ['で', 'を', 'が'],
           meaning: {
-            vi: 'Phải đến đồn cảnh sát ngay thôi.',
+            vi: 'Phải đến bốt cảnh sát ngay thôi.',
             en: 'I have to go to the police box right away.'
           }
         },
@@ -801,7 +801,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
         {
           ja: 'すぐ{交|こう}{番|ばん}に{行|い}かないと。',
           meaning: {
-            vi: 'Phải đến đồn cảnh sát ngay thôi.',
+            vi: 'Phải đến bốt cảnh sát ngay thôi.',
             en: 'You have to go to the police box right away.'
           },
 
@@ -969,7 +969,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       pattern: 'ありました',
       flashcardSentences: [
         {
-          ja: 'あ、{眼|め}{鏡|がね}、ありました。',
+          ja: 'あ、{眼鏡|めがね}、ありました。',
           meaning: {
             vi: 'À, kính đây rồi.',
             en: 'Oh, here are my glasses.'

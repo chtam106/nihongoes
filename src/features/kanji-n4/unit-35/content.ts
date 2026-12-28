@@ -393,7 +393,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: 'この{部|へ}{屋|や}は、{窓|まど}を{開|あ}ければ__{涼|すず}しく__なります。',
+      ja: 'この{部屋|へや}は、{窓|まど}を{開|あ}ければ__{涼|すず}しく__なります。',
       meaning: b(
         'Phòng này nếu mở cửa sổ ra thì sẽ mát.',
         'This room gets cool if you open the window.'
@@ -857,7 +857,8 @@ const lookup: LookupKanji<Bilingual>[] = [
     extraWords: [
       w('{言|こと}{葉|ば}', 'từ ngữ, ngôn ngữ', 'word, language'),
       w('{落|お}ち{葉|ば}', 'lá rụng', 'fallen leaves')
-    ]
+    ],
+    note: b('Trong 言葉 và 落ち葉, は đọc thành ば.', 'In 言葉 and 落ち葉, は becomes ば.')
   },
   {
     char: '橋',
@@ -938,7 +939,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     hanViet: 'KẾT',
     meanings: [meaningChoice.tie],
     kun: [],
-    on: ['けつ'],
+    on: ['けつ', 'けっ'],
     words: [words.marry],
     extraWords: [w('{結|けっ}{婚|こん}{式|しき}', 'lễ cưới', 'wedding')]
   },
@@ -960,7 +961,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.change],
     extraWords: [
       w('{変|か}えます', 'đổi, thay đổi (giờ hẹn, địa chỉ, ...)', 'to change (a time, an address)'),
-      w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough')
+      w('{大|たい}{変|へん}な', 'vất vả, khó khăn', 'hard, tough')
     ]
   },
   {

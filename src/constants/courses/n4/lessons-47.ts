@@ -18,8 +18,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
       word: '{吹|ふ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thổi [gió ~]',
-        en: 'to blow [the wind ~]'
+        vi: 'thổi [風が～: gió thổi]',
+        en: 'to blow [風が～: the wind blows]'
       }
     },
     {
@@ -34,16 +34,16 @@ export const n4Lesson47: Lesson<Bilingual> = {
       word: '{集|あつ}まります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tập trung [người ~]',
-        en: 'to gather [people ~]'
+        vi: 'tập trung [人が～: mọi người tập trung]',
+        en: 'to gather [人が～: people gather]'
       }
     },
     {
       word: 'します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có [tiếng/âm thanh/vị/mùi ~]',
-        en: 'to be heard, smelled or tasted [a voice/sound/taste/smell ~]'
+        vi: 'có (tiếng, mùi, vị, ...) [音が～: có tiếng động, においが～: có mùi]',
+        en: 'to be heard, smelled, tasted, ... [音が～: there is a sound, においが～: there is a smell]'
       }
     },
     {
@@ -190,16 +190,16 @@ export const n4Lesson47: Lesson<Bilingual> = {
       word: '{女|じょ}{性|せい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'phụ nữ, nữ',
-        en: 'woman, female'
+        vi: 'phụ nữ, nữ (trang trọng hơn 女の人)',
+        en: 'woman, female (more formal than 女の人)'
       }
     },
     {
       word: '{男|だん}{性|せい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nam giới, nam',
-        en: 'man, male'
+        vi: 'nam giới, nam (trang trọng hơn 男の人)',
+        en: 'man, male (more formal than 男の人)'
       }
     },
     {
@@ -467,7 +467,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: '{隣|となり}の{部|へ}{屋|や}に{人|ひと}がいるようです。',
+          ja: '{隣|となり}の{部屋|へや}に{人|ひと}がいるようです。',
           meaning: {
             vi: 'Hình như ở phòng bên cạnh có ai đó.',
             en: 'It seems there is someone in the next room.'
@@ -526,7 +526,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{隣|となり}の{部|へ}{屋|や}からピアノの{音|おと}',
+          before: '{隣|となり}の{部屋|へや}からピアノの{音|おと}',
           answer: 'が',
           after: 'しますね。',
           distractors: ['を', 'に', 'で'],
@@ -567,7 +567,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
 
       examples: [
         {
-          ja: '{隣|となり}の{部|へ}{屋|や}からピアノの{音|おと}がしますね。',
+          ja: '{隣|となり}の{部屋|へや}からピアノの{音|おと}がしますね。',
           meaning: {
             vi: 'Có tiếng đàn piano từ phòng bên cạnh nhỉ.',
             en: 'I can hear a piano from the next room.'

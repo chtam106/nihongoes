@@ -5,7 +5,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
       pattern:
-        'N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上|じょう}{手|ず}です / {下|へ}{手|た}です',
+        'N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です',
 
       items: [
         {
@@ -20,7 +20,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Vợ anh Yamada nấu ăn giỏi.',
             en: "Mr. Yamada's wife is good at cooking."
           },
-          ja: '{山|やま}{田|だ}さんの{奥|おく}さんは{料|りょう}{理|り}が{上|じょう}{手|ず}です。'
+          ja: '{山|やま}{田|だ}さんの{奥|おく}さんは{料|りょう}{理|り}が{上手|じょうず}です。'
         }
       ]
     },

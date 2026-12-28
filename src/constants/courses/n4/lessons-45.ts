@@ -83,8 +83,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
       word: '{梅|うめ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hoa mơ, mơ',
-        en: 'plum blossom, Japanese plum'
+        vi: 'cây mơ, hoa mơ, quả mơ',
+        en: 'Japanese plum (the tree, its blossoms or its fruit)'
       }
     },
     {
@@ -108,7 +108,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'cố, gắng (làm không hợp lý)',
+        vi: 'cố, ép (làm dù quá sức hoặc không nên)',
         en: 'by forcing oneself (beyond what is reasonable)'
       }
     },
@@ -133,7 +133,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'start - xuất phát',
+        vi: 'start - xuất phát (cuộc đua, cuộc thi chạy, ...)',
         en: 'start (of a race)'
       }
     },
@@ -545,7 +545,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{夫|おっと}は{料|りょう}{理|り}が{上|じょう}{手|ず}なのに、あまり{作|つく}ってくれません。',
+          ja: '{夫|おっと}は{料|りょう}{理|り}が{上手|じょうず}なのに、あまり{作|つく}ってくれません。',
           meaning: {
             vi: 'Chồng tôi nấu ăn giỏi thế mà ít khi nấu cho tôi.',
             en: "Even though my husband is good at cooking, he doesn't cook for me very often."

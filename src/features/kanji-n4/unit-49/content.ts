@@ -77,7 +77,11 @@ const words = {
     'excuse me (on entering, leaving, hanging up, ...)'
   ),
   airport: w('{空|くう}{港|こう}', 'sân bay', 'airport'),
-  inn: w('{旅|りょ}{館|かん}', 'nhà trọ kiểu Nhật truyền thống', 'traditional Japanese inn'),
+  inn: w(
+    '{旅|りょ}{館|かん}',
+    'nhà khách kiểu Nhật truyền thống',
+    'traditional Japanese-style inn'
+  ),
   spend: w('{過|す}ごします', 'trải qua (thời gian)', 'to spend (time)'),
   use: w(
     '{利|り}{用|よう}します',
@@ -443,7 +447,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     {
       ja: '{夏|なつ}{休|やす}みは、{海|うみ}の{近|ちか}くの__{旅|りょ}{館|かん}__で{家|か}{族|ぞく}と__{過|す}ごしました__。',
       meaning: b(
-        'Kỳ nghỉ hè tôi đã ở cùng gia đình tại một nhà trọ kiểu Nhật gần biển.',
+        'Kỳ nghỉ hè tôi đã ở cùng gia đình tại một nhà khách kiểu Nhật gần biển.',
         'I spent the summer vacation with my family at a Japanese inn near the sea.'
       )
     }
@@ -473,7 +477,7 @@ const politeQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{社|しゃ}{員|いん}「{社|しゃ}{長|ちょう}の（　　）はピアノがお{上|じょう}{手|ず}ですね。」',
+    ja: '{社|しゃ}{員|いん}「{社|しゃ}{長|ちょう}の（　　）はピアノがお{上手|じょうず}ですね。」',
     choices: ['妻', '奥様', '首相'],
     answer: '奥様',
     word: words.yourWife,
@@ -483,7 +487,7 @@ const politeQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: 'ホテルの{人|ひと}「ワット（　　）、お{部|へ}{屋|や}はこちらです。」',
+    ja: 'ホテルの{人|ひと}「ワット（　　）、お{部屋|へや}はこちらです。」',
     choices: ['様', '君', '妻'],
     answer: '様',
     word: words.sama,
@@ -901,17 +905,17 @@ const lookup: LookupKanji<Bilingual>[] = [
 const unit49Content: Unit49Content<Bilingual> = {
   picture: {
     innCaption: b(
-      'Khách đến một nhà trọ kiểu Nhật (旅館)',
+      'Một người đến nhà khách kiểu Nhật (旅館)',
       'A guest arrives at a Japanese inn (旅館)'
     ),
     innNote: b(
-      'Người của nhà trọ gọi khách bằng 様. Khách nói về mình nên chỉ dùng 泊まります.',
+      'Nhân viên gọi khách bằng 様. Khách nói về mình nên chỉ dùng 泊まります.',
       'The inn staff call the guest 様. The guest is talking about himself, so he just says 泊まります.'
     ),
     words: [
       {
         word: '旅館',
-        meaning: b('nhà trọ kiểu Nhật', 'Japanese inn')
+        meaning: b('nhà khách kiểu Nhật', 'Japanese inn')
       },
       {
         word: '{鈴|すず}木{様|さま}',

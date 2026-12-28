@@ -386,7 +386,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('トム'),
-      ja: '__{大|だい}{学|がく}の{友|とも}{達|だち}__です。{日|に}{本|ほん}{語|ご}がとても{上|じょう}{手|ず}ですよ。',
+      ja: '__{大|だい}{学|がく}の{友|とも}{達|だち}__です。{日|に}{本|ほん}{語|ご}がとても{上手|じょうず}ですよ。',
       meaning: b(
         'Bạn tôi ở trường đại học đấy. Bạn ấy rất giỏi tiếng Nhật.',
         "That's a friend of mine from university. My friend is very good at Japanese."

@@ -53,8 +53,8 @@ export type Unit13Content<T = string> = UnitContent<T> & { picture: Unit13Pictur
 const words = {
   bright: w('{明|あか}るい', 'sáng; vui vẻ (tính cách)', 'bright (light); cheerful (personality)'),
   dark: w('{暗|くら}い', 'tối, thiếu ánh sáng; u ám (tính cách)', 'dark; gloomy (personality)'),
-  brightRoom: w('{明|あか}るい{部|へ}{屋|や}', 'căn phòng sáng', 'a bright room'),
-  darkRoom: w('{暗|くら}い{部|へ}{屋|や}', 'căn phòng tối', 'a dark room'),
+  brightRoom: w('{明|あか}るい{部屋|へや}', 'căn phòng sáng', 'a bright room'),
+  darkRoom: w('{暗|くら}い{部屋|へや}', 'căn phòng tối', 'a dark room'),
   wide: w('{広|ひろ}い', 'rộng', 'spacious, wide'),
   wideShop: w('{広|ひろ}い{店|みせ}', 'cửa hàng rộng', 'a spacious shop'),
   many: w('{多|おお}い', 'nhiều, đông (tả số lượng)', 'many, a lot of (amount)'),
@@ -173,7 +173,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   [
     {
       speaker: person('佐藤'),
-      ja: '{新|あたら}しい{部|へ}{屋|や}はどうですか？',
+      ja: '{新|あたら}しい{部屋|へや}はどうですか？',
       meaning: b('Phòng mới thế nào?', 'How is your new room?')
     },
     {
@@ -471,7 +471,7 @@ const formQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '__明るくて__、いい{部|へ}{屋|や}です',
+    ja: '__明るくて__、いい{部屋|へや}です',
     choices: ['あかくて', 'あかるて', 'あかるくて'],
     answer: 'あかるくて',
     word: w('{明|あか}るくて', 'sáng và ...', 'bright and ...'),

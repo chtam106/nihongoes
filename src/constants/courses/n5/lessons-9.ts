@@ -49,7 +49,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{上|じょう}{手|ず} [な]',
+      word: '{上手|じょうず} [な]',
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'giỏi, khéo (hát, vẽ, nấu ăn, ...)',
@@ -57,7 +57,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{下|へ}{手|た} [な]',
+      word: '{下手|へた} [な]',
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'kém, dở (hát, vẽ, nấu ăn, ...)',
@@ -76,24 +76,24 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{料|りょう}{理|り}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'món ăn, việc nấu ăn (~を します: nấu ăn)',
-        en: 'dish, cuisine, cooking (~を します: to cook)'
+        vi: 'món ăn, việc nấu ăn (～を します: nấu ăn)',
+        en: 'dish, cuisine, cooking (～を します: to cook)'
       }
     },
     {
       word: 'スポーツ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'sports - thể thao (~を します: chơi thể thao)',
-        en: 'sports (~を します: to play sports)'
+        vi: 'sports - thể thao (～を します: chơi thể thao)',
+        en: 'sports (～を します: to play sports)'
       }
     },
     {
       word: '{野|や}{球|きゅう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bóng chày (~を します: chơi bóng chày)',
-        en: 'baseball (~を します: to play baseball)'
+        vi: 'bóng chày (～を します: chơi bóng chày)',
+        en: 'baseball (～を します: to play baseball)'
       }
     },
     {
@@ -101,16 +101,16 @@ export const n5Lesson9: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'dance - nhảy, khiêu vũ (~を します: nhảy, khiêu vũ)',
-        en: 'dance, dancing (~を します: to dance)'
+        vi: 'dance - nhảy, khiêu vũ (～を します: nhảy, khiêu vũ)',
+        en: 'dance, dancing (～を します: to dance)'
       }
     },
     {
       word: '{旅|りょ}{行|こう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'du lịch, chuyến du lịch (~[を] します: đi du lịch)',
-        en: 'travel, trip (~[を] します: to travel, to take a trip)'
+        vi: 'du lịch, chuyến du lịch (～[を] します: đi du lịch)',
+        en: 'travel, trip (～[を] します: to travel, to take a trip)'
       }
     },
     {
@@ -253,16 +253,16 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{約|やく}{束|そく}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cuộc hẹn, lời hứa (~[を] します: hứa, hẹn)',
-        en: 'appointment, plans with someone, promise (~[を] します: to promise, to make plans)'
+        vi: 'cuộc hẹn, lời hứa (～[を] します: hứa, hẹn)',
+        en: 'appointment, plans with someone, promise (～[を] します: to promise, to make plans)'
       }
     },
     {
       word: 'アルバイト',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc làm thêm (~を します: làm thêm)',
-        en: 'part-time job (~を します: to work part-time)'
+        vi: 'việc làm thêm (～を します: làm thêm)',
+        en: 'part-time job (～を します: to work part-time)'
       }
     },
     {
@@ -391,7 +391,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{残|ざん}{念|ねん}ですが。',
+      word: '{残|ざん}{念|ねん}です[が]。',
+      speech: 'ざんねんですが。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Tiếc quá, nhưng... / Rất tiếc là... (mở đầu lời từ chối, báo tin không vui, ...)',
@@ -571,7 +572,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lin',
-          ja: '{歌|うた}が{下|へ}{手|た}ですから、{全|ぜん}{然|ぜん}{行|い}きません。',
+          ja: '{歌|うた}が{下手|へた}ですから、{全|ぜん}{然|ぜん}{行|い}きません。',
           meaning: {
             vi: 'Tôi hát kém nên chẳng đi bao giờ.',
             en: "I'm bad at singing, so I never go."
@@ -616,7 +617,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'mai',
-          ja: 'アレックスさんは{絵|え}が{上|じょう}{手|ず}ですね。',
+          ja: 'アレックスさんは{絵|え}が{上手|じょうず}ですね。',
           meaning: {
             vi: 'Anh Alex vẽ giỏi nhỉ.',
             en: "You're good at drawing, Alex."
@@ -624,7 +625,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         },
         {
           speakerId: 'alex',
-          ja: 'いいえ、あまり{上|じょう}{手|ず}じゃありません。マイさんは{絵|え}が{好|す}きですか？',
+          ja: 'いいえ、あまり{上手|じょうず}じゃありません。マイさんは{絵|え}が{好|す}きですか？',
           meaning: {
             vi: 'Không, tôi vẽ không giỏi lắm đâu. Chị Mai có thích vẽ không?',
             en: "No, I'm not very good. Do you like drawing, Mai?"
@@ -632,7 +633,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         },
         {
           speakerId: 'mai',
-          ja: 'はい、{好|す}きですが、{下|へ}{手|た}です。{漢|かん}{字|じ}も{下|へ}{手|た}です。',
+          ja: 'はい、{好|す}きですが、{下手|へた}です。{漢|かん}{字|じ}も{下手|へた}です。',
           meaning: {
             vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi cũng kém.',
             en: "Yes, I like it, but I'm bad at it. I'm bad at kanji too."
@@ -652,10 +653,10 @@ export const n5Lesson9: Lesson<Bilingual> = {
   grammar: [
     {
       pattern:
-        'N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上|じょう}{手|ず}です / {下|へ}{手|た}です',
+        'N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です',
       flashcardSentences: [
         {
-          ja: 'マリアさんは{料|りょう}{理|り}が{上|じょう}{手|ず}です。',
+          ja: 'マリアさんは{料|りょう}{理|り}が{上手|じょうず}です。',
           meaning: {
             vi: 'Chị Maria nấu ăn giỏi.',
             en: 'Maria is good at cooking.'
@@ -685,7 +686,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           before: '{私|わたし}は{日|に}{本|ほん}{語|ご}が',
           answer: 'わかります',
           after: '。',
-          distractors: ['あります', '{好|す}きです', '{上|じょう}{手|ず}です'],
+          distractors: ['あります', '{好|す}きです', '{上手|じょうず}です'],
           meaning: {
             vi: 'Tôi hiểu tiếng Nhật.',
             en: 'I understand Japanese.'
@@ -693,9 +694,9 @@ export const n5Lesson9: Lesson<Bilingual> = {
         },
         {
           before: 'カリナさんは{絵|え}が',
-          answer: '{上|じょう}{手|ず}です',
+          answer: '{上手|じょうず}です',
           after: '。',
-          distractors: ['{下|へ}{手|た}です', '{好|す}きです', '{嫌|きら}いです'],
+          distractors: ['{下手|へた}です', '{好|す}きです', '{嫌|きら}いです'],
           meaning: {
             vi: 'Chị Karina vẽ giỏi.',
             en: 'Karina is good at drawing.'
@@ -707,8 +708,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'が with certain verbs and adjectives'
       },
       explanation: {
-        vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ. Còn が nghĩa là "nhưng" ở bài 8 thì đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上|じょう}{手|ず}です, vì nghe như khoe (phủ định thì được).',
-        en: 'Verbs such as あります (possession) and わかります, and な-adjectives such as {好|す}き, {嫌|きら}い, {上|じょう}{手|ず} and {下|へ}{手|た}, mark their object with が, not を. This が comes right after a noun, unlike the が meaning "but" in lesson 8, which comes after a whole sentence. In negative sentences, or when you compare two things, は often replaces が: カラオケは {好|す}きじゃ ありません. Do not say {上|じょう}{手|ず}です about yourself, because it sounds like boasting (the negative is fine).'
+        vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ. Còn が nghĩa là "nhưng" ở bài 8 thì đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上手|じょうず}です, vì nghe như khoe (phủ định thì được).',
+        en: 'Verbs such as あります (possession) and わかります, and な-adjectives such as {好|す}き, {嫌|きら}い, {上手|じょうず} and {下手|へた}, mark their object with が, not を. This が comes right after a noun, unlike the が meaning "but" in lesson 8, which comes after a whole sentence. In negative sentences, or when you compare two things, は often replaces が: カラオケは {好|す}きじゃ ありません. Do not say {上手|じょうず}です about yourself, because it sounds like boasting (the negative is fine).'
       },
 
       examples: [
@@ -734,7 +735,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'カリナさんは{絵|え}が{上|じょう}{手|ず}です。',
+          ja: 'カリナさんは{絵|え}が{上手|じょうず}です。',
           meaning: {
             vi: 'Chị Karina vẽ giỏi.',
             en: 'Karina is good at drawing.'
@@ -817,7 +818,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
             '「どんな{料|りょう}{理|り}が{好|す}きですか？」「{日|に}{本|ほん}{料|りょう}{理|り}が',
           answer: '{好|す}きです',
           after: '。」',
-          distractors: ['{嫌|きら}いです', '{好|す}きじゃありません', '{上|じょう}{手|ず}です'],
+          distractors: ['{嫌|きら}いです', '{好|す}きじゃありません', '{上手|じょうず}です'],
           meaning: {
             vi: 'Anh/Chị thích món gì? - Tôi thích món Nhật.',
             en: 'What kind of food do you like? - I like Japanese food.'

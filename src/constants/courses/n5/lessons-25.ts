@@ -47,7 +47,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{田|いな}{舎|か}',
+      word: '{田舎|いなか}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'vùng quê, nông thôn; quê nhà (田舎へ帰ります: về quê)',
@@ -354,7 +354,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{田|いな}{舎|か}へ',
+          before: '{田舎|いなか}へ',
           answer: '{帰|かえ}ったら',
           after: '、おじいちゃんに{会|あ}います。',
           distractors: ['{帰|かえ}りたら', '{帰|かえ}っても', '{帰|かえ}ったり'],
@@ -402,7 +402,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{田|いな}{舎|か}へ{帰|かえ}ったら、おじいちゃんに{会|あ}います。',
+          ja: '{田舎|いなか}へ{帰|かえ}ったら、おじいちゃんに{会|あ}います。',
           meaning: {
             vi: 'Khi về quê, tôi sẽ gặp ông.',
             en: "When I go back to the countryside, I'll see Grandpa."
@@ -491,7 +491,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
         {
           before: '{毎|まい}{日|にち}、{練|れん}{習|しゅう}し',
           answer: 'ても',
-          after: '、まだ{上|じょう}{手|ず}じゃありません。',
+          after: '、まだ{上手|じょうず}じゃありません。',
           distractors: ['たら', 'て', 'ては'],
           meaning: {
             vi: 'Dù ngày nào cũng luyện tập, tôi vẫn chưa giỏi.',
@@ -741,7 +741,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       },
       examples: [
         {
-          ja: 'いくら{練|れん}{習|しゅう}しても、{上|じょう}{手|ず}になりません。',
+          ja: 'いくら{練|れん}{習|しゅう}しても、{上手|じょうず}になりません。',
           meaning: {
             vi: 'Dù luyện tập bao nhiêu, tôi vẫn không giỏi lên.',
             en: "No matter how much I practice, I don't get better."

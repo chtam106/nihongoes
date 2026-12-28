@@ -130,8 +130,8 @@ const placeTable: SummaryTable<Bilingual> = {
     [b('dưới', 'under'), { ja: '{机|つくえ}の{下|した}' }],
     [b('bên cạnh', 'beside'), { ja: '{机|つくえ}の{横|よこ}' }],
     [b('bên trong', 'in'), { ja: '{箱|はこ}の{中|なか}' }],
-    [b('ở góc', 'in the corner of'), { ja: '{部|へ}{屋|や}の{隅|すみ}' }],
-    [b('ở chính giữa', 'in the middle of'), { ja: '{部|へ}{屋|や}の{真|ま}ん{中|なか}' }]
+    [b('ở góc', 'in the corner of'), { ja: '{部屋|へや}の{隅|すみ}' }],
+    [b('ở chính giữa', 'in the middle of'), { ja: '{部屋|へや}の{真|ま}ん{中|なか}' }]
   ],
   notes: [
     b(
@@ -515,7 +515,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Tôi đã đặt trước nhà hàng.', 'I booked a restaurant.')
   },
   {
-    ja: '{部|へ}{屋|や}の（　　）に{本|ほん}{棚|だな}があります。',
+    ja: '{部屋|へや}の（　　）に{本|ほん}{棚|だな}があります。',
     choices: ['隅', '院', '階'],
     answer: '隅',
     word: words.corner,
@@ -800,7 +800,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['かた'],
     on: [],
     words: [words.tidy],
-    extraWords: [w('{片|かた}{道|みち}', 'một chiều (vé, đường đi)', 'one way (ticket, trip)')]
+    extraWords: [
+      w('{片|かた}{道|みち}', 'lượt đi, một chiều (vé, chuyến đi)', 'one way (ticket, trip)')
+    ]
   },
   {
     char: '復',

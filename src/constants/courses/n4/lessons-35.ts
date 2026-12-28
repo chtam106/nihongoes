@@ -115,8 +115,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
       word: '{海|かい}{外|がい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nước ngoài',
-        en: 'overseas, foreign countries'
+        vi: 'nước ngoài, hải ngoại (nói chung, không chỉ một nước cụ thể)',
+        en: 'overseas, foreign countries (in general, not one particular country)'
       }
     },
     {
@@ -140,8 +140,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
       word: '{機|き}{会|かい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cơ hội',
-        en: 'chance, opportunity'
+        vi: 'cơ hội, dịp',
+        en: 'opportunity, occasion'
       }
     },
     {
@@ -284,7 +284,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
       word: '{交|まじ}わります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chơi với, quen với',
+        vi: 'giao du, chơi với (người nào đó)',
         en: 'to associate with, to mix with (people)'
       }
     },
@@ -1163,7 +1163,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
       pattern: '～ば ～ほど',
       flashcardSentences: [
         {
-          ja: '{練|れん}{習|しゅう}すればするほど{上|じょう}{手|ず}になります。',
+          ja: '{練|れん}{習|しゅう}すればするほど{上手|じょうず}になります。',
           meaning: {
             vi: 'Càng luyện tập càng giỏi.',
             en: 'The more you practice, the better you get.'
@@ -1192,7 +1192,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{部|へ}{屋|や}は',
+          before: '{部屋|へや}は',
           answer: '{静|しず}かなら',
           after: '{静|しず}かなほどいいです。',
           distractors: ['{静|しず}かければ', '{静|しず}かに', '{静|しず}かだ'],
@@ -1227,7 +1227,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{部|へ}{屋|や}は{静|しず}かなら{静|しず}かなほどいいです。',
+          ja: '{部屋|へや}は{静|しず}かなら{静|しず}かなほどいいです。',
           meaning: {
             vi: 'Phòng càng yên tĩnh càng tốt.',
             en: 'The quieter a room is, the better.'
@@ -1302,7 +1302,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
           word: '{日|にっ}{光|こう}',
           partOfSpeech: 'noun',
           meaning: {
-            vi: 'Nikkō (địa điểm tham quan, tỉnh Tochigi)',
+            vi: 'Nikko (địa điểm tham quan, tỉnh Tochigi)',
             en: 'Nikko (sightseeing spot in Tochigi Prefecture)'
           }
         },

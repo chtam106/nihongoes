@@ -82,10 +82,10 @@ export const n4Lesson38: Lesson<Bilingual> = {
     {
       word: '{気|き}{持|も}ちが{悪|わる}い',
       partOfSpeech: 'expression',
-      meaningPartOfSpeech: 'noun',
+      meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'tâm trạng không tốt',
-        en: 'to feel bad, to feel unpleasant'
+        vi: 'ghê, thấy ghê (sâu bọ, mùi hôi, ...); khó chịu, buồn nôn',
+        en: 'to be disgusting, creepy (a bug, a bad smell, ...); to feel sick'
       }
     },
     {
@@ -174,8 +174,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '～{製|せい}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'hàng ~',
-        en: 'made in ~'
+        vi: 'hàng ~, do ~ sản xuất (tên nước, hãng, ...)',
+        en: 'made in ~, made by ~ (a country, a company, ...)'
       }
     },
     {
@@ -190,7 +190,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{回|かい}{覧|らん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tài liệu thông báo',
+        vi: 'tài liệu thông báo (chuyền tay nhau xem)',
         en: 'circular (a notice passed around)'
       }
     },
@@ -198,7 +198,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{研|けん}{究|きゅう}{室|しつ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'phòng nghiên cứu',
+        vi: 'phòng nghiên cứu, phòng làm việc của giáo sư',
         en: "professor's office, research room"
       }
     },
@@ -431,7 +431,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: 'ありがとうございます。{研|けん}{究|きゅう}{室|しつ}はいつもきれいですね。{整|せい}{理|り}するのが{上|じょう}{手|ず}ですね。',
+          ja: 'ありがとうございます。{研|けん}{究|きゅう}{室|しつ}はいつもきれいですね。{整|せい}{理|り}するのが{上手|じょうず}ですね。',
           meaning: {
             vi: 'Cảm ơn thầy. Phòng nghiên cứu lúc nào cũng ngăn nắp. Thầy khéo sắp xếp nhỉ.',
             en: "Thank you. Your office is always neat. You're good at organizing, aren't you?"
@@ -447,7 +447,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: 'あ、「{上|じょう}{手|ず}な{整|せい}{理|り}の{方|ほう}{法|ほう}」という{本|ほん}を{書|か}いたのは、{先|せん}{生|せい}ですか？',
+          ja: 'あ、「{上手|じょうず}な{整|せい}{理|り}の{方|ほう}{法|ほう}」という{本|ほん}を{書|か}いたのは、{先|せん}{生|せい}ですか？',
           meaning: {
             vi: 'A, thầy là người viết cuốn "Phương pháp sắp xếp khéo léo" ạ?',
             en: 'Oh, are you the one who wrote the book "How to Organize Things Well"?'
@@ -503,7 +503,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{一|ひと}{人|り}で{山|やま}に{登|のぼ}るの',
+          before: '{一人|ひとり}で{山|やま}に{登|のぼ}るの',
           answer: 'は',
           after: '{危|あぶ}ないです。',
           distractors: ['を', 'へ', 'と'],
@@ -547,7 +547,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{一|ひと}{人|り}でこの{荷|に}{物|もつ}を{運|はこ}ぶのは{無|む}{理|り}です。',
+          ja: '{一人|ひとり}でこの{荷|に}{物|もつ}を{運|はこ}ぶのは{無|む}{理|り}です。',
           meaning: {
             vi: 'Một mình thì không mang nổi chỗ hành lý này.',
             en: 'Carrying this luggage by yourself is impossible.'
@@ -559,7 +559,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       pattern: 'V-dictionary ＋ のが Adj です',
       flashcardSentences: [
         {
-          ja: '{妹|いもうと}は{絵|え}をかくのが{上|じょう}{手|ず}です。',
+          ja: '{妹|いもうと}は{絵|え}をかくのが{上手|じょうず}です。',
           meaning: {
             vi: 'Em gái tôi vẽ giỏi.',
             en: 'My younger sister is good at drawing.'
@@ -587,7 +587,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         {
           before: '{夫|おっと}は{花|はな}を{育|そだ}てる',
           answer: 'の',
-          after: 'が{上|じょう}{手|ず}です。',
+          after: 'が{上手|じょうず}です。',
           distractors: ['な', 'もの', 'を'],
           meaning: {
             vi: 'Chồng tôi trồng hoa giỏi.',
@@ -597,7 +597,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         {
           before: '{妹|いもうと}は{絵|え}を',
           answer: 'かく',
-          after: 'のが{上|じょう}{手|ず}です。',
+          after: 'のが{上手|じょうず}です。',
           distractors: ['かきます', 'かいて', 'かき'],
           meaning: {
             vi: 'Em gái tôi vẽ tranh giỏi.',
@@ -610,8 +610,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         en: 'Liking, being good at or being fast at something (〜のが + adjective)'
       },
       explanation: {
-        vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nỞ bài 9, trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです). Khi nói giỏi, kém, nhanh, chậm thì dùng の, không thay bằng こと ({歩|ある}くのが {速|はや}いです).',
-        en: 'Dictionary form + のが + adjective says that someone likes, dislikes, is good or bad at, or is fast or slow at doing something. Common adjectives: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nIn Lesson 9, a noun came before が ({花|はな}が {好|す}きです). To say that you like doing something, add の after the verb ({花|はな}を {育|そだ}てるのが {好|す}きです). To say that someone is good, bad, fast or slow at something, use の, not こと ({歩|ある}くのが {速|はや}いです).'
+        vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた}, {速|はや}い, {遅|おそ}い.\nỞ bài 9, trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです). Khi nói giỏi, kém, nhanh, chậm thì dùng の, không thay bằng こと ({歩|ある}くのが {速|はや}いです).',
+        en: 'Dictionary form + のが + adjective says that someone likes, dislikes, is good or bad at, or is fast or slow at doing something. Common adjectives: {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた}, {速|はや}い, {遅|おそ}い.\nIn Lesson 9, a noun came before が ({花|はな}が {好|す}きです). To say that you like doing something, add の after the verb ({花|はな}を {育|そだ}てるのが {好|す}きです). To say that someone is good, bad, fast or slow at something, use の, not こと ({歩|ある}くのが {速|はや}いです).'
       },
       examples: [
         {
@@ -622,7 +622,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{夫|おっと}は{花|はな}を{育|そだ}てるのが{上|じょう}{手|ず}です。',
+          ja: '{夫|おっと}は{花|はな}を{育|そだ}てるのが{上手|じょうず}です。',
           meaning: {
             vi: 'Chồng tôi trồng hoa giỏi.',
             en: 'My husband is good at growing flowers.'

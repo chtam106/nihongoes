@@ -265,7 +265,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{隣|となり}の{部|へ}{屋|や}は__{会|かい}{議|ぎ}{中|ちゅう}__です。{大|おお}きい{声|こえ}で{話|はな}さないでください。',
+      ja: '{隣|となり}の{部屋|へや}は__{会|かい}{議|ぎ}{中|ちゅう}__です。{大|おお}きい{声|こえ}で{話|はな}さないでください。',
       meaning: b(
         'Phòng bên cạnh đang họp. Xin đừng nói to.',
         "There is a meeting going on in the next room. Please don't talk loudly."

@@ -49,7 +49,7 @@ const words = {
   ),
   narrow: w('{狭|せま}い', 'hẹp, chật', 'narrow, small (of a space)'),
   electricityBill: w('{電|でん}{気|き}{代|だい}', 'tiền điện', 'electricity bill'),
-  rent: w('{部|へ}{屋|や}{代|だい}', 'tiền phòng', 'rent, room charge'),
+  rent: w('{部屋|へや}{代|だい}', 'tiền phòng', 'rent, room charge'),
   complicated: w('{複|ふく}{雑|ざつ}な', 'phức tạp', 'complicated'),
   dirty: w('{汚|きたな}い', 'bẩn', 'dirty'),
   embarrassed: w('{恥|は}ずかしい', 'xấu hổ, ngượng', 'embarrassed, embarrassing'),
@@ -132,7 +132,7 @@ const chargesTable: SummaryTable<Bilingual> = {
   rows: [
     [b('điện', 'electricity'), { ja: '{電|でん}{気|き}{代|だい}' }],
     [b('điện thoại', 'the phone'), { ja: '{電|でん}{話|わ}{代|だい}' }],
-    [b('phòng', 'a room'), { ja: '{部|へ}{屋|や}{代|だい}' }],
+    [b('phòng', 'a room'), { ja: '{部屋|へや}{代|だい}' }],
     [b('khí ga', 'gas'), { ja: 'ガス{代|だい}' }],
     [b('xe buýt', 'the bus'), { ja: 'バス{代|だい}' }],
     [b('sửa chữa', 'repairs'), { ja: '{修|しゅう}{理|り}{代|だい}' }]
@@ -175,7 +175,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('ケン'),
-      ja: 'ええ。でも、__{部|へ}{屋|や}{代|だい}__が{高|たか}いんです。',
+      ja: 'ええ。でも、__{部屋|へや}{代|だい}__が{高|たか}いんです。',
       meaning: b('Ừ. Nhưng tiền phòng thì đắt.', 'Yes, but the rent is high.')
     }
   ],
@@ -655,7 +655,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.passThrough
   },
   {
-    ja: 'わたしの{部|へ}{屋|や}は__狭い__です。',
+    ja: 'わたしの{部屋|へや}は__狭い__です。',
     meaning: b('Phòng của tôi chật.', 'My room is small.'),
     choices: ['せまい', 'ひろい', 'あまい'],
     answer: 'せまい',
@@ -846,7 +846,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['こう'],
     words: [words.traffic],
-    extraWords: [w('{交|こう}{番|ばん}', 'đồn cảnh sát, bốt cảnh sát', 'police box')]
+    extraWords: [w('{交|こう}{番|ばん}', 'bốt cảnh sát, đồn cảnh sát nhỏ', 'police box')]
   },
   {
     char: '代',

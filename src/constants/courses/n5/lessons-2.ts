@@ -191,7 +191,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{時|と}{計|けい}',
+      word: '{時計|とけい}',
       partOfSpeech: 'noun',
 
       meaning: {
@@ -325,7 +325,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'お{土|み}{産|やげ}',
+      word: 'お{土産|みやげ}',
       partOfSpeech: 'noun',
 
       meaning: {
@@ -647,7 +647,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
         },
         {
           speakerId: 'alex',
-          ja: 'えっ、お{土|み}{産|やげ}ですか？',
+          ja: 'えっ、お{土産|みやげ}ですか？',
           meaning: {
             vi: 'Hả, quà à?',
             en: 'Oh, is it a souvenir?'
@@ -708,7 +708,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
         {
           before: '',
           answer: 'あれ',
-          after: 'は{時|と}{計|けい}です。',
+          after: 'は{時計|とけい}です。',
           distractors: ['これ', 'それ', 'あの'],
           meaning: {
             vi: 'Cái kia là đồng hồ. (vật ở xa cả hai người)',
@@ -740,7 +740,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'あれは{時|と}{計|けい}です。',
+          ja: 'あれは{時計|とけい}です。',
           meaning: {
             vi: 'Cái kia là đồng hồ.',
             en: 'That over there is a clock.'
@@ -752,7 +752,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       pattern: 'この / その / あの N',
       flashcardSentences: [
         {
-          ja: 'その{時|と}{計|けい}は{私|わたし}のです。',
+          ja: 'その{時計|とけい}は{私|わたし}のです。',
           meaning: {
             vi: 'Cái đồng hồ đó là của tôi.',
             en: 'That watch is mine.'
@@ -773,7 +773,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
         {
           before: '',
           answer: 'その',
-          after: '{時|と}{計|けい}は{日|に}{本|ほん}のです。',
+          after: '{時計|とけい}は{日|に}{本|ほん}のです。',
           distractors: ['この', 'あの', 'それ'],
           meaning: {
             vi: 'Cái đồng hồ đó là hàng Nhật.',
@@ -809,7 +809,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'その{時|と}{計|けい}は{日|に}{本|ほん}のです。',
+          ja: 'その{時計|とけい}は{日|に}{本|ほん}のです。',
           meaning: {
             vi: 'Cái đồng hồ đó là hàng Nhật.',
             en: 'That watch is a Japanese one.'
@@ -872,8 +872,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'の (owner / content / origin)'
       },
       explanation: {
-        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).',
-        en: 'の joins two nouns. The noun that describes comes first, and the main noun comes last.\n- Owner: {私|わたし}の {本|ほん} (my book).\n- Content, type: {日|に}{本|ほん}{語|ご}の {本|ほん} (a Japanese language book).\n- Origin: {日|に}{本|ほん}の {時|と}{計|けい} (a Japanese watch).\nWhen it is clear what thing you are talking about, you can leave out the noun after の: {山|やま}{田|だ}さんのです = "It\'s Mr. Yamada\'s". This works only when what belongs to someone is a thing, not a person: do not say ミラーさんは IMCのです to mean that he is an IMC employee. In that case, say the whole phrase: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nNegative: {私|わたし}のじゃありません (it is not mine).'
+        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時計|とけい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).',
+        en: 'の joins two nouns. The noun that describes comes first, and the main noun comes last.\n- Owner: {私|わたし}の {本|ほん} (my book).\n- Content, type: {日|に}{本|ほん}{語|ご}の {本|ほん} (a Japanese language book).\n- Origin: {日|に}{本|ほん}の {時計|とけい} (a Japanese watch).\nWhen it is clear what thing you are talking about, you can leave out the noun after の: {山|やま}{田|だ}さんのです = "It\'s Mr. Yamada\'s". This works only when what belongs to someone is a thing, not a person: do not say ミラーさんは IMCのです to mean that he is an IMC employee. In that case, say the whole phrase: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nNegative: {私|わたし}のじゃありません (it is not mine).'
       },
 
       examples: [
@@ -892,7 +892,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'これは{日|に}{本|ほん}の{時|と}{計|けい}です。',
+          ja: 'これは{日|に}{本|ほん}の{時計|とけい}です。',
           meaning: {
             vi: 'Đây là đồng hồ Nhật.',
             en: 'This is a Japanese watch.'
@@ -1304,7 +1304,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       pattern: 'お～',
       flashcardSentences: [
         {
-          ja: 'このチョコレートはお{土|み}{産|やげ}です。',
+          ja: 'このチョコレートはお{土産|みやげ}です。',
           meaning: {
             vi: 'Sô cô la này là quà.',
             en: 'This chocolate is a souvenir.'
@@ -1315,7 +1315,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
         {
           before: 'これは',
           answer: 'お',
-          after: '{土|み}{産|やげ}です。',
+          after: '{土産|みやげ}です。',
           distractors: ['ご', 'の', 'も'],
           meaning: {
             vi: 'Đây là quà.',
@@ -1335,7 +1335,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
         {
           before: 'これは{山|やま}{田|だ}さんの',
           answer: 'お',
-          after: '{土|み}{産|やげ}です。',
+          after: '{土産|みやげ}です。',
           distractors: ['ご', 'の', 'も'],
           meaning: {
             vi: 'Đây là quà của anh Yamada.',
@@ -1348,13 +1348,13 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'Polite prefix お'
       },
       explanation: {
-        vi: 'お đứng trước danh từ để lịch sự hơn, như お{名|な}{前|まえ} (tên của bạn). Không phải danh từ nào cũng thêm được (không nói おかばん, おテレビ), nên hãy học theo từng từ. Có từ thường được nói kèm お, như お{土|み}{産|やげ}.',
-        en: 'お goes before a noun to make it more polite, as in お{名|な}{前|まえ} (your name). You cannot add it to every noun (おかばん and おテレビ are not said), so learn it word by word. Some words are usually said with お, like お{土|み}{産|やげ}.'
+        vi: 'お đứng trước danh từ để lịch sự hơn, như お{名|な}{前|まえ} (tên của bạn). Không phải danh từ nào cũng thêm được (không nói おかばん, おテレビ), nên hãy học theo từng từ. Có từ thường được nói kèm お, như お{土産|みやげ}.',
+        en: 'お goes before a noun to make it more polite, as in お{名|な}{前|まえ} (your name). You cannot add it to every noun (おかばん and おテレビ are not said), so learn it word by word. Some words are usually said with お, like お{土産|みやげ}.'
       },
 
       examples: [
         {
-          ja: 'これはお{土|み}{産|やげ}です。',
+          ja: 'これはお{土産|みやげ}です。',
           meaning: {
             vi: 'Đây là quà.',
             en: 'This is a souvenir.'
