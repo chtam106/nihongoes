@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -21,6 +22,11 @@ export type Unit14Scene = 'well' | 'kind' | 'handy' | 'light' | 'famous' | 'work
 
 /** What the opening picture says. */
 export type Unit14Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  street: {
+    word: string;
+    meaning: T;
+  }[];
   subwayCaption: T;
   scenesCaption: T;
   scenes: {
@@ -148,12 +154,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'お{母|かあ}さんはお__{元|げん}{気|き}__ですか？',
-      meaning: b('Mẹ anh/chị có khỏe không?', 'How is your mother?')
+      meaning: b('Mẹ anh có khỏe không?', 'How is your mother?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'はい、とても__{元|げん}{気|き}__です。{毎|まい}{朝|あさ}、プールで{泳|およ}いでいます。',
       meaning: b(
         'Vâng, mẹ tôi rất khỏe. Sáng nào mẹ tôi cũng bơi ở bể bơi.',
@@ -163,12 +169,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{電|でん}{気|き}__を{消|け}してもいいですか？',
       meaning: b('Tôi tắt đèn được không?', 'May I turn off the light?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'すみません、ちょっと{待|ま}ってください。まだ{本|ほん}を{読|よ}んでいます。',
       meaning: b(
         'Xin lỗi, đợi tôi một chút. Tôi vẫn đang đọc sách.',
@@ -187,12 +193,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '{今日|きょう}、__{出|で}かけます__か？',
-      meaning: b('Hôm nay anh/chị có ra ngoài không?', 'Are you going out today?')
+      meaning: b('Hôm nay bạn có ra ngoài không?', 'Are you going out today?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'いいえ、__{天|てん}{気|き}__が{悪|わる}いですから、うちにいます。',
       meaning: b(
         'Không, thời tiết xấu nên tôi ở nhà.',
@@ -310,22 +316,22 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('受付'),
       ja: '{失|しつ}{礼|れい}ですが、お__{名|な}{前|まえ}__は？',
       meaning: b('Xin lỗi, anh tên là gì?', 'Excuse me, may I have your name?')
     },
     {
-      speaker: 'B',
+      speaker: person('ワン'),
       ja: 'ワンです。',
       meaning: b('Tôi là Wang.', "I'm Wang.")
     },
     {
-      speaker: 'A',
+      speaker: woman('受付'),
       ja: 'お__{仕|し}{事|ごと}__は？',
       meaning: b('Anh làm nghề gì?', 'And what is your job?')
     },
     {
-      speaker: 'B',
+      speaker: person('ワン'),
       ja: '{医|い}{者|しゃ}です。',
       meaning: b('Tôi là bác sĩ.', "I'm a doctor.")
     }
@@ -341,12 +347,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '{京|きょう}{都|と}でどこへ{行|い}きましたか？',
-      meaning: b('Ở Kyoto anh/chị đã đi đâu?', 'Where did you go in Kyoto?')
+      meaning: b('Ở Kyoto anh đã đi đâu?', 'Where did you go in Kyoto?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '__{有|ゆう}{名|めい}な__お{寺|てら}へ{行|い}きました。でも、__{名|な}{前|まえ}__を{忘|わす}れました。',
       meaning: b(
         'Tôi đến một ngôi chùa nổi tiếng. Nhưng tôi quên tên chùa rồi.',
@@ -356,7 +362,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'すみません、{駅|えき}の__{地|ち}{図|ず}__を__{見|み}せて__ください。',
       meaning: b(
         'Xin lỗi, cho tôi xem bản đồ nhà ga.',
@@ -364,9 +370,9 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'はい、どうぞ。',
-      meaning: b('Vâng, mời anh/chị.', 'Here you are.')
+      meaning: b('Vâng, mời chị.', 'Here you are.')
     }
   ],
   [
@@ -773,6 +779,16 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit14Content: Unit14Content<Bilingual> = {
   picture: {
+    street: [
+      {
+        word: '{地|ち}下{鉄|てつ}',
+        meaning: b('tàu điện ngầm', 'subway')
+      },
+      {
+        word: '{地|ち}{図|ず}',
+        meaning: b('bản đồ', 'map')
+      }
+    ],
     subwayCaption: b(
       'Lối xuống tàu điện ngầm. Biển ghi 地下鉄 (tàu điện ngầm), cạnh đó là bản đồ: 地図.',
       'The way down to the subway. The sign says 地下鉄 (subway), next to a map: 地図.'
@@ -784,32 +800,32 @@ const unit14Content: Unit14Content<Bilingual> = {
     scenes: [
       {
         scene: 'well',
-        word: '元気',
+        word: '{元|げん}{気|き}',
         meaning: b('khỏe mạnh', 'healthy, well')
       },
       {
         scene: 'kind',
-        word: '親切',
+        word: '{親|しん}切',
         meaning: b('tốt bụng', 'kind')
       },
       {
         scene: 'handy',
-        word: '便利',
+        word: '{便|べん}{利|り}',
         meaning: b('tiện lợi', 'convenient')
       },
       {
         scene: 'famous',
-        word: '有名',
+        word: '{有|ゆう}{名|めい}',
         meaning: b('nổi tiếng', 'famous')
       },
       {
         scene: 'light',
-        word: '電気',
+        word: '電{気|き}',
         meaning: b('đèn điện', 'electric light')
       },
       {
         scene: 'work',
-        word: '仕事',
+        word: '{仕|し}{事|ごと}',
         meaning: b('công việc', 'work')
       }
     ]

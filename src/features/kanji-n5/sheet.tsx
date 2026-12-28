@@ -196,7 +196,10 @@ type SheetHeaderProps = {
   firstNumber?: number;
 };
 
-/** The header band of a page: black label, then each kanji taught with its Hán-Việt name, which opens the meaning. */
+/**
+ * The header band of a page: black label, then each kanji taught with its Hán-Việt name, which opens the meaning.
+ * With a title, the heading is the label and the title: `漢字博士` alone says nothing to a machine.
+ */
 export function SheetHeader({
   labelPrefix,
   label,
@@ -214,14 +217,18 @@ export function SheetHeader({
   return (
     <Box sx={{ mb: 3 }}>
       <Box
+        component={title ? 'h2' : 'div'}
         sx={{
+          m: 0,
+          fontSize: 'inherit',
+          fontWeight: 'inherit',
           display: 'flex',
           border: 2,
           borderColor: 'grey.800'
         }}
       >
         <Typography
-          component="h2"
+          component={title ? 'span' : 'h2'}
           lang="ja"
           sx={{
             bgcolor: 'grey.800',
@@ -248,8 +255,9 @@ export function SheetHeader({
             )}
             <FuriganaText {...rubyTextParts(label)} />
           </span>
-        </Typography>
+        </Typography>{' '}
         <Box
+          component={title ? 'span' : 'div'}
           sx={{
             flex: 1,
             minWidth: 0,
@@ -276,7 +284,11 @@ export function SheetHeader({
             py: 1
           }}
         >
-          {title && <Typography sx={{ fontWeight: 600 }}>{title}</Typography>}
+          {title && (
+            <Typography component="span" sx={{ fontWeight: 600 }}>
+              {title}
+            </Typography>
+          )}
           {kanji.map((item, index) => {
             const number = firstNumber === undefined ? undefined : firstNumber + index;
 
@@ -412,18 +424,33 @@ export function SheetSection({ numeral, title, meaning, action, children }: Shee
           mb: 1.5
         }}
       >
-        <Typography
+        <Box
           component="h3"
-          lang="ja"
           sx={{
-            fontSize: '1.125rem',
-            fontWeight: 700,
-            lineHeight: 1.8
+            m: 0,
+            fontSize: 'inherit',
+            fontWeight: 'inherit',
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'baseline',
+            columnGap: 1.5
           }}
         >
-          {numeral}. <FuriganaText {...rubyTextParts(title)} />
-        </Typography>
-        <Typography color="text.secondary">{meaning}</Typography>
+          <Typography
+            component="span"
+            lang="ja"
+            sx={{
+              fontSize: '1.125rem',
+              fontWeight: 700,
+              lineHeight: 1.8
+            }}
+          >
+            {numeral}. <FuriganaText {...rubyTextParts(title)} />
+          </Typography>{' '}
+          <Typography component="span" color="text.secondary">
+            {meaning}
+          </Typography>
+        </Box>
         {action && (
           <Box
             sx={{

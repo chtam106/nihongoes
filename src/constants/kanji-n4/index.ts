@@ -382,6 +382,30 @@ export function getKanjiN4SheetUnit(id: string, locale: Locale) {
   };
 }
 
+/** How many new kanji the whole series teaches. */
+export const KANJI_N4_KANJI_COUNT = kanjiN4Units
+  .filter(({ firstNumber }) => firstNumber !== undefined)
+  .reduce((total, { kanji = '' }) => total + kanji.length, 0);
+
+type Translate = (key: string, values: Record<string, string | number>) => string;
+
+/** The meta description of a unit: what it teaches, and the lesson to finish first when there is room. */
+export function kanjiN4Description(t: Translate, unit: KanjiN4Unit): string {
+  const key =
+    unit.firstNumber !== undefined ? 'unitMeta' : unit.kanji ? 'unitMetaKnown' : 'unitMetaReview';
+  const short = t(`kanjiN4.${key}`, {
+    number: unit.number,
+    count: [...(unit.kanji ?? unit.parts ?? '')].length,
+    kanji: unit.kanji ?? ''
+  });
+  const full = `${short} ${t(
+    unit.afterLesson > 25 ? 'kanjiN4.unitMetaAfter' : 'kanjiN5.unitMetaAfter',
+    { lesson: unit.afterLesson }
+  )}`;
+
+  return full.length <= 160 ? full : short;
+}
+
 export const KANJI_N4_SITEMAP_PATHS: string[] = [
   KANJI_N4_PATH,
   ...kanjiN4Units.map((unit) => kanjiN4UnitPath(unit.id))

@@ -1,5 +1,6 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -35,8 +36,8 @@ export type Unit22Place<T = string> = {
 
 export type Unit22Scene<T = string> = {
   id: 'man' | 'calm' | 'between';
-  /** `田 + 力` */
-  parts: string;
+  /** `田＋力 ＝ 男` */
+  equation: string;
   word: string;
   meaning: T;
 };
@@ -223,12 +224,12 @@ const partsA: ReviewPart<Bilingual>[] = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: man('社員'),
       ja: 'ドアの{前|まえ}に__{立|た}って__いる{人|ひと}はどなたですか？',
       meaning: b('Người đang đứng trước cửa là ai vậy?', 'Who is the person standing by the door?')
     },
     {
-      speaker: 'B',
+      speaker: woman('受付'),
       ja: '__あの{方|かた}__は__{東|とう}{京|きょう}__の{会|かい}{社|しゃ}の{社|しゃ}{長|ちょう}です。',
       meaning: b(
         'Vị kia là giám đốc một công ty ở Tokyo.',
@@ -256,14 +257,14 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'きれいな__{花|はな}__ですね。',
       meaning: b('Hoa đẹp quá nhỉ.', 'What beautiful flowers!')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'ええ。でも、とても__{高|たか}い__です。',
-      meaning: b('Vâng. Nhưng đắt lắm.', 'Yes. But they are very expensive.')
+      meaning: b('Ừ. Nhưng đắt lắm.', 'Yes. But they are very expensive.')
     }
   ],
   [
@@ -283,15 +284,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ミラー'),
       ja: 'これはどこの__{写|しゃ}{真|しん}__ですか？',
       meaning: b('Đây là ảnh chụp ở đâu vậy?', 'Where was this photo taken?')
     },
     {
-      speaker: 'B',
+      speaker: person('中川'),
       ja: 'わたしの{町|まち}の{駅|えき}です。__{古|ふる}い__ですが、きれいですよ。',
       meaning: b(
-        'Nhà ga ở thị trấn của tôi. Ga cũ nhưng đẹp lắm.',
+        'Nhà ga ở thành phố quê tôi. Ga cũ nhưng đẹp lắm.',
         "It's the station in my town. It's old, but it's beautiful."
       )
     }
@@ -422,17 +423,17 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: '{暑|あつ}いですね。__{教|きょう}{室|しつ}__の__{窓|まど}__を{開|あ}けましょうか？',
       meaning: b(
-        'Nóng nhỉ. Tôi mở cửa sổ phòng học nhé?',
+        'Nóng thầy nhỉ. Em mở cửa sổ phòng học nhé?',
         "It's hot, isn't it? Shall I open the classroom window?"
       )
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'ええ、お{願|ねが}いします。',
-      meaning: b('Vâng, nhờ chị.', 'Yes, please.')
+      meaning: b('Ừ, nhờ em.', 'Yes, please.')
     }
   ],
   [
@@ -467,12 +468,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('店員'),
       ja: 'どのカメラを{買|か}いますか？',
-      meaning: b('Anh mua cái máy ảnh nào?', 'Which camera are you going to buy?')
+      meaning: b('Quý khách mua cái máy ảnh nào ạ?', 'Which camera are you going to buy?')
     },
     {
-      speaker: 'B',
+      speaker: man('客'),
       ja: 'すみません。もう{少|すこ}し__{考|かんが}えて__もいいですか？',
       meaning: b(
         'Xin lỗi, tôi suy nghĩ thêm một chút được không?',
@@ -615,12 +616,12 @@ const usageC: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{大|だい}{学|がく}__の__{食|しょく}{堂|どう}__はどうですか？',
       meaning: b('Nhà ăn của trường đại học thế nào?', 'How is the university cafeteria?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{安|やす}くて、とてもおいしいと__{思|おも}います__。',
       meaning: b('Tôi thấy vừa rẻ vừa rất ngon.', "I think it's cheap and really good.")
     }
@@ -745,12 +746,12 @@ const usageD: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ケン'),
       ja: 'どこで{野|や}{菜|さい}を{買|か}いますか？',
-      meaning: b('Anh mua rau ở đâu?', 'Where do you buy your vegetables?')
+      meaning: b('Chị mua rau ở đâu?', 'Where do you buy your vegetables?')
     },
     {
-      speaker: 'B',
+      speaker: person('マリア'),
       ja: '{駅|えき}の{前|まえ}のスーパーです。{新|あたら}しくて__{安|やす}い__{野|や}{菜|さい}を__{売|う}って__いますよ。',
       meaning: b(
         'Ở siêu thị trước ga. Ở đó bán rau tươi mà rẻ đấy.',
@@ -875,7 +876,7 @@ const usageE: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'あしたは{天|てん}{気|き}が__{悪|わる}い__と__{思|おも}います__。{傘|かさ}がありますか？',
       meaning: b(
         'Tôi nghĩ ngày mai thời tiết xấu đấy. Anh có ô không?',
@@ -883,7 +884,7 @@ const usageE: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'いいえ。すみませんが、__{貸|か}して__ください。',
       meaning: b('Không. Phiền chị cho tôi mượn nhé.', 'No. Could you lend me one, please?')
     }
@@ -992,12 +993,12 @@ const partsF: ReviewPart<Bilingual>[] = [
 const usageF: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('カリナ'),
       ja: 'すみません。{銀|ぎん}{行|こう}はどこですか？',
       meaning: b('Xin lỗi, ngân hàng ở đâu ạ?', 'Excuse me. Where is the bank?')
     },
     {
-      speaker: 'B',
+      speaker: man('警官'),
       ja: 'あのスーパーの__{右|みぎ}__です。__{左|ひだり}__は{郵|ゆう}{便|びん}{局|きょく}です。',
       meaning: b(
         'Ở bên phải siêu thị kia. Bên trái là bưu điện.',
@@ -1025,7 +1026,7 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'あの__{店|みせ}__でカレーを{食|た}べたことがありますか？',
       meaning: b(
         'Anh đã ăn cà ri ở quán kia bao giờ chưa?',
@@ -1033,7 +1034,7 @@ const usageF: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ええ、__{一|いち}{度|ど}__{食|た}べました。とても{辛|から}かったです。',
       meaning: b('Rồi, tôi ăn một lần. Cay lắm.', 'Yes, once. It was very spicy.')
     }
@@ -1164,12 +1165,12 @@ const usageG: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: 'すてきな{帽|ぼう}{子|し}ですね。{高|たか}かったですか？',
       meaning: b('Cái mũ đẹp nhỉ. Có đắt không anh?', 'What a nice hat! Was it expensive?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'いいえ、__{１,０００|せん}{円|えん}__でした。',
       meaning: b('Không, có 1.000 yên thôi.', 'No, it was 1,000 yen.')
     }
@@ -1608,19 +1609,19 @@ const unit22Content: Unit22Content<Bilingual> = {
     scenes: [
       {
         id: 'man',
-        parts: '田＋力',
-        word: '男',
+        equation: '田＋力 ＝ 男',
+        word: '男の人',
         meaning: b('đàn ông', 'man')
       },
       {
         id: 'calm',
-        parts: '宀＋女',
-        word: '安',
-        meaning: b('yên ổn; rẻ', 'calm; cheap')
+        equation: '宀＋女 ＝ 安',
+        word: '安{心|しん}します',
+        meaning: b('yên tâm', 'to feel at ease')
       },
       {
         id: 'between',
-        parts: '門＋日',
+        equation: '門＋日 ＝ 間',
         word: '間',
         meaning: b('ở giữa', 'between')
       }

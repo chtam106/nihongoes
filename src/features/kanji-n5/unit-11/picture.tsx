@@ -7,8 +7,10 @@ import {
   Caption,
   DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { PairScene, SmallScene, Unit11Content } from './content.ts';
 
@@ -119,42 +121,6 @@ const SCENES: Record<SmallScene['scene'], ReactNode> = {
   )
 };
 
-const PANEL_STYLE = {
-  ...DRAWING_CARD_SX,
-  textAlign: 'center'
-} as const;
-
-type SceneWordProps = {
-  word: string;
-  meaning: string;
-};
-
-function SceneWord({ word, meaning }: SceneWordProps) {
-  return (
-    <Box
-      sx={{
-        px: 0.5,
-        pb: 1
-      }}
-    >
-      <Box
-        lang="ja"
-        sx={{
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.5,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {word}
-      </Box>
-      <Box sx={{ lineHeight: 1.3 }}>{meaning}</Box>
-    </Box>
-  );
-}
-
 type Unit11PictureProps = {
   picture: Unit11Content['picture'];
 };
@@ -190,7 +156,7 @@ export function Unit11Picture({ picture }: Unit11PictureProps) {
             <Box
               key={scene}
               sx={{
-                ...PANEL_STYLE,
+                ...DRAWING_CARD_SX,
                 gridColumn: 'span 2'
               }}
             >
@@ -203,18 +169,17 @@ export function Unit11Picture({ picture }: Unit11PictureProps) {
                   gridTemplateColumns: 'repeat(2, minmax(0, 1fr))'
                 }}
               >
-                <SceneWord {...left} />
-                <SceneWord {...right} />
+                <WordUnder {...left} />
+                <WordUnder {...right} />
               </Box>
             </Box>
           ))}
           {picture.scenes.map(({ scene, word, meaning }) => (
-            <Box key={scene} sx={PANEL_STYLE}>
+            <DrawingCard key={scene} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
                 {SCENES[scene]}
               </Box>
-              <SceneWord word={word} meaning={meaning} />
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.caption}</Caption>

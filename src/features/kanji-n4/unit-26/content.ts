@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,6 +20,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit26Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   mainCaption: T;
   mainNote: T;
   cardsCaption: T;
@@ -29,7 +35,7 @@ export type Unit26Content<T = string> = UnitContent<T> & { picture: Unit26Pictur
 
 export type Unit26Card<T = string> = {
   id: 'hat' | 'pick' | 'throw' | 'late';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -152,24 +158,24 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'いっしょに{昼|ひる}ご{飯|はん}を{食|た}べに{行|い}きませんか？',
       meaning: b('Anh đi ăn trưa cùng tôi không?', 'Would you like to go out for lunch together?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'すみません。{１|いち}{時|じ}から__{会|かい}{議|ぎ}__があるんです。',
       meaning: b('Xin lỗi chị. Tôi có cuộc họp từ 1 giờ.', 'Sorry, I have a meeting at 1.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('カリナ'),
       ja: 'あの{白|しろ}い{建|たて}{物|もの}は{何|なん}ですか？',
       meaning: b('Tòa nhà màu trắng kia là gì vậy anh?', 'What is that white building?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '__{国|こっ}{会|かい}{議|ぎ}{事|じ}{堂|どう}__です。{中|なか}を{見|けん}{学|がく}することができますよ。',
       meaning: b(
         'Tòa nhà Quốc hội đấy. Có thể vào tham quan bên trong đó chị.',
@@ -188,12 +194,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'その__{帽|ぼう}{子|し}__、すてきですね。',
       meaning: b('Cái mũ đó đẹp quá anh nhỉ.', "That's a nice hat.")
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ありがとうございます。{先|せん}{週|しゅう}デパートで{買|か}ったんです。',
       meaning: b(
         'Cảm ơn chị. Tôi mua ở cửa hàng bách hóa tuần trước đấy.',
@@ -212,7 +218,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'パーティーの__{場|ば}{所|しょ}__がわからないんですが、{教|おし}えていただけませんか？',
       meaning: b(
         'Tôi không biết địa điểm tổ chức tiệc, anh chỉ giúp tôi được không ạ?',
@@ -220,7 +226,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'ええ。{駅|えき}の{前|まえ}のレストランですよ。',
       meaning: b(
         'Vâng. Ở nhà hàng trước ga đó chị.',
@@ -318,15 +324,15 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'どうしたんですか？',
-      meaning: b('Anh sao vậy?', "What's the matter?")
+      meaning: b('Bạn sao vậy?', "What's the matter?")
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{道|みち}でお{金|かね}を__{拾|ひろ}った__んです。どこへ{持|も}って{行|い}ったらいいですか？',
       meaning: b(
-        'Tôi nhặt được tiền trên đường. Tôi nên mang đi đâu?',
+        'Mình nhặt được tiền trên đường. Mình nên mang đi đâu?',
         'I found some money on the street. Where should I take it?'
       )
     }
@@ -342,7 +348,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: 'すみません、__{遅|おく}れました__。バスが{来|こ}なかったんです。',
       meaning: b(
         'Xin lỗi, tôi đến muộn. Xe buýt mãi không đến.',
@@ -350,7 +356,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{大|だい}{丈|じょう}{夫|ぶ}ですよ。わたしも{今|いま}{来|き}ました。',
       meaning: b('Không sao đâu chị. Tôi cũng vừa đến.', "That's all right. I just got here too.")
     }
@@ -375,7 +381,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('社員'),
       ja: '__{今|こん}{度|ど}__の{土|ど}{曜|よう}{日|び}、{会|かい}{社|しゃ}の__{運|うん}{動|どう}{会|かい}__がありますね。',
       meaning: b(
         'Thứ bảy tới công ty có hội thao anh nhỉ.',
@@ -383,7 +389,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: 'ええ。{天|てん}{気|き}がよかったら、{子|こ}どもを{連|つ}れて{行|い}きます。',
       meaning: b(
         'Vâng. Nếu trời đẹp thì tôi sẽ dẫn con đi cùng.',
@@ -859,6 +865,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit26Content: Unit26Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{市|し}{役|やく}{所|しょ}',
+        meaning: b('tòa thị chính', 'city hall')
+      },
+      {
+        word: '{駐|ちゅう}車場',
+        meaning: b('bãi đỗ xe', 'parking lot')
+      },
+      {
+        word: '{横|よこ}',
+        meaning: b('bên cạnh', 'beside')
+      }
+    ],
     mainCaption: b('Bãi đỗ xe ở bên cạnh tòa thị chính', 'A parking lot beside the city hall'),
     mainNote: b(
       '駐車場 ở 横 của 市役所, tức là sát bên trái hoặc bên phải tòa nhà. Trên biển của bãi đỗ xe ở Nhật thường có chữ P.',
@@ -871,22 +891,22 @@ const unit26Content: Unit26Content<Bilingual> = {
     cards: [
       {
         id: 'hat',
-        ja: '帽子',
+        word: '{帽|ぼう}子',
         meaning: b('mũ, nón', 'hat, cap')
       },
       {
         id: 'pick',
-        ja: '拾います',
+        word: '{拾|ひろ}います',
         meaning: b('nhặt, lượm', 'to pick up')
       },
       {
         id: 'throw',
-        ja: '捨てます',
+        word: '{捨|す}てます',
         meaning: b('vứt, bỏ', 'to throw away')
       },
       {
         id: 'late',
-        ja: '遅れます',
+        word: '{遅|おく}れます',
         meaning: b('đến muộn, bị trễ', 'to be late')
       }
     ]

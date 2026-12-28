@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -20,6 +21,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 export type Unit50Picture<T = string> = {
   visitCaption: T;
   visitNote: T;
+  /** The words of the drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   scenesCaption: T;
   scenes: Unit50Scene<T>[];
 };
@@ -28,7 +34,7 @@ export type Unit50Content<T = string> = UnitContent<T> & { picture: Unit50Pictur
 
 export type Unit50Scene<T = string> = {
   id: 'wedding' | 'guide' | 'win';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -188,22 +194,22 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'あした、{何|なん}{時|じ}に{先|せん}{生|せい}の__お{宅|たく}__へ__{伺|うかが}いましょう__か？',
       meaning: b(
-        'Ngày mai mấy giờ mình đến nhà thầy anh nhỉ?',
+        'Ngày mai mấy giờ mình đến nhà thầy nhỉ?',
         "What time shall we go to the teacher's house tomorrow?"
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{２|に}{時|じ}ごろはどうですか？',
-      meaning: b('Khoảng 2 giờ được không chị?', 'How about around 2?')
+      meaning: b('Khoảng 2 giờ bạn thấy được không?', 'How about around 2?')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('受付'),
       ja: 'すみませんが、{受|うけ}{付|つけ}まで{来|き}ていただけませんか？',
       meaning: b(
         'Xin lỗi, anh đến quầy lễ tân giúp tôi được không ạ?',
@@ -211,7 +217,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'はい、すぐ__{参|まい}ります__。',
       meaning: b('Vâng, tôi đến ngay ạ.', "Yes, I'll be right there.")
     }
@@ -372,19 +378,19 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('係員'),
       ja: 'お{名|な}{前|まえ}は{何|なん}とおっしゃいますか？',
       meaning: b('Xin anh cho biết quý danh ạ.', 'May I have your name, please?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{鈴|すず}{木|き}と__{申|もう}します__。',
       meaning: b('Tôi tên là Suzuki.', 'My name is Suzuki.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{山|やま}{田|だ}{先|せん}{生|せい}がお{書|か}きになった{本|ほん}を__{拝|はい}{見|けん}しました__。',
       meaning: b(
         'Em đã đọc cuốn sách thầy Yamada viết ạ.',
@@ -392,22 +398,22 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'ありがとう。どうでしたか？',
       meaning: b('Cảm ơn em. Em thấy thế nào?', 'Thank you. What did you think of it?')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: man('社員'),
       ja: '{部|ぶ}{長|ちょう}、{先|せん}{月|げつ}{京|きょう}{都|と}でご{両|りょう}{親|しん}に__お{目|め}にかかりました__。',
       meaning: b(
-        'Thưa trưởng phòng, tháng trước tôi được gặp bố mẹ anh ở Kyoto.',
+        'Thưa trưởng phòng, tháng trước tôi được gặp bố mẹ chị ở Kyoto.',
         'I met your parents in Kyoto last month.'
       )
     },
     {
-      speaker: 'B',
+      speaker: woman('部長'),
       ja: 'ええ、{父|ちち}から{聞|き}きました。',
       meaning: b('Vâng, tôi có nghe bố tôi kể.', 'Yes, my father told me.')
     }
@@ -904,6 +910,20 @@ const unit50Content: Unit50Content<Bilingual> = {
       'Người khách nói về mình nên dùng khiêm nhường ngữ: 申します (tên tôi là). Nhà của thầy thì gọi kính trọng là お宅.',
       "The visitor is speaking about himself, so he uses the humble 申します (my name is). The teacher's home gets the respectful word お宅."
     ),
+    words: [
+      {
+        word: '自{然|ぜん}',
+        meaning: b('thiên nhiên', 'nature')
+      },
+      {
+        word: 'お{宅|たく}',
+        meaning: b('nhà (kính trọng)', 'home (respectful)')
+      },
+      {
+        word: '{申|もう}します',
+        meaning: b('tên tôi là ~ (khiêm nhường)', 'my name is ~ (humble)')
+      }
+    ],
     scenesCaption: b(
       'Lễ cưới, dẫn khách đi thăm và vô địch',
       'A wedding, showing visitors around, winning'
@@ -911,17 +931,17 @@ const unit50Content: Unit50Content<Bilingual> = {
     scenes: [
       {
         id: 'wedding',
-        ja: '結婚式',
+        word: '結婚{式|しき}',
         meaning: b('lễ cưới', 'wedding')
       },
       {
         id: 'guide',
-        ja: '案内',
+        word: '{案|あん}内',
         meaning: b('hướng dẫn', 'showing around')
       },
       {
         id: 'win',
-        ja: '優勝',
+        word: '{優|ゆう}勝',
         meaning: b('vô địch', 'winning')
       }
     ]

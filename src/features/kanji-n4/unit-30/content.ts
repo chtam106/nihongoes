@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit30Scene<T = string> = {
   id: 'tidy' | 'lineUp' | 'book' | 'contact';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit30Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   roomCaption: T;
   roomNote: T;
   scenesCaption: T;
@@ -165,24 +171,24 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'この__お{皿|さら}__はどこに__{置|お}いたら__いいですか？',
-      meaning: b('Tôi để cái đĩa này ở đâu thì được?', 'Where should I put this plate?')
+      meaning: b('Mình để cái đĩa này ở đâu thì được?', 'Where should I put this plate?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'テーブルの__{真|ま}ん{中|なか}__にお{願|ねが}いします。',
-      meaning: b('Nhờ chị để ở chính giữa bàn ăn.', 'In the middle of the table, please.')
+      meaning: b('Nhờ bạn để ở chính giữa bàn ăn.', 'In the middle of the table, please.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'はさみはどこにありますか？',
       meaning: b('Cái kéo ở đâu vậy anh?', 'Where are the scissors?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '__{机|つくえ}__の__{引|ひ}き{出|だ}し__の{中|なか}です。{使|つか}ったら、__{元|もと}の{所|ところ}__に{戻|もど}してください。',
       meaning: b(
         'Ở trong ngăn kéo bàn làm việc. Dùng xong chị để lại chỗ cũ nhé.',
@@ -201,12 +207,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('社員'),
       ja: 'その__{箱|はこ}__の{中|なか}は{何|なん}ですか？',
       meaning: b('Trong cái hộp đó có gì vậy anh?', "What's in that box?")
     },
     {
-      speaker: 'B',
+      speaker: man('部長'),
       ja: '{日|に}{本|ほん}の__{人|にん}{形|ぎょう}__です。{娘|むすめ}の{誕|たん}{生|じょう}{日|び}に{買|か}いました。',
       meaning: b(
         'Búp bê Nhật Bản. Tôi mua cho sinh nhật con gái tôi.',
@@ -319,7 +325,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{旅|りょ}{行|こう}のホテルはもう__{予|よ}{約|やく}しました__か？',
       meaning: b(
         'Anh đã đặt khách sạn cho chuyến du lịch chưa?',
@@ -327,7 +333,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ええ、{先|せん}{週|しゅう}しました。',
       meaning: b('Rồi, tôi đặt từ tuần trước.', 'Yes, I did it last week.')
     }
@@ -343,7 +349,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中村'),
       ja: '{会|かい}{議|ぎ}の{前|まえ}に、いすを__{並|なら}べて__おいてください。',
       meaning: b(
         'Trước cuộc họp anh xếp sẵn ghế nhé.',
@@ -351,7 +357,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'はい。いくつ{要|い}りますか？',
       meaning: b('Vâng. Cần bao nhiêu cái ạ?', 'OK. How many do we need?')
     }
@@ -367,7 +373,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('課長'),
       ja: '{遅|おく}れるときは、{会|かい}{社|しゃ}に__{連|れん}{絡|らく}して__ください。',
       meaning: b(
         'Khi nào đến muộn thì anh liên lạc với công ty nhé.',
@@ -375,7 +381,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('社員'),
       ja: 'はい、わかりました。',
       meaning: b('Vâng, tôi hiểu rồi.', 'Yes, I understand.')
     }
@@ -854,6 +860,32 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit30Content: Unit30Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{机|つくえ}',
+        meaning: b('bàn học, bàn làm việc', 'desk')
+      },
+      {
+        word: '{引|ひ}き出し',
+        meaning: b('ngăn kéo', 'drawer')
+      },
+      {
+        word: '人形',
+        meaning: b('búp bê', 'doll')
+      },
+      {
+        word: '{箱|はこ}',
+        meaning: b('hộp', 'box')
+      },
+      {
+        word: 'ごみ{箱|ばこ}',
+        meaning: b('thùng rác', 'trash can')
+      },
+      {
+        word: '{隅|すみ}',
+        meaning: b('góc', 'corner')
+      }
+    ],
     roomCaption: b('Đồ đạc trong một căn phòng', 'Things in a room'),
     roomNote: b(
       'Cái bàn (机) có ba ngăn kéo (引き出し). Ở góc phòng (隅) có thùng rác (ごみ箱), trên kệ có búp bê (人形) và một cái hộp (箱).',
@@ -866,22 +898,22 @@ const unit30Content: Unit30Content<Bilingual> = {
     scenes: [
       {
         id: 'tidy',
-        ja: '片づけます',
+        word: '{片|かた}づけます',
         meaning: b('dọn gọn', 'to tidy up')
       },
       {
         id: 'lineUp',
-        ja: '並べます',
+        word: '{並|なら}べます',
         meaning: b('bày ra, xếp', 'to line up')
       },
       {
         id: 'book',
-        ja: '予約します',
+        word: '{予|よ}{約|やく}します',
         meaning: b('đặt trước', 'to book')
       },
       {
         id: 'contact',
-        ja: '連絡します',
+        word: '{連|れん}{絡|らく}します',
         meaning: b('liên lạc', 'to contact')
       }
     ]

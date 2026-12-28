@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -18,6 +19,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit37Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   templeCaption: T;
   templeNote: T;
   scenesCaption: T;
@@ -28,7 +34,7 @@ export type Unit37Content<T = string> = UnitContent<T> & { picture: Unit37Pictur
 
 export type Unit37Scene<T = string> = {
   id: 'export' | 'call' | 'invite' | 'warn';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -165,12 +171,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('社員'),
       ja: 'この{花|はな}の__{絵|え}__、きれいですね。',
-      meaning: b('Bức tranh hoa này đẹp nhỉ.', 'This picture of flowers is beautiful.')
+      meaning: b('Bức tranh hoa này đẹp quá ạ.', 'This picture of flowers is beautiful.')
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: '{娘|むすめ}がかいたんです。',
       meaning: b('Con gái tôi vẽ đấy.', 'My daughter painted it.')
     }
@@ -186,12 +192,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'その__{金|きん}{色|いろ}__の{時|と}{計|けい}、__{本|ほん}{物|もの}__の__{金|きん}__ですか？',
       meaning: b('Cái đồng hồ màu vàng kim đó là vàng thật à anh?', 'Is that gold watch real gold?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'いいえ、{違|ちが}います。{３,０００|さんぜん}{円|えん}の{時|と}{計|けい}ですよ。',
       meaning: b(
         'Không phải đâu. Đồng hồ 3.000 yên thôi mà.',
@@ -210,12 +216,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{日|に}{本|ほん}のお{酒|さけ}の__{原|げん}{料|りょう}__は{何|なん}ですか？',
       meaning: b('Nguyên liệu của rượu Nhật là gì vậy anh?', 'What is sake made from?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{米|こめ}です。{米|こめ}と{水|みず}から{作|つく}られるんですよ。',
       meaning: b(
         'Là gạo. Rượu được làm từ gạo và nước đấy chị.',
@@ -334,15 +340,15 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('受付'),
       ja: '{荷|に}{物|もつ}が{多|おお}いですね。タクシーを__{呼|よ}びましょう__か？',
       meaning: b(
-        'Anh nhiều hành lý nhỉ. Để tôi gọi taxi nhé?',
+        'Quý khách nhiều hành lý nhỉ. Để tôi gọi taxi nhé?',
         'You have a lot of luggage. Shall I call a taxi?'
       )
     },
     {
-      speaker: 'B',
+      speaker: man('客'),
       ja: 'ええ、お{願|ねが}いします。',
       meaning: b('Vâng, nhờ chị.', 'Yes, please.')
     }
@@ -358,7 +364,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '{友|とも}{達|だち}の{結|けっ}{婚|こん}{式|しき}に__{招|しょう}{待|たい}されました__。スピーチも__{頼|たの}まれた__んです。',
       meaning: b(
         'Tôi được mời dự đám cưới của một người bạn. Tôi còn được nhờ phát biểu nữa.',
@@ -366,7 +372,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'スピーチですか。__{大|たい}{変|へん}__ですね。',
       meaning: b('Phát biểu à. Vất vả cho chị nhỉ.', "A speech? That's a tough one.")
     }
@@ -391,12 +397,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'どうしたんですか？',
-      meaning: b('Anh sao thế?', "What's wrong?")
+      meaning: b('Bạn sao thế?', "What's wrong?")
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: '{犬|いぬ}に{新|あたら}しい{服|ふく}を__{汚|よご}された__んです。',
       meaning: b('Con chó làm bẩn bộ quần áo mới của tôi rồi.', 'The dog got my new clothes dirty.')
     }
@@ -870,6 +876,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit37Content: Unit37Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: 'お{寺|てら}',
+        meaning: b('chùa', 'Buddhist temple')
+      },
+      {
+        word: '{池|いけ}',
+        meaning: b('cái ao, hồ nhỏ', 'pond')
+      },
+      {
+        word: '{石|いし}',
+        meaning: b('hòn đá', 'stone')
+      }
+    ],
     templeCaption: b('Một ngôi chùa bên ao', 'A temple by a pond'),
     templeNote: b(
       'Tòa nhà màu vàng kim (金色) là chùa (お寺). Trước chùa có cái ao (池) với mấy hòn đá (石) ở giữa.',
@@ -879,22 +899,22 @@ const unit37Content: Unit37Content<Bilingual> = {
     scenes: [
       {
         id: 'export',
-        ja: '輸出します',
+        word: '{輸|ゆ}出します',
         meaning: b('xuất khẩu', 'to export')
       },
       {
         id: 'call',
-        ja: '呼びます',
+        word: '{呼|よ}びます',
         meaning: b('gọi', 'to call')
       },
       {
         id: 'invite',
-        ja: '招待します',
+        word: '{招|しょう}待します',
         meaning: b('mời', 'to invite')
       },
       {
         id: 'warn',
-        ja: '注意します',
+        word: '{注|ちゅう}意します',
         meaning: b('nhắc nhở', 'to warn')
       }
     ]

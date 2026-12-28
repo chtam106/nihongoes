@@ -5,11 +5,13 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 import type { Unit42Content } from './content.ts';
 
 const SVG_SX = {
@@ -47,47 +49,19 @@ function Sign({ x, y, size = 22, children }: SignProps) {
 }
 
 type SceneCardProps = {
-  ja: string;
+  word: string;
   meaning: string;
   children: ReactNode;
 };
 
 /** A drawing with its word and meaning under it. */
-function SceneCard({ ja, meaning, children }: SceneCardProps) {
+function SceneCard({ word, meaning, children }: SceneCardProps) {
   return (
-    <Box
-      sx={{
-        ...DRAWING_CARD_SX,
-        textAlign: 'center'
-      }}
-    >
+    <DrawingCard word={word} meaning={meaning} wordSx={{ whiteSpace: 'nowrap' }}>
       <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
         {children}
       </Box>
-      <Box
-        lang="ja"
-        sx={{
-          pt: 1,
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.4,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {ja}
-      </Box>
-      <Box
-        sx={{
-          px: 0.5,
-          pb: 1,
-          lineHeight: 1.3
-        }}
-      >
-        {meaning}
-      </Box>
-    </Box>
+    </DrawingCard>
   );
 }
 
@@ -194,14 +168,14 @@ function Newspaper({ sections }: NewspaperProps) {
       </Sign>
       <path d="M20 26h160M300 26h160M20 32h160M300 32h160" stroke="#90a4ae" />
       <path d="M20 48h440" strokeWidth="3" />
-      {sections.map(({ id, ja }, index) => {
+      {sections.map(({ id, word }, index) => {
         const { x, y, w } = SECTION_PLACES[index];
         const lines = w > 150 ? w - 96 : 0;
 
         return (
           <g key={id} transform={`translate(${x} ${y})`}>
             <Sign x={w > 150 ? 44 : w / 2} y={26} size={26}>
-              {ja}
+              {rubyPlain(word)}
             </Sign>
             <g transform={`translate(${w > 150 ? 4 : w / 2 - 40} 38)`}>{SECTION_DRAWINGS[id]}</g>
             {lines > 0 && (
@@ -374,13 +348,15 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
     >
       <Box component="figure" sx={FIGURE_SX}>
         <Newspaper sections={picture.sections} />
+        <WordRow
+          words={picture.sections.map(({ word, meaning }) => ({
+            word,
+            meaning
+          }))}
+        />
         <Caption>{picture.paperCaption}</Caption>
       </Box>
-      <SheetNote
-        lines={[
-          `${picture.paperNote} ${picture.sections.map(({ ja, meaning }) => `${ja}: ${meaning}`).join(', ')}.`
-        ]}
-      />
+      <SheetNote lines={[picture.paperNote]} />
 
       <Box component="figure" sx={FIGURE_SX}>
         <Box
@@ -389,8 +365,8 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
             gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
           }}
         >
-          {picture.people.map(({ id, ja, meaning }) => (
-            <SceneCard key={id} ja={ja} meaning={meaning}>
+          {picture.people.map(({ id, word, meaning }) => (
+            <SceneCard key={id} word={word} meaning={meaning}>
               {PEOPLE[id]}
             </SceneCard>
           ))}
@@ -408,8 +384,8 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
             }
           }}
         >
-          {picture.actions.map(({ id, ja, meaning }) => (
-            <SceneCard key={id} ja={ja} meaning={meaning}>
+          {picture.actions.map(({ id, word, meaning }) => (
+            <SceneCard key={id} word={word} meaning={meaning}>
               {ACTIONS[id]}
             </SceneCard>
           ))}

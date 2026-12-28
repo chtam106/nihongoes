@@ -5,10 +5,11 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit48Content, Unit48Scene } from './content.ts';
 
@@ -197,23 +198,29 @@ export function Unit48Picture({ picture }: Unit48PictureProps) {
             mx: 'auto'
           }}
         >
-          <Restaurant sky="#fff3e0" sign="準備中" signColor="#ffffff" windowColor="#90a4ae">
-            {/* Someone carrying in a box of vegetables. */}
-            <Person x={34} y={124} color="#81c784">
-              <path d="M6 42h34v20H6z" fill="#d7a77a" />
-              <path d="M10 42c0-10 10-10 10 0M22 42c0-12 12-10 12 0" fill="#66bb6a" />
-              <path d="M-8 28l16 22" strokeWidth="6" />
-            </Person>
-            <path d="M270 178h36v22h-36zM274 158h28v20h-28z" fill="#d7a77a" />
-          </Restaurant>
-          <Restaurant sky="#e3f2fd" sign="営業中" signColor="#fff59d" windowColor="#fff59d">
-            <Person x={284} y={126} color="#f48fb1">
-              <path d="M-10 28l-16-6" strokeWidth="6" />
-            </Person>
-            <Person x={32} y={126} color="#64b5f6">
-              <path d="M10 28l16-6" strokeWidth="6" />
-            </Person>
-          </Restaurant>
+          <div>
+            <Restaurant sky="#fff3e0" sign="準備中" signColor="#ffffff" windowColor="#90a4ae">
+              {/* Someone carrying in a box of vegetables. */}
+              <Person x={34} y={124} color="#81c784">
+                <path d="M6 42h34v20H6z" fill="#d7a77a" />
+                <path d="M10 42c0-10 10-10 10 0M22 42c0-12 12-10 12 0" fill="#66bb6a" />
+                <path d="M-8 28l16 22" strokeWidth="6" />
+              </Person>
+              <path d="M270 178h36v22h-36zM274 158h28v20h-28z" fill="#d7a77a" />
+            </Restaurant>
+            <WordUnder {...picture.words[0]} />
+          </div>
+          <div>
+            <Restaurant sky="#e3f2fd" sign="営業中" signColor="#fff59d" windowColor="#fff59d">
+              <Person x={284} y={126} color="#f48fb1">
+                <path d="M-10 28l-16-6" strokeWidth="6" />
+              </Person>
+              <Person x={32} y={126} color="#64b5f6">
+                <path d="M10 28l16-6" strokeWidth="6" />
+              </Person>
+            </Restaurant>
+            <WordUnder {...picture.words[1]} />
+          </div>
         </Box>
         <Caption>{picture.shopCaption}</Caption>
       </Box>
@@ -233,40 +240,12 @@ export function Unit48Picture({ picture }: Unit48PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.scenes.map(({ id, ja, meaning }) => (
-            <Box
-              key={id}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {picture.scenes.map(({ id, word, meaning }) => (
+            <DrawingCard key={id} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  pt: 1,
-                  fontSize: {
-                    xs: '1.25rem',
-                    sm: '1.5rem'
-                  },
-                  lineHeight: 1.4
-                }}
-              >
-                {ja}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.5,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

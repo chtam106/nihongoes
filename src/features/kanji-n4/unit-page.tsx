@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { getTranslations } from 'next-intl/server';
-import { Stack, Typography } from '@mui/material';
+import { Link, Stack, Typography } from '@mui/material';
+import { AppLink } from '@/components/app-link';
 import { LessonPager } from '@/components/lesson-pager';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
@@ -48,8 +49,16 @@ export async function KanjiN4UnitPage({ locale, unit, children }: KanjiN4UnitPag
             ]}
           />
           <Typography color="text.secondary" sx={{ mt: 1 }}>
-            {t(unit.afterLesson > 25 ? 'kanjiN4.afterLesson' : 'kanjiN5.afterLesson', {
-              lesson: unit.afterLesson
+            {t.rich(unit.afterLesson > 25 ? 'kanjiN4.afterLesson' : 'kanjiN5.afterLesson', {
+              lesson: unit.afterLesson,
+              link: (text) => (
+                <Link
+                  component={AppLink}
+                  to={`/${unit.afterLesson > 25 ? 'n4' : 'n5'}/lesson-${unit.afterLesson}`}
+                >
+                  {text}
+                </Link>
+              )
             })}
           </Typography>
         </div>

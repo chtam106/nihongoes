@@ -7,8 +7,10 @@ import {
   Caption,
   DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit46Content, Unit46Scene } from './content.ts';
 
@@ -144,40 +146,6 @@ const SCENES: Record<Unit46Scene, ReactNode> = {
   )
 };
 
-type WordCellProps = {
-  ja: string;
-  meaning: string;
-};
-
-/** A word and its meaning under a drawing. */
-function WordCell({ ja, meaning }: WordCellProps) {
-  return (
-    <Box
-      sx={{
-        px: 0.75,
-        pt: 0.5,
-        pb: 1,
-        lineHeight: 1.3
-      }}
-    >
-      <Box
-        lang="ja"
-        sx={{
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.5,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {ja}
-      </Box>
-      {meaning}
-    </Box>
-  );
-}
-
 const FOUR_COLUMNS = {
   display: 'grid',
   gridTemplateColumns: {
@@ -206,24 +174,13 @@ export function Unit46Picture({ picture }: Unit46PictureProps) {
             ...DRAWING_CARD_SX,
             width: '100%',
             maxWidth: 680,
-            mx: 'auto',
-            textAlign: 'center'
+            mx: 'auto'
           }}
         >
           <Box component="svg" aria-hidden viewBox="0 0 640 300" sx={DRAWING_SX}>
             {GARDEN}
           </Box>
-          <Box
-            sx={{
-              ...FOUR_COLUMNS,
-              borderTop: 1,
-              borderColor: INK
-            }}
-          >
-            {picture.garden.map(({ ja, meaning }) => (
-              <WordCell key={ja} ja={ja} meaning={meaning} />
-            ))}
-          </Box>
+          <WordRow words={picture.garden} />
         </Box>
         <Caption>{picture.gardenCaption}</Caption>
       </Box>
@@ -239,26 +196,12 @@ export function Unit46Picture({ picture }: Unit46PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.scenes.map(({ id, ja, meaning }) => (
-            <Box
-              key={id}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {picture.scenes.map(({ id, word, meaning }) => (
+            <DrawingCard key={id} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                sx={{
-                  borderTop: 1,
-                  borderColor: INK
-                }}
-              >
-                <WordCell ja={ja} meaning={meaning} />
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

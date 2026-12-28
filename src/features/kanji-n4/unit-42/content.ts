@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -23,11 +24,11 @@ export type Unit42Section = 'politics' | 'law' | 'culture' | 'education' | 'soci
 export type Unit42Picture<T = string> = {
   paperCaption: T;
   paperNote: T;
-  sections: { id: Unit42Section; ja: string; meaning: T }[];
+  sections: { id: Unit42Section; word: string; meaning: T }[];
   peopleCaption: T;
-  people: { id: 'parents' | 'musician' | 'green'; ja: string; meaning: T }[];
+  people: { id: 'parents' | 'musician' | 'green'; word: string; meaning: T }[];
   actionsCaption: T;
-  actions: { id: 'boil' | 'wrap' | 'pay' | 'queue'; ja: string; meaning: T }[];
+  actions: { id: 'boil' | 'wrap' | 'pay' | 'queue'; word: string; meaning: T }[];
 };
 
 export type Unit42Content<T = string> = UnitContent<T> & { picture: Unit42Picture<T> };
@@ -187,12 +188,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('記者'),
       ja: 'いつもどんなニュースを{見|み}ますか？',
       meaning: b('Anh hay xem tin tức gì?', 'What kind of news do you usually watch?')
     },
     {
-      speaker: 'B',
+      speaker: man('学生'),
       ja: '__{政|せい}{治|じ}__のニュースです。{将|しょう}{来|らい}、__{社|しゃ}{会|かい}__のために{働|はたら}きたいんです。',
       meaning: b(
         'Tin chính trị. Sau này tôi muốn làm việc vì xã hội.',
@@ -211,18 +212,18 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: '{日|に}{本|ほん}の__{文|ぶん}{化|か}__に{興|きょう}{味|み}があるんですが、どんな{本|ほん}を{読|よ}めばいいですか？',
       meaning: b(
-        'Tôi quan tâm đến văn hóa Nhật Bản, tôi nên đọc sách gì?',
+        'Tôi quan tâm đến văn hóa Nhật Bản, tôi nên đọc sách gì nhỉ?',
         "I'm interested in Japanese culture. What should I read?"
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'これはどうですか？{写|しゃ}{真|しん}もたくさんあって、おもしろいですよ。',
       meaning: b(
-        'Quyển này thì sao? Có nhiều ảnh nữa, thú vị lắm.',
+        'Quyển này thì sao ạ? Có nhiều ảnh nữa, thú vị lắm ạ.',
         'How about this one? It has lots of photos too. It is very interesting.'
       )
     }
@@ -353,12 +354,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'コーヒーを{飲|の}みませんか？',
       meaning: b('Anh uống cà phê không?', 'Would you like some coffee?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいですね。じゃ、お{湯|ゆ}を__{沸|わ}かしましょう__。',
       meaning: b('Hay đấy. Vậy để tôi đun nước.', "Good idea. I'll boil some water, then.")
     }
@@ -374,12 +375,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '{食|しょく}{事|じ}{代|だい}はわたしが__{払|はら}います__。',
       meaning: b('Tiền ăn để tôi trả.', "I'll pay for the meal.")
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'いいえ、__{半|はん}{分|ぶん}__ずつ__{払|はら}いましょう__。',
       meaning: b('Không, mỗi người trả một nửa đi.', "No, let's each pay half.")
     }
@@ -899,27 +900,27 @@ const unit42Content: Unit42Content<Bilingual> = {
     sections: [
       {
         id: 'politics',
-        ja: '政治',
+        word: '{政|せい}{治|じ}',
         meaning: b('chính trị', 'politics')
       },
       {
         id: 'law',
-        ja: '法律',
+        word: '法{律|りつ}',
         meaning: b('pháp luật', 'law')
       },
       {
         id: 'society',
-        ja: '社会',
+        word: '社会',
         meaning: b('xã hội', 'society')
       },
       {
         id: 'education',
-        ja: '教育',
+        word: '教育',
         meaning: b('giáo dục', 'education')
       },
       {
         id: 'culture',
-        ja: '文化',
+        word: '文{化|か}',
         meaning: b('văn hóa', 'culture')
       }
     ],
@@ -927,17 +928,17 @@ const unit42Content: Unit42Content<Bilingual> = {
     people: [
       {
         id: 'parents',
-        ja: '両親',
+        word: '{両|りょう}親',
         meaning: b('bố mẹ', 'parents')
       },
       {
         id: 'musician',
-        ja: '音楽家',
+        word: '音楽家',
         meaning: b('nhạc sĩ', 'musician')
       },
       {
         id: 'green',
-        ja: '緑',
+        word: '{緑|みどり}',
         meaning: b('cây xanh', 'greenery')
       }
     ],
@@ -948,22 +949,22 @@ const unit42Content: Unit42Content<Bilingual> = {
     actions: [
       {
         id: 'boil',
-        ja: '沸かします',
+        word: '{沸|わ}かします',
         meaning: b('đun sôi', 'to boil')
       },
       {
         id: 'wrap',
-        ja: '包みます',
+        word: '{包|つつ}みます',
         meaning: b('gói', 'to wrap')
       },
       {
         id: 'pay',
-        ja: '払います',
+        word: '{払|はら}います',
         meaning: b('trả tiền', 'to pay')
       },
       {
         id: 'queue',
-        ja: '並びます',
+        word: '並びます',
         meaning: b('xếp hàng', 'to line up')
       }
     ]

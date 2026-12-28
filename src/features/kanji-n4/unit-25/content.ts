@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -19,6 +20,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit25Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   mainCaption: T;
   mainNote: T;
   cardsCaption: T;
@@ -29,7 +35,7 @@ export type Unit25Content<T = string> = UnitContent<T> & { picture: Unit25Pictur
 
 export type Unit25Card<T = string> = {
   id: 'rice' | 'world' | 'newYear' | 'low';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -146,12 +152,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'けさ、__{朝|あさ}ご{飯|はん}__を{食|た}べましたか？',
       meaning: b('Sáng nay anh có ăn sáng không?', 'Did you have breakfast this morning?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ。{時|じ}{間|かん}がありませんでしたから、コーヒーだけ{飲|の}みました。',
       meaning: b(
         'Không. Tôi không có thời gian nên chỉ uống cà phê.',
@@ -170,7 +176,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'すみません。{時|と}{計|けい}__{売|う}り{場|ば}__はどこですか？',
       meaning: b(
         'Xin lỗi, quầy bán đồng hồ ở đâu vậy anh?',
@@ -178,7 +184,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: '{５|ご}{階|かい}です。エレベーターはあちらです。',
       meaning: b(
         'Ở tầng 5 ạ. Thang máy ở đằng kia.',
@@ -197,12 +203,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'どんな{仕|し}{事|ごと}がしたいですか？',
-      meaning: b('Anh muốn làm công việc như thế nào?', 'What kind of work would you like to do?')
+      meaning: b('Bạn muốn làm công việc như thế nào?', 'What kind of work would you like to do?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{世|せ}{界|かい}__の{国|くに}を{旅|りょ}{行|こう}して、{写|しゃ}{真|しん}を{撮|と}る{仕|し}{事|ごと}がしたいです。',
       meaning: b(
         'Tôi muốn làm công việc đi khắp các nước trên thế giới để chụp ảnh.',
@@ -312,7 +318,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: '__{急|いそ}ぎましょう__。もうすぐ__{特|とっ}{急|きゅう}__が{出|で}ます。',
       meaning: b(
         'Mình nhanh lên đi. Tàu tốc hành đặc biệt sắp chạy rồi.',
@@ -320,9 +326,9 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'ええ。{切|きっ}{符|ぷ}はもう{買|か}いましたか？',
-      meaning: b('Ừ. Chị mua vé chưa?', 'Yes. Have you bought the tickets yet?')
+      meaning: b('Vâng. Chị mua vé chưa?', 'Yes. Have you bought the tickets yet?')
     }
   ],
   [
@@ -345,12 +351,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '{日|に}{本|ほん}の{食|た}べ{物|もの}は{好|す}きですか？',
       meaning: b('Anh có thích đồ ăn Nhật không?', 'Do you like Japanese food?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'はい。__{特|とく}に__おすしが{好|す}きです。{毎|まい}{週|しゅう}{食|た}べています。',
       meaning: b(
         'Có. Tôi đặc biệt thích sushi. Tuần nào tôi cũng ăn.',
@@ -366,12 +372,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('鈴木'),
       ja: 'ビールはいかがですか？',
-      meaning: b('Anh uống bia nhé?', 'Would you like some beer?')
+      meaning: b('Chị uống bia nhé?', 'Would you like some beer?')
     },
     {
-      speaker: 'B',
+      speaker: person('キム'),
       ja: 'すみません。お{酒|さけ}に__{弱|よわ}い__ですから、お{茶|ちゃ}をお{願|ねが}いします。',
       meaning: b(
         'Xin lỗi, tôi uống rượu kém, cho tôi xin trà.',
@@ -839,6 +845,16 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit25Content: Unit25Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{急|きゅう}行',
+        meaning: b('tàu tốc hành', 'express train')
+      },
+      {
+        word: '{特|とっ}{急|きゅう}',
+        meaning: b('tàu tốc hành đặc biệt', 'limited express')
+      }
+    ],
     mainCaption: b('Ga tàu dừng: 急行 và 特急', 'Where the trains stop: 急行 and 特急'),
     mainNote: b(
       'Mỗi vòng tròn là một ga, vòng tô màu là ga tàu dừng. 急行 bỏ qua một số ga, 特急 dừng ít ga hơn nữa nên đến nơi nhanh hơn.',
@@ -851,22 +867,22 @@ const unit25Content: Unit25Content<Bilingual> = {
     cards: [
       {
         id: 'rice',
-        ja: 'ご飯',
+        word: 'ご{飯|はん}',
         meaning: b('cơm, bữa ăn', 'rice, meal')
       },
       {
         id: 'world',
-        ja: '世界',
+        word: '{世|せ}{界|かい}',
         meaning: b('thế giới', 'world')
       },
       {
         id: 'newYear',
-        ja: 'お正月',
+        word: 'お{正|しょう}月',
         meaning: b('Tết Dương lịch', 'New Year')
       },
       {
         id: 'low',
-        ja: '低い',
+        word: '{低|ひく}い',
         meaning: b('thấp', 'low')
       }
     ]

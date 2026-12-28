@@ -4,10 +4,11 @@ import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit14Content, Unit14Scene } from './content.ts';
 
@@ -193,6 +194,7 @@ export function Unit14Picture({ picture }: Unit14PictureProps) {
             {SUBWAY}
           </Box>
         </Box>
+        <WordRow words={picture.street} />
         <Caption>{picture.subwayCaption}</Caption>
       </Box>
 
@@ -211,38 +213,11 @@ export function Unit14Picture({ picture }: Unit14PictureProps) {
           }}
         >
           {picture.scenes.map(({ scene, word, meaning }) => (
-            <Box
-              key={scene}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+            <DrawingCard key={scene} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
                 {SCENES[scene]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  borderTop: 1,
-                  borderColor: INK,
-                  pt: 0.5,
-                  fontSize: '1.5rem',
-                  lineHeight: 1.5
-                }}
-              >
-                {word}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.75,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

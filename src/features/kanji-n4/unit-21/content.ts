@@ -1,5 +1,6 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -30,8 +31,8 @@ export type Unit21Picture<T = string> = {
 
 export type Unit21Scene<T = string> = {
   id: 'rest' | 'bright' | 'town';
-  /** `亻 + 木` */
-  parts: string;
+  /** `亻＋木 ＝ 休` */
+  equation: string;
   word: string;
   meaning: T;
 };
@@ -222,12 +223,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('妻'),
       ja: '{晩|ばん}ごはんは__{何|なに}__を__{作|つく}りましょう__か？',
       meaning: b('Bữa tối mình nấu gì nhỉ?', 'What shall we make for dinner?')
     },
     {
-      speaker: 'B',
+      speaker: man('夫'),
       ja: 'カレーを__{作|つく}りましょう__。',
       meaning: b('Mình nấu cà ri đi.', "Let's make curry.")
     }
@@ -282,12 +283,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '{雨|あめ}が__{降|ふ}って__いますね。',
       meaning: b('Trời đang mưa nhỉ.', "It's raining, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'ええ。__{強|つよ}い__{雨|あめ}ですから、タクシーで{帰|かえ}りましょう。',
       meaning: b(
         'Vâng. Mưa to quá, mình đi taxi về đi.',
@@ -377,12 +378,12 @@ const partsB: ReviewPart<Bilingual>[] = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'ご{兄|きょう}{弟|だい}がいますか？',
       meaning: b('Anh có anh chị em không?', 'Do you have any brothers or sisters?')
     },
     {
-      speaker: 'B',
+      speaker: person('山川'),
       ja: 'はい。__{姉|あね}__と__{妹|いもうと}__がいます。',
       meaning: b(
         'Có. Tôi có một chị gái và một em gái.',
@@ -539,7 +540,7 @@ const usageC: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: '{来|らい}{週|しゅう}の__{土|ど}{曜|よう}{日|び}__、いっしょに__{映|えい}{画|が}__を{見|み}ませんか？',
       meaning: b(
         'Thứ bảy tuần sau anh có muốn đi xem phim với tôi không?',
@@ -547,7 +548,7 @@ const usageC: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'すみません。__{土|ど}{曜|よう}{日|び}__は__{時|じ}{間|かん}__がありません。',
       meaning: b(
         'Xin lỗi. Thứ bảy tôi không có thời gian.',
@@ -581,7 +582,7 @@ const usageC: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{山|やま}{田|だ}{先|せん}{生|せい}の{電|でん}{話|わ}{番|ばん}{号|ごう}を__{知|し}って__いますか？',
       meaning: b(
         'Anh có biết số điện thoại của thầy Yamada không?',
@@ -589,7 +590,7 @@ const usageC: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、__{知|し}りません__。',
       meaning: b('Không, tôi không biết.', "No, I don't.")
     }
@@ -696,12 +697,12 @@ const usageD: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '{車|くるま}を__{運|うん}{転|てん}する__ことができますか？',
-      meaning: b('Anh có biết lái ô tô không?', 'Can you drive a car?')
+      meaning: b('Bạn có biết lái ô tô không?', 'Can you drive a car?')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'いいえ。{毎|まい}{日|にち}__{自|じ}{転|てん}{車|しゃ}__に{乗|の}っています。',
       meaning: b('Không. Hàng ngày tôi đi xe đạp.', 'No. I ride a bicycle every day.')
     }
@@ -915,12 +916,12 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{先|せん}{生|せい}はどこですか？',
       meaning: b('Thầy đang ở đâu vậy?', 'Where is the teacher?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{教|きょう}{室|しつ}__で{英|えい}{語|ご}を__{教|おし}えて__います。',
       meaning: b('Thầy đang dạy tiếng Anh trong lớp.', 'He is teaching English in the classroom.')
     }
@@ -936,14 +937,14 @@ const usageF: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('アレックス'),
       ja: 'かばんを__{持|も}ちましょう__か？',
-      meaning: b('Để tôi mang túi giúp anh nhé?', 'Shall I carry your bag?')
+      meaning: b('Để tôi mang túi giúp chị nhé?', 'Shall I carry your bag?')
     },
     {
-      speaker: 'B',
+      speaker: person('佐藤'),
       ja: 'ありがとうございます。じゃ、お{願|ねが}いします。',
-      meaning: b('Cảm ơn chị. Vậy nhờ chị nhé.', 'Thank you. Yes, please.')
+      meaning: b('Cảm ơn anh. Vậy nhờ anh nhé.', 'Thank you. Yes, please.')
     }
   ],
   [
@@ -1308,19 +1309,19 @@ const unit21Content: Unit21Content<Bilingual> = {
     scenes: [
       {
         id: 'rest',
-        parts: '亻＋木',
-        word: '休',
-        meaning: b('nghỉ', 'rest')
+        equation: '亻＋木 ＝ 休',
+        word: '休みます',
+        meaning: b('nghỉ', 'to rest')
       },
       {
         id: 'bright',
-        parts: '日＋月',
-        word: '明',
+        equation: '日＋月 ＝ 明',
+        word: '明るい',
         meaning: b('sáng', 'bright')
       },
       {
         id: 'town',
-        parts: '田＋丁',
+        equation: '田＋丁 ＝ 町',
         word: '町',
         meaning: b('thị trấn', 'town')
       }

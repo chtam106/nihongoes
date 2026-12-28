@@ -48,6 +48,7 @@ const CHECKS = {
   left: 'Các câu hỏi không thẳng mép trái',
   number: 'Số câu không thẳng chân chữ với đề (lệch trên 3px)',
   edge: 'Chữ sát mép khung (dưới 4px)',
+  line: 'Đường kẻ giữa tranh và chữ bên dưới',
   orphan: 'Hàng cuối của bảng nét chỉ còn một ô',
   clipped: 'Chữ bị cắt mất',
   contrast: 'Màu chữ khó đọc trên nền (tương phản dưới 4.4, chữ lớn dưới 3)',
@@ -132,6 +133,22 @@ function measure() {
 
   if (sideways > 0) {
     add('overflow', main, `${sideways}px`);
+  }
+
+  // A drawing and the words under it are one card: no line between them (Units 5, 13, 14, 16 had one).
+  for (const drawing of main.querySelectorAll('figure svg')) {
+    const under = drawing.nextElementSibling;
+
+    if (
+      under?.textContent.trim() &&
+      box(drawing).width > 60 &&
+      (parseFloat(getComputedStyle(under).borderTopWidth) > 0 ||
+        // A drawing with a frame all around is not cut from its words.
+        (parseFloat(getComputedStyle(drawing).borderBottomWidth) > 0 &&
+          parseFloat(getComputedStyle(drawing).borderTopWidth) === 0))
+    ) {
+      add('line', under, words(under));
+    }
   }
 
   for (const table of main.querySelectorAll('table')) {

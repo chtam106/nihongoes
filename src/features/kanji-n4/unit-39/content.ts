@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -18,6 +19,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit39Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   townCaption: T;
   townNote: T;
   scenesCaption: T;
@@ -28,7 +34,7 @@ export type Unit39Content<T = string> = UnitContent<T> & { picture: Unit39Pictur
 
 export type Unit39Scene<T = string> = {
   id: 'quake' | 'fire' | 'fall' | 'trouble';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -163,14 +169,14 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'この{町|まち}は__{交|こう}{通|つう}__が{便|べん}{利|り}ですね。',
       meaning: b('Thị trấn này đi lại tiện nhỉ.', 'It is easy to get around this town.')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'ええ。でも、__{部|へ}{屋|や}{代|だい}__が{高|たか}いんです。',
-      meaning: b('Vâng. Nhưng tiền phòng thì đắt.', 'Yes, but the rent is high.')
+      meaning: b('Ừ. Nhưng tiền phòng thì đắt.', 'Yes, but the rent is high.')
     }
   ],
   [
@@ -193,7 +199,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'この{説|せつ}{明|めい}{書|しょ}は__{複|ふく}{雑|ざつ}__で、よくわかりません。',
       meaning: b(
         'Sách hướng dẫn này phức tạp quá, tôi không hiểu lắm.',
@@ -201,7 +207,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'じゃ、いっしょに{読|よ}みましょうか？',
       meaning: b('Vậy mình cùng đọc nhé?', 'Then shall we read it together?')
     }
@@ -354,12 +360,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'どうしたんですか？',
       meaning: b('Anh sao thế?', "What's wrong?")
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: '{会|かい}{社|しゃ}へ{行|い}く__{途|と}{中|ちゅう}で__{車|くるま}が{壊|こわ}れて、__{困|こま}って__いるんです。',
       meaning: b(
         'Trên đường đi làm xe tôi bị hỏng, tôi đang không biết làm sao.',
@@ -387,24 +393,24 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{駅|えき}の{前|まえ}に{人|ひと}が__{大|おお}{勢|ぜい}__いますね。',
       meaning: b('Trước ga đông người nhỉ.', 'There are a lot of people in front of the station.')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{今|こん}{夜|や}、{花|はな}{火|び}があるんですよ。',
       meaning: b('Tối nay có bắn pháo hoa đấy chị.', 'There are fireworks tonight.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: 'ご{両|りょう}{親|しん}は{恋|れん}{愛|あい}{結|けっ}{婚|こん}ですか？',
       meaning: b('Bố mẹ anh yêu nhau rồi cưới à?', 'Did your parents marry for love?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'いいえ、__お{見|み}{合|あ}い__です。',
       meaning: b('Không, qua xem mặt đấy chị.', 'No, they met through an arranged introduction.')
     }
@@ -910,6 +916,12 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit39Content: Unit39Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{狭|せま}い',
+        meaning: b('hẹp, chật', 'narrow, small (of a space)')
+      }
+    ],
     townCaption: b('Một thị trấn đi lại thuận tiện', 'A town that is easy to get around'),
     townNote: b(
       'Có cả tàu điện, xe buýt và taxi nên giao thông (交通) thuận tiện. Giữa hai tòa nhà là một con đường hẹp (狭い).',
@@ -922,22 +934,22 @@ const unit39Content: Unit39Content<Bilingual> = {
     scenes: [
       {
         id: 'quake',
-        ja: '地震',
+        word: '地{震|しん}',
         meaning: b('động đất', 'earthquake')
       },
       {
         id: 'fire',
-        ja: '火事',
+        word: '火事',
         meaning: b('hỏa hoạn', 'fire')
       },
       {
         id: 'fall',
-        ja: '倒れます',
+        word: '{倒|たお}れます',
         meaning: b('đổ, ngã', 'to fall down')
       },
       {
         id: 'trouble',
-        ja: '困ります',
+        word: '{困|こま}ります',
         meaning: b('khó xử', 'to be at a loss')
       }
     ]

@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -18,6 +19,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit38Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   coastCaption: T;
   coastNote: T;
   scenesCaption: T;
@@ -28,7 +34,7 @@ export type Unit38Content<T = string> = UnitContent<T> & { picture: Unit38Pictur
 
 export type Unit38Scene<T = string> = {
   id: 'egg' | 'raise' | 'lose' | 'walk';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -185,12 +191,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{朝|あさ}ごはんに__{卵|たまご}__を{食|た}べますか？',
       meaning: b('Bữa sáng anh có ăn trứng không?', 'Do you have eggs for breakfast?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'はい。{毎|まい}{朝|あさ}{２|ふた}つ{食|た}べます。',
       meaning: b('Có. Mỗi sáng tôi ăn hai quả.', 'Yes. I have two every morning.')
     }
@@ -206,27 +212,27 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'その{時|と}{計|けい}、どこの{国|くに}のですか？',
       meaning: b('Đồng hồ đó của nước nào vậy anh?', 'Where is that watch from?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: '__{日|に}{本|ほん}{製|せい}__です。{父|ちち}にもらいました。',
       meaning: b('Hàng Nhật đấy. Bố tôi cho tôi.', "It's made in Japan. I got it from my father.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{図|と}{書|しょ}{館|かん}で{本|ほん}を__{何|なん}{冊|さつ}__{借|か}りられますか？',
       meaning: b(
-        'Ở thư viện mượn được mấy quyển sách vậy anh?',
+        'Ở thư viện mượn được mấy quyển sách vậy bạn?',
         'How many books can I borrow from the library?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{１人|ひとり}__{５|ご}{冊|さつ}__までです。',
       meaning: b('Mỗi người mượn được tối đa năm quyển.', 'Up to five per person.')
     }
@@ -242,7 +248,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('学生'),
       ja: 'ワット{先|せん}{生|せい}の__{研|けん}{究|きゅう}{室|しつ}__はどこですか？',
       meaning: b(
         'Phòng nghiên cứu của thầy Watt ở đâu vậy anh?',
@@ -250,7 +256,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'あの{建|たて}{物|もの}の{３階|さんがい}です。',
       meaning: b('Ở tầng ba tòa nhà kia.', "It's on the third floor of that building.")
     }
@@ -369,12 +375,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: '{花|はな}を__{育|そだ}てる__のは__{難|むずか}しい__ですか？',
       meaning: b('Trồng hoa có khó không anh?', 'Is it difficult to grow flowers?')
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'いいえ。{簡|かん}{単|たん}ですよ。{毎|まい}{朝|あさ}、{水|みず}をあげてください。',
       meaning: b(
         'Không, dễ lắm. Mỗi sáng chị tưới nước cho hoa nhé.',
@@ -393,12 +399,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{試|し}{合|あい}はどうでしたか？',
       meaning: b('Trận đấu thế nào anh?', 'How was the game?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '__{負|ま}けました__。{相|あい}{手|て}のチームは{走|はし}るのがとても__{速|はや}かった__です。',
       meaning: b('Thua rồi. Đội bạn chạy nhanh lắm.', 'We lost. The other team was really fast.')
     }
@@ -423,7 +429,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{食|しょく}{事|じ}を__{変|か}えて__から、{元|げん}{気|き}になりましたね。',
       meaning: b(
         'Từ khi thay đổi chế độ ăn, trông anh khỏe ra nhỉ.',
@@ -431,7 +437,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('田中'),
       ja: 'ええ。これからも__{続|つづ}ける__つもりです。',
       meaning: b('Vâng. Tôi định sẽ tiếp tục như vậy.', "Yes. I'm going to keep it up.")
     }
@@ -916,6 +922,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit38Content: Unit38Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{村|むら}',
+        meaning: b('làng', 'village')
+      },
+      {
+        word: '{工|こう}場',
+        meaning: b('nhà máy', 'factory')
+      },
+      {
+        word: '海{岸|がん}',
+        meaning: b('bờ biển', 'coast, seashore')
+      }
+    ],
     coastCaption: b('Một ngôi làng bên bờ biển', 'A village on the coast'),
     coastNote: b(
       'Bên trái là ngôi làng (村) nhỏ, bên phải là nhà máy (工場) có ống khói. Dải cát ở phía trước là bờ biển (海岸).',
@@ -928,22 +948,22 @@ const unit38Content: Unit38Content<Bilingual> = {
     scenes: [
       {
         id: 'egg',
-        ja: '卵',
+        word: '{卵|たまご}',
         meaning: b('trứng', 'egg')
       },
       {
         id: 'raise',
-        ja: '育てます',
+        word: '{育|そだ}てます',
         meaning: b('trồng, nuôi', 'to grow, to raise')
       },
       {
         id: 'lose',
-        ja: '負けます',
+        word: '{負|ま}けます',
         meaning: b('thua', 'to lose')
       },
       {
         id: 'walk',
-        ja: '散歩します',
+        word: '{散|さん}歩します',
         meaning: b('đi dạo', 'to take a walk')
       }
     ]

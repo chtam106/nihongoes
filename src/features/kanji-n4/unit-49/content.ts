@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -20,6 +21,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 export type Unit49Picture<T = string> = {
   innCaption: T;
   innNote: T;
+  /** The words of the drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   scenesCaption: T;
   scenes: Unit49Scene<T>[];
 };
@@ -28,7 +34,7 @@ export type Unit49Content<T = string> = UnitContent<T> & { picture: Unit49Pictur
 
 export type Unit49Scene<T = string> = {
   id: 'tired' | 'move' | 'pass';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -191,7 +197,7 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('クララ'),
       ja: '{伊|い}{藤|とう}{先|せん}{生|せい}の{電|でん}{話|わ}{番|ばん}{号|ごう}を__ご{存|ぞん}じですか__？',
       meaning: b(
         'Anh có biết số điện thoại của cô Ito không ạ?',
@@ -199,22 +205,22 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('父'),
       ja: 'いいえ、わたしも{知|し}らないんです。',
       meaning: b('Không, tôi cũng không biết.', "No, I don't know it either.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('社員'),
       ja: '{社|しゃ}{長|ちょう}の__{奥|おく}{様|さま}__はどちらにいらっしゃいますか？',
       meaning: b('Phu nhân giám đốc ở đâu ạ?', "Where is the president's wife?")
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: 'あちらの{白|しろ}い{着|き}{物|もの}の{方|かた}です。',
       meaning: b(
-        'Là vị mặc kimono trắng ở đằng kia ạ.',
+        'Là vị mặc kimono trắng ở đằng kia.',
         'She is the lady in the white kimono over there.'
       )
     }
@@ -239,7 +245,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('受付'),
       ja: '{鈴|すず}{木|き}__{様|さま}__、お{待|ま}たせしました。どうぞこちらへ。',
       meaning: b(
         'Anh Suzuki, xin lỗi đã để anh đợi. Mời anh đi lối này ạ.',
@@ -247,7 +253,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ありがとうございます。',
       meaning: b('Cảm ơn chị.', 'Thank you.')
     }
@@ -366,12 +372,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('係員'),
       ja: '{何|なん}{日|にち}お__{泊|と}まり__になりますか？',
       meaning: b('Anh sẽ ở lại mấy hôm ạ?', 'How many days will you be staying?')
     },
     {
-      speaker: 'B',
+      speaker: man('客'),
       ja: '{金|きん}{曜|よう}{日|び}まで__{泊|と}まります__。',
       meaning: b('Tôi ở đến thứ sáu.', "I'm staying until Friday.")
     }
@@ -387,14 +393,14 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('大家'),
       ja: '{大|だい}{学|がく}の{試|し}{験|けん}はどうでしたか？',
-      meaning: b('Anh thi đại học thế nào rồi?', 'How did your university exam go?')
+      meaning: b('Cháu thi đại học thế nào rồi?', 'How did your university exam go?')
     },
     {
-      speaker: 'B',
+      speaker: man('学生'),
       ja: 'おかげさまで、__{合|ごう}{格|かく}しました__。',
-      meaning: b('Cảm ơn chị, tôi đỗ rồi.', 'I passed, thank you for asking.')
+      meaning: b('Cảm ơn cô, cháu đỗ rồi ạ.', 'I passed, thank you for asking.')
     }
   ],
   [
@@ -408,24 +414,24 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'お{先|さき}に__{失|しつ}{礼|れい}します__。',
       meaning: b('Tôi xin phép về trước.', "I'm heading home. Excuse me for leaving before you.")
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'お{疲|つか}れさまでした。',
       meaning: b('Chị vất vả rồi. Chị về nhé.', 'See you. Thanks for your hard work.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: '__{空|くう}{港|こう}__へはどう{行|い}ったらいいですか？',
       meaning: b('Ra sân bay thì đi thế nào ạ?', 'How do I get to the airport?')
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: '{電|でん}{車|しゃ}を__{利|り}{用|よう}される__と、{早|はや}く{着|つ}きますよ。',
       meaning: b(
         'Chị đi tàu điện thì đến nhanh đấy ạ.',
@@ -892,21 +898,35 @@ const unit49Content: Unit49Content<Bilingual> = {
       'Người của nhà trọ gọi khách bằng 様. Khách nói về mình nên chỉ dùng 泊まります.',
       'The inn staff call the guest 様. The guest is talking about himself, so he just says 泊まります.'
     ),
+    words: [
+      {
+        word: '旅館',
+        meaning: b('nhà trọ kiểu Nhật', 'Japanese inn')
+      },
+      {
+        word: '{鈴|すず}木{様|さま}',
+        meaning: b('anh Suzuki (kính trọng)', 'Mr. Suzuki (respectful)')
+      },
+      {
+        word: '{泊|と}まります',
+        meaning: b('trọ lại', 'to stay (overnight)')
+      }
+    ],
     scenesCaption: b('Mệt, chuyển nhà và thi đỗ', 'Being tired, moving and passing an exam'),
     scenes: [
       {
         id: 'tired',
-        ja: '疲れます',
+        word: '{疲|つか}れます',
         meaning: b('mệt', 'to get tired')
       },
       {
         id: 'move',
-        ja: '引っ越し',
+        word: '引っ{越|こ}し',
         meaning: b('chuyển nhà', 'moving house')
       },
       {
         id: 'pass',
-        ja: '合格',
+        word: '合{格|かく}',
         meaning: b('thi đỗ', 'passing an exam')
       }
     ]

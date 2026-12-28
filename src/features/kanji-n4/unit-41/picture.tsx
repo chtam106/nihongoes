@@ -5,10 +5,12 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow,
+  DRAWING_CARD_SX
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit41Content } from './content.ts';
 
@@ -249,46 +251,18 @@ function FamilyPhoto() {
 
 type SceneCardProps = {
   viewBox: string;
-  ja: string;
+  word: string;
   meaning: string;
   children: ReactNode;
 };
 
-function SceneCard({ viewBox, ja, meaning, children }: SceneCardProps) {
+function SceneCard({ viewBox, word, meaning, children }: SceneCardProps) {
   return (
-    <Box
-      sx={{
-        ...DRAWING_CARD_SX,
-        textAlign: 'center'
-      }}
-    >
+    <DrawingCard word={word} meaning={meaning} wordSx={{ whiteSpace: 'nowrap' }}>
       <Box component="svg" aria-hidden viewBox={viewBox} sx={SVG_SX}>
         {children}
       </Box>
-      <Box
-        lang="ja"
-        sx={{
-          pt: 1,
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.4,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {ja}
-      </Box>
-      <Box
-        sx={{
-          px: 0.5,
-          pb: 1,
-          lineHeight: 1.3
-        }}
-      >
-        {meaning}
-      </Box>
-    </Box>
+    </DrawingCard>
   );
 }
 
@@ -324,8 +298,8 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
             gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
           }}
         >
-          {picture.occasions.map(({ id, ja, meaning }) => (
-            <SceneCard key={id} viewBox="0 0 160 108" ja={ja} meaning={meaning}>
+          {picture.occasions.map(({ id, word, meaning }) => (
+            <SceneCard key={id} viewBox="0 0 160 108" word={word} meaning={meaning}>
               {OCCASIONS[id]}
             </SceneCard>
           ))}
@@ -335,6 +309,7 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
 
       <Box component="figure" sx={FIGURE_SX}>
         <FamilyPhoto />
+        <WordRow words={picture.words} />
         <Caption>{picture.familyCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.familyNote]} />
@@ -349,8 +324,8 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
             }
           }}
         >
-          {picture.gifts.map(({ id, ja, meaning }) => (
-            <SceneCard key={id} viewBox="0 0 112 96" ja={ja} meaning={meaning}>
+          {picture.gifts.map(({ id, word, meaning }) => (
+            <SceneCard key={id} viewBox="0 0 112 96" word={word} meaning={meaning}>
               {GIFTS[id]}
             </SceneCard>
           ))}

@@ -29,7 +29,8 @@ describe('Hán-Việt of the words of Kanji N4', () => {
 
     const missing = [...words]
       .filter((word) => /^[\u3400-\u9fff々]{2,}$/.test(word))
-      .filter((word) => !wordHanViet(word));
+      // A person's name has none.
+      .filter((word) => !word.endsWith('様') && !wordHanViet(word));
 
     expect(missing).toEqual([]);
   });

@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -92,22 +93,22 @@ const pairs: PairScene<Bilingual>[] = [
   {
     scene: 'lend',
     left: {
-      word: '貸します',
+      word: '{貸|か}します',
       meaning: b('cho mượn', 'lend')
     },
     right: {
-      word: '借ります',
+      word: '{借|か}ります',
       meaning: b('mượn', 'borrow')
     }
   },
   {
     scene: 'teach',
     left: {
-      word: '教えます',
+      word: '{教|おし}えます',
       meaning: b('dạy', 'teach')
     },
     right: {
-      word: '習います',
+      word: '{習|なら}います',
       meaning: b('học', 'learn')
     }
   }
@@ -116,22 +117,22 @@ const pairs: PairScene<Bilingual>[] = [
 const scenes: SmallScene<Bilingual>[] = [
   {
     scene: 'send',
-    word: '送ります',
+    word: '{送|おく}ります',
     meaning: b('gửi', 'send')
   },
   {
     scene: 'cut',
-    word: '切ります',
+    word: '{切|き}ります',
     meaning: b('cắt', 'cut')
   },
   {
     scene: 'trip',
-    word: '旅行',
+    word: '{旅|りょ}行',
     meaning: b('du lịch', 'trip')
   },
   {
     scene: 'flower',
-    word: '花',
+    word: '{花|はな}',
     meaning: b('hoa', 'flower')
   }
 ];
@@ -254,14 +255,14 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'すみません、{傘|かさ}を__{貸|か}してください__。',
       meaning: b('Xin lỗi, cho tôi mượn cái ô với.', 'Excuse me, could you lend me an umbrella?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいですよ。どうぞ。',
-      meaning: b('Được chứ. Mời anh/chị.', 'Sure. Here you are.')
+      meaning: b('Được chứ. Mời chị.', 'Sure. Here you are.')
     }
   ],
   [
@@ -275,15 +276,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{夏|なつ}{休|やす}みに{何|なに}をしたいですか？',
-      meaning: b(
-        'Kỳ nghỉ hè anh/chị muốn làm gì?',
-        'What do you want to do during the summer break?'
-      )
+      meaning: b('Kỳ nghỉ hè bạn muốn làm gì?', 'What do you want to do during the summer break?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{旅|りょ}{行|こう}したいです__。でも、__お{金|かね}__がありません。',
       meaning: b(
         'Tôi muốn đi du lịch. Nhưng tôi không có tiền.',
@@ -293,7 +291,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{空|くう}{港|こう}までバスでどのくらいかかりますか？',
       meaning: b(
         'Đi xe buýt đến sân bay mất bao lâu?',
@@ -301,37 +299,37 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: '__{１|いち}{時|じ}{間|かん}{半|はん}__ぐらいかかります。',
       meaning: b('Mất khoảng 1 tiếng rưỡi.', 'It takes about an hour and a half.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'この{手|て}{紙|がみ}をベトナムへ__{送|おく}りたいです__。',
       meaning: b('Tôi muốn gửi lá thư này đi Việt Nam.', 'I want to send this letter to Vietnam.')
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'じゃ、この__{切|きっ}{手|て}__をどうぞ。{１２０|ひゃくにじゅう}{円|えん}です。',
       meaning: b(
-        'Vậy anh/chị lấy con tem này nhé. 120 yên ạ.',
+        'Vậy chị lấy con tem này nhé. 120 yên ạ.',
         "Then please take this stamp. It's 120 yen."
       )
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{手|て}{伝|つだ}いましょうか？',
       meaning: b('Để tôi giúp một tay nhé?', 'Shall I help you?')
     },
     {
-      speaker: 'B',
+      speaker: person('ワン'),
       ja: 'ありがとうございます。じゃ、この{肉|にく}を__{切|き}ってください__。',
       meaning: b(
-        'Cảm ơn anh/chị. Vậy cắt giúp tôi miếng thịt này nhé.',
+        'Cảm ơn chị. Vậy cắt giúp tôi miếng thịt này nhé.',
         'Thank you. Then please cut this meat.'
       )
     }
@@ -437,15 +435,15 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}ですね。どこで__{勉|べん}{強|きょう}しました__か？',
       meaning: b(
-        'Anh/chị giỏi tiếng Nhật quá. Anh/chị học ở đâu thế?',
+        'Anh giỏi tiếng Nhật quá. Anh học ở đâu thế?',
         'Your Japanese is very good. Where did you study?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{大|だい}{学|がく}で{山|やま}{田|だ}{先|せん}{生|せい}に__{習|なら}いました__。',
       meaning: b(
         'Tôi học với thầy Yamada ở trường đại học.',
@@ -464,12 +462,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'きれいな__{花|はな}__ですね。',
       meaning: b('Hoa đẹp quá nhỉ.', 'What beautiful flowers!')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ、{誕|たん}{生|じょう}{日|び}に{友|とも}{達|だち}にもらいました。',
       meaning: b(
         'Vâng, bạn tôi tặng tôi hôm sinh nhật đấy.',
@@ -479,7 +477,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'この{会|かい}{社|しゃ}に__{外|がい}{国|こく}{人|じん}__がいますか？',
       meaning: b(
         'Công ty này có người nước ngoài không?',
@@ -487,7 +485,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ええ、{５|ご}{人|にん}います。みんな{親|しん}{切|せつ}です。',
       meaning: b(
         'Có, có 5 người. Mọi người đều tốt bụng.',
@@ -497,15 +495,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'すみませんが、{電|でん}{話|わ}{番|ばん}{号|ごう}を__{教|おし}えてください__。',
       meaning: b(
-        'Xin lỗi, anh/chị cho tôi biết số điện thoại với.',
+        'Xin lỗi, anh cho tôi biết số điện thoại với.',
         'Excuse me, could you tell me your phone number?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ワン'),
       ja: 'いいですよ。この{紙|かみ}に{書|か}きますね。',
       meaning: b('Được chứ. Tôi viết vào tờ giấy này nhé.', "Sure. I'll write it on this paper.")
     }

@@ -235,7 +235,7 @@ function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsPr
 const INLINE_SX = { display: 'contents' } as const;
 
 /** On a phone each kanji in a line is 32px tall: easier to tap, with the lines still close. */
-export const INLINE_TRIGGER_SX = {
+const INLINE_TRIGGER_SX = {
   py: {
     xs: 0.5,
     md: 0

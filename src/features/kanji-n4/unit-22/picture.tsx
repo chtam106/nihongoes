@@ -4,11 +4,11 @@ import type { JSX } from 'react';
 import { Box } from '@mui/material';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
   INK,
-  WordUnder
+  PictureWord
 } from '@/features/kanji-n5/drawing.tsx';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import type { Unit22Content, Unit22Place, Unit22Scene } from './content.ts';
@@ -266,16 +266,20 @@ export function Unit22Picture({ picture }: Unit22PictureProps) {
               mx: 'auto'
             }}
           >
-            {picture.scenes.map(({ id, parts, word, meaning }) => {
+            {picture.scenes.map(({ id, equation, word, meaning }) => {
               const Scene = SCENES[id];
 
               return (
-                <Box key={id} sx={DRAWING_CARD_SX}>
+                <DrawingCard key={id} word={word} meaning={meaning}>
                   <Scene />
-                  <Box sx={{ py: 1 }}>
-                    <WordUnder word={`${parts} ＝ ${word}`} meaning={meaning} />
-                  </Box>
-                </Box>
+                  <PictureWord
+                    word={equation}
+                    sx={{
+                      minHeight: 0,
+                      pt: 1
+                    }}
+                  />
+                </DrawingCard>
               );
             })}
           </Box>

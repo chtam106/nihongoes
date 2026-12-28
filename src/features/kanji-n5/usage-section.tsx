@@ -11,6 +11,7 @@ import { HintText } from '@/components/hint-text';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { miniDialogueVoices } from '@/constants/voicevox.ts';
+import type { DialogueSpeaker } from '@/types/course.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
@@ -22,16 +23,12 @@ import { TargetLine } from './target-line.tsx';
 import { withoutTargets } from './target-text.ts';
 
 export type UsageLine<T = string> = {
-  speaker?: 'A' | 'B';
+  /** Who says it, in a dialogue: a woman and a man, so that their voices differ. */
+  speaker?: DialogueSpeaker;
   /** Ruby markup with this unit's words between `__`. */
   ja: string;
   meaning: T;
 };
-
-const SPEAKER_GENDER = {
-  A: 'female',
-  B: 'male'
-} as const;
 
 const LINE_SURFACE_SX = {
   boxShadow: 'none',
@@ -68,19 +65,12 @@ function UsageBlock({ lines }: UsageBlockProps) {
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const readingLabel = showReading ? t('kanjiN5.hideReading') : t('kanjiN5.showReading');
   const spoken = lines.map(({ ja }) => rubyPlain(withoutTargets(ja)));
-  const voices = miniDialogueVoices(
-    lines.map(({ speaker }) => ({
-      speaker: speaker && {
-        name: speaker,
-        gender: SPEAKER_GENDER[speaker]
-      }
-    }))
-  );
+  const voices = miniDialogueVoices(lines);
   const player = useDialoguePlayer(
     lines.map(({ speaker }, index) => ({
       text: formatJapaneseDisplay(spoken[index]),
       voice: voices[index],
-      speaker: speaker ?? 'example'
+      speaker: speaker?.name ?? 'example'
     }))
   );
 
@@ -120,11 +110,13 @@ function UsageBlock({ lines }: UsageBlockProps) {
               </Typography>
             </SpeakableSurface>
           );
-          const translation = showTranslation && (
+          // Always in the page, hidden until asked for: see `translationHidden` in DialogueLineLayout.
+          const translation = (
             <Typography
               variant="body2"
               color="text.secondary"
               sx={{
+                display: showTranslation ? 'block' : 'none',
                 mt: 0.5,
                 lineHeight: 1.35
               }}
@@ -139,13 +131,16 @@ function UsageBlock({ lines }: UsageBlockProps) {
                 <DialogueLineLayout
                   icon={
                     <SpeakerIconColumn
-                      color={DIALOGUE_SPEAKER_COLORS[speaker === 'A' ? 0 : 1]}
-                      label={speaker}
+                      color={
+                        DIALOGUE_SPEAKER_COLORS[speaker.name === lines[0].speaker?.name ? 0 : 1]
+                      }
+                      label={speaker.name}
                       hasRuby={hasRuby}
                     />
                   }
                   japanese={japanese}
                   translation={translation}
+                  translationHidden={!showTranslation}
                 />
               )}
               {!speaker && (

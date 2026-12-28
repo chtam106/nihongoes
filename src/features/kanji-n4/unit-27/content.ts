@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,6 +20,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit27Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   mainCaption: T;
   mainNote: T;
   cardsCaption: T;
@@ -29,7 +35,7 @@ export type Unit27Content<T = string> = UnitContent<T> & { picture: Unit27Pictur
 
 export type Unit27Card<T = string> = {
   id: 'sit' | 'run' | 'climb' | 'tool';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -170,12 +176,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'きれいな__{声|こえ}__ですね。だれですか？',
       meaning: b('Giọng hay quá. Ai vậy anh?', 'What a beautiful voice. Who is it?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{妹|いもうと}です。{隣|となり}の{部|へ}{屋|や}で{歌|うた}っているんです。',
       meaning: b(
         'Em gái tôi đấy. Em ấy đang hát ở phòng bên cạnh.',
@@ -203,12 +209,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{子|こ}どものとき、どんな__{夢|ゆめ}__がありましたか？',
-      meaning: b('Hồi nhỏ anh có ước mơ gì?', 'What was your dream when you were a child?')
+      meaning: b('Hồi nhỏ thầy có ước mơ gì?', 'What was your dream when you were a child?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '{宇|う}{宙|ちゅう}{飛|ひ}{行|こう}{士|し}になりたかったです。',
       meaning: b('Tôi muốn trở thành nhà du hành vũ trụ.', 'I wanted to be an astronaut.')
     }
@@ -233,12 +239,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'もしもし、よく__{聞|き}こえない__んですが。',
       meaning: b('A lô, tôi nghe không rõ lắm.', "Hello? I can't hear you very well.")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'すみません。{今|いま}、{駅|えき}にいるんです。',
       meaning: b('Xin lỗi. Tôi đang ở nhà ga.', "Sorry. I'm at the station right now.")
     }
@@ -356,12 +362,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'すみません、ここに__{座|すわ}って__もいいですか？',
       meaning: b('Xin lỗi, tôi ngồi đây được không anh?', 'Excuse me, may I sit here?')
     },
     {
-      speaker: 'B',
+      speaker: person('山川'),
       ja: 'あ、すみません。{友|とも}{達|だち}が{来|く}るんです。',
       meaning: b('À, xin lỗi chị. Bạn tôi sắp đến.', 'Oh, sorry. A friend of mine is coming.')
     }
@@ -386,7 +392,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'この{自|じ}{転|てん}{車|しゃ}の__{修|しゅう}{理|り}__、いつできますか？',
       meaning: b(
         'Cái xe đạp này bao giờ sửa xong vậy anh?',
@@ -394,14 +400,14 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'あしたの{午|ご}{後|ご}できます。',
-      meaning: b('Chiều mai là xong.', 'It will be ready tomorrow afternoon.')
+      meaning: b('Chiều mai là xong ạ.', 'It will be ready tomorrow afternoon.')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('学生'),
       ja: 'すみません、{写|しゃ}{真|しん}を__お{願|ねが}いします__。',
       meaning: b(
         'Xin lỗi, nhờ anh chụp giúp một tấm ảnh.',
@@ -409,7 +415,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'はい。{皆|みな}さん、こちらを{見|み}てください。',
       meaning: b('Vâng. Mọi người nhìn về phía này nhé.', 'Sure. Everyone, please look this way.')
     }
@@ -434,12 +440,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: 'すてきな{家|いえ}ですね。',
       meaning: b('Nhà đẹp quá anh nhỉ.', 'What a lovely house.')
     },
     {
-      speaker: 'B',
+      speaker: person('シュミット'),
       ja: 'ありがとうございます。{去|きょ}{年|ねん}__{建|た}てた__んです。',
       meaning: b('Cảm ơn chị. Nhà tôi xây năm ngoái đấy.', 'Thank you. We built it last year.')
     }
@@ -900,6 +906,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit27Content: Unit27Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '花火',
+        meaning: b('pháo hoa', 'fireworks')
+      },
+      {
+        word: '{鳥|とり}',
+        meaning: b('chim', 'bird')
+      },
+      {
+        word: '{波|なみ}',
+        meaning: b('sóng', 'wave')
+      }
+    ],
     mainCaption: b('Buổi tối ở bờ biển', 'An evening by the sea'),
     mainNote: b(
       'Đứng ở bờ biển thì nhìn thấy pháo hoa và sóng: 花火が見えます, 波が見えます. Nghe thấy cả tiếng chim: 鳥の声が聞こえます.',
@@ -909,22 +929,22 @@ const unit27Content: Unit27Content<Bilingual> = {
     cards: [
       {
         id: 'sit',
-        ja: '座ります',
+        word: '{座|すわ}ります',
         meaning: b('ngồi', 'to sit')
       },
       {
         id: 'run',
-        ja: '走ります',
+        word: '{走|はし}ります',
         meaning: b('chạy', 'to run')
       },
       {
         id: 'climb',
-        ja: '登ります',
+        word: '{登|のぼ}ります',
         meaning: b('leo, trèo', 'to climb')
       },
       {
         id: 'tool',
-        ja: '道具',
+        word: '道{具|ぐ}',
         meaning: b('dụng cụ', 'tool')
       }
     ]

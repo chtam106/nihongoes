@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit31Scene<T = string> = {
   id: 'takeAlong' | 'exam' | 'decide' | 'find';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit31Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   townCaption: T;
   townNote: T;
   scenesCaption: T;
@@ -191,12 +197,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '__{連|れん}{休|きゅう}__は{何|なに}をしますか？',
       meaning: b('Kỳ nghỉ dài anh làm gì?', 'What are you doing over the holidays?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '{子|こ}どもを__{動|どう}{物|ぶつ}{園|えん}__へ__{連|つ}れて{行|い}きます__。',
       meaning: b('Tôi đưa con đi sở thú.', "I'm taking my child to the zoo.")
     }
@@ -212,12 +218,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('記者'),
       ja: '__{将|しょう}{来|らい}__、{何|なに}になりたいですか？',
-      meaning: b('Sau này anh muốn làm nghề gì?', 'What do you want to be in the future?')
+      meaning: b('Sau này bạn muốn làm nghề gì?', 'What do you want to be in the future?')
     },
     {
-      speaker: 'B',
+      speaker: man('学生'),
       ja: '{料|りょう}{理|り}の{先|せん}{生|せい}になりたいです。',
       meaning: b('Tôi muốn làm giáo viên dạy nấu ăn.', 'I want to be a cooking teacher.')
     }
@@ -239,12 +245,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: '__お{子|こ}さん__はおいくつですか？',
       meaning: b('Con anh mấy tuổi rồi?', 'How old is your child?')
     },
     {
-      speaker: 'B',
+      speaker: man('運転手'),
       ja: '{２３|にじゅうさん}{歳|さい}です。__{大|だい}{学|がく}{院|いん}__で{動|どう}{物|ぶつ}を{研|けん}{究|きゅう}しています。',
       meaning: b(
         'Cháu 23 tuổi. Cháu đang học cao học, nghiên cứu động vật.',
@@ -254,12 +260,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'のぞみ__{１２|じゅうに}{号|ごう}__はどこですか？',
       meaning: b('Tàu Nozomi số 12 ở đâu vậy anh?', 'Where is Nozomi No. 12?')
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'このホームです。__{前|まえ}の{方|ほう}__で{待|ま}ってください。',
       meaning: b(
         'Ở sân ga này. Chị đợi ở phía trước nhé.',
@@ -379,12 +385,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '{夏|なつ}{休|やす}みの__{予|よ}{定|てい}__はもう__{決|き}めました__か？',
       meaning: b('Anh đã lên kế hoạch nghỉ hè chưa?', 'Have you decided on your summer plans yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'いいえ、まだ__{決|き}めて__いません。',
       meaning: b('Chưa, tôi vẫn chưa quyết định.', "No, I haven't decided yet.")
     }
@@ -400,12 +406,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '__{帰|かえ}り__もバスですか？',
       meaning: b('Lúc về anh cũng đi xe buýt à?', 'Are you taking the bus back too?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'いいえ、バスは__{遅|おそ}い__ですから、{電|でん}{車|しゃ}で{帰|かえ}ります。',
       meaning: b(
         'Không, xe buýt chậm nên tôi về bằng tàu điện.',
@@ -424,12 +430,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: '{忘|わす}れ{物|もの}を__{見|み}つけました__か？',
       meaning: b('Anh tìm thấy đồ bỏ quên chưa?', 'Did you find what you left behind?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ、{電|でん}{車|しゃ}の{中|なか}にありました。',
       meaning: b('Rồi, nó ở trên tàu.', 'Yes, it was on the train.')
     }
@@ -853,6 +859,24 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit31Content: Unit31Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{飛|ひ}行{機|き}',
+        meaning: b('máy bay', 'airplane')
+      },
+      {
+        word: '{神|じん}社',
+        meaning: b('đền thờ Thần đạo', 'Shinto shrine')
+      },
+      {
+        word: '教会',
+        meaning: b('nhà thờ', 'church')
+      },
+      {
+        word: '動物{園|えん}',
+        meaning: b('sở thú', 'zoo')
+      }
+    ],
     townCaption: b('Một thị trấn nhìn từ trên đồi', 'A town seen from a hill'),
     townNote: b(
       'Trên trời có máy bay (飛行機). Phía dưới, từ trái sang, là đền thờ Thần đạo (神社) với chiếc cổng đỏ, nhà thờ (教会) và sở thú (動物園).',
@@ -865,22 +889,22 @@ const unit31Content: Unit31Content<Bilingual> = {
     scenes: [
       {
         id: 'takeAlong',
-        ja: '連れて行きます',
+        word: '連れて行きます',
         meaning: b('dẫn đi', 'to take along')
       },
       {
         id: 'exam',
-        ja: '受けます',
+        word: '{受|う}けます',
         meaning: b('dự thi', 'to take an exam')
       },
       {
         id: 'decide',
-        ja: '決めます',
+        word: '{決|き}めます',
         meaning: b('quyết định', 'to decide')
       },
       {
         id: 'find',
-        ja: '見つけます',
+        word: '見つけます',
         meaning: b('tìm thấy', 'to find')
       }
     ]

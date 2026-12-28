@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit29Scene<T = string> = {
   id: 'wash' | 'drop' | 'dirty' | 'memorize';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit29Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   counterCaption: T;
   counterNote: T;
   scenesCaption: T;
@@ -162,7 +168,7 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('受付'),
       ja: 'ここにお{名|な}{前|まえ}と__{住|じゅう}{所|しょ}__と__{電|でん}{話|わ}{番|ばん}{号|ごう}__を{書|か}いてください。',
       meaning: b(
         'Anh viết tên, địa chỉ và số điện thoại vào đây giúp tôi.',
@@ -170,14 +176,14 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('客'),
       ja: 'すみません、ボールペンを{貸|か}していただけませんか？',
       meaning: b('Xin lỗi, chị cho tôi mượn bút bi được không?', 'Excuse me, could I borrow a pen?')
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'すみません。{今|いま}の{電|でん}{車|しゃ}に__{忘|わす}れ{物|もの}__をしてしまいました。',
       meaning: b(
         'Xin lỗi, tôi bỏ quên đồ trên chuyến tàu vừa chạy.',
@@ -185,12 +191,12 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'どんな{物|もの}ですか？',
       meaning: b('Đồ như thế nào ạ?', 'What does it look like?')
     },
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: '{青|あお}い{紙|かみ}の__{袋|ふくろ}__です。{中|なか}に{本|ほん}が{入|はい}っています。',
       meaning: b(
         'Một cái túi giấy màu xanh. Bên trong có sách.',
@@ -209,24 +215,24 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{車|くるま}が__{汚|よご}れて__いますね。',
       meaning: b('Xe của anh bẩn nhỉ.', "Your car is dirty, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('田中'),
       ja: 'ええ。{今日|きょう}の{午|ご}{後|ご}__{洗|あら}います__。',
       meaning: b('Vâng. Chiều nay tôi sẽ rửa.', "Yes. I'll wash it this afternoon.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{田|た}{中|なか}さんにもう{電|でん}{話|わ}しましたか？',
       meaning: b('Anh đã gọi điện cho anh Tanaka chưa?', 'Have you called Mr. Tanaka yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'あ、__{忘|わす}れて__いました。すぐします。',
       meaning: b('Ôi, tôi quên mất. Tôi gọi ngay đây.', "Oh, I forgot. I'll do it right away.")
     }
@@ -353,12 +359,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'ドアが__{開|あ}きません__ね。',
       meaning: b('Cửa không mở nhỉ.', "The door isn't opening.")
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{今日|きょう}は{日|にち}{曜|よう}{日|び}ですから、{銀|ぎん}{行|こう}は__{閉|し}まって__いますよ。',
       meaning: b(
         'Hôm nay là chủ nhật nên ngân hàng đóng cửa mà.',
@@ -377,12 +383,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: 'シャツのボタンが__{外|はず}れて__いますよ。',
       meaning: b('Cúc áo sơ mi của anh bung ra kìa.', 'Your shirt button has come undone.')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'あ、どうもありがとうございます。',
       meaning: b('Ôi, cảm ơn chị.', 'Oh, thank you.')
     }
@@ -398,7 +404,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'この{漢|かん}{字|じ}の{読|よ}み{方|かた}を__{覚|おぼ}えて__いますか？',
       meaning: b(
         'Anh có nhớ cách đọc chữ Hán này không?',
@@ -406,14 +412,14 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'いいえ。{今|いま}、{辞|じ}{書|しょ}で__{調|しら}べます__。',
       meaning: b('Không. Để tôi tra từ điển ngay.', "No. I'll look it up in the dictionary now.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'すみません。__この{辺|へん}__に{郵|ゆう}{便|びん}{局|きょく}がありますか？',
       meaning: b(
         'Xin lỗi, quanh đây có bưu điện không?',
@@ -421,7 +427,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('警官'),
       ja: 'ええ。この{道|みち}の__{右|みぎ}{側|がわ}__にあります。',
       meaning: b('Có. Nó ở bên phải con đường này.', "Yes. It's on the right side of this street.")
     }
@@ -934,6 +940,24 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit29Content: Unit29Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{忘|わす}れ物',
+        meaning: b('đồ bỏ quên', 'thing left behind')
+      },
+      {
+        word: '{番|ばん}{号|ごう}',
+        meaning: b('số', 'number')
+      },
+      {
+        word: '{袋|ふくろ}',
+        meaning: b('túi', 'bag')
+      },
+      {
+        word: '駅員',
+        meaning: b('nhân viên nhà ga', 'station employee')
+      }
+    ],
     counterCaption: b('Quầy đồ bỏ quên ở nhà ga', 'The lost and found counter at a station'),
     counterNote: b(
       'Tấm biển ghi 忘れ物: đồ khách bỏ quên trên tàu được giữ ở đây. Mỗi món có một số (番号). Trên kệ có ô, mũ và một cái túi giấy (袋). Người mặc đồng phục là nhân viên nhà ga (駅員).',
@@ -946,22 +970,22 @@ const unit29Content: Unit29Content<Bilingual> = {
     scenes: [
       {
         id: 'drop',
-        ja: '落とします',
+        word: '{落|お}とします',
         meaning: b('đánh rơi', 'to drop')
       },
       {
         id: 'dirty',
-        ja: '汚れます',
+        word: '{汚|よご}れます',
         meaning: b('bị bẩn', 'to get dirty')
       },
       {
         id: 'wash',
-        ja: '洗います',
+        word: '{洗|あら}います',
         meaning: b('rửa', 'to wash')
       },
       {
         id: 'memorize',
-        ja: '覚えます',
+        word: '{覚|おぼ}えます',
         meaning: b('học thuộc', 'to memorize')
       }
     ]

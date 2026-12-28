@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -31,9 +32,9 @@ export type Unit5Picture<T = string> = {
 
 export type Unit5Content<T = string> = UnitContent<T> & { picture: Unit5Picture<T> };
 
-export type SceneWord<T = string> = { kanji: string; meaning: T };
+export type SceneWord<T = string> = { word: string; meaning: T };
 
-export type YearCard<T = string> = { kanji: string; year: string; meaning: T; now?: boolean };
+export type YearCard<T = string> = { word: string; year: string; meaning: T; now?: boolean };
 
 const words = {
   go: w('{行|い}きます', 'đi', 'to go'),
@@ -161,12 +162,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'いつ{日|に}{本|ほん}へ__{来|き}ました__か？',
-      meaning: b('Anh/chị đến Nhật khi nào?', 'When did you come to Japan?')
+      meaning: b('Anh đến Nhật khi nào?', 'When did you come to Japan?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '__{去|きょ}{年|ねん}__の{４月|しがつ}に__{来|き}ました__。',
       meaning: b('Tôi đến vào tháng 4 năm ngoái.', 'I came in April last year.')
     }
@@ -182,15 +183,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '__{来|らい}{月|げつ}__の{休|やす}みに、どこへ__{行|い}きます__か？',
       meaning: b(
-        'Kỳ nghỉ tháng sau anh/chị đi đâu?',
+        'Kỳ nghỉ tháng sau anh đi đâu?',
         'Where are you going on your vacation next month?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ワン'),
       ja: '{家|か}{族|ぞく}と{中|ちゅう}{国|ごく}へ__{行|い}きます__。',
       meaning: b('Tôi đi Trung Quốc với gia đình.', "I'm going to China with my family.")
     }
@@ -206,12 +207,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'あした、__{学|がっ}{校|こう}__へ__{行|い}きます__か？',
-      meaning: b('Ngày mai anh/chị có đi học không?', 'Are you going to school tomorrow?')
+      meaning: b('Ngày mai bạn có đi học không?', 'Are you going to school tomorrow?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'いいえ、__{行|い}きません__。あしたは{土|ど}{曜|よう}{日|び}ですよ。',
       meaning: b('Không, tôi không đi. Mai là thứ bảy mà.', "No, I'm not. Tomorrow is Saturday!")
     }
@@ -306,7 +307,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'すみません。この__{電|でん}{車|しゃ}__は__{東|とう}{京|きょう}{駅|えき}__へ{行|い}きますか？',
       meaning: b(
         'Xin lỗi, tàu này có đi ga Tokyo không?',
@@ -314,7 +315,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('駅員'),
       ja: 'いいえ、{行|い}きません。{次|つぎ}の__{電|でん}{車|しゃ}__ですよ。',
       meaning: b(
         'Không, tàu này không đi. Chuyến sau mới đi.',
@@ -324,15 +325,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{毎|まい}{朝|あさ}、__{自|じ}{転|てん}{車|しゃ}__で{来|き}ますか？',
       meaning: b(
-        'Mỗi sáng anh/chị đến đây bằng xe đạp à?',
+        'Mỗi sáng anh đến đây bằng xe đạp à?',
         'Do you come here by bicycle every morning?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'いいえ、{歩|ある}いて{来|き}ます。',
       meaning: b('Không, tôi đi bộ đến.', 'No, I walk.')
     }
@@ -357,12 +358,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{田|た}{中|なか}さんは{何|なん}で{会|かい}{社|しゃ}へ{行|い}きますか？',
       meaning: b('Anh Tanaka đi làm bằng gì?', 'How does Mr. Tanaka get to work?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '__{電|でん}{車|しゃ}__で{行|い}きます。{休|やす}みの{日|ひ}は__{車|くるま}__でデパートへ{行|い}きます。',
       meaning: b(
         'Anh ấy đi bằng tàu điện. Ngày nghỉ thì anh ấy đi cửa hàng bách hóa bằng xe hơi.',
@@ -813,37 +814,37 @@ const unit5Content: Unit5Content<Bilingual> = {
     sceneCaption: b('Trước nhà ga', 'In front of a station'),
     scene: [
       {
-        kanji: '駅',
+        word: '{駅|えき}',
         meaning: b('nhà ga', 'station')
       },
       {
-        kanji: '電車',
+        word: '{電|でん}{車|しゃ}',
         meaning: b('tàu điện', 'train')
       },
       {
-        kanji: '自転車',
+        word: '{自|じ}{転|てん}{車|しゃ}',
         meaning: b('xe đạp', 'bicycle')
       },
       {
-        kanji: '車',
+        word: '{車|くるま}',
         meaning: b('xe hơi', 'car')
       }
     ],
     yearsCaption: b('Ba năm liền nhau', 'Three years in a row'),
     years: [
       {
-        kanji: '去年',
+        word: '{去|きょ}{年|ねん}',
         year: '２０２５年',
         meaning: b('năm ngoái', 'last year')
       },
       {
-        kanji: '今年',
+        word: '{今年|ことし}',
         year: '２０２６年',
         meaning: b('năm nay', 'this year'),
         now: true
       },
       {
-        kanji: '来年',
+        word: '{来|らい}{年|ねん}',
         year: '２０２７年',
         meaning: b('sang năm', 'next year')
       }

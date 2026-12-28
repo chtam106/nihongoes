@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -20,6 +21,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 export type Unit48Picture<T = string> = {
   shopCaption: T;
   shopNote: T;
+  /** The words on the two doors, from left to right. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   scenesCaption: T;
   scenes: Unit48Scene<T>[];
 };
@@ -28,7 +34,7 @@ export type Unit48Content<T = string> = UnitContent<T> & { picture: Unit48Pictur
 
 export type Unit48Scene<T = string> = {
   id: 'milk' | 'judo' | 'busy';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -163,12 +169,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: man('係員'),
       ja: 'ハンス__{君|くん}__はもう{帰|かえ}りましたか？',
-      meaning: b('Em Hans đã về chưa anh?', 'Has Hans gone home yet?')
+      meaning: b('Em Hans đã về chưa cô?', 'Has Hans gone home yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('伊藤'),
       ja: 'いいえ、{教|きょう}{室|しつ}でほかの__{生|せい}{徒|と}__と{話|はな}しています。',
       meaning: b(
         'Chưa, em ấy đang nói chuyện với các học sinh khác trong lớp.',
@@ -196,7 +202,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'この{花|はな}を{土|ど}{曜|よう}{日|び}に__{届|とど}けて__いただけませんか？',
       meaning: b(
         'Thứ bảy anh giao giúp tôi bó hoa này được không?',
@@ -204,7 +210,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'はい。では、こちらに{住|じゅう}{所|しょ}を{書|か}いてください。',
       meaning: b(
         'Vâng ạ. Vậy chị viết địa chỉ vào đây giúp tôi.',
@@ -214,7 +220,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: '{棚|たな}の{上|うえ}の{箱|はこ}を{取|と}りたいんですが、{高|たか}くて……。',
       meaning: b(
         'Tôi muốn lấy cái hộp trên kệ, nhưng cao quá...',
@@ -222,7 +228,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'じゃ、わたしが__{下|お}ろします__。',
       meaning: b('Vậy để tôi lấy xuống cho.', "I'll take it down for you, then.")
     }
@@ -343,12 +349,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: 'パーティーの__{準|じゅん}{備|び}__はもう{終|お}わりましたか？',
       meaning: b('Anh chuẩn bị tiệc xong chưa?', 'Is everything ready for the party?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'まだです。すみませんが、__{手|て}{伝|つだ}って__いただけませんか？',
       meaning: b(
         'Chưa xong. Xin lỗi, chị giúp tôi một tay được không?',
@@ -360,19 +366,19 @@ const usageB: UsageLine<Bilingual>[][] = [
     {
       ja: '{銀|ぎん}{行|こう}の__{営|えい}{業|ぎょう}__{時|じ}{間|かん}は{３|さん}{時|じ}までですから、{急|いそ}いだほうがいいですよ。',
       meaning: b(
-        'Ngân hàng chỉ làm việc đến 3 giờ nên anh/chị nhanh lên thì hơn.',
+        'Ngân hàng chỉ làm việc đến 3 giờ nên nhanh lên thì hơn.',
         "The bank is only open until 3, so you'd better hurry."
       )
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{新|あたら}しい{仕|し}{事|ごと}は__{忙|いそが}しい__ですか？',
       meaning: b('Công việc mới của anh có bận không?', 'Is your new job busy?')
     },
     {
-      speaker: 'B',
+      speaker: person('田中'),
       ja: 'ええ。でも、おもしろいので、{毎|まい}{日|にち}__{楽|たの}しんで__います。',
       meaning: b(
         'Có. Nhưng việc thú vị nên ngày nào tôi cũng thấy vui.',
@@ -382,7 +388,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: '{来|らい}{年|ねん}もいっしょにスキーに{行|い}きませんか？',
       meaning: b(
         'Sang năm mình lại đi trượt tuyết cùng nhau nhé?',
@@ -390,10 +396,10 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('学生'),
       ja: 'すみません。__{実|じつ}は__、{来|らい}{年|ねん}からフランスに__{留|りゅう}{学|がく}する__んです。',
       meaning: b(
-        'Xin lỗi chị. Thật ra, từ sang năm tôi đi du học ở Pháp.',
+        'Xin lỗi bạn. Thật ra, từ sang năm mình đi du học ở Pháp.',
         "I'm sorry. Actually, I'll be studying in France from next year."
       )
     }
@@ -895,21 +901,31 @@ const unit48Content: Unit48Content<Bilingual> = {
       'Nhìn biển trên cửa: 準備中 là quán đang chuẩn bị, chưa vào được. 営業中 là quán đang mở cửa.',
       'Look at the sign on the door: 準備中 means they are getting ready and you cannot go in yet. 営業中 means they are open.'
     ),
+    words: [
+      {
+        word: '{準|じゅん}{備|び}中',
+        meaning: b('đang chuẩn bị', 'getting ready')
+      },
+      {
+        word: '{営|えい}業中',
+        meaning: b('đang mở cửa', 'open')
+      }
+    ],
     scenesCaption: b('Sữa bò, judo và một ngày bận rộn', 'Milk, judo and a busy day'),
     scenes: [
       {
         id: 'milk',
-        ja: '牛乳',
+        word: '{牛|ぎゅう}{乳|にゅう}',
         meaning: b('sữa bò', 'milk')
       },
       {
         id: 'judo',
-        ja: '柔道',
+        word: '{柔|じゅう}道',
         meaning: b('judo', 'judo')
       },
       {
         id: 'busy',
-        ja: '忙しい',
+        word: '{忙|いそが}しい',
         meaning: b('bận', 'busy')
       }
     ]

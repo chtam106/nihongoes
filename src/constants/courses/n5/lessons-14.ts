@@ -35,25 +35,24 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{開|あ}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mở (cửa, cửa sổ)',
-        en: 'to open (a door, a window)'
+        vi: 'mở (cửa, cửa sổ, ...)',
+        en: 'to open (a door, a window, ...)'
       }
     },
     {
       word: '{閉|し}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đóng (cửa, cửa sổ)',
-        en: 'to close (a door, a window)'
+        vi: 'đóng (cửa, cửa sổ, ...)',
+        en: 'to close (a door, a window, ...)'
       }
     },
     {
       word: '{急|いそ}ぎます',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'vội, gấp',
-        en: 'to hurry'
+        vi: 'vội, làm nhanh lên (vì không có nhiều thời gian)',
+        en: 'to hurry (because there is not much time)'
       }
     },
     {
@@ -68,16 +67,16 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{持|も}ちます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mang, cầm',
-        en: 'to hold, to carry'
+        vi: 'cầm, mang, xách (hành lý, túi, ...)',
+        en: 'to hold, to carry (luggage, a bag, ...)'
       }
     },
     {
       word: '{取|と}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'lấy, chuyển (muối, đồ vật). Khác 撮ります (chụp ảnh), chỉ giống cách đọc',
-        en: 'to take, to pass (salt, an object). Not 撮ります (to take a photo), which only sounds the same'
+        vi: 'lấy, lấy giúp (muối, sách, ...). Khác 撮ります (chụp ảnh), chỉ giống cách đọc',
+        en: 'to take, to pass (salt, a book, ...). Not 撮ります (to take a photo), which only sounds the same'
       }
     },
     {
@@ -92,16 +91,16 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{呼|よ}びます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gọi (taxi, ai đó)',
-        en: 'to call (a taxi, someone)'
+        vi: 'gọi (taxi, bác sĩ, bạn bè, ...)',
+        en: 'to call (a taxi, a doctor, a friend, ...)'
       }
     },
     {
       word: '{話|はな}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nói chuyện, nói (một thứ tiếng) (友達と～: nói chuyện với bạn bè)',
-        en: 'to talk, to speak (a language) (友達と～: talk with a friend)'
+        vi: 'nói, nói chuyện (日本語を～: nói tiếng Nhật, 友達と～: nói chuyện với bạn bè)',
+        en: 'to speak, to talk (日本語を～: to speak Japanese, 友達と～: to talk with a friend)'
       }
     },
     {
@@ -252,8 +251,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{問|もん}{題|だい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'câu hỏi, vấn đề',
-        en: 'question, problem'
+        vi: 'câu hỏi (trong bài thi, bài tập, ...); vấn đề',
+        en: 'question (on a test, in an exercise, ...); problem'
       }
     },
     {
@@ -292,8 +291,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: 'ゆっくり',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'chậm, thong thả, thoải mái',
-        en: 'slowly, without rushing, at ease'
+        vi: 'chậm, thong thả (nói kèm hành động: nói chậm, ăn chậm, ...); thoải mái (nghỉ ngơi, ...)',
+        en: 'slowly, without rushing (with an action: speak slowly, eat slowly, ...); in a relaxed way (resting, ...)'
       }
     },
     {
@@ -316,8 +315,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: 'あとで',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'sau, lát nữa',
-        en: 'later, afterward'
+        vi: 'lát nữa, để sau',
+        en: 'later, in a little while'
       }
     },
     {
@@ -350,8 +349,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: 'さあ',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'Nào (thúc giục, khuyến khích)',
-        en: 'Come on, now then (urging or encouraging someone)'
+        vi: 'Nào! (khi thúc giục, khuyến khích ai đó)',
+        en: 'Come on! (urging or encouraging someone)'
       }
     },
     {
@@ -427,8 +426,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
           speakerId: 'driver',
           ja: 'ええ、お{願|ねが}いします。……ああ、{駅|えき}の{近|ちか}くですね。',
           meaning: {
-            vi: 'Vâng, chị cho tôi xem với. À, chỗ này gần ga đây mà.',
-            en: "Yes, please. ...Oh, it's near the station."
+            vi: 'Vâng, chị cho tôi xem với. ... À, ở gần ga đúng không ạ?',
+            en: "Yes, please. ...Oh, it's near the station, isn't it?"
           }
         },
         {
@@ -451,7 +450,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           speakerId: 'karina',
           ja: 'すみません、あの{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。',
           meaning: {
-            vi: 'Xin lỗi, anh rẽ phải ở đèn giao thông kia nhé.',
+            vi: 'Anh ơi, anh rẽ phải ở đèn giao thông kia nhé.',
             en: 'Excuse me, please turn right at that traffic light.'
           }
         },
@@ -459,7 +458,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           speakerId: 'driver',
           ja: 'はい。……ここで{止|と}めましょうか？',
           meaning: {
-            vi: 'Vâng. Tôi dừng ở đây nhé?',
+            vi: 'Vâng ạ. ... Tôi dừng ở đây nhé?',
             en: 'All right. ...Shall I stop here?'
           }
         },
@@ -467,16 +466,16 @@ export const n5Lesson14: Lesson<Bilingual> = {
           speakerId: 'karina',
           ja: 'いいえ、もう{少|すこ}しまっすぐ{行|い}ってください。……あの{白|しろ}いビルの{前|まえ}で{止|と}めてください。',
           meaning: {
-            vi: 'Không, anh đi thẳng thêm một chút nữa. Anh dừng trước tòa nhà màu trắng kia nhé.',
+            vi: 'Không, anh đi thẳng thêm một chút nữa. ... Anh dừng trước tòa nhà màu trắng kia nhé.',
             en: 'No, please go straight a little farther. ...Please stop in front of that white building.'
           }
         },
         {
           speakerId: 'driver',
-          ja: 'はい。{２,３００|にせんさんびゃく}{円|えん}です。',
+          ja: 'はい。……{２,３００|にせんさんびゃく}{円|えん}です。',
           meaning: {
-            vi: 'Vâng. Hết 2.300 yên ạ.',
-            en: "All right. That's 2,300 yen."
+            vi: 'Vâng. ... Hết 2.300 yên ạ.',
+            en: "All right. ...That's 2,300 yen."
           }
         },
         {
@@ -491,7 +490,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           speakerId: 'driver',
           ja: 'お{釣|つ}りは{７００|ななひゃく}{円|えん}です。ありがとうございました。',
           meaning: {
-            vi: 'Tiền thừa của chị là 700 yên. Cảm ơn chị.',
+            vi: 'Tiền thừa của chị là 700 yên ạ. Cảm ơn chị ạ.',
             en: 'Your change is 700 yen. Thank you very much.'
           }
         }
@@ -520,7 +519,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           speakerId: 'colleague',
           ja: 'すみません、{佐|さ}{藤|とう}さんはいますか？',
           meaning: {
-            vi: 'Xin lỗi, chị Sato có ở đây không ạ?',
+            vi: 'Xin lỗi, chị Sato có ở đây không?',
             en: 'Excuse me, is Ms. Sato here?'
           }
         },
@@ -545,14 +544,14 @@ export const n5Lesson14: Lesson<Bilingual> = {
           ja: '{電|でん}{話|わ}をかけましょうか？',
           meaning: {
             vi: 'Để tôi gọi điện cho chị ấy nhé?',
-            en: 'Shall I call her?'
+            en: 'Shall I give her a call?'
           }
         },
         {
           speakerId: 'colleague',
           ja: 'いいえ、けっこうです。{急|いそ}ぎませんから。',
           meaning: {
-            vi: 'Không cần đâu ạ. Tôi không vội.',
+            vi: 'Không cần đâu. Tôi không vội.',
             en: "No, that's all right. I'm not in a hurry."
           }
         }
@@ -595,10 +594,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lin',
-          ja: 'タクシーを{呼|よ}びましょうか？',
+          ja: 'あ、{雨|あめ}が{降|ふ}っていますね。タクシーを{呼|よ}びましょうか？',
           meaning: {
-            vi: 'Tôi gọi taxi nhé?',
-            en: 'Shall I call a taxi?'
+            vi: 'A, trời đang mưa kìa. Tôi gọi taxi nhé?',
+            en: "Oh, it's raining. Shall I call a taxi?"
           }
         },
         {
@@ -626,10 +625,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'ちょっと',
-          answer: '{待|ま}って',
-          after: 'ください。',
-          distractors: ['{待|ま}ちて', '{待|ま}いて', '{待|ま}んで'],
+          before: 'ちょっと{待|ま}って',
+          answer: 'ください',
+          after: '。',
+          distractors: ['います', 'あります', 'ましょう'],
           meaning: {
             vi: 'Anh/Chị đợi một chút nhé.',
             en: 'Please wait a moment.'
@@ -657,12 +656,12 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hãy ~ (〜てください)',
-        en: 'Please do ~ (〜てください)'
+        vi: 'Nhờ hoặc bảo ai làm gì (〜てください)',
+        en: 'Asking or telling someone to do something (〜てください)'
       },
       explanation: {
         vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng すみませんが. Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).',
-        en: 'Change the verb to the て form and add ください to ask for something or give an instruction politely. Even with ください it can still sound like an order, so when you ask someone for a favor, start with すみませんが. This pattern is also used to invite: どうぞ、{座|すわ}って ください (Please have a seat).'
+        en: 'Change the verb to the て form and add ください to ask for something or give an instruction politely. Even with ください it can still sound like an order, so when you ask someone for a favor, start with すみませんが. This pattern is also used to invite someone to do something: どうぞ、{座|すわ}って ください (Please have a seat).'
       },
       link: {
         href: `${routes.practice.verbs.te}#guide`,
@@ -767,10 +766,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「{今|いま}、{何|なに}をしていますか？」「{本|ほん}を',
-          answer: '{読|よ}んで',
-          after: 'います。」',
-          distractors: ['{読|よ}みて', '{読|よ}って', '{読|よ}いて'],
+          before: '「{今|いま}、{何|なに}を',
+          answer: 'していますか',
+          after: '？」「{本|ほん}を{読|よ}んでいます。」',
+          distractors: ['しますか', 'しましたか', 'しませんか'],
           meaning: {
             vi: 'Bây giờ bạn đang làm gì? - Tôi đang đọc sách.',
             en: "What are you doing now? - I'm reading a book."
@@ -778,7 +777,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đang ~ (〜ています)',
+        vi: 'Đang làm gì (〜ています)',
         en: 'Doing something right now (〜ています)'
       },
       explanation: {
@@ -862,21 +861,21 @@ export const n5Lesson14: Lesson<Bilingual> = {
         {
           ja: '{窓|まど}を{開|あ}けましょうか？',
           meaning: {
-            vi: 'Tôi mở cửa sổ nhé?',
+            vi: 'Để tôi mở cửa sổ nhé?',
             en: 'Shall I open the window?'
           }
         },
         {
           ja: 'ええ、お{願|ねが}いします。',
           meaning: {
-            vi: 'Vâng, nhờ anh/chị ạ. (trả lời câu "Tôi mở cửa sổ nhé?")',
+            vi: 'Vâng, nhờ anh/chị ạ. (trả lời câu "Để tôi mở cửa sổ nhé?")',
             en: 'Yes, please. (answer to "Shall I open the window?")'
           }
         },
         {
           ja: 'いいえ、けっこうです。',
           meaning: {
-            vi: 'Không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")',
+            vi: 'Không cần đâu ạ. (trả lời câu "Để tôi mở cửa sổ nhé?")',
             en: 'No, thank you. (answer to "Shall I open the window?")'
           }
         }
@@ -893,29 +892,29 @@ export const n5Lesson14: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{荷|に}{物|もつ}を{持|も}ち',
-          answer: 'ましょうか',
-          after: '？',
-          distractors: ['ましょう', 'ませんか', 'ました'],
+          before: '{荷|に}{物|もつ}を',
+          answer: '{持|も}ち',
+          after: 'ましょうか？',
+          distractors: ['{持|も}ちます', '{持|も}って', '{持|も}ちて'],
           meaning: {
-            vi: 'Để tôi mang hành lý giúp anh/chị nhé? (đề nghị giúp)',
-            en: 'Shall I carry your luggage? (an offer)'
+            vi: 'Để tôi mang hành lý giúp anh/chị nhé?',
+            en: 'Shall I carry your luggage?'
           }
         },
         {
-          before: 'エアコンをつけ',
-          answer: 'ましょうか',
-          after: '？',
-          distractors: ['ましょう', 'ませんか', 'ました'],
+          before: '「エアコンをつけましょうか？」「ええ、',
+          answer: 'お{願|ねが}いします',
+          after: '。」',
+          distractors: ['けっこうです', 'いただきます', 'どういたしまして'],
           meaning: {
-            vi: 'Để tôi bật điều hòa nhé? (đề nghị giúp)',
-            en: 'Shall I turn on the air conditioner? (an offer)'
+            vi: 'Để tôi bật điều hòa nhé? - Vâng, nhờ anh/chị ạ.',
+            en: 'Shall I turn on the air conditioner? - Yes, please.'
           }
         }
       ],
       title: {
-        vi: 'Tôi ~ nhé? (〜ましょうか)',
-        en: 'Shall I...? (〜ましょうか)'
+        vi: 'Đề nghị làm giúp (〜ましょうか)',
+        en: 'Offering to help (〜ましょうか)'
       },
       explanation: {
         vi: 'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- V-ましょう: chúng ta cùng làm.\n- V-ませんか: mời bạn cùng làm với tôi.',
@@ -945,7 +944,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           {
             ja: 'ありがとうございます。お{願|ねが}いします。',
             meaning: {
-              vi: 'Cảm ơn anh. Nhờ anh ạ.',
+              vi: 'Cảm ơn anh. Nhờ anh nhé.',
               en: 'Thank you. Yes, please.'
             },
 
@@ -971,7 +970,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           {
             ja: 'いいえ、けっこうです。タクシーで{帰|かえ}ります。',
             meaning: {
-              vi: 'Không cần đâu ạ. Tôi về bằng taxi.',
+              vi: 'Không cần đâu. Tôi về bằng taxi.',
               en: "No, thank you. I'll go home by taxi."
             },
 
@@ -990,7 +989,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
         {
           ja: 'あ、バスが{来|き}ました。',
           meaning: {
-            vi: 'À, xe buýt đến rồi.',
+            vi: 'A, xe buýt đến rồi.',
             en: 'Oh, the bus is here.'
           }
         }

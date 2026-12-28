@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -26,7 +27,7 @@ export type Unit23Picture<T = string> = {
 
 export type Unit23Scene<T = string> = {
   id: 'opinion' | 'blossoms' | 'president' | 'careful' | 'meal' | 'enough';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -195,12 +196,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('中村'),
       ja: '{何|なに}か__{意|い}{見|けん}__がありますか？',
       meaning: b('Anh có ý kiến gì không?', 'Do you have any thoughts on this?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'はい。{会|かい}{議|ぎ}は{午|ご}{前|ぜん}がいいと{思|おも}います。',
       meaning: b(
         'Có. Tôi nghĩ nên họp vào buổi sáng.',
@@ -219,15 +220,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '{日|にち}{曜|よう}{日|び}、いっしょに__お{花|はな}{見|み}__に{行|い}きませんか？',
       meaning: b(
-        'Chủ nhật anh đi ngắm hoa anh đào với tôi không?',
+        'Chủ nhật bạn đi ngắm hoa anh đào với tôi không?',
         'Would you like to go and see the cherry blossoms together on Sunday?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'いいですね。お{弁|べん}{当|とう}を{持|も}って{行|い}きましょう。',
       meaning: b('Hay đấy. Mình mang cơm hộp theo đi.', "Good idea. Let's take a boxed lunch.")
     }
@@ -252,12 +253,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'じゃ、{行|い}ってきます。',
       meaning: b('Vậy tôi đi nhé.', "Well, I'm off.")
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{行|い}ってらっしゃい。{車|くるま}に__{気|き}をつけて__ください。',
       meaning: b('Chị đi nhé. Cẩn thận xe cộ đấy.', 'See you later. Watch out for cars.')
     }
@@ -270,12 +271,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'きれいな__{字|じ}__ですね。',
       meaning: b('Chữ anh đẹp nhỉ.', 'What beautiful handwriting!')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ありがとうございます。{毎|まい}{日|にち}{練|れん}{習|しゅう}しています。',
       meaning: b('Cảm ơn chị. Ngày nào tôi cũng luyện.', 'Thank you. I practice every day.')
     }
@@ -397,7 +398,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '__{大|たい}{切|せつ}な{話|はなし}__があります。{今|いま}、いいですか？',
       meaning: b(
         'Tôi có chuyện quan trọng cần nói. Bây giờ được không anh?',
@@ -405,7 +406,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'ええ、どうぞ。',
       meaning: b('Vâng, chị nói đi.', 'Yes, go ahead.')
     }
@@ -421,15 +422,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ケン'),
       ja: '{仕|し}{事|ごと}が{終|お}わってから、いっしょに__{食|しょく}{事|じ}しませんか__？',
       meaning: b(
-        'Xong việc anh đi ăn với tôi không?',
+        'Xong việc chị đi ăn với tôi không?',
         'Would you like to have dinner together after work?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('マリア'),
       ja: 'すみません。{今|こん}{晩|ばん}はちょっと……。',
       meaning: b('Xin lỗi, tối nay thì tôi hơi bận...', "I'm sorry, tonight isn't good for me...")
     }
@@ -442,14 +443,14 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('妻'),
       ja: 'お{金|かね}は__{足|た}ります__か？',
       meaning: b('Có đủ tiền không anh?', 'Do you have enough money?')
     },
     {
-      speaker: 'B',
+      speaker: man('夫'),
       ja: 'いいえ、{５００|ごひゃく}{円|えん}__{足|た}りません__。',
-      meaning: b('Không, tôi thiếu 500 yên.', "No, I'm 500 yen short.")
+      meaning: b('Không, anh thiếu 500 yên.', "No, I'm 500 yen short.")
     }
   ]
 ];
@@ -927,32 +928,32 @@ const unit23Content: Unit23Content<Bilingual> = {
     scenes: [
       {
         id: 'opinion',
-        ja: '意見',
+        word: '意見',
         meaning: b('ý kiến', 'opinion')
       },
       {
         id: 'blossoms',
-        ja: 'お花見',
+        word: 'お花見',
         meaning: b('ngắm hoa anh đào', 'blossom viewing')
       },
       {
         id: 'president',
-        ja: '社長',
+        word: '社長',
         meaning: b('giám đốc công ty', 'company president')
       },
       {
         id: 'careful',
-        ja: '気をつけます',
+        word: '気をつけます',
         meaning: b('cẩn thận', 'to be careful')
       },
       {
         id: 'meal',
-        ja: '食事します',
+        word: '食事します',
         meaning: b('dùng bữa', 'to have a meal')
       },
       {
         id: 'enough',
-        ja: '足りません',
+        word: '足りません',
         meaning: b('thiếu, không đủ', 'not enough')
       }
     ],

@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit32Scene<T = string> = {
   id: 'play' | 'practice' | 'win' | 'chill';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit32Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   skyCaption: T;
   skyNote: T;
   scenesCaption: T;
@@ -188,12 +194,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'あ、__{空|そら}__に__{月|つき}__が{出|で}ていますね。',
       meaning: b('A, trên trời có trăng kìa.', 'Oh, the moon is out in the sky.')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ。{今日|きょう}はとても{大|おお}きいですね。',
       meaning: b('Vâng. Hôm nay trăng to thật nhỉ.', "Yes. It's really big today, isn't it?")
     }
@@ -218,30 +224,30 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'サッカーの__{試|し}{合|あい}__は{何|なん}{時|じ}からですか？',
       meaning: b(
-        'Trận bóng đá bắt đầu lúc mấy giờ vậy anh?',
+        'Trận bóng đá bắt đầu lúc mấy giờ vậy bạn?',
         'What time does the soccer match start?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{今|こん}{夜|や}__{７時|しちじ}からです。いっしょに{見|み}ませんか？',
       meaning: b(
-        '7 giờ tối nay. Chị xem cùng tôi không?',
+        '7 giờ tối nay. Bạn xem cùng tôi không?',
         'At 7 tonight. Would you like to watch it with me?'
       )
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'この{電|でん}{車|しゃ}は__{込|こ}んで__いますね。',
       meaning: b('Chuyến tàu này đông nhỉ.', "This train is crowded, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{次|つぎ}の{電|でん}{車|しゃ}でも__{間|ま}に{合|あ}います__から、{待|ま}ちましょう。',
       meaning: b(
         'Đi chuyến sau vẫn kịp nên mình đợi đi.',
@@ -377,12 +383,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: 'ジュースはもう__{冷|ひ}やして__ありますか？',
       meaning: b('Nước hoa quả đã ướp lạnh chưa anh?', 'Is the juice chilled yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'ええ、{冷|れい}{蔵|ぞう}{庫|こ}に{入|い}れてあります。',
       meaning: b('Rồi, tôi để sẵn trong tủ lạnh.', "Yes, it's in the refrigerator.")
     }
@@ -398,12 +404,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'テニスの{試|し}{合|あい}はどうでしたか？',
       meaning: b('Trận quần vợt thế nào anh?', 'How was the tennis match?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '{初|はじ}めて{兄|あに}に__{勝|か}ちました__。',
       meaning: b(
         'Lần đầu tiên tôi thắng anh trai tôi.',
@@ -413,12 +419,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('社員'),
       ja: '{熱|ねつ}が{３日|みっか}__{続|つづ}いて__います。',
-      meaning: b('Tôi bị sốt suốt ba ngày rồi.', "I've had a fever for three days.")
+      meaning: b('Tôi bị sốt suốt ba ngày rồi ạ.', "I've had a fever for three days.")
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: 'それはいけませんね。{早|はや}く{病|びょう}{院|いん}へ{行|い}ったほうがいいですよ。',
       meaning: b(
         'Vậy thì không ổn rồi. Chị nên đi bệnh viện sớm.',
@@ -428,12 +434,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '__{最|さい}{近|きん}__、{体|からだ}の__{調|ちょう}{子|し}__はどうですか？',
       meaning: b('Dạo này sức khỏe anh thế nào?', 'How have you been feeling lately?')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'とてもいいです。{毎|まい}{朝|あさ}__{運|うん}{動|どう}して__いますから。',
       meaning: b(
         'Rất tốt. Vì sáng nào tôi cũng tập thể dục.',
@@ -917,6 +923,24 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit32Content: Unit32Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{空|そら}',
+        meaning: b('bầu trời', 'sky')
+      },
+      {
+        word: '月',
+        meaning: b('mặt trăng', 'moon')
+      },
+      {
+        word: '{星|ほし}',
+        meaning: b('ngôi sao', 'star')
+      },
+      {
+        word: '{雪|ゆき}',
+        meaning: b('tuyết', 'snow')
+      }
+    ],
     skyCaption: b('Một đêm mùa đông', 'A winter night'),
     skyNote: b(
       'Trên bầu trời (空) có trăng (月) và sao (星). Trên núi và mái nhà có tuyết (雪).',
@@ -929,22 +953,22 @@ const unit32Content: Unit32Content<Bilingual> = {
     scenes: [
       {
         id: 'play',
-        ja: '遊びます',
+        word: '{遊|あそ}びます',
         meaning: b('chơi', 'to play')
       },
       {
         id: 'practice',
-        ja: '練習します',
+        word: '{練|れん}習します',
         meaning: b('luyện tập', 'to practice')
       },
       {
         id: 'win',
-        ja: '勝ちます',
+        word: '{勝|か}ちます',
         meaning: b('thắng', 'to win')
       },
       {
         id: 'chill',
-        ja: '冷やします',
+        word: '{冷|ひ}やします',
         meaning: b('làm lạnh', 'to chill')
       }
     ]

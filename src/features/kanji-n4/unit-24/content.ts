@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -19,6 +20,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit24Picture<T = string> = {
+  /** The words written on the test sheet, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   examCaption: T;
   examNote: T;
   scenesCaption: T;
@@ -27,7 +33,7 @@ export type Unit24Picture<T = string> = {
 
 export type Unit24Scene<T = string> = {
   id: 'ear' | 'errand' | 'start' | 'collect' | 'research' | 'count';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -136,15 +142,15 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'あしたの__{試|し}{験|けん}__は{何|なん}{時|じ}からですか？',
       meaning: b(
-        'Bài thi ngày mai bắt đầu lúc mấy giờ vậy anh?',
+        'Bài thi ngày mai bắt đầu lúc mấy giờ vậy bạn?',
         "What time does tomorrow's exam start?"
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{９時|くじ}からです。{８|はち}{時|じ}{半|はん}までに{教|きょう}{室|しつ}に{入|はい}らなければなりません。',
       meaning: b(
         'Từ 9 giờ. Phải vào phòng trước 8 giờ rưỡi.',
@@ -163,12 +169,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: 'この__{問|もん}{題|だい}__、わかりますか？',
       meaning: b('Câu này anh có biết làm không?', 'Can you do this question?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'いいえ。{先|せん}{生|せい}に{聞|き}きましょう。',
       meaning: b('Không. Mình hỏi thầy đi.', "No. Let's ask the teacher.")
     }
@@ -289,12 +295,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('課長'),
       ja: '{会|かい}{議|ぎ}を__{始|はじ}めましょう__か？',
       meaning: b('Mình bắt đầu họp nhé?', 'Shall we start the meeting?')
     },
     {
-      speaker: 'B',
+      speaker: man('社員'),
       ja: 'すみません。{小|お}{川|がわ}さんがまだですから、もう{少|すこ}し{待|ま}ってください。',
       meaning: b(
         'Xin lỗi, anh Ogawa chưa đến, chị đợi thêm một chút nhé.',
@@ -313,12 +319,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('記者'),
       ja: 'ご{趣|しゅ}{味|み}は{何|なん}ですか？',
       meaning: b('Sở thích của anh là gì?', 'What is your hobby?')
     },
     {
-      speaker: 'B',
+      speaker: person('小川'),
       ja: '{古|ふる}い{時|と}{計|けい}を__{集|あつ}める__ことです。',
       meaning: b('Tôi thích sưu tầm đồng hồ cổ.', 'I collect old clocks.')
     }
@@ -343,12 +349,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'うちに{自|じ}{転|てん}{車|しゃ}が__{何|なん}{台|だい}__ありますか？',
-      meaning: b('Nhà anh có mấy chiếc xe đạp?', 'How many bicycles do you have at home?')
+      meaning: b('Nhà thầy có mấy chiếc xe đạp ạ?', 'How many bicycles do you have at home?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '__{３|さん}{台|だい}__あります。{子|こ}どものが__{２|に}{台|だい}__と、{妻|つま}のが__{１|いち}{台|だい}__です。',
       meaning: b(
         'Có 3 chiếc. Của các con 2 chiếc, của vợ tôi 1 chiếc.',
@@ -790,6 +796,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit24Content: Unit24Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{試|し}{験|けん}',
+        meaning: b('bài thi', 'exam')
+      },
+      {
+        word: '{問|もん}{題|だい}',
+        meaning: b('câu hỏi', 'question')
+      },
+      {
+        word: '{答|こた}え',
+        meaning: b('câu trả lời', 'answer')
+      }
+    ],
     examCaption: b('Một bài thi nhỏ', 'A short test'),
     examNote: b(
       'Trên tờ giấy có ba từ của bài: 試験 là bài thi, 問題 là câu hỏi, 答え là câu trả lời.',
@@ -802,32 +822,32 @@ const unit24Content: Unit24Content<Bilingual> = {
     scenes: [
       {
         id: 'ear',
-        ja: '耳',
+        word: '{耳|みみ}',
         meaning: b('tai', 'ear')
       },
       {
         id: 'errand',
-        ja: '用事',
+        word: '{用|よう}事',
         meaning: b('việc bận', 'something to do')
       },
       {
         id: 'start',
-        ja: '始めます',
+        word: '{始|はじ}めます',
         meaning: b('bắt đầu', 'to start')
       },
       {
         id: 'collect',
-        ja: '集めます',
+        word: '{集|あつ}めます',
         meaning: b('sưu tầm', 'to collect')
       },
       {
         id: 'research',
-        ja: '研究します',
+        word: '{研|けん}{究|きゅう}します',
         meaning: b('nghiên cứu', 'to research')
       },
       {
         id: 'count',
-        ja: '２台',
+        word: '{２台|にだい}',
         meaning: b('2 chiếc (xe)', 'two (cars)')
       }
     ]

@@ -62,6 +62,9 @@ function textsOf(file: string): string[] {
     });
 }
 
+/** Reads every source file, which takes over 5 seconds (the default limit) on a busy machine. */
+const ALL_FILES_TIMEOUT_MS = 20_000;
+
 describe('numbers in Japanese text', () => {
   it.each([
     ['6月', true],
@@ -78,7 +81,7 @@ describe('numbers in Japanese text', () => {
     expect(hasHalfWidthNumber(text)).toBe(expected);
   });
 
-  it('are full-width everywhere a page shows them', () => {
+  it('are full-width everywhere a page shows them', { timeout: ALL_FILES_TIMEOUT_MS }, () => {
     const found = SOURCES.flatMap(filesOf).flatMap((file) =>
       textsOf(file)
         .filter(hasHalfWidthNumber)

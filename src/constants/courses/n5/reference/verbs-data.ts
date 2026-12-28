@@ -630,7 +630,7 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'いそいだ',
     meaning: {
-      vi: 'vội, gấp',
+      vi: 'vội, làm nhanh lên',
       en: 'hurry'
     },
     lesson: 14
@@ -890,8 +890,8 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'けした',
     meaning: {
-      vi: 'tắt (đèn, điều hòa), xóa',
-      en: 'turn off (a light, an air conditioner), erase'
+      vi: 'tắt (đèn, điều hòa, ...), xóa',
+      en: 'turn off (a light, an air conditioner, ...), erase'
     },
     lesson: 14
   },
@@ -1030,7 +1030,7 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'とった',
     meaning: {
-      vi: 'lấy, chuyển',
+      vi: 'lấy, lấy giúp',
       en: 'take, pass'
     },
     lesson: 14
@@ -1250,8 +1250,8 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'ふった',
     meaning: {
-      vi: 'mưa',
-      en: 'rain'
+      vi: 'rơi (mưa, tuyết)',
+      en: 'fall (rain, snow)'
     },
     lesson: 14
   },
@@ -1290,7 +1290,7 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'もった',
     meaning: {
-      vi: 'mang, cầm',
+      vi: 'cầm, mang, xách',
       en: 'hold, carry'
     },
     lesson: 14
@@ -1350,8 +1350,8 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'よんだ',
     meaning: {
-      vi: 'gọi',
-      en: 'call'
+      vi: 'gọi (taxi, bác sĩ, ...)',
+      en: 'call (a taxi, a doctor, ...)'
     },
     lesson: 14
   },
@@ -1677,8 +1677,8 @@ export const n5VerbGroup2Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'あけた',
     meaning: {
-      vi: 'mở (cửa, cửa sổ)',
-      en: 'open (door, window)'
+      vi: 'mở (cửa, cửa sổ, ...)',
+      en: 'open (door, window, ...)'
     },
     lesson: 14
   },
@@ -1907,8 +1907,8 @@ export const n5VerbGroup2Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'しめた',
     meaning: {
-      vi: 'đóng (cửa, cửa sổ)',
-      en: 'close (door, window)'
+      vi: 'đóng (cửa, cửa sổ, ...)',
+      en: 'close (door, window, ...)'
     },
     lesson: 14
   },
@@ -1967,8 +1967,8 @@ export const n5VerbGroup2Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'つけた',
     meaning: {
-      vi: 'bật (đèn, điều hòa)',
-      en: 'turn on (light, air conditioner)'
+      vi: 'bật (đèn, điều hòa, ...)',
+      en: 'turn on (light, air conditioner, ...)'
     },
     lesson: 14
   },

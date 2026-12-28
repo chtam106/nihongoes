@@ -249,6 +249,8 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
     'grammar:n5:12:コーヒーと紅茶とどちらが好きですか？',
   'grammar:n5:12:家族の中でだれがいちばん忙しいですか。':
     'grammar:n5:12:家族の中でだれがいちばん忙しいですか？',
+  'grammar:n5:13:きょうはどこへも行きたくないです。':
+    'grammar:n5:13:今日はどこへも行きたくないです。',
   'grammar:n5:13:日曜日どこか行きましたか。': 'grammar:n5:13:日曜日どこか行きましたか？',
   'grammar:n5:13:ご家族は何人ですか。': 'grammar:n5:13:ご家族は何人ですか？',
   'grammar:n5:14:窓を開けましょうか。': 'grammar:n5:14:窓を開けましょうか？',

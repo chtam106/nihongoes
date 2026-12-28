@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -20,17 +21,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 /** What the opening picture says. */
 export type Unit44Picture<T = string> = {
   patientCaption: T;
+  /** The words of the drawing, listed under it. */
+  words: { word: string; meaning: T }[];
   patientNote: T;
   pairsCaption: T;
   pairs: {
     id: 'books' | 'ropes' | 'faces';
-    left: string;
-    right: string;
-    leftMeaning: T;
-    rightMeaning: T;
+    left: { word: string; meaning: T };
+    right: { word: string; meaning: T };
   }[];
   scenesCaption: T;
-  scenes: { id: 'break' | 'western' | 'quiet'; ja: string; meaning: T }[];
+  scenes: { id: 'break' | 'western' | 'quiet'; word: string; meaning: T }[];
 };
 
 export type Unit44Content<T = string> = UnitContent<T> & { picture: Unit44Picture<T> };
@@ -156,12 +157,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: 'どうしたんですか？',
       meaning: b('Anh bị sao thế?', "What's wrong?")
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'きのうから__{頭|あたま}__が__{痛|いた}い__んです。',
       meaning: b('Tôi đau đầu từ hôm qua.', "I've had a headache since yesterday.")
     }
@@ -186,12 +187,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('妻'),
       ja: '{晩|ばん}ごはんは{何|なに}にしますか？',
       meaning: b('Bữa tối mình ăn gì?', 'What shall we have for dinner?')
     },
     {
-      speaker: 'B',
+      speaker: man('夫'),
       ja: '{昼|ひる}は{魚|さかな}でしたから、__{洋|よう}{食|しょく}__にしましょう。',
       meaning: b(
         'Trưa ăn cá rồi, nên tối ăn món Tây đi.',
@@ -303,14 +304,14 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('高橋'),
       ja: '{赤|あか}ちゃんはよく__{泣|な}きます__か？',
       meaning: b('Em bé có hay khóc không?', 'Does the baby cry a lot?')
     },
     {
-      speaker: 'B',
+      speaker: person('宮崎'),
       ja: 'いいえ。いつも__{笑|わら}って__いますよ。',
-      meaning: b('Không. Bé lúc nào cũng cười.', 'No. She is always smiling.')
+      meaning: b('Không. Bé lúc nào cũng cười.', 'No. The baby is always smiling.')
     }
   ],
   [
@@ -342,7 +343,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'このおもちゃは{小|ちい}さい{子|こ}どもにも__{安|あん}{全|ぜん}__ですか？',
       meaning: b(
         'Đồ chơi này có an toàn cho cả trẻ nhỏ không?',
@@ -350,9 +351,9 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'はい。{落|お}としても、__{割|わ}れません__。',
-      meaning: b('Có. Làm rơi cũng không vỡ.', "Yes. It won't break even if you drop it.")
+      meaning: b('Có ạ. Làm rơi cũng không vỡ đâu ạ.', "Yes. It won't break even if you drop it.")
     }
   ],
   [
@@ -842,6 +843,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 const unit44Content: Unit44Content<Bilingual> = {
   picture: {
     patientCaption: b('Một người đang bị ốm', 'Someone who is ill'),
+    words: [
+      {
+        word: '{頭|あたま}',
+        meaning: b('đầu', 'head')
+      },
+      {
+        word: '{髪|かみ}',
+        meaning: b('tóc', 'hair')
+      },
+      {
+        word: '{薬|くすり}',
+        meaning: b('thuốc', 'medicine')
+      }
+    ],
     patientNote: b(
       'Người này đau đầu: 頭が痛いです. Trên bàn có thuốc (薬).',
       'This person has a headache: 頭が痛いです. There is medicine (薬) on the table.'
@@ -850,24 +865,36 @@ const unit44Content: Unit44Content<Bilingual> = {
     pairs: [
       {
         id: 'books',
-        left: '厚い',
-        right: '薄い',
-        leftMeaning: b('dày', 'thick'),
-        rightMeaning: b('mỏng', 'thin')
+        left: {
+          word: '{厚|あつ}い',
+          meaning: b('dày', 'thick')
+        },
+        right: {
+          word: '{薄|うす}い',
+          meaning: b('mỏng', 'thin')
+        }
       },
       {
         id: 'ropes',
-        left: '太い',
-        right: '細い',
-        leftMeaning: b('to', 'thick'),
-        rightMeaning: b('mảnh', 'thin')
+        left: {
+          word: '{太|ふと}い',
+          meaning: b('to', 'thick')
+        },
+        right: {
+          word: '{細|ほそ}い',
+          meaning: b('mảnh', 'thin')
+        }
       },
       {
         id: 'faces',
-        left: '泣きます',
-        right: '笑います',
-        leftMeaning: b('khóc', 'to cry'),
-        rightMeaning: b('cười', 'to laugh')
+        left: {
+          word: '{泣|な}きます',
+          meaning: b('khóc', 'to cry')
+        },
+        right: {
+          word: '{笑|わら}います',
+          meaning: b('cười', 'to laugh')
+        }
       }
     ],
     scenesCaption: b(
@@ -877,17 +904,17 @@ const unit44Content: Unit44Content<Bilingual> = {
     scenes: [
       {
         id: 'break',
-        ja: '割れます',
+        word: '{割|わ}れます',
         meaning: b('vỡ', 'to break')
       },
       {
         id: 'western',
-        ja: '洋食',
+        word: '{洋|よう}食',
         meaning: b('món Tây', 'Western food')
       },
       {
         id: 'quiet',
-        ja: '静かな夜',
+        word: '{静|しず}かな夜',
         meaning: b('buổi tối yên tĩnh', 'a quiet night')
       }
     ]

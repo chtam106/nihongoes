@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit34Scene<T = string> = {
   id: 'brush' | 'shower' | 'dance';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit34Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   roomsCaption: T;
   roomsNote: T;
   scenesCaption: T;
@@ -158,12 +164,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: 'この{本|ほん}{棚|だな}は{自|じ}{分|ぶん}で__{組|く}み{立|た}てた__んですか？',
       meaning: b('Cái giá sách này anh tự lắp à?', 'Did you put this bookshelf together yourself?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'ええ。__{説|せつ}{明|めい}{書|しょ}__の__{図|ず}__を{見|み}ながら{作|つく}りました。',
       meaning: b(
         'Vâng. Tôi vừa xem hình trong sách hướng dẫn vừa làm.',
@@ -188,12 +194,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '__{苦|にが}い__コーヒーが{好|す}きですか？',
       meaning: b('Anh có thích cà phê đắng không?', 'Do you like bitter coffee?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'はい。でも、いつも__{甘|あま}い__ケーキといっしょに{飲|の}みます。',
       meaning: b(
         'Có. Nhưng tôi luôn uống cùng với bánh kem ngọt.',
@@ -203,12 +209,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: 'きのうから__{歯|は}__が{痛|いた}いんです。',
       meaning: b('Tôi bị đau răng từ hôm qua.', 'I have had a toothache since yesterday.')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: '{早|はや}く__{歯|は}{医|い}{者|しゃ}__に{行|い}ったほうがいいですよ。',
       meaning: b('Chị nên đi nha sĩ sớm đi.', 'You should go to the dentist soon.')
     }
@@ -333,14 +339,14 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'すみません。ちょっと__{質|しつ}{問|もん}して__もいいですか？',
-      meaning: b('Xin lỗi, tôi hỏi một chút được không anh?', 'Excuse me, may I ask a question?')
+      meaning: b('Xin lỗi thầy, em hỏi một chút được không ạ?', 'Excuse me, may I ask a question?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'はい、どうぞ。',
-      meaning: b('Vâng, chị cứ hỏi đi.', 'Yes, go ahead.')
+      meaning: b('Ừ, em cứ hỏi đi.', 'Yes, go ahead.')
     }
   ],
   [
@@ -354,12 +360,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'かぎは__{見|み}つかりました__か？',
-      meaning: b('Anh tìm thấy chìa khóa chưa?', 'Did you find your key?')
+      meaning: b('Bạn tìm thấy chìa khóa chưa?', 'Did you find your key?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'いいえ。かばんの{中|なか}を__{３|さん}{回|かい}__{見|み}ましたが、ありませんでした。',
       meaning: b(
         'Chưa. Tôi đã xem trong cặp ba lần mà không có.',
@@ -378,12 +384,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{昼|ひる}ごはんを{食|た}べに{行|い}きませんか？',
       meaning: b('Đi ăn trưa không anh?', 'Shall we go and have lunch?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'すみません、まだ{仕|し}{事|ごと}があるんです。__{先|さき}に__{行|い}ってください。',
       meaning: b(
         'Xin lỗi, tôi vẫn còn việc. Chị cứ đi trước nhé.',
@@ -849,6 +855,28 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit34Content: Unit34Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '家具',
+        meaning: b('đồ nội thất', 'furniture')
+      },
+      {
+        word: '図',
+        meaning: b('hình vẽ minh họa', 'diagram')
+      },
+      {
+        word: '説明書',
+        meaning: b('sách hướng dẫn', 'instruction manual')
+      },
+      {
+        word: '茶道',
+        meaning: b('trà đạo', 'tea ceremony')
+      },
+      {
+        word: 'お{菓|か}子',
+        meaning: b('bánh kẹo', 'sweets')
+      }
+    ],
     roomsCaption: b('Lắp đồ nội thất và trà đạo', 'Assembling furniture and the tea ceremony'),
     roomsNote: b(
       'Bên trái, một người đang lắp đồ nội thất (家具) theo hình (図) trong sách hướng dẫn (説明書). Bên phải là trà đạo (茶道): ăn bánh ngọt (お菓子), xoay bát trà rồi uống.',
@@ -861,17 +889,17 @@ const unit34Content: Unit34Content<Bilingual> = {
     scenes: [
       {
         id: 'brush',
-        ja: '磨きます',
+        word: '{磨|みが}きます',
         meaning: b('đánh (răng)', 'to brush (teeth)')
       },
       {
         id: 'shower',
-        ja: '浴びます',
+        word: '{浴|あ}びます',
         meaning: b('tắm (vòi sen)', 'to take (a shower)')
       },
       {
         id: 'dance',
-        ja: '踊ります',
+        word: '{踊|おど}ります',
         meaning: b('nhảy múa', 'to dance')
       }
     ]

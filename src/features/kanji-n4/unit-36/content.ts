@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { person } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit36Scene<T = string> = {
   id: 'diary' | 'cross' | 'differ';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit36Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   coastCaption: T;
   coastNote: T;
   scenesCaption: T;
@@ -144,12 +150,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '__{野|や}{菜|さい}__が{好|す}きですか？',
       meaning: b('Anh có thích ăn rau không?', 'Do you like vegetables?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'あまり{好|す}きじゃありません。でも、{体|からだ}にいいですから、{食|た}べるようにしています。',
       meaning: b(
         'Tôi không thích lắm. Nhưng vì tốt cho cơ thể nên tôi cố gắng ăn.',
@@ -186,12 +192,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: 'いい__{曲|きょく}__ですね。',
       meaning: b('Bản nhạc hay nhỉ.', 'What a nice piece of music.')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ。この__{曲|きょく}__を{聞|き}くと、__{気|き}{持|も}ち__が{明|あか}るくなります。',
       meaning: b(
         'Vâng. Cứ nghe bản nhạc này là tâm trạng tôi vui lên.',
@@ -316,7 +322,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'きれいなケーキですね。{今日|きょう}は__{特|とく}{別|べつ}な__{日|ひ}ですか？',
       meaning: b(
         'Bánh kem đẹp quá. Hôm nay là ngày đặc biệt hả anh?',
@@ -324,7 +330,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'ええ。{娘|むすめ}の{誕|たん}{生|じょう}{日|び}なんです。',
       meaning: b('Vâng. Sinh nhật con gái tôi đấy.', "Yes. It's my daughter's birthday.")
     }
@@ -340,12 +346,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'もう{１２|じゅうに}{時|じ}を__{過|す}ぎました__ね。',
       meaning: b('Quá 12 giờ rồi anh nhỉ.', "It's already past 12, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'じゃ、{昼|ひる}ごはんを{食|た}べに{行|い}きましょう。',
       meaning: b('Vậy mình đi ăn trưa đi.', "Then let's go and have lunch.")
     }
@@ -361,12 +367,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{新|あたら}しい{仕|し}{事|ごと}はどうですか？',
       meaning: b('Công việc mới thế nào anh?', 'How is your new job?')
     },
     {
-      speaker: 'B',
+      speaker: person('田中'),
       ja: '__{初|はじ}め__は{大|たい}{変|へん}でしたが、やっと__{慣|な}れました__。',
       meaning: b(
         'Lúc đầu thì vất vả, nhưng cuối cùng tôi cũng quen rồi.',
@@ -864,6 +870,20 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit36Content: Unit36Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{船|ふね}',
+        meaning: b('thuyền, tàu thủy', 'ship, boat')
+      },
+      {
+        word: '{泳|およ}ぎます',
+        meaning: b('bơi', 'to swim')
+      },
+      {
+        word: '{野|や}{菜|さい}',
+        meaning: b('rau', 'vegetable')
+      }
+    ],
     coastCaption: b('Một ngày ở bờ biển', 'A day by the sea'),
     coastNote: b(
       'Ngoài biển có một con tàu (船), gần bờ có người đang bơi (泳ぎます). Trên đất liền là ruộng rau (野菜).',
@@ -876,17 +896,17 @@ const unit36Content: Unit36Content<Bilingual> = {
     scenes: [
       {
         id: 'diary',
-        ja: '日記',
+        word: '日{記|き}',
         meaning: b('nhật ký', 'diary')
       },
       {
         id: 'cross',
-        ja: '渡ります',
+        word: '{渡|わた}ります',
         meaning: b('băng qua', 'to cross')
       },
       {
         id: 'differ',
-        ja: '違います',
+        word: '{違|ちが}います',
         meaning: b('khác nhau', 'to be different')
       }
     ]

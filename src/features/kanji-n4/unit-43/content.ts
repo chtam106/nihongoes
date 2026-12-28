@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -24,11 +25,13 @@ export type Unit43Picture<T = string> = {
   seasons: {
     id: 'spring' | 'summer' | 'autumn' | 'winter';
     season: string;
-    ja: string;
+    word: string;
     meaning: T;
   }[];
+  /** The words of the drawing, listed under it. */
+  words: { word: string; meaning: T }[];
   scenesCaption: T;
-  scenes: { id: 'tickets' | 'candle' | 'meet'; ja: string; meaning: T }[];
+  scenes: { id: 'tickets' | 'candle' | 'meet'; word: string; meaning: T }[];
 };
 
 export type Unit43Content<T = string> = UnitContent<T> & { picture: Unit43Picture<T> };
@@ -164,12 +167,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: '{外|そと}は__{寒|さむ}い__ですね。',
       meaning: b('Ngoài trời lạnh nhỉ.', "It's cold outside, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'ええ。{早|はや}く__{暖|あたた}かい__{部|へ}{屋|や}に{入|はい}りましょう。',
       meaning: b('Vâng. Mình mau vào phòng ấm đi.', "Yes. Let's hurry into a warm room.")
     }
@@ -206,12 +209,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{新|あたら}しい{仕|し}{事|ごと}はどうですか？',
       meaning: b('Công việc mới của anh thế nào?', 'How is your new job?')
     },
     {
-      speaker: 'B',
+      speaker: person('田中'),
       ja: '{前|まえ}の{仕|し}{事|ごと}より__{楽|らく}__です。でも、{給|きゅう}{料|りょう}は{少|すく}ないです。',
       meaning: b(
         'Nhàn hơn việc cũ. Nhưng lương thì ít.',
@@ -221,12 +224,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: 'この{牛|ぎゅう}{乳|にゅう}、{味|あじ}が__{変|へん}__ですよ。',
       meaning: b('Sữa này vị lạ lắm.', 'This milk tastes strange.')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'じゃ、{飲|の}まないほうがいいですね。',
       meaning: b('Vậy thì không nên uống nhỉ.', "Then we'd better not drink it.")
     }
@@ -342,12 +345,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{駅|えき}まで__{迎|むか}え__に{行|い}きましょうか？',
       meaning: b('Tôi ra ga đón anh nhé?', 'Shall I come and meet you at the station?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ありがとうございます。{雨|あめ}が{降|ふ}りそうですから、お{願|ねが}いします。',
       meaning: b(
         'Cảm ơn chị. Trời có vẻ sắp mưa nên nhờ chị nhé.',
@@ -381,7 +384,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('駅員'),
       ja: 'かばんからケータイが__{落|お}ち__そうですよ。',
       meaning: b(
         'Điện thoại của anh sắp rơi ra khỏi cặp rồi kìa.',
@@ -389,7 +392,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('客'),
       ja: 'あ、{本|ほん}{当|とう}だ。ありがとうございます。',
       meaning: b('A, đúng thật. Cảm ơn chị.', "Oh, you're right. Thank you.")
     }
@@ -861,26 +864,44 @@ const unit43Content: Unit43Content<Bilingual> = {
       {
         id: 'spring',
         season: '春',
-        ja: '暖かい',
+        word: '{暖|あたた}かい',
         meaning: b('ấm', 'warm')
       },
       {
         id: 'summer',
         season: '夏',
-        ja: '暑い',
+        word: '{暑|あつ}い',
         meaning: b('nóng', 'hot')
       },
       {
         id: 'autumn',
         season: '秋',
-        ja: '涼しい',
+        word: '涼しい',
         meaning: b('mát', 'cool')
       },
       {
         id: 'winter',
         season: '冬',
-        ja: '寒い',
+        word: '{寒|さむ}い',
         meaning: b('lạnh', 'cold')
+      }
+    ],
+    words: [
+      {
+        word: '春',
+        meaning: b('mùa xuân', 'spring')
+      },
+      {
+        word: '夏',
+        meaning: b('mùa hè', 'summer')
+      },
+      {
+        word: '秋',
+        meaning: b('mùa thu', 'autumn')
+      },
+      {
+        word: '冬',
+        meaning: b('mùa đông', 'winter')
       }
     ],
     scenesCaption: b(
@@ -890,17 +911,17 @@ const unit43Content: Unit43Content<Bilingual> = {
     scenes: [
       {
         id: 'tickets',
-        ja: '切符２枚',
+        word: '切{符|ぷ}２{枚|まい}',
         meaning: b('2 vé tàu', 'two tickets')
       },
       {
         id: 'candle',
-        ja: '消えます',
+        word: '{消|き}えます',
         meaning: b('tắt', 'to go out')
       },
       {
         id: 'meet',
-        ja: '迎えます',
+        word: '{迎|むか}えます',
         meaning: b('đón', 'to welcome')
       }
     ]

@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -23,10 +24,15 @@ export type Unit47Scene = 'experiment' | 'garden' | 'magazine' | 'typhoon' | 'po
 export type Unit47Picture<T = string> = {
   festivalCaption: T;
   festivalNote: T;
+  /** What there is at the festival, listed under the drawing. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   scenesCaption: T;
   scenes: {
     id: Unit47Scene;
-    ja: string;
+    word: string;
     meaning: T;
   }[];
 };
@@ -159,12 +165,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '__{天|てん}{気|き}{予|よ}{報|ほう}__を{見|み}ましたか？',
-      meaning: b('Anh xem dự báo thời tiết chưa?', 'Did you see the weather forecast?')
+      meaning: b('Bạn xem dự báo thời tiết chưa?', 'Did you see the weather forecast?')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'ええ。あした__{台|たい}{風|ふう}__が{来|く}るそうです。',
       meaning: b(
         'Rồi. Nghe nói ngày mai bão đến.',
@@ -183,12 +189,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{奥|おく}さんとはどこで__{知|し}り{合|あ}いました__か？',
-      meaning: b('Anh quen vợ ở đâu?', 'Where did you meet your wife?')
+      meaning: b('Thầy quen vợ ở đâu ạ?', 'Where did you meet your wife?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '{大|だい}{学|がく}です。{同|おな}じ__{文|ぶん}{学|がく}__のクラスでした。',
       meaning: b(
         'Ở đại học. Chúng tôi học cùng một lớp văn học.',
@@ -207,15 +213,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('妻'),
       ja: '__{庭|にわ}__で{変|へん}な{音|おと}がしますね。',
       meaning: b('Ngoài vườn có tiếng động lạ nhỉ.', "There's a strange noise in the garden.")
     },
     {
-      speaker: 'B',
+      speaker: man('夫'),
       ja: 'ええ。{犬|いぬ}がいるようです。{見|み}て{来|き}ます。',
       meaning: b(
-        'Vâng. Hình như có con chó. Để tôi ra xem.',
+        'Ừ. Hình như có con chó. Để anh ra xem.',
         "Yes, it seems there's a dog. I'll go and take a look."
       )
     }
@@ -328,12 +334,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '{世|せ}{界|かい}の__{人|じん}{口|こう}__はどのくらいですか？',
       meaning: b('Dân số thế giới khoảng bao nhiêu?', "What is the world's population?")
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '{８０|はちじゅう}__{億|おく}__{人|にん}ぐらいだそうです。',
       meaning: b('Nghe nói khoảng 8 tỷ người.', 'I hear it is about eight billion.')
     }
@@ -349,12 +355,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: '{風|かぜ}が{強|つよ}く__{吹|ふ}いて__いますね。',
       meaning: b('Gió thổi mạnh nhỉ.', "The wind is blowing hard, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'ええ。あの{木|き}が{倒|たお}れそうで、__{怖|こわ}い__です。',
       meaning: b(
         'Vâng. Cái cây kia trông như sắp đổ, sợ quá.',
@@ -373,12 +379,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{田|た}{中|なか}さんが__{婚|こん}{約|やく}した__そうですよ。',
       meaning: b('Nghe nói anh Tanaka đã đính hôn đấy.', 'I hear Mr. Tanaka got engaged.')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'そうですか。__{相|あい}{手|て}__はどんな{人|ひと}ですか？',
       meaning: b(
         'Vậy à. Người anh ấy sắp cưới là người thế nào?',
@@ -921,36 +927,46 @@ const unit47Content: Unit47Content<Bilingual> = {
       'Chữ 祭 (lễ hội) hay được viết trên đèn lồng và quạt. Buổi tối, mọi người tụ họp (集まります) quanh các quầy hàng, xem pháo hoa và làm quen với nhau (知り合います).',
       'The kanji 祭 (festival) is often written on paper lanterns and fans. In the evening people gather (集まります) around the stalls, watch the fireworks and get to know each other (知り合います).'
     ),
+    words: [
+      {
+        word: 'お{祭|まつ}り',
+        meaning: b('lễ hội', 'festival')
+      },
+      {
+        word: 'たこ焼き',
+        meaning: b('bánh bạch tuộc nướng', 'octopus balls')
+      }
+    ],
     scenesCaption: b('Từ khoa học đến nỗi sợ', 'From science to fear'),
     scenes: [
       {
         id: 'experiment',
-        ja: '実験',
+        word: '{実|じっ}験',
         meaning: b('thí nghiệm', 'experiment')
       },
       {
         id: 'garden',
-        ja: '庭',
+        word: '{庭|にわ}',
         meaning: b('vườn', 'garden')
       },
       {
         id: 'magazine',
-        ja: '雑誌',
+        word: '雑{誌|し}',
         meaning: b('tạp chí', 'magazine')
       },
       {
         id: 'typhoon',
-        ja: '台風',
+        word: '台風',
         meaning: b('bão', 'typhoon')
       },
       {
         id: 'police',
-        ja: '交番',
+        word: '交番',
         meaning: b('bốt cảnh sát', 'police box')
       },
       {
         id: 'scary',
-        ja: '怖い',
+        word: '{怖|こわ}い',
         meaning: b('sợ', 'afraid')
       }
     ]

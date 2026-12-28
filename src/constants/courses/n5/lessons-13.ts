@@ -59,16 +59,16 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{買|か}い{物|もの}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mua sắm, mua hàng',
-        en: 'to shop, to do some shopping'
+        vi: 'mua sắm (nói chung, không nêu món hàng)',
+        en: 'to shop, to do some shopping (in general, without naming what you buy)'
       }
     },
     {
       word: '{食|しょく}{事|じ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ăn cơm, dùng bữa',
-        en: 'to have a meal'
+        vi: 'dùng bữa, ăn cơm (trang trọng hơn ごはんを食べます)',
+        en: 'to have a meal (more formal than ごはんを食べます)'
       }
     },
     {
@@ -83,8 +83,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{大|たい}{変|へん} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'vất vả, khó khăn, khổ',
-        en: 'tough, hard, a lot of trouble'
+        vi: 'vất vả, khổ (công việc, cuộc sống, ...)',
+        en: 'tough, hard (work, life, ...)'
       }
     },
     {
@@ -141,7 +141,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'việc câu cá (～を します: câu cá)',
-        en: 'fishing (～を します: fish)'
+        en: 'fishing (～を します: to fish)'
       }
     },
     {
@@ -149,7 +149,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'ski - môn trượt tuyết (～を します: trượt tuyết)',
-        en: 'skiing (～を します: ski)'
+        en: 'skiing (～を します: to ski)'
       }
     },
     {
@@ -188,8 +188,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '～ごろ',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'khoảng ~ (mốc thời gian: khoảng 3 giờ, khoảng tháng 5)',
-        en: "around ~ (a point in time: around 3 o'clock, around May)"
+        vi: 'khoảng ~ (mốc thời gian: khoảng 3 giờ, khoảng tháng 5, ...)',
+        en: "around ~ (a point in time: around 3 o'clock, around May, ...)"
       }
     },
     {
@@ -212,8 +212,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{定|てい}{食|しょく}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'suất ăn (cơm, món chính, canh)',
-        en: 'set meal (rice, main dish, soup)'
+        vi: 'suất ăn (cơm, món chính, canh, ...)',
+        en: 'set meal (rice, main dish, soup, ...)'
       }
     },
     {
@@ -228,8 +228,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{別|べつ}{々|べつ}に',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'riêng ra, tính riêng từng người',
-        en: 'separately, each person paying for their own'
+        vi: 'riêng, tách riêng ra (tính tiền, gói hàng, ...)',
+        en: 'separately (paying, wrapping, ...)'
       }
     }
   ],
@@ -264,24 +264,24 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: 'ええと',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'À, ừm... (nói lấp chỗ trống khi đang nghĩ)',
-        en: 'Um..., let me see... (filling a pause while thinking)'
+        vi: 'À, ừm... (nói ngập ngừng khi đang nghĩ, tìm từ, cố nhớ lại, ...)',
+        en: 'Um..., er... (hesitating while you think, look for a word, try to remember, ...)'
       }
     },
     {
       word: 'ご{注|ちゅう}{文|もん}は？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/Chị dùng món gì ạ? (注文: việc gọi món)',
-        en: 'What would you like to order? (注文: an order)'
+        vi: 'Anh/Chị dùng món gì ạ? (nhân viên quán ăn hỏi khách. 注文: việc gọi món)',
+        en: 'What would you like to order? (said by restaurant staff to customers. 注文: an order)'
       }
     },
     {
       word: '{少|しょう}{々|しょう}お{待|ま}ちください。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Xin vui lòng đợi một chút. (rất lịch sự, nhân viên nói với khách, học thuộc cả câu)',
-        en: 'Please wait a moment. (very polite, said by staff to customers; learn it as a whole phrase)'
+        vi: 'Xin vui lòng đợi một chút ạ. (câu cố định, rất lịch sự, nhân viên nói với khách)',
+        en: 'Please wait a moment. (a set phrase, very polite, said by staff to customers)'
       }
     },
     {
@@ -322,7 +322,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: 'おなかがすきましたね。{昼|ひる}ごはんを{食|た}べに{行|い}きませんか？',
           meaning: {
-            vi: 'Đói bụng rồi nhỉ. Bạn đi ăn trưa với tôi không?',
+            vi: 'Đói bụng rồi nhỉ. Bạn có muốn đi ăn trưa với tôi không?',
             en: "I'm hungry, aren't you? Would you like to go and have lunch with me?"
           }
         },
@@ -336,7 +336,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ken',
-          ja: 'ええと……。きょうは{牛|ぎゅう}どんが{食|た}べたいです。トムさんは？',
+          ja: 'ええと……。{今日|きょう}は{牛|ぎゅう}どんが{食|た}べたいです。トムさんは？',
           meaning: {
             vi: 'Ừm... Hôm nay tôi muốn ăn cơm thịt bò. Còn Tom?',
             en: 'Um... Today I want to eat a beef bowl. How about you, Tom?'
@@ -378,7 +378,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: '{私|わたし}は{牛|ぎゅう}どんをお{願|ねが}いします。',
           meaning: {
-            vi: 'Còn tôi, cho tôi một bát cơm thịt bò.',
+            vi: 'Còn tôi thì lấy một bát cơm thịt bò.',
             en: 'A beef bowl for me, please.'
           }
         },
@@ -386,8 +386,16 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'staff',
           ja: 'はい。{少|しょう}{々|しょう}お{待|ま}ちください。',
           meaning: {
-            vi: 'Vâng. Xin vui lòng đợi một chút.',
+            vi: 'Vâng. Xin vui lòng đợi một chút ạ.',
             en: 'Certainly. Please wait a moment.'
+          }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'ごちそうさまでした。',
+          meaning: {
+            vi: 'Cảm ơn chị, bữa ăn ngon lắm ạ.',
+            en: 'Thank you, that was delicious.'
           }
         },
         {
@@ -402,7 +410,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: 'すみません、{別|べつ}{々|べつ}にお{願|ねが}いします。',
           meaning: {
-            vi: 'Xin lỗi, nhờ chị tính riêng ra cho ạ.',
+            vi: 'Chị ơi, chị tính riêng giúp chúng tôi nhé.',
             en: 'Excuse me, could we pay separately, please?'
           }
         },
@@ -410,8 +418,16 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'staff',
           ja: 'はい。すき{焼|や}き{定|てい}{食|しょく}は{１,２００|せんにひゃく}{円|えん}、{牛|ぎゅう}どんは{７５０|ななひゃくごじゅう}{円|えん}です。',
           meaning: {
-            vi: 'Vâng. Suất sukiyaki 1.200 yên, cơm thịt bò 750 yên.',
+            vi: 'Vâng. Suất sukiyaki 1.200 yên, cơm thịt bò 750 yên ạ.',
             en: 'Certainly. The sukiyaki set meal is 1,200 yen, and the beef bowl is 750 yen.'
+          }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'はい、{７５０|ななひゃくごじゅう}{円|えん}です。',
+          meaning: {
+            vi: 'Vâng, tôi gửi chị 750 yên ạ.',
+            en: 'Here you are, 750 yen.'
           }
         }
       ]
@@ -455,23 +471,39 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'yuki',
           ja: 'いいですね。{私|わたし}もどこか{行|い}きたいです。',
           meaning: {
-            vi: 'Hay quá. Tôi cũng muốn đi đâu đó.',
-            en: 'That sounds nice. I want to go somewhere too.'
+            vi: 'Hay quá nhỉ. Tôi cũng muốn đi đâu đó.',
+            en: 'How nice. I want to go somewhere too.'
           }
         },
         {
           speakerId: 'tom',
           ja: 'いっしょに{行|い}きませんか？',
           meaning: {
-            vi: 'Bạn đi cùng không?',
+            vi: 'Bạn có muốn đi cùng không?',
             en: 'Would you like to come with us?'
+          }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'ええ、{行|い}きたいです。',
+          meaning: {
+            vi: 'Ừ, tôi muốn đi.',
+            en: "Yes, I'd like to."
+          }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'じゃ、{日|にち}{曜|よう}{日|び}の{朝|あさ}{６|ろく}{時|じ}に{駅|えき}で{会|あ}いましょう。',
+          meaning: {
+            vi: 'Vậy 6 giờ sáng chủ nhật mình gặp nhau ở ga nhé.',
+            en: "Then let's meet at the station at 6 on Sunday morning."
           }
         },
         {
           speakerId: 'yuki',
           ja: 'ええ、そうしましょう。',
           meaning: {
-            vi: 'Ừ, vậy mình đi cùng nhau nhé.',
+            vi: 'Ừ, vậy đi.',
             en: "Yes, let's do that."
           }
         }
@@ -524,8 +556,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'lin',
           ja: 'いいですね。{行|い}きましょう。',
           meaning: {
-            vi: 'Hay quá. Đi thôi.',
-            en: "That sounds nice. Let's go."
+            vi: 'Hay đấy. Mình đi nhé.',
+            en: "Sounds good. Let's go."
           }
         }
       ]
@@ -538,46 +570,46 @@ export const n5Lesson13: Lesson<Bilingual> = {
       },
       speakers: [
         {
-          id: 'lin',
-          name: 'リン',
+          id: 'sato',
+          name: '佐藤',
           gender: 'female'
         },
         {
-          id: 'ken',
-          name: 'ケン',
+          id: 'miller',
+          name: 'ミラー',
           gender: 'male'
         }
       ],
       lines: [
         {
-          speakerId: 'lin',
-          ja: 'きょうは{何|なに}もしたくないです。{疲|つか}れました。',
+          speakerId: 'sato',
+          ja: '{今日|きょう}は{何|なに}もしたくないです。{疲|つか}れました。',
           meaning: {
-            vi: 'Hôm nay chẳng muốn làm gì cả. Mệt rồi.',
+            vi: 'Hôm nay tôi chẳng muốn làm gì cả. Mệt rồi.',
             en: "I don't want to do anything today. I'm tired."
           }
         },
         {
-          speakerId: 'ken',
+          speakerId: 'miller',
           ja: 'そうですね。{会|かい}{議|ぎ}は{大|たい}{変|へん}でしたね。',
           meaning: {
-            vi: 'Ừ. Cuộc họp vất vả thật.',
-            en: "Yeah. That meeting was tough, wasn't it?"
+            vi: 'Vâng, cuộc họp mệt thật.',
+            en: "Yes, the meeting was tough, wasn't it?"
           }
         },
         {
-          speakerId: 'lin',
+          speakerId: 'sato',
           ja: 'のどが{渇|かわ}きました。{何|なに}か{飲|の}みたいです。',
           meaning: {
-            vi: 'Khát rồi. Muốn uống thứ gì đó.',
+            vi: 'Tôi khát rồi, muốn uống thứ gì đó.',
             en: "I'm thirsty. I want to drink something."
           }
         },
         {
-          speakerId: 'ken',
+          speakerId: 'miller',
           ja: 'じゃ、{喫|きっ}{茶|さ}{店|てん}へ{行|い}きましょう。',
           meaning: {
-            vi: 'Vậy ra quán cà phê đi.',
+            vi: 'Vậy mình ra quán cà phê đi.',
             en: "Then let's go to a café."
           }
         }
@@ -614,7 +646,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: 'ですか？',
           distractors: ['{欲|ほ}しく', '{欲|ほ}しかった', '{欲|ほ}しくない'],
           meaning: {
-            vi: 'Bây giờ anh/chị muốn có gì nhất?',
+            vi: 'Bây giờ bạn muốn có gì nhất?',
             en: 'What do you want most right now?'
           }
         },
@@ -624,18 +656,18 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{欲|ほ}しいです', '{欲|ほ}しいじゃありません', '{欲|ほ}しくなかったです'],
           meaning: {
-            vi: 'Anh/Chị có muốn có con không? - Không, tôi không muốn.',
+            vi: 'Bạn có muốn có con không? - Không, tôi không muốn.',
             en: "Do you want children? - No, I don't."
           }
         }
       ],
       title: {
-        vi: 'Muốn có (欲しい)',
-        en: 'Wanting something (欲しい)'
+        vi: 'Muốn có gì ({欲|ほ}しい)',
+        en: 'Wanting something ({欲|ほ}しい)'
       },
       explanation: {
-        vi: 'Muốn có vật gì hay có ai (bạn bè, con cái) thì dùng N が {欲|ほ}しい, trợ từ là が, không dùng を, còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.',
-        en: 'To say that you want a thing or a person (friends, children), use N が {欲|ほ}しい. The particle is が, not を. To say that you want to do something, use V-たい (point 2). {欲|ほ}しい conjugates like an い-adjective: "do not want" is {欲|ほ}しくないです. It is normally used about yourself or to ask the listener, not to say what a third person wants.'
+        vi: 'Muốn có vật gì hay có ai (bạn bè, con cái, ...) thì dùng N が {欲|ほ}しい. Trợ từ là が, không dùng を. Còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng để nói mong muốn của mình hoặc hỏi người nghe, không dùng để nói mong muốn của người thứ ba.',
+        en: 'To say that you want a thing or a person (friends, children, ...), use N が {欲|ほ}しい. The particle is が, not を. To say that you want to do something, use V-たい (point 2). {欲|ほ}しい conjugates like an い-adjective: "do not want" is {欲|ほ}しくないです. It is normally used about yourself or to ask the listener, not to say what a third person wants.'
       },
 
       examples: [
@@ -680,10 +712,10 @@ export const n5Lesson13: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{子|こ}どもが{欲|ほ}しいですか？',
+            ja: '{新|あたら}しいカメラが{欲|ほ}しいですか？',
             meaning: {
-              vi: 'Anh có muốn có con không?',
-              en: 'Do you want children?'
+              vi: 'Anh có muốn một chiếc máy ảnh mới không?',
+              en: 'Do you want a new camera?'
             },
 
             dialogueGroup: 'qa-13-1-2',
@@ -719,7 +751,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           }
         },
         {
-          ja: 'きょうはどこへも{行|い}きたくないです。',
+          ja: '{今日|きょう}はどこへも{行|い}きたくないです。',
           meaning: {
             vi: 'Hôm nay tôi không muốn đi đâu cả.',
             en: "I don't want to go anywhere today."
@@ -743,7 +775,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: 'です。',
           distractors: ['したい', 'したかった', 'しないたい'],
           meaning: {
-            vi: 'Mệt nên tôi không muốn làm gì cả.',
+            vi: 'Tôi mệt nên không muốn làm gì cả.',
             en: "I'm tired, so I don't want to do anything."
           }
         },
@@ -753,17 +785,17 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: 'ですか？',
           distractors: ['{買|か}うたい', '{買|か}いたくない', '{買|か}いました'],
           meaning: {
-            vi: 'Anh/Chị muốn mua gì ở Kobe?',
+            vi: 'Bạn muốn mua gì ở Kobe?',
             en: 'What do you want to buy in Kobe?'
           }
         }
       ],
       title: {
-        vi: 'Muốn làm (〜たい)',
+        vi: 'Muốn làm gì (〜たい)',
         en: 'Wanting to do something (〜たい)'
       },
       explanation: {
-        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng cho bản thân hoặc hỏi người đối diện.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói 〜ませんか (bài 6) hoặc いかがですか (bài 8): コーヒーを {飲|の}みませんか.',
+        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng để nói mong muốn của mình hoặc hỏi người nghe.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói 〜ませんか (bài 6) hoặc いかがですか (bài 8): コーヒーを {飲|の}みませんか.',
         en: 'Drop ます and add たい to say that you want to do something. The object can take を or が. It conjugates like an い-adjective: {食|た}べたいです (want to eat) → {食|た}べたくないです (do not want to eat). Use it about yourself or to ask the listener.\nWhen you invite someone or offer something, do not ask 〜たいですか or {欲|ほ}しいですか. Say 〜ませんか (lesson 6) or いかがですか (lesson 8): コーヒーを {飲|の}みませんか.'
       },
 
@@ -785,7 +817,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
         {
           ja: '{疲|つか}れましたから、{何|なに}もしたくないです。',
           meaning: {
-            vi: 'Mệt nên tôi không muốn làm gì cả.',
+            vi: 'Tôi mệt nên không muốn làm gì cả.',
             en: "I'm tired, so I don't want to do anything."
           }
         }
@@ -856,20 +888,20 @@ export const n5Lesson13: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{日|に}{本|ほん}へ{美|び}{術|じゅつ}の{勉|べん}{強|きょう}',
-          answer: 'に',
-          after: '{来|き}ました。',
-          distractors: ['で', 'を', 'へ'],
+          before: '{日|に}{本|ほん}',
+          answer: 'へ',
+          after: '{美|び}{術|じゅつ}の{勉|べん}{強|きょう}に{来|き}ました。',
+          distractors: ['を', 'で', 'が'],
           meaning: {
             vi: 'Tôi đến Nhật để học mỹ thuật.',
             en: 'I came to Japan to study art.'
           }
         },
         {
-          before: 'デパートへ{靴|くつ}を{買|か}い',
-          answer: 'に',
-          after: '{行|い}きます。',
-          distractors: ['で', 'を', 'へ'],
+          before: 'デパートへ{靴|くつ}を',
+          answer: '{買|か}い',
+          after: 'に{行|い}きます。',
+          distractors: ['{買|か}います', '{買|か}う', '{買|か}いました'],
           meaning: {
             vi: 'Tôi đi cửa hàng bách hóa để mua giày.',
             en: "I'm going to the department store to buy shoes."
@@ -881,8 +913,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Going somewhere to do something (〜に)'
       },
       explanation: {
-        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem, đi nghe sự kiện đó.\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
-        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With 〜します words ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see or hear that event.\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
+        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
+        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With 〜します words ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
       },
 
       examples: [
@@ -964,14 +996,14 @@ export const n5Lesson13: Lesson<Bilingual> = {
         {
           ja: '{日|にち}{曜|よう}{日|び}どこか{行|い}きましたか？',
           meaning: {
-            vi: 'Chủ nhật bạn có đi đâu không?',
+            vi: 'Hôm chủ nhật bạn có đi đâu không?',
             en: 'Did you go anywhere on Sunday?'
           }
         },
         {
           ja: 'はい、デパートへ{行|い}きました。',
           meaning: {
-            vi: 'Có, tôi đã đi cửa hàng bách hóa. (trả lời câu "Chủ nhật bạn có đi đâu không?")',
+            vi: 'Có, tôi đã đi cửa hàng bách hóa. (trả lời câu "Hôm chủ nhật bạn có đi đâu không?")',
             en: 'Yes, I went to a department store. (answer to "Did you go anywhere on Sunday?")'
           }
         }
@@ -984,7 +1016,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: '{飲|の}みたいです。',
           distractors: ['{何|なに}', '{何|なに}も', 'どこか'],
           meaning: {
-            vi: 'Khát nên tôi muốn uống thứ gì đó.',
+            vi: 'Tôi khát nên muốn uống thứ gì đó.',
             en: "I'm thirsty, so I want to drink something."
           }
         },
@@ -994,7 +1026,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           after: '{行|い}きましたか？',
           distractors: ['どこ', 'どこも', '{何|なに}か'],
           meaning: {
-            vi: 'Nghỉ đông anh/chị có đi đâu không?',
+            vi: 'Nghỉ đông bạn có đi đâu không?',
             en: 'Did you go anywhere during winter break?'
           }
         },
@@ -1005,24 +1037,24 @@ export const n5Lesson13: Lesson<Bilingual> = {
           distractors: ['{何|なに}か', '{何|なに}', 'どこも'],
           meaning: {
             vi: 'Bạn có ăn gì không? - Không, tôi không muốn ăn gì cả.',
-            en: "Will you eat something? - No, I don't want to eat anything."
+            en: "Will you have something to eat? - No, I don't want to eat anything."
           }
         }
       ],
       title: {
-        vi: 'Nơi nào đó / thứ gì đó',
-        en: 'Somewhere / something (どこか / 何か)'
+        vi: 'Nơi nào đó, thứ gì đó (どこか / {何|なに}か)',
+        en: 'Somewhere, something (どこか / {何|なに}か)'
       },
       explanation: {
         vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", nên phải trả lời bằng tên một nơi.',
-        en: 'どこか means "somewhere" and {何|なに}か means "something", when you do not say exactly where or what. The particles へ and を are usually left out after them.\nどこか {行|い}きましたか asks "did you go anywhere?", so the answer is はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (yes) or いいえ、どこへも {行|い}きませんでした (no, I didn\'t go anywhere). どこへ {行|い}きましたか asks "where did you go?", so you must answer with the name of a place.'
+        en: 'どこか means "somewhere" and {何|なに}か means "something", when you do not say exactly where or what. The particles へ and を are usually left out after them. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nどこか {行|い}きましたか asks "did you go anywhere?", so the answer is はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (yes) or いいえ、どこへも {行|い}きませんでした (no, I didn\'t go anywhere). どこへ {行|い}きましたか asks "where did you go?", so you must answer with the name of a place.'
       },
 
       examples: [
         {
           ja: 'のどが{渇|かわ}きましたから、{何|なに}か{飲|の}みたいです。',
           meaning: {
-            vi: 'Khát nên tôi muốn uống thứ gì đó.',
+            vi: 'Tôi khát nên muốn uống thứ gì đó.',
             en: "I'm thirsty, so I want to drink something."
           }
         }
@@ -1081,13 +1113,13 @@ export const n5Lesson13: Lesson<Bilingual> = {
           }
         },
         {
-          before: '',
-          answer: 'ご',
-          after: '{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？',
-          distractors: ['お', 'の', 'も'],
+          before: '{私|わたし}の',
+          answer: '{家|か}{族|ぞく}',
+          after: 'は{５|ご}{人|にん}です。',
+          distractors: ['ご{家|か}{族|ぞく}', 'お{家|か}{族|ぞく}', 'ご{両|りょう}{親|しん}'],
           meaning: {
-            vi: 'Gia đình anh/chị có khỏe không ạ?',
-            en: 'How is your family? (polite)'
+            vi: 'Gia đình tôi có 5 người.',
+            en: 'There are five people in my family.'
           }
         },
         {
@@ -1102,8 +1134,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tiền tố lịch sự (ご～)',
-        en: 'Polite prefix (ご～)'
+        vi: 'Tiền tố lịch sự ご',
+        en: 'Polite prefix ご'
       },
       explanation: {
         vi: 'Gắn ご trước một số từ để nói lịch sự về người nghe hoặc những gì của họ: ご{注|ちゅう}{文|もん} (món anh/chị gọi), ご{家|か}{族|ぞく} (gia đình anh/chị). Có từ lại dùng お: お{国|くに}, お{仕|し}{事|ごと}. Từ nào đi với ご hay お thì học theo từng từ, và không dùng khi nói về tên, gia đình, công việc của chính mình. Những từ luôn có sẵn お hay ご như お{茶|ちゃ}, お{金|かね}, ごはん thì ai cũng dùng được.',

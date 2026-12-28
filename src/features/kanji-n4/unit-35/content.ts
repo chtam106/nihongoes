@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit35Scene<T = string> = {
   id: 'marry' | 'change' | 'press';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit35Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   harborCaption: T;
   harborNote: T;
   scenesCaption: T;
@@ -180,7 +186,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'あの__{橋|はし}__を{渡|わた}れば、どこへ{行|い}けますか？',
       meaning: b(
         'Qua cây cầu kia thì đi được đến đâu hả anh?',
@@ -188,7 +194,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('運転手'),
       ja: '__{向|む}こう__の__{島|しま}__へ{行|い}けますよ。',
       meaning: b(
         'Đi được đến hòn đảo bên kia đấy chị.',
@@ -207,12 +213,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{日|に}{本|ほん}の__{生|せい}{活|かつ}__はどうですか？',
       meaning: b('Cuộc sống ở Nhật thế nào anh?', 'How is life in Japan?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '{楽|たの}しいです。でも、おふろの__お{湯|ゆ}__が__{熱|あつ}くて__、なかなか{入|はい}れません。',
       meaning: b(
         'Vui lắm. Nhưng nước trong bồn tắm nóng quá, mãi tôi không vào được.',
@@ -222,15 +228,15 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '__{近|きん}{所|じょ}__に、{静|しず}かに{勉|べん}{強|きょう}できる__{所|ところ}__がありますか？',
       meaning: b(
-        'Gần nhà anh có chỗ nào yên tĩnh để học không?',
+        'Gần nhà bạn có chỗ nào yên tĩnh để học không?',
         'Is there anywhere in your neighborhood to study quietly?'
       )
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'ええ。{駅|えき}の{前|まえ}の{図|と}{書|しょ}{館|かん}がいいですよ。',
       meaning: b(
         'Có chứ. Thư viện trước ga hay đấy.',
@@ -372,12 +378,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('学生'),
       ja: '__{昔|むかし}__、ここに{何|なに}がありましたか？',
-      meaning: b('Ngày xưa ở đây có gì vậy anh?', 'What was here in the old days?')
+      meaning: b('Ngày xưa ở đây có gì vậy bác?', 'What was here in the old days?')
     },
     {
-      speaker: 'B',
+      speaker: man('大家'),
       ja: '{映|えい}{画|が}{館|かん}がありました。{町|まち}はずいぶん__{変|か}わりました__。',
       meaning: b(
         'Có một rạp chiếu phim. Thị trấn thay đổi khá nhiều rồi.',
@@ -396,12 +402,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('渡辺'),
       ja: '{来|らい}{月|げつ}、__{結|けっ}{婚|こん}する__んです。',
       meaning: b('Tháng sau tôi kết hôn anh ạ.', "I'm getting married next month.")
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'おめでとうございます。',
       meaning: b('Chúc mừng chị.', 'Congratulations!')
     }
@@ -417,7 +423,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'コピーしたいんですが、どうすればいいですか？',
       meaning: b(
         'Tôi muốn photocopy thì phải làm thế nào anh?',
@@ -425,7 +431,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'まず、{番|ばん}{号|ごう}を__{入|にゅう}{力|りょく}して__、{次|つぎ}に、このボタンを__{押|お}して__ください。',
       meaning: b(
         'Đầu tiên chị nhập mã số, sau đó bấm nút này nhé.',
@@ -441,7 +447,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: '{部|ぶ}{長|ちょう}と{話|はな}す__{機|き}{会|かい}__がありますか？',
       meaning: b(
         'Anh có dịp nói chuyện với trưởng phòng không?',
@@ -449,7 +455,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ。{毎|まい}{朝|あさ}、__{受|うけ}{付|つけ}__の{前|まえ}で{会|あ}いますから。',
       meaning: b(
         'Có, vì sáng nào chúng tôi cũng gặp nhau ở trước quầy lễ tân.',
@@ -974,6 +980,24 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit35Content: Unit35Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '{港|みなと}',
+        meaning: b('bến cảng', 'harbor')
+      },
+      {
+        word: '{橋|はし}',
+        meaning: b('cây cầu', 'bridge')
+      },
+      {
+        word: '{島|しま}',
+        meaning: b('hòn đảo', 'island')
+      },
+      {
+        word: '{葉|は}',
+        meaning: b('lá cây', 'leaf')
+      }
+    ],
     harborCaption: b('Bến cảng, cây cầu và hòn đảo', 'A harbor, a bridge and an island'),
     harborNote: b(
       'Tàu đậu ở bến cảng (港). Qua cầu (橋) là đến hòn đảo (島) ở phía bên kia (向こう). Cái cây bên phải có nhiều lá (葉).',
@@ -986,17 +1010,17 @@ const unit35Content: Unit35Content<Bilingual> = {
     scenes: [
       {
         id: 'marry',
-        ja: '結婚します',
+        word: '{結|けっ}{婚|こん}します',
         meaning: b('kết hôn', 'to get married')
       },
       {
         id: 'change',
-        ja: '変わります',
+        word: '{変|か}わります',
         meaning: b('thay đổi', 'to change')
       },
       {
         id: 'press',
-        ja: '押します',
+        word: '{押|お}します',
         meaning: b('ấn, bấm', 'to press')
       }
     ]

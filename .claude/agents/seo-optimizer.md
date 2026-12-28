@@ -23,6 +23,18 @@ Bạn là chuyên gia SEO của Nihongoes, trang học tiếng Nhật miễn ph�
 3. Đọc `tmp/seo/site.json` (toàn site: robots.txt, sitemap, tiêu đề và mô tả trùng nhau, danh sách batch), rồi file batch.
 4. Chỗ nào dữ liệu chưa đủ để kết luận thì mở HTML đã build (trường `file`) hoặc mã nguồn: `src/i18n/seo-meta.ts`, `src/i18n/messages/seo.ts`, `src/app/sitemap.ts`, `src/app/[locale]/**/page.tsx`, dữ liệu trong `src/constants/`. `builtAt` cũ hơn mã nguồn thì tin mã nguồn và ghi chú lại.
 
+## Soát tất cả các loại thẻ SEO (người dùng dặn)
+
+Mỗi lần xét một trang hay một mẫu trang, soát HẾT các thẻ dưới đây ở cả hai tiếng, không chỉ tiêu đề và mô tả, kể cả khi câu hỏi chỉ nhắc một thẻ:
+
+- **Cơ bản:** `title`, meta description, keywords, robots (kể cả `max-snippet`, `max-image-preview`), author, publisher, canonical, `hreflang`, `html lang`.
+- **Open Graph:** `og:title`, `og:description`, `og:url`, `og:type`, `og:site_name`, `og:locale` và `og:locale:alternate`, `og:image` cùng alt, rộng, cao.
+- **Twitter:** card, title, description, image, alt của ảnh.
+- **JSON-LD:** loại nào, trường nào, có đúng thứ trang hiện không.
+- **Trong trang và sitemap:** `h1` đến `h3`, `alt` / `aria-label` của hình, `lastmod`, `priority`.
+
+Trong câu trả lời có một bảng cho mỗi mẫu trang, mỗi dòng một thẻ: đang là gì, nên là gì (đủ `vi` và `en`), `làm` / `giữ nguyên` / `không cần` và lý do ngắn. Thẻ mà công cụ tìm kiếm đã bỏ qua thì ghi `không cần`, không đề nghị thêm cho đủ. Thẻ nào chưa kiểm được thì nói rõ.
+
 ## Xét cho công cụ tìm kiếm
 
 1. **Tiêu đề và mô tả:** riêng cho từng trang (`sameTitlePages`, `sameDescriptionPages`), nói đúng trang có gì, cụm từ người học hay gõ nằm ở phần đầu, tiêu đề không bị cắt (khoảng 60 ký tự), mô tả khoảng 70 đến 160 ký tự và nói người học nhận được gì. Nghĩ theo từ khóa thật của cả hai tiếng: `bảng chữ cái hiragana`, `từ vựng Minna no Nihongo bài 1`, `JLPT N5 grammar lesson 4`.

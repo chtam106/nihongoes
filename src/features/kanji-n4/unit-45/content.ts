@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -22,11 +23,13 @@ export type Unit45Scene = 'score' | 'papers' | 'pay' | 'rent' | 'price' | 'work'
 /** What the opening picture says. */
 export type Unit45Picture<T = string> = {
   windyCaption: T;
+  /** The words of the drawing, listed under it. */
+  words: { word: string; meaning: T }[];
   windyNote: T;
   scenesCaption: T;
   scenes: {
     id: Unit45Scene;
-    ja: string;
+    word: string;
     meaning: T;
   }[];
 };
@@ -144,12 +147,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('リン'),
       ja: '{試|し}{験|けん}の__{点|てん}__はどうでしたか？',
-      meaning: b('Điểm thi của anh thế nào?', 'How was your test score?')
+      meaning: b('Điểm thi của bạn thế nào?', 'How was your test score?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '{前|まえ}の{試|し}{験|けん}より__{１０点|じゅってん}__{高|たか}かったです。',
       meaning: b('Cao hơn kỳ thi trước 10 điểm.', 'It was 10 points higher than last time.')
     }
@@ -165,17 +168,17 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: '{発|はっ}{表|ぴょう}は__{以|い}{上|じょう}です__。{質|しつ}{問|もん}がありますか？',
       meaning: b(
-        'Bài phát biểu của tôi xin hết. Anh có câu hỏi nào không?',
+        'Bài phát biểu của tôi xin hết. Bạn có câu hỏi nào không?',
         'That is all for my presentation. Do you have any questions?'
       )
     },
     {
-      speaker: 'B',
+      speaker: man('学生'),
       ja: 'はい。その__{資|し}{料|りょう}__はどこで{見|み}つけましたか？',
-      meaning: b('Có. Chị tìm thấy tài liệu đó ở đâu?', 'Yes. Where did you find that material?')
+      meaning: b('Có. Bạn tìm thấy tài liệu đó ở đâu?', 'Yes. Where did you find that material?')
     }
   ],
   [
@@ -189,7 +192,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '__{家|や}{賃|ちん}__が{上|あ}がる__{場|ば}{合|あい}__は、{早|はや}く__{知|し}らせて__ください。',
       meaning: b(
         'Trường hợp tiền thuê nhà tăng thì anh báo sớm cho tôi nhé.',
@@ -197,7 +200,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('大家'),
       ja: 'わかりました。{来|らい}{月|げつ}までに__{知|し}らせます__。',
       meaning: b(
         'Vâng, chậm nhất là tháng sau tôi sẽ báo.',
@@ -307,7 +310,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: '{野|や}{菜|さい}の__{値|ね}{段|だん}__がずいぶん{上|あ}がりましたね。',
       meaning: b(
         'Giá rau tăng nhiều quá nhỉ.',
@@ -315,10 +318,10 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'ええ。{雨|あめ}が{降|ふ}らなかったので、{先|せん}{月|げつ}の{２|に}{倍|ばい}になりました。',
       meaning: b(
-        'Vâng. Vì trời không mưa nên giá gấp đôi tháng trước.',
+        'Vâng ạ. Vì trời không mưa nên giá gấp đôi tháng trước.',
         "Yes. There was no rain, so they are twice last month's."
       )
     }
@@ -334,7 +337,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マイ'),
       ja: '__{風|かぜ}__が{強|つよ}いので、{今|こん}{夜|や}の{花|はな}{火|び}は__{中|ちゅう}{止|し}__です。',
       meaning: b(
         'Vì gió mạnh nên buổi bắn pháo hoa tối nay bị hủy.',
@@ -342,7 +345,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'それは__{残|ざん}{念|ねん}です__ね。とても{楽|たの}しみにしていたのに。',
       meaning: b(
         'Tiếc quá nhỉ. Vậy mà tôi đã rất mong đợi.',
@@ -361,7 +364,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{頭|あたま}が{痛|いた}いんですが、{仕|し}{事|ごと}がまだ{残|のこ}っているんです。',
       meaning: b(
         'Tôi bị đau đầu, nhưng công việc vẫn còn.',
@@ -369,7 +372,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '__{無|む}{理|り}に____{働|はたら}かない__ほうがいいですよ。{早|はや}く{帰|かえ}って{休|やす}んでください。',
       meaning: b(
         'Chị không nên cố làm đâu. Chị về sớm nghỉ đi.',
@@ -379,12 +382,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'あの{家|いえ}から{火|ひ}が{出|で}ています！',
       meaning: b('Có lửa bốc ra từ ngôi nhà kia!', 'There are flames coming from that house!')
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: '{火|か}{事|じ}です。すぐ__{１１９|ひゃくじゅうきゅう}{番|ばん}__に{電|でん}{話|わ}しましょう。',
       meaning: b('Cháy rồi. Gọi ngay 119 thôi.', "It's a fire. Let's call 119 right away.")
     }
@@ -857,6 +860,20 @@ const unit45Content: Unit45Content<Bilingual> = {
       'Buổi bắn pháo hoa bị hủy vì gió mạnh',
       'The fireworks are off because of the wind'
     ),
+    words: [
+      {
+        word: '花火大会',
+        meaning: b('hội bắn pháo hoa', 'fireworks festival')
+      },
+      {
+        word: '中止',
+        meaning: b('hủy, không tổ chức nữa', 'called off')
+      },
+      {
+        word: '{風|かぜ}',
+        meaning: b('gió', 'wind')
+      }
+    ],
     windyNote: b(
       'Tấm biển ghi 花火大会 (hội bắn pháo hoa) và 中止: hôm nay không bắn nữa. Gió (風) thổi cong cả cây, còn hai người đến xem thì thấy thật đáng tiếc (残念).',
       'The board says 花火大会 (fireworks festival) and 中止: it is called off. The wind (風) is bending the trees, and the two people who came to watch think it is a pity (残念).'
@@ -865,32 +882,32 @@ const unit45Content: Unit45Content<Bilingual> = {
     scenes: [
       {
         id: 'score',
-        ja: '点',
+        word: '{点|てん}',
         meaning: b('điểm số', 'score')
       },
       {
         id: 'papers',
-        ja: '資料',
+        word: '{資|し}料',
         meaning: b('tài liệu', 'documents')
       },
       {
         id: 'work',
-        ja: '働きます',
+        word: '{働|はたら}きます',
         meaning: b('làm việc', 'to work')
       },
       {
         id: 'pay',
-        ja: '給料',
+        word: '{給|きゅう}料',
         meaning: b('tiền lương', 'salary')
       },
       {
         id: 'rent',
-        ja: '家賃',
+        word: '家{賃|ちん}',
         meaning: b('tiền thuê nhà', 'rent')
       },
       {
         id: 'price',
-        ja: '値段',
+        word: '{値|ね}{段|だん}',
         meaning: b('giá tiền', 'price')
       }
     ]

@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -18,6 +19,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit40Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   partyCaption: T;
   partyNote: T;
   scenesCaption: T;
@@ -28,7 +34,7 @@ export type Unit40Content<T = string> = UnitContent<T> & { picture: Unit40Pictur
 
 export type Unit40Scene<T = string> = {
   id: 'shoes' | 'present' | 'count' | 'left';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -172,7 +178,7 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{土|ど}{曜|よう}{日|び}の__{忘|ぼう}{年|ねん}{会|かい}__、{行|い}けますか？',
       meaning: b(
         'Anh có đi được tiệc tất niên hôm thứ bảy không?',
@@ -180,7 +186,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'すみません。その{日|ひ}はちょっと__{都|つ}{合|ごう}__が{悪|わる}いんです。',
       meaning: b('Xin lỗi chị. Hôm đó tôi hơi kẹt.', "I'm sorry, that day isn't good for me.")
     }
@@ -205,12 +211,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'その__{靴|くつ}__、{新|あたら}しいですね。',
       meaning: b('Đôi giày đó mới nhỉ.', 'Those shoes are new, right?')
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ。あした、{会|かい}{議|ぎ}で__{発|はっ}{表|ぴょう}する__んです。',
       meaning: b(
         'Vâng. Ngày mai tôi thuyết trình trong cuộc họp.',
@@ -229,12 +235,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '__{二|に}{次|じ}{会|かい}__はどこでしますか？',
       meaning: b('Tăng hai ở đâu vậy anh?', 'Where is the after-party?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: '{駅|えき}の{近|ちか}くのカラオケです。',
       meaning: b('Ở quán karaoke gần ga.', 'At a karaoke place near the station.')
     }
@@ -346,12 +352,12 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'ビールは__{何|なん}{本|ぼん}____{残|のこ}って__いますか？',
       meaning: b('Còn mấy chai bia vậy anh?', 'How many bottles of beer are left?')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '__{数|かぞ}えて__みます。……{５|ご}{本|ほん}です。',
       meaning: b('Để tôi đếm thử. ... Năm chai.', 'Let me count them. ... There are five.')
     }
@@ -367,7 +373,7 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('社員'),
       ja: '{息|むす}{子|こ}がアメリカへ{留|りゅう}{学|がく}するので、__{心|しん}{配|ぱい}__です。',
       meaning: b(
         'Con trai tôi sắp đi du học ở Mỹ nên tôi lo lắm.',
@@ -375,7 +381,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: '__{若|わか}い__とき、{外|がい}{国|こく}に{住|す}むのはいい{経|けい}{験|けん}ですよ。',
       meaning: b(
         'Lúc còn trẻ mà được sống ở nước ngoài là kinh nghiệm tốt đấy chị.',
@@ -909,6 +915,12 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit40Content: Unit40Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '忘年会',
+        meaning: b('tiệc cuối năm, tiệc tất niên', 'year-end party')
+      }
+    ],
     partyCaption: b('Tiệc cuối năm của công ty', "A company's year-end party"),
     partyNote: b(
       'Tấm biển ghi 忘年会 (tiệc cuối năm). Trên bàn có mấy chai bia, đếm bằng 本. Mọi người cởi giày (靴) trước khi lên sàn.',
@@ -921,22 +933,22 @@ const unit40Content: Unit40Content<Bilingual> = {
     scenes: [
       {
         id: 'shoes',
-        ja: '靴',
+        word: '{靴|くつ}',
         meaning: b('giày', 'shoes')
       },
       {
         id: 'present',
-        ja: '発表します',
+        word: '{発|はっ}{表|ぴょう}します',
         meaning: b('thuyết trình', 'to present')
       },
       {
         id: 'count',
-        ja: '数えます',
+        word: '{数|かぞ}えます',
         meaning: b('đếm', 'to count')
       },
       {
         id: 'left',
-        ja: '残ります',
+        word: '{残|のこ}ります',
         meaning: b('còn lại', 'to be left')
       }
     ]

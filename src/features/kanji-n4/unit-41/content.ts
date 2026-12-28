@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -20,11 +21,13 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 /** What the opening picture says. */
 export type Unit41Picture<T = string> = {
   occasionsCaption: T;
-  occasions: { id: 'wedding' | 'hospital' | 'trip'; ja: string; meaning: T }[];
+  occasions: { id: 'wedding' | 'hospital' | 'trip'; word: string; meaning: T }[];
+  /** The words of the drawing, listed under it. */
+  words: { word: string; meaning: T }[];
   familyCaption: T;
   familyNote: T;
   giftsCaption: T;
-  gifts: { id: 'book' | 'postcard' | 'gloves' | 'socks'; ja: string; meaning: T }[];
+  gifts: { id: 'book' | 'postcard' | 'gloves' | 'socks'; word: string; meaning: T }[];
 };
 
 export type Unit41Content<T = string> = UnitContent<T> & { picture: Unit41Picture<T> };
@@ -176,12 +179,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('部長'),
       ja: '{来|らい}{月|げつ}、__{娘|むすめ}__が{結|けっ}{婚|こん}するんです。',
       meaning: b('Tháng sau con gái tôi kết hôn.', 'My daughter is getting married next month.')
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: 'おめでとうございます。__お{祝|いわ}い__は{何|なに}がいいですか？',
       meaning: b(
         'Chúc mừng chị. Chị thích quà mừng là gì?',
@@ -209,12 +212,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: 'すてきな__{手|て}{袋|ぶくろ}__ですね。',
       meaning: b('Găng tay đẹp nhỉ.', 'Those are nice gloves.')
     },
     {
-      speaker: 'B',
+      speaker: person('ワット'),
       ja: 'ありがとうございます。{妻|つま}が{誕|たん}{生|じょう}{日|び}にくれたんです。',
       meaning: b(
         'Cảm ơn chị. Vợ tôi tặng hôm sinh nhật đấy.',
@@ -329,7 +332,7 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: '{先|せん}{生|せい}、__{作|さく}{文|ぶん}__を{書|か}いたんですが、__{直|なお}して__いただけませんか？',
       meaning: b(
         'Thưa thầy, em viết bài tập làm văn rồi, thầy sửa giúp em được không ạ?',
@@ -337,7 +340,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: 'いいですよ。あした{返|かえ}します。',
       meaning: b('Được chứ. Ngày mai thầy trả lại.', "Sure. I'll give it back tomorrow.")
     }
@@ -353,15 +356,15 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: '__{宿|しゅく}{題|だい}__はもう{終|お}わりましたか？',
-      meaning: b('Anh làm xong bài tập về nhà chưa?', 'Have you finished your homework yet?')
+      meaning: b('Bạn làm xong bài tập về nhà chưa?', 'Have you finished your homework yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: 'いいえ、まだです。{漢|かん}{字|じ}を{覚|おぼ}えるいい__{方|ほう}{法|ほう}__はありませんか？',
       meaning: b(
-        'Chưa. Có cách nào hay để nhớ chữ Hán không chị?',
+        'Chưa. Có cách nào hay để nhớ chữ Hán không bạn?',
         'No, not yet. Is there a good way to memorize kanji?'
       )
     }
@@ -908,18 +911,36 @@ const unit41Content: Unit41Content<Bilingual> = {
     occasions: [
       {
         id: 'wedding',
-        ja: 'お祝い',
+        word: 'お{祝|いわ}い',
         meaning: b('quà mừng', 'a gift to celebrate')
       },
       {
         id: 'hospital',
-        ja: 'お見舞い',
+        word: 'お見{舞|ま}い',
         meaning: b('quà thăm người ốm', 'a gift for someone ill')
       },
       {
         id: 'trip',
-        ja: 'お土産',
+        word: 'お{土産|みやげ}',
         meaning: b('quà đi xa về', 'a souvenir')
+      }
+    ],
+    words: [
+      {
+        word: '{祖|そ}母',
+        meaning: b('bà của tôi', 'my grandmother')
+      },
+      {
+        word: 'わたし',
+        meaning: b('tôi', 'me')
+      },
+      {
+        word: '{娘|むすめ}',
+        meaning: b('con gái tôi', 'my daughter')
+      },
+      {
+        word: '{息|むす}子',
+        meaning: b('con trai tôi', 'my son')
       }
     ],
     familyCaption: b('Ảnh gia đình của một người mẹ', "A mother's family photo"),
@@ -931,22 +952,22 @@ const unit41Content: Unit41Content<Bilingual> = {
     gifts: [
       {
         id: 'book',
-        ja: '絵本',
+        word: '絵本',
         meaning: b('sách tranh', 'picture book')
       },
       {
         id: 'postcard',
-        ja: '絵はがき',
+        word: '絵はがき',
         meaning: b('bưu thiếp tranh', 'picture postcard')
       },
       {
         id: 'gloves',
-        ja: '手袋',
+        word: '手袋',
         meaning: b('găng tay', 'gloves')
       },
       {
         id: 'socks',
-        ja: '靴下',
+        word: '靴下',
         meaning: b('tất, vớ', 'socks')
       }
     ]

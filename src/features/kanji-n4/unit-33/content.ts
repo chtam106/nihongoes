@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,12 +20,17 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 export type Unit33Scene<T = string> = {
   id: 'throw' | 'touch' | 'turn';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
 /** What the opening picture says. */
 export type Unit33Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   streetCaption: T;
   streetNote: T;
   scenesCaption: T;
@@ -190,12 +196,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'すみません。この__{席|せき}__、いいですか？',
       meaning: b('Xin lỗi, tôi ngồi chỗ này được không?', 'Excuse me, may I take this seat?')
     },
     {
-      speaker: 'B',
+      speaker: man('学生'),
       ja: 'すみません。{友|とも}{達|だち}の__{席|せき}__なんです。',
       meaning: b('Xin lỗi chị, đây là chỗ của bạn tôi.', "Sorry, it's my friend's seat.")
     }
@@ -211,12 +217,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: '__{荷|に}{物|もつ}__が{多|おお}くて、{大|たい}{変|へん}です。',
       meaning: b('Hành lý nhiều quá, vất vả thật.', "I have so much luggage. It's hard work.")
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: '{持|も}ちましょう。__{入|いり}{口|ぐち}__まででいいですか？',
       meaning: b(
         'Để tôi xách cho. Đến lối vào là được phải không chị?',
@@ -226,12 +232,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: 'あそこに{何|なん}と{書|か}いてありますか？',
       meaning: b('Ở kia viết gì vậy anh?', 'What does it say over there?')
     },
     {
-      speaker: 'B',
+      speaker: person('山田'),
       ja: '「__{立|たち}{入|いり}{禁|きん}{止|し}__」と{書|か}いてあります。{中|なか}に{入|はい}ってはいけません。',
       meaning: b(
         'Ở đó viết là "cấm vào". Không được vào trong đâu.',
@@ -286,12 +292,12 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'この{人|にん}{形|ぎょう}、きれいですね。',
       meaning: b('Con búp bê này đẹp nhỉ.', "This doll is pretty, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: man('係員'),
       ja: 'あ、__{触|さわ}らない__でください。{１００|ひゃく}{年|ねん}{前|まえ}の{人|にん}{形|ぎょう}なんです。',
       meaning: b(
         'Ấy, chị đừng chạm vào. Đây là búp bê từ 100 năm trước đấy.',
@@ -414,12 +420,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'もしもし、{鈴|すず}{木|き}さんはいらっしゃいますか？',
       meaning: b('A lô, có anh Suzuki ở đó không ạ?', 'Hello, is Mr. Suzuki there?')
     },
     {
-      speaker: 'B',
+      speaker: man('社員'),
       ja: 'すみません。{鈴|すず}{木|き}は{今|いま}、__{席|せき}を{外|はず}して__いるんですが……。',
       meaning: b(
         'Xin lỗi chị, bây giờ anh Suzuki không có ở chỗ...',
@@ -427,7 +433,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: 'じゃ、また{電|でん}{話|わ}すると__{伝|つた}えて__いただけませんか？',
       meaning: b(
         'Vậy anh nhắn giúp là tôi sẽ gọi lại được không ạ?',
@@ -933,6 +939,28 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit33Content: Unit33Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '入口',
+        meaning: b('lối vào', 'entrance')
+      },
+      {
+        word: '出口',
+        meaning: b('lối ra', 'exit')
+      },
+      {
+        word: '{危|き}{険|けん}',
+        meaning: b('nguy hiểm', 'danger')
+      },
+      {
+        word: '立入{禁|きん}止',
+        meaning: b('cấm vào', 'No Entry')
+      },
+      {
+        word: '{荷|に}物',
+        meaning: b('hành lý', 'luggage')
+      }
+    ],
     streetCaption: b('Các biển báo trên đường', 'Signs on the street'),
     streetNote: b(
       'Bãi đỗ xe có 入口 (lối vào) và 出口 (lối ra). Bên cạnh là công trường: biển 危険 báo nguy hiểm, biển 立入禁止 không cho người ngoài vào. Người xách 荷物 (hành lý) phải đi vòng.',
@@ -942,17 +970,17 @@ const unit33Content: Unit33Content<Bilingual> = {
     scenes: [
       {
         id: 'throw',
-        ja: '投げます',
+        word: '{投|な}げます',
         meaning: b('ném', 'to throw')
       },
       {
         id: 'touch',
-        ja: '触ります',
+        word: '{触|さわ}ります',
         meaning: b('chạm, sờ', 'to touch')
       },
       {
         id: 'turn',
-        ja: '曲がります',
+        word: '{曲|ま}がります',
         meaning: b('rẽ, quẹo', 'to turn')
       }
     ]

@@ -17,8 +17,8 @@ export const credits = {
       en: 'Voices used:'
     },
     google: {
-      vi: 'Từ vựng, câu thông dụng, kanji và flashcard ngữ pháp được đọc bằng giọng của Google Cloud Text-to-Speech.',
-      en: 'Vocabulary, set phrases, kanji and grammar flashcards are read by voices from Google Cloud Text-to-Speech.'
+      vi: 'Từ vựng, từ tham khảo, câu thông dụng, kanji, từ trong các bài Kanji N5 và flashcard ngữ pháp được đọc bằng giọng của Google Cloud Text-to-Speech.',
+      en: 'Vocabulary, reference words, set phrases, kanji, the words of the Kanji N5 units and grammar flashcards are read by voices from Google Cloud Text-to-Speech.'
     },
     fallback: {
       vi: 'Câu nào chưa có bản ghi âm sẽ được đọc bằng giọng tiếng Nhật có sẵn trong trình duyệt.',

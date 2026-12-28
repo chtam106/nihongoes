@@ -3,7 +3,9 @@
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
+import { PICTURE_LINES } from '@/features/kanji-n5/picture-lines.ts';
 import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
+import { WordRow } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit1Labels } from './content.ts';
 
 const INK = '#37474f';
@@ -252,7 +254,10 @@ export function Unit1Picture({ labels }: LabelsProps) {
     >
       <Calendar labels={labels} />
       <SheetNote lines={[labels.weekdayNote]} />
-      <Landscape labels={labels} />
+      <div>
+        <Landscape labels={labels} />
+        <WordRow words={labels.landscapeWords} />
+      </div>
       <Box
         sx={{
           display: 'flex',
@@ -261,8 +266,8 @@ export function Unit1Picture({ labels }: LabelsProps) {
           gap: 3
         }}
       >
-        <SpeakingPerson text="{山|やま}{田|だ}です。" color="#90caf9" />
-        <SpeakingPerson text="{中|なか}{川|がわ}です。" color="#f8bbd0" />
+        <SpeakingPerson line={PICTURE_LINES[1][0]} color="#90caf9" />
+        <SpeakingPerson line={PICTURE_LINES[1][1]} color="#f8bbd0" />
       </Box>
       <SheetNote lines={[labels.surnameNote]} />
     </Box>

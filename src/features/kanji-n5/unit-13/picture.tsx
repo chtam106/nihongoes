@@ -2,7 +2,7 @@
 
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
-import { Caption, DRAWING_CARD_SX, DRAWING_SX, INK } from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DRAWING_SX, DrawingCard, INK } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit13Content, Unit13Scene } from './content.ts';
 
 /** A cord, a lamp and a table with a vase, the same room by light and in the dark. */
@@ -52,6 +52,10 @@ function Apples({ places }: ApplesProps) {
     <circle key={`${x}-${y}`} cx={x} cy={y} r="5.5" fill="#ef5350" strokeWidth="2" />
   ));
 }
+
+/** One apple, fresh for good and rotten for bad: a sunny and a rainy sky read as the weather. */
+const APPLE =
+  'M80 36c-10-8-40-8-42 20-1 22 16 44 30 44 5 0 8-3 12-3s7 3 12 3c14 0 31-22 30-44-2-28-32-28-42-20z';
 
 const SCENES: Record<Unit13Scene, ReactNode> = {
   bright: (
@@ -132,20 +136,24 @@ const SCENES: Record<Unit13Scene, ReactNode> = {
   ),
   good: (
     <>
-      <path d="M0 0h160v108H0z" fill="#b3e5fc" stroke="none" />
-      <circle cx="80" cy="44" r="19" fill="#ffd54f" />
-      <path d="M80 17v-9M80 80v-9M53 44h-9M116 44h-9M61 25l-6-6M105 69l-6-6M99 25l6-6M55 69l6-6" />
-      <path d="M0 108c30-22 60-22 84-8 24-12 50-12 76 0v8z" fill="#c5e1a5" />
+      <path d={APPLE} fill="#ef5350" />
+      <path d="M80 34c0-8 2-14 8-20" />
+      <path d="M86 24c6-12 18-14 28-10-4 10-16 16-28 10z" fill="#81c784" />
+      <path d="M53 52c-3 6-3 13-1 19" stroke="#ffffff" strokeWidth="4" />
+      <path d="M128 40v12M122 46h12M30 30v12M24 36h12" stroke="#ffa000" />
     </>
   ),
   bad: (
     <>
-      <path d="M0 0h160v108H0z" fill="#cfd8dc" stroke="none" />
-      <path
-        d="M50 58c-18 0-20-24-2-26 2-18 30-22 36-6 14-8 30 2 26 14 14 2 12 18-2 18z"
-        fill="#90a4ae"
-      />
-      <path d="M52 70l-6 14M70 70l-6 14M88 70l-6 14M106 70l-6 14M60 90l-4 10M78 90l-4 10M96 90l-4 10" />
+      <path d={APPLE} fill="#a1887f" />
+      <path d="M80 34c0-8-2-12-8-16" />
+      <path d="M52 54c6-8 18-4 16 6s-14 12-18 6c-2-4-1-8 2-12z" fill="#5d4037" stroke="none" />
+      <circle cx="98" cy="80" r="7" fill="#5d4037" stroke="none" />
+      <circle cx="76" cy="86" r="3.5" fill="#5d4037" stroke="none" />
+      <circle cx="100" cy="54" r="7" fill="#4e342e" strokeWidth="2" />
+      <path d="M100 54c8 4 12-10 20-6s6 12 12 8" stroke={INK} strokeWidth="10" />
+      <path d="M100 54c8 4 12-10 20-6s6 12 12 8" stroke="#c5e1a5" strokeWidth="6" />
+      <circle cx="132" cy="55" r="1.5" fill={INK} stroke="none" />
     </>
   ),
   wide: (
@@ -156,6 +164,20 @@ const SCENES: Record<Unit13Scene, ReactNode> = {
       <circle cx="80" cy="66" r="4.5" fill="#ffffff" strokeWidth="2" />
       <path d="M80 71v11M80 82l-5 9M80 82l5 9M80 75l-8-5M80 75l8-5" strokeWidth="2" />
       <path d="M60 80H18M25 73l-7 7 7 7M100 80h42M135 73l7 7-7 7" stroke="#558b2f" />
+    </>
+  ),
+  narrow: (
+    <>
+      <path d="M0 0h160v108H0z" fill="#fff3e0" stroke="none" />
+      <path d="M0 0h58v108H0zM102 0h58v108h-58z" fill="#d7ccc8" />
+      <path
+        d="M0 27h58M0 54h58M0 81h58M30 0v27M14 27v27M44 27v27M30 54v27M14 81v27M44 81v27M102 27h58M102 54h58M102 81h58M132 0v27M116 27v27M146 27v27M132 54v27M116 81v27M146 81v27"
+        stroke="#a1887f"
+        strokeWidth="2"
+      />
+      <path d="M58 0v108M102 0v108" />
+      <circle cx="80" cy="46" r="8" fill="#ffffff" />
+      <path d="M80 54v26M80 80l-7 22M80 80l7 22M80 62l-14 8v-12M80 62l14 8v-12" />
     </>
   ),
   early: (
@@ -169,6 +191,20 @@ const SCENES: Record<Unit13Scene, ReactNode> = {
       <path d="M108 33v5M108 78v5M83 58h5M128 58h5" />
       <path d="M108 58V38" />
       <path d="M108 58l-7 12" strokeWidth="4.5" />
+      <circle cx="108" cy="58" r="2.5" fill={INK} />
+    </>
+  ),
+  late: (
+    <>
+      <path d="M0 0h160v108H0z" fill="#3f51b5" stroke="none" />
+      <path d="M44 16a21 21 0 1 0 14 36a18 18 0 0 1-14-36z" fill="#ffe082" />
+      <path d="M14 14v8M10 18h8M66 20v6M63 23h6M12 66v6M9 69h6" stroke="#ffe082" strokeWidth="2" />
+      <path d="M0 88h160v20H0z" fill="#558b2f" />
+      <path d="M90 86l-6 8M126 86l6 8" />
+      <circle cx="108" cy="58" r="32" fill="#ffffff" />
+      <path d="M108 33v5M108 78v5M83 58h5M128 58h5" />
+      <path d="M108 58V38" />
+      <path d="M108 58l-12-7" strokeWidth="4.5" />
       <circle cx="108" cy="58" r="2.5" fill={INK} />
     </>
   )
@@ -207,14 +243,21 @@ export function Unit13Picture({ picture }: Unit13PictureProps) {
           mx: 'auto'
         }}
       >
-        {picture.pairs.map(({ opposite, words }) => (
+        {picture.pairs.map((words, pairIndex) => (
           <Box
             key={words[0].scene}
             sx={{
               display: 'grid',
               gridTemplateColumns: 'minmax(0, 1fr) 24px minmax(0, 1fr)',
               alignItems: 'center',
-              gap: 0.5
+              gap: 0.5,
+              // The last pair of an odd number sits in the middle, as wide as the others.
+              ...(pairIndex === picture.pairs.length - 1 &&
+                pairIndex % 2 === 0 && {
+                  gridColumn: { md: '1 / -1' },
+                  justifySelf: { md: 'center' },
+                  width: { md: 'calc(50% - 20px)' }
+                })
             }}
           >
             {words.map(({ scene, word, meaning }, index) => (
@@ -222,51 +265,28 @@ export function Unit13Picture({ picture }: Unit13PictureProps) {
                 key={scene}
                 sx={{
                   gridColumn: index ? 3 : 1,
-                  gridRow: 1,
-                  ...DRAWING_CARD_SX,
-                  textAlign: 'center'
+                  gridRow: 1
                 }}
               >
-                <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
-                  {SCENES[scene]}
-                </Box>
-                <Box
-                  lang="ja"
-                  sx={{
-                    borderTop: 1,
-                    borderColor: INK,
-                    pt: 0.5,
-                    fontSize: '1.5rem',
-                    lineHeight: 1.5
-                  }}
-                >
-                  {word}
-                </Box>
-                <Box
-                  sx={{
-                    px: 0.75,
-                    pb: 1,
-                    lineHeight: 1.3
-                  }}
-                >
-                  {meaning}
-                </Box>
+                <DrawingCard word={word} meaning={meaning}>
+                  <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
+                    {SCENES[scene]}
+                  </Box>
+                </DrawingCard>
               </Box>
             ))}
-            {opposite && (
-              <Box
-                aria-hidden
-                sx={{
-                  gridColumn: 2,
-                  gridRow: 1,
-                  textAlign: 'center',
-                  fontSize: '1.25rem',
-                  color: 'text.secondary'
-                }}
-              >
-                ⇔
-              </Box>
-            )}
+            <Box
+              aria-hidden
+              sx={{
+                gridColumn: 2,
+                gridRow: 1,
+                textAlign: 'center',
+                fontSize: '1.25rem',
+                color: 'text.secondary'
+              }}
+            >
+              ⇔
+            </Box>
           </Box>
         ))}
       </Box>

@@ -6,8 +6,10 @@ import {
   Caption,
   DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import type { Unit27Card, Unit27Content } from './content.ts';
@@ -164,6 +166,7 @@ export function Unit27Picture({ picture }: Unit27PictureProps) {
         >
           <MainScene />
         </Box>
+        <WordRow words={picture.words} />
         <Caption>{picture.mainCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.mainNote]} />
@@ -185,39 +188,12 @@ export function Unit27Picture({ picture }: Unit27PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.cards.map(({ id, ja, meaning }) => (
-            <Box
-              key={id}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {picture.cards.map(({ id, word, meaning }) => (
+            <DrawingCard key={id} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  borderTop: 1,
-                  borderColor: INK,
-                  pt: 0.5,
-                  fontSize: '1.5rem',
-                  lineHeight: 1.5
-                }}
-              >
-                {ja}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.75,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.cardsCaption}</Caption>

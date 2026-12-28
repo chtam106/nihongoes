@@ -5,10 +5,11 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit43Content } from './content.ts';
 
@@ -47,47 +48,19 @@ function Sign({ x, y, size = 22, children }: SignProps) {
 }
 
 type SceneCardProps = {
-  ja: string;
+  word: string;
   meaning: string;
   children: ReactNode;
 };
 
 /** A drawing with its word and meaning under it. */
-function SceneCard({ ja, meaning, children }: SceneCardProps) {
+function SceneCard({ word, meaning, children }: SceneCardProps) {
   return (
-    <Box
-      sx={{
-        ...DRAWING_CARD_SX,
-        textAlign: 'center'
-      }}
-    >
+    <DrawingCard word={word} meaning={meaning} wordSx={{ whiteSpace: 'nowrap' }}>
       <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
         {children}
       </Box>
-      <Box
-        lang="ja"
-        sx={{
-          pt: 1,
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.4,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {ja}
-      </Box>
-      <Box
-        sx={{
-          px: 0.5,
-          pb: 1,
-          lineHeight: 1.3
-        }}
-      >
-        {meaning}
-      </Box>
-    </Box>
+    </DrawingCard>
   );
 }
 
@@ -281,8 +254,8 @@ export function Unit43Picture({ picture }: Unit43PictureProps) {
             }
           }}
         >
-          {picture.seasons.map(({ id, season, ja, meaning }) => (
-            <SceneCard key={id} ja={ja} meaning={meaning}>
+          {picture.seasons.map(({ id, season, word, meaning }) => (
+            <SceneCard key={id} word={word} meaning={meaning}>
               <path d="M0 0h160v108H0z" fill={GROUND[id].sky} stroke="none" />
               <path d="M0 90c40-8 120-8 160 0v18H0z" fill={GROUND[id].ground} />
               <path d="M74 92l2-36h9l2 36z" fill="#8d6e63" />
@@ -294,6 +267,7 @@ export function Unit43Picture({ picture }: Unit43PictureProps) {
             </SceneCard>
           ))}
         </Box>
+        <WordRow words={picture.words} />
         <Caption>{picture.seasonsCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.seasonsNote]} />
@@ -305,8 +279,8 @@ export function Unit43Picture({ picture }: Unit43PictureProps) {
             gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
           }}
         >
-          {picture.scenes.map(({ id, ja, meaning }) => (
-            <SceneCard key={id} ja={ja} meaning={meaning}>
+          {picture.scenes.map(({ id, word, meaning }) => (
+            <SceneCard key={id} word={word} meaning={meaning}>
               {SCENES[id]}
             </SceneCard>
           ))}

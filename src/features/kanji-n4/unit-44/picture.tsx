@@ -5,10 +5,13 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow,
+  DRAWING_CARD_SX,
+  WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit44Content } from './content.ts';
 
@@ -47,47 +50,19 @@ function Sign({ x, y, size = 22, children }: SignProps) {
 }
 
 type SceneCardProps = {
-  ja: string;
+  word: string;
   meaning: string;
   children: ReactNode;
 };
 
 /** A drawing with its word and meaning under it. */
-function SceneCard({ ja, meaning, children }: SceneCardProps) {
+function SceneCard({ word, meaning, children }: SceneCardProps) {
   return (
-    <Box
-      sx={{
-        ...DRAWING_CARD_SX,
-        textAlign: 'center'
-      }}
-    >
+    <DrawingCard word={word} meaning={meaning} wordSx={{ whiteSpace: 'nowrap' }}>
       <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
         {children}
       </Box>
-      <Box
-        lang="ja"
-        sx={{
-          pt: 1,
-          fontSize: {
-            xs: '1.25rem',
-            sm: '1.5rem'
-          },
-          lineHeight: 1.4,
-          whiteSpace: 'nowrap'
-        }}
-      >
-        {ja}
-      </Box>
-      <Box
-        sx={{
-          px: 0.5,
-          pb: 1,
-          lineHeight: 1.3
-        }}
-      >
-        {meaning}
-      </Box>
-    </Box>
+    </DrawingCard>
   );
 }
 
@@ -257,6 +232,7 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
     >
       <Box component="figure" sx={FIGURE_SX}>
         <Patient />
+        <WordRow words={picture.words} />
         <Caption>{picture.patientCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.patientNote]} />
@@ -275,7 +251,7 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
             }
           }}
         >
-          {picture.pairs.map(({ id, left, right, leftMeaning, rightMeaning }) => (
+          {picture.pairs.map(({ id, left, right }) => (
             <Box
               key={id}
               sx={{
@@ -294,31 +270,8 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
                   pb: 1
                 }}
               >
-                {[
-                  {
-                    ja: left,
-                    meaning: leftMeaning
-                  },
-                  {
-                    ja: right,
-                    meaning: rightMeaning
-                  }
-                ].map(({ ja, meaning }) => (
-                  <Box key={ja} sx={{ lineHeight: 1.3 }}>
-                    <Box
-                      lang="ja"
-                      sx={{
-                        pt: 0.5,
-                        fontSize: '1.25rem',
-                        lineHeight: 1.4,
-                        whiteSpace: 'nowrap'
-                      }}
-                    >
-                      {ja}
-                    </Box>
-                    {meaning}
-                  </Box>
-                ))}
+                <WordUnder {...left} />
+                <WordUnder {...right} />
               </Box>
             </Box>
           ))}
@@ -333,8 +286,8 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
             gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
           }}
         >
-          {picture.scenes.map(({ id, ja, meaning }) => (
-            <SceneCard key={id} ja={ja} meaning={meaning}>
+          {picture.scenes.map(({ id, word, meaning }) => (
+            <SceneCard key={id} word={word} meaning={meaning}>
               {SCENES[id]}
             </SceneCard>
           ))}

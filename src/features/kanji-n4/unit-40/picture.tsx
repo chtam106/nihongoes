@@ -5,10 +5,11 @@ import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
   Caption,
-  DRAWING_CARD_SX,
   DRAWING_SX,
+  DrawingCard,
   FIGURE_SX,
-  INK
+  INK,
+  WordRow
 } from '@/features/kanji-n5/drawing.tsx';
 import type { Unit40Content, Unit40Scene } from './content.ts';
 
@@ -226,6 +227,7 @@ export function Unit40Picture({ picture }: Unit40PictureProps) {
     >
       <Box component="figure" sx={FIGURE_SX}>
         <Party />
+        <WordRow words={picture.words} />
         <Caption>{picture.partyCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.partyNote]} />
@@ -247,37 +249,12 @@ export function Unit40Picture({ picture }: Unit40PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.scenes.map(({ id, ja, meaning }) => (
-            <Box
-              key={id}
-              sx={{
-                ...DRAWING_CARD_SX,
-                textAlign: 'center'
-              }}
-            >
+          {picture.scenes.map(({ id, word, meaning }) => (
+            <DrawingCard key={id} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                lang="ja"
-                sx={{
-                  pt: 1,
-                  fontSize: '1.375rem',
-                  lineHeight: 1.4
-                }}
-              >
-                {ja}
-              </Box>
-              <Box
-                sx={{
-                  px: 0.5,
-                  pb: 1,
-                  lineHeight: 1.3
-                }}
-              >
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

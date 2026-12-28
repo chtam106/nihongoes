@@ -2,13 +2,7 @@
 
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DRAWING_SX,
-  FIGURE_SX,
-  INK
-} from '@/features/kanji-n5/drawing.tsx';
+import { Caption, DRAWING_SX, DrawingCard, FIGURE_SX, INK } from '@/features/kanji-n5/drawing.tsx';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import type { Unit23Content, Unit23Scene } from './content.ts';
 
@@ -230,35 +224,12 @@ export function Unit23Picture({ picture }: Unit23PictureProps) {
             mx: 'auto'
           }}
         >
-          {picture.scenes.map(({ id, ja, meaning }) => (
-            <Box key={id} sx={DRAWING_CARD_SX}>
+          {picture.scenes.map(({ id, word, meaning }) => (
+            <DrawingCard key={id} word={word} meaning={meaning}>
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>
-              <Box
-                sx={{
-                  px: 0.5,
-                  py: 1,
-                  textAlign: 'center',
-                  lineHeight: 1.4
-                }}
-              >
-                <Box
-                  lang="ja"
-                  sx={{
-                    fontSize: {
-                      xs: '1.25rem',
-                      sm: '1.5rem'
-                    },
-                    lineHeight: 1.4,
-                    whiteSpace: 'nowrap'
-                  }}
-                >
-                  {ja}
-                </Box>
-                {meaning}
-              </Box>
-            </Box>
+            </DrawingCard>
           ))}
         </Box>
         <Caption>{picture.scenesCaption}</Caption>

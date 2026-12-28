@@ -12,6 +12,7 @@ import {
   type UnitContent,
   type WordQuestion
 } from '@/features/kanji-n5/unit-content.ts';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
@@ -19,6 +20,11 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit28Picture<T = string> = {
+  /** The words of the big drawing, listed under it. */
+  words: {
+    word: string;
+    meaning: T;
+  }[];
   mainCaption: T;
   mainNote: T;
   cardsCaption: T;
@@ -29,7 +35,7 @@ export type Unit28Content<T = string> = UnitContent<T> & { picture: Unit28Pictur
 
 export type Unit28Card<T = string> = {
   id: 'strength' | 'fever' | 'sleepy' | 'choose';
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -151,7 +157,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('木村'),
       ja: 'あのスーパーはいつも{人|ひと}が{多|おお}いですね。',
       meaning: b(
         'Siêu thị kia lúc nào cũng đông anh nhỉ.',
@@ -159,7 +165,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('ミラー'),
       ja: 'ええ。__{品|しな}{物|もの}__も{多|おお}いし、{値|ね}{段|だん}も{安|やす}いですから。',
       meaning: b(
         'Vâng. Vì ở đó hàng nhiều mà giá cũng rẻ.',
@@ -178,7 +184,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '__{熱|ねつ}__があるし、のども{痛|いた}いし、{今日|きょう}は{帰|かえ}ります。',
       meaning: b(
         'Tôi vừa sốt vừa đau họng nên hôm nay tôi về đây.',
@@ -186,7 +192,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: '{大|だい}{丈|じょう}{夫|ぶ}ですか？お{大|だい}{事|じ}に。',
       meaning: b(
         'Chị có sao không? Chị giữ gìn sức khỏe nhé.',
@@ -214,7 +220,7 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'このパンは{若|わか}い{人|ひと}に__{人|にん}{気|き}__がありますね。',
       meaning: b(
         'Bánh mì này được người trẻ thích anh nhỉ.',
@@ -222,7 +228,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('店員'),
       ja: 'ええ。__{味|あじ}__がいいですから、よく__{売|う}れます__。',
       meaning: b('Vâng. Vì vị ngon nên bán chạy lắm.', 'Yes. It tastes good, so it sells well.')
     }
@@ -331,15 +337,15 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('ユキ'),
       ja: 'ここは__{景|け}{色|しき}__がすばらしいですね。',
-      meaning: b('Phong cảnh ở đây tuyệt vời quá anh nhỉ.', "The view here is wonderful, isn't it?")
+      meaning: b('Phong cảnh ở đây tuyệt vời quá bạn nhỉ.', "The view here is wonderful, isn't it?")
     },
     {
-      speaker: 'B',
+      speaker: person('ケン'),
       ja: 'ええ。{朝|あさ}の{海|うみ}の__{色|いろ}__もきれいですよ。',
       meaning: b(
-        'Vâng. Màu biển buổi sáng cũng đẹp lắm đấy.',
+        'Ừ. Màu biển buổi sáng cũng đẹp lắm đấy.',
         'Yes. The color of the sea in the morning is beautiful too.'
       )
     }
@@ -364,12 +370,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('キム'),
       ja: 'お{母|かあ}さんのプレゼントはもう__{選|えら}びました__か？',
       meaning: b('Anh chọn được quà cho mẹ chưa?', 'Have you chosen a present for your mother yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('鈴木'),
       ja: 'いいえ、まだです。いっしょに__{選|えら}んで__いただけませんか？',
       meaning: b(
         'Chưa, tôi chưa chọn. Chị chọn cùng tôi được không?',
@@ -397,12 +403,12 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('佐藤'),
       ja: '{日|に}{本|ほん}{語|ご}が{上手|じょうず}になりましたね。',
       meaning: b('Tiếng Nhật của anh giỏi lên rồi đấy.', 'Your Japanese has gotten better.')
     },
     {
-      speaker: 'B',
+      speaker: person('アレックス'),
       ja: 'ありがとうございます。{毎|まい}{晩|ばん}__{会|かい}{話|わ}__の{練|れん}{習|しゅう}をしているんです。',
       meaning: b(
         'Cảm ơn chị. Tối nào tôi cũng luyện hội thoại.',
@@ -890,6 +896,16 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit28Content: Unit28Content<Bilingual> = {
   picture: {
+    words: [
+      {
+        word: '台所',
+        meaning: b('nhà bếp', 'kitchen')
+      },
+      {
+        word: '{景|け}{色|しき}',
+        meaning: b('phong cảnh', 'scenery')
+      }
+    ],
     mainCaption: b('Cảnh nhìn từ nhà bếp', 'The view from the kitchen'),
     mainNote: b(
       'Đứng trong 台所 (nhà bếp) nhìn ra cửa sổ thì thấy 景色 (phong cảnh). Lá cây mùa thu có 色 (màu) đỏ và vàng.',
@@ -902,22 +918,22 @@ const unit28Content: Unit28Content<Bilingual> = {
     cards: [
       {
         id: 'strength',
-        ja: '力',
+        word: '{力|ちから}',
         meaning: b('sức, sức lực', 'strength')
       },
       {
         id: 'fever',
-        ja: '熱',
+        word: '{熱|ねつ}',
         meaning: b('cơn sốt', 'fever')
       },
       {
         id: 'sleepy',
-        ja: '眠い',
+        word: '{眠|ねむ}い',
         meaning: b('buồn ngủ', 'sleepy')
       },
       {
         id: 'choose',
-        ja: '選びます',
+        word: '{選|えら}びます',
         meaning: b('lựa chọn', 'to choose')
       }
     ]

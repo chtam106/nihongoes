@@ -9,6 +9,8 @@ import {
   FIGURE_SX,
   INK,
   LINE_SX,
+  PictureWord,
+  SpeakingBox,
   WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import type { PicturePair, Unit6Content } from './content.ts';
@@ -329,9 +331,9 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
           </Box>
           {menu.map(({ size, price, meaning }) => (
             <Fragment key={size}>
-              <Box lang="ja" sx={{ fontSize: '1.75rem' }}>
-                {size}
-              </Box>
+              <SpeakingBox word={size} meaning={meaning}>
+                <PictureWord word={size} />
+              </SpeakingBox>
               <Box
                 lang="ja"
                 sx={{

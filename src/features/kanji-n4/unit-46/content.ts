@@ -1,6 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
+import { man, person, woman } from '@/features/kanji-n5/people.ts';
 import type { KanjiQuestion, MeaningQuestion } from '@/features/kanji-n5/questions.ts';
 import {
   b,
@@ -30,7 +31,7 @@ export type Unit46Picture<T = string> = {
 };
 
 export type Unit46Word<T = string> = {
-  ja: string;
+  word: string;
   meaning: T;
 };
 
@@ -150,12 +151,12 @@ const lookAlikesA = [
 const usageA: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: person('中川'),
       ja: 'あの{人|ひと}はだれですか？',
       meaning: b('Người kia là ai vậy?', 'Who is that?')
     },
     {
-      speaker: 'B',
+      speaker: person('トム'),
       ja: '__{彼|かれ}__は{新|あたら}しい{留|りゅう}{学|がく}{生|せい}です。{先|せん}{週|しゅう}{来|き}たばかりです。',
       meaning: b(
         'Anh ấy là du học sinh mới. Anh ấy vừa đến tuần trước.',
@@ -174,22 +175,22 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('記者'),
       ja: '{火|か}{事|じ}の__{原|げん}{因|いん}__がわかりましたか？',
       meaning: b(
         'Đã biết nguyên nhân vụ cháy chưa anh?',
-        'Have they found out the cause of the fire?'
+        'Have you found out the cause of the fire?'
       )
     },
     {
-      speaker: 'B',
+      speaker: man('警官'),
       ja: 'いいえ。{今|いま}、{調|しら}べているところです。',
-      meaning: b('Chưa. Bây giờ người ta đang điều tra.', "No. They're looking into it now.")
+      meaning: b('Chưa. Bây giờ chúng tôi đang điều tra.', "No. We're looking into it now.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('客'),
       ja: 'すみません。この{書|しょ}{類|るい}はどうしたらいいですか？',
       meaning: b(
         'Xin lỗi, giấy tờ này tôi phải làm thế nào ạ?',
@@ -197,7 +198,7 @@ const usageA: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('社員'),
       ja: '{受|うけ}{付|つけ}の__{係|かかり}{員|いん}__に__{渡|わた}して__ください。',
       meaning: b(
         'Chị đưa cho người phụ trách ở quầy lễ tân nhé.',
@@ -335,27 +336,27 @@ const lookAlikesB = [
 const usageB: UsageLine<Bilingual>[][] = [
   [
     {
-      speaker: 'A',
+      speaker: man('社員'),
       ja: '{会|かい}{社|しゃ}を{辞|や}めようと{思|おも}っています。',
       meaning: b('Tôi đang định nghỉ việc ở công ty.', "I'm thinking of quitting my job.")
     },
     {
-      speaker: 'B',
+      speaker: person('佐藤'),
       ja: '{決|き}める{前|まえ}に、ご{家|か}{族|ぞく}に__{相|そう}{談|だん}した__ほうがいいですよ。',
       meaning: b(
-        'Trước khi quyết định, chị nên bàn với gia đình.',
+        'Trước khi quyết định, anh nên bàn với gia đình.',
         'You should talk it over with your family before you decide.'
       )
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('林'),
       ja: '{荷|に}{物|もつ}はもう__{届|とど}きました__か？',
       meaning: b('Hàng đã đến chưa anh?', 'Has the parcel arrived yet?')
     },
     {
-      speaker: 'B',
+      speaker: person('高橋'),
       ja: 'まだです。でも、{今日|きょう}__{届|とど}く__はずです。',
       meaning: b('Chưa. Nhưng chắc là hôm nay sẽ đến.', 'Not yet. But it should arrive today.')
     }
@@ -371,19 +372,19 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      speaker: 'A',
+      speaker: woman('妻'),
       ja: '{魚|さかな}はもう__{焼|や}きました__か？',
       meaning: b('Anh đã nướng cá chưa?', 'Have you grilled the fish yet?')
     },
     {
-      speaker: 'B',
+      speaker: man('夫'),
       ja: 'ええ。ちょうど__{焼|や}けた__ところです。{早|はや}く{食|た}べましょう。',
       meaning: b('Rồi. Cá vừa chín xong. Mình ăn luôn đi.', "Yes, it's just done. Let's eat.")
     }
   ],
   [
     {
-      speaker: 'A',
+      speaker: person('マリア'),
       ja: '{朝|あさ}から{体|からだ}の__{具|ぐ}{合|あい}__が{悪|わる}いんです。',
       meaning: b(
         'Từ sáng tôi thấy trong người không khỏe.',
@@ -391,7 +392,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       )
     },
     {
-      speaker: 'B',
+      speaker: man('課長'),
       ja: 'じゃ、{今日|きょう}は{早|はや}く{帰|かえ}って、ゆっくり{休|やす}んでください。',
       meaning: b(
         'Vậy hôm nay chị về sớm rồi nghỉ ngơi đi nhé.',
@@ -911,19 +912,19 @@ const unit46Content: Unit46Content<Bilingual> = {
     ),
     garden: [
       {
-        ja: '乾きます',
+        word: '{乾|かわ}きます',
         meaning: b('khô', 'to get dry')
       },
       {
-        ja: '焼きます',
+        word: '{焼|や}きます',
         meaning: b('nướng', 'to grill')
       },
       {
-        ja: '相談します',
+        word: '{相|そう}{談|だん}します',
         meaning: b('bàn bạc', 'to talk over')
       },
       {
-        ja: '届きます',
+        word: '{届|とど}きます',
         meaning: b('được giao tới', 'to be delivered')
       }
     ],
@@ -931,22 +932,22 @@ const unit46Content: Unit46Content<Bilingual> = {
     scenes: [
       {
         id: 'couple',
-        ja: '彼と彼女',
+        word: '{彼|かれ}と{彼|かの}女',
         meaning: b('bạn trai và bạn gái', 'boyfriend and girlfriend')
       },
       {
         id: 'graduate',
-        ja: '卒業します',
+        word: '{卒|そつ}{業|ぎょう}します',
         meaning: b('tốt nghiệp', 'to graduate')
       },
       {
         id: 'staff',
-        ja: '係員',
+        word: '{係|かかり}員',
         meaning: b('người phụ trách', 'attendant')
       },
       {
         id: 'cause',
-        ja: '原因',
+        word: '原{因|いん}',
         meaning: b('nguyên nhân', 'cause')
       }
     ]
