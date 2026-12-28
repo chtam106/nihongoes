@@ -36,7 +36,7 @@ export function Unit24Picture({ picture }: Unit24PictureProps) {
               mx: 'auto'
             }}
           >
-            <UnitImage unit={24} name="exam-sheet" size={[360, 230]} />
+            <UnitImage unit={24} name="exam-sheet" size={[360, 240]} />
           </Box>
           <WordRow words={picture.words} />
           <Caption>{picture.examCaption}</Caption>

@@ -35,7 +35,7 @@ export function Unit32Picture({ picture }: Unit32PictureProps) {
             mx: 'auto'
           }}
         >
-          <UnitImage unit={32} name="winter-night" size={[480, 280]} />
+          <UnitImage unit={32} name="winter-night" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
         <Caption>{picture.skyCaption}</Caption>

@@ -88,14 +88,14 @@ export function Unit15Picture({ picture }: Unit15PictureProps) {
       >
         <Box component="figure" sx={COLUMN_FIGURE_SX}>
           <Box sx={FRAME_SX}>
-            <UnitImage unit={15} name="body" size={[300, 272]} />
+            <UnitImage unit={15} name="body" size={[300, 300]} />
           </Box>
           <WordRow words={picture.body} />
           <Caption>{picture.bodyCaption}</Caption>
         </Box>
         <Box component="figure" sx={COLUMN_FIGURE_SX}>
           <Box sx={FRAME_SX}>
-            <UnitImage unit={15} name="night" size={[300, 272]} />
+            <UnitImage unit={15} name="night" size={[300, 300]} />
           </Box>
           <WordRow words={picture.night} />
           <Caption>{picture.nightCaption}</Caption>

@@ -42,13 +42,13 @@ export function Unit48Picture({ picture }: Unit48PictureProps) {
         >
           <div>
             <Box sx={DRAWING_CARD_SX}>
-              <UnitImage unit={48} name="preparing" size={[320, 230]} />
+              <UnitImage unit={48} name="preparing" size={[320, 240]} />
             </Box>
             <WordUnder {...picture.words[0]} />
           </div>
           <div>
             <Box sx={DRAWING_CARD_SX}>
-              <UnitImage unit={48} name="open" size={[320, 230]} />
+              <UnitImage unit={48} name="open" size={[320, 240]} />
             </Box>
             <WordUnder {...picture.words[1]} />
           </div>

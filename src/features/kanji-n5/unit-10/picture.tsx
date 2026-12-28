@@ -45,7 +45,7 @@ export function Unit10Picture({ picture }: Unit10PictureProps) {
         >
           {picture.shops.map(({ sign, word, meaning }) => (
             <DrawingCard key={sign} word={word} meaning={meaning}>
-              <UnitImage unit={10} name={SHOPS[sign]} size={[160, 140]} />
+              <UnitImage unit={10} name={SHOPS[sign]} size={[160, 160]} />
             </DrawingCard>
           ))}
         </Box>

@@ -34,7 +34,7 @@ export function unitImagePath(unit: UnitImageProps['unit'], name: string) {
 export function UnitImage({
   unit,
   name,
-  size: [width, height] = [160, 108],
+  size: [width, height] = [162, 108],
   maxWidth,
   align = 'center',
   alt = '',
