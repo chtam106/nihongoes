@@ -1343,8 +1343,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Which one (どの N / どれ)'
       },
       explanation: {
-        vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの luôn đứng ngay trước danh từ (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng どちら.',
-        en: 'Both ask "which one" when you choose from three or more. どの always comes right before a noun (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は. To choose between two things, use どちら.'
+        vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの phải có danh từ theo sau (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng どちら.',
+        en: 'Both ask "which one" when you choose from three or more. どの needs a noun after it (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は. To choose between two things, use どちら.'
       },
       examples: [],
       answers: {

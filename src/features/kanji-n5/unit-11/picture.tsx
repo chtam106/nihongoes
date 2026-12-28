@@ -51,7 +51,7 @@ export function Unit11Picture({ picture }: Unit11PictureProps) {
                 gridColumn: 'span 2'
               }}
             >
-              <UnitImage unit={11} name={scene} size={[320, 116]} />
+              <UnitImage unit={11} name={scene} size={[320, 180]} />
               <Box
                 sx={{
                   display: 'grid',

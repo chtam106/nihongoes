@@ -35,7 +35,7 @@ export function Unit20Picture({ picture }: Unit20PictureProps) {
             mx: 'auto'
           }}
         >
-          <UnitImage unit={20} name="street" size={[480, 262]} />
+          <UnitImage unit={20} name="street" size={[480, 270]} />
         </Box>
         <WordRow words={picture.street.slice(0, 3)} />
         <WordRow words={picture.street.slice(3)} />

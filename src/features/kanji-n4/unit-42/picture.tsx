@@ -49,7 +49,7 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
             mx: 'auto'
           }}
         >
-          <UnitImage unit={42} name="newspaper" size={[480, 290]} />
+          <UnitImage unit={42} name="newspaper" size={[480, 270]} />
         </Box>
         <WordRow
           words={picture.sections.map(({ word, meaning }) => ({

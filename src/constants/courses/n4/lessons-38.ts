@@ -610,8 +610,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         en: 'Liking, being good at or being fast at something (〜のが + adjective)'
       },
       explanation: {
-        vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nỞ bài 9, trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです).',
-        en: 'Dictionary form + のが + adjective says that someone likes, dislikes, is good or bad at, or is fast or slow at doing something. Common adjectives: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nIn Lesson 9, a noun came before が ({花|はな}が {好|す}きです). To say that you like doing something, add の after the verb ({花|はな}を {育|そだ}てるのが {好|す}きです).'
+        vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nỞ bài 9, trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです). Khi nói giỏi, kém, nhanh, chậm thì dùng の, không thay bằng こと ({歩|ある}くのが {速|はや}いです).',
+        en: 'Dictionary form + のが + adjective says that someone likes, dislikes, is good or bad at, or is fast or slow at doing something. Common adjectives: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nIn Lesson 9, a noun came before が ({花|はな}が {好|す}きです). To say that you like doing something, add の after the verb ({花|はな}を {育|そだ}てるのが {好|す}きです). To say that someone is good, bad, fast or slow at something, use の, not こと ({歩|ある}くのが {速|はや}いです).'
       },
       examples: [
         {
@@ -782,8 +782,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         en: 'Do you know that...? (〜のを 知っていますか)'
       },
       explanation: {
-        vi: 'Thể thường + のを {知|し}っていますか hỏi người nghe có biết một sự việc không. Trước の dùng được cả việc đã xảy ra ({生|う}まれたの) và việc sắp xảy ra ({結|けっ}{婚|こん}するの).',
-        en: 'Plain form + のを {知|し}っていますか asks whether the listener knows about something. The part before の can be something that already happened ({生|う}まれたの) or something that is going to happen ({結|けっ}{婚|こん}するの).'
+        vi: 'Thể thường + のを {知|し}っていますか hỏi người nghe có biết một sự việc không. Trước の dùng được cả việc đã xảy ra ({生|う}まれたの) và việc sắp xảy ra ({結|けっ}{婚|こん}するの). Tính từ な thì giữ な, danh từ thì thêm な (あした {休|やす}みなのを {知|し}って いますか). Chủ ngữ của sự việc đó dùng が, không dùng は: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.',
+        en: 'Plain form + のを {知|し}っていますか asks whether the listener knows about something. The part before の can be something that already happened ({生|う}まれたの) or something that is going to happen ({結|けっ}{婚|こん}するの). な-adjectives keep な, and nouns add な (あした {休|やす}みなのを {知|し}って いますか). The subject of the part before の takes が, not は: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.'
       },
       examples: [],
       answers: {

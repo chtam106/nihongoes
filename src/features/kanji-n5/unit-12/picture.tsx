@@ -64,7 +64,7 @@ export function Unit12Picture({ picture }: Unit12PictureProps) {
                 }
               }}
             >
-              <UnitImage unit={12} name={sign} size={[160, 112]} />
+              <UnitImage unit={12} name={sign} />
             </DrawingCard>
           ))}
         </Box>

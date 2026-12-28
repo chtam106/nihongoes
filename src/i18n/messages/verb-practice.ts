@@ -108,12 +108,12 @@ export const verbPractice = {
     en: 'Group 3 · Irregular'
   },
   guideGroup3TeIdentify: {
-    vi: 'Chỉ có します, 来ます（きます） và các từ dạng “danh từ + します” như 勉強します, 電話します.',
-    en: 'Only します, 来ます（きます）, and “noun + します” verbs such as 勉強します and 電話します.'
+    vi: 'Chỉ có します, 来ます（きます）, các từ có đuôi 来ます như 持って来ます, 連れて来ます và các từ dạng “danh từ + します” như 勉強します, 電話します.',
+    en: 'Only します, 来ます（きます）, words ending in 来ます such as 持って来ます and 連れて来ます, and “noun + します” verbs such as 勉強します and 電話します.'
   },
   guideGroup3Identify: {
-    vi: 'Chỉ có します, 来ます（きます）, 持って来ます và các từ dạng “danh từ + します” như 勉強します, 電話します. Cẩn thận: 12 động từ sau có đuôi します nhưng là nhóm 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Các động từ đuôi します khác từ bài 1 đến bài 28 đều là nhóm 3.',
-    en: 'Only します, 来ます（きます）, 持って来ます, and “noun + します” verbs such as 勉強します and 電話します. Careful: these 12 verbs end in します but are Group 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Every other します verb in lessons 1 to 28 is Group 3.'
+    vi: 'Chỉ có します, 来ます（きます）, các từ có đuôi 来ます như 持って来ます, 連れて来ます và các từ dạng “danh từ + します” như 勉強します, 電話します. Cẩn thận: 12 động từ sau có đuôi します nhưng là nhóm 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Các động từ đuôi します khác từ bài 1 đến bài 28 đều là nhóm 3.',
+    en: 'Only します, 来ます（きます）, words ending in 来ます such as 持って来ます and 連れて来ます, and “noun + します” verbs such as 勉強します and 電話します. Careful: these 12 verbs end in します but are Group 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Every other します verb in lessons 1 to 28 is Group 3.'
   },
   guideGroup3TeRule: {
     vi: 'Giống nhóm 2: bỏ ます, thêm て.',

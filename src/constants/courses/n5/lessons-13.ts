@@ -913,8 +913,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Going somewhere to do something (〜に)'
       },
       explanation: {
-        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
-        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With 〜します words ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
+        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します. Nếu trước đó có を thì đổi を thành の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
+        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With 〜します words ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します. If there is an を before it, change を to の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
       },
 
       examples: [
@@ -1046,8 +1046,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Somewhere, something (どこか / {何|なに}か)'
       },
       explanation: {
-        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", nên phải trả lời bằng tên một nơi.',
-        en: 'どこか means "somewhere" and {何|なに}か means "something", when you do not say exactly where or what. The particles へ and を are usually left out after them. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nどこか {行|い}きましたか asks "did you go anywhere?", so the answer is はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (yes) or いいえ、どこへも {行|い}きませんでした (no, I didn\'t go anywhere). どこへ {行|い}きましたか asks "where did you go?", so you must answer with the name of a place.'
+        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", nên phải trả lời bằng tên một nơi.\nCó thể thêm は sau từ chỉ thời gian để lấy lúc đó làm chủ đề: {冬|ふゆ}{休|やす}みは (nghỉ đông thì), きのうは (hôm qua thì).',
+        en: 'どこか means "somewhere" and {何|なに}か means "something", when you do not say exactly where or what. The particles へ and を are usually left out after them. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nどこか {行|い}きましたか asks "did you go anywhere?", so the answer is はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (yes) or いいえ、どこへも {行|い}きませんでした (no, I didn\'t go anywhere). どこへ {行|い}きましたか asks "where did you go?", so you must answer with the name of a place.\nYou can add は after a time word to make that time the topic: {冬|ふゆ}{休|やす}みは (as for the winter vacation), きのうは (as for yesterday).'
       },
 
       examples: [
