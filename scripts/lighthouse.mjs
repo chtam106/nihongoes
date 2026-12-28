@@ -61,28 +61,12 @@ const PAGES = [
     path: '/vi/alphabet/exercise/romaji'
   },
   {
-    name: 'kanji-hub',
-    path: '/vi/kanji'
+    name: 'kanji-n5-unit',
+    path: '/vi/kanji-n5/unit-1'
   },
   {
     name: 'kanji-radicals',
     path: '/vi/kanji/radicals'
-  },
-  {
-    name: 'kanji-track',
-    path: '/vi/kanji/grade-1'
-  },
-  {
-    name: 'kanji-lesson',
-    path: '/vi/kanji/grade-1/lesson-1'
-  },
-  {
-    name: 'kanji-quiz',
-    path: '/vi/kanji/grade-1/lesson-1/quiz'
-  },
-  {
-    name: 'kanji-writing',
-    path: '/vi/kanji/grade-1/lesson-1/writing'
   },
   {
     name: 'course-level',

@@ -12,8 +12,8 @@ const entry = {
 
 const kanjiEntry = {
   ...entry,
-  course: 'Kanji lớp 1',
-  path: '/kanji/grade-1/lesson-3'
+  course: 'Kanji N5',
+  path: '/kanji-n5/unit-3'
 };
 
 describe('sanitizeCurrentLessonStore', () => {
@@ -21,16 +21,16 @@ describe('sanitizeCurrentLessonStore', () => {
     expect(
       sanitizeCurrentLessonStore({
         n5: entry,
-        'kanji:grade-1': kanjiEntry
+        'kanji:n5': kanjiEntry
       })
     ).toEqual({
       n5: {
         ...entry,
         trackKey: 'n5'
       },
-      'kanji:grade-1': {
+      'kanji:n5': {
         ...kanjiEntry,
-        trackKey: 'kanji:grade-1'
+        trackKey: 'kanji:n5'
       }
     });
   });
@@ -39,6 +39,7 @@ describe('sanitizeCurrentLessonStore', () => {
     expect(
       sanitizeCurrentLessonStore({
         'N 5': entry,
+        'kanji:grade-1': entry,
         n4: {
           ...entry,
           number: '3'
@@ -47,7 +48,7 @@ describe('sanitizeCurrentLessonStore', () => {
           ...entry,
           path: '//evil.example'
         },
-        'kanji:grade-2': {
+        'kanji:n4': {
           ...entry,
           title: 5
         }
@@ -88,19 +89,16 @@ describe('latestLessonPerKind', () => {
         path: '/n4/lesson-27',
         at: 300
       },
-      'kanji:grade-1': {
+      'kanji:n5': {
         ...kanjiEntry,
         at: 200
       },
-      'kanji:grade-2': {
+      'kanji:n4': {
         ...kanjiEntry,
         at: 400
       }
     });
 
-    expect(latestLessonPerKind(store).map((item) => item.trackKey)).toEqual([
-      'kanji:grade-2',
-      'n4'
-    ]);
+    expect(latestLessonPerKind(store).map((item) => item.trackKey)).toEqual(['kanji:n4', 'n4']);
   });
 });

@@ -2,7 +2,6 @@ import { setRequestLocale } from 'next-intl/server';
 import { getCourse, lessonHasGrammar, lessonHasReading } from '@/constants/courses/index.ts';
 import { COURSE_LEVELS } from '@/constants/courses/levels.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
-import { kanjiTracksIn } from '@/constants/kanji/tracks.ts';
 import { MOCK_LEVELS_WITH_TESTS, MOCK_TEST_IDS } from '@/constants/mock-tests/paths.ts';
 import { LISTENING_IDS, LISTENING_LEVELS } from '@/constants/listening/paths.ts';
 import { LOCALES, toLocale, type Locale } from '@/i18n/locale.ts';
@@ -10,8 +9,8 @@ import { LOCALES, toLocale, type Locale } from '@/i18n/locale.ts';
 /**
  * When building only for a Lighthouse sample (`LIGHTHOUSE_SAMPLE=1`, set by
  * `scripts/lighthouse.mjs`), pre-render just the representative pages the audit
- * actually visits - English only, the first course level + lesson, the first
- * kanji track + lesson - instead of the full ~1400-page site. This keeps the
+ * actually visits - English only, the first course level + lesson - instead of
+ * the full site. This keeps the
  * audit build fast. Guarded by the env var, so production builds are
  * unaffected; `dynamicParams = false` makes the un-generated pages 404, which
  * the audit script skips.
@@ -102,18 +101,3 @@ export const courseLessonParams = () => courseLessonParamsWhere();
 export const courseGrammarParams = () => courseLessonParamsWhere(lessonHasGrammar);
 /** Only lessons that have a reading passage. */
 export const courseReadingParams = () => courseLessonParamsWhere(lessonHasReading);
-
-/** `{ track }` for every kanji track. */
-export function kanjiTrackParams() {
-  return sample(kanjiTracksIn('en')).map((track) => ({ track: track.slug }));
-}
-
-/** `{ track, lessonId }` for every kanji lesson. */
-export function kanjiLessonParams() {
-  return sample(kanjiTracksIn('en')).flatMap((track) =>
-    sample(track.lessons).map((lesson) => ({
-      track: track.slug,
-      lessonId: lesson.id
-    }))
-  );
-}

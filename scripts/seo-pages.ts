@@ -319,7 +319,7 @@ pages.sort(
 );
 
 /**
- * Pages made by one template (the 50 lesson pages, the kanji lessons, the flashcard collections...)
+ * Pages made by one template (the 50 lesson pages, the kanji units, the flashcard collections...)
  * get the same findings, so only the first of each goes into the batches (per the user's choice),
  * with what differs across the others kept as numbers in `template`. `--all` lists every page.
  */
@@ -327,7 +327,6 @@ function templateOf(logicalPath: string) {
   return logicalPath
     .replace(/^\/(n5|n4|n3|n2|n1)(?=\/|$)/, '/:level')
     .replace(/\/lesson-\d+/, '/lesson-N')
-    .replace(/^\/kanji\/(?!radicals)[^/]+/, '/kanji/:track')
     .replace(/^\/kanji-(n5|n4)\/unit-\d+/, '/kanji-$1/unit-N')
     .replace(/^\/vocabulary\/[^/]+$/, '/vocabulary/:level')
     .replace(/^\/flashcards\/.+/, '/flashcards/:id')

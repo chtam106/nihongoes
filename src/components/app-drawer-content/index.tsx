@@ -117,7 +117,17 @@ function NavItemIcon({ item }: NavItemIconProps) {
   }
 
   return (
-    <Typography variant="body1" component="span" sx={{ fontWeight: 600 }}>
+    <Typography
+      variant="body1"
+      component="span"
+      lang="ja"
+      sx={{
+        // As wide as a small icon, so glyphs and icons line up.
+        minWidth: 20,
+        textAlign: 'center',
+        fontWeight: 600
+      }}
+    >
       {item.symbol}
     </Typography>
   );
@@ -244,7 +254,6 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
           const children = group.courseLevel ? dynamicChildren : group.children;
           const hasChildren = group.courseLevel ? true : children.length > 0;
           const isLoadingChildren = group.courseLevel ? loadingLevels[group.courseLevel] : false;
-          const GroupIcon = group.icon;
           const isAlphabetGroup = group.labelKey === 'nav.alphabet';
           const isGroupHighlighted =
             logicalPathname === group.path ||
@@ -291,7 +300,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       }}
                     >
                       <ListItemIcon sx={{ minWidth: 40 }}>
-                        {GroupIcon && <GroupIcon fontSize="small" />}
+                        <NavItemIcon item={group} />
                       </ListItemIcon>
                       <ListItemText primary={groupLabel} />
                     </ListItemButton>
@@ -310,7 +319,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       }}
                     >
                       <ListItemIcon sx={{ minWidth: 40 }}>
-                        {GroupIcon && <GroupIcon fontSize="small" />}
+                        <NavItemIcon item={group} />
                       </ListItemIcon>
                       <ListItemText primary={groupLabel} />
                       {group.path === REVIEW_NAV_GROUP_PATH && <DueReviewBadge />}
@@ -352,7 +361,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                   }}
                 >
                   <ListItemIcon sx={{ minWidth: 40 }}>
-                    {GroupIcon && <GroupIcon fontSize="small" />}
+                    <NavItemIcon item={group} />
                   </ListItemIcon>
                   <ListItemText primary={groupLabel} />
                 </ListItemButton>

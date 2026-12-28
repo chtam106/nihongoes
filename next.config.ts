@@ -39,10 +39,21 @@ const OLD_ADDRESSES: SiteRedirect[] = [
     destination: '/:level/:lessonId',
     permanent: false
   },
-  // Kanji writing practice of a lesson was removed; the kanji track keeps its own.
+  // Kanji writing practice of a lesson was removed.
   {
     source: '/:level(n5|n4)/:lessonId/writing',
     destination: '/:level/:lessonId',
+    permanent: true
+  },
+  // The kanji lessons by school grade and Kanken level were removed; the radicals page stays.
+  {
+    source: '/kanji',
+    destination: '/kanji-n5',
+    permanent: true
+  },
+  {
+    source: '/kanji/:track((?:grade|kanken)-[^/]+)/:rest*',
+    destination: '/kanji-n5',
     permanent: true
   },
   {

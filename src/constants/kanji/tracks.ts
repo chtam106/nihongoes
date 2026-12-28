@@ -15,22 +15,14 @@ import { buildHanVietMap, buildMeaningMap, exampleKanji, withHanViet } from './h
 import { kanjiTrackMetaIn, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
 import { perLocale, type Locale } from '@/i18n/locale.ts';
-import {
-  kanjiLessonPath,
-  kanjiQuizPath,
-  kanjiTrackPath,
-  kanjiWritingPath,
-  KANJI_BASE_PATH,
-  KANJI_RADICALS_PATH,
-  KANJI_RADICALS_QUIZ_PATH
-} from './index.ts';
+import { KANJI_RADICALS_PATH, KANJI_RADICALS_QUIZ_PATH } from './index.ts';
 
 /**
  * A named collection of kanji lessons (e.g. the Grade 1 Jōyō kanji): the
  * lightweight `KanjiTrackMeta` plus its full lesson data. This module pulls in
  * the entire kanji dataset (`lessons.ts`), so it must only be imported from
- * SERVER code (route params, sitemap, and server page components). Client
- * components receive the specific lesson they need as props instead.
+ * SERVER code. The lessons have no page of their own any more: their kanji feed the
+ * word glosses (Hán-Việt and meaning), the radicals page and the flashcards.
  */
 export type KanjiTrack = KanjiTrackMeta & {
   lessons: KanjiLesson[];
@@ -128,14 +120,6 @@ export function getKanjiTrack(slug: string, locale: Locale): KanjiTrack | undefi
   return kanjiTracksIn(locale).find((track) => track.slug === slug);
 }
 
-export function getKanjiLesson(
-  trackSlug: string,
-  id: string,
-  locale: Locale
-): KanjiLesson | undefined {
-  return getKanjiTrack(trackSlug, locale)?.lessons.find((lesson) => lesson.id === id);
-}
-
 /**
  * The kanji filed under each radical (keyed by radical number), in the order the site teaches
  * them: grade 1 first, the Kanken levels last.
@@ -169,16 +153,4 @@ export function computeRadicalUsage(): Record<number, number> {
   );
 }
 
-export const KANJI_SITEMAP_PATHS: string[] = [
-  KANJI_BASE_PATH,
-  KANJI_RADICALS_PATH,
-  KANJI_RADICALS_QUIZ_PATH,
-  ...kanjiTracksIn('vi').flatMap((track) => [
-    kanjiTrackPath(track.slug),
-    ...track.lessons.flatMap((lesson) => [
-      kanjiLessonPath(track.slug, lesson.id),
-      kanjiQuizPath(track.slug, lesson.id),
-      kanjiWritingPath(track.slug, lesson.id)
-    ])
-  ])
-];
+export const KANJI_SITEMAP_PATHS: string[] = [KANJI_RADICALS_PATH, KANJI_RADICALS_QUIZ_PATH];

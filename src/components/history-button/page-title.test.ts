@@ -29,9 +29,8 @@ describe('pageTitleFromPath', () => {
   });
 
   it('names kanji tracks, lessons and radicals', () => {
-    expect(title('/kanji/grade-1/lesson-3/quiz')).toBe('Kanji lớp 1 / Bài 3 / Trắc nghiệm');
     expect(title('/kanji/radicals#radical-12')).toBe('Bộ thủ');
-    expect(title('/kanji')).toBe('Kanji');
+    expect(title('/kanji/radicals/quiz')).toBe('Trắc nghiệm bộ thủ');
   });
 
   it('names the Kanji N5 units', () => {

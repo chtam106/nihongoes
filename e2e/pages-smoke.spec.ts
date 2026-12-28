@@ -213,32 +213,12 @@ const VIETNAMESE_PAGES: { name: string; path: string }[] = [
   },
   // Kanji
   {
-    name: 'kanji hub',
-    path: '/vi/kanji'
-  },
-  {
     name: 'kanji radicals',
     path: '/vi/kanji/radicals'
   },
   {
     name: 'kanji radical quiz',
     path: '/vi/kanji/radicals/quiz'
-  },
-  {
-    name: 'kanji track overview',
-    path: '/vi/kanji/grade-1'
-  },
-  {
-    name: 'kanji lesson detail',
-    path: '/vi/kanji/grade-1/lesson-1'
-  },
-  {
-    name: 'kanji quiz',
-    path: '/vi/kanji/grade-1/lesson-1/quiz'
-  },
-  {
-    name: 'kanji writing',
-    path: '/vi/kanji/grade-1/lesson-1/writing'
   },
   {
     name: 'kanji N5 hub',

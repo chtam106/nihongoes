@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { isCourseLevel } from '@/constants/courses/levels.ts';
 import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/constants/courses/seo.ts';
-import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import {
   getKanjiN4Unit,
   KANJI_N4_COUNTS,
@@ -33,7 +32,6 @@ const COURSE_LESSON_PATH =
 const COURSE_EXTRA_PATH = /^\/(n5|n4|n3|n2|n1|frontend)\/(intro|reference)$/;
 const LISTENING_PAGE_PATH = /^\/listening\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
 const MOCK_TEST_PAGE_PATH = /^\/mock-test\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
-const KANJI_PAGE_PATH = /^\/kanji\/([^/]+)(?:\/([^/]+)(?:\/(quiz|writing))?)?$/;
 
 /** The kana charts and exercises: each has its own title and description under `seo.alphabet`. */
 const ALPHABET_PAGES: Record<string, string> = {
@@ -257,7 +255,10 @@ async function getCourseLessonSeo(
   };
 }
 
-async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<SeoText | undefined> {
+async function getRadicalsPageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
   if (!logicalPath.startsWith('/kanji/')) {
     return undefined;
   }
@@ -281,61 +282,7 @@ async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<Seo
     };
   }
 
-  const match = KANJI_PAGE_PATH.exec(logicalPath);
-
-  if (!match) {
-    return undefined;
-  }
-
-  const [, trackSlug, lessonId, section] = match;
-  const track = kanjiTrackMetaIn(locale).find((item) => item.slug === trackSlug);
-
-  if (!track) {
-    return undefined;
-  }
-
-  if (!lessonId) {
-    return {
-      title: `${SITE_NAME} | ${t('overviewTitle')} | ${track.name}`,
-      description: track.intro
-    };
-  }
-
-  const { getKanjiLesson } = await import('@/constants/kanji/tracks.ts');
-  const lesson = getKanjiLesson(track.slug, lessonId, locale);
-
-  if (!lesson) {
-    return undefined;
-  }
-
-  const lessonHeading = `${t('lessonLabel', { number: lesson.number })}: ${lesson.title}`;
-  const sectionTitle =
-    section === 'quiz' ? t('quizTitle') : section === 'writing' ? t('writing') : undefined;
-  const heading = sectionTitle
-    ? `${t('lessonLabel', { number: lesson.number })} | ${sectionTitle}`
-    : lessonHeading;
-
-  if (section) {
-    return {
-      title: `${SITE_NAME} | ${track.name} | ${heading}`,
-      description: track.intro
-    };
-  }
-
-  // Each lesson says which kanji it teaches; the track intro was the same on every lesson.
-  const values = {
-    track: track.name,
-    number: lesson.number,
-    title: lesson.title,
-    count: lesson.kanji.length,
-    kanji: lesson.kanji.map((entry) => entry.char).join('')
-  };
-  const full = `${t('lessonMeta', values)} ${t('lessonMetaCards')}`;
-
-  return {
-    title: `${SITE_NAME} | ${track.name} | ${heading}`,
-    description: full.length <= MAX_DESCRIPTION_LENGTH ? full : t('lessonMeta', values)
-  };
+  return undefined;
 }
 
 async function getKanjiN5PageSeo(
@@ -540,10 +487,10 @@ async function getSeoText(
     return mockTestPageSeo;
   }
 
-  const kanjiPageSeo = await getKanjiPageSeo(logicalPath, locale);
+  const radicalsPageSeo = await getRadicalsPageSeo(logicalPath, locale);
 
-  if (kanjiPageSeo) {
-    return kanjiPageSeo;
+  if (radicalsPageSeo) {
+    return radicalsPageSeo;
   }
 
   const kanjiN5PageSeo = await getKanjiN5PageSeo(logicalPath, locale);
