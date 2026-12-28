@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 40 (embedded questions, てみます, ～さ, ～かな). */
+/** Minna no Nihongo Shokyu II - Lesson 40 (embedded questions, てみます, ～さ, ～でしょうか). */
 export const n4Lesson40: Lesson<Bilingual> = {
   id: 'lesson-40',
   number: 40,
@@ -10,8 +10,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
     en: "I'll try asking the staff"
   },
   focus: {
-    vi: 'Lồng câu hỏi với か/かどうか, thử làm với てみます, danh từ hóa tính từ với ～さ, và tự hỏi nhẹ với ～かな.',
-    en: 'Put a question inside a sentence with か/かどうか, try things out with てみます, turn adjectives into nouns with ～さ, and wonder to yourself with ～かな.'
+    vi: 'Lồng câu hỏi với か/かどうか, thử làm với てみます, danh từ hóa tính từ với ～さ, và hỏi nhẹ nhàng với ～でしょうか.',
+    en: 'Put a question inside a sentence with か/かどうか, try things out with てみます, turn adjectives into nouns with ～さ, and ask gently with ～でしょうか.'
   },
   vocab: [
     {
@@ -23,7 +23,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{測|はか}ります、{量|はか}ります',
+      word: '{測|はか}ります／{量|はか}ります',
       reading: 'はかります',
       partOfSpeech: 'verb',
       meaning: {
@@ -35,8 +35,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{確|たし}かめます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xác nhận',
-        en: 'to check, to confirm'
+        vi: 'kiểm tra cho chắc, xác nhận',
+        en: 'to make sure, to confirm'
       }
     },
     {
@@ -44,8 +44,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'vừa [cỡ ~]',
-        en: 'to fit [the size ~]'
+        vi: 'vừa vặn (サイズが～: vừa cỡ)',
+        en: 'to fit (サイズが～: to be the right size)'
       }
     },
     {
@@ -86,24 +86,16 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có [nội dung câu hỏi thi]',
-        en: 'to come up [a question ~ on a test]'
+        vi: 'ra, có trong đề thi (問題が～: câu hỏi ra trong đề)',
+        en: 'to come up on a test (問題が～: a question comes up)'
       }
     },
     {
       word: '{相|そう}{談|だん}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nói chuyện, thảo luận',
-        en: 'to talk over, to discuss'
-      }
-    },
-    {
-      word: '{必|ひつ}{要|よう} [な]',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'cần thiết',
-        en: 'necessary'
+        vi: 'bàn bạc, hỏi ý kiến (先生に～: hỏi ý kiến thầy cô)',
+        en: 'to talk over, to ask for advice (先生に～: to ask a teacher for advice)'
       }
     },
     {
@@ -259,27 +251,19 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{個|こ}',
-      partOfSpeech: 'suffix',
-      meaning: {
-        vi: 'cái, chiếc (đếm vật nhỏ)',
-        en: '(counter for small objects)'
-      }
-    },
-    {
       word: '～{本|ほん}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'cái, cây, chiếc (vật dạng dài)',
-        en: '(counter for long objects)'
+        vi: 'đơn vị đếm vật dài (bút, ô, chai, ...; đọc ほん, ぽん hoặc ぼん tùy số)',
+        en: '(counter for long objects; read ほん, ぽん or ぼん depending on the number)'
       }
     },
     {
       word: '～{杯|はい}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'cốc, ly (đồ uống)',
-        en: '~ cups, ~ glasses (of a drink)'
+        vi: 'đơn vị đếm cốc, ly đồ uống (đọc はい, ぱい hoặc ばい tùy số)',
+        en: '~ cups, ~ glasses (of a drink; read はい, ぱい or ばい depending on the number)'
       }
     },
     {
@@ -299,18 +283,10 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～グラム',
-      partOfSpeech: 'suffix',
-      meaning: {
-        vi: 'gam (đơn vị khối lượng)',
-        en: '~ grams (unit of weight)'
-      }
-    },
-    {
       word: '～{以|い}{上|じょう}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'trên ~',
+        vi: 'từ ~ trở lên',
         en: '~ or more'
       }
     },
@@ -318,16 +294,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '～{以|い}{下|か}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'dưới ~',
+        vi: 'từ ~ trở xuống',
         en: '~ or less'
-      }
-    },
-    {
-      word: 'どうでしょうか',
-      partOfSpeech: 'expression',
-      meaning: {
-        vi: 'Như thế nào ạ?',
-        en: 'How is it? (polite)'
       }
     },
     {
@@ -342,7 +310,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{成|せい}{績|せき}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'thành tích',
+        vi: 'thành tích, kết quả học tập',
         en: 'grades, results'
       }
     },
@@ -361,23 +329,112 @@ export const n4Lesson40: Lesson<Bilingual> = {
         vi: 'bộ dạng, tình hình',
         en: 'appearance, situation'
       }
+    },
+    {
+      word: '{事|じ}{件|けん}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'vụ án, vụ việc (trộm cắp, giết người, ...)',
+        en: 'incident, case (theft, murder, ...)'
+      }
+    },
+    {
+      word: 'オートバイ',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'auto bicycle - xe máy, xe mô tô',
+        en: 'motorcycle'
+      }
+    },
+    {
+      word: '{爆|ばく}{弾|だん}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'quả bom',
+        en: 'bomb'
+      }
+    },
+    {
+      word: '{積|つ}みます',
+      partOfSpeech: 'verb',
+      meaning: {
+        vi: 'chất lên, xếp lên (車に 荷物を～: chất hành lý lên xe)',
+        en: 'to load, to pile up (車に 荷物を～: to load luggage into a car)'
+      }
+    },
+    {
+      word: '{運|うん}{転|てん}{手|しゅ}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'tài xế, người lái xe',
+        en: 'driver'
+      }
+    },
+    {
+      word: '{離|はな}れた',
+      partOfSpeech: 'verb',
+      meaningPartOfSpeech: 'adjective',
+      meaning: {
+        vi: 'cách một quãng, không ở gần (đứng trước danh từ, ～所: chỗ cách xa)',
+        en: 'some distance away (before a noun; ～所: a place some distance away)'
+      }
+    },
+    {
+      word: '{急|きゅう}に',
+      partOfSpeech: 'adverb',
+      meaning: {
+        vi: 'đột nhiên',
+        en: 'suddenly'
+      }
+    },
+    {
+      word: '{動|うご}かします',
+      partOfSpeech: 'verb',
+      meaning: {
+        vi: 'làm chuyển động, cho chạy (車を～: cho xe chạy)',
+        en: 'to move, to run (something) (車を～: to move a car)'
+      }
+    },
+    {
+      word: '{犯|はん}{人|にん}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'thủ phạm, tội phạm',
+        en: 'culprit, criminal'
+      }
+    },
+    {
+      word: '{男|おとこ}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'đàn ông (nói trống không, hay gặp trong tin vụ án; lịch sự thì nói 男の人)',
+        en: 'man (blunt, often used in crime news; 男の人 is more polite)'
+      }
+    },
+    {
+      word: '{手|て}に{入|い}れます',
+      partOfSpeech: 'verb',
+      meaning: {
+        vi: 'có được, kiếm được (thứ mình muốn)',
+        en: 'to get, to obtain (something you want)'
+      }
+    },
+    {
+      word: '{今|いま}でも',
+      partOfSpeech: 'adverb',
+      meaning: {
+        vi: 'đến bây giờ vẫn, ngay cả bây giờ',
+        en: 'even now, still'
+      }
     }
   ],
   phrases: [
     {
-      word: '{JL|ジェーエル}{１０７|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
+      word: 'どうでしょうか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/chị hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.',
-        en: 'Please check what time flight JL107 arrives.'
-      }
-    },
-    {
-      word: 'この ズボン、{試|ため}しに {履|は}いて みて も いいですか。',
-      partOfSpeech: 'expression',
-      meaning: {
-        vi: 'Tôi mặc thử cái quần này được không?',
-        en: 'May I try on these pants?'
+        vi: 'Thế nào ạ? (lịch sự hơn どうですか)',
+        en: 'How is it? (more polite than どうですか)'
       }
     }
   ],
@@ -403,7 +460,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'klara',
-          ja: '{先|せん}{生|せい}、ハンスは {学|がっ}{校|こう}で どうですか。{友|とも}だちが できるか {心|しん}{配|ぱい} なんです。',
+          ja: '{先|せん}{生|せい}、ハンスは{学|がっ}{校|こう}でどうですか？{友|とも}{達|だち}ができるかどうか、{心|しん}{配|ぱい}なんです。',
           meaning: {
             vi: 'Thưa cô, Hans ở trường như thế nào ạ? Tôi lo không biết nó có kết bạn được không.',
             en: "Ms. Ito, how is Hans doing at school? I'm worried about whether he can make friends."
@@ -411,7 +468,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ito',
-          ja: '{心|しん}{配|ぱい}しないで ください。クラスで とても {人|にん}{気|き}ですよ。',
+          ja: '{心|しん}{配|ぱい}しないでください。クラスでとても{人|にん}{気|き}ですよ。',
           meaning: {
             vi: 'Đừng lo. Ở lớp em Hans rất được các bạn quý.',
             en: "Please don't worry. He is very popular in class."
@@ -419,7 +476,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'それなら {安|あん}{心|しん}です。{勉|べん}{強|きょう}は どうですか。',
+          ja: 'それなら{安|あん}{心|しん}です。{勉|べん}{強|きょう}はどうですか？',
           meaning: {
             vi: 'Thế thì tôi yên tâm rồi. Việc học tập thì sao ạ?',
             en: "That's a relief. How are his studies?"
@@ -427,7 +484,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ito',
-          ja: '{毎|まい}{日|にち} テストが あって、{成|せい}{績|せき}も いいです。{算|さん}{数|すう}が {特|とく}に {上|じょう}{手|ず}ですね。',
+          ja: '{毎|まい}{日|にち}テストがあって、{成|せい}{績|せき}もいいです。{算|さん}{数|すう}が{特|とく}に{上|じょう}{手|ず}ですね。',
           meaning: {
             vi: 'Hàng ngày có bài kiểm tra, kết quả của em cũng tốt. Đặc biệt giỏi toán.',
             en: 'We have tests every day, and his grades are good too. He is especially good at math.'
@@ -435,15 +492,15 @@ export const n4Lesson40: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'ありがとう ございます。ところで、{運|うん}{動|どう}{会|かい}に {父|ちち}も {来|こ}られますか。',
+          ja: 'ありがとうございます。ところで、{運|うん}{動|どう}{会|かい}に{夫|おっと}も{来|き}てもいいですか？',
           meaning: {
-            vi: 'Cảm ơn cô. Nhân tiện, bố em có đến được ngày hội thể thao không?',
-            en: 'Thank you very much. By the way, can his father come to the sports day too?'
+            vi: 'Cảm ơn cô. Nhân tiện, chồng tôi cũng đến ngày hội thể thao được không ạ?',
+            en: 'Thank you very much. By the way, may my husband come to the sports day too?'
           }
         },
         {
           speakerId: 'ito',
-          ja: 'もちろんです。ぜひ {来|き}て ハンスの {様|よう}{子|す}を {見|み}て ください。',
+          ja: 'もちろんです。ぜひ{来|き}てハンスの{様|よう}{子|す}を{見|み}てください。',
           meaning: {
             vi: 'Tất nhiên. Xin mời đến xem em Hans thế nào nhé.',
             en: 'Of course. Please do come and see how Hans is doing.'
@@ -454,17 +511,17 @@ export const n4Lesson40: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'Question + か / かどうか',
+      pattern: 'Question ＋ か / かどうか',
       flashcardSentences: [
         {
-          ja: 'パーティーに {行|い}くか どうか、まだ わかりません。',
+          ja: 'パーティーに{行|い}くかどうか、まだわかりません。',
           meaning: {
             vi: 'Tôi vẫn chưa biết có đi dự tiệc hay không.',
             en: "I don't know yet whether I'll go to the party."
           }
         },
         {
-          ja: '{会|かい}{議|ぎ}が {何|なん}{時|じ}に {終|お}わるか、わかりません。',
+          ja: '{会|かい}{議|ぎ}が{何|なん}{時|じ}に{終|お}わるか、わかりません。',
           meaning: {
             vi: 'Tôi không biết mấy giờ cuộc họp kết thúc.',
             en: "I don't know what time the meeting will end."
@@ -473,9 +530,9 @@ export const n4Lesson40: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'JL１０７{便|びん}が {何|なん}{時|じ}に {着|つ}く',
+          before: '{JL|ジェーエル}{１０７|ひゃくなな}{便|びん}が{何|なん}{時|じ}に{着|つ}く',
           answer: 'か',
-          after: '、{調|しら}べて ください。',
+          after: '、{調|しら}べてください。',
           distractors: ['かどうか', 'のを', 'と'],
           meaning: {
             vi: 'Hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.',
@@ -483,23 +540,23 @@ export const n4Lesson40: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{台|たい}{風|ふう}が {東|とう}{京|きょう}に {来|く}る',
+          before: '{台|たい}{風|ふう}が{東|とう}{京|きょう}に{来|く}る',
           answer: 'かどうか',
-          after: '、まだ わかりません。',
-          distractors: ['かな', 'のを', 'と'],
+          after: '、まだわかりません。',
+          distractors: ['どうか', 'のを', 'と'],
           meaning: {
             vi: 'Vẫn chưa biết bão có đến Tokyo hay không.',
             en: "We don't know yet whether the typhoon will come to Tokyo."
           }
         },
         {
-          before: 'パーティーに {行|い}く かどうか、',
-          answer: 'まだ',
-          after: ' {決|き}めて いません。',
-          distractors: ['もう', 'また', 'ずっと'],
+          before: 'その{話|はなし}は',
+          answer: '{本|ほん}{当|とう}',
+          after: 'かどうか、わかりません。',
+          distractors: ['{本|ほん}{当|とう}だ', '{本|ほん}{当|とう}な', '{本|ほん}{当|とう}に'],
           meaning: {
-            vi: 'Tôi vẫn chưa quyết định có đi dự tiệc hay không.',
-            en: "I haven't decided yet whether to go to the party."
+            vi: 'Tôi không biết chuyện đó có thật hay không.',
+            en: "I don't know whether that story is true."
           }
         }
       ],
@@ -508,31 +565,73 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Questions inside a sentence (か / かどうか)'
       },
       explanation: {
-        vi: 'Đưa một câu hỏi vào trong câu: từ để hỏi + thể thường + か. Câu hỏi có/không thì dùng かどうか.',
-        en: 'To put a question inside a sentence, use question word + plain form + か. For a yes/no question, use かどうか ("whether or not").'
+        vi: 'Đặt một câu hỏi vào trong câu khác. Phần sau hay là わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- Câu hỏi có từ để hỏi (どこ, いつ, {何|なん}{時|じ}, ...): thể thường + か.\n- Câu hỏi có hay không: thể thường + かどうか. Phải có どうか.\nCách ghép trước か và かどうか giống nhau:\n- Động từ, tính từ い: thể thường ({来|く}るかどうか, {安|やす}いかどうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nTừ để hỏi đứng cuối câu hỏi thì thêm か ngay sau nó: {会|あ}ったのは いつか.\nKhi muốn chắc là không có sai sót thì nói まちがいが ないかどうか, không nói あるかどうか, vì điều cần xác nhận là "không có".',
+        en: 'To put a question inside another sentence. The second part is often わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- A question with a question word (どこ, いつ, {何|なん}{時|じ}, ...): plain form + か.\n- A yes/no question: plain form + かどうか ("whether or not"). You need どうか.\nThe words before か and かどうか take the same forms:\n- Verbs, い-adjectives: plain form ({来|く}るかどうか, {安|やす}いかどうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nWhen the question word comes at the end of the question, put か right after it: {会|あ}ったのは いつか.\nTo make sure there are no mistakes, say まちがいが ないかどうか, not あるかどうか, because what you want to confirm is that there are none.'
       },
       examples: [
         {
-          ja: 'JL１０７{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
+          ja: '{JL|ジェーエル}{１０７|ひゃくなな}{便|びん}が{何|なん}{時|じ}に{着|つ}くか、{調|しら}べてください。',
           meaning: {
-            vi: 'Hãy kiểm tra chuyến JL107 đến lúc mấy giờ.',
+            vi: 'Hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.',
             en: 'Please check what time flight JL107 arrives.'
           }
         },
         {
-          ja: '９{号|ごう}{台|たい}{風|ふう}が {東|とう}{京|きょう}に {来|く}るかどうか、まだ わかりません。',
+          ja: '{台|たい}{風|ふう}{９|きゅう}{号|ごう}が{東|とう}{京|きょう}に{来|く}るかどうか、まだわかりません。',
           meaning: {
             vi: 'Chưa biết bão số 9 có đến Tokyo hay không.',
             en: "We don't know yet whether Typhoon No. 9 will come to Tokyo."
           }
+        },
+        {
+          ja: 'その{話|はなし}は{本|ほん}{当|とう}かどうか、わかりません。',
+          meaning: {
+            vi: 'Tôi không biết chuyện đó có thật hay không.',
+            en: "I don't know whether that story is true."
+          }
+        },
+        {
+          ja: 'まちがいがないかどうか、{調|しら}べてください。',
+          meaning: {
+            vi: 'Hãy kiểm tra xem có sai sót gì không.',
+            en: 'Please check that there are no mistakes.'
+          }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{二|に}{次|じ}{会|かい}はどこへ{行|い}きましたか？',
+            meaning: {
+              vi: 'Tăng hai mọi người đi đâu thế?',
+              en: 'Where did you all go for the after-party?'
+            },
+            dialogueGroup: 'qa-40-1-1',
+            speaker: {
+              name: '女の人',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{酔|よ}っていたので、どこへ{行|い}ったか、{全|ぜん}{然|ぜん}{覚|おぼ}えていないんです。',
+            meaning: {
+              vi: 'Tôi say nên chẳng nhớ đã đi đâu nữa.',
+              en: "I was drunk, so I don't remember at all where we went."
+            },
+            dialogueGroup: 'qa-40-1-1',
+            speaker: {
+              name: '男の人',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'V-て みます',
       flashcardSentences: [
         {
-          ja: 'この {服|ふく}を {着|き}て みても いいですか。',
+          ja: 'この{服|ふく}を{着|き}てみてもいいですか？',
           meaning: {
             vi: 'Tôi mặc thử bộ đồ này được không?',
             en: 'May I try on these clothes?'
@@ -541,19 +640,19 @@ export const n4Lesson40: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'もう {一|いち}{度|ど} {試|ため}しに やって ',
+          before: 'もう{一|いち}{度|ど}{考|かんが}えて',
           answer: 'みます',
           after: '。',
-          distractors: ['みせます', 'おきます', 'しまいます'],
+          distractors: ['します', 'なります', 'できます'],
           meaning: {
-            vi: 'Tôi sẽ thử làm lại một lần nữa.',
-            en: "I'll try doing it one more time."
+            vi: 'Tôi sẽ thử nghĩ lại một lần nữa.',
+            en: "I'll try thinking about it one more time."
           }
         },
         {
-          before: '{長|なが}{崎|さき}へ {行|い}った ことが ありませんが、{一|いち}{度|ど} ',
+          before: '{長|なが}{崎|さき}へ{行|い}ったことがありませんが、{一|いち}{度|ど}',
           answer: '{行|い}って',
-          after: ' みたいです。',
+          after: 'みたいです。',
           distractors: ['{行|い}き', '{行|い}く', '{行|い}った'],
           meaning: {
             vi: 'Tôi chưa từng đi Nagasaki, tôi muốn đi thử một lần.',
@@ -561,10 +660,10 @@ export const n4Lesson40: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この {服|ふく}を {着|き}て ',
+          before: 'この{服|ふく}を{着|き}て',
           answer: 'みても',
-          after: ' いいですか。',
-          distractors: ['みせても', 'おいても', 'いても'],
+          after: 'いいですか？',
+          distractors: ['みるも', 'みたも', 'みも'],
           meaning: {
             vi: 'Tôi mặc thử bộ đồ này được không?',
             en: 'May I try on these clothes?'
@@ -576,31 +675,63 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Trying something out (てみます)'
       },
       explanation: {
-        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao". Đi với たい thành "muốn thử".',
-        en: 'V-て みます: do V to see what it is like or how it turns out. It does not mean "try hard to do something difficult" but "do it and see". With たい, it means "would like to try".'
+        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao".\nV-て みたいです: muốn thử làm V, nghe nhẹ nhàng hơn V-たいです.',
+        en: 'V-て みます: do V to see what it is like or how it turns out. It does not mean "try hard to do something difficult" but "do it and see".\nV-て みたいです: would like to try doing V. It sounds softer than V-たいです.'
       },
       examples: [
         {
-          ja: 'もう {一|いち}{度|ど} {試|ため}しに やって みます。',
+          ja: 'もう{一|いち}{度|ど}{考|かんが}えてみます。',
           meaning: {
-            vi: 'Tôi sẽ thử nghiệm lại một lần nữa.',
-            en: "I'll try doing it one more time."
+            vi: 'Tôi sẽ thử nghĩ lại một lần nữa.',
+            en: "I'll try thinking about it one more time."
           }
         },
         {
-          ja: '{長|なが}{崎|さき}へ {行|い}った ことが ありませんが、{一|いち}{度|ど} {行|い}って みたいです。',
+          ja: '{長|なが}{崎|さき}へ{行|い}ったことがありませんが、{一|いち}{度|ど}{行|い}ってみたいです。',
           meaning: {
-            vi: 'Tôi chưa đi đến Nagasaki, nhưng nhất định muốn đi thử một lần.',
+            vi: 'Tôi chưa đi Nagasaki bao giờ, tôi muốn đi thử một lần.',
             en: "I've never been to Nagasaki, but I'd like to go there once."
           }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Xin thử một món đồ thì hỏi V-て みても いいですか. Đồng ý thì đáp はい、どうぞ.',
+          en: 'To ask if you may try something, say V-て みても いいですか. To agree, answer はい、どうぞ.'
+        },
+        examples: [
+          {
+            ja: 'すみません。このズボンをはいてみてもいいですか？',
+            meaning: {
+              vi: 'Xin lỗi, tôi mặc thử cái quần này được không?',
+              en: 'Excuse me. May I try on these pants?'
+            },
+            dialogueGroup: 'qa-40-2-1',
+            speaker: {
+              name: '客',
+              gender: 'male'
+            }
+          },
+          {
+            ja: 'はい、どうぞ。',
+            meaning: {
+              vi: 'Vâng, mời anh.',
+              en: 'Yes, please go ahead.'
+            },
+            dialogueGroup: 'qa-40-2-1',
+            speaker: {
+              name: '店員',
+              gender: 'female'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'i-adj さ / na-adj さ',
       flashcardSentences: [
         {
-          ja: 'この {箱|はこ}の {重|おも}さを {量|はか}って ください。',
+          ja: 'この{箱|はこ}の{重|おも}さを{量|はか}ってください。',
           meaning: {
             vi: 'Hãy cân xem cái hộp này nặng bao nhiêu.',
             en: 'Please weigh this box to see how heavy it is.'
@@ -609,9 +740,9 @@ export const n4Lesson40: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{山|やま}の ',
+          before: '{山|やま}の',
           answer: '{高|たか}さ',
-          after: 'は どうやって {測|はか}るか、{知|し}っていますか。',
+          after: 'はどうやって{測|はか}るか、{知|し}っていますか？',
           distractors: ['{高|たか}い', '{高|たか}く', '{高|たか}いさ'],
           meaning: {
             vi: 'Bạn có biết người ta đo độ cao của núi bằng cách nào không?',
@@ -619,9 +750,9 @@ export const n4Lesson40: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{新|あたら}しい {橋|はし}の ',
+          before: '{新|あたら}しい{橋|はし}の',
           answer: '{長|なが}さ',
-          after: 'は ３,９１１メートルです。',
+          after: 'は{３,９１１|さんぜんきゅうひゃくじゅういち}メートルです。',
           distractors: ['{長|なが}い', '{長|なが}く', '{長|なが}いさ'],
           meaning: {
             vi: 'Chiều dài của cây cầu mới là 3.911 mét.',
@@ -629,13 +760,13 @@ export const n4Lesson40: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{親|おや}の {愛|あい}{情|じょう}の ',
-          answer: '{大|たい}{切|せつ}さ',
-          after: 'が わかりました。',
-          distractors: ['{大|たい}{切|せつ}な', '{大|たい}{切|せつ}なさ', '{大|たい}{切|せつ}に'],
+          before: 'この{町|まち}の',
+          answer: 'よさ',
+          after: 'がわかりました。',
+          distractors: ['いいさ', 'いい', 'よく'],
           meaning: {
-            vi: 'Tôi đã hiểu được sự quý giá của tình thương cha mẹ.',
-            en: "I came to understand how precious parents' love is."
+            vi: 'Tôi đã hiểu được cái hay của thị trấn này.',
+            en: 'I came to understand what is good about this town.'
           }
         }
       ],
@@ -647,84 +778,124 @@ export const n4Lesson40: Lesson<Bilingual> = {
         vi: 'Bỏ い của tính từ い (hoặc lấy thân tính từ な) rồi thêm さ để tạo danh từ chỉ mức độ: {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい thành よさ.',
         en: 'Drop the い of an い-adjective (or take the stem of a な-adjective) and add さ to make a noun of degree, like "high" → "height": {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい becomes よさ.'
       },
-
       examples: [
         {
-          ja: '{山|やま}の {高|たか}さは どうやって {測|はか}るか、{知|し}っていますか。',
+          ja: '{新|あたら}しい{橋|はし}の{長|なが}さは{３,９１１|さんぜんきゅうひゃくじゅういち}メートルです。',
           meaning: {
-            vi: 'Anh/chị có biết người ta đo chiều cao núi như thế nào không?',
-            en: 'Do you know how the height of a mountain is measured?'
-          }
-        },
-        {
-          ja: '{新|あたら}しい {橋|はし}の {長|なが}さは ３,９１１メートルです。',
-          meaning: {
-            vi: 'Chiều dài cây cầu mới là 3.911 mét.',
+            vi: 'Chiều dài của cây cầu mới là 3.911 mét.',
             en: 'The length of the new bridge is 3,911 meters.'
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{山|やま}の{高|たか}さはどうやって{測|はか}るか、{知|し}っていますか？',
+            meaning: {
+              vi: 'Anh có biết người ta đo độ cao của núi bằng cách nào không?',
+              en: 'Do you know how the height of a mountain is measured?'
+            },
+            dialogueGroup: 'qa-40-3-1',
+            speaker: {
+              name: '女の人',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'さあ……。インターネットで{調|しら}べましょう。',
+            meaning: {
+              vi: 'Ờ... Mình tra trên Internet nhé.',
+              en: "Hmm, I'm not sure. Let's look it up on the Internet."
+            },
+            dialogueGroup: 'qa-40-3-1',
+            speaker: {
+              name: '男の人',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     },
     {
-      pattern: '～かな',
+      pattern: '～でしょうか',
       flashcardSentences: [
         {
-          ja: 'あした {晴|は}れるかな。',
+          ja: 'ハンスは{学|がっ}{校|こう}でどうでしょうか？',
           meaning: {
-            vi: 'Không biết ngày mai trời có nắng không nhỉ. (nói thân mật)',
-            en: "I wonder if it'll be sunny tomorrow. (casual)"
+            vi: 'Hans ở trường thế nào ạ? (hỏi nhẹ nhàng, lịch sự)',
+            en: 'How is Hans doing at school? (gentle, polite)'
           }
         }
       ],
       clozes: [
         {
-          before: 'ハンスは {学|がっ}{校|こう}で {元|げん}{気|き}',
-          answer: 'かな',
-          after: '。',
-          distractors: ['だかな', 'なかな', 'ですかな'],
+          before: 'ミラーさんはあした',
+          answer: '{暇|ひま}',
+          after: 'でしょうか？',
+          distractors: ['{暇|ひま}だ', '{暇|ひま}な', '{暇|ひま}に'],
           meaning: {
-            vi: 'Không biết Hans ở trường có khỏe không nhỉ. (tự hỏi, nói thân mật)',
-            en: 'I wonder if Hans is doing well at school. (wondering to yourself, casual)'
+            vi: 'Không biết ngày mai anh Miller có rảnh không ạ? (hỏi nhẹ nhàng)',
+            en: 'Do you think Mr. Miller will be free tomorrow? (gentle question)'
           }
         },
         {
-          before: 'あした {雨|あめ}が {降|ふ}る',
-          answer: 'かな',
-          after: '。',
-          distractors: ['ですかな', 'ましょうか', 'かどうか'],
+          before: 'この{漢|かん}{字|じ}の{読|よ}み{方|かた}は{何|なん}',
+          answer: 'でしょうか',
+          after: '？',
+          distractors: ['だでしょうか', 'なでしょうか', 'ましょうか'],
           meaning: {
-            vi: 'Không biết mai có mưa không nhỉ. (tự hỏi, nói thân mật)',
-            en: "I wonder if it'll rain tomorrow. (wondering to yourself, casual)"
+            vi: 'Chữ Hán này đọc là gì ạ? (hỏi nhẹ nhàng)',
+            en: 'How do you read this kanji? (gentle question)'
           }
         },
         {
-          before: 'この ケーキ、おいしい',
-          answer: 'かな',
-          after: '。',
-          distractors: ['だかな', 'なかな', 'ですかな'],
+          before: 'バスは{何|なん}{時|じ}に',
+          answer: '{来|く}る',
+          after: 'でしょうか？',
+          distractors: ['{来|く}るだ', '{来|き}て', '{来|き}'],
           meaning: {
-            vi: 'Không biết cái bánh này có ngon không nhỉ. (tự hỏi, nói thân mật)',
-            en: 'I wonder if this cake is good. (wondering to yourself, casual)'
+            vi: 'Mấy giờ xe buýt đến ạ? (hỏi nhẹ nhàng)',
+            en: 'What time will the bus come? (gentle question)'
           }
         }
       ],
       title: {
-        vi: 'Tự hỏi nhẹ (～かな)',
-        en: 'Wondering to yourself (～かな)'
+        vi: 'Hỏi nhẹ nhàng (～でしょうか)',
+        en: 'Asking gently (～でしょうか)'
       },
       explanation: {
-        vi: 'かな ở cuối câu hỏi thể hiện tự hỏi, không đòi câu trả lời. Nhẹ nhàng hơn hỏi trực tiếp.',
-        en: 'かな at the end of a question shows that you are wondering to yourself and do not need an answer. It is softer than asking directly.'
+        vi: 'Dùng でしょう (bài 32) trong câu hỏi. Cách hỏi này không đòi người nghe trả lời chắc chắn, nên nghe nhẹ nhàng, lịch sự hơn ですか và ますか.\n- Động từ, tính từ い: thể thường ({来|く}るでしょうか, {安|やす}いでしょうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}でしょうか, いつでしょうか).\nどうでしょうか là cách nói lịch sự của どうですか.',
+        en: 'This is でしょう (Lesson 32) in a question. It does not press the listener for a definite answer, so it sounds softer and more polite than ですか and ますか.\n- Verbs, い-adjectives: plain form ({来|く}るでしょうか, {安|やす}いでしょうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}でしょうか, いつでしょうか).\nどうでしょうか is the polite way to say どうですか.'
       },
-      examples: [
-        {
-          ja: 'ハンスは {学|がっ}{校|こう}で {元|げん}{気|き}かな。',
-          meaning: {
-            vi: 'Không biết Hans ở trường có khỏe không nhỉ.',
-            en: 'I wonder if Hans is doing well at school.'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            ja: 'ハンスは{学|がっ}{校|こう}でどうでしょうか？',
+            meaning: {
+              vi: 'Hans ở trường thế nào ạ?',
+              en: 'How is Hans doing at school?'
+            },
+            dialogueGroup: 'qa-40-4-1',
+            speaker: {
+              name: 'クララ',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{元|げん}{気|き}ですよ。{友|とも}{達|だち}もたくさんいます。',
+            meaning: {
+              vi: 'Em ấy khỏe và vui lắm. Em ấy cũng có nhiều bạn.',
+              en: 'He is doing well. He has a lot of friends too.'
+            },
+            dialogueGroup: 'qa-40-4-1',
+            speaker: {
+              name: '伊藤先生',
+              gender: 'female'
+            }
           }
-        }
-      ]
+        ]
+      }
     }
   ]
 };

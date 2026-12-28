@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 41 (あげる/くれる/もらう, ～てあげる/もらう/くれる). */
+/** Minna no Nihongo Shokyu II - Lesson 41 (いただきます/くださいます/やります, ～て いただきます/くださいます/やります, ～て くださいませんか, N に). */
 export const n4Lesson41: Lesson<Bilingual> = {
   id: 'lesson-41',
   number: 41,
@@ -10,8 +10,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
     en: 'My teacher corrected my composition for me'
   },
   focus: {
-    vi: 'Diễn tả cho/nhận với あげる/くれる/もらう và ～てあげる/もらう/くれる, gồm kính ngữ ください và khiêm nhường いただき.',
-    en: 'Talk about giving and receiving with あげる/くれる/もらう and ～てあげる/もらう/くれる, including the respectful ください and the humble いただき.'
+    vi: 'Nói về cho và nhận với người trên, người dưới bằng いただきます, くださいます, やります, nhờ vả với ～て くださいませんか, và nói "để làm quà" với N に.',
+    en: 'Talk about giving to and receiving from people above or below you with いただきます, くださいます, やります, make requests with ～て くださいませんか, and say "as a gift" with N に.'
   },
   vocab: [
     {
@@ -42,16 +42,16 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{上|あ}げます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tăng; cho (chiều ra)',
-        en: 'to raise; to give (to someone else)'
+        vi: 'tăng, nâng (nhiệt độ, giá, ...)',
+        en: 'to raise (the temperature, a price, ...)'
       }
     },
     {
       word: '{下|さ}げます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hạ, giảm (giá, nhiệt độ)',
-        en: 'to lower, to reduce (a price, the temperature)'
+        vi: 'hạ, giảm (nhiệt độ, giá, ...)',
+        en: 'to lower, to reduce (the temperature, a price, ...)'
       }
     },
     {
@@ -72,20 +72,11 @@ export const n4Lesson41: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{珍|めずら}しい',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'hiếm',
-        en: 'rare'
-      }
-    },
-    {
       word: 'お{祝|いわ}い',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'chúc mừng, quà mừng',
-        en: 'congratulations, congratulatory gift'
+        vi: 'lời chúc mừng, quà mừng (～を します: chúc mừng)',
+        en: 'congratulations, congratulatory gift (～を します: to congratulate)'
       }
     },
     {
@@ -109,8 +100,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{興|きょう}{味|み}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hứng thú (～があります: có quan tâm đến)',
-        en: 'interest (～があります: to be interested in)'
+        vi: 'sự hứng thú, sự quan tâm (コンピューターに ～が あります: có hứng thú với máy tính)',
+        en: 'interest (コンピューターに ～が あります: to be interested in computers)'
       }
     },
     {
@@ -243,6 +234,78 @@ export const n4Lesson41: Lesson<Bilingual> = {
       }
     },
     {
+      word: '{祖|そ}{父|ふ}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'ông (của mình)',
+        en: '(my) grandfather'
+      }
+    },
+    {
+      word: '{祖|そ}{母|ぼ}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'bà (của mình)',
+        en: '(my) grandmother'
+      }
+    },
+    {
+      word: '{孫|まご}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'cháu nội, cháu ngoại (của mình)',
+        en: '(my) grandchild'
+      }
+    },
+    {
+      word: 'お{孫|まご}さん',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'cháu nội, cháu ngoại (của người khác)',
+        en: "(someone else's) grandchild"
+      }
+    },
+    {
+      word: 'おじ',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'chú, cậu, bác trai, ... (của mình)',
+        en: '(my) uncle'
+      }
+    },
+    {
+      word: 'おじさん',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'chú, cậu, bác trai, ... (của người khác)',
+        en: "(someone else's) uncle"
+      }
+    },
+    {
+      word: 'おば',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'cô, dì, bác gái, ... (của mình)',
+        en: '(my) aunt'
+      }
+    },
+    {
+      word: 'おばさん',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'cô, dì, bác gái, ... (của người khác)',
+        en: "(someone else's) aunt"
+      }
+    },
+    {
+      word: '{管|かん}{理|り}{人|にん}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'người quản lý (tòa nhà, chung cư, ...)',
+        en: 'building manager, caretaker'
+      }
+    },
+    {
       word: '{一|ひと}{言|こと}',
       partOfSpeech: 'noun',
       meaning: {
@@ -256,14 +319,6 @@ export const n4Lesson41: Lesson<Bilingual> = {
       meaning: {
         vi: 'từng ~',
         en: '~ each, ~ at a time'
-      }
-    },
-    {
-      word: '{二|ふた}{人|り}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'cặp đôi, hai người',
-        en: 'couple, two people'
       }
     },
     {
@@ -350,14 +405,14 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{中|なか}{身|み}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nội dung bên trong',
+        vi: 'thứ ở bên trong, nội dung bên trong',
         en: 'contents, what is inside'
       }
     }
   ],
   phrases: [
     {
-      word: '{結|けっ}{婚|こん} おめでとう ございます。',
+      word: 'ご{結|けっ}{婚|こん}おめでとうございます。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Chúc mừng đám cưới.',
@@ -365,7 +420,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'どうぞ お{幸|しあわ}せに。',
+      word: 'どうぞお{幸|しあわ}せに。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Chúc hai người hạnh phúc.',
@@ -405,7 +460,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'host',
-          ja: 'ワットさん、イズミさん、{結|けっ}{婚|こん} おめでとう ございます。では {乾|かん}{杯|ぱい}！',
+          ja: 'ワットさん、イズミさん、ご{結|けっ}{婚|こん}おめでとうございます。では、{乾|かん}{杯|ぱい}！',
           meaning: {
             vi: 'Anh Watt, chị Izumi, chúc mừng đám cưới. Nào nâng ly!',
             en: 'Mr. Watt, Izumi, congratulations on your marriage. Cheers!'
@@ -421,7 +476,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
         },
         {
           speakerId: 'host',
-          ja: '{続|つづ}いて、ゲストの {方|かた}から {一|ひと}{言|こと} お{願|ねが}い します。',
+          ja: '{続|つづ}いて、ゲストの{方|かた}から{一|ひと}{言|こと}お{願|ねが}いします。',
           meaning: {
             vi: 'Tiếp theo xin mời các vị khách phát biểu đôi lời chúc mừng.',
             en: 'Next, we would like to ask our guests to say a few words.'
@@ -429,7 +484,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: '{去|きょ}{年|ねん}の {夏|なつ}、ワット{先|せん}{生|せい}に {英|えい}{語|ご}を {教|おし}えて いただきました。{授|じゅ}{業|ぎょう}は とても {楽|たの}しく、{実|じつ}は イズミさんも {同|おな}じ クラス だったんです。',
+          ja: '{去|きょ}{年|ねん}の{夏|なつ}、ワット{先|せん}{生|せい}に{英|えい}{語|ご}を{教|おし}えていただきました。{授|じゅ}{業|ぎょう}はとても{楽|たの}しく、{実|じつ}はイズミさんも{同|おな}じクラスだったんです。',
           meaning: {
             vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng cùng lớp.',
             en: 'Last summer, Professor Watt taught me English. The classes were a lot of fun, and actually, Izumi was in the same class.'
@@ -437,7 +492,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: '{先|せん}{生|せい}は {整|せい}{理|り}の {本|ほん}も くださいました。{研|けん}{究|きゅう}{室|しつ}は いつも きれいですから、きっと お{宅|たく}も {素|す}{敵|てき} だと {思|おも}います。',
+          ja: '{先|せん}{生|せい}は{整|せい}{理|り}の{本|ほん}もくださいました。{研|けん}{究|きゅう}{室|しつ}はいつもきれいですから、きっとお{宅|たく}も{素|す}{敵|てき}だと{思|おも}います。',
           meaning: {
             vi: 'Thầy còn tặng tôi cuốn sách về sắp xếp. Phòng nghiên cứu lúc nào cũng sạch sẽ, chắc nhà hai người cũng tuyệt lắm.',
             en: "He also gave me his book on organizing. His office is always clean, so I'm sure your home is wonderful too."
@@ -445,7 +500,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
         },
         {
           speakerId: 'suzuki',
-          ja: 'どうぞ お{幸|しあわ}せに。',
+          ja: 'どうぞお{幸|しあわ}せに。',
           meaning: {
             vi: 'Xin chúc hai người hạnh phúc.',
             en: 'I wish you both every happiness.'
@@ -456,24 +511,24 @@ export const n4Lesson41: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'N を あげます / N を くれます / N を もらいます',
+      pattern: 'N を いただきます / N を くださいます / N を やります',
       flashcardSentences: [
         {
-          ja: '{先|せん}{生|せい}に {辞|じ}{書|しょ}を いただきました。',
+          ja: '{先|せん}{生|せい}に{辞|じ}{書|しょ}をいただきました。',
           meaning: {
             vi: 'Tôi đã được thầy tặng một cuốn từ điển. (khiêm nhường)',
             en: 'I received a dictionary from my teacher. (humble)'
           }
         },
         {
-          ja: '{先|せん}{生|せい}が {私|わたし}に {本|ほん}を くださいました。',
+          ja: '{先|せん}{生|せい}が{私|わたし}に{本|ほん}をくださいました。',
           meaning: {
             vi: 'Thầy giáo đã cho tôi một cuốn sách. (kính ngữ)',
             en: 'My teacher gave me a book. (respectful)'
           }
         },
         {
-          ja: '{毎|まい}{朝|あさ} {犬|いぬ}に えさを やります。',
+          ja: '{毎|まい}{朝|あさ}、{犬|いぬ}にえさをやります。',
           meaning: {
             vi: 'Sáng nào tôi cũng cho chó ăn.',
             en: 'I feed the dog every morning.'
@@ -482,27 +537,27 @@ export const n4Lesson41: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{社|しゃ}{長|ちょう}が {私|わたし}に お{土|み}{産|やげ}を ',
+          before: '{社|しゃ}{長|ちょう}が{私|わたし}にお{土|み}{産|やげ}を',
           answer: 'くださいました',
           after: '。',
-          distractors: ['いただきました', 'さしあげました', 'くれさいました'],
+          distractors: ['いただきました', 'さしあげました', 'やりました'],
           meaning: {
-            vi: 'Giám đốc đã cho tôi quà lưu niệm. (kính ngữ)',
+            vi: 'Giám đốc tặng tôi quà. (kính ngữ)',
             en: 'The company president gave me a souvenir. (respectful)'
           }
         },
         {
-          before: '{私|わたし}は {先|せん}{生|せい}に {本|ほん}を ',
+          before: '{私|わたし}は{先|せん}{生|せい}に{本|ほん}を',
           answer: 'いただきました',
           after: '。',
-          distractors: ['くださいました', 'さしあげました', 'やりました'],
+          distractors: ['くださいました', 'くれました', 'くださいます'],
           meaning: {
             vi: 'Tôi đã được thầy giáo tặng sách. (khiêm nhường)',
             en: 'I received a book from my teacher. (humble)'
           }
         },
         {
-          before: '{毎|まい}{朝|あさ} {犬|いぬ}に えさを ',
+          before: '{毎|まい}{朝|あさ}、{犬|いぬ}にえさを',
           answer: 'やります',
           after: '。',
           distractors: ['くれます', 'くださいます', 'いただきます'],
@@ -513,42 +568,51 @@ export const n4Lesson41: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cho và nhận đồ vật',
-        en: 'Giving and receiving things'
+        vi: 'Cho và nhận với người trên, người dưới',
+        en: 'Giving and receiving with people above or below you'
       },
       explanation: {
-        vi: 'あげる: tôi/bạn cho người khác. くれる: ai đó cho tôi/chúng ta. もらう: tôi nhận từ ai. Kính ngữ: くださいます. Khiêm nhường: いただきます.',
-        en: 'あげる: I or you give something to someone else. くれる: someone gives something to me or us. もらう: I receive something from someone. Respectful form of くれます: くださいます. Humble form of もらいます: いただきます.'
+        vi: 'Bài 7 và bài 24 đã học もらいます, くれます, あげます. Khi bên kia là người trên hay người dưới thì đổi động từ:\n- N1 に N2 を いただきます: tôi nhận từ người trên (thay cho もらいます).\n- N1 が {私|わたし}に N2 を くださいます: người trên cho tôi (thay cho くれます). {私|わたし}に thường được lược đi.\n- N1 に N2 を やります: tôi cho người dưới (con, cháu, ...), con vật, cây cối. Nay nhiều người dùng あげます thay やります, nhất là khi cho người, vì nghe lịch sự hơn.\nいただきます và くださいます cũng dùng khi người nhận là người nhà tôi.\nÔng bà, bố mẹ mình cho thì vẫn dùng もらいます, くれます.\nTôi tặng người trên thì dùng さしあげます.',
+        en: 'Lessons 7 and 24 taught もらいます, くれます and あげます. When the other person is above or below you, the verb changes:\n- N1 に N2 を いただきます: I receive something from someone above me (instead of もらいます).\n- N1 が {私|わたし}に N2 を くださいます: someone above me gives me something (instead of くれます). {私|わたし}に is usually left out.\n- N1 に N2 を やります: I give something to someone below me (my child, my grandchild, ...), an animal or a plant. Many people now use あげます instead of やります, especially for people, because it sounds more polite.\nYou also use いただきます and くださいます when the person who receives is in your family.\nFor gifts from your own parents or grandparents, keep もらいます and くれます.\nTo give something to someone above you, use さしあげます.'
       },
       examples: [
         {
-          ja: '{田|た}{中|なか}さんが {私|わたし}に {皿|さら}を くれました。',
+          ja: '{私|わたし}は{社|しゃ}{長|ちょう}にお{土|み}{産|やげ}をいただきました。',
           meaning: {
-            vi: 'Anh Tanaka tặng tôi cái đĩa.',
-            en: 'Mr. Tanaka gave me a plate.'
+            vi: 'Tôi được giám đốc tặng quà.',
+            en: 'I received a souvenir from the company president.'
           }
         },
         {
-          ja: '{社|しゃ}{長|ちょう}が {私|わたし}に お{土|み}{産|やげ}を くださいました。',
+          ja: '{社|しゃ}{長|ちょう}が{私|わたし}にお{土|み}{産|やげ}をくださいました。',
           meaning: {
             vi: 'Giám đốc tặng tôi quà.',
             en: 'The company president gave me a souvenir.'
           }
+        },
+        {
+          ja: '{部|ぶ}{長|ちょう}が{娘|むすめ}にお{土|み}{産|やげ}をくださいました。',
+          meaning: {
+            vi: 'Trưởng phòng tặng quà cho con gái tôi.',
+            en: 'The department manager gave my daughter a souvenir.'
+          }
+        },
+        {
+          ja: '{私|わたし}は{犬|いぬ}にえさをやりました。',
+          meaning: {
+            vi: 'Tôi đã cho chó ăn.',
+            en: 'I fed the dog.'
+          }
         }
       ],
       answers: {
-        explanation: {
-          vi: 'Dùng やります khi cho trẻ em, động vật, thực vật - trung tính hơn あげます.',
-          en: 'Use やります when you give something to children, animals or plants. It is more neutral than あげます.'
-        },
         examples: [
           {
-            ja: 'お{母|かあ}さん、サルに お{菓|か}{子|し}を あげても いい？',
+            ja: 'お{母|かあ}さん、{猿|さる}にお{菓|か}{子|し}をやってもいい？',
             meaning: {
               vi: 'Mẹ ơi, con cho khỉ ăn kẹo được không?',
               en: 'Mom, can I give the monkey some candy?'
             },
-
             dialogueGroup: 'qa-41-1-1',
             speaker: {
               name: '子ども',
@@ -556,12 +620,11 @@ export const n4Lesson41: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '……だめよ。「サルに {食|た}べ{物|もの}を やらないで ください」と {書|か}いて あるでしょう。',
+            ja: 'だめよ。あそこに「{猿|さる}にえさをやらないでください」と{書|か}いてあるでしょう？',
             meaning: {
-              vi: '...Không được. Có ghi "Xin đừng cho khỉ ăn" kia kìa.',
-              en: '...No, you can\'t. See, it says "Please do not feed the monkeys."'
+              vi: 'Không được đâu. Đằng kia có ghi "Xin đừng cho khỉ ăn" mà.',
+              en: 'No, you can\'t. See, it says over there, "Please do not feed the monkeys."'
             },
-
             dialogueGroup: 'qa-41-1-1',
             speaker: {
               name: '母',
@@ -572,56 +635,57 @@ export const n4Lesson41: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～て あげます / ～て もらいます / ～て くれます',
+      pattern: '～て いただきます / ～て くださいます / ～て やります',
       flashcardSentences: [
         {
-          ja: '{友|とも}{達|だち}が {傘|かさ}を {貸|か}して くれました。',
-          meaning: {
-            vi: 'Bạn tôi đã cho tôi mượn ô. (bạn là chủ ngữ, làm giúp tôi)',
-            en: 'My friend lent me an umbrella. (the friend is the subject and does me a favor)'
-          }
-        },
-        {
-          ja: '{先|せん}{生|せい}に {作|さく}{文|ぶん}を {直|なお}して いただきました。',
+          ja: '{先|せん}{生|せい}に{作|さく}{文|ぶん}を{直|なお}していただきました。',
           meaning: {
             vi: 'Tôi đã được thầy sửa bài văn cho. (khiêm nhường)',
             en: 'I had my composition corrected by my teacher. (humble)'
           }
         },
         {
-          ja: '{部|ぶ}{長|ちょう}が {駅|えき}まで {送|おく}って くださいました。',
+          ja: '{部|ぶ}{長|ちょう}が{駅|えき}まで{送|おく}ってくださいました。',
           meaning: {
             vi: 'Trưởng phòng đã đưa tôi ra ga. (kính ngữ)',
             en: 'The department manager took me to the station. (respectful)'
+          }
+        },
+        {
+          ja: '{犬|いぬ}を{散|さん}{歩|ぽ}に{連|つ}れて{行|い}ってやりました。',
+          meaning: {
+            vi: 'Tôi đã dắt chó đi dạo.',
+            en: 'I took the dog for a walk.'
           }
         }
       ],
       clozes: [
         {
-          before: '{私|わたし}は {先|せん}{生|せい}に {作|さく}{文|ぶん}を {直|なお}して ',
+          before: '{私|わたし}は{先|せん}{生|せい}に{作|さく}{文|ぶん}を{直|なお}して',
           answer: 'いただきました',
           after: '。',
-          distractors: ['くださいました', 'さしあげました', 'くれました'],
+          distractors: ['くださいました', 'くれました', 'くださいます'],
           meaning: {
             vi: 'Tôi được thầy giáo sửa giúp bài văn. (khiêm nhường)',
             en: 'I had my composition corrected by my teacher. (humble)'
           }
         },
         {
-          before: '{課|か}{長|ちょう}が {車|くるま}を {直|なお}して ',
+          before: '{課|か}{長|ちょう}が{私|わたし}の{車|くるま}を{直|なお}して',
           answer: 'くださいました',
           after: '。',
           distractors: ['いただきました', 'さしあげました', 'やりました'],
           meaning: {
-            vi: 'Trưởng ban đã sửa xe giúp tôi. (kính ngữ)',
+            vi: 'Tổ trưởng đã sửa xe giúp tôi. (kính ngữ)',
             en: 'The section chief fixed my car for me. (respectful)'
           }
         },
         {
-          before: '{息|むす}{子|こ}に {紙|かみ}の {飛|ひ}{行|こう}{機|き}を {作|つく}って ',
+          before:
+            '{私|わたし}は{息|むす}{子|こ}に{紙|かみ}の{飛|ひ}{行|こう}{機|き}を{作|つく}って',
           answer: 'やりました',
           after: '。',
-          distractors: ['くださいました', 'いただきました', 'くれました'],
+          distractors: ['くださいました', 'くれました', 'くださいます'],
           meaning: {
             vi: 'Tôi đã làm máy bay giấy cho con trai. (cho người dưới)',
             en: 'I made a paper airplane for my son. (for someone younger)'
@@ -629,43 +693,49 @@ export const n4Lesson41: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cho và nhận hành vi',
-        en: 'Giving and receiving favors'
+        vi: 'Làm giúp, được làm giúp: với người trên, người dưới',
+        en: 'Favors to and from people above or below you'
       },
       explanation: {
-        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật.\n- あげる: tôi làm giúp người khác.\n- もらう: tôi được người khác làm cho (người làm đi với に).\n- くれる: người khác làm cho tôi (người làm đi với が).\nVí dụ: {部|ぶ}{長|ちょう}が {報|ほう}{告|こく}{書|しょ}を {直|なお}して くれました = {部|ぶ}{長|ちょう}に {報|ほう}{告|こく}{書|しょ}を {直|なお}して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).',
-        en: 'て form + あげる / もらう / くれる turns an action into a favor. The direction is the same as when you give and receive things.\n- あげる: I do something for someone else.\n- もらう: I have someone do something for me (the person who does it takes に).\n- くれる: someone does something for me (the person who does it takes が).\nFor example: {部|ぶ}{長|ちょう}が {報|ほう}{告|こく}{書|しょ}を {直|なお}して くれました = {部|ぶ}{長|ちょう}に {報|ほう}{告|こく}{書|しょ}を {直|なお}して もらいました (the department manager corrected my report for me).'
+        vi: 'いただきます, くださいます, やります cũng đứng sau thể て để nói việc làm giúp, thay cho V-て もらいます, V-て くれます, V-て あげます (bài 24):\n- V-て いただきます: tôi được người trên làm giúp. Người làm đi với に.\n- V-て くださいます: người trên làm giúp tôi. Người làm đi với が.\n- V-て やります: tôi làm giúp người dưới hoặc con vật. Với người thì nay hay dùng V-て あげます.\nCùng một việc nói được hai cách: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (trưởng phòng đã sửa báo cáo giúp tôi).',
+        en: 'いただきます, くださいます and やります also follow the て form to talk about favors, instead of V-て もらいます, V-て くれます, V-て あげます (Lesson 24):\n- V-て いただきます: I have someone above me do something for me. The person who does it takes に.\n- V-て くださいます: someone above me does something for me. The person who does it takes が.\n- V-て やります: I do something for someone below me or for an animal. For people, V-て あげます is common now.\nYou can say the same thing in two ways: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (the department manager corrected my report for me).'
       },
-
       examples: [
         {
-          ja: '{課|か}{長|ちょう}が {車|くるま}を {直|なお}して くれました。',
+          ja: '{私|わたし}は{部|ぶ}{長|ちょう}に{手|て}{紙|がみ}のまちがいを{直|なお}していただきました。',
           meaning: {
-            vi: 'Trưởng phòng sửa xe cho tôi.',
-            en: 'The section chief fixed my car for me.'
+            vi: 'Tôi được trưởng phòng sửa giúp chỗ sai trong thư.',
+            en: 'The department manager corrected the mistakes in my letter for me.'
           }
         },
         {
-          ja: '{妻|つま}が {茶|さ}{道|どう}を {教|おし}えて くれました。',
+          ja: '{部|ぶ}{長|ちょう}の{奥|おく}さんがお{茶|ちゃ}を{教|おし}えてくださいました。',
           meaning: {
-            vi: 'Vợ tôi dạy trà đạo cho tôi.',
-            en: 'My wife taught me the tea ceremony.'
+            vi: 'Vợ của trưởng phòng đã dạy trà đạo cho tôi.',
+            en: "The department manager's wife taught me the tea ceremony."
           }
         },
         {
-          ja: '{息|むす}{子|こ}に {紙|かみ}の {飛|ひ}{行|こう}{機|き}を {作|つく}って あげました。',
+          ja: '{息|むす}{子|こ}に{紙|かみ}の{飛|ひ}{行|こう}{機|き}を{作|つく}ってやりました。',
           meaning: {
-            vi: 'Tôi làm máy bay giấy cho con trai.',
+            vi: 'Tôi đã làm máy bay giấy cho con trai.',
             en: 'I made a paper airplane for my son.'
           }
         }
       ]
     },
     {
-      pattern: '～て ください / ～ていただけませんか',
+      pattern: '～て くださいませんか',
       flashcardSentences: [
         {
-          ja: 'すみません、{写|しゃ}{真|しん}を {撮|と}って いただけませんか。',
+          ja: 'もう{少|すこ}し{大|おお}きい{声|こえ}で{話|はな}してくださいませんか？',
+          meaning: {
+            vi: 'Anh/Chị nói to hơn một chút được không ạ? (lịch sự hơn てください)',
+            en: 'Could you speak a little louder, please? (more polite than てください)'
+          }
+        },
+        {
+          ja: 'すみません、{写|しゃ}{真|しん}を{撮|と}っていただけませんか？',
           meaning: {
             vi: 'Xin lỗi, anh có thể chụp giúp tôi một tấm ảnh được không? (nhờ rất lịch sự)',
             en: 'Excuse me, could you please take a picture for me? (a very polite request)'
@@ -674,20 +744,19 @@ export const n4Lesson41: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before:
-            'すみませんが、{新|あたら}しい コピー{機|き}の {使|つか}い{方|かた}を {教|おし}えて ',
+          before: 'すみませんが、{新|あたら}しいコピー{機|き}の{使|つか}い{方|かた}を{教|おし}えて',
           answer: 'くださいませんか',
-          after: '。',
-          distractors: ['くださいましたか', 'いただきませんか', 'さしあげませんか'],
+          after: '？',
+          distractors: ['いただきませんか', 'あげませんか', 'やりませんか'],
           meaning: {
             vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách dùng máy photocopy mới được không ạ?',
             en: 'Excuse me, could you please show me how to use the new copier?'
           }
         },
         {
-          before: '{先|せん}{生|せい}、レポートを ',
+          before: '{先|せん}{生|せい}、レポートを',
           answer: '{見|み}て',
-          after: ' くださいませんか。',
+          after: 'くださいませんか？',
           distractors: ['{見|み}って', '{見|み}る', '{見|み}た'],
           meaning: {
             vi: 'Thưa thầy, thầy xem giúp em bài báo cáo được không ạ?',
@@ -695,71 +764,95 @@ export const n4Lesson41: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{駅|えき}までの {道|みち}を {教|おし}えて ',
-          answer: 'いただけませんか',
-          after: '。',
-          distractors: ['いただきませんか', 'くださいましたか', 'もらいましたか'],
+          before: '{荷|に}{物|もつ}が{重|おも}い',
+          answer: 'んですが',
+          after: '、ちょっと{手|て}{伝|つだ}ってくださいませんか？',
+          distractors: ['んですか', 'のに', 'ように'],
           meaning: {
-            vi: 'Anh/chị chỉ giúp tôi đường đến ga được không ạ?',
-            en: 'Could you please tell me the way to the station?'
+            vi: 'Hành lý nặng quá, anh/chị giúp tôi một chút được không ạ?',
+            en: 'My luggage is heavy. Could you help me a little, please?'
           }
         }
       ],
       title: {
-        vi: 'Nhờ vả kính ngữ (てください)',
-        en: 'Making polite requests (てください)'
+        vi: 'Nhờ lịch sự (～て くださいませんか)',
+        en: 'Asking politely (～て くださいませんか)'
       },
       explanation: {
-        vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn.',
-        en: '～て ください is an ordinary request or instruction. When you ask someone above you, use ～て いただけませんか, which is more polite.'
+        vi: 'Dùng để nhờ người nghe làm giúp. Mức lịch sự tăng dần: ～て ください (bài 14), ～て くださいませんか, ～て いただけませんか (bài 26).\nTrước lời nhờ hay nói lý do bằng ～んですが.',
+        en: 'Use it to ask the listener to do something for you. From less to more polite: ～て ください (Lesson 14), ～て くださいませんか, ～て いただけませんか (Lesson 26).\nThe reason often comes before the request, with ～んですが.'
       },
-      examples: [
-        {
-          ja: '{新|あたら}しい コピー{機|き}の {使|つか}い{方|かた}を {教|おし}えて ください。',
-          meaning: {
-            vi: 'Anh/chị chỉ cho tôi cách dùng máy photocopy mới được không?',
-            en: 'Please show me how to use the new copier.'
+      examples: [],
+      answers: {
+        explanation: {
+          vi: 'Đồng ý thì đáp ええ、いいですよ. Từ chối thì đáp すみません、ちょっと…….',
+          en: 'To agree, answer ええ、いいですよ. To refuse, answer すみません、ちょっと…….'
+        },
+        examples: [
+          {
+            ja: '{新|あたら}しいコピー{機|き}の{使|つか}い{方|かた}がよくわからないんですが、ちょっと{教|おし}えてくださいませんか？',
+            meaning: {
+              vi: 'Tôi không rõ cách dùng máy photocopy mới, anh chỉ giúp tôi một chút được không ạ?',
+              en: "I'm not sure how to use the new copier. Could you show me, please?"
+            },
+            dialogueGroup: 'qa-41-3-1',
+            speaker: {
+              name: '女の人',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'ええ、いいですよ。',
+            meaning: {
+              vi: 'Vâng, được chứ.',
+              en: 'Sure, no problem.'
+            },
+            dialogueGroup: 'qa-41-3-1',
+            speaker: {
+              name: '男の人',
+              gender: 'male'
+            }
           }
-        }
-      ]
+        ]
+      }
     },
     {
-      pattern: 'N に V-て あげます (commemorative)',
+      pattern: 'N に V',
       flashcardSentences: [
         {
-          ja: '{誕|たん}{生|じょう}{日|び}の お{祝|いわ}いに {時|と}{計|けい}を もらいました。',
+          ja: '{誕|たん}{生|じょう}{日|び}のお{祝|いわ}いに{時|と}{計|けい}をもらいました。',
           meaning: {
-            vi: 'Tôi được tặng đồng hồ nhân dịp sinh nhật.',
+            vi: 'Tôi được tặng đồng hồ làm quà sinh nhật.',
             en: 'I got a watch as a birthday present.'
           }
         }
       ],
       clozes: [
         {
-          before: '{田|た}{中|なか}さんが {結|けっ}{婚|こん}の お{祝|いわ}い',
+          before: '{田|た}{中|なか}さんが{結|けっ}{婚|こん}のお{祝|いわ}い',
           answer: 'に',
-          after: ' この {皿|さら}を くださいました。',
-          distractors: ['で', 'を', 'が'],
+          after: 'この{皿|さら}をくださいました。',
+          distractors: ['へ', 'を', 'が'],
           meaning: {
-            vi: 'Anh Tanaka đã tặng tôi cái đĩa này làm quà mừng cưới.',
+            vi: 'Anh Tanaka tặng tôi cái đĩa này làm quà cưới.',
             en: 'Mr. Tanaka gave me this plate as a wedding present.'
           }
         },
         {
-          before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}の お{土|み}{産|やげ}',
-          answer: 'に',
-          after: ' チョコレートを {買|か}いました。',
-          distractors: ['で', 'を', 'が'],
+          before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}',
+          answer: 'の',
+          after: 'お{土|み}{産|やげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
+          distractors: ['に', 'を', 'な'],
           meaning: {
-            vi: 'Tôi đã mua sô cô la làm quà chuyến đi Hokkaido.',
-            en: 'I bought chocolate as a souvenir of my trip to Hokkaido.'
+            vi: 'Tôi mua búp bê làm quà trong chuyến du lịch Hokkaido.',
+            en: 'I bought a doll as a souvenir of my trip to Hokkaido.'
           }
         },
         {
-          before: '{父|ちち}の {誕|たん}{生|じょう}{日|び}の プレゼント',
-          answer: 'に',
-          after: ' ネクタイを あげました。',
-          distractors: ['で', 'を', 'が'],
+          before: '{父|ちち}の{誕|たん}{生|じょう}{日|び}のプレゼントにネクタイ',
+          answer: 'を',
+          after: 'あげました。',
+          distractors: ['が', 'に', 'で'],
           meaning: {
             vi: 'Tôi đã tặng bố cà vạt làm quà sinh nhật.',
             en: 'I gave my father a tie as a birthday present.'
@@ -767,19 +860,26 @@ export const n4Lesson41: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm quà kỷ niệm (に...てあげる)',
-        en: 'Giving something as a gift (に...てあげる)'
+        vi: 'Để làm quà, làm kỷ niệm (N に)',
+        en: 'As a gift, as a memento (N に)'
       },
       explanation: {
-        vi: 'N に nói việc làm giúp hay vật tặng đó là quà gì, nhân dịp gì (quà mừng, quà lưu niệm...).',
-        en: 'N に tells what kind of gift the thing or the favor is, or what occasion it is for (a congratulatory gift, a souvenir, ...).'
+        vi: 'に ở đây nghĩa là "để làm ~", nói món đồ hay việc làm đó dùng làm gì: làm quà cưới ({結|けっ}{婚|こん}の お{祝|いわ}いに), làm quà đi xa về (お{土|み}{産|やげ}に), làm kỷ niệm ({記|き}{念|ねん}に), ...\nKhác に chỉ thời gian: {誕|たん}{生|じょう}{日|び}に là "vào ngày sinh nhật", {誕|たん}{生|じょう}{日|び}の プレゼントに là "để làm quà sinh nhật".',
+        en: 'Here に means "as ~". It says what the thing or the action is for: as a wedding present ({結|けっ}{婚|こん}の お{祝|いわ}いに), as a souvenir (お{土|み}{産|やげ}に), as a memento ({記|き}{念|ねん}に), ...\nThis is not the に for time: {誕|たん}{生|じょう}{日|び}に is "on someone\'s birthday", {誕|たん}{生|じょう}{日|び}の プレゼントに is "as a birthday present".'
       },
       examples: [
         {
-          ja: '{田|た}{中|なか}さんが {結|けっ}{婚|こん}の お{祝|いわ}いに この {皿|さら}を くださいました。',
+          ja: '{田|た}{中|なか}さんが{結|けっ}{婚|こん}のお{祝|いわ}いにこの{皿|さら}をくださいました。',
           meaning: {
             vi: 'Anh Tanaka tặng tôi cái đĩa này làm quà cưới.',
             en: 'Mr. Tanaka gave me this plate as a wedding present.'
+          }
+        },
+        {
+          ja: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}のお{土|み}{産|やげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
+          meaning: {
+            vi: 'Tôi mua búp bê làm quà trong chuyến du lịch Hokkaido.',
+            en: 'I bought a doll as a souvenir of my trip to Hokkaido.'
           }
         }
       ]

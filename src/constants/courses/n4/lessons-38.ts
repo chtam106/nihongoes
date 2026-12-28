@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 38 (の nominalization, 知っていますか, 時, ～のに). */
+/** Minna no Nihongo Shokyu II - Lesson 38 (〜のは, 〜のが, 〜のを 忘れました, 〜のを 知っていますか, 〜のは N です). */
 export const n4Lesson38: Lesson<Bilingual> = {
   id: 'lesson-38',
   number: 38,
@@ -10,32 +10,16 @@ export const n4Lesson38: Lesson<Bilingual> = {
     en: 'I forgot to turn off the light'
   },
   focus: {
-    vi: 'Biến hành động thành chủ đề với の, hỏi biết hay không với 知っていますか, nói thời điểm với 時, và đối lập với ～のに.',
-    en: 'Turn actions into topics with の, ask whether someone knows something with 知っていますか, say when with 時, and express contrast with ～のに.'
+    vi: 'Biến hành động thành danh từ với の, nói quên làm việc gì với 〜のを 忘れました, hỏi có biết một việc không với 〜のを 知っていますか và nhấn mạnh danh từ với 〜のは N です.',
+    en: 'Turn actions into nouns with の, say what you forgot to do with 〜のを 忘れました, ask whether someone knows about something with 〜のを 知っていますか, and stress a noun with 〜のは N です.'
   },
   vocab: [
-    {
-      word: '{参|さん}{加|か}します',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'tham gia [~ đi du lịch]',
-        en: 'to take part in, to join [a trip]'
-      }
-    },
     {
       word: '{育|そだ}てます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chăm sóc, nuôi dưỡng',
-        en: 'to raise, to take care of'
-      }
-    },
-    {
-      word: '{運|はこ}びます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'vận chuyển',
-        en: 'to carry, to transport'
+        vi: 'nuôi (con), trồng (hoa, cây, ...)',
+        en: 'to raise (a child), to grow (flowers, trees, ...)'
       }
     },
     {
@@ -58,32 +42,32 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{入|い}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bật [điện nguồn]',
-        en: 'to turn on [the power]'
+        vi: 'bật [電源を～: nguồn điện]',
+        en: 'to turn on [電源を～: the power]'
       }
     },
     {
       word: '{切|き}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tắt [điện nguồn]',
-        en: 'to turn off [the power]'
+        vi: 'tắt [電源を～: nguồn điện]',
+        en: 'to turn off [電源を～: the power]'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'khóa [ổ khóa]',
-        en: 'to lock [a lock]'
+        vi: 'khóa [かぎを～: ổ khóa, cửa]',
+        en: 'to lock [かぎを～: a lock, a door]'
       }
     },
     {
       word: 'つきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nói [うそを～: dối]',
-        en: 'to tell [うそを～: a lie]'
+        vi: 'nói dối [うそを～]',
+        en: 'to tell a lie [うそを～]'
       }
     },
     {
@@ -147,36 +131,11 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{駅|えき}{前|まえ}',
-      partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'adverb',
-      meaning: {
-        vi: 'trước ga',
-        en: 'in front of the station'
-      }
-    },
-    {
       word: '{海|かい}{岸|がん}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'bờ biển',
         en: 'coast, seashore'
-      }
-    },
-    {
-      word: '{工|こう}{場|じょう}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'nhà máy',
-        en: 'factory'
-      }
-    },
-    {
-      word: '{村|むら}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'làng',
-        en: 'village'
       }
     },
     {
@@ -199,7 +158,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{電|でん}{源|げん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'điện nguồn',
+        vi: 'nguồn điện',
         en: 'power, power supply'
       }
     },
@@ -209,14 +168,6 @@ export const n4Lesson38: Lesson<Bilingual> = {
       meaning: {
         vi: 'thói quen, tập quán',
         en: 'habit, custom'
-      }
-    },
-    {
-      word: '{健|けん}{康|こう}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'sức khỏe',
-        en: 'health'
       }
     },
     {
@@ -233,23 +184,6 @@ export const n4Lesson38: Lesson<Bilingual> = {
       meaning: {
         vi: 'năm kia',
         en: 'the year before last'
-      }
-    },
-    {
-      word: 'いけない',
-      partOfSpeech: 'interjection',
-      meaning: {
-        vi: '[A,] không được rồi (khi làm nhầm)',
-        en: '[Oh] no! (when you make a mistake)'
-      }
-    },
-    {
-      word: 'お{先|さき}に',
-      partOfSpeech: 'adverb',
-      meaningPartOfSpeech: 'expression',
-      meaning: {
-        vi: 'Tôi (xin phép) về trước',
-        en: "(Excuse me,) I'm leaving before you"
       }
     },
     {
@@ -302,7 +236,15 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{判|はん}{子|こ}',
+      word: '～{冊|さつ}',
+      partOfSpeech: 'suffix',
+      meaning: {
+        vi: 'đơn vị đếm sách, vở, ...',
+        en: 'counter for books, notebooks, ...'
+      }
+    },
+    {
+      word: 'はんこ',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'con dấu',
@@ -332,6 +274,14 @@ export const n4Lesson38: Lesson<Bilingual> = {
       meaning: {
         vi: 'chị em',
         en: 'sisters'
+      }
+    },
+    {
+      word: '～{年|ねん}{生|せい}',
+      partOfSpeech: 'suffix',
+      meaning: {
+        vi: 'học sinh lớp ~, sinh viên năm thứ ~',
+        en: 'student in grade ~, ~-year student'
       }
     },
     {
@@ -367,12 +317,19 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{時|じ}{間|かん}がたちます',
+      word: '{世|せ}{話|わ}をします',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: 'expression',
       meaning: {
-        vi: 'thời gian trôi',
-        en: 'time passes'
+        vi: 'chăm sóc (trẻ em, người ốm, con vật, ...)',
+        en: 'to take care of (a child, a sick person, an animal, ...)'
+      }
+    },
+    {
+      word: '～{点|てん}',
+      partOfSpeech: 'suffix',
+      meaning: {
+        vi: '~ điểm (điểm thi, ...)',
+        en: '~ points (on a test, ...)'
       }
     },
     {
@@ -393,14 +350,6 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{不|ふ}{思|し}{議|ぎ} [な]',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'kỳ lạ',
-        en: 'strange, mysterious'
-      }
-    },
-    {
       word: '{年|ねん}{齢|れい}',
       partOfSpeech: 'noun',
       meaning: {
@@ -409,7 +358,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{仕|し}{方|かた}',
+      word: 'しかた',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'cách làm',
@@ -419,7 +368,16 @@ export const n4Lesson38: Lesson<Bilingual> = {
   ],
   phrases: [
     {
-      word: '{整|せい}{理|り} する のが {好|す}き なんです。',
+      word: 'あ、いけない。',
+      partOfSpeech: 'interjection',
+      meaningPartOfSpeech: 'expression',
+      meaning: {
+        vi: 'Ôi, chết rồi! (nói khi làm nhầm, quên hoặc làm hỏng việc gì)',
+        en: 'Oh no! (said when you make a mistake, forget something or spoil something)'
+      }
+    },
+    {
+      word: '{整|せい}{理|り}するのが{好|す}きなんです。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Tôi thích dọn dẹp.',
@@ -427,7 +385,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'お{先|さき}に {失|しつ}{礼|れい}します。',
+      word: 'お{先|さき}に{失|しつ}{礼|れい}します。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Tôi xin phép về trước.',
@@ -457,7 +415,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'staff',
-          ja: 'ワット{先|せん}{生|せい}、こちら {回|かい}{覧|らん}です。',
+          ja: 'ワット{先|せん}{生|せい}、こちら{回|かい}{覧|らん}です。',
           meaning: {
             vi: 'Thầy Watt, đây là tập thông báo.',
             en: 'Professor Watt, here is the circular.'
@@ -465,15 +423,15 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'watt',
-          ja: 'あ、どうも。{判|はん}{子|こ}を {押|お}す のを {手|て}{伝|つだ}って ください。',
+          ja: 'あ、どうも。はんこを{押|お}すのを{手|て}{伝|つだ}ってください。',
           meaning: {
-            vi: 'Ờ, cảm ơn chị. Chi giúp tôi đóng dấu nhé.',
+            vi: 'Ờ, cảm ơn chị. Chị giúp tôi đóng dấu nhé.',
             en: 'Oh, thanks. Please help me stamp it with my seal.'
           }
         },
         {
           speakerId: 'staff',
-          ja: '{研|けん}{究|きゅう}{室|しつ}は いつも きれいですね。{整|せい}{理|り}する のが お{上|じょう}{手|ず}ですね。',
+          ja: '{研|けん}{究|きゅう}{室|しつ}はいつもきれいですね。{整|せい}{理|り}するのがお{上|じょう}{手|ず}ですね。',
           meaning: {
             vi: 'Phòng nghiên cứu lúc nào cũng ngăn nắp. Thầy khéo sắp xếp nhỉ.',
             en: "Your office is always neat. You're good at organizing, aren't you?"
@@ -481,7 +439,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'watt',
-          ja: '{整|せい}{理|り}する のが {好|す}き なんです。{本|ほん}も きちんと {並|なら}べて います。',
+          ja: '{整|せい}{理|り}するのが{好|す}きなんです。{本|ほん}もきちんと{並|なら}べています。',
           meaning: {
             vi: 'Tôi thích dọn dẹp. Sách cũng được xếp ngay ngắn.',
             en: 'I like organizing things. I keep my books lined up neatly too.'
@@ -489,7 +447,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'staff',
-          ja: '「{上|じょう}{手|ず}な {整|せい}{理|り}の {方|ほう}{法|ほう}」という {本|ほん}を {書|か}いた そうですね。',
+          ja: '「{上|じょう}{手|ず}な{整|せい}{理|り}の{方|ほう}{法|ほう}」という{本|ほん}を{書|か}いたそうですね。',
           meaning: {
             vi: 'Nghe nói thầy đã viết cuốn "Phương pháp sắp xếp khéo léo".',
             en: 'I hear you wrote a book called "How to Organize Things Well."'
@@ -497,7 +455,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
         },
         {
           speakerId: 'watt',
-          ja: 'ええ。よかったら {一|いっ}{冊|さつ} {差|さ}し{上|あ}げますよ。',
+          ja: 'ええ。よかったら、{１冊|いっさつ}{差|さ}し{上|あ}げますよ。',
           meaning: {
             vi: 'Vâng. Nếu chị thích tôi tặng chị một quyển nhé.',
             en: "Yes. I'll give you a copy if you like."
@@ -508,125 +466,131 @@ export const n4Lesson38: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'V-plain の は / が ～',
+      pattern: 'V-dictionary ＋ のは Adj です',
       flashcardSentences: [
         {
-          ja: '{朝|あさ} {早|はや}く {起|お}きる のは {大|たい}{変|へん}です。',
+          ja: '{朝|あさ}{早|はや}く{起|お}きるのは{大|たい}{変|へん}です。',
           meaning: {
             vi: 'Dậy sớm thật là vất vả. (cách nói thông dụng khi trò chuyện)',
             en: 'Getting up early in the morning is hard. (a common way to say it in conversation)'
           }
         },
         {
-          ja: '{隣|となり}の {部|へ}{屋|や}で だれかが {歌|うた}って いる のが {聞|き}こえます。',
+          ja: 'いろいろな{国|くに}の{人|ひと}と{話|はな}すのは{楽|たの}しいです。',
           meaning: {
-            vi: 'Tôi nghe thấy có ai đó đang hát ở phòng bên cạnh.',
-            en: 'I can hear someone singing in the next room.'
+            vi: 'Nói chuyện với người từ nhiều nước rất vui. (cách nói thông dụng khi trò chuyện)',
+            en: 'Talking with people from many countries is fun. (a common way to say it in conversation)'
           }
         }
       ],
       clozes: [
         {
-          before: '{星|ほし}を {見|み}る',
+          before: '{漢|かん}{字|じ}の{意|い}{味|み}を{調|しら}べる',
           answer: 'の',
-          after: 'が {好|す}きです。',
-          distractors: ['もの', 'ところ', 'ため'],
+          after: 'は{楽|たの}しいです。',
+          distractors: ['な', 'ので', 'から'],
           meaning: {
-            vi: 'Tôi thích ngắm sao.',
-            en: 'I like looking at the stars.'
+            vi: 'Tra nghĩa chữ Hán rất vui.',
+            en: 'Looking up the meanings of kanji is fun.'
           }
         },
         {
-          before: '{財|さい}{布|ふ}を {持|も}つ の',
-          answer: 'を',
-          after: ' {忘|わす}れました。',
-          distractors: ['が', 'は', 'に'],
-          meaning: {
-            vi: 'Tôi quên mang ví.',
-            en: 'I forgot to bring my wallet.'
-          }
-        },
-        {
-          before: '{一|ひと}{人|り}で {山|やま}に {登|のぼ}る の',
+          before: '{一|ひと}{人|り}で{山|やま}に{登|のぼ}るの',
           answer: 'は',
-          after: ' {危|あぶ}ないです。',
-          distractors: ['を', 'に', 'で'],
+          after: '{危|あぶ}ないです。',
+          distractors: ['を', 'へ', 'と'],
           meaning: {
             vi: 'Leo núi một mình thì nguy hiểm.',
             en: 'Climbing a mountain alone is dangerous.'
           }
+        },
+        {
+          before: '{朝|あさ}{早|はや}く',
+          answer: '{散|さん}{歩|ぽ}する',
+          after: 'のは{気|き}{持|も}ちがいいです。',
+          distractors: ['{散|さん}{歩|ぽ}します', '{散|さん}{歩|ぽ}して', '{散|さん}{歩|ぽ}しよう'],
+          meaning: {
+            vi: 'Đi dạo sáng sớm thật dễ chịu.',
+            en: 'Taking a walk early in the morning feels good.'
+          }
         }
       ],
       title: {
-        vi: 'Danh từ hóa động từ với の',
-        en: 'Turning verbs into nouns with の'
+        vi: 'Nhận xét về một việc (〜のは + tính từ)',
+        en: 'Commenting on an activity (〜のは + adjective)'
       },
       explanation: {
-        vi: 'Thể nguyên dạng + の biến hành động thành danh từ, để nó đứng được ở chỗ của danh từ trong câu.',
-        en: 'Dictionary form + の turns an action into a noun, so it can go where a noun goes in the sentence, like "looking" in "I like looking at the stars."'
+        vi: 'の biến một cụm động từ thành danh từ ("việc ..."), nên cụm đó gắn được trợ từ và đứng ở chỗ của danh từ. Trước の không dùng thể ます.\nThể nguyên dạng + のは + tính từ dùng để nhận xét về một việc. Tính từ hay gặp: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです chỉ nói chung là quần vợt thú vị. テニスを {見|み}るのは おもしろいです nói rõ là việc xem quần vợt thú vị.\nの ở đây gần nghĩa với こと (bài 25), khi trò chuyện hay dùng の hơn. Riêng 〜ことが できます, 〜ことが あります và {趣|しゅ}{味|み}は 〜ことです thì phải dùng こと.',
+        en: 'の turns a verb phrase into a noun ("doing ..."), so it can take a particle and go where a noun goes. Do not use the ます form before の.\nDictionary form + のは + adjective comments on an activity. Common adjectives: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです only says that tennis in general is interesting. テニスを {見|み}るのは おもしろいです makes it clear that watching tennis is interesting.\nHere の is close in meaning to こと (Lesson 25), and の is more common in conversation. But 〜ことが できます, 〜ことが あります and {趣|しゅ}{味|み}は 〜ことです always need こと.'
       },
       examples: [
         {
-          ja: '{星|ほし}を {見|み}る のが {好|す}きです。',
+          ja: '{絵|え}をかくのは{楽|たの}しいです。',
           meaning: {
-            vi: 'Tôi thích ngắm sao.',
-            en: 'I like looking at the stars.'
+            vi: 'Vẽ tranh rất vui.',
+            en: 'Drawing pictures is fun.'
           }
         },
         {
-          ja: '{財|さい}{布|ふ}を {持|も}つ のを {忘|わす}れました。',
+          ja: 'テニスを{見|み}るのはおもしろいです。',
           meaning: {
-            vi: 'Tôi quên mang ví.',
-            en: 'I forgot to bring my wallet.'
+            vi: 'Xem quần vợt rất thú vị.',
+            en: 'Watching tennis is interesting.'
+          }
+        },
+        {
+          ja: '{一|ひと}{人|り}でこの{荷|に}{物|もつ}を{運|はこ}ぶのは{無|む}{理|り}です。',
+          meaning: {
+            vi: 'Một mình thì không mang nổi chỗ hành lý này.',
+            en: 'Carrying this luggage by yourself is impossible.'
           }
         }
       ]
     },
     {
-      pattern: 'V-plain の が {好|す}き / {上|じょう}{手|ず} / {下|へ}{手|た}',
+      pattern: 'V-dictionary ＋ のが Adj です',
       flashcardSentences: [
         {
-          ja: '{妹|いもうと}は {絵|え}を {描|か}く のが {上|じょう}{手|ず}です。',
+          ja: '{妹|いもうと}は{絵|え}をかくのが{上|じょう}{手|ず}です。',
           meaning: {
             vi: 'Em gái tôi vẽ giỏi.',
             en: 'My younger sister is good at drawing.'
           }
         },
         {
-          ja: '{私|わたし}は {本|ほん}を {読|よ}む のが {好|す}きです。',
+          ja: '{私|わたし}は{本|ほん}を{読|よ}むのが{好|す}きです。',
           meaning: {
             vi: 'Tôi thích đọc sách.',
             en: 'I like reading books.'
           }
         }
       ],
-
       clozes: [
         {
-          before: '{東|とう}{京|きょう}の {人|ひと}は {歩|ある}く の',
+          before: '{東|とう}{京|きょう}の{人|ひと}は{歩|ある}くの',
           answer: 'が',
-          after: ' {速|はや}いです。',
-          distractors: ['を', 'は', 'に'],
+          after: '{速|はや}いです。',
+          distractors: ['を', 'へ', 'と'],
           meaning: {
             vi: 'Người Tokyo đi bộ nhanh.',
             en: 'People in Tokyo walk fast.'
           }
         },
         {
-          before: '{私|わたし}たちは {花|はな}を {育|そだ}てる ',
+          before: '{夫|おっと}は{花|はな}を{育|そだ}てる',
           answer: 'の',
-          after: 'が {得|とく}{意|い}です。',
+          after: 'が{上|じょう}{手|ず}です。',
           distractors: ['な', 'もの', 'を'],
           meaning: {
-            vi: 'Chúng tôi giỏi trồng hoa.',
-            en: 'We are good at growing flowers.'
+            vi: 'Chồng tôi trồng hoa giỏi.',
+            en: 'My husband is good at growing flowers.'
           }
         },
         {
-          before: '{妹|いもうと}は {絵|え}を ',
-          answer: '{描|か}く',
-          after: ' のが {上|じょう}{手|ず}です。',
-          distractors: ['{描|か}きます', '{描|か}いて', '{描|か}き'],
+          before: '{妹|いもうと}は{絵|え}を',
+          answer: 'かく',
+          after: 'のが{上|じょう}{手|ず}です。',
+          distractors: ['かきます', 'かいて', 'かき'],
           meaning: {
             vi: 'Em gái tôi vẽ tranh giỏi.',
             en: 'My younger sister is good at drawing pictures.'
@@ -634,53 +598,58 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'の với tính từ thích/giỏi/dở',
-        en: 'の with adjectives for liking and being good or bad at something'
+        vi: 'Thích, giỏi, nhanh ở việc gì (〜のが + tính từ)',
+        en: 'Liking, being good at or being fast at something (〜のが + adjective)'
       },
       explanation: {
-        vi: 'Thêm の sau động từ khi tính từ nói về một hoạt động: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {得|とく}{意|い}, {苦|にが}{手|て}.',
-        en: 'Add の after the verb when the adjective describes an activity: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {得|とく}{意|い}, {苦|にが}{手|て}.'
+        vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nỞ bài 9, trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです).',
+        en: 'Dictionary form + のが + adjective says that someone likes, dislikes, is good or bad at, or is fast or slow at doing something. Common adjectives: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {速|はや}い, {遅|おそ}い.\nIn Lesson 9, a noun came before が ({花|はな}が {好|す}きです). To say that you like doing something, add の after the verb ({花|はな}を {育|そだ}てるのが {好|す}きです).'
       },
-
       examples: [
         {
-          ja: '{東|とう}{京|きょう}の {人|ひと}は {歩|ある}く のが {速|はや}いです。',
+          ja: '{星|ほし}を{見|み}るのが{好|す}きです。',
           meaning: {
-            vi: 'Người Tokyo đi bộ nhanh.',
-            en: 'People in Tokyo walk fast.'
+            vi: 'Tôi thích ngắm sao.',
+            en: 'I like looking at the stars.'
           }
         },
         {
-          ja: '{私|わたし}たちは {花|はな}を {育|そだ}てる のが {得|とく}{意|い}です。',
+          ja: '{夫|おっと}は{花|はな}を{育|そだ}てるのが{上|じょう}{手|ず}です。',
           meaning: {
-            vi: 'Chúng tôi rất giỏi trồng hoa.',
-            en: 'We are good at growing flowers.'
+            vi: 'Chồng tôi trồng hoa giỏi.',
+            en: 'My husband is good at growing flowers.'
+          }
+        },
+        {
+          ja: '{東|とう}{京|きょう}の{人|ひと}は{歩|ある}くのが{速|はや}いです。',
+          meaning: {
+            vi: 'Người Tokyo đi bộ nhanh.',
+            en: 'People in Tokyo walk fast.'
           }
         }
       ]
     },
     {
-      pattern: 'V-plain の に なれます / {忘|わす}れます',
+      pattern: 'V-dictionary ＋ のを {忘|わす}れました',
       flashcardSentences: [
         {
-          ja: '{宿|しゅく}{題|だい}を {持|も}って {来|く}る のを {忘|わす}れました。',
+          ja: '{宿|しゅく}{題|だい}を{持|も}って{来|く}るのを{忘|わす}れました。',
           meaning: {
             vi: 'Tôi quên mang bài tập đến.',
             en: 'I forgot to bring my homework.'
           }
         },
         {
-          ja: 'はしで {食|た}べる のに {慣|な}れました。',
+          ja: '{牛|ぎゅう}{乳|にゅう}を{買|か}うのを{忘|わす}れました。',
           meaning: {
-            vi: 'Tôi đã quen với việc ăn bằng đũa.',
-            en: "I've gotten used to eating with chopsticks."
+            vi: 'Tôi quên mua sữa.',
+            en: 'I forgot to buy milk.'
           }
         }
       ],
-
       clozes: [
         {
-          before: '{車|くるま}の {窓|まど}を {閉|し}める のを ',
+          before: '{車|くるま}の{窓|まど}を{閉|し}めるのを',
           answer: '{忘|わす}れました',
           after: '。',
           distractors: ['{忘|わす}れられました', '{覚|おぼ}えました', '{忘|わす}れません'],
@@ -690,9 +659,9 @@ export const n4Lesson38: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{電|でん}{気|き}を ',
+          before: '{電|でん}{気|き}を',
           answer: '{消|け}す',
-          after: ' のを {忘|わす}れました。',
+          after: 'のを{忘|わす}れました。',
           distractors: ['{消|け}します', '{消|き}えて', '{消|き}えた'],
           meaning: {
             vi: 'Tôi quên tắt đèn.',
@@ -700,9 +669,9 @@ export const n4Lesson38: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{宿|しゅく}{題|だい}を {出|だ}す',
+          before: '{宿|しゅく}{題|だい}を{出|だ}す',
           answer: 'の',
-          after: 'を {忘|わす}れて しまいました。',
+          after: 'を{忘|わす}れてしまいました。',
           distractors: ['もの', 'ところ', 'ため'],
           meaning: {
             vi: 'Tôi lỡ quên nộp bài tập mất rồi.',
@@ -711,107 +680,116 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thói quen với の (なれます, 忘れます)',
-        en: 'Getting used to and forgetting with の (なれます, 忘れます)'
+        vi: 'Quên làm việc gì (〜のを 忘れました)',
+        en: 'Forgetting to do something (〜のを 忘れました)'
       },
       explanation: {
-        vi: 'の biến động từ thành danh từ trước {慣|な}れます (quen với, dùng に) và {忘|わす}れます (quên, dùng を).',
-        en: 'の turns a verb into a noun before {慣|な}れます (to get used to, with に) and {忘|わす}れます (to forget, with を).'
+        vi: 'Thể nguyên dạng + のを {忘|わす}れました nói rõ mình quên làm việc gì. {鍵|かぎ}を {忘|わす}れました là quên chìa khóa, còn {鍵|かぎ}を {掛|か}けるのを {忘|わす}れました là quên khóa cửa.\nTrước の dùng thể nguyên dạng, không dùng thể た, dù chuyện đã qua.',
+        en: 'Dictionary form + のを {忘|わす}れました says exactly what you forgot to do. {鍵|かぎ}を {忘|わす}れました means you forgot your key, while {鍵|かぎ}を {掛|か}けるのを {忘|わす}れました means you forgot to lock the door.\nUse the dictionary form before の, not the た form, even though it is about the past.'
       },
-
       examples: [
         {
-          ja: '{車|くるま}の {窓|まど}を {閉|し}める のを {忘|わす}れました。',
+          ja: '{車|くるま}の{窓|まど}を{閉|し}めるのを{忘|わす}れました。',
           meaning: {
             vi: 'Tôi quên đóng cửa sổ ô tô.',
             en: 'I forgot to close the car window.'
+          }
+        },
+        {
+          ja: '{財|さい}{布|ふ}を{持|も}って{来|く}るのを{忘|わす}れました。',
+          meaning: {
+            vi: 'Tôi quên mang ví theo.',
+            en: 'I forgot to bring my wallet.'
           }
         }
       ]
     },
     {
-      pattern: '～{知|し}っていますか',
+      pattern: 'Plain form ＋ のを {知|し}っていますか',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんが {会|かい}{社|しゃ}を やめた のを {知|し}って いますか。',
+          ja: '{田|た}{中|なか}さんが{会|かい}{社|しゃ}をやめたのを{知|し}っていますか？',
           meaning: {
-            vi: 'Bạn có biết anh Tanaka đã nghỉ việc ở công ty không?',
+            vi: 'Anh/Chị có biết anh Tanaka đã nghỉ việc ở công ty không?',
             en: 'Do you know that Mr. Tanaka quit his job at the company?'
           }
         },
         {
-          ja: 'はい、{知|し}って います。',
+          ja: 'はい、{知|し}っています。',
           meaning: {
-            vi: 'Có, tôi biết. (trả lời câu "Bạn có biết anh Tanaka đã nghỉ việc ở công ty không?")',
+            vi: 'Có, tôi biết. (trả lời câu "Anh/Chị có biết anh Tanaka đã nghỉ việc ở công ty không?")',
             en: 'Yes, I do. (the answer to "Do you know that Mr. Tanaka quit his job at the company?")'
+          }
+        },
+        {
+          ja: 'いいえ、{知|し}りませんでした。',
+          meaning: {
+            vi: 'Không, tôi không biết. (trả lời câu "Anh/Chị có biết anh Tanaka đã nghỉ việc ở công ty không?", nghe hỏi mới biết chuyện đó)',
+            en: 'No, I didn\'t. (the answer to "Do you know that Mr. Tanaka quit his job at the company?", learning it from the question)'
           }
         },
         {
           ja: 'いいえ、{知|し}りません。',
           meaning: {
-            vi: 'Không, tôi không biết. (trả lời câu "Bạn có biết anh Tanaka đã nghỉ việc ở công ty không?")',
-            en: 'No, I don\'t. (the answer to "Do you know that Mr. Tanaka quit his job at the company?")'
+            vi: 'Không, tôi không biết. (trả lời câu "Anh/Chị có biết địa chỉ của anh Miller không?", nghe hỏi xong vẫn không biết)',
+            en: 'No, I don\'t. (the answer to "Do you know Mr. Miller\'s address?", still not knowing it after the question)'
           }
         }
       ],
-
       clozes: [
         {
-          before: '{宮|みや}{崎|ざき}さんが {赤|あか}ちゃんを {生|う}んだ ',
+          before: '{宮|みや}{崎|ざき}さんに{赤|あか}ちゃんが{生|う}まれた',
           answer: 'の',
-          after: 'を {知|し}っていますか。',
+          after: 'を{知|し}っていますか？',
           distractors: ['もの', 'ところ', 'な'],
           meaning: {
-            vi: 'Bạn có biết chị Miyazaki đã sinh em bé không?',
+            vi: 'Anh/Chị có biết chị Miyazaki đã sinh em bé không?',
             en: 'Do you know that Ms. Miyazaki had a baby?'
           }
         },
         {
-          before: '{駅|えき}の {前|まえ}に {新|あたら}しい {店|みせ}が できた のを ',
+          before: '{駅|えき}の{前|まえ}に{新|あたら}しい{店|みせ}ができたのを',
           answer: '{知|し}っていますか',
-          after: '。',
+          after: '？',
           distractors: ['{知|し}りますか', '{知|し}らせますか', '{分|わ}かりますか'],
           meaning: {
-            vi: 'Bạn có biết trước ga mới mở một cửa hàng không?',
+            vi: 'Anh/Chị có biết trước ga mới mở một cửa hàng không?',
             en: 'Do you know that a new store opened in front of the station?'
           }
         },
         {
           before:
-            '「{田|た}{中|なか}さんが {結|けっ}{婚|こん}した のを {知|し}っていますか。」「いいえ、',
-          answer: '{知|し}りません',
+            '「{田|た}{中|なか}さんが{結|けっ}{婚|こん}したのを{知|し}っていますか？」「いいえ、',
+          answer: '{知|し}りませんでした',
           after: '。」',
-          distractors: ['{知|し}っていません', '{知|し}っています', '{知|し}りませんか'],
+          distractors: ['{知|し}っていませんでした', '{知|し}っています', '{知|し}っていました'],
           meaning: {
-            vi: 'Bạn có biết anh Tanaka đã kết hôn không? - Không, tôi không biết.',
-            en: "Do you know that Mr. Tanaka got married? - No, I don't."
+            vi: 'Anh/Chị có biết anh Tanaka đã kết hôn không? - Không, tôi không biết. (nghe hỏi mới biết)',
+            en: "Do you know that Mr. Tanaka got married? - No, I didn't. (learning it from the question)"
           }
         }
       ],
       title: {
-        vi: 'Anh/chị có biết...? (知っていますか)',
-        en: 'Do you know that...? (知っていますか)'
+        vi: 'Anh/Chị có biết...? (〜のを 知っていますか)',
+        en: 'Do you know that...? (〜のを 知っていますか)'
       },
       explanation: {
-        vi: 'Thể thường + の を {知|し}っていますか hỏi người nghe có biết một sự việc không.',
-        en: 'Plain form + の を {知|し}っていますか asks whether the listener knows a certain fact.'
+        vi: 'Thể thường + のを {知|し}っていますか hỏi người nghe có biết một sự việc không. Trước の dùng được cả việc đã xảy ra ({生|う}まれたの) và việc sắp xảy ra ({結|けっ}{婚|こん}するの).',
+        en: 'Plain form + のを {知|し}っていますか asks whether the listener knows about something. The part before の can be something that already happened ({生|う}まれたの) or something that is going to happen ({結|けっ}{婚|こん}するの).'
       },
-
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời: はい、{知|し}っています hoặc いいえ、{知|し}りませんでした.',
-          en: "Answer with はい、{知|し}っています (Yes, I do) or いいえ、{知|し}りませんでした (No, I didn't know)."
+          vi: 'Biết thì trả lời はい、{知|し}っています. Không biết thì có hai cách:\n- いいえ、{知|し}りませんでした: trước đó không biết, nghe hỏi mới biết. Câu hỏi 〜のを {知|し}っていますか đã nói luôn sự việc, nên thường trả lời như vậy.\n- いいえ、{知|し}りません: nghe hỏi xong vẫn không biết. Ví dụ: được hỏi ミラーさんの {住|じゅう}{所|しょ}を {知|し}っていますか mà không biết địa chỉ.',
+          en: 'If you know, answer はい、{知|し}っています. If you do not, there are two answers:\n- いいえ、{知|し}りませんでした: you did not know before, and you learn it from the question. The question 〜のを {知|し}っていますか already tells you the fact, so this is the usual answer.\n- いいえ、{知|し}りません: you still do not know after hearing the question. For example, someone asks ミラーさんの {住|じゅう}{所|しょ}を {知|し}っていますか and you do not know the address.'
         },
-
         examples: [
           {
-            ja: '{宮|みや}{崎|ざき}さんが {赤|あか}ちゃんを {生|う}んだ ことを {知|し}っていますか。',
+            ja: '{宮|みや}{崎|ざき}さんに{赤|あか}ちゃんが{生|う}まれたのを{知|し}っていますか？',
             meaning: {
-              vi: 'Anh/chị có biết chị Miyazaki đã sinh em bé không?',
+              vi: 'Anh có biết chị Miyazaki đã sinh em bé không?',
               en: 'Do you know that Ms. Miyazaki had a baby?'
             },
-
             dialogueGroup: 'qa-38-4-1',
             speaker: {
               name: '佐藤',
@@ -819,12 +797,11 @@ export const n4Lesson38: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '……いいえ、{知|し}りません。いつですか。',
+            ja: 'いいえ、{知|し}りませんでした。いつですか？',
             meaning: {
-              vi: '...Không, tôi không biết. Bao giờ cơ?',
-              en: "...No, I don't. When was it?"
+              vi: 'Không, tôi không biết. Bao giờ thế chị?',
+              en: "No, I didn't. When was it?"
             },
-
             dialogueGroup: 'qa-38-4-1',
             speaker: {
               name: 'ミラー',
@@ -835,135 +812,118 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'N / V-plain {時|じ}',
+      pattern: 'Plain form ＋ のは N です',
       flashcardSentences: [
         {
-          ja: '{子|こ}{供|ども}の {時|とき}、よく {川|かわ}で {泳|およ}ぎました。',
+          ja: '{初|はじ}めて{会|あ}ったのはいつですか？',
           meaning: {
-            vi: 'Hồi nhỏ tôi hay bơi ở sông.',
-            en: 'When I was a child, I often swam in the river.'
+            vi: 'Lần đầu tiên hai người gặp nhau là khi nào? (nhấn mạnh vào thời điểm)',
+            en: 'When was it that you two first met? (stressing the time)'
           }
         },
         {
-          ja: '{日|に}{本|ほん}へ {来|き}た {時|とき}、{日|に}{本|ほん}{語|ご}が {全|ぜん}{然|ぜん} わかりませんでした。',
+          ja: '{私|わたし}が{会|あ}いたいのは{田|た}{中|なか}さんです。',
           meaning: {
-            vi: 'Khi mới đến Nhật, tôi hoàn toàn không hiểu tiếng Nhật.',
-            en: "When I came to Japan, I didn't understand Japanese at all."
-          }
-        }
-      ],
-
-      clozes: [
-        {
-          before: '{初|はじ}めて {日|に}{本|ほん}に ',
-          answer: '{来|き}た',
-          after: ' {時|とき}は、{何|なに}も わかりませんでした。',
-          distractors: ['{来|く}る', '{来|き}て', '{来|き}ます'],
-          meaning: {
-            vi: 'Lần đầu sang Nhật, tôi chẳng hiểu gì cả.',
-            en: "When I first came to Japan, I didn't understand anything."
-          }
-        },
-        {
-          before: '{暇|ひま}',
-          answer: 'な',
-          after: ' {時|とき}、よく {本|ほん}を {読|よ}みます。',
-          distractors: ['の', 'だ', 'に'],
-          meaning: {
-            vi: 'Lúc rảnh tôi hay đọc sách.',
-            en: 'When I have free time, I often read books.'
-          }
-        },
-        {
-          before: '{子|こ}ども',
-          answer: 'の',
-          after: ' {時|とき}、よく {海|うみ}で {泳|およ}ぎました。',
-          distractors: ['な', 'だ', 'に'],
-          meaning: {
-            vi: 'Hồi nhỏ tôi hay bơi ở biển.',
-            en: 'When I was a child, I often swam in the sea.'
-          }
-        }
-      ],
-      title: {
-        vi: 'Khi (時)',
-        en: 'When (時)'
-      },
-      explanation: {
-        vi: '{時|とき} ("khi") đứng sau thể thường hoặc N の. Thì của động từ trước {時|とき} cho biết việc đó đã xong chưa. Ví dụ: {日|に}{本|ほん}に {来|く}る {時|とき} (lúc đang trên đường sang, chưa đến), {日|に}{本|ほん}に {来|き}た {時|とき} (lúc đã đến Nhật). Danh từ thì thêm の. Ví dụ: {小|しょう}{学|がっ}{校|こう}の {時|とき} (hồi học tiểu học).',
-        en: '{時|とき} ("when") follows the plain form or N の. The tense of the verb before {時|とき} tells whether that action is already finished. For example: {日|に}{本|ほん}に {来|く}る {時|とき} (on the way to Japan, not there yet), {日|に}{本|ほん}に {来|き}た {時|とき} (after arriving in Japan). A noun takes の. For example: {小|しょう}{学|がっ}{校|こう}の {時|とき} (when I was in elementary school).'
-      },
-
-      examples: [
-        {
-          ja: '{初|はじ}めて {日|に}{本|ほん}に {来|き}た {時|とき}は、{何|なに}も わかりませんでした。',
-          meaning: {
-            vi: 'Lần đầu sang Nhật tôi chẳng hiểu gì cả.',
-            en: "When I first came to Japan, I didn't understand anything."
-          }
-        }
-      ]
-    },
-    {
-      pattern: '～のに',
-      flashcardSentences: [
-        {
-          ja: 'たくさん {勉|べん}{強|きょう}した のに、{試|し}{験|けん}に {落|お}ちました。',
-          meaning: {
-            vi: 'Tôi đã học rất nhiều vậy mà vẫn trượt kỳ thi.',
-            en: 'Even though I studied a lot, I failed the exam.'
+            vi: 'Người tôi muốn gặp là anh Tanaka. (nhấn mạnh đúng người đó, không phải người khác)',
+            en: 'The one I want to see is Mr. Tanaka. (stressing that person and nobody else)'
           }
         }
       ],
       clozes: [
         {
-          before: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた ',
-          answer: 'のに',
-          after: '、{３日|みっか}で やめました。',
-          distractors: ['ので', 'から', 'ために'],
+          before: '{私|わたし}が{日|に}{本|ほん}へ{来|き}た',
+          answer: 'のは',
+          after: '{去|きょ}{年|ねん}の{３|さん}{月|がつ}です。',
+          distractors: ['のを', 'ことは', 'ので'],
           meaning: {
-            vi: 'Đã bắt đầu viết nhật ký vậy mà được 3 ngày tôi đã bỏ.',
-            en: 'Even though I started keeping a diary, I gave up after three days.'
+            vi: 'Tôi sang Nhật là vào tháng 3 năm ngoái.',
+            en: 'It was in March last year that I came to Japan.'
           }
         },
         {
-          before: '{約|やく}{束|そく}した のに、{彼|かれ}は ',
-          answer: '{来|こ}なかった',
-          after: '。',
-          distractors: ['{来|き}た', '{来|こ}ない', '{来|く}る'],
+          before: '{父|ちち}',
+          answer: 'が',
+          after: '{生|う}まれたのは{小|ちい}さな{村|むら}です。',
+          distractors: ['を', 'に', 'で'],
           meaning: {
-            vi: 'Đã hẹn rồi vậy mà anh ấy không đến. (nói thân mật)',
-            en: "Even though he promised, he didn't come. (casual)"
+            vi: 'Nơi bố tôi sinh ra là một ngôi làng nhỏ.',
+            en: 'The place where my father was born is a small village.'
           }
         },
         {
-          before: 'きょうは {日|にち}{曜|よう}{日|び}',
+          before: '{一|いち}{番|ばん}{大|たい}{切|せつ}',
           answer: 'な',
-          after: 'のに、{会|かい}{社|しゃ}へ {行|い}かなければ なりません。',
-          distractors: ['だ', 'の', 'で'],
+          after: 'のは{家|か}{族|ぞく}の{健|けん}{康|こう}です。',
+          distractors: ['の', 'だ', 'で'],
           meaning: {
-            vi: 'Hôm nay là chủ nhật vậy mà tôi vẫn phải đi làm.',
-            en: 'Even though today is Sunday, I have to go to work.'
+            vi: 'Điều quan trọng nhất là sức khỏe của gia đình.',
+            en: "The most important thing is my family's health."
           }
         }
       ],
       title: {
-        vi: 'Đối lập với のに',
-        en: 'Contrast with のに'
+        vi: 'Nhấn mạnh danh từ (〜のは + danh từ)',
+        en: 'Stressing a noun (〜のは + noun)'
       },
       explanation: {
-        vi: 'のに nối hai vế khi kết quả trái với mong đợi, thường kèm cảm giác tiếc nuối hay bất mãn.',
-        en: 'のに ("even though") joins two clauses when the result is not what you would expect, often with a feeling of regret or frustration.'
+        vi: 'Thể thường + のは N です nhấn mạnh N: nói trước điều người nghe đã biết, rồi mới nêu điều muốn cho biết hoặc muốn hỏi. Hay dùng để hỏi đúng một điều, hoặc để sửa lại điều người kia vừa nói.\nỞ điểm 1, sau のは là tính từ. Ở đây, sau のは là danh từ hoặc từ để hỏi.\n- Động từ: thể thường ({生|う}まれたのは)\n- Tính từ い: giữ nguyên ({欲|ほ}しいのは)\n- Tính từ な: giữ な ({大|たい}{切|せつ}なのは)\n- Danh từ: thêm な ({休|やす}みなのは)\nChủ ngữ đứng trước のは dùng が, không dùng は. Ở mẫu này không thay の bằng こと được.',
+        en: 'Plain form + のは N です stresses N: you first say what the listener already knows, then give or ask for the new information, like "It was ... that ..." or "The one I want is ...". It is often used to ask about exactly one thing, or to correct what the other person just said.\nIn point 1, an adjective comes after のは. Here a noun or a question word comes after it.\n- Verb: plain form ({生|う}まれたのは)\n- い-adjective: no change ({欲|ほ}しいのは)\n- な-adjective: keep な ({大|たい}{切|せつ}なのは)\n- Noun: add な ({休|やす}みなのは)\nThe subject before のは takes が, not は. In this pattern の cannot be replaced by こと.'
       },
       examples: [
         {
-          ja: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた のに、{３日|みっか}で やめました。',
+          ja: '{父|ちち}が{生|う}まれたのは{北|ほっ}{海|かい}{道|どう}の{小|ちい}さな{村|むら}です。',
           meaning: {
-            vi: 'Tôi bắt đầu viết nhật ký, nhưng chỉ ba ngày là bỏ.',
-            en: 'I started keeping a diary, but I gave up after just three days.'
+            vi: 'Nơi bố tôi sinh ra là một ngôi làng nhỏ ở Hokkaido.',
+            en: 'The place where my father was born is a small village in Hokkaido.'
+          }
+        },
+        {
+          ja: '{私|わたし}が{欲|ほ}しいのはイタリア{製|せい}の{靴|くつ}です。',
+          meaning: {
+            vi: 'Thứ tôi muốn có là đôi giày của Ý.',
+            en: 'What I want is a pair of Italian shoes.'
+          }
+        },
+        {
+          ja: '{一|いち}{番|ばん}{大|たい}{切|せつ}なのは{家|か}{族|ぞく}の{健|けん}{康|こう}です。',
+          meaning: {
+            vi: 'Điều quan trọng nhất là sức khỏe của gia đình.',
+            en: "The most important thing is my family's health."
           }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Khi người kia nói chưa đúng, trả lời いいえ rồi nói lại phần đúng bằng 〜のは N です.',
+          en: 'When the other person has something wrong, answer いいえ and give the right part with 〜のは N です.'
+        },
+        examples: [
+          {
+            ja: 'そのネクタイはデパートで{買|か}ったんですか？',
+            meaning: {
+              vi: 'Cái cà vạt đó anh mua ở cửa hàng bách hóa à?',
+              en: 'Did you buy that tie at a department store?'
+            },
+            dialogueGroup: 'qa-38-5-1',
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'いいえ、{買|か}ったのは{駅|えき}{前|まえ}のスーパーです。',
+            meaning: {
+              vi: 'Không, tôi mua ở siêu thị trước ga.',
+              en: 'No, it was at the supermarket in front of the station that I bought it.'
+            },
+            dialogueGroup: 'qa-38-5-1',
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     }
   ]
 };

@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 47 (hearsay そうです, 〜ようです, 〜がします). */
+/** Minna no Nihongo Shokyu II - Lesson 47 (hearsay そうです, ～ようです, ～がします). */
 export const n4Lesson47: Lesson<Bilingual> = {
   id: 'lesson-47',
   number: 47,
@@ -10,8 +10,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
     en: 'I hear it will snow tomorrow'
   },
   focus: {
-    vi: 'Truyền đạt tin nghe được với thể thường + そうです, suy đoán từ dấu hiệu với 〜ようです, và mô tả giác quan với 〜がします.',
-    en: 'Pass on what you heard with plain form + そうです, make a guess from what you notice with 〜ようです, and describe sounds, smells and tastes with 〜がします.'
+    vi: 'Truyền đạt tin nghe được với thể thường + そうです, suy đoán từ dấu hiệu với ～ようです, và mô tả giác quan với ～がします.',
+    en: 'Pass on what you heard with plain form + そうです, make a guess from what you notice with ～ようです, and describe sounds, smells and tastes with ～がします.'
   },
   vocab: [
     {
@@ -47,14 +47,6 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{別|わか}れます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'chia tay [người ~]',
-        en: 'to part, to break up [people ~]'
-      }
-    },
-    {
       word: 'します',
       partOfSpeech: 'verb',
       meaning: {
@@ -79,19 +71,10 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{怖|こわ}い',
-      partOfSpeech: 'adjective',
-      meaningPartOfSpeech: 'verb',
-      meaning: {
-        vi: 'sợ, đáng sợ',
-        en: 'scary, afraid'
-      }
-    },
-    {
       word: '{実|じっ}{験|けん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'thực nghiệm',
+        vi: 'thí nghiệm',
         en: 'experiment'
       }
     },
@@ -186,7 +169,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～に よると',
+      word: '～によると',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'theo ~ (nguồn thông tin)',
@@ -211,44 +194,12 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{恋|こい}{人|びと}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'người yêu',
-        en: 'boyfriend, girlfriend'
-      }
-    },
-    {
-      word: '{相|あい}{手|て}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'đối phương, hôn phu/hôn thê',
-        en: 'the other person, partner, fiancé/fiancée'
-      }
-    },
-    {
-      word: '{知|し}り{合|あ}います',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'quen biết',
-        en: 'to meet, to get to know'
-      }
-    },
-    {
       word: '{化|け}{粧|しょう}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
         vi: 'trang điểm (～を します: trang điểm)',
         en: 'makeup (～を します: to put on makeup)'
-      }
-    },
-    {
-      word: '{世|せ}{話|わ}を します',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'chăm sóc',
-        en: 'to take care of'
       }
     },
     {
@@ -275,34 +226,9 @@ export const n4Lesson47: Lesson<Bilingual> = {
         vi: 'sống thọ (～します: sống lâu)',
         en: 'long life (～します: to live a long life)'
       }
-    },
-    {
-      word: '{理|り}{由|ゆう}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'lý do',
-        en: 'reason'
-      }
-    },
-    {
-      word: '{関|かん}{係|けい}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'quan hệ',
-        en: 'relationship, connection'
-      }
     }
   ],
-  phrases: [
-    {
-      word: 'どうも {恋|こい}{人|びと}が できた ようです。',
-      partOfSpeech: 'expression',
-      meaning: {
-        vi: 'Có vẻ như chị ấy mới có người yêu.',
-        en: 'It seems she has a new boyfriend.'
-      }
-    }
-  ],
+  phrases: [],
   conversation: [
     {
       id: 'conv-lesson47-engagement',
@@ -330,7 +256,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'watanabe',
-          ja: '{失|しつ}{礼|れい}します。{先|さき}に {帰|かえ}ります。',
+          ja: '{失|しつ}{礼|れい}します。{先|さき}に{帰|かえ}ります。',
           meaning: {
             vi: 'Xin phép, tôi về trước.',
             en: "Excuse me, I'm heading home now."
@@ -338,7 +264,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'takahashi',
-          ja: 'あ、{渡|わた}{辺|なべ}さん、ちょっと {待|ま}って。{私|わたし}も {帰|かえ}ります。',
+          ja: 'あ、{渡|わた}{辺|なべ}さん、ちょっと{待|ま}って。{私|わたし}も{帰|かえ}ります。',
           meaning: {
             vi: 'A, chị Watanabe, đợi một chút. Tôi cũng về luôn.',
             en: "Oh, Ms. Watanabe, wait a moment. I'm going home too."
@@ -346,7 +272,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'watanabe',
-          ja: 'すみません。{急|いそ}いで いるんです。',
+          ja: 'すみません。{急|いそ}いでいるんです。',
           meaning: {
             vi: 'Xin lỗi, tôi rất vội.',
             en: "Sorry, I'm in a hurry."
@@ -354,7 +280,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'takahashi',
-          ja: '{渡|わた}{辺|なべ}さん、{最|さい}{近|きん} {早|はや}く {帰|かえ}りますね。どうも {恋|こい}{人|びと}が できた ようです。',
+          ja: '{渡|わた}{辺|なべ}さん、{最|さい}{近|きん}、{早|はや}く{帰|かえ}りますね。どうも{恋|こい}{人|びと}ができたようです。',
           meaning: {
             vi: 'Chị Watanabe dạo này về sớm nhỉ. Có vẻ như chị ấy mới có người yêu.',
             en: "Ms. Watanabe has been going home early lately, hasn't she? It seems she has a new boyfriend."
@@ -362,7 +288,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'hayashi',
-          ja: 'えっ、{知|し}らないんですか。{最|さい}{近|きん} {婚|こん}{約|やく}した そうですよ。',
+          ja: 'えっ、{知|し}らないんですか？{最|さい}{近|きん}、{婚|こん}{約|やく}したそうですよ。',
           meaning: {
             vi: 'Ô, anh không biết à. Gần đây nghe nói chị ấy mới đính hôn đấy.',
             en: "Oh, you didn't know? I hear she got engaged recently."
@@ -370,15 +296,15 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'takahashi',
-          ja: '{本|ほん}{当|とう}ですか。{相|あい}{手|て}は だれですか。',
+          ja: '{本|ほん}{当|とう}ですか？{相|あい}{手|て}はだれですか？',
           meaning: {
-            vi: 'Thế à? Ai là đối phương?',
+            vi: 'Vậy à? Ai là đối phương?',
             en: 'Really? Who is she engaged to?'
           }
         },
         {
           speakerId: 'hayashi',
-          ja: 'IMCの {鈴|すず}{木|き}さんです。ワットさんの {結|けっ}{婚|こん}{式|しき}で {知|し}り{合|あ}った そうです。',
+          ja: '{IMC|アイエムシー}の{鈴|すず}{木|き}さんです。ワットさんの{結|けっ}{婚|こん}{式|しき}で{知|し}り{合|あ}ったそうです。',
           meaning: {
             vi: 'Là anh Suzuki ở công ty IMC. Nghe nói họ quen nhau trong đám cưới anh Watt.',
             en: "Mr. Suzuki from IMC. I hear they met at Mr. Watt's wedding."
@@ -388,13 +314,13 @@ export const n4Lesson47: Lesson<Bilingual> = {
           speakerId: 'takahashi',
           ja: 'そうですか。',
           meaning: {
-            vi: 'Thế à.',
+            vi: 'Vậy à.',
             en: 'I see.'
           }
         },
         {
           speakerId: 'hayashi',
-          ja: '{高|たか}{橋|はし}さん、あなたは どうですか。',
+          ja: '{高|たか}{橋|はし}さん、あなたはどうですか？',
           meaning: {
             vi: 'Anh Takahashi, thế còn anh thì thế nào?',
             en: 'What about you, Mr. Takahashi?'
@@ -402,7 +328,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
         },
         {
           speakerId: 'takahashi',
-          ja: '{私|わたし}ですか。{私|わたし}に とって {仕|し}{事|ごと}が {恋|こい}{人|びと}です。',
+          ja: '{私|わたし}ですか？{私|わたし}にとって{仕|し}{事|ごと}が{恋|こい}{人|びと}です。',
           meaning: {
             vi: 'Tôi ấy à? Đối với tôi thì công việc là người yêu.',
             en: 'Me? For me, my job is my girlfriend.'
@@ -413,10 +339,10 @@ export const n4Lesson47: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'N / Adj / V {普|ふ}{通|つう}{形|けい} そうです',
+      pattern: 'Plain form ＋ そうです',
       flashcardSentences: [
         {
-          ja: 'ニュースに よると、あした {台|たい}{風|ふう}が {来|く}る そうです。',
+          ja: 'ニュースによると、あした{台|たい}{風|ふう}が{来|く}るそうです。',
           meaning: {
             vi: 'Theo tin tức thì ngày mai có bão.',
             en: 'According to the news, a typhoon is coming tomorrow.'
@@ -426,29 +352,29 @@ export const n4Lesson47: Lesson<Bilingual> = {
 
       clozes: [
         {
-          before: '{天|てん}{気|き}{予|よ}{報|ほう}に よると、あした ',
+          before: '{天|てん}{気|き}{予|よ}{報|ほう}によると、あした',
           answer: '{寒|さむ}くなる',
-          after: ' そうです。',
-          distractors: ['{寒|さむ}くなり', '{寒|さむ}くなります', '{寒|さむ}くなって'],
+          after: 'そうです。',
+          distractors: ['{寒|さむ}くなろう', '{寒|さむ}くなります', '{寒|さむ}くなって'],
           meaning: {
             vi: 'Theo dự báo thời tiết thì nghe nói ngày mai trời trở lạnh.',
             en: 'According to the weather forecast, it will get cold tomorrow.'
           }
         },
         {
-          before: '{渡|わた}{辺|なべ}さんは {最|さい}{近|きん} {婚|こん}{約|やく}',
+          before: '{渡|わた}{辺|なべ}さんは{最|さい}{近|きん}、{婚|こん}{約|やく}',
           answer: 'した',
-          after: ' そうです。',
-          distractors: ['し', 'する', 'して'],
+          after: 'そうです。',
+          distractors: ['しました', 'したの', 'して'],
           meaning: {
             vi: 'Nghe nói chị Watanabe mới đính hôn. (nghe người khác kể)',
             en: 'I hear Ms. Watanabe got engaged recently. (heard from someone else)'
           }
         },
         {
-          before: 'あの {店|みせ}の ケーキは とても {有|ゆう}{名|めい}',
+          before: 'あの{店|みせ}のケーキはとても{有|ゆう}{名|めい}',
           answer: 'だ',
-          after: ' そうです。',
+          after: 'そうです。',
           distractors: ['な', 'です', 'の'],
           meaning: {
             vi: 'Nghe nói bánh của tiệm kia rất nổi tiếng. (nghe người khác kể)',
@@ -461,38 +387,52 @@ export const n4Lesson47: Lesson<Bilingual> = {
         en: 'I hear that ~ (そうです for passing on information)'
       },
       explanation: {
-        vi: 'Thể thường + そうです truyền lại tin nghe hoặc đọc được, không phải tả vẻ ngoài (đó là 〜そうです sau gốc ます ở Bài 43). Câu phủ định giữ nguyên ない.',
-        en: 'Plain form + そうです passes on information you heard or read. It does not describe how something looks (that is 〜そうです after the ます stem, from Lesson 43). In a negative sentence, ない stays as it is.'
+        vi: 'Truyền lại tin mình nghe hoặc đọc được, không thêm ý kiến của mình. Muốn nói rõ nguồn tin thì đặt ～に よると ở đầu câu.\n- Động từ: thể thường ({降|ふ}る そうです, {降|ふ}らない そうです).\n- Tính từ い: giữ nguyên (おいしい そうです).\n- Tính từ な, danh từ: thêm だ (きれいだ そうです, {曇|くも}りだ そうです).\nĐừng nhầm với そうです ở bài 43:\n- {雨|あめ}が {降|ふ}りそうです: trông trời sắp mưa. {雨|あめ}が {降|ふ}る そうです: nghe nói trời mưa.\n- おいしそうです: trông ngon. おいしい そうです: nghe nói ngon.\nKhác với ～と {言|い}って いました (bài 33): mẫu đó cho biết chính người được nhắc đến đã nói, còn với そうです thì có thể nghe từ người đó hoặc từ người khác.',
+        en: 'Passes on something you heard or read, without adding your own opinion. To name the source, put ～に よると at the start of the sentence.\n- Verbs: plain form ({降|ふ}る そうです, {降|ふ}らない そうです).\n- い-adjectives: no change (おいしい そうです).\n- な-adjectives, nouns: add だ (きれいだ そうです, {曇|くも}りだ そうです).\nDo not mix it up with そうです from Lesson 43:\n- {雨|あめ}が {降|ふ}りそうです: it looks like rain. {雨|あめ}が {降|ふ}る そうです: I hear it will rain.\n- おいしそうです: it looks delicious. おいしい そうです: I hear it is delicious.\nIt also differs from ～と {言|い}って いました (Lesson 33): that pattern says the person themselves said it, while with そうです you may have heard it from that person or from someone else.'
       },
       examples: [
         {
-          ja: '{天|てん}{気|き}{予|よ}{報|ほう}によると、あした {寒|さむ}くなる そうです。',
+          ja: '{天|てん}{気|き}{予|よ}{報|ほう}によると、あした{寒|さむ}くなるそうです。',
           meaning: {
             vi: 'Theo dự báo thời tiết thì ngày mai trời trở lạnh.',
             en: 'According to the weather forecast, it will get cold tomorrow.'
           }
         },
         {
-          ja: '{新|しん}{聞|ぶん}で {読|よ}みましたが、１{月|がつ}に スピーチ{大|たい}{会|かい}が ある そうです。',
+          ja: '{新|しん}{聞|ぶん}で{読|よ}みましたが、{１|いち}{月|がつ}にスピーチ{大|たい}{会|かい}があるそうです。',
           meaning: {
             vi: 'Tôi đọc báo thấy nói tháng 1 sẽ có cuộc thi hùng biện.',
             en: 'I read in the newspaper that there will be a speech contest in January.'
           }
         },
         {
-          ja: '{渡|わた}{辺|なべ}さんは {最|さい}{近|きん} {婚|こん}{約|やく}した そうです。',
+          ja: '{渡|わた}{辺|なべ}さんは{最|さい}{近|きん}、{婚|こん}{約|やく}したそうです。',
           meaning: {
             vi: 'Nghe nói gần đây chị Watanabe đính hôn.',
             en: 'I hear Ms. Watanabe got engaged recently.'
+          }
+        },
+        {
+          ja: 'この{料|りょう}{理|り}はおいしいそうです。',
+          meaning: {
+            vi: 'Nghe nói món này ngon.',
+            en: 'I hear this dish is delicious.'
+          }
+        },
+        {
+          ja: 'あしたの{天|てん}{気|き}は{曇|くも}りだそうです。',
+          meaning: {
+            vi: 'Nghe nói ngày mai trời nhiều mây.',
+            en: 'I hear it will be cloudy tomorrow.'
           }
         }
       ]
     },
     {
-      pattern: 'N / Adj / V {普|ふ}{通|つう}{形|けい} ようです',
+      pattern: 'Plain form ＋ ようです',
       flashcardSentences: [
         {
-          ja: '{外|そと}は {雨|あめ}が {降|ふ}って いる ようです。',
+          ja: '{外|そと}は{雨|あめ}が{降|ふ}っているようです。',
           meaning: {
             vi: 'Hình như bên ngoài đang mưa. (phán đoán dựa trên những gì thấy, nghe)',
             en: 'It seems to be raining outside. (a guess from what you see or hear)'
@@ -502,29 +442,30 @@ export const n4Lesson47: Lesson<Bilingual> = {
 
       clozes: [
         {
-          before: '{隣|となり}の {部|へ}{屋|や}に {人|ひと}が いる ',
+          before: '{部|ぶ}{長|ちょう}は{甘|あま}い{物|もの}が{好|す}きな',
           answer: 'ようです',
           after: '。',
-          distractors: ['そうです', 'ばかりです', 'ところです'],
+          distractors: ['そうです', 'でしょう', 'かもしれません'],
           meaning: {
-            vi: 'Hình như có người ở phòng bên cạnh. (đoán từ tiếng động)',
-            en: 'There seems to be someone in the next room. (a guess from the sounds)'
+            vi: 'Hình như trưởng phòng thích đồ ngọt.',
+            en: 'It seems the department manager likes sweets.'
           }
         },
         {
-          before: '{人|ひと}が たくさん {集|あつ}まっている から、{事|じ}{故|こ}',
-          answer: 'が',
-          after: ' あった ようです。',
-          distractors: ['を', 'に', 'で'],
+          before:
+            '「{人|ひと}が{大|おお}{勢|ぜい}{集|あつ}まっていますね。」「ええ、{事|じ}{故|こ}が',
+          answer: 'あった',
+          after: 'ようですね。」',
+          distractors: ['ありました', 'あって', 'あり'],
           meaning: {
-            vi: 'Nhiều người tụ tập nên hình như đã có tai nạn.',
-            en: 'A lot of people have gathered, so it seems there was an accident.'
+            vi: 'Đông người tụ tập nhỉ. - Ừ, hình như đã có tai nạn.',
+            en: 'There are a lot of people gathered there. - Yes, it seems there was an accident.'
           }
         },
         {
-          before: '{田|た}{中|なか}さんは きょう {休|やす}み',
+          before: '{田|た}{中|なか}さんはきょう{休|やす}み',
           answer: 'の',
-          after: ' ようです。',
+          after: 'ようです。',
           distractors: ['な', 'だ', 'に'],
           meaning: {
             vi: 'Hình như hôm nay anh Tanaka nghỉ.',
@@ -533,33 +474,57 @@ export const n4Lesson47: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hình như ~ (〜ようです)',
-        en: 'It seems ~ (〜ようです)'
+        vi: 'Hình như ~ (～ようです)',
+        en: 'It seems ~ (～ようです)'
       },
       explanation: {
-        vi: 'Thể thường + ようです: hình như, có vẻ như. Khác với そうです (nghe nói), ようです dựa vào điều chính mình thấy hoặc cảm nhận.',
-        en: 'Plain form + ようです means "it seems" or "it looks like". Unlike そうです (I hear that), ようです is based on what you yourself see or sense.'
+        vi: 'Người nói đoán dựa vào điều mình thấy, nghe hoặc cảm nhận được: "hình như". Hay đi với どうも, cho biết người nói không dám khẳng định chắc.\n- Động từ: thể thường (いる ようです, {降|ふ}った ようです).\n- Tính từ い: giữ nguyên ({寒|さむ}い ようです).\n- Tính từ な: giữ な ({好|す}きな ようです).\n- Danh từ: thêm の ({事|じ}{故|こ}の ようです).\nSo với hai mẫu そうです:\n- {忙|いそが}しい ようです: đoán từ tình huống, ví dụ gọi mãi không được nên nghĩ là đang bận.\n- {忙|いそが}しそうです (bài 43): chỉ tả vẻ bề ngoài, trông có vẻ bận.\n- {忙|いそが}しい そうです (điểm 1): nghe người khác nói là bận.',
+        en: 'The speaker makes a guess from what they see, hear or sense: "it seems". It often goes with どうも, which shows that the speaker cannot say so for certain.\n- Verbs: plain form (いる ようです, {降|ふ}った ようです).\n- い-adjectives: no change ({寒|さむ}い ようです).\n- な-adjectives: keep な ({好|す}きな ようです).\n- Nouns: add の ({事|じ}{故|こ}の ようです).\nCompared with the two そうです patterns:\n- {忙|いそが}しい ようです: a guess from the situation. For example, you keep calling and get no answer, so you think the person is busy.\n- {忙|いそが}しそうです (Lesson 43): only describes how the person looks: they look busy.\n- {忙|いそが}しい そうです (point 1): you heard from someone that the person is busy.'
       },
       examples: [
         {
-          ja: '{隣|となり}の {部|へ}{屋|や}に {人|ひと}が いる ようです。',
+          ja: '{隣|となり}の{部|へ}{屋|や}に{人|ひと}がいるようです。',
           meaning: {
             vi: 'Hình như ở phòng bên cạnh có ai đó.',
             en: 'It seems there is someone in the next room.'
           }
         },
         {
-          ja: 'どうも {恋|こい}{人|びと}が できた ようです。',
+          ja: 'どうも{恋|こい}{人|びと}ができたようです。',
           meaning: {
             vi: 'Có vẻ như chị ấy mới có người yêu.',
             en: 'It seems she has a new boyfriend.'
           }
         },
         {
-          ja: '{人|ひと}が たくさん {集|あつ}まっている から、{事|じ}{故|こ}が あった ようです。',
+          ja: '{部|ぶ}{長|ちょう}は{甘|あま}い{物|もの}が{好|す}きなようです。',
           meaning: {
-            vi: 'Đông người tập trung nên hình như có tai nạn.',
-            en: 'A lot of people have gathered, so it seems there was an accident.'
+            vi: 'Hình như trưởng phòng thích đồ ngọt.',
+            en: 'It seems the department manager likes sweets.'
+          }
+        },
+        {
+          ja: '{人|ひと}が{大|おお}{勢|ぜい}{集|あつ}まっていますね。',
+          meaning: {
+            vi: 'Đông người tụ tập nhỉ.',
+            en: 'There are a lot of people gathered there.'
+          },
+          dialogueGroup: 'qa-47-2-1',
+          speaker: {
+            name: 'マリア',
+            gender: 'female'
+          }
+        },
+        {
+          ja: 'ええ、{事|じ}{故|こ}のようですね。',
+          meaning: {
+            vi: 'Ừ, hình như có tai nạn.',
+            en: 'Yes, it seems there was an accident.'
+          },
+          dialogueGroup: 'qa-47-2-1',
+          speaker: {
+            name: 'ミラー',
+            gender: 'male'
           }
         }
       ]
@@ -568,7 +533,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       pattern: 'N が します',
       flashcardSentences: [
         {
-          ja: '{台|だい}{所|どころ}から いい においが します。',
+          ja: '{台|だい}{所|どころ}からいいにおいがします。',
           meaning: {
             vi: 'Từ bếp tỏa ra mùi thơm.',
             en: "There's a nice smell coming from the kitchen."
@@ -577,9 +542,9 @@ export const n4Lesson47: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{隣|となり}の {部|へ}{屋|や}から ピアノの {音|おと}',
+          before: '{隣|となり}の{部|へ}{屋|や}からピアノの{音|おと}',
           answer: 'が',
-          after: ' しますね。',
+          after: 'しますね。',
           distractors: ['を', 'に', 'で'],
           meaning: {
             vi: 'Có tiếng đàn piano từ phòng bên cạnh nhỉ.',
@@ -587,20 +552,20 @@ export const n4Lesson47: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'いい {花|はな}の においが ',
+          before: '{花|はな}のいいにおいが',
           answer: 'します',
           after: '。',
-          distractors: ['なります', 'できます', 'つきます'],
+          distractors: ['なります', '{見|み}えます', '{聞|き}こえます'],
           meaning: {
             vi: 'Có mùi hoa thơm.',
             en: "There's a nice smell of flowers."
           }
         },
         {
-          before: 'この スープは {少|すこ}し {辛|から}い {味|あじ}が ',
-          answer: 'します',
-          after: '。',
-          distractors: ['なります', 'できます', 'つきます'],
+          before: 'このスープは{少|すこ}し{辛|から}い',
+          answer: '{味|あじ}',
+          after: 'がします。',
+          distractors: ['{色|いろ}', '{形|かたち}', '{物|もの}'],
           meaning: {
             vi: 'Món súp này có vị hơi cay.',
             en: 'This soup tastes a little spicy.'
@@ -608,34 +573,65 @@ export const n4Lesson47: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Có mùi/tiếng/vị ~ (〜がします)',
-        en: 'There is a smell/sound/taste of ~ (〜がします)'
+        vi: 'Có mùi/tiếng/vị ~ (～がします)',
+        en: 'There is a smell/sound/taste of ~ (～がします)'
       },
       explanation: {
-        vi: 'N が します mô tả điều cảm nhận bằng giác quan: {音|おと}/{声|こえ}/{味|あじ}/におい/{感|かん}じ が します.',
-        en: 'N が します describes something you notice with your senses: {音|おと}/{声|こえ}/{味|あじ}/におい/{感|かん}じ が します (a sound, voice, taste, smell or feeling).'
+        vi: 'Nói về tiếng, mùi, vị mà người nói cảm nhận được: {音|おと} (âm thanh), {声|こえ} (tiếng người, con vật), におい (mùi), {味|あじ} (vị) + が します. Dùng が, không dùng を.\nVới tiếng thì nói ～が {聞|き}こえます (bài 27) cũng được, còn ～が します dùng được cả cho mùi và vị.',
+        en: 'Describes a sound, smell or taste that the speaker notices: {音|おと} (sound), {声|こえ} (the voice of a person or animal), におい (smell), {味|あじ} (taste) + が します. Use が, not を.\nFor sounds you can also say ～が {聞|き}こえます (Lesson 27), but ～が します works for smells and tastes too.'
       },
 
       examples: [
         {
-          ja: '{隣|となり}の {部|へ}{屋|や}から ピアノの {音|おと}が しますね。',
+          ja: '{隣|となり}の{部|へ}{屋|や}からピアノの{音|おと}がしますね。',
           meaning: {
             vi: 'Có tiếng đàn piano từ phòng bên cạnh nhỉ.',
             en: 'I can hear a piano from the next room.'
           }
         },
         {
-          ja: 'いい {花|はな}の においが します。',
+          ja: '{花|はな}のいいにおいがします。',
           meaning: {
             vi: 'Có mùi hoa thơm.',
             en: "There's a nice smell of flowers."
           }
         },
         {
-          ja: 'この スープは {少|すこ}し {辛|から}い {味|あじ}が します。',
+          ja: 'このスープは{少|すこ}し{辛|から}い{味|あじ}がします。',
           meaning: {
             vi: 'Súp này có vị hơi cay.',
             en: 'This soup tastes a little spicy.'
+          }
+        },
+        {
+          ja: '{外|そと}から{子|こ}どもの{声|こえ}がします。',
+          meaning: {
+            vi: 'Có tiếng trẻ con từ bên ngoài.',
+            en: 'I can hear children outside.'
+          }
+        },
+        {
+          ja: '{変|へん}なにおいがしますね。',
+          meaning: {
+            vi: 'Có mùi gì lạ nhỉ.',
+            en: "There's a strange smell, isn't there?"
+          },
+          dialogueGroup: 'qa-47-3-1',
+          speaker: {
+            name: '佐藤',
+            gender: 'female'
+          }
+        },
+        {
+          ja: 'ええ、{何|なに}か{燃|も}えているようです。',
+          meaning: {
+            vi: 'Ừ, hình như có gì đó đang cháy.',
+            en: 'Yes, it seems something is burning.'
+          },
+          dialogueGroup: 'qa-47-3-1',
+          speaker: {
+            name: '鈴木',
+            gender: 'male'
           }
         }
       ]

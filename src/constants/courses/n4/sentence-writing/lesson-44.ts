@@ -4,78 +4,59 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'V-ます すぎます / Adj すぎます',
+      pattern: 'V-ます / Adj ＋ すぎます',
       items: [
         {
           prompt: {
             vi: 'Tối qua uống quá chén nên giờ đau đầu.',
             en: 'I drank too much last night, so I have a headache.'
           },
-          ja: 'ゆうべ {飲|の}みすぎて、{頭|あたま}が {痛|いた}いです。'
+          ja: 'ゆうべ{飲|の}みすぎて、{頭|あたま}が{痛|いた}いです。'
         },
         {
           prompt: {
             vi: 'Món canh này hơi nhạt quá nhỉ.',
             en: "This soup is a little too bland, isn't it?"
           },
-          ja: 'この スープは {少|すこ}し {薄|うす}すぎますね。'
+          ja: 'このスープは{少|すこ}し{薄|うす}すぎますね。'
         }
       ]
     },
     {
-      pattern: 'V-ます やすい / V-ます にくい',
+      pattern: 'V-ます ＋ やすい / にくい',
       items: [
-        {
-          prompt: {
-            vi: 'Ngày mưa sàn dễ trơn, hãy cẩn thận.',
-            en: 'On rainy days, the floor is easy to slip on, so please be careful.'
-          },
-          ja: '{雨|あめ}の {日|ひ}は {床|ゆか}が {滑|すべ}りやすいですから、{気|き}を つけて ください。'
-        },
         {
           prompt: {
             vi: 'Cây bút này nhẹ nên dễ viết.',
             en: 'This pen is light and easy to write with.'
           },
-          ja: 'この ペンは {軽|かる}くて {書|か}きやすいです。'
-        }
-      ]
-    },
-    {
-      pattern: 'V-ます にくい',
-      items: [
+          ja: 'このペンは{軽|かる}くて、{書|か}きやすいです。'
+        },
         {
           prompt: {
             vi: 'Cái kéo này khó dùng.',
             en: 'These scissors are hard to use.'
           },
-          ja: 'この はさみは {使|つか}いにくいです。'
-        },
-        {
-          prompt: {
-            vi: 'Cốc này khó vỡ nên an toàn.',
-            en: "This glass doesn't break easily, so it's safe."
-          },
-          ja: 'この コップは {割|わ}れにくくて、{安|あん}{全|ぜん}です。'
+          ja: 'このはさみは{使|つか}いにくいです。'
         }
       ]
     },
     {
-      pattern: 'N を Adj く/に します',
+      pattern: 'N1 を い-adj-く / な-adj に / N2 に します',
       items: [
         {
           prompt: {
             vi: 'Tôi bật điều hòa cho phòng dễ chịu.',
             en: 'I made the room comfortable with the air conditioner.'
           },
-          ja: 'エアコンで {部|へ}{屋|や}を {快|かい}{適|てき}に しました。'
+          ja: 'エアコンで{部|へ}{屋|や}を{快|かい}{適|てき}にしました。'
         },
         {
           prompt: {
             vi: 'Hãy vặn nhỏ tiếng tivi.',
             en: 'Please turn down the sound on the TV.'
           },
-          ja: 'テレビの {音|おと}を {小|ちい}さく して ください。'
+          ja: 'テレビの{音|おと}を{小|ちい}さくしてください。'
         }
       ]
     },
@@ -87,14 +68,14 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Tôi chọn phòng đơn.',
             en: "I'll take a single room."
           },
-          ja: '{部|へ}{屋|や}は シングルに します。'
+          ja: '{部|へ}{屋|や}はシングルにします。'
         },
         {
           prompt: {
             vi: 'Vậy thì họp vào thứ sáu nhé.',
             en: "Then let's make the meeting Friday."
           },
-          ja: 'じゃ、{会|かい}{議|ぎ}は {金|きん}{曜|よう}{日|び}に しましょう。'
+          ja: 'じゃ、{会|かい}{議|ぎ}は{金|きん}{曜|よう}{日|び}にしましょう。'
         }
       ]
     }
@@ -102,10 +83,10 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Chị muốn làm gì?',
+        vi: 'Anh/Chị muốn làm tóc thế nào ạ? (thợ làm tóc hỏi khách)',
         en: 'What would you like to have done? (hairdresser to a customer)'
       },
-      ja: 'どう なさいますか。'
+      ja: 'どうなさいますか？'
     },
     {
       prompt: {
@@ -119,42 +100,42 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting<Bilingual> = {
         vi: 'Xin gội đầu giúp.',
         en: 'A shampoo, please.'
       },
-      ja: 'シャンプーを お{願|ねが}いします。'
+      ja: 'シャンプーをお{願|ねが}いします。'
     },
     {
       prompt: {
-        vi: 'Chị muốn cắt như thế nào?',
+        vi: 'Anh/Chị muốn cắt kiểu như thế nào ạ? (thợ cắt tóc hỏi khách)',
         en: 'How would you like it cut? (hairdresser to a customer)'
       },
-      ja: 'どういう ふうに なさいますか。'
+      ja: 'どういうふうになさいますか？'
     },
     {
       prompt: {
-        vi: 'Xin cắt ngắn.',
+        vi: 'Cắt cho tôi kiểu tóc ngắn nhé.',
         en: 'Please make it short. (use ショート)'
       },
-      ja: 'ショートに してください。'
+      ja: 'ショートにしてください。'
     },
     {
       prompt: {
         vi: 'Xin cắt như tấm ảnh này.',
         en: 'Please make it like this photo.'
       },
-      ja: 'この {写|しゃ}{真|しん}みたいに して ください。'
+      ja: 'この{写|しゃ}{真|しん}みたいにしてください。'
     },
     {
       prompt: {
         vi: 'Như thế này được chưa ạ?',
         en: 'Is this all right? (very polite)'
       },
-      ja: 'これで よろしいでしょうか。'
+      ja: 'これでよろしいでしょうか？'
     },
     {
       prompt: {
-        vi: 'Xong rồi ạ, cảm ơn chị.',
+        vi: 'Xong rồi ạ, cảm ơn anh/chị. (nhân viên nói với khách)',
         en: 'All done. Thank you. (staff to a customer)'
       },
-      ja: '［どうも］ お{疲|つか}れさまでした。'
+      ja: 'どうもお{疲|つか}れさまでした。'
     }
   ]
 };

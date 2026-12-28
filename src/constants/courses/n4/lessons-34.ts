@@ -18,8 +18,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{磨|みが}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đánh [răng], đánh bóng',
-        en: 'to brush [teeth], to polish'
+        vi: 'đánh, chải [歯を～: răng], đánh bóng (giày, ...)',
+        en: 'to brush [歯を～: teeth], to polish (shoes, ...)'
       }
     },
     {
@@ -42,16 +42,16 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{気|き}がつきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'để ý, chú ý [忘れ物に～: đồ để quên]',
-        en: 'to notice [忘れ物に～: something left behind]'
+        vi: 'nhận ra, để ý thấy [忘れ物に～: có đồ để quên]',
+        en: 'to notice, to realize [忘れ物に～: something was left behind]'
       }
     },
     {
       word: 'つけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chấm, cho vào [しょうゆを～: xì dầu]',
-        en: 'to dip in, to add [しょうゆを～: soy sauce]'
+        vi: 'chấm [しょうゆを～: xì dầu]',
+        en: 'to dip in [しょうゆを～: soy sauce]'
       }
     },
     {
@@ -74,24 +74,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{差|さ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'che, dựng [かさを～: ô]',
+        vi: 'che [かさを～: ô]',
         en: 'to put up, to hold up [かさを～: an umbrella]'
-      }
-    },
-    {
-      word: '{細|ほそ}い',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'mảnh, nhỏ (đường kính)',
-        en: 'thin (in diameter)'
-      }
-    },
-    {
-      word: '{太|ふと}い',
-      partOfSpeech: 'adjective',
-      meaning: {
-        vi: 'to, dầy (đường kính)',
-        en: 'thick (in diameter)'
       }
     },
     {
@@ -100,22 +84,6 @@ export const n4Lesson34: Lesson<Bilingual> = {
       meaning: {
         vi: 'sports club - câu lạc bộ thể thao',
         en: 'sports club'
-      }
-    },
-    {
-      word: '{家|か}{具|ぐ}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'đồ nội thất',
-        en: 'furniture'
-      }
-    },
-    {
-      word: 'キー',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'key - chìa khóa',
-        en: 'key'
       }
     },
     {
@@ -247,7 +215,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～か ～',
+      word: '～か～',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
       meaning: {
@@ -360,8 +328,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: '４{分|ぶん}の１',
-      reading: 'よんぶんのいち',
+      word: '{４|よん}{分|ぶん}の{１|いち}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'một phần tư',
@@ -377,7 +344,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{適|てき}{当|とう}',
+      word: '{適|てき}{当|とう} [な]',
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'thích hợp, vừa phải',
@@ -388,8 +355,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: 'なべ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nồi, chảo',
-        en: 'pot, pan'
+        vi: 'cái nồi',
+        en: 'pot'
       }
     },
     {
@@ -412,8 +379,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{煮|に}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nấu, luộc, om',
-        en: 'to boil, to simmer, to stew'
+        vi: 'nấu, kho (trong nước, nước dùng, ...)',
+        en: 'to simmer, to stew (in water, broth, ...)'
       }
     },
     {
@@ -423,30 +390,6 @@ export const n4Lesson34: Lesson<Bilingual> = {
       meaning: {
         vi: 'chín (thức ăn)',
         en: 'to be cooked, to be done (boiled or simmered food)'
-      }
-    },
-    {
-      word: '{炒|いた}めます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'xào',
-        en: 'to stir-fry'
-      }
-    },
-    {
-      word: '{揚|あ}げます',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'chiên (ngập dầu), rán',
-        en: 'to deep-fry'
-      }
-    },
-    {
-      word: '{油|あぶら}',
-      partOfSpeech: 'noun',
-      meaning: {
-        vi: 'dầu ăn',
-        en: 'cooking oil'
       }
     },
     {
@@ -468,7 +411,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
   ],
   phrases: [
     {
-      word: 'これで いいですか。',
+      word: 'これでいいですか？',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Như thế này có được không?',
@@ -476,7 +419,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'いかが ですか。',
+      word: 'いかがですか？',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Như thế nào ạ?',
@@ -511,7 +454,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'klara',
-          ja: '{茶|ちゃ}{道|どう}を {一|いち}{度|ど} {見|み}て みたいんですが……。',
+          ja: '{茶|さ}{道|どう}を{一|いち}{度|ど}{見|み}てみたいんですが……。',
           meaning: {
             vi: 'Tôi muốn xem thử trà đạo một lần...',
             en: "I'd like to see a tea ceremony once..."
@@ -519,7 +462,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'watanabe',
-          ja: 'それなら {来|らい}{週|しゅう}の {土|ど}{曜|よう}{日|び}、{一|いっ}{緒|しょ}に {行|い}きませんか。',
+          ja: 'じゃ、{来|らい}{週|しゅう}の{土|ど}{曜|よう}{日|び}、{一|いっ}{緒|しょ}に{行|い}きませんか？',
           meaning: {
             vi: 'Thế thì thứ bảy tuần sau chị đi cùng với tôi không?',
             en: 'In that case, would you like to go with me on Saturday of next week?'
@@ -527,7 +470,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: '{渡|わた}{辺|なべ}さん、お{茶|ちゃ}を {点|た}てて ください。クララさん、どうぞ お{菓|か}{子|し}を。',
+          ja: '{渡|わた}{辺|なべ}さん、お{茶|ちゃ}を{点|た}ててください。クララさん、どうぞお{菓|か}{子|し}を。',
           meaning: {
             vi: 'Chị Watanabe, chị hãy đánh trà đi. Chị Klara, mời chị dùng bánh.',
             en: 'Ms. Watanabe, please make the tea. Klara, please have some sweets.'
@@ -535,7 +478,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'あ、お{菓|か}{子|し}を {先|さき}に いただくんですか。',
+          ja: 'あ、お{菓|か}{子|し}を{先|さき}にいただくんですか？',
           meaning: {
             vi: 'Ôi, bánh ăn trước ạ?',
             en: 'Oh, do we eat the sweets first?'
@@ -543,7 +486,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'はい。{甘|あま}い お{菓|か}{子|し}を {食|た}べた あとで お{茶|ちゃ}を {飲|の}むと、おいしいんですよ。',
+          ja: 'はい。{甘|あま}いお{菓|か}{子|し}を{食|た}べたあとで、お{茶|ちゃ}を{飲|の}むと、おいしいんですよ。',
           meaning: {
             vi: 'Vâng. Sau khi ăn bánh ngọt, uống trà thì mới ngon.',
             en: 'Yes. The tea tastes good when you drink it after eating something sweet.'
@@ -559,7 +502,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'では お{茶|ちゃ}を どうぞ。まず {右|みぎ}{手|て}で {茶|ちゃ}{碗|わん}を {持|も}って、{左|ひだり}{手|て}に {載|の}せます。それから {茶|ちゃ}{碗|わん}を ２{回|かい} {回|まわ}して {飲|の}みます。',
+          ja: 'では、お{茶|ちゃ}をどうぞ。まず、{右|みぎ}{手|て}で{茶|ちゃ}{碗|わん}を{持|も}って、{左|ひだり}{手|て}に{載|の}せます。それから、{茶|ちゃ}{碗|わん}を{２|に}{回|かい}、{回|まわ}して{飲|の}みます。',
           meaning: {
             vi: 'Bây giờ mời uống trà. Trước hết cầm chén bằng tay phải, rồi đặt lên tay trái. Sau đó xoay chén 2 lần và uống.',
             en: 'Now, please have some tea. First, pick up the bowl with your right hand and place it on your left hand. Then turn the bowl twice and drink.'
@@ -575,15 +518,15 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'では、{私|わたし}が やる とおりに、やって ください。',
+          ja: 'では、{私|わたし}がやったとおりに、やってください。',
           meaning: {
-            vi: 'Nào, hãy làm theo đúng như tôi làm.',
-            en: 'Now, please do exactly as I do.'
+            vi: 'Nào, chị hãy làm đúng như tôi vừa làm.',
+            en: 'Now, please do it exactly as I just did.'
           }
         },
         {
           speakerId: 'klara',
-          ja: 'こう いう ふうで いいですか。',
+          ja: 'こういうふうでいいですか？',
           meaning: {
             vi: 'Thế này có được không ạ?',
             en: 'Is it all right like this?'
@@ -591,7 +534,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'はい。いかがですか。',
+          ja: 'はい。いかがですか？',
           meaning: {
             vi: 'Vâng. Chị thấy thế nào?',
             en: 'Yes. How is it?'
@@ -599,7 +542,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: '{少|すこ}し {苦|にが}いですが、おいしいです。',
+          ja: '{少|すこ}し{苦|にが}いですが、おいしいです。',
           meaning: {
             vi: 'Tôi thấy hơi đắng, nhưng ngon.',
             en: "It's a little bitter, but it's delicious."
@@ -613,14 +556,14 @@ export const n4Lesson34: Lesson<Bilingual> = {
       pattern: 'N の／V-た とおりに、V',
       flashcardSentences: [
         {
-          ja: '{先|せん}{生|せい}が {言|い}った とおりに、{書|か}いて ください。',
+          ja: '{先|せん}{生|せい}が{言|い}ったとおりに、{書|か}いてください。',
           meaning: {
             vi: 'Hãy viết đúng như thầy đã nói.',
             en: 'Please write it just as the teacher said.'
           }
         },
         {
-          ja: '{説|せつ}{明|めい}{書|しょ}の とおりに、{組|く}み{立|た}てて ください。',
+          ja: '{説|せつ}{明|めい}{書|しょ}のとおりに、{組|く}み{立|た}ててください。',
           meaning: {
             vi: 'Hãy lắp ráp đúng theo sách hướng dẫn.',
             en: 'Please assemble it exactly as the instruction manual says.'
@@ -631,7 +574,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         {
           before: '{線|せん}',
           answer: 'の',
-          after: ' とおりに、{紙|かみ}を {切|き}って ください。',
+          after: 'とおりに、{紙|かみ}を{切|き}ってください。',
           distractors: ['な', 'に', 'を'],
           meaning: {
             vi: 'Hãy cắt giấy theo đúng đường kẻ.',
@@ -639,9 +582,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{私|わたし}が ',
+          before: '{私|わたし}が',
           answer: 'やった',
-          after: ' とおりに、やって ください。',
+          after: 'とおりに、やってください。',
           distractors: ['やる', 'やって', 'やりた'],
           meaning: {
             vi: 'Hãy làm đúng như tôi đã làm.',
@@ -649,9 +592,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{説|せつ}{明|めい}{書|しょ}の ',
+          before: '{説|せつ}{明|めい}{書|しょ}の',
           answer: 'とおりに',
-          after: '、{家|か}{具|ぐ}を {組|く}み{立|た}てました。',
+          after: '、{家|か}{具|ぐ}を{組|く}み{立|た}てました。',
           distractors: ['ために', 'あとで', 'まえに'],
           meaning: {
             vi: 'Tôi đã lắp đồ nội thất theo đúng sách hướng dẫn.',
@@ -664,33 +607,40 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'Doing exactly as shown or told (〜とおりに)'
       },
       explanation: {
-        vi: 'V-た / N の + とおりに: làm đúng như điều đã thấy, đã nghe, hoặc đúng như N chỉ dẫn. とおり là danh từ, có thể kết hợp với この/その/あの.',
-        en: 'V-た / N の + とおりに: do something exactly as you saw or heard it, or exactly as N shows. とおり is a noun, so it can also follow この/その/あの.'
+        vi: 'A とおりに、B: làm B đúng như A, không khác đi.\n- Động từ: thể た. A là điều đã làm, đã nói, đã thấy, đã học, ...\n- Danh từ: thêm の. A là thứ để làm theo: đường kẻ, bản đồ, sách hướng dẫn, ...\nとおり là danh từ nên đứng ngay sau この, その, あの, không thêm の (この とおりに: đúng như thế này).',
+        en: 'A とおりに、B: do B exactly as A, with no change.\n- Verb: た form. A is what someone did, said, saw, learned, ...\n- Noun: add の. A is something to follow: a line, a map, an instruction manual, ...\nとおり is a noun, so it comes right after この, その, あの, without の (この とおりに: exactly like this).'
       },
       examples: [
         {
-          ja: '{線|せん}の とおりに、{紙|かみ}を {切|き}って ください。',
+          ja: '{線|せん}のとおりに、{紙|かみ}を{切|き}ってください。',
           meaning: {
             vi: 'Hãy cắt giấy theo đường kẻ.',
             en: 'Please cut the paper along the line.'
           }
         },
         {
-          ja: '{私|わたし}が やった とおりに、やって ください。',
+          ja: '{私|わたし}がやったとおりに、やってください。',
           meaning: {
             vi: 'Hãy làm theo đúng như tôi đã làm.',
             en: 'Please do exactly as I did.'
           }
         },
         {
-          ja: '{説|せつ}{明|めい}{書|しょ}の とおりに、{家|か}{具|ぐ}を {組|く}み{立|た}てました。',
+          ja: '{見|み}たとおりに{話|はな}してください。',
+          meaning: {
+            vi: 'Hãy kể lại đúng như những gì anh/chị đã thấy.',
+            en: 'Please tell it exactly as you saw it.'
+          }
+        },
+        {
+          ja: '{説|せつ}{明|めい}{書|しょ}のとおりに、{家|か}{具|ぐ}を{組|く}み{立|た}てました。',
           meaning: {
             vi: 'Tôi lắp đồ nội thất theo sách hướng dẫn.',
             en: 'I assembled the furniture according to the instruction manual.'
           }
         },
         {
-          ja: 'この とおりに、{書|か}いて ください。',
+          ja: 'このとおりに、{書|か}いてください。',
           meaning: {
             vi: 'Hãy viết đúng như thế này.',
             en: 'Please write it exactly like this.'
@@ -702,14 +652,14 @@ export const n4Lesson34: Lesson<Bilingual> = {
       pattern: 'N の／V-た あとで、V',
       flashcardSentences: [
         {
-          ja: '{授|じゅ}{業|ぎょう}の あとで、{図|と}{書|しょ}{館|かん}へ {行|い}きます。',
+          ja: '{授|じゅ}{業|ぎょう}のあとで、{図|と}{書|しょ}{館|かん}へ{行|い}きます。',
           meaning: {
             vi: 'Sau giờ học tôi sẽ đến thư viện.',
             en: "I'll go to the library after class."
           }
         },
         {
-          ja: '{仕|し}{事|ごと}が {終|お}わった あとで、{飲|の}みに {行|い}きます。',
+          ja: '{仕|し}{事|ごと}が{終|お}わったあとで、{飲|の}みに{行|い}きます。',
           meaning: {
             vi: 'Sau khi xong việc, tôi đi uống rượu.',
             en: "I'll go for a drink after I finish work."
@@ -720,7 +670,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
         {
           before: '{仕|し}{事|ごと}',
           answer: 'の',
-          after: ' あとで、{飲|の}みに {行|い}きませんか。',
+          after: 'あとで、{飲|の}みに{行|い}きませんか？',
           distractors: ['な', 'に', 'を'],
           meaning: {
             vi: 'Sau giờ làm, đi uống một chút không?',
@@ -728,9 +678,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{新|あたら}しい のを ',
+          before: '{新|あたら}しいのを',
           answer: '{買|か}った',
-          after: ' あとで、なくした {時|と}{計|けい}が {見|み}つかりました。',
+          after: 'あとで、なくした{時|と}{計|けい}が{見|み}つかりました。',
           distractors: ['{買|か}う', '{買|か}って', '{買|か}わない'],
           meaning: {
             vi: 'Sau khi mua cái mới thì tôi lại tìm thấy cái đồng hồ bị mất.',
@@ -738,7 +688,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'しょうゆは {砂|さ}{糖|とう}を {入|い}れた ',
+          before: 'しょうゆは{砂|さ}{糖|とう}を{入|い}れた',
           answer: 'あとで',
           after: '、{入|い}れるんですよ。',
           distractors: ['まえに', 'とおりに', 'ながら'],
@@ -753,46 +703,66 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'After (〜あとで)'
       },
       explanation: {
-        vi: 'A あとで、B: A xảy ra trước, B sau. Ngược với まえに. Động từ ở vế A luôn ở thể た ({食|た}べた あとで), danh từ thì thêm の ({仕|し}{事|ごと}の あとで), bất kể thì ở cuối câu. 〜てから nói phải xong A rồi mới bắt đầu B. Còn あとで chỉ nói thứ tự trước sau, và B có thể xảy ra lâu sau A.',
-        en: 'A あとで、B: A happens first, then B. It is the opposite of まえに. A verb in A is always in the た form ({食|た}べた あとで), and a noun takes の ({仕|し}{事|ごと}の あとで), whatever the tense at the end of the sentence. 〜てから says that B starts only once A is finished. あとで only gives the order, and B may happen long after A.'
+        vi: 'A あとで、B: A xảy ra trước, B xảy ra sau. Ngược với まえに (bài 18).\n- Động từ: luôn ở thể た, kể cả khi nói việc sắp làm ({食|た}べた あとで).\n- Danh từ: thêm の ({仕|し}{事|ごと}の あとで).\nKhác V-てから (bài 16): V-てから coi A là việc cần xong trước, hoặc là bước chuẩn bị cho B. あとで chỉ nói rõ việc nào trước, việc nào sau, A không cần là bước chuẩn bị cho B.',
+        en: 'A あとで、B: A happens first, then B. It is the opposite of まえに (Lesson 18).\n- Verb: always the た form, even for something you are about to do ({食|た}べた あとで).\n- Noun: add の ({仕|し}{事|ごと}の あとで).\nHow it differs from V-てから (Lesson 16): V-てから treats A as something that has to be finished first, or as a step that prepares for B. あとで only makes clear which comes first and which comes after, and A need not prepare for B.'
       },
-
       examples: [
         {
-          ja: '{仕|し}{事|ごと}の あとで、{飲|の}みに {行|い}きませんか。',
-          meaning: {
-            vi: 'Sau khi xong việc anh/chị có đi uống với tôi không?',
-            en: 'Would you like to go for a drink with me after work?'
-          }
-        },
-        {
-          ja: '{食|しょく}{事|じ}の あとで、{歯|は}を {磨|みが}きます。',
+          ja: '{食|しょく}{事|じ}のあとで、{歯|は}を{磨|みが}きます。',
           meaning: {
             vi: 'Sau khi ăn cơm tôi đánh răng.',
             en: 'I brush my teeth after meals.'
           }
         },
         {
-          ja: '{新|あたら}しい のを {買|か}った あとで、なくした {時|と}{計|けい}が {見|み}つかりました。',
+          ja: '{新|あたら}しいのを{買|か}ったあとで、なくした{時|と}{計|けい}が{見|み}つかりました。',
           meaning: {
             vi: 'Sau khi mua cái mới thì tôi tìm thấy đồng hồ đã mất.',
             en: 'After buying a new one, I found the watch I had lost.'
           }
         },
         {
-          ja: 'しょうゆは {砂|さ}{糖|とう}を {入|い}れた あとで、{入|い}れるんですよ。',
+          ja: 'しょうゆは{砂|さ}{糖|とう}を{入|い}れたあとで、{入|い}れるんですよ。',
           meaning: {
             vi: 'Xì dầu thì cho vào sau khi đã cho đường.',
             en: 'You add the soy sauce after putting in the sugar.'
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{仕|し}{事|ごと}のあとで、{飲|の}みに{行|い}きませんか？',
+            meaning: {
+              vi: 'Xong việc chị có đi uống với tôi không?',
+              en: 'Would you like to go for a drink with me after work?'
+            },
+            dialogueGroup: 'qa-34-2-1',
+            speaker: {
+              name: '高橋',
+              gender: 'male'
+            }
+          },
+          {
+            ja: 'すみません。きょうはスポーツクラブへ{行|い}く{日|ひ}なんです。',
+            meaning: {
+              vi: 'Xin lỗi anh. Hôm nay là ngày tôi đi câu lạc bộ thể thao.',
+              en: "I'm sorry. Today is my day for the sports club."
+            },
+            dialogueGroup: 'qa-34-2-1',
+            speaker: {
+              name: '林',
+              gender: 'female'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'V-て ＋ V',
       flashcardSentences: [
         {
-          ja: '{傘|かさ}を {持|も}って {出|で}かけます。',
+          ja: '{傘|かさ}を{持|も}って{出|で}かけます。',
           meaning: {
             vi: 'Tôi mang ô theo khi ra ngoài.',
             en: 'I take an umbrella with me when I go out.'
@@ -801,9 +771,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'しょうゆを ',
+          before: 'しょうゆを',
           answer: 'つけて',
-          after: ' {食|た}べます。',
+          after: '{食|た}べます。',
           distractors: ['つけないで', 'つけた', 'つける'],
           meaning: {
             vi: 'Tôi chấm xì dầu rồi ăn.',
@@ -811,9 +781,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{砂|さ}{糖|とう}を ',
+          before: '{砂|さ}{糖|とう}を',
           answer: '{入|い}れて',
-          after: ' {飲|の}みます。',
+          after: '{飲|の}みます。',
           distractors: ['{入|い}って', '{入|い}れった', '{入|い}れないで'],
           meaning: {
             vi: 'Tôi cho đường vào rồi uống.',
@@ -821,9 +791,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'シートベルトを ',
+          before: 'シートベルトを',
           answer: 'して',
-          after: ' {運|うん}{転|てん}します。',
+          after: '{運|うん}{転|てん}します。',
           distractors: ['しって', 'すて', 'しないで'],
           meaning: {
             vi: 'Tôi thắt dây an toàn rồi lái xe.',
@@ -836,26 +806,26 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'Accompanying action (V-て + V)'
       },
       explanation: {
-        vi: 'V1-て V2 cho biết V2 được thực hiện kèm hành động hoặc trạng thái V1. Chủ thể của cả hai động từ giống nhau.',
-        en: 'V1-て V2 says that V2 is done together with the action or state of V1. Both verbs have the same subject.'
+        vi: 'V1-て V2: làm V2 kèm theo việc V1 hoặc trong trạng thái V1. V1 cho biết làm V2 như thế nào.\nNgười làm V1 và V2 là một.\n- Khác V1-て、V2-て (bài 16): mẫu đó kể các việc nối tiếp nhau.\n- Khác V-ながら (bài 28): ở mẫu đó hai việc cùng kéo dài một lúc. Ở đây V1 thường chỉ làm một lần rồi giữ nguyên trong lúc làm V2 ({傘|かさ}を {持|も}って {出|で}かけます: mang ô theo khi ra ngoài).',
+        en: 'V1-て V2: do V2 with the action V1, or in the state of V1. V1 tells how V2 is done.\nThe same person does V1 and V2.\n- Unlike V1-て、V2-て (Lesson 16), which lists actions one after another.\n- Unlike V-ながら (Lesson 28), where both actions go on at the same time. Here V1 is usually done once and then stays that way during V2 ({傘|かさ}を {持|も}って {出|で}かけます: go out with an umbrella).'
       },
       examples: [
         {
-          ja: 'しょうゆを つけて {食|た}べます。',
+          ja: 'しょうゆをつけて{食|た}べます。',
           meaning: {
             vi: 'Tôi chấm xì dầu rồi ăn.',
             en: 'I eat it dipped in soy sauce.'
           }
         },
         {
-          ja: '{砂|さ}{糖|とう}を {入|い}れて {飲|の}みます。',
+          ja: '{砂|さ}{糖|とう}を{入|い}れて{飲|の}みます。',
           meaning: {
             vi: 'Tôi cho đường vào rồi uống.',
             en: 'I drink it with sugar in it.'
           }
         },
         {
-          ja: 'シートベルトを して {運|うん}{転|てん}します。',
+          ja: 'シートベルトをして{運|うん}{転|てん}します。',
           meaning: {
             vi: 'Tôi thắt dây an toàn rồi lái xe.',
             en: 'I drive with my seat belt on.'
@@ -867,7 +837,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       pattern: 'V-ないで ＋ V',
       flashcardSentences: [
         {
-          ja: '{砂|さ}{糖|とう}を {入|い}れないで コーヒーを {飲|の}みます。',
+          ja: '{砂|さ}{糖|とう}を{入|い}れないでコーヒーを{飲|の}みます。',
           meaning: {
             vi: 'Tôi uống cà phê không cho đường.',
             en: 'I drink coffee without sugar.'
@@ -876,9 +846,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'しょうゆを ',
+          before: 'しょうゆを',
           answer: 'つけないで',
-          after: ' {食|た}べます。',
+          after: '{食|た}べます。',
           distractors: ['つけなくて', 'つけて', 'つけなかった'],
           meaning: {
             vi: 'Tôi ăn mà không chấm xì dầu.',
@@ -886,9 +856,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{日|にち}{曜|よう}{日|び}は どこも ',
+          before: '{日|にち}{曜|よう}{日|び}はどこも',
           answer: '{行|い}かないで',
-          after: '、{家|うち}で ゆっくり {休|やす}みます。',
+          after: '、{家|うち}でゆっくり{休|やす}みます。',
           distractors: ['{行|い}きないで', '{行|い}かなくて', '{行|い}って'],
           meaning: {
             vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi thong thả.',
@@ -896,9 +866,9 @@ export const n4Lesson34: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{最|さい}{近|きん} エレベーターに ',
+          before: '{最|さい}{近|きん}エレベーターに',
           answer: '{乗|の}らないで',
-          after: '、{階|かい}{段|だん}を {使|つか}って います。',
+          after: '、{階|かい}{段|だん}を{使|つか}っています。',
           distractors: ['{乗|の}りないで', '{乗|の}らなくて', '{乗|の}って'],
           meaning: {
             vi: 'Dạo này tôi không đi thang máy mà đi cầu thang bộ.',
@@ -911,33 +881,33 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'Without doing, instead of doing (V-ないで + V)'
       },
       explanation: {
-        vi: 'V-ないで V2 nghĩa là làm V2 mà không làm V1, hoặc chọn V2 thay V1 khi không thể làm đồng thời.',
-        en: 'V1-ないで V2 means doing V2 without doing V1, or choosing V2 instead of V1 when you cannot do both.'
+        vi: 'V1-ないで V2: lấy thể ない rồi thêm で (つけない → つけないで). Người làm V1 và V2 là một.\nMẫu này có hai nghĩa:\n- Làm V2 mà không làm V1, ngược với V1-て V2: しょうゆを つけないで {食|た}べます (ăn mà không chấm xì dầu).\n- Không làm V1 mà làm V2. Hai việc không thể làm cùng lúc nên chọn V2: どこも {行|い}かないで、{家|うち}で {休|やす}みます (không đi đâu mà nghỉ ở nhà).',
+        en: 'V1-ないで V2: take the ない form and add で (つけない → つけないで). The same person does V1 and V2.\nThis pattern has two meanings:\n- Do V2 without doing V1, the opposite of V1-て V2: しょうゆを つけないで {食|た}べます (eat it without dipping it in soy sauce).\n- Do V2 instead of V1. The two cannot be done at the same time, so you choose V2: どこも {行|い}かないで、{家|うち}で {休|やす}みます (stay home and rest instead of going anywhere).'
       },
       examples: [
         {
-          ja: 'しょうゆを つけないで {食|た}べます。',
+          ja: 'しょうゆをつけないで{食|た}べます。',
           meaning: {
             vi: 'Tôi ăn mà không chấm xì dầu.',
             en: 'I eat it without dipping it in soy sauce.'
           }
         },
         {
-          ja: '{砂|さ}{糖|とう}を {入|い}れないで {飲|の}みます。',
+          ja: '{砂|さ}{糖|とう}を{入|い}れないで{飲|の}みます。',
           meaning: {
             vi: 'Tôi uống mà không cho đường.',
             en: 'I drink it without sugar.'
           }
         },
         {
-          ja: '{日|にち}{曜|よう}{日|び}は どこも {行|い}かないで、{家|うち}で ゆっくり {休|やす}みます。',
+          ja: '{日|にち}{曜|よう}{日|び}はどこも{行|い}かないで、{家|うち}でゆっくり{休|やす}みます。',
           meaning: {
             vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi.',
             en: "On Sundays I don't go anywhere. I stay home and rest."
           }
         },
         {
-          ja: '{最|さい}{近|きん} エレベーターに {乗|の}らないで、{階|かい}{段|だん}を {使|つか}って います。',
+          ja: '{最|さい}{近|きん}エレベーターに{乗|の}らないで、{階|かい}{段|だん}を{使|つか}っています。',
           meaning: {
             vi: 'Gần đây tôi không đi thang máy mà đi cầu thang bộ.',
             en: "Recently I've been using the stairs instead of taking the elevator."

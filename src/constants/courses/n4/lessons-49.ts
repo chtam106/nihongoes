@@ -10,32 +10,24 @@ export const n4Lesson49: Lesson<Bilingual> = {
     en: 'The company president will be here soon'
   },
   focus: {
-    vi: 'Tôn trọng hành động của người khác bằng thể bị động kính ngữ, おV-ます-stem になる, động từ kính ngữ đặc biệt, và お/ご 〜 ください cùng tiền tố お/ご.',
-    en: 'Show respect for what other people do with the passive form used as respectful language, おV-ます-stem になる, special respectful verbs, お/ご 〜 ください, and the prefixes お/ご.'
+    vi: 'Kính trọng hành động của người khác bằng V-られます, お～になります, động từ kính ngữ riêng, お／ご～ください và tiền tố お／ご, dùng kính ngữ ở thể thường, và nói lịch sự hơn với ～まして, ～ますので.',
+    en: 'Show respect for what other people do with V-られます, お～になります, verbs with their own respectful form, お／ご～ください and the prefixes お／ご, use respectful verbs in the plain form, and speak more politely with ～まして and ～ますので.'
   },
   vocab: [
-    {
-      word: '{利|り}{用|よう}します',
-      partOfSpeech: 'verb',
-      meaning: {
-        vi: 'sử dụng',
-        en: 'to use, to make use of'
-      }
-    },
     {
       word: '{勤|つと}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm việc [ở công ty]',
-        en: 'to work [at a company]'
+        vi: 'làm việc [会社に～: ở công ty] (khác 働きます: 会社で働きます)',
+        en: 'to work [会社に～: at a company] (unlike 働きます: 会社で働きます)'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ngồi xuống [ghế]',
-        en: 'to sit down [on a chair]'
+        vi: 'ngồi xuống [いすに～: ghế]',
+        en: 'to sit down [いすに～: on a chair]'
       }
     },
     {
@@ -96,15 +88,6 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'あいさつ',
-      partOfSpeech: 'noun',
-      meaningPartOfSpeech: 'verb',
-      meaning: {
-        vi: 'chào hỏi, lời chào mừng',
-        en: 'greeting, words of welcome'
-      }
-    },
-    {
       word: '{旅|りょ}{館|かん}',
       partOfSpeech: 'noun',
       meaning: {
@@ -126,14 +109,6 @@ export const n4Lesson49: Lesson<Bilingual> = {
       meaning: {
         vi: 'vợ của người khác (kính ngữ của おくさん)',
         en: "someone else's wife (respectful form of おくさん)"
-      }
-    },
-    {
-      word: '〜{様|さま}',
-      partOfSpeech: 'suffix',
-      meaning: {
-        vi: 'kính ngữ của 〜さん',
-        en: 'Mr. ~, Ms. ~ (respectful form of 〜さん)'
       }
     },
     {
@@ -193,7 +168,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{iPS|アイピーエス} {細|さい}{胞|ぼう}',
+      word: '{iPS|アイピーエス}{細|さい}{胞|ぼう}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'tế bào iPS',
@@ -241,16 +216,15 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{一|いち}{年|ねん}{一|いっ}{組|くみ}',
-      reading: 'いちねん いっくみ',
+      word: '～{年|ねん}～{組|くみ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tổ 1 năm thứ 1',
-        en: 'first grade, Class 1'
+        vi: 'lớp ~ khối ~ (５年２組: lớp 2 khối 5)',
+        en: 'Class ~ in grade ~ (５年２組: Class 2 in fifth grade)'
       }
     },
     {
-      word: '{熱|ねつ}を {出|だ}します',
+      word: '{熱|ねつ}を{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
         vi: 'bị sốt',
@@ -260,7 +234,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
   ],
   phrases: [
     {
-      word: 'よろしく お{伝|つた}え ください。',
+      word: 'よろしくお{伝|つた}えください。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Cho tôi gửi lời hỏi thăm.',
@@ -268,11 +242,11 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{失|しつ}{礼|れい} いたします。',
+      word: '{失|しつ}{礼|れい}いたします。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Xin phép thầy tôi cúp máy ạ.',
-        en: 'Goodbye. (humble, said before hanging up the phone)'
+        vi: 'Tôi xin phép ạ. (nói trước khi cúp máy, lịch sự hơn しつれいします)',
+        en: 'Goodbye. (said before hanging up the phone, more polite than しつれいします)'
       }
     }
   ],
@@ -298,7 +272,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'teacher',
-          ja: 'はい、ひまわり {小|しょう}{学|がっ}{校|こう}です。',
+          ja: 'はい、ひまわり{小|しょう}{学|がっ}{校|こう}です。',
           meaning: {
             vi: 'Vâng, trường Tiểu học Himawari nghe đây ạ.',
             en: 'Hello, Himawari Elementary School.'
@@ -306,15 +280,15 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'もしもし。５{年|ねん} ２{組|く}の ハンス・シュミットの {母|はは}です。{伊|い}{藤|とう} {先|せん}{生|せい} いらっしゃいますか。',
+          ja: 'もしもし。{５|ご}{年|ねん}{２|に}{組|くみ}のハンス・シュミットの{母|はは}です。{伊|い}{藤|とう}{先|せん}{生|せい}いらっしゃいますか？',
           meaning: {
-            vi: 'Xin chào. Tôi là mẹ của Hans Schmidt ở tổ 2 năm thứ 5, xin hỏi cô Ito có ở đó không ạ?',
+            vi: 'Xin chào. Tôi là mẹ của Hans Schmidt ở lớp 2 khối 5, xin hỏi cô Ito có ở đó không ạ?',
             en: "Hello. I'm the mother of Hans Schmidt in fifth grade, Class 2. Is Ms. Ito there?"
           }
         },
         {
           speakerId: 'teacher',
-          ja: 'まだ {来|き}て いらっしゃいません……',
+          ja: 'まだ{来|き}ていらっしゃいません……',
           meaning: {
             vi: 'Cô ấy chưa đến ạ...',
             en: "She isn't here yet..."
@@ -322,15 +296,15 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'それでは {伊|い}{藤|とう} {先|せん}{生|せい}に お{伝|つた}え いただけませんか。',
+          ja: 'それでは、{伊|い}{藤|とう}{先|せん}{生|せい}にお{伝|つた}えいただけませんか？',
           meaning: {
-            vi: 'Thế thì nhờ thầy nhắn lại với cô Ito có được không ạ?',
+            vi: 'Thế thì nhờ cô nhắn lại với cô Ito có được không ạ?',
             en: 'Then could you please give Ms. Ito a message?'
           }
         },
         {
           speakerId: 'teacher',
-          ja: 'はい。どう なさいましたか。',
+          ja: 'はい。どうなさいましたか？',
           meaning: {
             vi: 'Vâng. Có gì thế ạ?',
             en: "Yes. What's the matter?"
@@ -338,7 +312,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'ゆうべ ハンスが {熱|ねつ}を {出|だ}しまして、けさも まだ {下|さ}がりません。',
+          ja: 'ゆうべハンスが{熱|ねつ}を{出|だ}しまして、けさもまだ{下|さ}がりません。',
           meaning: {
             vi: 'Tối qua Hans bị sốt, đến sáng nay nhiệt độ vẫn chưa hạ.',
             en: "Hans had a fever last night, and it still hasn't gone down this morning."
@@ -346,7 +320,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'teacher',
-          ja: 'それは {大|たい}{変|へん}ですね。',
+          ja: 'それは{大|たい}{変|へん}ですね。',
           meaning: {
             vi: 'Thế thì gay nhỉ.',
             en: "Oh, that's too bad."
@@ -354,9 +328,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'きょうは {学|がっ}{校|こう}を {休|やす}ませますので、よろしく お{伝|つた}え ください。',
+          ja: 'きょうは{学|がっ}{校|こう}を{休|やす}ませますので、よろしくお{伝|つた}えください。',
           meaning: {
-            vi: 'Vì thế hôm nay tôi cho cháu nghỉ ở nhà, nhờ thầy nhắn lại với cô Ito giúp.',
+            vi: 'Vì thế hôm nay tôi cho cháu nghỉ ở nhà, nhờ cô nhắn lại với cô Ito giúp.',
             en: "I'm keeping him home from school today, so please let Ms. Ito know."
           }
         },
@@ -370,9 +344,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
         },
         {
           speakerId: 'klara',
-          ja: 'ありがとう ございます。{失|しつ}{礼|れい} いたします。',
+          ja: 'ありがとうございます。{失|しつ}{礼|れい}いたします。',
           meaning: {
-            vi: 'Cảm ơn thầy. Chào thầy.',
+            vi: 'Cảm ơn cô. Chào cô.',
             en: 'Thank you very much. Goodbye.'
           }
         }
@@ -384,7 +358,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       pattern: 'V-られます (sonkeigo)',
       flashcardSentences: [
         {
-          ja: '{部|ぶ}{長|ちょう}は もう {帰|かえ}られました。',
+          ja: '{部|ぶ}{長|ちょう}はもう{帰|かえ}られました。',
           meaning: {
             vi: 'Trưởng phòng đã về rồi. (kính ngữ)',
             en: 'The department manager has already gone home. (respectful)'
@@ -393,7 +367,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに ゴルフに ',
+          before: '{部|ぶ}{長|ちょう}の{奥|おく}{様|さま}もごいっしょにゴルフに',
           answer: '{行|い}かれます',
           after: '。',
           distractors: ['{行|い}けます', '{行|い}かせます', '{行|い}かられます'],
@@ -403,7 +377,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{社|しゃ}{長|ちょう}は {毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を ',
+          before: '{社|しゃ}{長|ちょう}は{毎|まい}{朝|あさ}、{新|しん}{聞|ぶん}を',
           answer: '{読|よ}まれます',
           after: '。',
           distractors: ['{読|よ}めます', '{読|よ}ませます', '{読|よ}みられます'],
@@ -413,9 +387,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{先|せん}{生|せい}は いつ {日|に}{本|ほん}へ ',
+          before: '{先|せん}{生|せい}はいつ{日|に}{本|ほん}へ',
           answer: '{戻|もど}られますか',
-          after: '。',
+          after: '？',
           distractors: ['{戻|もど}れますか', '{戻|もど}らせますか', '{戻|もど}りられますか'],
           meaning: {
             vi: 'Khi nào thầy quay lại Nhật ạ? (kính ngữ)',
@@ -428,32 +402,64 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Passive form as respectful language'
       },
       explanation: {
-        vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học {尊|そん}{敬|けい}{語|ご}, bài 50 học {謙|けん}{譲|じょう}{語|ご}.',
-        en: 'The passive form is also used as respectful language, to show respect for the person who does the action. It conjugates like a Group 2 verb. This lesson covers {尊|そん}{敬|けい}{語|ご} (respectful language), and Lesson 50 covers {謙|けん}{譲|じょう}{語|ご} (humble language).'
+        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình. Bài 50 học khiêm nhường ngữ ({謙|けん}{譲|じょう}{語|ご}).\nCách thứ nhất là dùng động từ giống hệt thể bị động (bài 37), rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
+        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you do yourself. Lesson 50 covers humble language ({謙|けん}{譲|じょう}{語|ご}).\nThe first way is a verb form that looks exactly like the passive (Lesson 37) and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
       },
 
       examples: [
         {
-          ja: '{中|なか}{村|むら}さんは {７時|しちじ}に {来|こ}られます。',
+          ja: '{中|なか}{村|むら}さんは{７時|しちじ}に{来|こ}られます。',
           meaning: {
             vi: 'Chị Nakamura sẽ đến lúc 7 giờ.',
             en: 'Ms. Nakamura will come at 7:00.'
           }
         },
         {
-          ja: '{部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに ゴルフに {行|い}かれます。',
+          ja: '{伊|い}{藤|とう}{先|せん}{生|せい}はあした{休|やす}まれます。',
           meaning: {
-            vi: 'Vợ trưởng phòng cũng đi chơi gôn cùng.',
-            en: "The department manager's wife will go golfing with us too."
+            vi: 'Ngày mai cô Ito nghỉ ạ.',
+            en: 'Ms. Ito will be off tomorrow.'
           }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Hỏi việc của người khác thì dùng kính ngữ, còn trả lời về mình thì dùng động từ thường.',
+          en: 'Use the respectful form to ask what someone else does, and the ordinary verb to answer about yourself.'
+        },
+        examples: [
+          {
+            ja: 'この{本|ほん}はもう{読|よ}まれましたか？',
+            meaning: {
+              vi: 'Chị đã đọc cuốn sách này chưa ạ?',
+              en: 'Have you read this book yet?'
+            },
+            dialogueGroup: 'qa-49-1-1',
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
+          },
+          {
+            ja: 'ええ、もう{読|よ}みました。',
+            meaning: {
+              vi: 'Rồi, tôi đọc rồi.',
+              en: 'Yes, I have.'
+            },
+            dialogueGroup: 'qa-49-1-1',
+            speaker: {
+              name: '中村',
+              gender: 'female'
+            }
+          }
+        ]
+      }
     },
     {
       pattern: 'お V-ます-stem になります',
       flashcardSentences: [
         {
-          ja: '{先|せん}{生|せい}は {何|なん}{時|じ}に お{戻|もど}りに なりますか。',
+          ja: '{先|せん}{生|せい}は{何|なん}{時|じ}にお{戻|もど}りになりますか？',
           meaning: {
             vi: 'Mấy giờ thầy sẽ quay lại ạ? (kính ngữ, trang trọng hơn)',
             en: 'What time will you be back, Professor? (respectful, more formal)'
@@ -462,9 +468,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{社|しゃ}{長|ちょう}は もう お{帰|かえ}り',
+          before: '{社|しゃ}{長|ちょう}はもうお{帰|かえ}り',
           answer: 'に',
-          after: ' なりました。',
+          after: 'なりました。',
           distractors: ['が', 'を', 'で'],
           meaning: {
             vi: 'Giám đốc đã về rồi ạ. (kính ngữ)',
@@ -472,9 +478,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{先|せん}{生|せい}は この {本|ほん}を お',
+          before: '{先|せん}{生|せい}はこの{本|ほん}をお',
           answer: '{読|よ}み',
-          after: 'に なりましたか。',
+          after: 'になりましたか？',
           distractors: ['{読|よ}む', '{読|よ}んで', '{読|よ}め'],
           meaning: {
             vi: 'Thầy đã đọc cuốn sách này chưa ạ? (kính ngữ)',
@@ -482,7 +488,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{部|ぶ}{長|ちょう}は もう お{出|で}かけに ',
+          before: '{部|ぶ}{長|ちょう}はもうお{出|で}かけに',
           answer: 'なりました',
           after: '。',
           distractors: ['しました', 'いたしました', 'ありました'],
@@ -493,27 +499,27 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'お V-ます-stem になります',
-        en: 'お V-ます-stem になります'
+        vi: 'Kính trọng hơn V-られます (お～になります)',
+        en: 'More respectful than V-られます (お～になります)'
       },
       explanation: {
-        vi: 'お + thân ます + になります là cách kính ngữ cao. Không dùng với thân một âm tiết (みます, ねます), động từ nhóm III, hoặc động từ đã có dạng kính ngữ riêng.',
-        en: 'お + ます stem + になります is a very respectful form. Do not use it with stems of one syllable (みます, ねます), with Group 3 verbs, or with verbs that have their own respectful form.'
+        vi: 'Bỏ ます của động từ, thêm お ở trước và になります ở sau: {帰|かえ}ります → お{帰|かえ}りになります. Cách nói này kính trọng hơn V-られます.\nKhông dùng mẫu này với:\n- Động từ chỉ có một âm tiết trước ます: みます, ねます, ...\n- Động từ nhóm III.\n- Động từ có dạng kính ngữ riêng, như {行|い}きます → いらっしゃいます (xem điểm sau).',
+        en: 'Drop ます from the verb, then add お before it and になります after it: {帰|かえ}ります → お{帰|かえ}りになります. This is more respectful than V-られます.\nDo not use this pattern with:\n- Verbs with only one syllable before ます: みます, ねます, ...\n- Group 3 verbs.\n- Verbs that have their own respectful form, such as {行|い}きます → いらっしゃいます (see the next point).'
       },
 
       examples: [
         {
-          ja: '{社|しゃ}{長|ちょう}は もう お{帰|かえ}りに なりました。',
+          ja: '{社|しゃ}{長|ちょう}はもうお{帰|かえ}りになりました。',
           meaning: {
             vi: 'Giám đốc đã về nhà rồi.',
             en: 'The company president has already gone home.'
           }
         },
         {
-          ja: 'どうぞ お{入|はい}り ください。',
+          ja: 'この{本|ほん}は{先|せん}{生|せい}がお{書|か}きになりました。',
           meaning: {
-            vi: 'Xin mời vào.',
-            en: 'Please come in.'
+            vi: 'Cuốn sách này do thầy viết.',
+            en: 'My teacher wrote this book.'
           }
         }
       ]
@@ -522,30 +528,51 @@ export const n4Lesson49: Lesson<Bilingual> = {
       pattern: 'Special honorific verbs',
       flashcardSentences: [
         {
-          ja: '{社|しゃ}{長|ちょう}は いま {会|かい}{議|ぎ}{室|しつ}に いらっしゃいます。',
+          ja: '{社|しゃ}{長|ちょう}はいま{会|かい}{議|ぎ}{室|しつ}にいらっしゃいます。',
           meaning: {
             vi: 'Giám đốc hiện đang ở phòng họp. (kính ngữ)',
             en: 'The company president is in the meeting room now. (respectful)'
           }
         },
         {
-          ja: '{先|せん}{生|せい}は {何|なん}と おっしゃいましたか。',
+          ja: '{先|せん}{生|せい}は{何|なん}とおっしゃいましたか？',
           meaning: {
             vi: 'Thầy đã nói gì ạ? (kính ngữ)',
             en: 'What did you say, Professor? (respectful)'
           }
         },
         {
-          ja: 'どうぞ {召|め}し{上|あ}がって ください。',
+          ja: 'どうぞ{召|め}し{上|あ}がってください。',
           meaning: {
             vi: 'Xin mời dùng bữa. (kính ngữ)',
             en: 'Please go ahead and eat. (respectful)'
+          }
+        },
+        {
+          ja: '{社|しゃ}{長|ちょう}は{日|にち}{曜|よう}{日|び}にゴルフをなさいます。',
+          meaning: {
+            vi: 'Chủ nhật giám đốc chơi gôn. (kính ngữ)',
+            en: 'The company president plays golf on Sundays. (respectful)'
+          }
+        },
+        {
+          ja: '{先|せん}{生|せい}はもうこの{映|えい}{画|が}をご{覧|らん}になりましたか？',
+          meaning: {
+            vi: 'Thầy đã xem phim này chưa ạ? (kính ngữ)',
+            en: 'Have you seen this movie yet, Professor? (respectful)'
+          }
+        },
+        {
+          ja: 'クララさんの{住|じゅう}{所|しょ}をご{存|ぞん}じですか？',
+          meaning: {
+            vi: 'Anh/Chị có biết địa chỉ của chị Clara không ạ? (kính ngữ)',
+            en: "Do you know Clara's address? (respectful)"
           }
         }
       ],
       clozes: [
         {
-          before: 'ワット{先|せん}{生|せい}は {研|けん}{究|きゅう}{室|しつ}に ',
+          before: 'ワット{先|せん}{生|せい}は{研|けん}{究|きゅう}{室|しつ}に',
           answer: 'いらっしゃいます',
           after: '。',
           distractors: ['おります', 'まいります', 'ございます'],
@@ -555,9 +582,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'どうぞ ',
+          before: 'どうぞ',
           answer: '{召|め}し{上|あ}がって',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['いただいて', '{申|もう}し{上|あ}げて', '{差|さ}し{上|あ}げて'],
           meaning: {
             vi: 'Xin mời dùng ạ. (kính ngữ)',
@@ -565,9 +592,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'お{名|な}{前|まえ}は {何|なん}と ',
+          before: 'お{名|な}{前|まえ}は{何|なん}と',
           answer: 'おっしゃいますか',
-          after: '。',
+          after: '？',
           distractors: ['{申|もう}しますか', '{申|もう}し{上|あ}げますか', 'いたしますか'],
           meaning: {
             vi: 'Quý danh của anh/chị là gì ạ? (kính ngữ)',
@@ -580,39 +607,102 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Special respectful verbs'
       },
       explanation: {
-        vi: 'Một số động từ có dạng kính ngữ riêng: います/{行|い}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる chia bất quy tắc (いらっしゃいます, không いらっしゃります).',
-        en: 'Some verbs have their own respectful form: います/{行|い}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる is irregular (いらっしゃいます, not いらっしゃります).'
+        vi: 'Một số động từ có dạng kính ngữ riêng, mức kính trọng ngang お～になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (bài 41)\nいらっしゃいます, なさいます, くださいます, おっしゃいます là động từ nhóm I, thể nguyên dạng là いらっしゃる, なさる, くださる, おっしゃる. Chỉ thể ます là đặc biệt: trước ます là い, không phải り. Các thể khác chia như thường: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nSai: いらっしゃります\nĐúng: いらっしゃいます',
+        en: 'Some verbs have their own respectful form, about as respectful as お～になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (Lesson 41)\nいらっしゃいます, なさいます, くださいます and おっしゃいます are Group 1 verbs, with the dictionary forms いらっしゃる, なさる, くださる and おっしゃる. Only the ます form is special: it has い before ます, not り. The other forms are regular: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nWrong: いらっしゃります\nRight: いらっしゃいます'
       },
 
       examples: [
         {
-          ja: 'ワット{先|せん}{生|せい}は {研|けん}{究|きゅう}{室|しつ}に いらっしゃいます。',
+          ja: 'ワット{先|せん}{生|せい}は{研|けん}{究|きゅう}{室|しつ}にいらっしゃいます。',
           meaning: {
             vi: 'Thầy Watt ở phòng nghiên cứu.',
             en: 'Professor Watt is in his research office.'
           }
         },
         {
-          ja: 'どうぞ {召|め}し{上|あ}がって ください。',
+          ja: 'どうぞ{召|め}し{上|あ}がってください。',
           meaning: {
             vi: 'Xin mời anh/chị dùng.',
             en: 'Please help yourself.'
           }
         },
         {
-          ja: 'お{名|な}{前|まえ}は {何|なん}と おっしゃいますか。',
+          ja: '{部|ぶ}{長|ちょう}はアメリカへ{出|しゅっ}{張|ちょう}なさいます。',
           meaning: {
-            vi: 'Anh/Chị tên là gì ạ?',
-            en: 'May I ask your name?'
+            vi: 'Trưởng phòng sẽ đi công tác ở Mỹ.',
+            en: 'The department manager will go to the U.S. on business.'
+          }
+        },
+        {
+          ja: '{社|しゃ}{長|ちょう}はもうそのニュースをご{存|ぞん}じです。',
+          meaning: {
+            vi: 'Giám đốc đã biết tin đó rồi ạ.',
+            en: 'The company president already knows that news.'
           }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Khi trả lời về mình thì dùng động từ thường (いいます, みます, ...), không dùng tôn kính ngữ.',
+          en: 'When you answer about yourself, use the ordinary verb (いいます, みます, ...), not the respectful one.'
+        },
+        examples: [
+          {
+            ja: 'お{名|な}{前|まえ}は{何|なん}とおっしゃいますか？',
+            meaning: {
+              vi: 'Anh tên là gì ạ?',
+              en: 'May I ask your name?'
+            },
+            dialogueGroup: 'qa-49-3-1',
+            speaker: {
+              name: '受付',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'ワットといいます。',
+            meaning: {
+              vi: 'Tôi tên là Watt.',
+              en: 'My name is Watt.'
+            },
+            dialogueGroup: 'qa-49-3-1',
+            speaker: {
+              name: 'ワット',
+              gender: 'male'
+            }
+          },
+          {
+            ja: 'よく{映|えい}{画|が}をご{覧|らん}になりますか？',
+            meaning: {
+              vi: 'Anh có hay xem phim không ạ?',
+              en: 'Do you often watch movies?'
+            },
+            dialogueGroup: 'qa-49-3-2',
+            speaker: {
+              name: '渡辺',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'そうですね。たまに{妻|つま}と{見|み}に{行|い}きます。',
+            meaning: {
+              vi: 'À, thi thoảng tôi đi xem với vợ.',
+              en: 'Well, once in a while I go to see one with my wife.'
+            },
+            dialogueGroup: 'qa-49-3-2',
+            speaker: {
+              name: 'シュミット',
+              gender: 'male'
+            }
+          }
+        ]
+      }
     },
     {
-      pattern: 'お/ご 〜 ください',
+      pattern: 'お／ご ～ ください',
       flashcardSentences: [
         {
-          ja: 'どうぞ お{座|すわ}り ください。',
+          ja: 'どうぞお{座|すわ}りください。',
           meaning: {
             vi: 'Xin mời ngồi. (kính ngữ)',
             en: 'Please have a seat. (respectful)'
@@ -621,9 +711,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: 'こちらで {少|しょう}{々|しょう} お',
+          before: 'こちらで{少|しょう}{々|しょう}お',
           answer: '{待|ま}ち',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{待|ま}って', '{待|ま}つ', '{待|ま}た'],
           meaning: {
             vi: 'Xin quý khách vui lòng đợi ở đây một chút.',
@@ -631,9 +721,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{忘|わす}れ{物|もの}に ',
+          before: '{忘|わす}れ{物|もの}に',
           answer: 'ご',
-          after: '{注|ちゅう}{意|い} ください。',
+          after: '{注|ちゅう}{意|い}ください。',
           distractors: ['お', 'ごく', 'おご'],
           meaning: {
             vi: 'Xin quý khách chú ý đừng để quên đồ.',
@@ -641,9 +731,9 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'どうぞ お',
+          before: 'どうぞお',
           answer: '{入|はい}り',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{入|はい}って', '{入|はい}る', '{入|はい}れ'],
           meaning: {
             vi: 'Xin mời vào.',
@@ -652,38 +742,52 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhờ lịch sự (お/ご 〜 ください)',
-        en: 'Polite requests (お/ご 〜 ください)'
+        vi: 'Mời, hướng dẫn lịch sự (お／ご ～ ください)',
+        en: 'Polite invitations and instructions (お／ご ～ ください)'
       },
       explanation: {
-        vi: 'Lịch sự hơn 〜てください. Nhóm I/II dùng お + thân ます + ください, nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng.',
-        en: 'This is more polite than 〜てください. Group 1 and 2 verbs use お + ます stem + ください, and Group 3 verbs (N+します) use ご + N + ください. Verbs with a special respectful form use that form instead.'
+        vi: 'Dùng để mời hoặc hướng dẫn, kính trọng hơn ～てください (bài 14):\n- Nhóm I, II: お + động từ bỏ ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Nhóm III (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください).\nĐộng từ chỉ có một âm tiết trước ます (みます, ねます, ...) không dùng mẫu này.\nĐộng từ có dạng kính ngữ riêng thì lấy thể て của dạng đó + ください: {召|め}し{上|あ}がってください, いらっしゃってください. Riêng ご{覧|らん}になってください hay nói gọn là ご{覧|らん}ください.',
+        en: 'Use it to invite someone to do something or to give instructions. It is more respectful than ～てください (Lesson 14):\n- Groups 1 and 2: お + the verb without ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Group 3 (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください).\nVerbs with only one syllable before ます (みます, ねます, ...) do not take this pattern.\nVerbs with their own respectful form use the て form of that form + ください: {召|め}し{上|あ}がってください, いらっしゃってください. ご{覧|らん}になってください is often shortened to ご{覧|らん}ください.'
       },
 
       examples: [
         {
-          ja: 'こちらで {少|しょう}{々|しょう} お{待|ま}ち ください。',
+          ja: 'こちらで{少|しょう}{々|しょう}お{待|ま}ちください。',
           meaning: {
             vi: 'Xin vui lòng đợi ở đây một chút.',
             en: 'Please wait here for a moment.'
           }
         },
         {
-          ja: '{忘|わす}れ{物|もの}に ご{注|ちゅう}{意|い} ください。',
+          ja: '{忘|わす}れ{物|もの}にご{注|ちゅう}{意|い}ください。',
           meaning: {
             vi: 'Xin chú ý không để quên đồ.',
             en: 'Please be careful not to leave anything behind.'
+          }
+        },
+        {
+          ja: 'どうぞお{入|はい}りください。',
+          meaning: {
+            vi: 'Xin mời vào.',
+            en: 'Please come in.'
+          }
+        },
+        {
+          ja: 'またいらっしゃってください。',
+          meaning: {
+            vi: 'Lần sau mời anh/chị lại đến ạ.',
+            en: 'Please come again.'
           }
         }
       ]
     },
     {
-      pattern: 'お/ご prefixes',
+      pattern: 'お／ご ＋ N / Adj',
       flashcardSentences: [
         {
-          ja: 'お{子|こ}さんは お{元|げん}{気|き}ですか。',
+          ja: 'お{子|こ}さんはお{元|げん}{気|き}ですか？',
           meaning: {
-            vi: 'Các cháu nhà anh có khỏe không?',
+            vi: 'Các cháu nhà anh/chị có khỏe không ạ?',
             en: 'Are your children well?'
           }
         }
@@ -692,7 +796,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
         {
           before: '',
           answer: 'ご',
-          after: '{両|りょう}{親|しん}は お{元|げん}{気|き}ですか。',
+          after: '{両|りょう}{親|しん}はお{元|げん}{気|き}ですか？',
           distractors: ['お', 'おご', 'おん'],
           meaning: {
             vi: 'Bố mẹ anh/chị có khỏe không ạ?',
@@ -700,19 +804,19 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'お{名|な}{前|まえ}と ',
-          answer: 'ご',
-          after: '{住|じゅう}{所|しょ}を {書|か}いて ください。',
-          distractors: ['お', 'おご', 'おん'],
+          before: '{私|わたし}の',
+          answer: '{家|か}{族|ぞく}',
+          after: 'は{４人|よにん}です。',
+          distractors: ['ご{家|か}{族|ぞく}', 'お{家|か}{族|ぞく}', 'ご{家|か}{族|ぞく}さん'],
           meaning: {
-            vi: 'Xin hãy viết họ tên và địa chỉ.',
-            en: 'Please write your name and address.'
+            vi: 'Gia đình tôi có 4 người.',
+            en: 'There are four people in my family.'
           }
         },
         {
           before: '',
           answer: 'お',
-          after: '{国|くに}は どちらですか。',
+          after: '{国|くに}はどちらですか？',
           distractors: ['ご', 'おご', 'おん'],
           meaning: {
             vi: 'Anh/chị đến từ nước nào ạ?',
@@ -721,27 +825,284 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tiền tố kính ngữ お/ご',
-        en: 'Respectful prefixes お/ご'
+        vi: 'Tiền tố kính ngữ お／ご',
+        en: 'Respectful prefixes お／ご'
       },
       explanation: {
-        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お{国|くに}, お{名|な}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい. Với ご: ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.',
-        en: 'Add お (mostly for native Japanese words) or ご (mostly for words of Chinese origin) to nouns, な-adjectives and some い-adjectives to show respect. Examples with お: お{国|くに}, お{名|な}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい. With ご: ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.'
+        vi: 'Thêm お hoặc ご vào trước danh từ, tính từ, phó từ để kính trọng người có vật đó, hoặc người đang ở trạng thái đó.\nお thường đi với từ thuần Nhật, ご thường đi với từ gốc Hán. Nhưng có ngoại lệ (お{元|げん}{気|き}, お{電|でん}{話|わ}, ...), nên hãy học theo từng từ:\n- Danh từ: お{国|くに}, お{名|な}{前|まえ}, お{仕|し}{事|ごと}, お{約|やく}{束|そく}; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{旅|りょ}{行|こう}.\n- Tính từ な: お{上|じょう}{手|ず}, お{暇|ひま}; ご{熱|ねっ}{心|しん}, ご{親|しん}{切|せつ}.\n- Tính từ い: お{忙|いそが}しい, お{若|わか}い.\n- Phó từ: ご{自|じ}{由|ゆう}に.\nKhi dùng kính ngữ, các từ khác trong câu cũng thường đổi theo, chứ không riêng động từ: {部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに {行|い}かれます ({奥|おく}さん → {奥|おく}{様|さま}, いっしょに → ごいっしょに).',
+        en: 'Add お or ご before a noun, adjective or adverb to show respect for the person who has that thing or is in that state.\nお usually goes with native Japanese words and ご with words of Chinese origin. There are exceptions (お{元|げん}{気|き}, お{電|でん}{話|わ}, ...), so learn them word by word:\n- Nouns: お{国|くに}, お{名|な}{前|まえ}, お{仕|し}{事|ごと}, お{約|やく}{束|そく}; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{旅|りょ}{行|こう}.\n- な-adjectives: お{上|じょう}{手|ず}, お{暇|ひま}; ご{熱|ねっ}{心|しん}, ご{親|しん}{切|せつ}.\n- い-adjectives: お{忙|いそが}しい, お{若|わか}い.\n- Adverbs: ご{自|じ}{由|ゆう}に.\nIn respectful speech, other words in the sentence usually change too, not only the verb: {部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに {行|い}かれます ({奥|おく}さん → {奥|おく}{様|さま}, いっしょに → ごいっしょに).'
       },
 
       examples: [
         {
-          ja: 'ご{両|りょう}{親|しん}は お{元|げん}{気|き}ですか。',
-          meaning: {
-            vi: 'Bố mẹ anh có khỏe không ạ?',
-            en: 'Are your parents well?'
-          }
-        },
-        {
-          ja: 'お{名|な}{前|まえ}と ご{住|じゅう}{所|しょ}を {書|か}いて ください。',
+          ja: 'お{名|な}{前|まえ}とご{住|じゅう}{所|しょ}を{書|か}いてください。',
           meaning: {
             vi: 'Xin vui lòng ghi họ tên và địa chỉ.',
             en: 'Please write your name and address.'
+          }
+        },
+        {
+          ja: '{部|ぶ}{長|ちょう}の{奥|おく}{様|さま}もごいっしょにゴルフに{行|い}かれます。',
+          meaning: {
+            vi: 'Vợ trưởng phòng cũng đi chơi gôn cùng.',
+            en: "The department manager's wife will go golfing with us too."
+          }
+        }
+      ],
+      answers: {
+        explanation: {
+          vi: 'Khi trả lời về mình hoặc người nhà mình thì bỏ お, ご.',
+          en: 'Drop お and ご when you answer about yourself or your own family.'
+        },
+        examples: [
+          {
+            ja: 'ご{両|りょう}{親|しん}はお{元|げん}{気|き}ですか？',
+            meaning: {
+              vi: 'Bố mẹ anh có khỏe không?',
+              en: 'Are your parents well?'
+            },
+            dialogueGroup: 'qa-49-5-1',
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
+          },
+          {
+            ja: 'はい、{元|げん}{気|き}です。ありがとうございます。',
+            meaning: {
+              vi: 'Vâng, bố mẹ tôi khỏe. Cảm ơn chị.',
+              en: 'Yes, they are. Thank you.'
+            },
+            dialogueGroup: 'qa-49-5-1',
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
+          }
+        ]
+      }
+    },
+    {
+      pattern: 'いらっしゃる (plain form)',
+      flashcardSentences: [
+        {
+          ja: '{先|せん}{生|せい}は{何|なん}とおっしゃった？',
+          meaning: {
+            vi: 'Thầy đã nói gì thế? (kính ngữ, nói thân mật)',
+            en: 'What did the teacher say? (respectful, casual)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{部|ぶ}{長|ちょう}はあした{何|なん}{時|じ}に',
+          answer: 'いらっしゃる',
+          after: '？',
+          distractors: ['いらっしゃった', 'いらっしゃって', 'いらっしゃり'],
+          meaning: {
+            vi: 'Ngày mai mấy giờ trưởng phòng đến? (kính ngữ, nói thân mật)',
+            en: 'What time is the department manager coming tomorrow? (respectful, casual)'
+          }
+        },
+        {
+          before: '{社|しゃ}{長|ちょう}はさっきお{出|で}かけに',
+          answer: 'なった',
+          after: 'よ。',
+          distractors: ['なる', 'なって', 'なり'],
+          meaning: {
+            vi: 'Lúc nãy giám đốc ra ngoài rồi đấy. (kính ngữ, nói thân mật)',
+            en: 'The company president went out a little while ago. (respectful, casual)'
+          }
+        },
+        {
+          before: '{先|せん}{生|せい}はいま、{研|けん}{究|きゅう}{室|しつ}に',
+          answer: 'いらっしゃらない',
+          after: 'よ。',
+          distractors: ['いらっしゃりない', 'いらっしゃいない', 'いらっしゃない'],
+          meaning: {
+            vi: 'Bây giờ thầy không có ở phòng nghiên cứu đâu. (kính ngữ, nói thân mật)',
+            en: "The professor isn't in his research office right now. (respectful, casual)"
+          }
+        }
+      ],
+      title: {
+        vi: 'Kính ngữ ở thể thường',
+        en: 'Respectful verbs in the plain form'
+      },
+      explanation: {
+        vi: 'Khi nói với bạn bè hay đồng nghiệp thân về người trên, mình vẫn kính trọng người đó nhưng không cần lịch sự với người nghe. Khi đó dùng kính ngữ ở thể thường:\n- いらっしゃいます → いらっしゃる\n- {帰|かえ}られました → {帰|かえ}られた\n- お{帰|かえ}りになりました → お{帰|かえ}りになった',
+        en: 'When you talk to a friend or a close coworker about someone above you, you still show respect for that person but do not need to be polite to the listener. Then use the respectful verb in the plain form:\n- いらっしゃいます → いらっしゃる\n- {帰|かえ}られました → {帰|かえ}られた\n- お{帰|かえ}りになりました → お{帰|かえ}りになった'
+      },
+      examples: [
+        {
+          ja: '{社|しゃ}{長|ちょう}はもうお{帰|かえ}りになったよ。',
+          meaning: {
+            vi: 'Giám đốc về rồi đấy.',
+            en: 'The company president has already gone home.'
+          }
+        }
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{部|ぶ}{長|ちょう}は{何|なん}{時|じ}にいらっしゃる？',
+            meaning: {
+              vi: 'Mấy giờ trưởng phòng đến?',
+              en: 'What time is the department manager coming?'
+            },
+            dialogueGroup: 'qa-49-6-1',
+            speaker: {
+              name: '渡辺',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{３|さん}{時|じ}ごろいらっしゃるよ。',
+            meaning: {
+              vi: 'Khoảng 3 giờ đấy.',
+              en: 'Around three.'
+            },
+            dialogueGroup: 'qa-49-6-1',
+            speaker: {
+              name: '林',
+              gender: 'female'
+            }
+          }
+        ]
+      }
+    },
+    {
+      pattern: 'V-まして、～',
+      flashcardSentences: [
+        {
+          ja: '{電|でん}{車|しゃ}が{遅|おく}れまして、{会|かい}{議|ぎ}に{間|ま}に{合|あ}いませんでした。',
+          meaning: {
+            vi: 'Tàu bị trễ nên tôi không kịp cuộc họp ạ. (rất lịch sự)',
+            en: "The train was late, so I couldn't make it to the meeting on time. (very polite)"
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{用|よう}{事|じ}があり',
+          answer: 'まして',
+          after: '、あしたの{会|かい}{議|ぎ}に{出|しゅっ}{席|せき}できません。',
+          distractors: ['ます', 'ました', 'ません'],
+          meaning: {
+            vi: 'Tôi có việc bận nên không dự được cuộc họp ngày mai ạ. (rất lịch sự)',
+            en: "I have something to do, so I can't attend tomorrow's meeting. (very polite)"
+          }
+        },
+        {
+          before: 'もう{少|すこ}し',
+          answer: '{待|ま}って',
+          after: 'ください。',
+          distractors: ['{待|ま}ちまして', '{待|ま}ちます', '{待|ま}ちました'],
+          meaning: {
+            vi: 'Xin đợi thêm một chút ạ.',
+            en: 'Please wait a little longer.'
+          }
+        },
+        {
+          before: '{道|みち}が{込|こ}んで',
+          answer: 'いまして',
+          after: '、{遅|おく}れました。',
+          distractors: ['います', 'いました', 'いません'],
+          meaning: {
+            vi: 'Đường đông nên tôi đến muộn ạ. (rất lịch sự)',
+            en: 'The roads were crowded, so I was late. (very polite)'
+          }
+        }
+      ],
+      title: {
+        vi: 'V-て lịch sự hơn (～まして)',
+        en: 'A more polite V-て (～まして)'
+      },
+      explanation: {
+        vi: 'Muốn nói lịch sự hơn thì đổi V-て ở giữa câu thành V-まして: bỏ ます rồi thêm まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nNghĩa vẫn như V-て, hay gặp nhất khi nêu nguyên nhân (bài 39) để giải thích hoặc xin lỗi.\nChữ て nằm trong một mẫu khác thì không đổi:\nSai: {待|ま}ちましてください\nĐúng: {待|ま}ってください',
+        en: 'To be more polite, change V-て in the middle of a sentence to V-まして: drop ます and add まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nThe meaning is the same as V-て. It is most common when you give a cause (Lesson 39) to explain something or apologize.\nA て that is part of another pattern does not change:\nWrong: {待|ま}ちましてください\nRight: {待|ま}ってください'
+      },
+      examples: [
+        {
+          ja: 'ハンスがゆうべ{熱|ねつ}を{出|だ}しまして、けさもまだ{下|さ}がらないんです。',
+          meaning: {
+            vi: 'Tối qua Hans bị sốt, đến sáng nay vẫn chưa hạ sốt ạ.',
+            en: "Hans came down with a fever last night, and it still hasn't gone down this morning."
+          }
+        },
+        {
+          ja: '{道|みち}が{込|こ}んでいまして、{遅|おく}れました。',
+          meaning: {
+            vi: 'Đường đông nên tôi đến muộn ạ.',
+            en: 'The roads were crowded, so I was late.'
+          }
+        }
+      ]
+    },
+    {
+      pattern: 'V-ますので、～',
+      flashcardSentences: [
+        {
+          ja: 'きょうは{母|はは}が{来|き}ますので、{早|はや}く{帰|かえ}ってもいいですか？',
+          meaning: {
+            vi: 'Hôm nay mẹ tôi đến nên tôi về sớm có được không ạ? (rất lịch sự)',
+            en: 'My mother is coming today, so may I go home early? (very polite)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{会|かい}{議|ぎ}は{３|さん}{時|じ}に{始|はじ}まります',
+          answer: 'ので',
+          after: '、{会|かい}{議|ぎ}{室|しつ}にお{入|はい}りください。',
+          distractors: ['のに', 'なので', 'ように'],
+          meaning: {
+            vi: 'Cuộc họp bắt đầu lúc 3 giờ nên xin mời anh/chị vào phòng họp ạ.',
+            en: 'The meeting starts at three, so please go into the meeting room.'
+          }
+        },
+        {
+          before: 'すぐ',
+          answer: '{戻|もど}ります',
+          after: 'ので、こちらで{少|しょう}{々|しょう}お{待|ま}ちください。',
+          distractors: ['{戻|もど}りましょう', '{戻|もど}り', '{戻|もど}って'],
+          meaning: {
+            vi: 'Tôi sẽ quay lại ngay nên xin anh/chị đợi ở đây một chút ạ.',
+            en: "I'll be right back, so please wait here for a moment."
+          }
+        },
+        {
+          before: 'きょうは{日|にち}{曜|よう}{日|び}',
+          answer: 'です',
+          after: 'ので、{銀|ぎん}{行|こう}は{休|やす}みです。',
+          distractors: ['だ', 'の', 'に'],
+          meaning: {
+            vi: 'Hôm nay là chủ nhật nên ngân hàng nghỉ ạ.',
+            en: 'Today is Sunday, so the banks are closed.'
+          }
+        }
+      ],
+      title: {
+        vi: 'ので lịch sự hơn (～ますので)',
+        en: 'A more polite ので (～ますので)'
+      },
+      explanation: {
+        vi: 'Trước ので thường là thể thường (bài 39). Muốn nói lịch sự hơn thì giữ ます, です:\n- {休|やす}ませるので → {休|やす}ませますので\n- {休|やす}みなので → {休|やす}みですので\nHay gặp khi nhờ việc, xin phép hoặc thông báo cho khách.',
+        en: 'The plain form usually comes before ので (Lesson 39). To be more polite, keep ます or です:\n- {休|やす}ませるので → {休|やす}ませますので\n- {休|やす}みなので → {休|やす}みですので\nIt is common when you ask a favor, ask permission or give information to customers.'
+      },
+      examples: [
+        {
+          ja: 'きょうは{学|がっ}{校|こう}を{休|やす}ませますので、{先|せん}{生|せい}によろしくお{伝|つた}えください。',
+          meaning: {
+            vi: 'Hôm nay tôi cho cháu nghỉ học, nhờ anh/chị nhắn lại với cô giáo giúp ạ.',
+            en: "I'm keeping my child home from school today, so please let the teacher know."
+          }
+        },
+        {
+          ja: '{会|かい}{場|じょう}は{９時|くじ}に{開|あ}きますので、こちらでお{待|ま}ちください。',
+          meaning: {
+            vi: 'Hội trường mở cửa lúc 9 giờ, xin quý khách đợi ở đây ạ.',
+            en: 'The hall opens at nine, so please wait here.'
           }
         }
       ]
@@ -804,7 +1165,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
         {
           number: '５{月|がつ}{５日|いつか}',
 
-          ja: 'こどもの{日|にち}',
+          ja: 'こどもの{日|ひ}',
 
           meaning: {
             vi: 'Ngày Trẻ em',
@@ -818,7 +1179,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
         {
           number: '{７月|しちがつ}{７日|なのか}',
 
-          ja: '{七|しち}{夕|たな}',
+          ja: '{七夕|たなばた}',
 
           meaning: {
             vi: 'Tanabata',
@@ -830,7 +1191,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         },
         {
-          number: '８{月|がつ}１３{日|にち}〜１５日',
+          number: '８{月|がつ}１３{日|にち}〜１５{日|にち}',
 
           ja: 'お{盆|ぼん}',
 
@@ -846,7 +1207,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
         {
           number: '{９月|くがつ}１５{日|にち}ごろ',
 
-          ja: 'お{月|がつ}{見|けん}',
+          ja: 'お{月|つき}{見|み}',
 
           meaning: {
             vi: 'Hội ngắm trăng',
@@ -882,7 +1243,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       includeInQuiz: false,
       items: [
         {
-          word: '{山|やま}{中|なか} {伸|しん}{弥|や}',
+          word: '{山|やま}{中|なか}{伸|しん}{弥|や}',
           partOfSpeech: 'noun',
           meaning: {
             vi: 'Yamanaka Shinya (1962 - )',
