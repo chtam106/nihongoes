@@ -66,7 +66,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{思|おも}い{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhớ ra (名前を～: nhớ ra tên)',
+        vi: 'nhớ ra, nhớ lại (名前を～: nhớ ra tên)',
         en: 'to remember, to recall (名前を～: recall a name)'
       }
     },

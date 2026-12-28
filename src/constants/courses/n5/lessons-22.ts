@@ -183,7 +183,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{弁|べん}{当|とう}',
+      word: 'お{弁|べん}{当|とう}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'cơm hộp',
