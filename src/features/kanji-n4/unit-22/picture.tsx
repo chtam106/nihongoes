@@ -202,7 +202,7 @@ export function Unit22Picture({ picture }: Unit22PictureProps) {
             {picture.scenes.map(({ id, equation, word, meaning }) => {
               return (
                 <DrawingCard key={id} word={word} meaning={meaning}>
-                  <UnitImage unit={22} name={id} size={[200, 130]} />
+                  <UnitImage unit={22} name={id} size={[198, 132]} />
                   <PictureWord
                     word={equation}
                     sx={{

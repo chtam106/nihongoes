@@ -21,7 +21,7 @@ type PersonProps = {
 function Person({ person }: PersonProps) {
   return (
     <SpeakingBox word={person.ja} meaning={person.meaning}>
-      <UnitImage unit={19} name={person.id} size={[80, 82]} maxWidth={88} />
+      <UnitImage unit={19} name={person.id} size={[80, 80]} maxWidth={88} />
       <PictureWord
         word={person.ja}
         sx={{

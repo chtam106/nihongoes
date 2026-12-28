@@ -34,7 +34,7 @@ export function TaskFigure({ name }: TaskFigureProps) {
       <UnitImage
         unit={6}
         name={name}
-        size={name.startsWith('boxes') ? [190, 112] : [100, 92]}
+        size={name.startsWith('boxes') ? [192, 108] : [100, 100]}
         maxWidth={name.startsWith('boxes') ? 190 : 104}
         align="start"
       />
@@ -97,7 +97,7 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
                   key={drawing}
                   unit={6}
                   name={drawing}
-                  size={[80, 104]}
+                  size={[78, 104]}
                   maxWidth={84}
                   style={{ marginBottom: 4 }}
                 />
@@ -138,7 +138,7 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
               <UnitImage
                 unit={6}
                 name={SHIRTS[index]}
-                size={[100, 92]}
+                size={[100, 100]}
                 maxWidth={92}
                 style={{ marginBottom: 4 }}
               />

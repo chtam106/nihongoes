@@ -41,7 +41,7 @@ export function Unit17Picture({ picture }: Unit17PictureProps) {
               mx: 'auto'
             }}
           >
-            <UnitImage unit={17} name="town" size={[400, 276]} />
+            <UnitImage unit={17} name="town" size={[405, 270]} />
           </Box>
           <WordRow words={picture.places} />
         </Box>

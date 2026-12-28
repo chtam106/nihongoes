@@ -49,7 +49,7 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
             mx: 'auto'
           }}
         >
-          <UnitImage unit={44} name="patient" size={[400, 220]} />
+          <UnitImage unit={44} name="patient" size={[400, 225]} />
         </Box>
         <WordRow words={picture.words} />
         <Caption>{picture.patientCaption}</Caption>
@@ -78,7 +78,7 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
                 textAlign: 'center'
               }}
             >
-              <UnitImage unit={44} name={id} size={[200, 90]} />
+              <UnitImage unit={44} name={id} size={[192, 108]} />
               <Box
                 sx={{
                   display: 'grid',

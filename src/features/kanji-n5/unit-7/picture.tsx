@@ -58,7 +58,7 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
           ]}
         >
           <Box sx={{ gridRow: 'span 2' }}>
-            <UnitImage unit={7} name="table" size={[220, 200]} />
+            <UnitImage unit={7} name="table" size={[220, 220]} />
           </Box>
           <WordUnder {...on} />
           <WordUnder {...under} />
@@ -134,7 +134,7 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
               <UnitImage
                 unit={7}
                 name={id}
-                size={[110, 80]}
+                size={[112, 84]}
                 maxWidth={120}
                 style={{ marginBlock: 8 }}
               />

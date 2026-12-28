@@ -111,7 +111,7 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
             textAlign: 'center'
           }}
         >
-          <UnitImage unit={16} name="bus" size={[640, 300]} />
+          <UnitImage unit={16} name="bus" size={[640, 360]} />
           <Box
             sx={{
               display: 'grid',

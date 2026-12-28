@@ -96,7 +96,7 @@ export function Unit21Picture({ picture }: Unit21PictureProps) {
             {picture.scenes.map(({ id, equation, word, meaning }) => {
               return (
                 <DrawingCard key={id} word={word} meaning={meaning}>
-                  <UnitImage unit={21} name={id} size={[200, 130]} />
+                  <UnitImage unit={21} name={id} size={[198, 132]} />
                   <PictureWord
                     word={equation}
                     sx={{

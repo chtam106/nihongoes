@@ -11,15 +11,18 @@ const files = ['people', 'kanji-n5', 'kanji-n4'].flatMap((series) =>
     .filter((file) => file.includes('.'))
 );
 
-/** The frame of each file in the list for whoever draws the pictures. */
-const frames = new Map<string, number>(
+/** The only shapes a picture may have (`.claude/rules/images.md`). */
+const SHAPES = ['1:1', '16:9', '9:16', '3:2', '2:3', '3:4', '4:3'];
+
+/** The shape of each file in the list for whoever draws the pictures. */
+const frames = new Map<string, string>(
   readFileSync(join(process.cwd(), 'docs', 'KANJI-PICTURES.md'), 'utf8')
     .split(/^## /m)
     .flatMap((section) => {
       const folder = /`public\/(people|kanji-n\d\/[\w-]+)\/`/.exec(section)?.[1];
 
-      return [...section.matchAll(/^\| `([\w-]+\.png)`\s*\| (\d+) x (\d+)/gm)].map(
-        ([, file, width, height]) => [`${folder}/${file}`, Number(width) / Number(height)]
+      return [...section.matchAll(/^\| `([\w-]+\.png)`\s*\| (\d+:\d+)/gm)].map(
+        ([, file, shape]) => [`${folder}/${file}`, shape]
       );
     })
 );
@@ -37,8 +40,11 @@ describe('pictures of the Kanji N5 and N4 units', () => {
     expect(data.subarray(0, 8).toString('hex')).toBe(PNG_SIGNATURE);
     expect(data.length).toBeLessThan(400 * 1024);
 
+    const frame = frames.get(file) ?? '';
+    const [width, height] = frame.split(':').map(Number);
     const shape = data.readUInt32BE(16) / data.readUInt32BE(20);
 
-    expect(Math.abs(shape / (frames.get(file) ?? 0) - 1)).toBeLessThan(0.02);
+    expect(SHAPES).toContain(frame);
+    expect(Math.abs((shape * height) / width - 1)).toBeLessThan(0.02);
   });
 });

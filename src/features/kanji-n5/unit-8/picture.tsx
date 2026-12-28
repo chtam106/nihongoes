@@ -26,7 +26,7 @@ type TaskFigureProps = {
 export function TaskFigure({ name }: TaskFigureProps) {
   return (
     <Box sx={{ mb: 1 }}>
-      <UnitImage unit={8} name={name} size={[240, 114]} maxWidth={220} align="start" />
+      <UnitImage unit={8} name={name} size={[240, 135]} maxWidth={220} align="start" />
     </Box>
   );
 }
@@ -93,14 +93,14 @@ export function Unit8Picture({ picture }: Unit8PictureProps) {
     >
       <Scene
         name="park"
-        size={[270, 150]}
+        size={[256, 144]}
         columns="repeat(3, 1fr)"
         places={picture.places}
         caption={picture.parkCaption}
       />
       <Scene
         name="house"
-        size={[260, 150]}
+        size={[256, 144]}
         columns="2fr 1fr"
         places={picture.house}
         caption={picture.houseCaption}

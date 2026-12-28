@@ -108,7 +108,7 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
             ...DRAWING_CARD_SX
           }}
         >
-          <UnitImage unit={5} name="street" size={[360, 214]} />
+          <UnitImage unit={5} name="street" size={[352, 198]} />
           <Box
             sx={{
               display: 'grid',
