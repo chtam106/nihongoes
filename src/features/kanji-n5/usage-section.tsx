@@ -121,7 +121,14 @@ function UsageBlock({ lines }: UsageBlockProps) {
             </SpeakableSurface>
           );
           const translation = showTranslation && (
-            <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
+            <Typography
+              variant="body2"
+              color="text.secondary"
+              sx={{
+                mt: 0.5,
+                lineHeight: 1.35
+              }}
+            >
               {meaning}
             </Typography>
           );

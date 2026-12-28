@@ -10,7 +10,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
     en: 'Which is faster, the train or the bus?'
   },
   focus: {
-    vi: 'Nói quá khứ với でした và 〜かったです, so sánh hai thứ bằng より và どちら, chọn nhất với いちばん.',
+    vi: 'Nói quá khứ với でした và 〜かったです, so sánh hai thứ bằng より và どちら, so sánh nhất bằng いちばん.',
     en: 'Talk about the past with でした and 〜かったです, compare two things with より and どちら, and pick the top one with いちばん.'
   },
   vocab: [
@@ -60,8 +60,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'determiner',
       meaning: {
-        vi: 'nhiều, đông (tả số lượng: người đông, xe nhiều)',
-        en: 'many, a lot of (amount: many people, many cars)'
+        vi: 'nhiều, đông (tả số lượng: người đông, xe nhiều, ...)',
+        en: 'many, a lot of (amount: many people, many cars, ...)'
       }
     },
     {
@@ -69,8 +69,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'determiner',
       meaning: {
-        vi: 'ít, không nhiều (tả số lượng: người ít, xe ít)',
-        en: 'few, not many (amount: few people, few cars)'
+        vi: 'ít, không nhiều (tả số lượng: người ít, xe ít, ...)',
+        en: 'few, not many (amount: few people, few cars, ...)'
       }
     },
     {
@@ -127,8 +127,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'thích hơn, muốn chọn (khi chọn món, đồ uống)',
-        en: 'preferred, the one I would choose (a dish, a drink)'
+        vi: 'thích hơn, muốn chọn (khi chọn món, đồ uống, cỡ, ...)',
+        en: "the one I'd like, preferred (when choosing a dish, a drink, a size, ...)"
       }
     },
     {
@@ -281,7 +281,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'tempura (hải sản, rau củ tẩm bột chiên)',
-        en: 'tempura (deep-fried seafood and vegetables in batter)'
+        en: 'tempura (seafood and vegetables deep-fried in batter)'
       }
     },
     {
@@ -312,7 +312,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       word: 'レモン',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lemon - chanh',
+        vi: 'lemon - quả chanh',
         en: 'lemon'
       }
     },
@@ -345,7 +345,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'pronoun',
       meaning: {
         vi: 'cả hai',
-        en: 'both (of two)'
+        en: 'both'
       }
     },
     {
@@ -360,7 +360,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       word: 'ずっと',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'hơn hẳn (khi so sánh); suốt (thời gian)',
+        vi: 'hơn nhiều, hơn hẳn (khi so sánh); suốt (thời gian)',
         en: 'much more, by far (when comparing); the whole time'
       }
     },
@@ -379,16 +379,16 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'interjection',
       meaningPartOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi về rồi đây. (nói khi về nhà)',
-        en: "I'm home. (said when you come home)"
+        vi: 'Tôi về rồi đây. (nói khi vừa đi đâu về: về nhà, về công ty, ...)',
+        en: "I'm back. (said when you come back to your home, your office, ...)"
       }
     },
     {
       word: 'お{帰|かえ}りなさい。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/Chị về rồi đấy à. (nói với người vừa về nhà)',
-        en: 'Welcome back. (said to someone who has just come home)'
+        vi: 'Anh/Chị về rồi đấy à. (nói với người vừa đi đâu về: về nhà, về công ty, ...)',
+        en: 'Welcome back. (said to someone who has just come back to their home, their office, ...)'
       }
     },
     {
@@ -478,10 +478,10 @@ export const n5Lesson12: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ken',
-          ja: 'ええ、とてもにぎやかでした。{少|すこ}し{疲|つか}れました。',
+          ja: 'ええ、とてもにぎやかでした。{少|すこ}し{疲|つか}れましたが、{楽|たの}しかったです。',
           meaning: {
-            vi: 'Ừ, rất náo nhiệt. Tôi hơi mệt.',
-            en: "Yes, it was very lively. I'm a little tired."
+            vi: 'Ừ, rất náo nhiệt. Tôi hơi mệt nhưng vui.',
+            en: 'Yes, it was very lively. I got a little tired, but it was fun.'
           }
         }
       ]
@@ -510,7 +510,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
           ja: '{美|び}{術|じゅつ}{館|かん}までバスと{地|ち}{下|か}{鉄|てつ}とどちらが{速|はや}いですか？',
           meaning: {
             vi: 'Đến bảo tàng mỹ thuật thì xe buýt hay tàu điện ngầm nhanh hơn?',
-            en: 'Which is faster to the art museum, the bus or the subway?'
+            en: 'Which gets to the art museum faster, the bus or the subway?'
           }
         },
         {
@@ -576,18 +576,18 @@ export const n5Lesson12: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ken',
-          ja: 'りんごがいちばん{好|す}きです。{甘|あま}いですから。リンさんは？',
+          ja: 'みかんがいちばん{好|す}きです。{甘|あま}いですから。リンさんは？',
           meaning: {
-            vi: 'Tôi thích táo nhất. Vì nó ngọt. Còn bạn?',
-            en: "I like apples best, because they're sweet. How about you, Lin?"
+            vi: 'Tôi thích quýt nhất vì nó ngọt. Còn Lin?',
+            en: "I like mandarin oranges best, because they're sweet. How about you, Lin?"
           }
         },
         {
           speakerId: 'lin',
-          ja: '{私|わたし}はレモンが{好|す}きです。',
+          ja: '{私|わたし}はみかんとレモンが{好|す}きです。',
           meaning: {
-            vi: 'Tôi thích chanh.',
-            en: 'I like lemons.'
+            vi: 'Tôi thích quýt và chanh.',
+            en: 'I like mandarin oranges and lemons.'
           }
         },
         {
@@ -764,10 +764,10 @@ export const n5Lesson12: Lesson<Bilingual> = {
       pattern: 'i-adj かったです / くなかったです',
       flashcardSentences: [
         {
-          ja: '{旅|りょ}{行|こう}は{楽|たの}しかったです。',
+          ja: '{先|せん}{週|しゅう}の{旅|りょ}{行|こう}はとても{楽|たの}しかったです。',
           meaning: {
-            vi: 'Chuyến du lịch vui.',
-            en: 'The trip was fun.'
+            vi: 'Chuyến du lịch tuần trước rất vui.',
+            en: "Last week's trip was a lot of fun."
           }
         },
         {
@@ -827,7 +827,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       },
       explanation: {
         vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い -> {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです. {少|すく}ない cũng là tính từ い, không phải dạng phủ định: {少|すく}なかったです (lúc đó ít), {少|すく}なくなかったです (lúc đó không ít).\n{多|おお}い và {少|すく}ない không đứng một mình ngay trước danh từ: "có nhiều người" là {人|ひと}が {多|おお}いです, không nói {多|おお}い {人|ひと}.',
-        en: 'Drop the final い, then add かったです for the past affirmative ({暑|あつ}い -> {暑|あつ}かったです) or くなかったです for the past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです. {少|すく}ない is an い-adjective too, not a negative form: {少|すく}なかったです (there were few), {少|すく}なくなかったです (there were quite a few).\n{多|おお}い and {少|すく}ない do not go alone right before a noun: "there are many people" is {人|ひと}が {多|おお}いです, not {多|おお}い {人|ひと}.'
+        en: 'Drop the final い, then add かったです for the past affirmative ({暑|あつ}い -> {暑|あつ}かったです) or くなかったです for the past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです. {少|すく}ない is an い-adjective too, not a negative form: {少|すく}なかったです (there were few), {少|すく}なくなかったです (there were quite a few).\n{多|おお}い and {少|すく}ない are not used on their own right before a noun: "there are many people" is {人|ひと}が {多|おお}いです, not {多|おお}い {人|ひと}.'
       },
 
       examples: [
@@ -904,12 +904,12 @@ export const n5Lesson12: Lesson<Bilingual> = {
           }
         },
         {
-          before: 'この{車|くるま}はあの{車|くるま}',
-          answer: 'より',
+          before: 'この{車|くるま}は',
+          answer: 'あの{車|くるま}より',
           after: '{新|あたら}しいです。',
-          distractors: ['が', 'と', 'ほうが'],
+          distractors: ['よりあの{車|くるま}', 'あの{車|くるま}が', 'あの{車|くるま}のほうが'],
           meaning: {
-            vi: 'Chiếc xe này mới hơn chiếc xe kia.',
+            vi: 'Chiếc xe hơi này mới hơn chiếc kia.',
             en: 'This car is newer than that one.'
           }
         },
@@ -925,11 +925,11 @@ export const n5Lesson12: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'So sánh với より',
-        en: 'Comparison with より'
+        vi: 'So sánh hơn (より)',
+        en: 'Comparing two things (より)'
       },
       explanation: {
-        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2), còn tính từ nói về N1 là chủ đề. Tính từ giữ nguyên dạng, không cần thêm từ "hơn". Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.',
+        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2). Tính từ thì nói về N1, chủ đề của câu. Tính từ giữ nguyên dạng, không cần thêm từ "hơn". Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.',
         en: 'N1 は N2 より adjective: N1 is more (adjective) than N2. より goes right after the thing you compare against (N2), and the adjective describes N1, the topic. The adjective itself does not change: there is no ending like "-er" and no word like "more". For "much more", put ずっと before the adjective.'
       },
       examples: [
@@ -943,7 +943,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
         {
           ja: 'この{車|くるま}はあの{車|くるま}より{新|あたら}しいです。',
           meaning: {
-            vi: 'Chiếc xe này mới hơn chiếc xe kia.',
+            vi: 'Chiếc xe hơi này mới hơn chiếc kia.',
             en: 'This car is newer than that one.'
           }
         },
@@ -958,7 +958,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       answers: {
         explanation: {
           vi: 'Đúng thì đáp はい, rồi nhắc lại tính từ. Không đúng thì nói bên kia hơn: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (Không, Osaka lạnh hơn), xem mẫu ngay dưới.',
-          en: 'If it is true, say はい and repeat the adjective. If not, say that the other one is more so: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (No, Osaka is colder). See the next pattern below.'
+          en: 'If it is true, say はい and repeat the adjective. If not, say that it is the other one: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (No, Osaka is colder). See the next pattern below.'
         },
         examples: [
           {
@@ -1035,14 +1035,14 @@ export const n5Lesson12: Lesson<Bilingual> = {
           after: '{好|す}きです。」',
           distractors: ['どちらが', 'どれも', 'どちら'],
           meaning: {
-            vi: 'Anh/Chị thích biển hay núi hơn? - Tôi thích cả hai.',
+            vi: 'Bạn thích biển hay núi hơn? - Tôi thích cả hai.',
             en: 'Which do you like better, the sea or the mountains? - I like both.'
           }
         }
       ],
       title: {
-        vi: 'Cái nào hơn? (どちら)',
-        en: 'Which one is more...? (どちら)'
+        vi: 'Hỏi cái nào hơn (どちら)',
+        en: 'Asking which one is more... (どちら)'
       },
       explanation: {
         vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. So sánh gì cũng dùng どちら: người, vật, nơi chốn hay thời gian ({春|はる}と {秋|あき}と どちらが {好|す}きですか). どちら ở bài 3 là cách hỏi lịch sự "ở đâu, phía nào", còn ở đây là "cái nào trong hai". Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.',
@@ -1217,10 +1217,10 @@ export const n5Lesson12: Lesson<Bilingual> = {
             }
           },
           {
-            ja: '{母|はは}がいちばん{上|じょう}{手|ず}です。',
+            ja: '{妻|つま}がいちばん{上|じょう}{手|ず}です。',
             meaning: {
-              vi: 'Mẹ tôi giỏi nhất.',
-              en: 'My mother is the best.'
+              vi: 'Vợ tôi giỏi nhất.',
+              en: 'My wife is the best cook.'
             },
 
             dialogueGroup: 'qa-12-5-2',
@@ -1255,13 +1255,13 @@ export const n5Lesson12: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「どれがあなたの{傘|かさ}ですか？」「あの{黒|くろ}い',
-          answer: 'の',
-          after: 'です。」',
-          distractors: ['な', 'が', 'を'],
+          before: '「どんな{部|へ}{屋|や}がいいですか？」「',
+          answer: '{静|しず}かなの',
+          after: 'がいいです。」',
+          distractors: ['{静|しず}かの', '{静|しず}かな', '{静|しず}かくの'],
           meaning: {
-            vi: 'Ô của bạn là cái nào? - Là cái màu đen kia.',
-            en: 'Which umbrella is yours? - That black one.'
+            vi: 'Bạn thích phòng như thế nào? - Tôi thích phòng yên tĩnh.',
+            en: "What kind of room would you like? - I'd like a quiet one."
           }
         },
         {
@@ -1276,8 +1276,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tính từ い + の (cái to, cái đỏ...)',
-        en: 'い-adjective + の (the big one, the red one...)'
+        vi: 'Tính từ い + の (cái to, cái đỏ, ...)',
+        en: 'い-adjective + の (the big one, the red one, ...)'
       },
       explanation: {
         vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Giống の trong {私|わたし}のです (cái của tôi) ở bài 2. Với tính từ な thì giữ な: きれいなの (cái đẹp).',

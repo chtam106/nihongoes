@@ -559,35 +559,35 @@ const usageB: UsageLine<Bilingual>[][] = [
 /** Each question is about one person of the table; the answer is the reading of that person's job or country. */
 const peopleQuestions: WordQuestion<Bilingual>[] = [
   {
-    ja: '{山|やま}{川|かわ}さんは……',
+    ja: '{山|やま}{川|かわ}さんは（　　）です。',
     meaning: b('Anh Yamakawa là nhân viên ngân hàng.', 'Mr. Yamakawa is a bank employee.'),
     choices: ['かいしゃいん', 'ぎんこういん', 'がくせい'],
     answer: 'ぎんこういん',
     word: words.bankEmployee
   },
   {
-    ja: '{中|なか}{川|がわ}さんは……',
+    ja: '{中|なか}{川|がわ}さんは（　　）です。',
     meaning: b('Chị Nakagawa là sinh viên.', 'Ms. Nakagawa is a student.'),
     choices: ['せんせい', 'がくせい', 'いしゃ'],
     answer: 'がくせい',
     word: words.student
   },
   {
-    ja: 'ワンさんは……',
+    ja: 'ワンさんは（　　）です。',
     meaning: b('Anh Wang là bác sĩ.', 'Mr. Wang is a doctor.'),
     choices: ['いしゃ', 'せんせい', 'かいしゃいん'],
     answer: 'いしゃ',
     word: words.doctor
   },
   {
-    ja: '{田|た}{中|なか}さんは……',
+    ja: '{田|た}{中|なか}さんは（　　）です。',
     meaning: b('Anh Tanaka là nhân viên công ty.', 'Mr. Tanaka is a company employee.'),
     choices: ['ぎんこういん', 'かいしゃ', 'かいしゃいん'],
     answer: 'かいしゃいん',
     word: words.companyEmployee
   },
   {
-    ja: 'ワンさんは……から{来|き}ました。',
+    ja: 'ワンさんは（　　）から{来|き}ました。',
     meaning: b('Anh Wang đến từ Trung Quốc.', 'Mr. Wang is from China.'),
     choices: ['にほん', 'ちゅうこく', 'ちゅうごく'],
     answer: 'ちゅうごく',

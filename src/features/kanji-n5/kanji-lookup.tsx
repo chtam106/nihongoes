@@ -1,7 +1,9 @@
 'use client';
 
 import { Box, Divider, Typography } from '@mui/material';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { WholeJapanese } from './sheet.tsx';
 import { WordCard, type BookWord } from './word-card.tsx';
 
 export type LookupKanji<T = string> = {
@@ -56,12 +58,16 @@ type ReadingRowProps = {
 };
 
 function ReadingRow({ label, readings }: ReadingRowProps) {
+  // As wide as the longer label of the language, so the readings start close to it and in line.
+  const labelWidth = usePageLocale() === 'vi' ? '4.25rem' : '6.5rem';
+
   return (
     <Box
       sx={{
         display: 'grid',
         gridTemplateColumns: '6.5rem 1fr',
-        columnGap: 1.5
+        columnGap: 1.5,
+        [ROW]: { gridTemplateColumns: `${labelWidth} 1fr` }
       }}
     >
       <Typography color="text.secondary">{label}</Typography>
@@ -216,7 +222,7 @@ export function KanjiLookup({ entries, firstNumber }: KanjiLookupProps) {
               )}
               {entry.note && (
                 <Typography color="text.secondary" sx={{ mt: 1 }}>
-                  {entry.note}
+                  <WholeJapanese text={entry.note} />
                 </Typography>
               )}
             </Box>

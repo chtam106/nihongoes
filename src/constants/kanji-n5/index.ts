@@ -55,6 +55,193 @@ export const kanjiN5Units: readonly KanjiN5Unit<Bilingual>[] = [
     kanji: '学生先会社員医者本中国人',
     firstNumber: 25,
     afterLesson: 5
+  },
+  {
+    id: 'unit-4',
+    number: 4,
+    title: {
+      vi: 'Giờ giấc và các buổi trong ngày',
+      en: 'Time and the parts of the day'
+    },
+    kanji: '今朝昼晩時分半午前後休毎何',
+    firstNumber: 37,
+    afterLesson: 5
+  },
+  {
+    id: 'unit-5',
+    number: 5,
+    title: {
+      vi: 'Đi lại và tuần, tháng, năm',
+      en: 'Getting around, weeks and years'
+    },
+    kanji: '行来校週去年駅電車自転',
+    firstNumber: 50,
+    afterLesson: 5
+  },
+  {
+    id: 'unit-6',
+    number: 6,
+    title: {
+      vi: 'Tính chất và màu sắc',
+      en: 'Describing things and colors'
+    },
+    kanji: '高安大小新古青白赤黒',
+    firstNumber: 61,
+    afterLesson: 10
+  },
+  {
+    id: 'unit-7',
+    number: 7,
+    title: {
+      vi: 'Bố mẹ và ăn uống',
+      en: 'Parents, food and drink'
+    },
+    kanji: '上下父母子手好主肉魚食飲物',
+    firstNumber: 71,
+    afterLesson: 10
+  },
+  {
+    id: 'unit-8',
+    number: 8,
+    title: {
+      vi: 'Vị trí, nam và nữ',
+      en: 'Positions, men and women'
+    },
+    kanji: '近間右左外男女犬',
+    firstNumber: 84,
+    afterLesson: 10
+  },
+  {
+    id: 'unit-9',
+    number: 9,
+    title: {
+      vi: 'Sinh hoạt hàng ngày',
+      en: 'Everyday actions'
+    },
+    kanji: '書聞読見話買起帰友達',
+    firstNumber: 92,
+    afterLesson: 10
+  },
+  {
+    id: 'unit-10',
+    number: 10,
+    title: {
+      vi: 'Đồ uống, phim ảnh và tiếng Anh',
+      en: 'Drinks, photos, movies and English'
+    },
+    kanji: '茶酒写真紙映画店英語',
+    firstNumber: 102,
+    afterLesson: 10
+  },
+  {
+    id: 'unit-11',
+    number: 11,
+    title: {
+      vi: 'Học tập, cho mượn và du lịch',
+      en: 'Studying, lending and travel'
+    },
+    kanji: '送切貸借旅教習勉強花',
+    firstNumber: 112,
+    afterLesson: 15
+  },
+  {
+    id: 'unit-12',
+    number: 12,
+    title: {
+      vi: 'Các hành động thường gặp',
+      en: 'Common actions'
+    },
+    kanji: '歩待立止雨入出売使作',
+    firstNumber: 122,
+    afterLesson: 15
+  },
+  {
+    id: 'unit-13',
+    number: 13,
+    title: {
+      vi: 'Các cặp tính từ trái nghĩa',
+      en: 'Opposites'
+    },
+    kanji: '明暗広多少長短悪重軽早',
+    firstNumber: 132,
+    afterLesson: 20
+  },
+  {
+    id: 'unit-14',
+    number: 14,
+    title: {
+      vi: 'Công việc và tàu điện ngầm',
+      en: 'Work and the subway'
+    },
+    kanji: '便利元気親有名地鉄仕事',
+    firstNumber: 143,
+    afterLesson: 20
+  },
+  {
+    id: 'unit-15',
+    number: 15,
+    title: {
+      vi: 'Phương hướng và cơ thể',
+      en: 'Directions and the body'
+    },
+    kanji: '東西南北京夜料理口目足曜',
+    firstNumber: 154,
+    afterLesson: 20
+  },
+  {
+    id: 'unit-16',
+    number: 16,
+    title: {
+      vi: 'Suy nghĩ và lời nói',
+      en: 'Thinking and saying'
+    },
+    kanji: '降思寝終言知動同漢字方',
+    firstNumber: 166,
+    afterLesson: 21
+  },
+  {
+    id: 'unit-17',
+    number: 17,
+    title: {
+      vi: 'Thành phố, quần áo và âm nhạc',
+      en: 'Around town, clothes and music'
+    },
+    kanji: '図館銀町住度服着音楽持',
+    firstNumber: 177,
+    afterLesson: 22
+  },
+  {
+    id: 'unit-18',
+    number: 18,
+    title: {
+      vi: 'Bốn mùa và các tòa nhà',
+      en: 'Seasons and buildings'
+    },
+    kanji: '春夏秋冬道堂建病院体運乗',
+    firstNumber: 188,
+    afterLesson: 23
+  },
+  {
+    id: 'unit-19',
+    number: 19,
+    title: {
+      vi: 'Gia đình',
+      en: 'Family'
+    },
+    kanji: '家内族兄弟奥姉妹海計',
+    firstNumber: 200,
+    afterLesson: 24
+  },
+  {
+    id: 'unit-20',
+    number: 20,
+    title: {
+      vi: 'Căn phòng, cửa hàng và thời tiết',
+      en: 'Rooms, shops and the weather'
+    },
+    kanji: '部屋室窓開閉歌意味天考',
+    firstNumber: 210,
+    afterLesson: 25
   }
 ];
 
