@@ -4,7 +4,6 @@ import {
   REVIEW_KIND_PATHS,
   REVIEW_KIND_TITLE_KEYS
 } from '@/constants/flashcards/review-kinds.ts';
-import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import { kanjiN4Units } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5Units } from '@/constants/kanji-n5/index.ts';
 import {
@@ -13,7 +12,6 @@ import {
   listeningLevelName
 } from '@/constants/listening/paths.ts';
 import { MOCK_TEST_IDS, isMockLevel } from '@/constants/mock-tests/paths.ts';
-import type { Locale } from '@/i18n/locale.ts';
 import type { TranslateFn } from '@/i18n/language-context.ts';
 
 const LESSON = /^lesson-(\d+)$/;
@@ -23,21 +21,22 @@ export function barePath(path: string): string {
   return path.split(/[?#]/)[0] || '/';
 }
 
-function trackName(slug: string, locale: Locale): string | undefined {
-  return kanjiTrackMetaIn(locale).find((track) => track.slug === slug)?.name;
-}
-
-/** Built-in flashcard collection ids: `default-n5-lesson-3`, `default-grade-1-lesson-2`, ... */
-function collectionLabel(id: string, t: TranslateFn, locale: Locale): string | undefined {
+/** Built-in flashcard collection ids: `default-n5-lesson-3`, `default-kanji-n5-unit-4`, ... */
+function collectionLabel(id: string, t: TranslateFn): string | undefined {
   const lesson = /^default-(.+)-lesson-(\d+)$/.exec(id);
 
   if (lesson) {
     const [, owner, number] = lesson;
-    const ownerLabel = isCourseLevel(owner)
-      ? `JLPT ${owner.toUpperCase()}`
-      : trackName(owner, locale);
 
-    return ownerLabel && `${ownerLabel} - ${t('course.lessonLabel', { number })}`;
+    return isCourseLevel(owner)
+      ? `JLPT ${owner.toUpperCase()} - ${t('course.lessonLabel', { number })}`
+      : undefined;
+  }
+
+  const unit = /^default-kanji-(n[45])-unit-(\d+)$/.exec(id);
+
+  if (unit) {
+    return `${t(unit[1] === 'n5' ? 'kanjiN5.title' : 'kanjiN4.title')} - ${t('kanjiN5.unitLabel', { number: unit[2] })}`;
   }
 
   if (id === 'default-hiragana') {
@@ -202,9 +201,9 @@ function mockTestLabels(segments: string[], t: TranslateFn): string[] {
   return labels;
 }
 
-function flashcardLabels(segments: string[], t: TranslateFn, locale: Locale): string[] {
+function flashcardLabels(segments: string[], t: TranslateFn): string[] {
   const [, page] = segments;
-  const collection = page ? collectionLabel(page, t, locale) : undefined;
+  const collection = page ? collectionLabel(page, t) : undefined;
 
   return collection ? [t('flashcards.title'), collection] : [t('flashcards.title')];
 }
@@ -214,7 +213,7 @@ function flashcardLabels(segments: string[], t: TranslateFn, locale: Locale): st
  * breadcrumb: `/n5/lesson-2/grammar` -> `JLPT N5 / Bài 2 / Luyện ngữ pháp`.
  * Parts it does not recognise are left out.
  */
-export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale): string {
+export function pageTitleFromPath(path: string, t: TranslateFn): string {
   const segments = barePath(path).split('/').filter(Boolean);
   const [first] = segments;
   let labels: string[];
@@ -238,7 +237,7 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (first === 'mock-test') {
     labels = mockTestLabels(segments, t);
   } else if (first === 'flashcards') {
-    labels = flashcardLabels(segments, t, locale);
+    labels = flashcardLabels(segments, t);
   } else if (first === 'vocabulary') {
     labels = [
       ...(segments[1] ? [`JLPT ${segments[1].toUpperCase()}`] : []),

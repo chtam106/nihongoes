@@ -1,10 +1,7 @@
 import { Suspense } from 'react';
 import { flashcardCollectionPath } from '@/constants/courses/levels.ts';
 import { UNTITLED_FLASHCARD_COLLECTION_ID } from '@/constants/flashcards/collections.ts';
-import {
-  getKanjiGradeFlashcards,
-  kanjiWordCardsOf
-} from '@/constants/flashcards/kanji-defaults.ts';
+import { getKanjiFlashcards, kanjiWordCardsOf } from '@/constants/flashcards/kanji-defaults.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { pageParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -16,7 +13,7 @@ export function generateStaticParams() {
   const ids = [
     UNTITLED_FLASHCARD_COLLECTION_ID,
     ...getLightFlashcardDefaults('en').collections.map((collection) => collection.id),
-    ...getKanjiGradeFlashcards('en').collections.map((collection) => collection.id)
+    ...getKanjiFlashcards('en').collections.map((collection) => collection.id)
   ];
 
   return ids.map((collectionId) => ({ collectionId }));
@@ -29,7 +26,7 @@ export const generateMetadata = createMetadata((params) =>
 export default async function Page({ params }: PageProps<{ collectionId: string }>) {
   const { collectionId, locale } = await pageParams(params);
   const light = getLightFlashcardDefaults(locale);
-  const kanji = getKanjiGradeFlashcards(locale);
+  const kanji = getKanjiFlashcards(locale);
 
   return (
     <Suspense fallback={null}>

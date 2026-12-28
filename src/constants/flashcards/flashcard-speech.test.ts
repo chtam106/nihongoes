@@ -1,11 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { flashcardSpeech } from '@/constants/flashcards/catalog.ts';
-import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { getKanjiFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { standaloneKanjiReading } from '@/constants/kanji/index.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 
-const kanjiCard = (char: string) =>
-  getKanjiGradeFlashcards('vi').cards.find((card) => card.id === `kanji:grade-1:${char}`)!;
+const kanjiCard = (id: string) => {
+  const { cards, wordCards } = getKanjiFlashcards('vi');
+
+  return [...cards, ...wordCards].find((card) => card.id === id)!;
+};
 
 describe('flashcardSpeech', () => {
   it('keeps every radical card silent', () => {
@@ -18,16 +21,16 @@ describe('flashcardSpeech', () => {
   });
 
   it('never reads a kanji that is no word on its own with its on/kun reading', () => {
-    expect(flashcardSpeech(kanjiCard('学'))).toBeNull();
+    expect(flashcardSpeech(kanjiCard('kanji:学'))).toBeNull();
   });
 
   it('reads a kanji that is a word as that word', () => {
-    expect(flashcardSpeech(kanjiCard('山'))).toBe('やま');
-    expect(flashcardSpeech(kanjiCard('本'))).toBe('ほん');
+    expect(flashcardSpeech(kanjiCard('kanji:word:山:やま'))).toBe('やま');
+    expect(flashcardSpeech(kanjiCard('kanji:word:本:ほん'))).toBe('ほん');
   });
 
   it('still reads example words and kana', () => {
-    const { wordCards } = getKanjiGradeFlashcards('vi');
+    const { wordCards } = getKanjiFlashcards('vi');
     const kana = getLightFlashcardDefaults('vi').cards.find((card) => card.type === 'kana')!;
 
     expect(wordCards.every((card) => flashcardSpeech(card) === card.item.kana)).toBe(true);

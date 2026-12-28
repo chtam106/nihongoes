@@ -48,7 +48,7 @@ type SpokenCard = {
 
 /** The voice of a flashcard or word card. */
 export function cardVoice({ id, type, grammar }: SpokenCard): SpeechVoice {
-  if (type === 'kanji' || id.startsWith('kanji-word:')) {
+  if (type === 'kanji' || id.startsWith('kanji:word:')) {
     return KANJI_VOICE;
   }
 

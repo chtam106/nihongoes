@@ -1,4 +1,4 @@
-import { MAX_CARD_ID_LENGTH } from '@/constants/flashcards/collections.ts';
+import { isRemovedCardId, MAX_CARD_ID_LENGTH } from '@/constants/flashcards/collections.ts';
 import { storageKey } from '@/constants/site.ts';
 
 /**
@@ -521,7 +521,7 @@ export function sanitizeReviewStore(value: unknown): ReviewStore {
     for (const [id, raw] of Object.entries(record.cards)) {
       const card = sanitizeReviewCard(raw);
 
-      if (card && id.length > 0 && id.length <= MAX_CARD_ID_LENGTH) {
+      if (card && id.length > 0 && id.length <= MAX_CARD_ID_LENGTH && !isRemovedCardId(id)) {
         cards[id] = card;
       }
     }

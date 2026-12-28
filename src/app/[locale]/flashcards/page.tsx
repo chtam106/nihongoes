@@ -1,5 +1,5 @@
 import { FLASHCARDS_PATH } from '@/constants/courses/levels.ts';
-import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { getKanjiFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 import { pageParams, type PageProps } from '@/i18n/route-helpers.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
@@ -10,7 +10,7 @@ export const generateMetadata = createMetadata(FLASHCARDS_PATH);
 export default async function Page({ params }: PageProps) {
   const { locale } = await pageParams(params);
   const light = getLightFlashcardDefaults(locale);
-  const kanji = getKanjiGradeFlashcards(locale);
+  const kanji = getKanjiFlashcards(locale);
 
   return (
     <FlashcardsPage

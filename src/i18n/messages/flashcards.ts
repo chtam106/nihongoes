@@ -4,8 +4,8 @@ export const flashcards = {
     en: 'Flashcards'
   },
   intro: {
-    vi: 'Flashcard có sẵn cho từng bài JLPT N5, N4, từng bài kanji Jōyō, bộ thủ và bảng chữ cái.',
-    en: 'Ready-made flashcards for every JLPT N5 and N4 lesson, every Jōyō kanji lesson, the radicals and the kana.'
+    vi: 'Flashcard có sẵn cho từng bài JLPT N5, N4 và Kanji N5, N4, cùng với bộ thủ và bảng chữ cái.',
+    en: 'Ready-made flashcards for every JLPT N5 and N4 lesson and every Kanji N5 and N4 unit, plus the radicals and the kana.'
   },
   empty: {
     vi: 'Chưa có collection.',

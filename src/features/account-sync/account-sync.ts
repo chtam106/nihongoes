@@ -4,7 +4,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { storageKey } from '@/constants/site.ts';
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from '@/constants/supabase.ts';
 import {
-  sanitizeFlashcardStore,
+  sanitizeFlashcardCollections,
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { newerCard, type ReviewCard } from '@/constants/flashcards/srs.ts';
@@ -221,7 +221,10 @@ function readSyncBase(id: string): SyncBase | null {
     return record.userId === id
       ? {
           userId: id,
-          collections: sanitizeFlashcardStore(record.store).overrides,
+          collections: sanitizeFlashcardCollections(
+            (record.store as { overrides?: unknown } | null | undefined)?.overrides,
+            { keepRemoved: true }
+          ),
           at: typeof record.at === 'string' ? record.at : null
         }
       : null;

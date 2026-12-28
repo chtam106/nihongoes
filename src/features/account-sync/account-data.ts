@@ -328,12 +328,15 @@ export function parseRemoteCollection(row: {
     };
   }
 
-  const [collection] = sanitizeFlashcardCollections([
-    {
-      ...asRecord(row.collection),
-      id
-    }
-  ]);
+  const [collection] = sanitizeFlashcardCollections(
+    [
+      {
+        ...asRecord(row.collection),
+        id
+      }
+    ],
+    { keepRemoved: true }
+  );
 
   return collection
     ? {

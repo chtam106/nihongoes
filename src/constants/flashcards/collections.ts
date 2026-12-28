@@ -63,12 +63,18 @@ const MAX_NAME_LENGTH = 80;
 const VOCAB_CARD_ID = /^(?:n[1-5]:\d+:.+|\d+:\d+)$/u;
 const KANA_CARD_ID = /^kana:[hk]:.+$/u;
 const RADICAL_CARD_ID = /^radical:\d+(?::.+)?$/u;
-const KANJI_CARD_ID = /^kanji:(?:grade-[1-6]|kanken-(?:4|3|pre-2|2)):.+$/u;
+const KANJI_CARD_ID = /^kanji:\p{Script=Han}$/u;
 /** `grammar:n5:16:{sentence}`, or a position (`grammar:16:0`) until `CardIdMigration` moves it. */
 const GRAMMAR_CARD_ID = /^grammar:(?:n[1-5]:\d+:.+|\d+:\d+(?::\d+)?)$/u;
 /** The longest id a saved list or collection keeps (the account tables take 200). */
 export const MAX_CARD_ID_LENGTH = 120;
-const KANJI_WORD_CARD_ID = /^kanji-word:[^:]+:[^:]+$/u;
+const KANJI_WORD_CARD_ID = /^kanji:word:[^:]+:[^:]+$/u;
+/**
+ * The Jōyō kanji by school grade and Kanken level, with their example words and collections, were
+ * deleted (per the user's choice): what a learner saved of them is dropped when it is read.
+ */
+const REMOVED_CARD_ID = /^kanji(?:-word|:(?:grade|kanken)-[^:]+):/;
+const REMOVED_COLLECTION_ID = /^default-(?:grade|kanken)-/;
 const CLIP_CARD_ID = /^clip:[0-9a-f]{16}$/;
 const MAX_CLIP_LENGTH = 300;
 
@@ -287,7 +293,7 @@ export function flashcardCards(ids: readonly string[]): FlashcardCard[] {
   return cards;
 }
 
-function sanitizeCards(value: unknown): FlashcardCard[] {
+function sanitizeCards(value: unknown, keepRemoved: boolean): FlashcardCard[] {
   if (!Array.isArray(value)) {
     return [];
   }
@@ -310,7 +316,14 @@ function sanitizeCards(value: unknown): FlashcardCard[] {
 
     const id = typeof entry === 'string' ? entry : readCardId(entry);
     const hinted = readCardType(entry);
-    const card = id ? flashcardCard(id, hinted) : null;
+    const removed: FlashcardCard | null =
+      keepRemoved && id && isRemovedCardId(id)
+        ? {
+            id,
+            type: 'kanji'
+          }
+        : null;
+    const card = removed ?? (id ? flashcardCard(id, hinted) : null);
 
     if (!card || seen.has(card.id)) {
       continue;
@@ -368,18 +381,28 @@ export function radicalVariantCardId(radicalNumber: number, glyph: string) {
   return `radical:${radicalNumber}:${glyph}`;
 }
 
-/** A kanji example word (`kanji-word:一月:いちがつ`), reviewed with the kanji. */
-export function kanjiWordCardId(word: string, reading: string) {
-  return `kanji-word:${word}:${reading}`;
+/** True for a card of the deleted Jōyō kanji (`kanji:grade-1:一`, `kanji-word:一月:いちがつ`). */
+export function isRemovedCardId(id: string) {
+  return REMOVED_CARD_ID.test(id);
 }
 
-/** True for a kanji example word card (`kanji-word:一月:いちがつ`). */
+/** A kanji of Kanji N5 or N4 (`kanji:学`), one card whichever units teach it. */
+export function kanjiCardId(char: string) {
+  return `kanji:${char}`;
+}
+
+/** A word of Kanji N5 or N4 (`kanji:word:一月:いちがつ`), reviewed with the kanji. */
+export function kanjiWordCardId(word: string, reading: string) {
+  return `kanji:word:${word}:${reading}`;
+}
+
+/** True for a word card of Kanji N5 or N4 (`kanji:word:一月:いちがつ`). */
 export function isKanjiWordCardId(id: string) {
   return KANJI_WORD_CARD_ID.test(id);
 }
 
 /**
- * Daily review is split by kind: grammar, kanji (with their example words),
+ * Daily review is split by kind: grammar, kanji (with their words),
  * radicals (with their variant forms), hiragana, katakana, and every other
  * card (words and phrases).
  */
@@ -390,7 +413,7 @@ export function reviewKindOf(cardId: string): ReviewKind {
     return 'grammar';
   }
 
-  if (cardId.startsWith('kanji:') || cardId.startsWith('kanji-word:')) {
+  if (cardId.startsWith('kanji:')) {
     return 'kanji';
   }
 
@@ -418,7 +441,15 @@ export function grammarCardId(level: CourseLevel, lessonNumber: number, sentence
   return `grammar:${flashcardCardId(level, lessonNumber, sentence)}`;
 }
 
-export function sanitizeFlashcardCollections(value: unknown): FlashcardCollection[] {
+/**
+ * `keepRemoved` keeps what is left of the deleted Jōyō kanji. Only the account sync asks for it, for
+ * the account's copy: it then differs from this browser's, which has dropped them, so the sync
+ * deletes them from the account too.
+ */
+export function sanitizeFlashcardCollections(
+  value: unknown,
+  { keepRemoved = false }: { keepRemoved?: boolean } = {}
+): FlashcardCollection[] {
   if (!Array.isArray(value)) {
     return [];
   }
@@ -440,7 +471,11 @@ export function sanitizeFlashcardCollections(value: unknown): FlashcardCollectio
       continue;
     }
 
-    const cards = sanitizeCards(record.cards ?? record.cardIds);
+    if (!keepRemoved && REMOVED_COLLECTION_ID.test(id)) {
+      continue;
+    }
+
+    const cards = sanitizeCards(record.cards ?? record.cardIds, keepRemoved);
 
     seenIds.add(id);
     collections.push({
