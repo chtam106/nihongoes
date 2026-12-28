@@ -247,7 +247,7 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
             },
             maxWidth: {
               xs: 320,
-              sm: 640
+              sm: 860
             }
           }}
         >

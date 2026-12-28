@@ -118,7 +118,7 @@ const SCENES: Record<Unit48Scene['id'], ReactNode> = {
       <path d="M40 18v-8h32v8z" fill="#ffffff" />
       <path d="M30 36h52v62H30z" fill="#ffffff" />
       <path d="M30 80h52v18H30z" fill="#90caf9" />
-      <Sign x={56} y={66} size={21}>
+      <Sign x={56} y={66} size={18}>
         牛乳
       </Sign>
       <path d="M102 52h32l-4 46h-24z" fill="#e1f5fe" />
@@ -241,7 +241,17 @@ export function Unit48Picture({ picture }: Unit48PictureProps) {
           }}
         >
           {picture.scenes.map(({ id, word, meaning }) => (
-            <DrawingCard key={id} word={word} meaning={meaning}>
+            <DrawingCard
+              key={id}
+              word={word}
+              meaning={meaning}
+              wordSx={{
+                fontSize: {
+                  xs: '1.125rem',
+                  sm: '1.5rem'
+                }
+              }}
+            >
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>

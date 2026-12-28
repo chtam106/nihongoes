@@ -245,7 +245,18 @@ export function Unit31Picture({ picture }: Unit31PictureProps) {
           }}
         >
           {picture.scenes.map(({ id, word, meaning }) => (
-            <DrawingCard key={id} word={word} meaning={meaning} wordSx={{ fontSize: '1.25rem' }}>
+            <DrawingCard
+              key={id}
+              word={word}
+              meaning={meaning}
+              wordSx={{
+                whiteSpace: 'nowrap',
+                fontSize: {
+                  xs: '1.25rem',
+                  md: '1.125rem'
+                }
+              }}
+            >
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>

@@ -192,12 +192,20 @@ export function Unit46Picture({ picture }: Unit46PictureProps) {
             ...FOUR_COLUMNS,
             gap: 2,
             width: '100%',
-            maxWidth: 720,
+            maxWidth: 860,
             mx: 'auto'
           }}
         >
           {picture.scenes.map(({ id, word, meaning }) => (
-            <DrawingCard key={id} word={word} meaning={meaning}>
+            <DrawingCard
+              key={id}
+              word={word}
+              meaning={meaning}
+              wordSx={{
+                whiteSpace: 'nowrap',
+                fontSize: '1.125rem'
+              }}
+            >
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={DRAWING_SX}>
                 {SCENES[id]}
               </Box>

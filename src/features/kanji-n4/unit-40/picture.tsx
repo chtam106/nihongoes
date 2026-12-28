@@ -245,12 +245,20 @@ export function Unit40Picture({ picture }: Unit40PictureProps) {
               sm: 2
             },
             width: '100%',
-            maxWidth: 760,
+            maxWidth: 860,
             mx: 'auto'
           }}
         >
           {picture.scenes.map(({ id, word, meaning }) => (
-            <DrawingCard key={id} word={word} meaning={meaning}>
+            <DrawingCard
+              key={id}
+              word={word}
+              meaning={meaning}
+              wordSx={{
+                whiteSpace: 'nowrap',
+                fontSize: '1.125rem'
+              }}
+            >
               <Box component="svg" aria-hidden viewBox="0 0 160 108" sx={SVG_SX}>
                 {SCENES[id]}
               </Box>
