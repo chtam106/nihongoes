@@ -1,17 +1,13 @@
 import { createTranslator } from 'next-intl';
 import { describe, expect, it } from 'vitest';
 import {
-  KANJI_N4_KANJI_COUNT,
+  KANJI_N4_COUNTS,
   kanjiN4Description,
   kanjiN4Units,
   kanjiN4UnitsIn
 } from '@/constants/kanji-n4/index.ts';
+import { kanjiN4 } from '@/i18n/messages/kanji-n4.ts';
 import { messagesIn } from '@/i18n/messages/index.ts';
-
-const counts = {
-  count: KANJI_N4_KANJI_COUNT,
-  units: kanjiN4Units.length
-};
 
 describe.each(['vi', 'en'] as const)('Kanji N4 meta tags (%s)', (locale) => {
   // The messages are typed loosely (`messagesIn`), so the keys are plain strings here.
@@ -28,10 +24,10 @@ describe.each(['vi', 'en'] as const)('Kanji N4 meta tags (%s)', (locale) => {
   });
 
   it('keeps the description of the hub under 160 characters', () => {
-    expect(t('seo.kanjiN4.description', counts).length).toBeLessThanOrEqual(160);
+    expect(t('seo.kanjiN4.description', KANJI_N4_COUNTS).length).toBeLessThanOrEqual(160);
   });
 
   it('never names the book in the text of a page', () => {
-    expect(t('kanjiN4.intro', counts)).not.toContain('Minna');
+    expect(kanjiN4.intro[locale]).not.toContain('Minna');
   });
 });

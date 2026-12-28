@@ -32,6 +32,15 @@ export const kanjiN5 = {
     vi: 'Học sau <link>bài {lesson} của khóa N5</link>',
     en: 'Study after <link>Lesson {lesson} of the N5 course</link>'
   },
+  /** To Kanji N4: from the last unit, and from the end of the list of units. */
+  nextSeries: {
+    vi: 'Kanji N4: Bài {number}',
+    en: 'Kanji N4: Unit {number}'
+  },
+  nextSeriesDetail: {
+    vi: '{count} chữ mới, Bài {first} đến {last}',
+    en: '{count} new kanji, Units {first} to {last}'
+  },
   kanjiCount: {
     vi: '{count} chữ kanji',
     en: '{count} kanji'

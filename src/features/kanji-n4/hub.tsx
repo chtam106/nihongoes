@@ -1,15 +1,11 @@
 import { getTranslations } from 'next-intl/server';
-import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
+import { Box, Card, CardActionArea, CardContent, Link, Stack, Typography } from '@mui/material';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
-import {
-  KANJI_N4_KANJI_COUNT,
-  kanjiN4UnitPath,
-  kanjiN4Units,
-  kanjiN4UnitsIn
-} from '@/constants/kanji-n4/index.ts';
+import { KANJI_N4_COUNTS, kanjiN4UnitPath, kanjiN4UnitsIn } from '@/constants/kanji-n4/index.ts';
+import { KANJI_N5_PATH } from '@/constants/kanji-n5/index.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import { interactiveSurfaceSx } from '@/theme/surfaces.ts';
 
@@ -27,9 +23,13 @@ export async function KanjiN4Hub({ locale }: KanjiN4HubProps) {
         <Box>
           <Heading component="h1">{t('kanjiN4.title')}</Heading>
           <Typography color="text.secondary" sx={{ mt: 1 }}>
-            {t('kanjiN4.intro', {
-              count: KANJI_N4_KANJI_COUNT,
-              units: kanjiN4Units.length
+            {t.rich('kanjiN4.intro', {
+              ...KANJI_N4_COUNTS,
+              link: (text) => (
+                <Link component={RouterLink} to={KANJI_N5_PATH}>
+                  {text}
+                </Link>
+              )
             })}
           </Typography>
         </Box>
@@ -67,7 +67,10 @@ export async function KanjiN4Hub({ locale }: KanjiN4HubProps) {
                       display: 'block'
                     }}
                   >
-                    {unit.kanji && t('kanjiN5.kanjiCount', { count: unit.kanji.length })}
+                    {unit.kanji &&
+                      t(unit.firstNumber ? 'kanjiN5.kanjiCount' : 'kanjiN4.knownCount', {
+                        count: unit.kanji.length
+                      })}
                     {unit.parts && t('kanjiN4.partCount', { count: [...unit.parts].length })} -{' '}
                     {t.markup(
                       unit.afterLesson > 25 ? 'kanjiN4.afterLesson' : 'kanjiN5.afterLesson',

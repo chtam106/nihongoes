@@ -5,9 +5,8 @@ import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/consta
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import {
   getKanjiN4Unit,
-  KANJI_N4_KANJI_COUNT,
+  KANJI_N4_COUNTS,
   KANJI_N4_PATH,
-  kanjiN4Units,
   kanjiN4Description
 } from '@/constants/kanji-n4/index.ts';
 import {
@@ -393,14 +392,9 @@ async function getKanjiN4PageSeo(
   const t = await getTranslations({ locale });
 
   if (logicalPath === KANJI_N4_PATH) {
-    const counts = {
-      count: KANJI_N4_KANJI_COUNT,
-      units: kanjiN4Units.length
-    };
-
     return {
-      title: `${SITE_NAME} | ${t('seo.kanjiN4.title', counts)}`,
-      description: t('seo.kanjiN4.description', counts)
+      title: `${SITE_NAME} | ${t('seo.kanjiN4.title', KANJI_N4_COUNTS)}`,
+      description: t('seo.kanjiN4.description', KANJI_N4_COUNTS)
     };
   }
 
@@ -412,7 +406,7 @@ async function getKanjiN4PageSeo(
   }
 
   return {
-    title: `${SITE_NAME} | ${t('kanjiN4.unitMetaTitle', {
+    title: `${SITE_NAME} | ${t(unit.parts ? 'kanjiN4.reviewMetaTitle' : 'kanjiN4.unitMetaTitle', {
       number: unit.number,
       title: unit.title
     })}`,

@@ -15,6 +15,7 @@ Nhật kí của agent `seo-optimizer` (`.claude/agents/seo-optimizer.md`): mỗ
 | 02    | `/alphabet/hiragana` .. `/n5/lesson-16` (50 trang)                            | 2026-12-27 | `58MR9vwGsXgS7CK6BF5F5` (2026-12-27) | 12      | 7          |
 | 03    | `/n5/lesson-1/vocabulary` .. `/sentry-test` (15 mẫu trang, 30 trang đại diện) | 2026-12-27 | `CYoruKMoSYndRY7XF5pKz` (2026-12-27) | 14      | 11         |
 | 04    | `/kanji-n5` .. `/kanji-n5/unit-20` (42 trang, gom riêng cho Kanji N5)         | 2026-12-28 | `XR3LT7H816XKqrJmqZKsA` (2026-12-28) | 10      | 8          |
+| 05    | `/kanji-n4` .. `/kanji-n4/unit-50` (62 trang, gom riêng cho Kanji N4)         | 2026-12-28 | `HgSMNN3pIbnvgEAAl-gmB` (2026-12-28) | 7       | 7          |
 
 ## Đề xuất
 
@@ -31,6 +32,158 @@ Mới nhất ở trên. Mẫu một đề xuất:
 - **File:** `src/i18n/seo-meta.ts`
 - **Vì sao:** ... (`CHẮC` / `KHÔNG CHẮC`)
 ```
+
+### Batch 05 (2026-12-28): `/kanji-n4` .. `/kanji-n4/unit-50` (Kanji N4, 62 trang)
+
+Batch gom riêng cho loạt trang mới Kanji N4, chưa lên production: hub `/kanji-n4` và 30 trang `/kanji-n4/unit-21` .. `unit-50`, mỗi trang hai tiếng. Bài 21 và 22 là bài ôn theo bộ phận (không có chữ mới), Bài 23 dạy từ mới bằng chữ đã học, Bài 24 đến 50 dạy 316 chữ mới.
+
+- Nguồn: `tmp/seo/batch-05.json` (18 trang đầy đủ: hub và các bài 21, 22, 23, 24, 30, 37, 45, 50; `summary` của cả 62 trang; trường `template` ghi `pages: 1` nên không dùng), `tmp/seo/site.json` (2.254 trang, sitemap 818 địa chỉ, không có tiêu đề nào trùng), HTML trong `.next/server/app/` (build `HgSMNN3pIbnvgEAAl-gmB`, 16:32 giờ Việt Nam, từ nhánh `feat/kanji-n4-unit-1`), mã nguồn (`src/i18n/seo-meta.ts`, `src/constants/kanji-n4/index.ts`, `src/i18n/messages/kanji-n4.ts`, `seo.ts`, `home.ts`, `src/features/kanji-n4/`, `src/features/kanji-n5/unit-page.tsx`). Để xét quan hệ với Kanji N5, khóa N4 và trang chủ, tôi đọc phần `<main>` của 9 trang HTML ngoài loạt này (`/`, `/kanji`, `/kanji-n5`, `/kanji-n5/unit-20`, `/n4`, `/n5`, `/n4/lesson-26`, `/n4/lesson-50`, `/n5/lesson-25`). Tôi cũng đã tra một lần trường liên kết của mấy trang đó trong `batch-01.json` và `batch-02.json` trước khi chuyển sang đọc HTML; không dùng gì khác của hai file đó.
+- Chưa có số liệu Search Console hay lượt truy cập, nên không đề xuất nào hứa thứ hạng. Không gọi ra mạng, không chạy trình duyệt, không chạy build.
+- Phạm vi (người dùng dặn giữa chừng: các bài giống nhau chỉ xét một bài rồi áp dụng cho cả nhóm): trang đại diện là hub `/kanji-n4`, Bài 21 (cho hai bài ôn 21, 22) và Bài 24 (cho Bài 23 đến 50), mỗi trang hai tiếng. Các phép kiểm trên những trang khác ghi dưới đây đã chạy trước lời dặn đó và được giữ lại; `summary` chỉ dùng cho độ dài và trùng lặp của tiêu đề, mô tả. Đề xuất nào sửa ở mẫu thì áp dụng cho cả nhóm, không sửa từng bài.
+- Số đề xuất: 0 `PHẢI SỬA`, 4 `NÊN SỬA`, 3 `TÙY CHỌN`. Không có gì chặn việc deploy. Tôi khuyên làm B05-01 đến B05-04 trước khi deploy vì đều nhỏ và sửa đúng lúc trang chưa được lập chỉ mục; B05-05 đến B05-07 làm sau cũng được.
+- Mọi câu chữ mới phải qua `kanji-translation-checker` trước khi áp dụng (`kanji-n4.md` theo `kanji-n5.md`). Tên sách chỉ có trong các câu đề nghị cho thẻ tiêu đề và mô tả.
+
+**Những gì đã duyệt ở Batch 04 và tình trạng ở Kanji N4** (kiểm trên HTML của cả 62 trang, trừ dòng ghi khác):
+
+| Batch 04                                          | Kanji N4                                                                                                                                                                                                                                |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| B04-01 mô tả riêng từng bài, không quá 160        | Có: 60 mô tả khác nhau, 135 đến 157 ký tự (`vi`), 141 đến 155 (`en`); 27 bài chữ mới mở đầu bằng số chữ và dãy chữ. Test `src/i18n/kanji-n4-meta.test.ts`. Riêng câu của hai bài ôn thiếu chữ `theo` / `following`: B05-01              |
+| B04-02 bản dịch của `使い方` có trong HTML        | Có, cả ở bài ôn (dùng chung `UsageSection`): `I use a computer at work.` nằm trong `<main>` của `/kanji-n4/unit-21`, `Mr. Tanaka got engaged.` trong `unit-47`                                                                          |
+| B04-03 tiêu đề `Kanji N4 Bài N: ...` rồi tên sách | Có. Cả 60 tiêu đề vượt 60 ký tự (88 đến 109 `vi`, 99 đến 122 `en`) như ở N5; phần `Kanji N4 Bài N: tên bài` dài 41 đến 62 (`vi`) và 43 đến 66 (`en`), 4 tiêu đề có phần này vượt 60: B05-05                                             |
+| B04-04 tiêu đề, mô tả hub có số chữ, số bài, sách | Có: `Kanji N4: 316 chữ theo sách Kanji Minna no Nihongo`, mô tả dùng tên đầy đủ `Sơ cấp II` / `Elementary II`, hai con số tính từ dữ liệu (316 = tổng 27 bài chữ mới, đã cộng lại từ 27 mô tả). Chưa nói loạt bài đánh số từ 21: B05-03 |
+| B04-05 tên phần nằm trong thẻ tiêu đề             | Có: `h3: Ⅰ. 読み方 Cách đọc`, `h2: ２１ 漢字博士 Tiến sĩ kanji`, `h2: まとめ Bảng bộ phận`. Bài ôn còn tốt hơn: `h2: 21-A Bên trái: con người, bước đi, nước, đất`                                                                      |
+| B04-06 bước 1, `bài N của khóa` là liên kết       | Có: Bài 21 đến 25 dẫn tới `/n5/lesson-25`, Bài 26 đến 50 dẫn tới `/n4/lesson-N` (xem trên 9 bài có dữ liệu đầy đủ và trong `unit-page.tsx`)                                                                                             |
+| B04-07 câu dẫn hub có con số, thẻ bài là `h2`     | Có: `316 chữ kanji mới trong 30 bài, ...`, 30 thẻ bài là `h2`                                                                                                                                                                           |
+| B04-10 tên sách chỉ trong thẻ meta                | Có: không trang nào trong 62 trang có chữ `Minna` trong `<main>`; `BreadcrumbList` là `Kanji N4` -> `Bài 21: ...`. Nhưng dòng rule trong `seo.md` chỉ viết cho Kanji N5: B05-04                                                         |
+| B03-10 `BreadcrumbList` có số bài                 | Có ở cả 9 bài có dữ liệu đầy đủ                                                                                                                                                                                                         |
+
+Đã kiểm và đạt:
+
+- **Trên 18 trang có dữ liệu đầy đủ:** có trong sitemap, `index, follow, max-image-preview:large`, canonical trỏ về chính trang, `hreflang` đủ `en` / `vi` / `x-default` và khớp hai chiều, `html lang` đúng, `og:title` / `og:description` / `og:url` đúng trang, `og:locale` đúng tiếng, `twitter:card` là `summary_large_image`. 44 trang còn lại dùng cùng một hàm (`getSeoMetadata`) và cùng danh sách sitemap (`KANJI_N4_SITEMAP_PATHS`), nên tôi coi là giống (`CHẮC` theo mã nguồn, chưa mở thẻ của từng trang).
+- **Trên cả 62 trang (đọc HTML):** mỗi trang một `h1`, không tiêu đề hay mô tả nào trùng, không có thẻ `<img>` (hình là SVG, bảng thứ tự nét có `role="img"` kèm `aria-label`, ví dụ `Stroke order of 試, 13 strokes`), trang `vi` không còn chữ `Unit`, trang `en` không có chữ tiếng Việt, HTML 224 đến 642 KB (nặng nhất là `/vi/kanji-n4/unit-22`), dưới mốc 2 MB.
+- **Nội dung trong HTML:** 1.963 đến 4.382 từ (`en`), 2.115 đến 4.589 từ (`vi`) mỗi bài; dài nhất là hai bài ôn. Bảng `まとめ` của bài ôn là `<table>` thật có `<th scope>` (bộ phận, ý nghĩa, các chữ có bộ phận đó): đúng dạng máy trích được.
+- **Trang chủ và menu:** trang chủ có thẻ `Kanji N4` trong nội dung chính (`/kanji-n4` nằm trong `<main>` của `/` và `/vi`), menu có nhóm Kanji N4 với 30 bài.
+
+Ghi nhận, chưa thành đề xuất:
+
+- **JSON-LD của hub và `LearningResource` của bài:** như B04-09 (đang `hoãn`), nay thêm 62 trang cùng tình trạng. Không có bằng chứng mới.
+- **Chữ của liên kết bài trước, bài sau** (`Bài 22` / `Unit 22`, không có tên bài): như B02-09 (đang `hoãn`).
+- **`llms.txt` và `robots.txt` cho crawler của AI:** B01-14 và B01-05 đang `hoãn`. Nếu sau này làm `llms.txt` thì ghi cả `/kanji-n5` và `/kanji-n4`.
+- **Tiêu đề hub của N5 và N4** chỉ khác nhau ở `N5` / `N4` và con số; tên sách trong tiêu đề không có `Sơ cấp II`. Thêm vào thì tiêu đề `en` dài 87 ký tự và phần bị cắt chính là `II Kanji Book`, nên tôi không đề nghị: mô tả đã có tên đầy đủ.
+- **Thẻ Kanji N4 trên trang chủ** (`Học tiếp sau Kanji N5, bắt đầu bằng bài ôn các chữ đã học.`) không có con số 316. Thẻ Kanji N5 bên cạnh cũng không có số, nên giữ cho đều.
+- **`Ôn kanji N5` / `N5 kanji review`** trong tên Bài 21, 22: `kanji N5` ở đây là các chữ của loạt Kanji N5 trên site, không phải danh sách của kỳ thi (cùng ý với điểm 3 của B04-04). Câu trên trang đã nói rõ (`Các chữ đã học ở Kanji N5`), nên chỉ sửa ở mô tả (B05-01).
+- **Bài 24 và 25 ghi `Học sau bài 25 của khóa N5`** dù thuộc Kanji N4: đúng với dữ liệu (`afterLesson: 25`) và `kanji-n4.md` (từ Bài 26 số bài mới trùng bài của khóa N4). Không phải việc SEO.
+
+#### B05-01 · NÊN SỬA · mẫu trang · đã áp dụng
+
+- **Trang:** `/kanji-n4/unit-21`, `/kanji-n4/unit-22` (4 trang với `/vi`), và mọi bài ôn thêm sau này
+- **Cho:** tìm kiếm
+- **Vấn đề:** mô tả của hai bài ôn là câu duy nhất trong 60 mô tả không có chữ `theo` / `following` trước tên sách. `Ôn kanji N5 theo 35 bộ phận, bài 21 của sách Kanji Minna no Nihongo.` đọc thành "đây là bài 21 của sách", đúng kiểu câu `seo.md` dặn tránh (`Say theo / following, never wording that makes the site look like the publisher's`). 58 mô tả còn lại đều viết `theo bài N của sách Kanji ...` / `following the ... Kanji book, Unit N`. Thêm nữa, `the N5 kanji` nghe như danh sách chính thức của kỳ thi (đã nêu ở điểm 3 của B04-04), trong khi bài ôn các chữ của loạt Kanji N5 trên site.
+- **Đang là:** (`kanjiN4.unitMetaReview`)
+  - `vi`: `Ôn kanji N5 theo 35 bộ phận, bài 21 của sách Kanji Minna no Nihongo. Có từ, câu ví dụ và bài kiểm tra. Học sau bài 25 của khóa JLPT N5.` (135)
+  - `en`: `Review the N5 kanji by 35 parts they share, Unit 21 of the Minna no Nihongo Kanji book. Words, sentences and a quiz. Study after JLPT N5 Lesson 25.` (147)
+- **Nên là:** (chỉ đổi thẻ mô tả và `og:description`, `twitter:description` sinh từ nó)
+  - Mẫu `vi`: `Ôn các chữ của Kanji N5 qua {count} bộ phận, theo bài {number} của sách Kanji Minna no Nihongo. Có từ, câu ví dụ và bài kiểm tra.`
+  - Mẫu `en`: `Review the kanji of Kanji N5 by {count} shared parts, following the Minna no Nihongo Kanji book, Unit {number}. Words, sentences and a quiz.`
+  - Bài 22 kèm câu `Học sau ...`: `vi` 151 ký tự, `en` 160 ký tự (vừa đúng mốc; Bài 21 cùng độ dài). Nếu bản `en` vượt 160 ở một bài ôn sau này thì `kanjiN4Description` tự bỏ câu cuối, như đang làm.
+  - `qua` thay cho `theo` thứ nhất để câu `vi` không có hai chữ `theo` liền nhau.
+- **File:** `src/i18n/messages/kanji-n4.ts` (`unitMetaReview`)
+- **Làm trước khi deploy:** nên, vì chỉ đổi một khóa và trang chưa được lập chỉ mục.
+- **Vì sao:** một cách nói về sách trên cả 100 trang Kanji N5 và N4, và không câu nào làm trang trông như của nhà xuất bản. (`CHẮC` về hiện trạng và số ký tự, `KHÔNG CHẮC` về tác động tới lượt bấm)
+
+#### B05-02 · NÊN SỬA · mẫu trang · đã áp dụng
+
+- **Trang:** `/kanji-n4`, `/kanji-n4/unit-21`, `/kanji-n5`, `/kanji-n5/unit-20` (8 trang với `/vi`)
+- **Cho:** cả hai
+- **Vấn đề:** Kanji N4 nói là học tiếp sau Kanji N5, nhưng trong nội dung chính không có liên kết nào nối hai loạt bài, ở cả hai chiều. Hai loạt chỉ gặp nhau ở menu và ở hai thẻ cạnh nhau trên trang chủ. Người học xong Bài 20 không có nút sang Bài 21; crawler không được nói Bài 21 là bài kế tiếp của Bài 20.
+- **Đang là:** (đọc `<main>` của HTML đã build)
+  - `/kanji-n5/unit-20`: liên kết trong nội dung là `/kanji-n5`, `/n5/lesson-25`, `/kanji-n5/unit-19`. Không có bài sau.
+  - `/kanji-n4/unit-21`: `/kanji-n4`, `/n5/lesson-25`, `/kanji-n4/unit-22`. Không có bài trước.
+  - `/kanji-n4`: 30 liên kết tới 30 bài; cụm `Kanji N5` trong câu dẫn (`học tiếp sau Kanji N5`) là chữ thường.
+  - `/kanji-n5`: 20 liên kết tới 20 bài; không nhắc Kanji N4.
+- **Nên là:**
+  - `LessonPager` nối hai loạt: ở `/kanji-n5/unit-20` nút bài sau là `Kanji N4: Bài 21` / `Kanji N4: Unit 21` tới `/kanji-n4/unit-21`; ở `/kanji-n4/unit-21` nút bài trước là `Kanji N5: Bài 20` / `Kanji N5: Unit 20` tới `/kanji-n5/unit-20`. Có tên loạt bài trong chữ của nút để người học biết mình sang loạt khác.
+  - Hub `/kanji-n4`: cụm `Kanji N5` trong câu dẫn là liên kết tới `/kanji-n5` (chữ không đổi; `kanjiN4.intro` thêm thẻ `<link>` như `afterLesson`).
+  - Hub `/kanji-n5`: sau danh sách 20 bài, một `LinkRow` tới `/kanji-n4`: `Kanji N4: 316 chữ mới, Bài 21 đến 50` / `Kanji N4: 316 new kanji, Units 21 to 50` (con số lấy từ `KANJI_N4_KANJI_COUNT` và `kanjiN4Units`).
+- **File:** `src/features/kanji-n5/unit-page.tsx`, `src/features/kanji-n4/unit-page.tsx` (`LessonPager`), `src/features/kanji-n4/hub.tsx`, `src/features/kanji-n5/hub.tsx`, `src/i18n/messages/kanji-n4.ts`, `src/i18n/messages/kanji-n5.ts`
+- **Làm trước khi deploy:** nên. Hai chỗ sửa nằm ở trang Kanji N5 đang chạy trên production, nên xem lại giao diện của hai trang đó (`pnpm kanji-n5:ui`).
+- **Vì sao:** liên kết trong nội dung là cách máy biết hai loạt bài là một lộ trình liền nhau, và là đường đi tự nhiên của người học từ chữ 220 sang chữ 221. Không thêm thời gian build. (`CHẮC` về hiện trạng, `KHÔNG CHẮC` về lợi ích đo được)
+
+#### B05-03 · NÊN SỬA · trang · đã áp dụng
+
+- **Trang:** `/kanji-n4` (2 trang với `/vi`)
+- **Cho:** cả hai
+- **Vấn đề:** hub không nói hai điều người mới tới (và AI) cần để hiểu loạt bài. (1) Bài đầu tiên là Bài 21, không phải Bài 1: mô tả và câu dẫn chỉ ghi `30 bài`, người đọc đoạn trích không biết số bài chạy từ 21 đến 50, trong khi người học sách tìm theo đúng số đó (`kanji minna no nihongo bài 30`, `KHÔNG CHẮC` về cách gõ). (2) `316 chữ trong 30 bài` không cho biết ba bài đầu không có chữ mới; đọc riêng câu này thì hiểu thành 30 bài chia nhau 316 chữ. Mô tả meta còn thiếu chữ `mới` mà câu dẫn trên trang có.
+- **Đang là:**
+  - Mô tả: `Kanji N4: 316 chữ trong 30 bài, theo từng bài của sách Kanji Minna no Nihongo Sơ cấp II. Có cách đọc, thứ tự nét, câu ví dụ và bài kiểm tra.` (140) / `Kanji N4: 316 kanji in 30 units, following the Minna no Nihongo Elementary II Kanji book. Readings, stroke order, example sentences and a quiz.` (143)
+  - Câu dẫn dưới `h1`: `316 chữ kanji mới trong 30 bài, học tiếp sau Kanji N5 qua những từ và mẫu câu trong khóa JLPT.` / `316 new kanji in 30 units, following Kanji N5, learned through words and sentence patterns from the JLPT courses.`
+- **Nên là:**
+  - Mô tả `vi`: `Kanji N4: 316 chữ mới trong 30 bài (Bài 21 đến 50), theo từng bài của sách Kanji Minna no Nihongo Sơ cấp II. Có cách đọc, thứ tự nét, câu ví dụ và bài kiểm tra.` (160)
+  - Mô tả `en`: `Kanji N4: 316 new kanji in 30 units (Units 21 to 50), following the Minna no Nihongo Elementary II Kanji book. Readings, stroke order, sentences and a quiz.` (156)
+  - Câu dẫn `vi`: `316 chữ kanji mới trong 30 bài (Bài 21 đến 50), học tiếp sau Kanji N5 qua những từ và mẫu câu trong khóa JLPT. Bài 21 đến 23 không có chữ mới: ôn lại chữ đã học và thêm từ mới.`
+  - Câu dẫn `en`: `316 new kanji in 30 units (Units 21 to 50), continuing from Kanji N5 through words and sentence patterns from the JLPT courses. Units 21 to 23 have no new kanji: they review the kanji you know and add new words.`
+  - Số bài đầu, bài cuối lấy từ `kanjiN4Units` (tham số `{first}`, `{last}`), không viết cứng. `continuing from` thay `following` ở câu dẫn `en`: trên các trang này `following` đã dành cho "theo sách".
+  - Tiêu đề hub giữ nguyên.
+- **File:** `src/i18n/messages/seo.ts` (`kanjiN4.description`), `src/i18n/messages/kanji-n4.ts` (`intro`), `src/i18n/seo-meta.ts` (`getKanjiN4PageSeo`), `src/features/kanji-n4/hub.tsx`, `src/i18n/kanji-n4-meta.test.ts` (mô tả `vi` vừa đúng 160)
+- **Làm trước khi deploy:** nên làm phần mô tả; câu dẫn thứ hai là thêm một câu lên trang, người dùng quyết.
+- **Vì sao:** câu mở đầu của hub là câu AI dùng để nói loạt bài này là gì; nó nên tự trả lời "bắt đầu từ bài nào, bài nào không có chữ mới". Mọi con số đều kiểm được từ dữ liệu: 30 bài, số 21 đến 50, 27 bài chữ mới cộng lại đúng 316. (`CHẮC` về hiện trạng và số đếm, `KHÔNG CHẮC` về lợi ích)
+
+#### B05-04 · NÊN SỬA · đổi rule · đã áp dụng
+
+- **Trang:** rule `.claude/rules/seo.md`, `navigation.md`, `kanji-n4.md` (áp cho 62 trang Kanji N4)
+- **Cho:** cả hai
+- **Vấn đề:** B04-10 đã thành một dòng trong `seo.md`, nhưng dòng đó chỉ viết cho Kanji N5 (`Kanji N5 follows the kanji book...`, tên `Sơ cấp I`, khóa `kanjiN5.unitMeta*`, test `kanji-n5-meta.test.ts`). Kanji N4 làm đúng theo nó trong mã, nhưng không rule nào ghi: tên sách của N4 là gì, bài ôn và bài từ mới có mô tả riêng, số bài bắt đầu từ 21. `navigation.md` còn ghi phần Kanji của trang chủ `ends with a Kanji N5 card` và danh sách sitemap không có Kanji N4. Đây là bổ sung, không đổi lựa chọn nào của người dùng.
+- **Đang là:** `seo.md` không có chữ `Kanji N4`; `kanji-n4.md` không nói gì về thẻ meta; `navigation.md` chưa nhắc `/kanji-n4`
+- **Nên là:** (rule viết bằng tiếng Anh như các dòng hiện có)
+  - `seo.md`, ngay sau dòng Kanji N5: `Kanji N4 (Units 21 to 50) follows the second kanji book of the series the same way and under the same rule: sách Kanji Minna no Nihongo Sơ cấp II / the Minna no Nihongo Elementary II Kanji book on the hub, the short name on a unit page, meta tags only. Texts: kanjiN4.unitMeta* and seo.kanjiN4, put together by kanjiN4Description (src/constants/kanji-n4/index.ts): a unit of new kanji lists them (unitMeta), a unit of new words with known kanji and a review unit have their own sentence (unitMetaKnown, unitMetaReview), each with theo / following before the book. The count on the hub is the new kanji only (KANJI_N4_KANJI_COUNT). Test: src/i18n/kanji-n4-meta.test.ts.`
+  - `navigation.md`: `the Kanji section ends with a Kanji N5 card and a Kanji N4 card`; thêm `Kanji N4` vào danh sách của `PAGE_PATHS` và thứ tự menu.
+  - `kanji-n4.md`: một dòng trỏ sang `seo.md` cho thẻ meta.
+  - `.claude/agents/seo-optimizer.md` không cần sửa.
+- **File:** `.claude/rules/seo.md`, `.claude/rules/navigation.md`, `.claude/rules/kanji-n4.md`
+- **Làm trước khi deploy:** cùng lúc với deploy (chỉ là tài liệu).
+- **Vì sao:** lần sau thêm bài ôn hay đổi tên sách, người sửa đọc rule sẽ biết N4 có ba mẫu mô tả và phải giữ `theo` / `following`; lỗi ở B05-01 là đúng loại lỗi dòng rule này ngăn được. (`CHẮC` về hiện trạng)
+
+#### B05-05 · TÙY CHỌN · mẫu trang · đã áp dụng
+
+- **Trang:** `/kanji-n4/unit-21`, `unit-22`, `unit-26`, `unit-49` (8 trang với `/vi`), cùng thẻ của các bài đó trên hub, menu, `h1`
+- **Cho:** tìm kiếm
+- **Vấn đề:** (1) Ở 4 tiêu đề, phần `Kanji N4 Bài N: tên bài` tự nó đã vượt 60 ký tự, nên tên bài bị cắt giữa chừng trong kết quả tìm kiếm (56 tiêu đề còn lại chỉ bị cắt ở tên sách và tên site, đúng ý B04-03). (2) Tiêu đề `en` của hai bài ôn có hai dấu hai chấm liền nhau và hai tên cấp cạnh nhau: `Kanji N4 Unit 21: N5 kanji review: left and right parts`.
+- **Đang là:**
+  - Bài 22: `Kanji N4 Bài 22: Ôn kanji N5 theo phần trên, dưới và bao quanh` (62) / `Kanji N4 Unit 22: N5 kanji review: top, bottom and frame parts` (62)
+  - Bài 26 `en`: `Kanji N4 Unit 26: Meetings, the city hall and things to throw away` (66)
+  - Bài 49 `en`: `Kanji N4 Unit 49: Respectful words, business trips and moving` (61)
+- **Nên là:** tên bài là nội dung (`h1`, thẻ trên hub, menu), nên đây là gợi ý để `kanji-translation-checker` và người dùng quyết, không phải câu chốt:
+  - Bài 26 `en`: `Meetings, city hall and things to throw away` (phần đầu tiêu đề còn 62) hoặc ngắn hơn nữa theo ý người duyệt
+  - Bài 49 `en`: `Honorifics, business trips and moving` (55), nếu `Honorifics` hợp với cách gọi kính ngữ ở bài học N4 số 49
+  - Bài 22 `en`: `N5 kanji review: top, bottom and frames` (57)
+  - Hai dấu hai chấm: chỉ sửa trong thẻ tiêu đề bằng cách nối tên loạt và số bài với tên bài ôn bằng gạch ngang, ví dụ `Kanji N4 Unit 21 - N5 kanji review: left and right parts`; `h1` không đổi.
+- **File:** `src/constants/kanji-n4/index.ts` (`title` của các bài), `src/i18n/messages/kanji-n4.ts` (`unitMetaTitle` nếu sửa dấu)
+- **Làm trước khi deploy:** không cần.
+- **Vì sao:** chỉ 4 trên 60 tiêu đề bị ảnh hưởng và phần bị cắt là vài chữ cuối của tên bài, nên tác động nhỏ. (`CHẮC` về số ký tự, `KHÔNG CHẮC` về chỗ Google cắt tiêu đề; tôi chưa đối chiếu các tên gợi ý với nội dung bài)
+
+#### B05-06 · TÙY CHỌN · mẫu trang · đã áp dụng (chỉ khóa N4, mức đủ; `/n5/lesson-25` để cùng B04-06 bước 2)
+
+- **Trang:** `/n4`, `/n4/lesson-26` .. `/n4/lesson-50`, `/n5/lesson-25` (54 trang với `/vi`)
+- **Cho:** cả hai
+- **Vấn đề:** xem B04-06 bước 2 (đang `hoãn`): cùng lỗi, thêm trang mới. Mỗi bài Kanji N4 dẫn tới bài học của khóa (`/n4/lesson-30`), nhưng chiều ngược lại không có: `<main>` của `/n4`, `/n4/lesson-26`, `/n4/lesson-50` và `/n5/lesson-25` không có liên kết nào tới `/kanji-n4`.
+- **Đang là:** `/n4/lesson-26`: liên kết trong nội dung là `/n4`, ba trang luyện tập, `/n4/lesson-27`
+- **Nên là:** điểm mới so với B04-06: từ Bài 26, số bài kanji trùng số bài học, nên không cần danh sách sinh từ `afterLesson`, mỗi bài học N4 có đúng một bài kanji đi kèm. Hai mức, người dùng chọn vì đều thêm một dòng lên trang:
+  - Mức nhẹ: một `LinkRow` trên `/n4` tới `/kanji-n4` (`Kanji N4: 316 chữ mới, học kèm từng bài` / `Kanji N4: 316 new kanji, one unit for each lesson`), và một dòng tương tự trên `/n5` tới `/kanji-n5`.
+  - Mức đủ: cuối mỗi trang bài học N4 một `LinkRow` tới bài kanji cùng số (`Kanji N4: Bài 30` / `Kanji N4: Unit 30`); `/n5/lesson-25` dẫn tới Bài 21 đến 25.
+- **File:** `src/app/[locale]/[jlptLevel]/page.tsx` hoặc view của trang khóa học, `src/app/[locale]/[jlptLevel]/[lessonId]/_components/lesson-page.tsx`, `src/i18n/messages/course.ts`
+- **Làm trước khi deploy:** không cần; nên quyết cùng lúc với B04-06 bước 2 để N5 và N4 làm một cách.
+- **Vì sao:** như B04-06. Hub, menu và trang chủ đã dẫn tới mọi bài, nên tác động nhỏ. (`CHẮC` về hiện trạng, `KHÔNG CHẮC` về lợi ích)
+
+#### B05-07 · TÙY CHỌN · trang · đã áp dụng
+
+- **Trang:** `/kanji-n4` (2 trang với `/vi`), thẻ của Bài 23
+- **Cho:** AI
+- **Vấn đề:** trên hub, thẻ Bài 23 ghi `17 chữ kanji` / `17 kanji`, cùng nhãn với 27 bài chữ mới (`12 chữ kanji`). Bài 23 không dạy chữ mới, nên ai cộng các con số trên trang sẽ ra 333, lệch với `316 chữ kanji mới` ở câu dẫn ngay phía trên. Hai bài ôn thì đã có nhãn riêng (`Bài ôn, 35 bộ phận`).
+- **Đang là:** `Bài 23: Từ mới với các chữ đã biết` ... `17 chữ kanji - Học sau bài 25 của khóa N5`
+- **Nên là:** nhãn riêng cho bài không có `firstNumber`: `Từ mới, 17 chữ đã học` / `New words, 17 kanji you know`, cùng khuôn với `Bài ôn, 35 bộ phận` / `Review, 35 parts`.
+- **File:** `src/features/kanji-n4/hub.tsx`, `src/i18n/messages/kanji-n4.ts` (khóa mới, ví dụ `knownCount`, tiếng Anh dùng ICU plural)
+- **Làm trước khi deploy:** không cần, nhưng chỉ là một khóa và một điều kiện.
+- **Vì sao:** con số trên trang khớp với con số trong câu dẫn và trong mô tả, nên đoạn trích nào cũng nói cùng một điều. (`CHẮC` về hiện trạng, `KHÔNG CHẮC` về lợi ích)
 
 ### Batch 04 (2026-12-28): `/kanji-n5` .. `/kanji-n5/unit-20` (Kanji N5, 42 trang)
 
@@ -1137,6 +1290,17 @@ Ghi nhận nhỏ, chưa thành đề xuất:
 ## Thay đổi
 
 Mới nhất ở trên. Mỗi dòng: ngày, mã đề xuất, đã sửa gì ở file nào, PR.
+
+### 2026-12-28: batch 05, cả 7 đề xuất cho Kanji N4 (nhánh `feat/kanji-n4-unit-1`)
+
+Người dùng duyệt cả 7. Câu tiếng Anh ở B05-01, B05-03 và B05-05 khác câu đề nghị một chút sau khi `kanji-translation-checker` soát.
+
+- **B05-01, B05-03:** `unitMetaReview`, `intro` (`src/i18n/messages/kanji-n4.ts`), `seo.kanjiN4.description`; số bài đầu, bài cuối lấy từ `KANJI_N4_COUNTS` (`src/constants/kanji-n4/index.ts`).
+- **B05-02:** Bài 20 của Kanji N5 và Bài 21 của Kanji N4 dẫn sang nhau ở chân trang; hub Kanji N4 có liên kết tới Kanji N5 trong câu dẫn, hub Kanji N5 có một `LinkRow` tới Kanji N4 (`unit-page.tsx`, `hub.tsx` của hai loạt).
+- **B05-04:** `seo.md`, `navigation.md`, `kanji-n4.md`, `course-pages.md`.
+- **B05-05:** Bài 22 `vi` `Ôn kanji N5 theo phần trên, dưới, bao quanh`, `en` `N5 kanji review: tops, bottoms and frames`; Bài 26 `en` `Meetings, city hall and things to throw away`; Bài 49 `en` `Respectful words, work trips and moving` (giữ `Respectful` để đi cặp với `Humble words` của Bài 50). Thẻ tiêu đề của hai bài ôn dùng gạch ngang ở tiếng Anh (`reviewMetaTitle`).
+- **B05-06:** cuối mỗi bài học N4 có một `LinkRow` tới bài Kanji N4 cùng số (`lesson-page.tsx`).
+- **B05-07:** thẻ Bài 23 ghi `Từ mới, 17 chữ đã học` (`kanjiN4.knownCount`).
 
 ### 2026-12-28: batch 04, 8 đề xuất cho Kanji N5 (nhánh `feat/kanji-n5-seo`)
 

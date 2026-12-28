@@ -18,3 +18,4 @@ paths:
 - Units 24 to 50 are data like Units 4 to 20 of Kanji N5 (`UnitContent`, `UnitSheets`), with their strokes in `src/constants/kanji-n4/strokes/unit-N.ts`. The strokes are drawn by hand, checked against `stroke-counts.ts` by the test and against the printed kanji by eye (`node scripts/kanji-strokes-preview.mjs <strokes file> <out.png>`).
 - Unit 23 teaches new words with kanji of Kanji N5: a unit with no `firstNumber` shows no kanji numbers and no writing table.
 - The kanji are numbered from 221 in the order of the units, not with the numbers of the workbook, which follow the radicals.
+- Titles and descriptions in the meta tags: see the Kanji N4 rule in `seo.md`.

@@ -11,6 +11,7 @@ import {
   kanjiN4UnitsIn,
   type KanjiN4Unit
 } from '@/constants/kanji-n4/index.ts';
+import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
 import type { Locale } from '@/i18n/locale.ts';
 
 type KanjiN4UnitPageProps = {
@@ -29,6 +30,13 @@ export async function KanjiN4UnitPage({ locale, unit, children }: KanjiN4UnitPag
       label: t('kanjiN5.unitLabel', { number: other.number }),
       to: kanjiN4UnitPath(other.id)
     };
+
+  // The first unit goes back to the last one of Kanji N5.
+  const lastN5Unit = kanjiN5Units[kanjiN5Units.length - 1];
+  const previousSeries = {
+    label: t('kanjiN4.previousSeries', { number: lastN5Unit.number }),
+    to: kanjiN5UnitPath(lastN5Unit.id)
+  };
 
   return (
     <PageContainer bottomGutter>
@@ -63,7 +71,10 @@ export async function KanjiN4UnitPage({ locale, unit, children }: KanjiN4UnitPag
           </Typography>
         </div>
         {children}
-        <LessonPager previous={linkTo(units[index - 1])} next={linkTo(units[index + 1])} />
+        <LessonPager
+          previous={linkTo(units[index - 1]) ?? previousSeries}
+          next={linkTo(units[index + 1])}
+        />
       </Stack>
     </PageContainer>
   );

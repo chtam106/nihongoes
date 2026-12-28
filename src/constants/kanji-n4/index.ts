@@ -39,8 +39,8 @@ export const kanjiN4Units: readonly KanjiN4Unit<Bilingual>[] = [
     id: 'unit-22',
     number: 22,
     title: {
-      vi: 'Ôn kanji N5 theo phần trên, dưới và bao quanh',
-      en: 'N5 kanji review: top, bottom and frame parts'
+      vi: 'Ôn kanji N5 theo phần trên, dưới, bao quanh',
+      en: 'N5 kanji review: tops, bottoms and frames'
     },
     parts: '亠𠆢八冖十艹䒑口土宀止耂日罒田立⺍⺌⺶⻗力儿女子木心灬貝ナ广尸疒廴辶走免囗冂門凵匚',
     afterLesson: 25
@@ -82,7 +82,7 @@ export const kanjiN4Units: readonly KanjiN4Unit<Bilingual>[] = [
     number: 26,
     title: {
       vi: 'Cuộc họp, tòa thị chính và đồ bỏ đi',
-      en: 'Meetings, the city hall and things to throw away'
+      en: 'Meetings, city hall and things to throw away'
     },
     kanji: '議駐帽横市役所拾捨遅遠歳',
     firstNumber: 244,
@@ -335,7 +335,7 @@ export const kanjiN4Units: readonly KanjiN4Unit<Bilingual>[] = [
     number: 49,
     title: {
       vi: 'Kính ngữ, công tác và chuyển nhà',
-      en: 'Respectful words, business trips and moving'
+      en: 'Respectful words, work trips and moving'
     },
     kanji: '存様妻首疲勤泊張越格礼',
     firstNumber: 515,
@@ -386,6 +386,14 @@ export function getKanjiN4SheetUnit(id: string, locale: Locale) {
 export const KANJI_N4_KANJI_COUNT = kanjiN4Units
   .filter(({ firstNumber }) => firstNumber !== undefined)
   .reduce((total, { kanji = '' }) => total + kanji.length, 0);
+
+/** The numbers a text about the whole series can name. */
+export const KANJI_N4_COUNTS = {
+  count: KANJI_N4_KANJI_COUNT,
+  units: kanjiN4Units.length,
+  first: kanjiN4Units[0].number,
+  last: kanjiN4Units[kanjiN4Units.length - 1].number
+};
 
 type Translate = (key: string, values: Record<string, string | number>) => string;
 
