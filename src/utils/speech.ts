@@ -290,6 +290,26 @@ function getPreloadObserver(): IntersectionObserver | null {
 }
 
 /**
+ * Calls `callback` once, the first time `element` enters the viewport (the shared observer).
+ * Returns the cleanup that stops waiting.
+ */
+export function onFirstView(element: Element, callback: () => void): () => void {
+  const observer = getPreloadObserver();
+
+  if (!observer) {
+    return () => {};
+  }
+
+  preloadCallbacks.set(element, callback);
+  observer.observe(element);
+
+  return () => {
+    preloadCallbacks.delete(element);
+    observer.unobserve(element);
+  };
+}
+
+/**
  * Preloads the VOICEVOX clip for `text` once the returned ref's element enters the viewport.
  * Re-observes whenever `text`, `voice`, or `allowTts` changes (e.g. next flashcard).
  */

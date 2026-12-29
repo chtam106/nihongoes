@@ -250,6 +250,10 @@ export const n5Lesson20: Lesson<Bilingual> = {
         vi: 'Cậu đang tra gì đấy?',
         en: 'What are you looking up?'
       },
+      summary: {
+        vi: 'Anh Tanaka hỏi anh Miller về chuyến đi nước ngoài sắp tới.',
+        en: 'Mr. Tanaka asks Mr. Miller about his upcoming trip abroad.'
+      },
       speakers: [
         {
           id: 'tanaka',
@@ -350,6 +354,10 @@ export const n5Lesson20: Lesson<Bilingual> = {
       title: {
         vi: 'Thứ bảy rảnh không?',
         en: 'Are you free on Saturday?'
+      },
+      summary: {
+        vi: 'Chị Sato rủ chị Kim đến nhà ăn sukiyaki cùng mọi người.',
+        en: 'Ms. Sato invites Ms. Kim over to eat sukiyaki with everyone.'
       },
       speakers: [
         {

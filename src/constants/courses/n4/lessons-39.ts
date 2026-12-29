@@ -373,6 +373,10 @@ export const n4Lesson39: Lesson<Bilingual> = {
         vi: 'Xin lỗi vì đến muộn',
         en: 'Apologizing for being late'
       },
+      summary: {
+        vi: 'Anh Miller đến công ty muộn và giải thích lý do với trưởng phòng Nakamura.',
+        en: 'Mr. Miller gets to work late and explains why to Ms. Nakamura, his department manager.'
+      },
       speakers: [
         {
           id: 'miller',

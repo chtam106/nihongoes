@@ -334,6 +334,10 @@ export const n4Lesson44: Lesson<Bilingual> = {
         vi: 'Cắt như trong ảnh này',
         en: 'Please cut it like in this photo'
       },
+      summary: {
+        vi: 'Chị Lee đến tiệm cắt tóc và nói với thợ kiểu tóc mình muốn.',
+        en: 'Ms. Lee goes to a hair salon and tells the stylist what haircut she wants.'
+      },
       speakers: [
         {
           id: 'stylist',

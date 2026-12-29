@@ -420,6 +420,10 @@ export const n4Lesson29: Lesson<Bilingual> = {
         vi: 'Tôi để quên túi ở đâu đó mất rồi',
         en: 'I left my bag somewhere'
       },
+      summary: {
+        vi: 'Chị Lee tả chiếc túi cho nhân viên nhà ga và nhờ anh ấy tìm giúp.',
+        en: 'Ms. Lee describes her bag to a station attendant and asks him to help find it.'
+      },
       speakers: [
         {
           id: 'lee',

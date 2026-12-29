@@ -433,6 +433,10 @@ export const n5Lesson16: Lesson<Bilingual> = {
         vi: 'Ở máy ATM',
         en: 'At the ATM'
       },
+      summary: {
+        vi: 'Anh Alex nhờ nhân viên ngân hàng chỉ cách rút tiền.',
+        en: 'Alex asks a bank employee how to withdraw money.'
+      },
       speakers: [
         {
           id: 'alex',
@@ -526,6 +530,10 @@ export const n5Lesson16: Lesson<Bilingual> = {
         vi: 'Đi xe buýt nào',
         en: 'Which bus to take'
       },
+      summary: {
+        vi: 'Lin hỏi một người đàn ông cách đi đến Daigakumae.',
+        en: 'Lin asks a man how to get to Daigakumae.'
+      },
       speakers: [
         {
           id: 'lin',
@@ -594,6 +602,10 @@ export const n5Lesson16: Lesson<Bilingual> = {
       title: {
         vi: 'Sau lễ hội',
         en: 'After the festival'
+      },
+      summary: {
+        vi: 'Tom kể cho Yuki về lễ hội tuyết và cho xem ảnh chụp ở đó.',
+        en: 'Tom tells Yuki about the snow festival and shows her a photo from it.'
       },
       speakers: [
         {

@@ -442,6 +442,10 @@ export const n5Lesson21: Lesson<Bilingual> = {
         vi: 'Ai sẽ thắng?',
         en: 'Who will win?'
       },
+      summary: {
+        vi: 'Anh Yamada và anh Miller đoán kết quả trận bóng đá Nhật - Hàn.',
+        en: 'Mr. Yamada and Mr. Miller guess the result of the Japan-Korea soccer game.'
+      },
       speakers: [
         {
           id: 'yamada',
@@ -494,6 +498,10 @@ export const n5Lesson21: Lesson<Bilingual> = {
       title: {
         vi: 'Bài phát biểu của Lin',
         en: "Ms. Lin's speech"
+      },
+      summary: {
+        vi: 'Chị Sato hỏi Lin về bài phát biểu hôm qua ở trường đại học.',
+        en: 'Ms. Sato asks Lin about the speech she gave at the university yesterday.'
       },
       speakers: [
         {

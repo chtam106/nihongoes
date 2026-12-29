@@ -338,6 +338,10 @@ export const n4Lesson35: Lesson<Bilingual> = {
         vi: 'Lên kế hoạch đi trượt tuyết',
         en: 'Planning a ski trip'
       },
+      summary: {
+        vi: 'Anh Thawaphon hỏi anh Suzuki nên đi trượt tuyết ở đâu và đi bằng gì.',
+        en: 'Thawaphon asks Mr. Suzuki where to go skiing and how to get there.'
+      },
       speakers: [
         {
           id: 'thawaphon',

@@ -433,6 +433,10 @@ export const n5Lesson6: Lesson<Bilingual> = {
         vi: 'Mời chơi bóng đá',
         en: 'An invitation to play soccer'
       },
+      summary: {
+        vi: 'Yuki rủ Tom ngày mai cùng chơi bóng đá.',
+        en: 'Yuki invites Tom to play soccer together tomorrow.'
+      },
       speakers: [
         {
           id: 'yuki',
@@ -518,6 +522,10 @@ export const n5Lesson6: Lesson<Bilingual> = {
         vi: 'Ở cửa hàng',
         en: 'At the shop'
       },
+      summary: {
+        vi: 'Lin và Ken nói về những thứ định mua, rồi bàn chuyện ăn trưa.',
+        en: 'Lin and Ken talk about what they are buying, then about lunch.'
+      },
       speakers: [
         {
           id: 'lin',
@@ -578,6 +586,10 @@ export const n5Lesson6: Lesson<Bilingual> = {
       title: {
         vi: 'Kể về chủ nhật',
         en: 'Talking about Sunday'
+      },
+      summary: {
+        vi: 'Mai hỏi anh Alex đã làm gì hôm chủ nhật.',
+        en: 'Mai asks Alex what he did on Sunday.'
       },
       speakers: [
         {

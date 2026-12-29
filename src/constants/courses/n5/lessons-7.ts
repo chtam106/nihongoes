@@ -794,6 +794,10 @@ export const n5Lesson7: Lesson<Bilingual> = {
         vi: 'Đến thăm nhà',
         en: 'Visiting a home'
       },
+      summary: {
+        vi: 'Tom mang quà đến nhà Yuki chơi.',
+        en: "Tom visits Yuki's home and brings a gift."
+      },
       speakers: [
         {
           id: 'yuki',
@@ -862,6 +866,10 @@ export const n5Lesson7: Lesson<Bilingual> = {
       title: {
         vi: 'Món quà',
         en: 'A present'
+      },
+      summary: {
+        vi: 'Mai khen áo của anh Alex, rồi hai người nói chuyện tặng quà.',
+        en: 'Mai compliments Alex on his shirt, and they talk about presents.'
       },
       speakers: [
         {
@@ -932,6 +940,10 @@ export const n5Lesson7: Lesson<Bilingual> = {
         vi: 'Thiếp mừng năm mới',
         en: "New Year's cards"
       },
+      summary: {
+        vi: 'Tom hỏi Yuki về tấm thiếp bạn ấy làm.',
+        en: 'Tom asks Yuki about the card she made.'
+      },
       speakers: [
         {
           id: 'tom',
@@ -1000,6 +1012,10 @@ export const n5Lesson7: Lesson<Bilingual> = {
       title: {
         vi: 'Gửi kiện hàng',
         en: 'Sending a package'
+      },
+      summary: {
+        vi: 'Lin hỏi Ken đã gửi kiện hàng chưa.',
+        en: 'Lin asks Ken whether he has sent his package yet.'
       },
       speakers: [
         {

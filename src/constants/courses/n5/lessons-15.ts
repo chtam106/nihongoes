@@ -234,6 +234,10 @@ export const n5Lesson15: Lesson<Bilingual> = {
         vi: 'Ảnh gia đình',
         en: 'A family photo'
       },
+      summary: {
+        vi: 'Anh Yamada cho anh Miller xem ảnh, hai người nói chuyện về gia đình.',
+        en: 'Mr. Yamada shows Mr. Miller a photo, and they talk about their families.'
+      },
       speakers: [
         {
           id: 'miller',
@@ -318,6 +322,10 @@ export const n5Lesson15: Lesson<Bilingual> = {
       title: {
         vi: 'Ở quầy sản phẩm',
         en: 'At the product booth'
+      },
+      summary: {
+        vi: 'Một vị khách xin chị Sato cho xem catalog và tài liệu sản phẩm.',
+        en: 'A visitor asks Ms. Sato if she can look at a catalog and product materials.'
       },
       speakers: [
         {
@@ -448,6 +456,10 @@ export const n5Lesson15: Lesson<Bilingual> = {
       title: {
         vi: 'Trước giờ kiểm tra',
         en: 'Before the test'
+      },
+      summary: {
+        vi: 'Tom hỏi thầy Yamada được dùng những gì trong giờ kiểm tra.',
+        en: 'Tom asks Mr. Yamada what he may use during the test.'
       },
       speakers: [
         {

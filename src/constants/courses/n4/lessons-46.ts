@@ -266,6 +266,10 @@ export const n4Lesson46: Lesson<Bilingual> = {
         vi: 'Tuần trước mới sửa, vậy mà...',
         en: 'It was only just fixed last week, but...'
       },
+      summary: {
+        vi: 'Anh Thawaphon gọi điện đến trung tâm dịch vụ khí ga vì bếp ga ở nhà bị hỏng.',
+        en: 'Thawaphon calls the gas service center because his gas stove is not working.'
+      },
       speakers: [
         {
           id: 'staff',

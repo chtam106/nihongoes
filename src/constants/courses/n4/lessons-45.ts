@@ -243,6 +243,10 @@ export const n4Lesson45: Lesson<Bilingual> = {
         vi: 'Tôi đã luyện tập nhiều, thế mà...',
         en: 'Even though I practiced a lot...'
       },
+      summary: {
+        vi: 'Anh Miller hỏi người phụ trách trước giờ chạy marathon, chạy xong thì gặp anh Suzuki.',
+        en: 'Mr. Miller asks the staff a question before a marathon, then talks with Mr. Suzuki after the race.'
+      },
       speakers: [
         {
           id: 'staff',

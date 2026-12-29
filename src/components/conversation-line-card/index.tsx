@@ -125,7 +125,7 @@ export function ConversationTurnGroup({
   playingLine
 }: ConversationTurnGroupProps) {
   return (
-    <Stack spacing={1}>
+    <Stack spacing={0.5}>
       {turn.lines.map((line, index) => (
         <ConversationLineRow
           key={`${line.ja}-${index}`}

@@ -39,9 +39,16 @@ import {
 import { kanjiN4UnitPath, kanjiN4Units } from '@/constants/kanji-n4/index.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { ConversationTurnGroup, groupConversationTurns } from '@/components/conversation-line-card';
-import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
-import { DialoguePlayButton } from '@/components/dialogue-play-button';
-import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
+import { TranslationToggleActions } from '@/components/section-header-with-translation';
+import { AudioTransport } from '@/components/audio-transport';
+import { CollapsibleSection } from '@/components/collapsible-section';
+import { MarqueeText } from '@/components/marquee-text';
+import {
+  CONVERSATION_PAUSES,
+  useDialoguePlayer,
+  usePreloadLinesInView
+} from '@/utils/dialogue-player.ts';
+import { useSpeechEnabled } from '@/utils/speech.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { Heading } from '@/components/heading';
@@ -210,6 +217,11 @@ type ConversationSceneBlockProps = {
   onToggleTranslation: () => void;
 };
 
+/**
+ * One conversation: its title, the player (play / pause, 5 seconds back or forward, the progress
+ * bar), then the transcript in a collapsed section, so the learner can listen first and read after
+ * (per the user's choice).
+ */
 function ConversationSceneBlock({
   scene,
 
@@ -217,7 +229,9 @@ function ConversationSceneBlock({
   showTranslation,
   onToggleTranslation
 }: ConversationSceneBlockProps) {
+  const { t } = useTranslation();
   const [preferences] = useUserPreferences();
+  const canSpeak = useSpeechEnabled();
   const speakerById = new Map(scene.speakers.map((speaker) => [speaker.id, speaker]));
   const turns = groupConversationTurns(
     scene.lines,
@@ -233,38 +247,85 @@ function ConversationSceneBlock({
       speaker: turn.speakerId
     }))
   );
-  const player = useDialoguePlayer(
-    playLines.map(({ line, voice, speaker }) => ({
-      text: formatJapaneseDisplay(rubyPlain(line.ja)),
-      voice,
-      speaker
-    }))
-  );
+  const spoken = playLines.map(({ line, voice, speaker }) => ({
+    text: formatJapaneseDisplay(rubyPlain(line.ja)),
+    voice,
+    speaker
+  }));
+  const player = useDialoguePlayer(spoken, 1, CONVERSATION_PAUSES);
+  // Every clip of the scene is fetched once its card scrolls into view (per the user's choice).
+  const cardRef = usePreloadLinesInView<HTMLDivElement>(spoken, canSpeak);
   const playingLine = player.index === null ? undefined : playLines[player.index]?.line;
+  const playing = player.status === 'playing';
+  const done = player.status === 'idle' && player.last !== null;
+  const mainLabel = playing
+    ? t('course.pauseDialogue')
+    : player.status === 'paused'
+      ? t('course.resumeDialogue')
+      : done
+        ? t('course.restartDialogue')
+        : t('course.playDialogue');
+
+  /* `scene.summary` stays in the data but is not shown for now (per the user's choice). */
+  const title = (
+    <MarqueeText>
+      {/* Regular weight, not the card title's 600 (per the user's choice). */}
+      <Heading
+        scale="card"
+        component="h3"
+        sx={{
+          mb: 0,
+          fontWeight: 400
+        }}
+      >
+        {scene.title}
+      </Heading>
+    </MarqueeText>
+  );
 
   return (
-    <Box>
-      <SectionHeaderWithTranslationToggle
-        showTranslation={showTranslation}
-        onToggle={preferences.showTranslation ? onToggleTranslation : undefined}
-        action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
-        title={
-          <Heading scale="card" component="h3" sx={{ mb: 0 }}>
-            {scene.title}
-          </Heading>
+    <Stack ref={cardRef} spacing={1}>
+      {/* The title shares the row with the buttons, the progress bar under them (per the user's
+          choice); without reading, the title stands alone. */}
+      {!canSpeak && title}
+      {canSpeak && (
+        <AudioTransport
+          leading={title}
+          playing={playing}
+          main={{
+            label: mainLabel,
+            onClick: done ? () => player.playFrom(0) : player.toggle
+          }}
+          times={player.times}
+          onSeek={player.seek}
+          unknownTotal=""
+          compact
+        />
+      )}
+      <CollapsibleSection
+        plain
+        title={t('course.transcriptHeading')}
+        actions={
+          preferences.showTranslation && (
+            <TranslationToggleActions
+              showTranslation={showTranslation}
+              onToggle={onToggleTranslation}
+            />
+          )
         }
-      />
-      <Stack spacing={1}>
-        {turns.map((turn, index) => (
-          <ConversationTurnGroup
-            key={`${scene.id}-${turn.speakerId}-${index}`}
-            turn={turn}
-            showTranslation={revealTranslation}
-            playingLine={playingLine}
-          />
-        ))}
-      </Stack>
-    </Box>
+      >
+        <Stack spacing={2} sx={{ pt: 0.5 }}>
+          {turns.map((turn, index) => (
+            <ConversationTurnGroup
+              key={`${scene.id}-${turn.speakerId}-${index}`}
+              turn={turn}
+              showTranslation={revealTranslation}
+              playingLine={playingLine}
+            />
+          ))}
+        </Stack>
+      </CollapsibleSection>
+    </Stack>
   );
 }
 
@@ -316,7 +377,7 @@ function ConversationSection({ lesson }: ConversationSectionProps) {
                 elevatedSurfaceSx,
                 {
                   p: {
-                    xs: 2,
+                    xs: 1.5,
                     md: 2.5
                   }
                 }

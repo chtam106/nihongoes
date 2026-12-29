@@ -401,6 +401,10 @@ export const n4Lesson30: Lesson<Bilingual> = {
         vi: 'Mấy cái ba lô ở hành lang',
         en: 'The backpacks in the hallway'
       },
+      summary: {
+        vi: 'Anh Miller hỏi anh Suzuki về những túi đồ khẩn cấp của công ty.',
+        en: "Mr. Miller asks Mr. Suzuki about the company's emergency bags."
+      },
       speakers: [
         {
           id: 'miller',

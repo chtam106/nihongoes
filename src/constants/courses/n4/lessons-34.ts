@@ -434,6 +434,10 @@ export const n4Lesson34: Lesson<Bilingual> = {
         vi: 'Hãy làm theo đúng như tôi làm',
         en: 'Please do exactly as I do'
       },
+      summary: {
+        vi: 'Chị Watanabe đưa chị Klara đến lớp trà đạo, cô giáo chỉ chị Klara cách uống trà.',
+        en: 'Ms. Watanabe brings Klara to a tea ceremony class, where the teacher shows her how to drink tea.'
+      },
       speakers: [
         {
           id: 'klara',

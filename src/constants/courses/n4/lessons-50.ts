@@ -265,6 +265,10 @@ export const n4Lesson50: Lesson<Bilingual> = {
         vi: 'Cảm ơn từ đáy lòng',
         en: 'Thank you from the bottom of my heart'
       },
+      summary: {
+        vi: 'Anh Miller trả lời phỏng vấn sau khi giành giải nhất cuộc thi hùng biện.',
+        en: 'Mr. Miller is interviewed after winning a speech contest.'
+      },
       speakers: [
         {
           id: 'host',

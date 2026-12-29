@@ -415,6 +415,10 @@ export const n5Lesson12: Lesson<Bilingual> = {
         vi: 'Hokkaido thế nào?',
         en: 'How was Hokkaido?'
       },
+      summary: {
+        vi: 'Ken vừa đi Hokkaido về và kể cho Lin nghe về chuyến đi.',
+        en: 'Ken is just back from Hokkaido and tells Lin about his trip.'
+      },
       speakers: [
         {
           id: 'ken',
@@ -492,6 +496,10 @@ export const n5Lesson12: Lesson<Bilingual> = {
         vi: 'Xe buýt hay tàu điện ngầm',
         en: 'Bus or subway'
       },
+      summary: {
+        vi: 'Yuki hỏi Tom nên đi gì đến bảo tàng mỹ thuật.',
+        en: 'Yuki asks Tom about the best way to get to the art museum.'
+      },
       speakers: [
         {
           id: 'yuki',
@@ -552,6 +560,10 @@ export const n5Lesson12: Lesson<Bilingual> = {
       title: {
         vi: 'Hoa quả',
         en: 'Fruit'
+      },
+      summary: {
+        vi: 'Lin và Ken nói về loại quả mình thích để chọn mua.',
+        en: 'Lin and Ken talk about the fruit they like and choose what to buy.'
       },
       speakers: [
         {
