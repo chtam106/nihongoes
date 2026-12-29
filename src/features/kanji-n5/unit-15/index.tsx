@@ -18,7 +18,7 @@ export function Unit15({ unit, content }: Unit15Props) {
       unit={unit}
       content={content}
       picture={<Unit15Picture picture={content.picture} />}
-      renderFigure={() => <StationMap label={content.picture.mapLabel} />}
+      renderFigure={() => <StationMap />}
     />
   );
 }

@@ -15,13 +15,8 @@ const FRAME_SX = {
   overflow: 'hidden'
 } as const;
 
-type StationMapProps = {
-  /** Read by a screen reader in place of the picture. */
-  label: string;
-};
-
 /** The map of the first task: four places around a station, and an arrow to the north. */
-export function StationMap({ label }: StationMapProps) {
+export function StationMap() {
   return (
     <Box
       sx={{
@@ -30,7 +25,7 @@ export function StationMap({ label }: StationMapProps) {
         mx: 0
       }}
     >
-      <UnitImage unit={15} name="map" size={[480, 360]} alt={label} />
+      <UnitImage unit={15} name="map" size={[480, 360]} />
     </Box>
   );
 }

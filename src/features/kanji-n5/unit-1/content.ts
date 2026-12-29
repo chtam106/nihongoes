@@ -40,7 +40,6 @@ export type Unit1Labels<T = string> = {
   /** Short day names, from Sunday. */
   days: T[];
   weekdayNote: T;
-  landscape: T;
   /** The words of the landscape, listed under it. */
   landscapeWords: { word: string; meaning: T }[];
   surnameNote: T;
@@ -103,10 +102,6 @@ const labels: Unit1Labels<Bilingual> = {
   weekdayNote: {
     vi: 'Tiếng Nhật không đánh số các ngày trong tuần như tiếng Việt, mà gọi theo mặt trời (日), mặt trăng (月) và ngũ hành: hỏa (火), thủy (水), mộc (木), kim (金), thổ (土).',
     en: 'Two days match their English names: Sunday is the sun (日) and Monday is the moon (月). The other five are named after fire (火), water (水), wood (木), metal (金) and earth (土).'
-  },
-  landscape: {
-    vi: 'Núi 山, sông 川 và ruộng 田',
-    en: 'Mountains 山, a river 川 and a rice field 田'
   },
   landscapeWords: [
     {

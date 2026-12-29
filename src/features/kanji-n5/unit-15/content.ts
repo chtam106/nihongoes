@@ -42,8 +42,6 @@ export type Unit15Picture<T = string> = {
     meaning: T;
   }[];
   nightCaption: T;
-  /** The map of the first task, for a screen reader. */
-  mapLabel: T;
 };
 
 export type Unit15Content<T = string> = UnitContent<T> & { picture: Unit15Picture<T> };
@@ -866,10 +864,6 @@ const unit15Content: Unit15Content<Bilingual> = {
     nightCaption: b(
       'Buổi tối (夜) trước một quán ăn Trung Quốc (中国料理)',
       'Night (夜) in front of a Chinese restaurant (中国料理)'
-    ),
-    mapLabel: b(
-      'Bản đồ quanh nhà ga, mũi tên N chỉ lên trên. Bể bơi ở trên, cửa hàng bách hóa ở bên phải, nhà hàng ở dưới, khách sạn ở bên trái.',
-      'A map around a station, with the N arrow pointing up. The pool is above, the department store on the right, the restaurant below, the hotel on the left.'
     )
   },
   partA: {
