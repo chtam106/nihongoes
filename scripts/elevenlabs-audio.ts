@@ -22,7 +22,8 @@ import {
   conversationVoices,
   miniDialogueVoices,
   READING_VOICE,
-  voicevoxAudioPath
+  voicevoxAudioPath,
+  voicevoxVoiceOf
 } from '@/constants/voicevox';
 import type { RubyText } from '@/types/course';
 import { parseRubyText } from '@/utils/ruby-text';
@@ -176,7 +177,7 @@ function collectLines(level: string, from: number, to: number): Line[] {
             `Bài ${lesson.number}: ${scene.title}`,
             scene.speakers.find(({ id }) => id === line.speakerId)?.name ?? line.speakerId,
             line.ja,
-            voices.get(line.speakerId)
+            voicevoxVoiceOf(voices.get(line.speakerId) ?? READING_VOICE)
           )
         );
       }),
@@ -192,7 +193,7 @@ function collectLines(level: string, from: number, to: number): Line[] {
                 `Bài ${lesson.number}: mini dialogue`,
                 line.speaker?.name ?? '',
                 line.ja,
-                voices[index]
+                voicevoxVoiceOf(voices[index])
               )
             );
           }

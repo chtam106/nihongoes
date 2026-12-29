@@ -9,7 +9,7 @@ import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-spea
 import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/index.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { playingLineSx } from '@/components/dialogue-play-button';
-import { conversationVoices } from '@/constants/voicevox.ts';
+import { conversationVoices, type SpeechVoice } from '@/constants/voicevox.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
 
 export type ConversationTurn = {
@@ -17,7 +17,7 @@ export type ConversationTurn = {
   speakerName: string;
   color: string;
   /** VOICEVOX voice for this speaker in the scene. */
-  voice?: number;
+  voice?: SpeechVoice;
   lines: ConversationLine[];
 };
 
@@ -70,7 +70,7 @@ type ConversationLineRowProps = {
 
   showTranslation: boolean;
   icon: ReactNode;
-  voice?: number;
+  voice?: SpeechVoice;
   /** The line is being read by the scene's read-all button. */
   playing: boolean;
 };

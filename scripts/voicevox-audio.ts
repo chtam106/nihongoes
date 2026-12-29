@@ -48,7 +48,8 @@ import {
   conversationVoices,
   miniDialogueVoices,
   READING_VOICE,
-  voicevoxAudioPath
+  voicevoxAudioPath,
+  voicevoxVoiceOf
 } from '@/constants/voicevox';
 import { spokenJapanese } from '@/utils/japanese-display';
 import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
@@ -66,7 +67,7 @@ import { encodeM4a, ENCODE_VERSION } from './encode-audio';
 import { addTimepoints } from './timepoints';
 import { collectKanjiN4Speech } from '@/features/kanji-n4/spoken-texts';
 import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
-import { collectSiteWords, siteWordsVoice } from './site-words';
+import { collectSiteSentences, collectSiteWords } from './site-words';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
@@ -381,7 +382,7 @@ function grammarExampleCards(
       'dialogue',
       lessonNumber,
       example,
-      miniDialogueVoices(lines)[lines.indexOf(example)]
+      voicevoxVoiceOf(miniDialogueVoices(lines)[lines.indexOf(example)])
     );
   });
 }
@@ -547,7 +548,7 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
 
     return kinds.has('dialogue')
       ? collect(from, to).sentences.map(({ id, voice, ...sentence }) =>
-          sentenceCard(id, 'dialogue', Number(id.split(':')[0]), sentence, voice)
+          sentenceCard(id, 'dialogue', Number(id.split(':')[0]), sentence, voicevoxVoiceOf(voice))
         )
       : [];
   }
@@ -667,7 +668,7 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
           'conversation',
           lesson.number,
           line,
-          voices.get(line.speakerId) ?? READING_VOICE
+          voicevoxVoiceOf(voices.get(line.speakerId) ?? READING_VOICE)
         )
       );
     });
@@ -889,10 +890,13 @@ function listExpectedPaths() {
   const levels = [...LESSON_LEVELS, 'kanji-n5', 'kanji-n4', 'mock', 'listening'];
   const paths = clipPathsOf(levels);
 
-  // The Google clips (pnpm google:audio). The VOICEVOX clips of the same words stay as fallback.
+  // The Google clips (pnpm google:audio). The VOICEVOX clips of the same texts stay as fallback.
   for (const level of [...LESSON_LEVELS, 'kanji-n5', 'kanji-n4']) {
-    for (const word of collectSiteWords(level)) {
-      paths.add(voicevoxAudioPath(word.siteText, siteWordsVoice(level)));
+    for (const { siteText, voice } of [
+      ...collectSiteWords(level),
+      ...collectSiteSentences(level)
+    ]) {
+      paths.add(voicevoxAudioPath(siteText, voice));
     }
   }
 

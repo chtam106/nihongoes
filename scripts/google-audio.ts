@@ -1,14 +1,16 @@
 /**
- * Makes the clips of course vocab, useful phrases and kanji with Google Cloud Text-to-Speech (WORD_VOICE, KANJI_VOICE). The
- * reading comes from the furigana and is sent as yomigana, so Google cannot misread a kanji.
+ * Makes the clips of course vocab, useful phrases, kanji, example sentences and dialogues with
+ * Google Cloud Text-to-Speech (the Google voices of `src/constants/voicevox.ts`). The reading comes
+ * from the furigana and is sent as yomigana, so Google cannot misread a kanji.
  *
  * Needs `GOOGLE_TTS_API_KEY` in `.env.local`. Run with:
  *   pnpm google:audio --samples                       (a few words in Neural2 and Chirp 3 HD voices)
- *   pnpm google:audio --level n5 --from 1 --to 25     (vocab, useful phrases, reference words, grammar flashcards)
+ *   pnpm google:audio --level n5 --from 1 --to 25     (everything the lessons read aloud)
  *   pnpm google:audio --level kanji:grade-1           (a kanji track: readings + example words)
- *   pnpm google:audio --level kanji-n5 --from 1 --to 20   (the words of the Kanji N5 units)
- *   pnpm google:audio --level kanji-n4 --from 21 --to 50  (the words of the Kanji N4 units)
+ *   pnpm google:audio --level kanji-n5 --from 1 --to 20   (the Kanji N5 units)
+ *   pnpm google:audio --level kanji-n4 --from 21 --to 50  (the Kanji N4 units)
  *   ... --reference                               (a JLPT level: only its reference blocks)
+ *   ... --kinds words | sentences                     (one of the two; both when left out)
  *   ... --limit N, --dry-run                          (first N words; print the words, no request)
  *
  * Clips go next to the others, in `voicevox-out/audio/{voice}/`, and are recorded in the same
@@ -21,7 +23,7 @@ import { voicevoxAudioPath } from '@/constants/voicevox';
 import { yomiganaSsml } from '@/utils/yomigana';
 import { encodeM4a, ENCODE_VERSION } from './encode-audio';
 import { GOOGLE_SAMPLE_VOICES, googleSpeech, googleUsageLine } from './google-tts';
-import { collectSiteWords, hasKanaReading, siteWordsVoice } from './site-words';
+import { collectSiteSentences, collectSiteWords, hasKanaReading } from './site-words';
 
 const rootDir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(rootDir, 'voicevox-out');
@@ -29,7 +31,7 @@ const cachePath = join(outDir, 'cache.json');
 const usagePath = join(outDir, 'google-tts-usage.json');
 
 /** Requests to Google at the same time. */
-const CONCURRENCY = 4;
+const CONCURRENCY = 8;
 /** The cache is large, so it is saved this often and at the end, not after every clip. */
 const CACHE_SAVE_MS = 5000;
 
@@ -113,12 +115,19 @@ async function main() {
 
   const limit = Number(argValue('limit', '0'));
   const level = argValue('level', 'n5');
-  const voice = siteWordsVoice(level);
-  const collected = collectSiteWords(
-    level,
-    Number(argValue('from', '1')),
-    Number(argValue('to', String(Number.MAX_SAFE_INTEGER)))
-  );
+  const from = Number(argValue('from', '1'));
+  const to = Number(argValue('to', String(Number.MAX_SAFE_INTEGER)));
+  const kinds = argValue('kinds', 'words,sentences').split(',');
+  const unknown = kinds.find((kind) => kind !== 'words' && kind !== 'sentences');
+
+  if (unknown !== undefined) {
+    throw new Error(`Unknown kind "${unknown}": use words, sentences`);
+  }
+
+  const collected = [
+    ...(kinds.includes('words') ? collectSiteWords(level, from, to) : []),
+    ...(kinds.includes('sentences') ? collectSiteSentences(level, from, to) : [])
+  ];
   const all = hasFlag('reference') ? collected.filter(({ id }) => /:r\d+\./.test(id)) : collected;
   const words = limit > 0 ? all.slice(0, limit) : all;
   const unreadable = words.filter((word) => !hasKanaReading(word));
@@ -136,7 +145,7 @@ async function main() {
   };
 
   const makeClip = async (word: (typeof words)[number]) => {
-    const path = voicevoxAudioPath(word.siteText, voice);
+    const path = voicevoxAudioPath(word.siteText, word.voice);
 
     if (done.has(path)) {
       return;
@@ -161,7 +170,7 @@ async function main() {
     }
 
     mkdirSync(dirname(outPath), { recursive: true });
-    encodeM4a(await googleSpeech(word.ssml, voice, usagePath), outPath);
+    encodeM4a(await googleSpeech(word.ssml, word.voice, usagePath), outPath);
     cache[cacheKey] = { spoken: word.text };
 
     if (Date.now() - savedAt > CACHE_SAVE_MS) {

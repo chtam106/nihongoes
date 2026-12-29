@@ -7,7 +7,7 @@ import {
   type PointerEvent as ReactPointerEvent,
   type RefObject
 } from 'react';
-import { READING_VOICE, type SpeechVoice } from '@/constants/voicevox.ts';
+import { clipVoices, READING_VOICE, type SpeechVoice } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
@@ -124,8 +124,8 @@ export function resumeSpeech(): boolean {
 
 /**
  * Speaks `text`: the clip in `voice` (a dialogue speaker's voice, WORD_VOICE; else the reading
- * voice) when clips are served, else the browser's Japanese voice. A clip missing in another voice
- * falls back to the reading voice's clip first.
+ * voice) when clips are served, else the browser's Japanese voice. A clip missing in one voice falls
+ * back to the next of `clipVoices` first.
  */
 export function speakJapanese(text: string, voice?: SpeechVoice, options: SpeakOptions = {}): void {
   if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
@@ -138,20 +138,18 @@ export function speakJapanese(text: string, voice?: SpeechVoice, options: SpeakO
   const { onEnd, rate = 1, startAt = 0 } = options;
 
   if (isVoicevoxAudioAvailable()) {
-    const speaker = voice ?? READING_VOICE;
-    const browser = () => speakWithBrowser(text, onEnd, rate);
+    // The jump (`startAt`) is a place in the first clip: another voice reads from the start.
+    const play = ([speaker, ...rest]: SpeechVoice[], from: number) => {
+      if (speaker === undefined) {
+        speakWithBrowser(text, onEnd, rate);
 
-    // A text with no clip yet falls back to the reading voice, then to the browser voice.
-    playVoicevoxAudio(
-      text,
-      speaker,
-      speaker === READING_VOICE
-        ? browser
-        : () => playVoicevoxAudio(text, READING_VOICE, browser, onEnd, rate),
-      onEnd,
-      rate,
-      startAt
-    );
+        return;
+      }
+
+      playVoicevoxAudio(text, speaker, () => play(rest, 0), onEnd, rate, from);
+    };
+
+    play(clipVoices(voice ?? READING_VOICE), startAt);
 
     return;
   }

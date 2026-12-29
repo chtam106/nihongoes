@@ -2,16 +2,20 @@ import { describe, expect, it } from 'vitest';
 import { getCourse } from '@/constants/courses/index.ts';
 import {
   cardVoice,
+  clipVoices,
   conversationVoices,
   KANJI_VOICE,
   miniDialogueVoices,
   READING_VOICE,
+  SENTENCE_VOICE,
   voicevoxAudioPath,
   WORD_VOICE
 } from '@/constants/voicevox.ts';
 import type { CourseLevel, DialogueSpeaker } from '@/types/course.ts';
 
 const LEVELS: CourseLevel[] = ['n5', 'n4'];
+const WOMAN = 'ja-JP-Neural2-B';
+const SECOND_MAN = 'ja-JP-Chirp3-HD-Charon';
 
 describe('miniDialogueVoices', () => {
   const man: DialogueSpeaker = {
@@ -24,11 +28,14 @@ describe('miniDialogueVoices', () => {
   };
 
   it('follows the gender of the speakers, whoever speaks first', () => {
-    expect(miniDialogueVoices([{ speaker: man }, { speaker: woman }])).toEqual([READING_VOICE, 14]);
+    expect(miniDialogueVoices([{ speaker: man }, { speaker: woman }])).toEqual([
+      SENTENCE_VOICE,
+      WOMAN
+    ]);
     expect(miniDialogueVoices([{ speaker: woman }, { speaker: man }, { speaker: woman }])).toEqual([
-      14,
-      READING_VOICE,
-      14
+      WOMAN,
+      SENTENCE_VOICE,
+      WOMAN
     ]);
   });
 
@@ -43,7 +50,7 @@ describe('miniDialogueVoices', () => {
           }
         }
       ])
-    ).toEqual([READING_VOICE, 11]);
+    ).toEqual([SENTENCE_VOICE, SECOND_MAN]);
   });
 
   it('has at least two named speakers in every mini dialogue of the courses', () => {
@@ -71,7 +78,7 @@ describe('miniDialogueVoices', () => {
 });
 
 describe('conversationVoices', () => {
-  it('gives the first man the reading voice, whoever speaks first', () => {
+  it('gives the first man the sentence voice, whoever speaks first', () => {
     const voices = conversationVoices(
       [
         {
@@ -93,7 +100,39 @@ describe('conversationVoices', () => {
       [{ speakerId: 'b' }, { speakerId: 'a' }, { speakerId: 'c' }]
     );
 
-    expect([voices.get('b'), voices.get('a'), voices.get('c')]).toEqual([14, READING_VOICE, 11]);
+    expect([voices.get('b'), voices.get('a'), voices.get('c')]).toEqual([
+      WOMAN,
+      SENTENCE_VOICE,
+      SECOND_MAN
+    ]);
+  });
+
+  it('has a voice of its own for every speaker of a scene', () => {
+    const shared = LEVELS.flatMap((level) =>
+      getCourse(level, 'vi').lessons.flatMap((lesson) =>
+        (lesson.conversation ?? [])
+          .filter(({ speakers, lines }) => {
+            const voices = [...conversationVoices(speakers, lines).values()];
+
+            return new Set(voices).size < voices.length;
+          })
+          .map(({ id }) => `${level}:${id}`)
+      )
+    );
+
+    expect(shared).toEqual([]);
+  });
+});
+
+describe('clipVoices', () => {
+  it('falls back to a VOICEVOX voice of the same gender, then to the reading voice', () => {
+    expect(clipVoices(WOMAN)).toEqual([WOMAN, 14, READING_VOICE]);
+    expect(clipVoices(SECOND_MAN)).toEqual([SECOND_MAN, 11, READING_VOICE]);
+  });
+
+  it('tries no clip twice', () => {
+    expect(clipVoices(SENTENCE_VOICE)).toEqual([SENTENCE_VOICE, READING_VOICE]);
+    expect(clipVoices(READING_VOICE)).toEqual([READING_VOICE]);
   });
 });
 

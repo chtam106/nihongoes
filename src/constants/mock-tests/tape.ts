@@ -10,6 +10,9 @@ import type { DialoguePlayLine } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 
+/** A line of the tape, always in a VOICEVOX voice (MOCK_TEST_VOICES). */
+type TapeLine = DialoguePlayLine & { voice?: number };
+
 /**
  * The tape's voices, the same for every learner like the real recording (the dialogue voice
  * order in the settings does not apply): an announcer, an adult woman and an adult man.
@@ -106,11 +109,7 @@ function responderOf(question: MockQuestion, mondai: MockMondai): string | undef
   return used.size > 0 ? other?.id : mondai.speakers?.find((s) => s.gender === 'female')?.id;
 }
 
-function tapeLine(
-  text: string,
-  speakerId: string | undefined,
-  mondai: MockMondai
-): DialoguePlayLine {
+function tapeLine(text: string, speakerId: string | undefined, mondai: MockMondai): TapeLine {
   return {
     text: formatJapaneseDisplay(rubyPlain(text)),
     voice: mockVoiceOf(speakerId, mondai),
@@ -119,7 +118,7 @@ function tapeLine(
 }
 
 /** Every line read for a listening question, in the order of the real test (the review replays it). */
-export function listeningLines(question: MockQuestion, mondai: MockMondai): DialoguePlayLine[] {
+export function listeningLines(question: MockQuestion, mondai: MockMondai): TapeLine[] {
   const responder = responderOf(question, mondai);
 
   return [
@@ -135,14 +134,14 @@ export function listeningLines(question: MockQuestion, mondai: MockMondai): Dial
 }
 
 /** ポイント理解: the narrator's opening lines (scene and question), after which the reading time falls. */
-function leadingNarratorCount(lines: readonly DialoguePlayLine[]): number {
+function leadingNarratorCount(lines: readonly TapeLine[]): number {
   const index = lines.findIndex((line) => line.speaker !== NARRATOR);
 
   return index === -1 ? 0 : index;
 }
 
 /** A question's lines, with the reading time (ポイント理解) and the answer time placed. */
-function questionTape(question: MockQuestion, mondai: MockMondai): DialoguePlayLine[] {
+function questionTape(question: MockQuestion, mondai: MockMondai): TapeLine[] {
   const lines = listeningLines(question, mondai);
   const readAfter = mondai.kind === 'pointListening' ? leadingNarratorCount(lines) - 1 : -1;
   const answerPause = question.spokenChoices ? SPOKEN_ANSWER_PAUSE_MS : ANSWER_PAUSE_MS;
@@ -165,7 +164,7 @@ function questionTape(question: MockQuestion, mondai: MockMondai): DialoguePlayL
 }
 
 export type ListeningTape = {
-  lines: DialoguePlayLine[];
+  lines: TapeLine[];
   /** Per line, the question it belongs to (`もんだい2 3ばん`), null in an announcement or instruction. */
   labels: (string | null)[];
   /** Per line, what an announcement, instruction or the example's narrator says; undefined on a question's lines. */
@@ -179,10 +178,10 @@ export type ListeningTape = {
  */
 export function listeningTapeLines(section: MockSection, locale: Locale): ListeningTape {
   const starts = mondaiStartNumbers(section);
-  const lines: DialoguePlayLine[] = [];
+  const lines: TapeLine[] = [];
   const labels: (string | null)[] = [];
   const translations: (string | undefined)[] = [];
-  const push = (line: DialoguePlayLine, label: string | null, translation?: string) => {
+  const push = (line: TapeLine, label: string | null, translation?: string) => {
     lines.push(line);
     labels.push(label);
     translations.push(translation);
