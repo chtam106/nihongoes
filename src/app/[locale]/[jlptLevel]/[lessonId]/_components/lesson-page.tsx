@@ -46,7 +46,7 @@ import { MarqueeText } from '@/components/marquee-text';
 import {
   CONVERSATION_PAUSES,
   useDialoguePlayer,
-  usePreloadLinesInView
+  usePreloadLines
 } from '@/utils/dialogue-player.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
@@ -253,8 +253,9 @@ function ConversationSceneBlock({
     speaker
   }));
   const player = useDialoguePlayer(spoken, 1, CONVERSATION_PAUSES);
-  // Every clip of the scene is fetched once its card scrolls into view (per the user's choice).
-  const cardRef = usePreloadLinesInView<HTMLDivElement>(spoken, canSpeak);
+  // Every clip of the scene is fetched together from the first press of play, not when the page
+  // opens (per the user's choice).
+  usePreloadLines(spoken, canSpeak && player.last !== null);
   const playingLine = player.index === null ? undefined : playLines[player.index]?.line;
   const playing = player.status === 'playing';
   const done = player.status === 'idle' && player.last !== null;
@@ -284,7 +285,7 @@ function ConversationSceneBlock({
   );
 
   return (
-    <Stack ref={cardRef} spacing={1}>
+    <Stack spacing={1}>
       {/* The title shares the row with the buttons, the progress bar under them (per the user's
           choice); without reading, the title stands alone. */}
       {!canSpeak && title}

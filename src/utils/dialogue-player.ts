@@ -1,12 +1,6 @@
-import { type RefObject, useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { SpeechVoice } from '@/constants/voicevox.ts';
-import {
-  cancelSpeech,
-  onFirstView,
-  pauseSpeech,
-  resumeSpeech,
-  speakJapanese
-} from '@/utils/speech.ts';
+import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/speech.ts';
 import {
   preloadVoicevoxAudio,
   setVoicevoxPlaybackRate,
@@ -469,31 +463,6 @@ export function usePreloadLines(
       preloadLines(key);
     }
   }, [key, enabled]);
-}
-
-/**
- * Fetches the clip of every line the first time the returned ref's element scrolls into view (a
- * lesson conversation's card, per the user's choice), so a learner who never plays it downloads
- * nothing, and one who does never waits between lines.
- */
-export function usePreloadLinesInView<T extends HTMLElement>(
-  lines: readonly { text: string; voice?: SpeechVoice }[],
-  enabled = true
-): RefObject<T | null> {
-  const ref = useRef<T | null>(null);
-  const key = linesKey(lines);
-
-  useEffect(() => {
-    const element = ref.current;
-
-    if (!element || !enabled) {
-      return;
-    }
-
-    return onFirstView(element, () => preloadLines(key));
-  }, [key, enabled]);
-
-  return ref;
 }
 
 /** The lines as one string, so an effect reruns only when a text or voice changes. */
