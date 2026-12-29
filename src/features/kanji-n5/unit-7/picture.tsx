@@ -52,8 +52,7 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
               width: '100%',
               maxWidth: 340,
               mx: 'auto',
-              px: 2,
-              py: 1.5
+              pr: 2
             }
           ]}
         >
@@ -73,24 +72,16 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
             {
               display: 'grid',
               gridTemplateColumns: 'repeat(3, 1fr)',
-              alignContent: 'center',
               width: '100%',
               maxWidth: 340,
               mx: 'auto',
-              px: 1,
-              py: 1.5
+              pb: 1
             }
           ]}
         >
           {picture.family.map((member, index) => (
             <div key={member.word}>
-              <UnitImage
-                unit={7}
-                name={FAMILY[index]}
-                size={[80, 120]}
-                maxWidth={88}
-                style={{ marginBottom: 4 }}
-              />
+              <UnitImage unit={7} name={FAMILY[index]} size={[80, 120]} />
               <WordUnder {...member} />
             </div>
           ))}
@@ -131,13 +122,7 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
                   py: 0.5
                 }}
               />
-              <UnitImage
-                unit={7}
-                name={id}
-                size={[112, 84]}
-                maxWidth={120}
-                style={{ marginBlock: 8 }}
-              />
+              <UnitImage unit={7} name={id} size={[112, 84]} />
               {meaning}
             </SpeakingBox>
           ))}
