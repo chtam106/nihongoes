@@ -103,7 +103,7 @@ export const unit15Strokes: Record<string, readonly string[]> = {
     'M73,10H95V32',
     'M75,20H95',
     'M73,31H95',
-    'M55,42C51,52 45,61 38,69',
+    'M55,42C52,51 47,59 41,66',
     'M49,55V99',
     'M77,42L72,53',
     'M49,54H97',

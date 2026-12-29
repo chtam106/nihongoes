@@ -706,6 +706,22 @@ const readingQuiz = [
     }
   },
   {
+    ja: '{家|か}{族|ぞく}は__日曜日__に{来|き}ます。',
+    meaning: {
+      vi: 'Gia đình tôi đến vào chủ nhật.',
+      en: 'My family is coming on Sunday.'
+    },
+    choices: ['ひようび', 'げつようび', 'にちようび'],
+    answer: 'にちようび',
+    word: {
+      word: '{日|にち}{曜|よう}{日|び}',
+      meaning: {
+        vi: 'chủ nhật',
+        en: 'Sunday'
+      }
+    }
+  },
+  {
     ja: '__中川__さんと{美|び}{術|じゅつ}{館|かん}へ{行|い}きました。',
     meaning: {
       vi: 'Tôi đã đi bảo tàng mỹ thuật với chị Nakagawa.',

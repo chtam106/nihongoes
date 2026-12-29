@@ -80,7 +80,7 @@ export const unit13Strokes: Record<string, readonly string[]> = {
     'M11,61H98',
     'M23,71C21,81 17,88 12,94',
     'M38,69V87q0,9 9,9H70q9,0 10,-12',
-    'M53,65L62,77',
+    'M54,69L63,81',
     'M84,68L97,83'
   ],
   重: [

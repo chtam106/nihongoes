@@ -217,7 +217,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     {
       ja: '{国|くに}の{友|とも}{達|だち}に__{手|て}{紙|がみ}__を{書|か}きました。{子|こ}どもの__{写|しゃ}{真|しん}__も{送|おく}りました。',
       meaning: b(
-        'Tôi đã viết thư cho một người bạn ở quê. Tôi cũng đã gửi ảnh của con tôi.',
+        'Tôi đã viết thư cho một người bạn ở quê. Tôi còn gửi cả ảnh của con tôi nữa.',
         'I wrote a letter to a friend back home. I also sent a photo of my child.'
       )
     }
@@ -487,8 +487,8 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.paper
   },
   {
-    ja: 'ワンさんは__日本語__が{上手|じょうず}です。',
-    meaning: b('Anh Wang giỏi tiếng Nhật.', 'Mr. Wang is good at Japanese.'),
+    ja: 'わたしは__日本語__の{辞|じ}{書|しょ}を{買|か}いました。',
+    meaning: b('Tôi đã mua một cuốn từ điển tiếng Nhật.', 'I bought a Japanese dictionary.'),
     choices: ['にほんご', 'にほんわ', 'にちほんご'],
     answer: 'にほんご',
     word: words.japanese

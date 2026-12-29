@@ -371,12 +371,7 @@ const groupsB: WordGroup<Bilingual>[] = [
   {
     title: b('Hoa', 'Flowers'),
     words: [words.flower, words.redFlower],
-    notes: [
-      b(
-        'Chữ 花 có ⺾ (cây cỏ) ở trên, như 茶 và 英 (Bài 10).',
-        '花 has ⺾ (plants) on top, like 茶 and 英 (Unit 10).'
-      )
-    ]
+    notes: [b('Phần ⺾ ở trên chữ 花 chỉ cây cỏ.', 'The part ⺾ on top of 花 stands for plants.')]
   },
   {
     title: b('Chữ 外, cách đọc mới', 'A new reading of 外'),
@@ -490,7 +485,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     },
     {
       speaker: person('鈴木'),
-      ja: 'ええ、{５|ご}{人|にん}います。みんな{親|しん}{切|せつ}です。',
+      ja: 'ええ、{５|ご}{人|にん}います。みんな__{親|しん}{切|せつ}__です。',
       meaning: b(
         'Có, có 5 người. Mọi người đều tốt bụng.',
         'Yes, there are five. They are all kind.'
@@ -545,13 +540,13 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     )
   },
   {
-    ja: '{姉|あね}は{学|がっ}{校|こう}で{働|はたら}いています。{毎|まい}{日|にち}、{学|がく}{生|せい}に{中|ちゅう}{国|ごく}{語|ご}を（　　）。',
-    choices: ['習っています', '借りています', '教えています'],
+    ja: 'あの{先|せん}{生|せい}は{毎|まい}{日|にち}、{学|がく}{生|せい}に{中|ちゅう}{国|ごく}{語|ご}を（　　）。',
+    choices: ['勉強しています', '借りています', '教えています'],
     answer: '教えています',
     word: w('{教|おし}えています', 'đang dạy, làm nghề dạy học', 'is teaching, teaches (as a job)'),
     why: b(
-      'Chị gái tôi làm việc ở trường học. Ngày nào chị ấy cũng dạy tiếng Trung Quốc cho học sinh.',
-      'My older sister works at a school. She teaches Chinese to students every day.'
+      'Giáo viên kia ngày nào cũng dạy tiếng Trung Quốc cho học sinh.',
+      'That teacher teaches Chinese to students every day.'
     )
   },
   {

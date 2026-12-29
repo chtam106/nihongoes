@@ -416,9 +416,9 @@ const usageB: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '__{朝|あさ}ごはん__はいつもうちで__{食|た}べます__。__{昼|ひる}ごはん__は{会|かい}{社|しゃ}の{近|ちか}くの{店|みせ}で__{食|た}べます__。',
+      ja: 'いつもうちで__{朝|あさ}ごはん__を__{食|た}べます__。{会|かい}{社|しゃ}の{近|ちか}くの{店|みせ}で__{昼|ひる}ごはん__を__{食|た}べます__。',
       meaning: b(
-        'Bữa sáng tôi luôn ăn ở nhà. Bữa trưa tôi ăn ở một quán gần công ty.',
+        'Tôi luôn ăn sáng ở nhà. Tôi ăn trưa ở một quán gần công ty.',
         'I always eat breakfast at home. I eat lunch at a place near the office.'
       )
     }
