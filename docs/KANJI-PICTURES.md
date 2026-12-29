@@ -1,11 +1,11 @@
 # Hình của Kanji N5 và N4
 
-Mỗi hình là một file PNG, mỗi unit một thư mục: Kanji N5 ở `public/kanji-n5/`, Kanji N4 ở `public/kanji-n4/`, chân dung người nói chuyện dùng chung ở `public/people/`. Muốn đổi hình nào, chép đè đúng file đó, giữ nguyên tên. Hình đang có là hình tạm.
+Mỗi hình là một file PNG (riêng `unit-9/buy.jpg` và `unit-12/handmade.jpg` là JPEG), mỗi unit một thư mục: Kanji N5 ở `public/kanji-n5/`, Kanji N4 ở `public/kanji-n4/`, chân dung người nói chuyện dùng chung ở `public/people/`. Muốn đổi hình nào, chép đè đúng file đó, giữ nguyên tên. Hình đang có là hình tạm.
 
 ## Yêu cầu chung cho mọi hình
 
 - Mỗi hình có một tỉ lệ cố định, ghi ở cột "Tỉ lệ". Cả dự án chỉ dùng 1:1, 16:9, 9:16, 3:2, 2:3, 3:4, 4:3 (`.claude/rules/images.md`). Cỡ hiện trên trang do mã quyết định, không theo file: file độ phân giải cao hơn chỉ làm hình nét hơn, không làm hình to ra.
-- File mới chỉ cần đúng tỉ lệ, bao nhiêu pixel cũng được, dưới 400 KB. Nên rộng từ 1280 px cho cảnh, từ 576 px cho đồ vật. Công cụ vẽ không ra đúng tỉ lệ thì cắt, không kéo giãn.
+- File mới chỉ cần đúng tỉ lệ, bao nhiêu pixel cũng được, dưới 1 MB. Nên rộng từ 1280 px cho cảnh, từ 576 px cho đồ vật. Công cụ vẽ không ra đúng tỉ lệ thì cắt, không kéo giãn.
 - Cả bộ cùng một phong cách anime Nhật hiện đại, tươi tắn, màu trong sáng, không giống ảnh chụp. Không vẽ mặt lên đồ vật và cảnh vật. Không chữ thừa, không watermark.
 - Hình hiện nhỏ trên điện thoại, nên vẽ ít chi tiết, vật chính to và nằm giữa.
 - Chữ Nhật ghi trong bảng phải đúng từng nét. Công cụ hay viết sai kanji: soát kỹ, sai thì vẽ lại.
@@ -101,7 +101,7 @@ Mỗi hình là một file PNG, mỗi unit một thư mục: Kanji N5 ở `publi
 | `listen.png`  | 3:2   | nghe nhạc bằng tai nghe     |
 | `write.png`   | 3:2   | viết thư bằng bút           |
 | `meet.png`    | 3:2   | hai người gặp nhau          |
-| `buy.png`     | 3:2   | mua bánh mì, có tiền        |
+| `buy.jpg`     | 3:2   | mua bánh mì, có tiền        |
 | `go-home.png` | 3:2   | đi về nhà buổi tối          |
 | `phone.png`   | 3:2   | nói chuyện điện thoại       |
 | `watch.png`   | 3:2   | cái ti vi đang bật          |
@@ -140,7 +140,7 @@ Mỗi hình là một file PNG, mỗi unit một thư mục: Kanji N5 ở `publi
 | `wait.png`        | 3:2   | biển お待ちください        |
 | `sold-out.png`    | 3:2   | máy bán nước, đèn 売り切れ |
 | `in-use.png`      | 3:2   | cửa có biển 使用中         |
-| `handmade.png`    | 3:2   | bánh mì, biển 手作り       |
+| `handmade.jpg`    | 3:2   | bánh mì, biển 手作り       |
 
 ## Kanji N5, unit 13: `public/kanji-n5/unit-13/`
 

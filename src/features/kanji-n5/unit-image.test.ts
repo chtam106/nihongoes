@@ -1,9 +1,9 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { readPicture } from './picture-size.ts';
 
 const PUBLIC = join(process.cwd(), 'public');
-const PNG_SIGNATURE = '89504e470d0a1a0a';
 
 const files = ['people', 'kanji-n5', 'kanji-n4'].flatMap((series) =>
   readdirSync(join(PUBLIC, series), { recursive: true })
@@ -21,7 +21,7 @@ const frames = new Map<string, string>(
     .flatMap((section) => {
       const folder = /`public\/(people|kanji-n\d\/[\w-]+)\/`/.exec(section)?.[1];
 
-      return [...section.matchAll(/^\| `([\w-]+\.png)`\s*\| (\d+:\d+)/gm)].map(
+      return [...section.matchAll(/^\| `([\w-]+\.(?:png|jpg))`\s*\| (\d+:\d+)/gm)].map(
         ([, file, shape]) => [`${folder}/${file}`, shape]
       );
     })
@@ -33,16 +33,18 @@ describe('pictures of the Kanji N5 and N4 units', () => {
   });
 
   // Any resolution will do: the size on the page is set in the code.
-  it.each(files)('%s is a light PNG with the shape of its frame', (file) => {
+  it.each(files)('%s is a light picture with the shape of its frame', (file) => {
     const data = readFileSync(join(PUBLIC, file));
 
-    expect(file).toMatch(/\.png$/);
-    expect(data.subarray(0, 8).toString('hex')).toBe(PNG_SIGNATURE);
-    expect(data.length).toBeLessThan(400 * 1024);
+    const picture = readPicture(data);
+
+    // A JPEG saved under a `.png` name is a mistake, and the other way round.
+    expect(file.split('.').at(-1)).toBe(picture.extension);
+    expect(data.length).toBeLessThan(1024 * 1024);
 
     const frame = frames.get(file) ?? '';
     const [width, height] = frame.split(':').map(Number);
-    const shape = data.readUInt32BE(16) / data.readUInt32BE(20);
+    const shape = picture.width / picture.height;
 
     expect(SHAPES).toContain(frame);
     expect(Math.abs((shape * height) / width - 1)).toBeLessThan(0.02);
