@@ -98,7 +98,6 @@ function UsageBlock({ lines }: UsageBlockProps) {
     >
       <Stack spacing={1.5}>
         {lines.map(({ speaker, ja, meaning }, index) => {
-          const hasRuby = ja.replace(/__.+?__/g, '').includes('{') || showReading;
           const japanese = (
             <SpeakableSurface
               text={spoken[index]}
@@ -135,7 +134,6 @@ function UsageBlock({ lines }: UsageBlockProps) {
                         DIALOGUE_SPEAKER_COLORS[speaker.name === lines[0].speaker?.name ? 0 : 1]
                       }
                       label={speaker.name}
-                      hasRuby={hasRuby}
                     />
                   }
                   japanese={japanese}

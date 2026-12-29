@@ -3,11 +3,6 @@ import { Box, type SxProps, type Theme } from '@mui/material';
 import { SpeakerIconSpacer } from '@/components/dialogue-speaker-icon';
 import { DIALOGUE_FURIGANA_BAND_EM } from '@/components/dialogue-line-layout/metrics.ts';
 
-export {
-  DIALOGUE_FURIGANA_BAND_EM,
-  DIALOGUE_RUBY_BAND_EM
-} from '@/components/dialogue-line-layout/metrics.ts';
-
 type DialogueLineLayoutProps = {
   icon: ReactNode;
   japanese: ReactNode;
@@ -40,10 +35,8 @@ export function DialogueLineLayout({
         sx={{
           display: 'flex',
           gap: 1,
-          alignItems: {
-            xs: 'flex-start',
-            md: 'flex-end'
-          }
+          // The first line of the text, furigana or not: a long sentence wraps under it.
+          alignItems: 'baseline'
         }}
       >
         {icon}

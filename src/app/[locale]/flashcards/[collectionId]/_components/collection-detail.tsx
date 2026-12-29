@@ -70,8 +70,10 @@ type CollectionStudyProps = {
 function CollectionStudy({ collectionId }: CollectionStudyProps) {
   const { t } = useTranslation();
   const searchParams = useSearchParams();
+  // A link from outside the list (a lesson's Flashcards button) names no tab.
   const listTab =
-    parseFlashcardsListTabParam(searchParams.get(FLASHCARDS_RETURN_TAB_QUERY)) ?? 'mine';
+    parseFlashcardsListTabParam(searchParams.get(FLASHCARDS_RETURN_TAB_QUERY)) ??
+    (isDefaultCollectionId(collectionId) ? 'default' : 'mine');
   const { collections } = useFlashcardCollections();
   const resolveCards = useFlashcardResolver();
   const [front, setFront] = usePersistentState<FlashcardFront>(

@@ -11,7 +11,7 @@ paths:
 ## Pages (`src/features/course/`) — generic, take a `level: CourseLevel` prop
 
 - `course-page.tsx` – course overview (lesson list, from course data).
-- `lesson-page.tsx` – lesson detail (vocab + grammar with `SpeakButton`s) and CTAs to practice: vocabulary, grammar, sentence writing and reading (only if `lessonHasReading`). Lessons have no kanji writing practice (removed per the user's choice, old `/:level/:lessonId/writing` links redirect to the lesson): do not add it back, writing lives in the Kanji section only.
+- `lesson-page.tsx` – lesson detail (vocab + grammar with `SpeakButton`s) and CTAs to practice: vocabulary, grammar, sentence writing, reading (only if `lessonHasReading`), and last Flashcards, which opens the lesson's built-in collection (`lessonCollectionId`). This panel near the foot is the only way in: no practice links after Mẫu câu or Ngữ pháp (per the user's choice). Lessons have no kanji writing practice (removed per the user's choice, old `/:level/:lessonId/writing` links redirect to the lesson): do not add it back, writing lives in the Kanji section only.
 - `exercise-page.tsx` + `course-quiz.ts` – mixed quiz (`ChoiceQuestion` + particle-cloze `InputQuestion`); the builder takes the whole `Course` for distractor pools.
 - `reading-page.tsx` – reading comprehension: shows **all** passages (per-line `SpeakButton`, show/hide translation toggle), then steps through multiple-choice questions from every passage; reuses `ResultScreen`.
 - `shared.tsx` – `LessonNotFound`, `ResultScreen` (both take `level`).

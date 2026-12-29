@@ -15,11 +15,13 @@ import ImportContactsOutlinedIcon from '@mui/icons-material/ImportContactsOutlin
 import LibraryBooksOutlinedIcon from '@mui/icons-material/LibraryBooksOutlined';
 import { ReferenceBlockView } from '@/components/reference-block';
 import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
+import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
 import {
   vocabularyPath,
   coursePath,
+  flashcardCollectionPath,
   getCourse,
   getLesson,
   lessonGrammarPath,
@@ -54,7 +56,11 @@ import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { VocabCardGrid } from '@/components/vocab-card-grid';
 import { KanjiGlossProvider, WordKanjiGlossList } from '@/components/kanji-gloss';
 import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
-import { flashcardCardId, type DefaultCollection } from '@/constants/flashcards/collections.ts';
+import {
+  flashcardCardId,
+  lessonCollectionId,
+  type DefaultCollection
+} from '@/constants/flashcards/collections.ts';
 import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { elevatedSurfaceSx, tonalSurfaceSx } from '@/theme/surfaces.ts';
@@ -448,7 +454,13 @@ function PracticePanel({ level, lesson }: PracticePanelProps) {
             label: t('course.startReading')
           }
         ]
-      : [])
+      : []),
+    {
+      key: 'flashcards',
+      to: flashcardCollectionPath(lessonCollectionId(level, lesson.id)),
+      icon: <StyleOutlinedIcon />,
+      label: t('flashcards.title')
+    }
   ];
 
   return (

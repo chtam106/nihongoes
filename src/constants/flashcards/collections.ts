@@ -376,6 +376,11 @@ export function flashcardCardId(level: CourseLevel, lessonNumber: number, word: 
   return `${level}:${lessonNumber}:${halfwidthDigits(rubyPlain(word)).replace(/\s+/g, '')}`;
 }
 
+/** The built-in collection of one lesson's words and phrases (`default-n5-lesson-1`). */
+export function lessonCollectionId(level: CourseLevel, lessonId: string) {
+  return `default-${level}-${lessonId}`;
+}
+
 /** A radical's variant form inside other kanji (`radical:9:亻`), its own card. */
 export function radicalVariantCardId(radicalNumber: number, glyph: string) {
   return `radical:${radicalNumber}:${glyph}`;

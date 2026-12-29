@@ -226,11 +226,7 @@ export const TranscriptLine = memo(function TranscriptLine({
         icon={
           <>
             {showIcon && (
-              <SpeakerIconColumn
-                color={color}
-                label={speaker ? rubyPlain(speaker.name) : ''}
-                hasRuby={hasRuby}
-              />
+              <SpeakerIconColumn color={color} label={speaker ? rubyPlain(speaker.name) : ''} />
             )}
             {!showIcon && <SpeakerIconSpacer />}
           </>
