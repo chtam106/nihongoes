@@ -366,11 +366,11 @@ function FlashcardsView({ tabFromUrl }: FlashcardsViewProps) {
       return;
     }
 
-    router.replace(pathInLocale(flashcardsListPath('mine'), 'vi'), { scroll: false });
-  }, [router, tabFromUrl]);
+    router.replace(pathInLocale(flashcardsListPath('mine'), locale), { scroll: false });
+  }, [locale, router, tabFromUrl]);
 
   const handleListTabChange = (_event: SyntheticEvent, value: FlashcardsListTab) => {
-    router.replace(pathInLocale(flashcardsListPath(value), 'vi'), { scroll: false });
+    router.replace(pathInLocale(flashcardsListPath(value), locale), { scroll: false });
   };
   const [draft, setDraft] = useState('');
   const [createOpen, setCreateOpen] = useState(false);
