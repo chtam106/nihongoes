@@ -403,6 +403,16 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     why: b('Xin chỉ cho tôi đường đến ngân hàng.', 'Please tell me the way to the bank.')
   },
   {
+    ja: 'たばこは（　　）に{悪|わる}いです。',
+    choices: ['食堂', '体', '夏'],
+    answer: '体',
+    word: words.unhealthy,
+    why: b(
+      'Thuốc lá hại sức khỏe. "Hại sức khỏe" là 体に悪い.',
+      'Smoking is bad for your health. "Bad for your health" is 体に悪い.'
+    )
+  },
+  {
     ja: '{駅|えき}でバスに（　　）。',
     choices: ['運転します', '持ちます', '乗ります'],
     answer: '乗ります',
@@ -461,8 +471,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     word: words.illness
   },
   {
-    ja: 'わたしは{毎|まい}{朝|あさ}バスを__運転します__。',
-    meaning: b('Mỗi sáng tôi lái xe buýt.', 'I drive a bus every morning.'),
+    ja: '{兄|あに}は{毎|まい}{朝|あさ}バスを__運転します__。',
+    meaning: b(
+      'Mỗi sáng anh trai tôi lái xe buýt.',
+      'My older brother drives a bus every morning.'
+    ),
     choices: ['うんどうします', 'うんてんします', 'かいてんします'],
     answer: 'うんてんします',
     word: words.drive

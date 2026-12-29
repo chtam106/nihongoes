@@ -231,8 +231,8 @@ const groupsB: WordGroup<Bilingual>[] = [
     words: [words.byOneself],
     notes: [
       b(
-        'Hai chữ cũ: 自 trong 自転車 (Bài 5) và 分 (Bài 4). Ở đây 分 đọc là ぶん, không phải ふん.',
-        'Two kanji you know: 自 from 自転車 (Unit 5) and 分 (Unit 4). Here 分 is read ぶん, not ふん.'
+        'Hai chữ cũ: 自 trong 自転車 (Bài 5) và 分 (Bài 4). Ở đây 分 đọc là ぶん như trong 半分, không phải ふん.',
+        'Two kanji you know: 自 from 自転車 (Unit 5) and 分 (Unit 4). Here 分 is read ぶん, as in 半分, not ふん.'
       )
     ]
   }

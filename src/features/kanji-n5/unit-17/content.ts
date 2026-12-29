@@ -859,7 +859,7 @@ const unit17Content: Unit17Content<Bilingual> = {
         meaning: b('nhà ga', 'station')
       }
     ],
-    mapCaption: b('Bản đồ một thị trấn', 'The map of a town'),
+    mapCaption: b('Bản đồ một thị trấn', 'A map of a town'),
     mapNote: b(
       'Tìm trên bản đồ: 銀行 (ngân hàng), 図書館 (thư viện), 映画館 (rạp chiếu phim), 駅 (nhà ga, Bài 5). Người đứng trước ngôi nhà nói: 「この町に住んでいます。」 (Tôi sống ở thị trấn này.)',
       'Find on the map: 銀行 (bank), 図書館 (library), 映画館 (movie theater) and 駅 (station, Unit 5). The person in front of the house says 「この町に住んでいます。」 (I live in this town.)'

@@ -333,10 +333,10 @@ const usageA: UsageLine<Bilingual>[][] = [
   ],
   [
     {
-      ja: '{山|やま}{川|かわ}さんは__{銀|ぎん}{行|こう}{員|いん}__です。{月|げつ}{曜|よう}{日|び}から{金|きん}{曜|よう}{日|び}まで{働|はたら}きます。',
+      ja: '{山|やま}{川|かわ}さんは__{銀|ぎん}{行|こう}{員|いん}__です。{９時|くじ}から{５|ご}{時|じ}まで{働|はたら}きます。',
       meaning: b(
-        'Anh Yamakawa là nhân viên ngân hàng. Anh ấy làm việc từ thứ hai đến thứ sáu.',
-        'Mr. Yamakawa is a bank employee. He works from Monday to Friday.'
+        'Anh Yamakawa là nhân viên ngân hàng. Anh ấy làm việc từ 9 giờ đến 5 giờ.',
+        'Mr. Yamakawa is a bank employee. He works from 9 to 5.'
       )
     }
   ],
