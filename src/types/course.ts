@@ -202,7 +202,7 @@ export type ConversationSpeaker = {
   id: string;
   /** Display name in Japanese (e.g. アレックス). */
   name: string;
-  /** Picks the VOICEVOX voice for the speaker's lines (`conversationVoices`). */
+  /** Picks the voice for the speaker's lines (`conversationVoices`). */
   gender: Gender;
 };
 

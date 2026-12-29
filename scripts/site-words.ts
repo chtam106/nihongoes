@@ -1,14 +1,25 @@
-/** What the site reads in a Google voice: course vocab, useful phrases, reference words, kanji, grammar flashcards. */
+/**
+ * What the site reads in a Google voice: course vocab, useful phrases, reference words, kanji and
+ * grammar flashcards (`collectSiteWords`), example sentences and dialogues (`collectSiteSentences`).
+ */
 import { getCourse, isCourseLevel } from '@/constants/courses';
-import { GOOGLE_GRAMMAR_LEVELS, KANJI_VOICE, WORD_VOICE } from '@/constants/voicevox';
+import {
+  conversationVoices,
+  GOOGLE_GRAMMAR_LEVELS,
+  KANJI_VOICE,
+  miniDialogueVoices,
+  SENTENCE_VOICE,
+  WORD_VOICE,
+  type GoogleVoice
+} from '@/constants/voicevox';
 import { collectKanjiN4Speech } from '@/features/kanji-n4/spoken-texts';
 import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
 import { kanjiTracksIn } from '@/constants/kanji/tracks';
 import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
 import { spokenJapanese } from '@/utils/japanese-display';
-import { parseRubyText, rubyPlain, vocabKana, type RubyText } from '@/utils/ruby-text';
+import { rubyPlain, vocabKana, type RubyText } from '@/utils/ruby-text';
 import { phraseSsml, wordYomigana, yomiganaSsml } from '@/utils/yomigana';
-import type { ReferenceBlock, VocabItem } from '@/types/course';
+import type { GrammarExample, ReferenceBlock, VocabItem } from '@/types/course';
 
 export type SiteWord = {
   id: string;
@@ -20,7 +31,20 @@ export type SiteWord = {
   siteText: string;
   /** What Google is sent. */
   ssml: string;
+  voice: GoogleVoice;
 };
+
+/** A sentence with furigana, read by `voice`. */
+function sentence(id: string, ja: RubyText, voice: GoogleVoice): SiteWord {
+  return {
+    id,
+    text: spokenJapanese(rubyPlain(ja)),
+    reading: sentenceReading(ja),
+    siteText: rubyPlain(ja),
+    ssml: phraseSsml(ja),
+    voice
+  };
+}
 
 function courseWord(id: string, item: VocabItem): SiteWord {
   const { text } = engineWord(item);
@@ -31,7 +55,8 @@ function courseWord(id: string, item: VocabItem): SiteWord {
     text,
     reading,
     siteText: item.speech ?? vocabKana(item),
-    ssml: yomiganaSsml(text, wordYomigana(reading))
+    ssml: yomiganaSsml(text, wordYomigana(reading)),
+    voice: WORD_VOICE
   };
 }
 
@@ -40,7 +65,8 @@ const kanjiWord = (id: string, text: string, reading: string): SiteWord => ({
   text,
   reading,
   siteText: reading,
-  ssml: yomiganaSsml(text, wordYomigana(reading))
+  ssml: yomiganaSsml(text, wordYomigana(reading)),
+  voice: KANJI_VOICE
 });
 
 /** What a reference block reads aloud: its words, the phrases of a list, the cells of a table. */
@@ -52,7 +78,8 @@ function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
     siteText: speech ?? rubyPlain(ja),
     ssml: speech
       ? yomiganaSsml(spokenJapanese(rubyPlain(ja)), wordYomigana(speech))
-      : phraseSsml(ja)
+      : phraseSsml(ja),
+    voice: WORD_VOICE
   });
 
   if (block.kind === 'vocab') {
@@ -75,10 +102,6 @@ function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
 
   return [];
 }
-
-/** The Google voice of a level's words. */
-export const siteWordsVoice = (level: string): typeof WORD_VOICE =>
-  level.startsWith('kanji:') ? KANJI_VOICE : WORD_VOICE;
 
 /** `level`: n5, n4, `kanji-n5` / `kanji-n4` (their units) or a kanji track (`kanji:grade-1`). */
 export function collectSiteWords(
@@ -109,17 +132,9 @@ export function collectSiteWords(
         ),
         ...(GOOGLE_GRAMMAR_LEVELS.includes(level) ? lesson.grammar : []).flatMap(
           (point, pointIndex) =>
-            (point.flashcardSentences ?? []).map(({ ja }, index) => {
-              const { text } = parseRubyText(ja);
-
-              return {
-                id: `${lesson.number}:g${pointIndex}.${index}`,
-                text,
-                reading: sentenceReading(ja),
-                siteText: text,
-                ssml: phraseSsml(ja)
-              };
-            })
+            (point.flashcardSentences ?? []).map(({ ja }, index) =>
+              sentence(`${lesson.number}:g${pointIndex}.${index}`, ja, WORD_VOICE)
+            )
         )
       ]);
   }
@@ -139,7 +154,8 @@ export function collectSiteWords(
         // A particle は / へ stays as written; a word is sent whole, so its accent is right.
         ssml: !/[はへ]/.test(ja.replace(/\{[^}]*\}/g, ''))
           ? yomiganaSsml(text, wordYomigana(siteText))
-          : phraseSsml(ja)
+          : phraseSsml(ja),
+        voice: WORD_VOICE
       };
     });
   }
@@ -167,3 +183,66 @@ export function collectSiteWords(
 
 /** False when the furigana leaves a digit or a Latin letter, so Google cannot be told the reading. */
 export const hasKanaReading = (word: SiteWord) => isKanaText(word.reading);
+
+/** The examples of a grammar point: each alone in SENTENCE_VOICE, a mini dialogue in its speakers' voices. */
+function exampleSentences(id: string, examples: readonly GrammarExample[]): SiteWord[] {
+  return examples.map((example, index) => {
+    const lines = examples.filter(
+      ({ dialogueGroup }) => dialogueGroup && dialogueGroup === example.dialogueGroup
+    );
+
+    return sentence(
+      `${id}${index}`,
+      example.ja,
+      example.dialogueGroup ? miniDialogueVoices(lines)[lines.indexOf(example)] : SENTENCE_VOICE
+    );
+  });
+}
+
+/** The example sentences, conjugation tables and dialogues of a level (none on a kanji track). */
+export function collectSiteSentences(
+  level: string,
+  from = 1,
+  to = Number.MAX_SAFE_INTEGER
+): SiteWord[] {
+  if (level === 'kanji-n5' || level === 'kanji-n4') {
+    const collect = level === 'kanji-n5' ? collectKanjiN5Speech : collectKanjiN4Speech;
+
+    return collect(from, to).sentences.map(({ id, ja, voice }) => sentence(id, ja, voice));
+  }
+
+  if (!isCourseLevel(level)) {
+    return [];
+  }
+
+  return getCourse(level, 'vi')
+    .lessons.filter(({ number }) => number >= from && number <= to)
+    .flatMap((lesson) => [
+      ...lesson.grammar.flatMap((point, pointIndex) => {
+        const id = `${lesson.number}:g${pointIndex}`;
+
+        return [
+          ...exampleSentences(`${id}:e`, point.examples),
+          ...exampleSentences(`${id}:a`, point.answers?.examples ?? []),
+          ...(point.formTables ?? []).flatMap((table, tableIndex) =>
+            table.rows.flatMap((row, rowIndex) =>
+              [row.polite, row.plain].map((cell, cellIndex) =>
+                sentence(`${id}:t${tableIndex}.${rowIndex}.${cellIndex}`, cell.ja, SENTENCE_VOICE)
+              )
+            )
+          )
+        ];
+      }),
+      ...(lesson.conversation ?? []).flatMap((scene) => {
+        const voices = conversationVoices(scene.speakers, scene.lines);
+
+        return scene.lines.map((line, index) =>
+          sentence(
+            `${lesson.number}:${scene.id}:${index}`,
+            line.ja,
+            voices.get(line.speakerId) ?? SENTENCE_VOICE
+          )
+        );
+      })
+    ]);
+}

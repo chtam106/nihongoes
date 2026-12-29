@@ -19,8 +19,8 @@ export const VOICEVOX_AUDIO_BASE_URL = (process.env.NEXT_PUBLIC_VOICEVOX_AUDIO_U
 );
 
 /**
- * The VOICEVOX voice of plain examples and everything else that is not a dialogue line:
- * 剣崎雌雄 (per the user's choice).
+ * The VOICEVOX voice of what no Google voice reads, and the last clip tried before the browser
+ * voice: 剣崎雌雄 (per the user's choice).
  */
 export const READING_VOICE = 21;
 
@@ -34,8 +34,45 @@ export const WORD_VOICE = 'ja-JP-Neural2-C';
 /** The voice of kanji and their example words. */
 export const KANJI_VOICE = WORD_VOICE;
 
+/** The voice of plain example sentences and conjugation tables: the main man of the dialogues. */
+export const SENTENCE_VOICE = WORD_VOICE;
+
+/**
+ * The voices of dialogue speakers, the same for every learner (per the user's choice): the first
+ * woman to speak gets the first female voice, the second the next one, men the same. No scene has
+ * more than three women or two men (`voicevox.test.ts`).
+ */
+const DIALOGUE_VOICES = {
+  female: ['ja-JP-Neural2-B', 'ja-JP-Chirp3-HD-Kore', 'ja-JP-Chirp3-HD-Aoede'],
+  male: [SENTENCE_VOICE, 'ja-JP-Chirp3-HD-Charon']
+} as const satisfies Record<Gender, readonly string[]>;
+
+/** A Google Cloud Text-to-Speech voice. */
+export type GoogleVoice = (typeof DIALOGUE_VOICES)[Gender][number];
+
 /** Who reads a clip: a VOICEVOX speaker id, or a Google voice. */
-export type SpeechVoice = number | typeof WORD_VOICE;
+export type SpeechVoice = number | GoogleVoice;
+
+/**
+ * The VOICEVOX voice heard while a Google clip is missing, a woman for a woman and a man for a man:
+ * 冥鳴ひまり, No.7 アナウンス, 春日部つむぎ; 剣崎雌雄, 玄野武宏.
+ */
+const VOICEVOX_STAND_INS: Record<GoogleVoice, number> = {
+  'ja-JP-Neural2-B': 14,
+  'ja-JP-Chirp3-HD-Kore': 30,
+  'ja-JP-Chirp3-HD-Aoede': 8,
+  'ja-JP-Neural2-C': READING_VOICE,
+  'ja-JP-Chirp3-HD-Charon': 11
+};
+
+/** The VOICEVOX voice that reads a line of `voice`. */
+export const voicevoxVoiceOf = (voice: SpeechVoice): number =>
+  typeof voice === 'number' ? voice : VOICEVOX_STAND_INS[voice];
+
+/** The voices whose clip is tried for a text, in order, before the browser's own voice. */
+export const clipVoices = (voice: SpeechVoice): SpeechVoice[] => [
+  ...new Set([voice, voicevoxVoiceOf(voice), READING_VOICE])
+];
 
 /** The levels whose grammar flashcards are read in WORD_VOICE. */
 export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5', 'n4'];
@@ -58,16 +95,6 @@ export function cardVoice({ id, type, grammar }: SpokenCard): SpeechVoice {
 
   return type === 'vocab' || type === 'phrase' ? WORD_VOICE : READING_VOICE;
 }
-
-/**
- * The voices of dialogue speakers, the same for every learner: the first woman to speak gets the
- * first female voice, the second the next one, men the same. 冥鳴ひまり, No.7 アナウンス, 春日部つむぎ,
- * もち子さん; 剣崎雌雄 (the reading voice first, per the user's choice), 玄野武宏, 青山龍星, 麒ヶ島宗麟.
- */
-const DIALOGUE_VOICES: Record<Gender, readonly number[]> = {
-  female: [14, 30, 8, 20],
-  male: [READING_VOICE, 11, 13, 53]
-};
 
 /** Every VOICEVOX voice the site uses, credited on the /credits page as `VOICEVOX:name`. */
 export const VOICEVOX_CREDIT_NAMES = [
@@ -98,12 +125,12 @@ export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';
 
 /**
  * The voice of each speaker in a scene: the n-th woman to speak gets the n-th female voice of
- * `DIALOGUE_VOICES`, men the same; a fifth starts over.
+ * `DIALOGUE_VOICES`, men the same; one more than there are voices starts over.
  */
 export function conversationVoices(
   speakers: readonly ConversationSpeaker[],
   lines: readonly Pick<ConversationLine, 'speakerId'>[]
-): Map<string, number> {
+): Map<string, GoogleVoice> {
   const ids = [
     ...new Set([...lines.map((line) => line.speakerId), ...speakers.map((speaker) => speaker.id)])
   ];
@@ -111,7 +138,7 @@ export function conversationVoices(
     female: 0,
     male: 0
   };
-  const voices = new Map<string, number>();
+  const voices = new Map<string, GoogleVoice>();
 
   for (const id of ids) {
     const speaker = speakers.find((candidate) => candidate.id === id);
@@ -129,7 +156,9 @@ export function conversationVoices(
 }
 
 /** The voice of each line of a grammar mini dialogue, from who says it (`GrammarExample.speaker`). */
-export function miniDialogueVoices(lines: readonly Pick<GrammarExample, 'speaker'>[]): number[] {
+export function miniDialogueVoices(
+  lines: readonly Pick<GrammarExample, 'speaker'>[]
+): GoogleVoice[] {
   const speakers = lines.flatMap(({ speaker }) =>
     speaker
       ? [
@@ -145,7 +174,7 @@ export function miniDialogueVoices(lines: readonly Pick<GrammarExample, 'speaker
     speakers.map(({ id }) => ({ speakerId: id }))
   );
 
-  return lines.map(({ speaker }) => voices.get(speaker?.name ?? '') ?? READING_VOICE);
+  return lines.map(({ speaker }) => voices.get(speaker?.name ?? '') ?? SENTENCE_VOICE);
 }
 
 /**

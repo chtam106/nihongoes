@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import type { SpeechVoice } from '@/constants/voicevox.ts';
 import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/speech.ts';
 import {
   preloadVoicevoxAudio,
@@ -16,7 +17,7 @@ export const DIALOGUE_SPEAKER_PAUSE_MS = 1000;
 export type DialoguePlayLine = {
   /** The text exactly as the line's own speak button passes it, so the same clip plays. */
   text: string;
-  voice?: number;
+  voice?: SpeechVoice;
   /** Who says it: a change of speaker gets the longer pause. */
   speaker: string;
   /** Silence after this line in place of the usual pause (a mock test's answer time). */
@@ -430,7 +431,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
  * so the reading never waits on a download between lines. Each clip is fetched once a session.
  */
 export function usePreloadLines(
-  lines: readonly { text: string; voice?: number }[],
+  lines: readonly { text: string; voice?: SpeechVoice }[],
   enabled = true
 ) {
   const key = lines.map((line) => `${line.voice ?? ''}:${line.text}`).join('\n');
@@ -442,10 +443,14 @@ export function usePreloadLines(
 
     for (const line of key.split('\n')) {
       const split = line.indexOf(':');
-      const voice = Number(line.slice(0, split));
+      const voice = line.slice(0, split);
 
-      if (split > 0 && Number.isFinite(voice)) {
-        preloadVoicevoxAudio(line.slice(split + 1), voice);
+      if (voice) {
+        // A VOICEVOX speaker id is a number, a Google voice a name.
+        preloadVoicevoxAudio(
+          line.slice(split + 1),
+          Number.isNaN(Number(voice)) ? (voice as SpeechVoice) : Number(voice)
+        );
       }
     }
   }, [key, enabled]);

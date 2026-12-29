@@ -1,4 +1,4 @@
-import { miniDialogueVoices } from '@/constants/voicevox.ts';
+import { miniDialogueVoices, type GoogleVoice } from '@/constants/voicevox.ts';
 import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 import { KANJI_N5_CONTENTS } from './contents.ts';
 import { PICTURE_LINES, type PictureLine } from './picture-lines.ts';
@@ -22,15 +22,14 @@ type KanjiSentence = {
   id: string;
   ja: RubyText;
   meaning: string;
-  /** VOICEVOX speaker id. */
-  voice: number;
+  voice: GoogleVoice;
 };
 
 export type KanjiSpeech = { words: KanjiWord[]; sentences: KanjiSentence[] };
 
 /**
- * Everything the units read aloud: the words of their cards and pictures (Google), and their
- * sentences and dialogues (VOICEVOX), as in the JLPT courses. `firstUnit` is the number of the first
+ * Everything the units read aloud: the words of their cards and pictures, and their sentences and
+ * dialogues, as in the JLPT courses. `firstUnit` is the number of the first
  * content: Kanji N4 (`src/features/kanji-n4/spoken-texts.ts`) goes on from 21.
  */
 export function collectKanjiSpeech(

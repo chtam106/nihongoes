@@ -20,4 +20,4 @@ paths:
 - Unit 23 teaches new words with kanji of Kanji N5: a unit with no `firstNumber` shows no kanji numbers and no writing table.
 - The kanji are numbered from 221 in the order of the units, not with the numbers of the workbook, which follow the radicals.
 - Titles and descriptions in the meta tags: see the Kanji N4 rule in `seo.md`.
-- Its words are read by Google and its sentences by VOICEVOX like those of Kanji N5: `spoken-texts.ts` of `src/features/kanji-n4` gives the units of `contents.ts` to the collector shared with Kanji N5. A new or changed word needs `pnpm google:audio --level kanji-n4`, a sentence `pnpm voicevox:audio --level kanji-n4`, then an upload. A new unit is added to `contents.ts`.
+- Its words and sentences are read by the Google voices, like those of Kanji N5: `spoken-texts.ts` of `src/features/kanji-n4` gives the units of `contents.ts` to the collector shared with Kanji N5. A new or changed word or sentence needs `pnpm google:audio --level kanji-n4`, then an upload. A new unit is added to `contents.ts`.
