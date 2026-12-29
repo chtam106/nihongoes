@@ -400,6 +400,10 @@ export const n4Lesson38: Lesson<Bilingual> = {
         vi: 'Giáo sư gọn gàng',
         en: 'A tidy professor'
       },
+      summary: {
+        vi: 'Nhân viên trường đại học đến phòng thầy Watt xin đóng dấu và trò chuyện với thầy.',
+        en: "A university staff member visits Professor Watt's office for his seal, and they chat."
+      },
       speakers: [
         {
           id: 'staff',

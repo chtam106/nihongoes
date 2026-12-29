@@ -470,6 +470,10 @@ export const n5Lesson2: Lesson<Bilingual> = {
         vi: 'Cái này là gì?',
         en: 'What is this?'
       },
+      summary: {
+        vi: 'Anh Alex hỏi chị Maria tên gọi của mấy đồ vật gần đó.',
+        en: 'Alex asks Maria what a few things nearby are.'
+      },
       speakers: [
         {
           id: 'alex',
@@ -547,6 +551,10 @@ export const n5Lesson2: Lesson<Bilingual> = {
         vi: 'Cái cặp và quyển sách',
         en: 'The bag and the book'
       },
+      summary: {
+        vi: 'Anh Alex hỏi chị Maria cái cặp là của ai và quyển sách là sách gì.',
+        en: 'Alex asks Maria whose bag it is and what kind of book she has.'
+      },
       speakers: [
         {
           id: 'alex',
@@ -623,6 +631,10 @@ export const n5Lesson2: Lesson<Bilingual> = {
       title: {
         vi: 'Món quà',
         en: 'The souvenir'
+      },
+      summary: {
+        vi: 'Chị Maria tặng anh Alex một món quà từ nước mình.',
+        en: 'Maria gives Alex a gift from her country.'
       },
       speakers: [
         {

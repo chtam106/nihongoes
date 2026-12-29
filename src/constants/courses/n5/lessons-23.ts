@@ -255,6 +255,10 @@ export const n5Lesson23: Lesson<Bilingual> = {
         vi: 'Ở cửa hàng điện máy',
         en: 'At the electronics store'
       },
+      summary: {
+        vi: 'Anh Miller hỏi nhân viên cửa hàng cách dùng một cái máy.',
+        en: 'Mr. Miller asks a store clerk how to use a machine.'
+      },
       speakers: [
         {
           id: 'clerk',
@@ -315,6 +319,10 @@ export const n5Lesson23: Lesson<Bilingual> = {
       title: {
         vi: 'Hỏi đường',
         en: 'Asking for directions'
+      },
+      summary: {
+        vi: 'Anh Miller hỏi một người đàn ông đường đến tòa thị chính.',
+        en: 'Mr. Miller asks a man the way to city hall.'
       },
       speakers: [
         {

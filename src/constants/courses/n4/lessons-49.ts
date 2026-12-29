@@ -257,6 +257,10 @@ export const n4Lesson49: Lesson<Bilingual> = {
         vi: 'Gọi trường về Hans',
         en: 'Calling the school about Hans'
       },
+      summary: {
+        vi: 'Chị Klara gọi điện đến trường, nhờ nhắn lại cho cô giáo của con trai.',
+        en: "Klara calls her son's school and asks to leave a message for his teacher."
+      },
       speakers: [
         {
           id: 'teacher',

@@ -345,6 +345,10 @@ export const n4Lesson42: Lesson<Bilingual> = {
         vi: 'Anh sẽ dùng tiền thưởng vào việc gì?',
         en: 'What will you use your bonus for?'
       },
+      summary: {
+        vi: 'Anh Suzuki, chị Hayashi và anh Ogawa nói về cách dùng tiền thưởng của mình.',
+        en: 'Mr. Suzuki, Ms. Hayashi and Mr. Ogawa talk about how they use their bonuses.'
+      },
       speakers: [
         {
           id: 'suzuki',

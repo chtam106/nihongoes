@@ -435,6 +435,10 @@ export const n4Lesson41: Lesson<Bilingual> = {
         vi: 'Chúc mừng đám cưới',
         en: 'A wedding celebration'
       },
+      summary: {
+        vi: 'Trong tiệc cưới của anh Watt và chị Izumi, anh Suzuki lên phát biểu.',
+        en: "Mr. Suzuki gives a speech at Mr. Watt and Izumi's wedding party."
+      },
       speakers: [
         {
           id: 'host',

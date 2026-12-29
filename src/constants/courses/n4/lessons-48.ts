@@ -179,6 +179,10 @@ export const n4Lesson48: Lesson<Bilingual> = {
         vi: 'Xin phép nghỉ phép',
         en: 'Asking for time off'
       },
+      summary: {
+        vi: 'Anh Miller gặp trưởng phòng Nakamura để xin nghỉ dài ngày vào tháng sau.',
+        en: 'Mr. Miller asks Ms. Nakamura, his department manager, for a long vacation next month.'
+      },
       speakers: [
         {
           id: 'miller',

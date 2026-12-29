@@ -241,6 +241,10 @@ export const n5Lesson18: Lesson<Bilingual> = {
         vi: 'Sưu tầm tem',
         en: 'Collecting stamps'
       },
+      summary: {
+        vi: 'Anh Alex kể với anh Yamada về sở thích sưu tầm tem của mình.',
+        en: 'Alex tells Mr. Yamada about his hobby of collecting stamps.'
+      },
       speakers: [
         {
           id: 'yamada',
@@ -326,6 +330,10 @@ export const n5Lesson18: Lesson<Bilingual> = {
         vi: 'Anh biết lái xe không?',
         en: 'Can you drive?'
       },
+      summary: {
+        vi: 'Lin và anh Miller nói chuyện về việc lái xe ở Nhật.',
+        en: 'Lin and Mr. Miller talk about driving in Japan.'
+      },
       speakers: [
         {
           id: 'lin',
@@ -378,6 +386,10 @@ export const n5Lesson18: Lesson<Bilingual> = {
       title: {
         vi: 'Trước khi đi ngủ',
         en: 'Before going to bed'
+      },
+      summary: {
+        vi: 'Chị Kim hỏi chị Sato về sở thích và thói quen buổi tối.',
+        en: 'Ms. Kim asks Ms. Sato about her hobby and her evening routine.'
       },
       speakers: [
         {

@@ -418,6 +418,10 @@ export const n4Lesson33: Lesson<Bilingual> = {
         vi: 'Tấm biển bên hồ',
         en: 'The sign by the pond'
       },
+      summary: {
+        vi: 'Mai hỏi Yuki về tấm biển bên hồ, rồi hai người nói về những gì đang thấy xung quanh.',
+        en: 'Mai asks Yuki about a sign by the pond, and they talk about what they see around them.'
+      },
       speakers: [
         {
           id: 'mai',
@@ -502,6 +506,10 @@ export const n4Lesson33: Lesson<Bilingual> = {
       title: {
         vi: 'Nhờ nhắn lại',
         en: 'Leaving a message'
+      },
+      summary: {
+        vi: 'Anh Takahashi gọi điện cho chị Watanabe nhưng chị vắng mặt, chị Hayashi nghe máy.',
+        en: 'Mr. Takahashi calls Ms. Watanabe, but she is away from her desk and Ms. Hayashi answers.'
       },
       speakers: [
         {

@@ -208,6 +208,10 @@ export const n4Lesson43: Lesson<Bilingual> = {
         vi: 'Hàng ngày có vẻ vui lắm',
         en: 'He seems to have fun every day'
       },
+      summary: {
+        vi: 'Chị Hayashi xem ảnh gia đình anh Schmidt và hỏi chuyện về vợ con anh.',
+        en: "Ms. Hayashi looks at Mr. Schmidt's family photos and they talk about his wife and son."
+      },
       speakers: [
         {
           id: 'hayashi',

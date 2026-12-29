@@ -475,6 +475,10 @@ export const n5Lesson8: Lesson<Bilingual> = {
         vi: 'Cuộc sống ở Osaka',
         en: 'Life in Osaka'
       },
+      summary: {
+        vi: 'Yuki hỏi thăm Ken về cuộc sống, thành phố và đồ ăn ở Osaka.',
+        en: 'Yuki asks Ken about his life, the city, and the food in Osaka.'
+      },
       speakers: [
         {
           id: 'yuki',
@@ -568,6 +572,10 @@ export const n5Lesson8: Lesson<Bilingual> = {
         vi: 'Mời trà',
         en: 'Offering tea'
       },
+      summary: {
+        vi: 'Mai mời anh Alex dùng thêm trà và bánh mì.',
+        en: 'Mai offers Alex more tea and some bread.'
+      },
       speakers: [
         {
           id: 'mai',
@@ -620,6 +628,10 @@ export const n5Lesson8: Lesson<Bilingual> = {
       title: {
         vi: 'Đã đến lúc về',
         en: 'Time to leave'
+      },
+      summary: {
+        vi: 'Lin và Ken cảm ơn Yuki và xin phép ra về sau bữa ăn.',
+        en: 'Lin and Ken thank Yuki and say goodbye after a meal.'
       },
       speakers: [
         {

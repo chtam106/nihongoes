@@ -498,6 +498,10 @@ export const n5Lesson11: Lesson<Bilingual> = {
         vi: 'Ra ngoài',
         en: 'Going out'
       },
+      summary: {
+        vi: 'Buổi sáng, Yuki gặp Tom đang đi ra ngoài và hỏi chuyện.',
+        en: 'One morning, Yuki runs into Tom on his way out and they chat.'
+      },
       speakers: [
         {
           id: 'yuki',
@@ -567,6 +571,10 @@ export const n5Lesson11: Lesson<Bilingual> = {
         vi: 'Gửi hàng sang Việt Nam',
         en: 'Sending a package to Vietnam'
       },
+      summary: {
+        vi: 'Mai ra bưu điện, hỏi nhân viên về các cách gửi kiện hàng.',
+        en: 'Mai goes to the post office and asks the clerk about ways to send a package.'
+      },
       speakers: [
         {
           id: 'mai',
@@ -635,6 +643,10 @@ export const n5Lesson11: Lesson<Bilingual> = {
       title: {
         vi: 'Anh chị em',
         en: 'Brothers and sisters'
+      },
+      summary: {
+        vi: 'Yuki hỏi Tom về anh chị em của bạn ấy.',
+        en: 'Yuki asks Tom about his brothers and sisters.'
       },
       speakers: [
         {

@@ -462,6 +462,10 @@ export const n5Lesson4: Lesson<Bilingual> = {
         vi: 'Hỏi số điện thoại',
         en: 'Asking for a phone number'
       },
+      summary: {
+        vi: 'Anh Alex hỏi anh Yamada số điện thoại của thư viện.',
+        en: "Alex asks Mr. Yamada for the library's phone number."
+      },
       speakers: [
         {
           id: 'alex',
@@ -522,6 +526,10 @@ export const n5Lesson4: Lesson<Bilingual> = {
       title: {
         vi: 'Gọi điện cho thư viện',
         en: 'Calling the library'
+      },
+      summary: {
+        vi: 'Anh Alex hỏi nhân viên thư viện về giờ mở cửa.',
+        en: 'Alex asks the library staff about opening hours.'
       },
       speakers: [
         {
@@ -591,6 +599,10 @@ export const n5Lesson4: Lesson<Bilingual> = {
       title: {
         vi: 'Một ngày của Alex',
         en: "A day in Alex's life"
+      },
+      summary: {
+        vi: 'Anh Yamada hỏi anh Alex về giờ giấc làm việc và học tập.',
+        en: 'Mr. Yamada asks Alex about his work and study schedule.'
       },
       speakers: [
         {

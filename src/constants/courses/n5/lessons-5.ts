@@ -502,6 +502,10 @@ export const n5Lesson5: Lesson<Bilingual> = {
         vi: 'Kế hoạch cuối tuần',
         en: 'Weekend plans'
       },
+      summary: {
+        vi: 'Mai và Ken hỏi nhau chủ nhật đi đâu.',
+        en: 'Mai and Ken ask each other where they are going on Sunday.'
+      },
       speakers: [
         {
           id: 'mai',
@@ -587,6 +591,10 @@ export const n5Lesson5: Lesson<Bilingual> = {
         vi: 'Hỏi sinh nhật',
         en: 'Asking about a birthday'
       },
+      summary: {
+        vi: 'Yuki và anh Alex hỏi nhau về ngày sinh nhật.',
+        en: 'Yuki and Alex ask each other when their birthdays are.'
+      },
       speakers: [
         {
           id: 'yuki',
@@ -656,6 +664,10 @@ export const n5Lesson5: Lesson<Bilingual> = {
         vi: 'Ở nhà ga',
         en: 'At the station'
       },
+      summary: {
+        vi: 'Lin hỏi nhân viên nhà ga về chuyến tàu đi Kyoto.',
+        en: 'Lin asks a station employee about the train to Kyoto.'
+      },
       speakers: [
         {
           id: 'lin',
@@ -724,6 +736,10 @@ export const n5Lesson5: Lesson<Bilingual> = {
       title: {
         vi: 'Về nước',
         en: 'Going back home'
+      },
+      summary: {
+        vi: 'Ken hỏi Lin đến Nhật khi nào và bao giờ về nước.',
+        en: 'Ken asks Lin when she came to Japan and when she is going home.'
       },
       speakers: [
         {

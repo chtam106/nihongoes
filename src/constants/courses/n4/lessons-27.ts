@@ -381,6 +381,10 @@ export const n4Lesson27: Lesson<Bilingual> = {
         vi: 'Căn phòng nhìn ra biển',
         en: 'A room with a view of the sea'
       },
+      summary: {
+        vi: 'Anh Miller đến nhà chị Sato, hai người nói chuyện về lớp dạy piano của chị.',
+        en: "Mr. Miller visits Ms. Sato's home and they talk about her piano class."
+      },
       speakers: [
         {
           id: 'miller',

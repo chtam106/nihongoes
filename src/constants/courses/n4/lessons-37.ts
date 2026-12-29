@@ -436,6 +436,10 @@ export const n4Lesson37: Lesson<Bilingual> = {
         vi: 'Tham quan Kinkakuji',
         en: 'Visiting Kinkakuji'
       },
+      summary: {
+        vi: 'Hướng dẫn viên giới thiệu chùa Kinkakuji và trả lời câu hỏi của chị Karina.',
+        en: "A tour guide talks about Kinkakuji Temple and answers Karina's questions."
+      },
       speakers: [
         {
           id: 'guide',

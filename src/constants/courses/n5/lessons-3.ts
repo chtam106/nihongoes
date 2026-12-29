@@ -395,6 +395,10 @@ export const n5Lesson3: Lesson<Bilingual> = {
         vi: 'Ở cửa hàng',
         en: 'At the shop'
       },
+      summary: {
+        vi: 'Một người khách hỏi nhân viên cửa hàng về một chiếc cà vạt.',
+        en: 'A customer asks the clerk about a necktie.'
+      },
       speakers: [
         {
           id: 'clerk',
@@ -480,6 +484,10 @@ export const n5Lesson3: Lesson<Bilingual> = {
         vi: 'Hỏi đường',
         en: 'Asking for directions'
       },
+      summary: {
+        vi: 'Một người đàn ông hỏi lễ tân nhà vệ sinh và phòng họp ở đâu.',
+        en: 'A man asks the receptionist where the restroom and the meeting room are.'
+      },
       speakers: [
         {
           id: 'visitor',
@@ -540,6 +548,10 @@ export const n5Lesson3: Lesson<Bilingual> = {
       title: {
         vi: 'Làm quen ở sảnh',
         en: 'Getting to know each other in the lobby'
+      },
+      summary: {
+        vi: 'Anh Yamada gặp chị Maria lần đầu, hỏi chị về đất nước và công ty.',
+        en: 'Mr. Yamada meets Maria for the first time and asks about her country and company.'
       },
       speakers: [
         {

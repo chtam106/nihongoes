@@ -395,6 +395,10 @@ export const n4Lesson26: Lesson<Bilingual> = {
         vi: 'Tôi không thấy ví đâu',
         en: "I can't find my wallet"
       },
+      summary: {
+        vi: 'Anh Miller bị mất ví ở chợ đồ cũ và hỏi chị Yamamoto xem phải làm thế nào.',
+        en: 'Mr. Miller has lost his wallet at a flea market and asks Ms. Yamamoto what to do.'
+      },
       speakers: [
         {
           id: 'yamamoto',
@@ -487,6 +491,10 @@ export const n4Lesson26: Lesson<Bilingual> = {
       title: {
         vi: 'Sao anh đến muộn thế?',
         en: 'Why are you so late?'
+      },
+      summary: {
+        vi: 'Anh Miller đến buổi múa Bon muộn và nhờ chị Sato chỉ cách múa.',
+        en: 'Mr. Miller arrives late for the Bon dance and asks Ms. Sato to teach him how to dance.'
       },
       speakers: [
         {

@@ -315,6 +315,10 @@ export const n4Lesson36: Lesson<Bilingual> = {
         vi: 'Vận động lúc 80 tuổi',
         en: 'Exercising at 80'
       },
+      summary: {
+        vi: 'Người dẫn chương trình hỏi bà Ogawa Yone về thói quen hằng ngày và dự định sắp tới.',
+        en: 'A program host asks Ms. Yone Ogawa about her daily habits and her plans.'
+      },
       speakers: [
         {
           id: 'host',

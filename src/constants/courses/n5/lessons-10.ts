@@ -412,6 +412,10 @@ export const n5Lesson10: Lesson<Bilingual> = {
         vi: 'Tìm hiệu hoa',
         en: 'Looking for a flower shop'
       },
+      summary: {
+        vi: 'Tom hỏi một người đi đường gần đó có hiệu hoa không.',
+        en: 'Tom asks a passerby whether there is a flower shop nearby.'
+      },
       speakers: [
         {
           id: 'tom',
@@ -472,6 +476,10 @@ export const n5Lesson10: Lesson<Bilingual> = {
       title: {
         vi: 'Tìm pin',
         en: 'Looking for batteries'
+      },
+      summary: {
+        vi: 'Tom hỏi nhân viên cửa hàng chỗ bán pin.',
+        en: 'Tom asks a store clerk where the batteries are.'
       },
       speakers: [
         {
@@ -549,6 +557,10 @@ export const n5Lesson10: Lesson<Bilingual> = {
       title: {
         vi: 'Con mèo ở đâu?',
         en: 'Where is the cat?'
+      },
+      summary: {
+        vi: 'Lin không thấy con mèo của mình nên hỏi Ken.',
+        en: "Lin can't find her cat, so she asks Ken."
       },
       speakers: [
         {

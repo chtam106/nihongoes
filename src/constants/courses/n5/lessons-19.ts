@@ -218,6 +218,10 @@ export const n5Lesson19: Lesson<Bilingual> = {
         vi: 'Chị khỏe lại rồi nhỉ',
         en: "You're well again"
       },
+      summary: {
+        vi: 'Anh Miller và chị Sato vừa uống vừa nói chuyện sức khỏe, giảm cân.',
+        en: 'Mr. Miller and Ms. Sato talk about health and dieting over drinks.'
+      },
       speakers: [
         {
           id: 'miller',
@@ -302,6 +306,10 @@ export const n5Lesson19: Lesson<Bilingual> = {
       title: {
         vi: 'Chị đã từng thử trà đạo chưa?',
         en: 'Have you ever tried the tea ceremony?'
+      },
+      summary: {
+        vi: 'Chị Kimura kể cho Lin về việc tập trà đạo của mình.',
+        en: 'Ms. Kimura tells Lin about practicing the tea ceremony.'
       },
       speakers: [
         {
