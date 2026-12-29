@@ -40,8 +40,8 @@ export const kanjiN4PictureAlts: PictureAlts = {
       en: 'A person stopping for a car next to a warning sign: 気をつけます (きをつけます)'
     },
     enough: {
-      vi: 'Bánh kem giá 500円 (ごひゃくえん), trong tay chỉ có hai đồng 100 yên: 足りません (たりません), không đủ',
-      en: 'A cake priced at 500円 (ごひゃくえん) and a hand with only two 100-yen coins: 足りません (たりません), not enough'
+      vi: 'Bánh kem giá ５００円 (ごひゃくえん), trong tay chỉ có hai đồng 100 yên: 足りません (たりません), không đủ',
+      en: 'A cake priced at ５００円 (ごひゃくえん) and a hand with only two 100-yen coins: 足りません (たりません), not enough'
     },
     meal: {
       vi: 'Hai người ngồi ăn ở bàn: 食事します (しょくじします)',
@@ -62,8 +62,8 @@ export const kanjiN4PictureAlts: PictureAlts = {
       en: 'A stamp album: 集めます (あつめます), collect'
     },
     count: {
-      vi: 'Hai chiếc xe hơi đỗ cạnh nhau: 2台 (にだい)',
-      en: 'Two cars parked side by side: 2台 (にだい)'
+      vi: 'Hai chiếc xe hơi đỗ cạnh nhau: ２台 (にだい)',
+      en: 'Two cars parked side by side: ２台 (にだい)'
     },
     ear: {
       vi: 'Con thỏ tai dài: 耳 (みみ)',
@@ -512,8 +512,8 @@ export const kanjiN4PictureAlts: PictureAlts = {
       en: 'Summer 夏 (なつ), a green tree and a sunflower under the sun: 暑い (あつい), hot'
     },
     tickets: {
-      vi: 'Hai vé tàu từ 東京 (とうきょう) đến 大阪 (おおさか): 切符2枚 (きっぷにまい)',
-      en: 'Two train tickets from 東京 (とうきょう) to 大阪 (おおさか): 切符2枚 (きっぷにまい)'
+      vi: 'Hai vé tàu từ 東京 (とうきょう) đến 大阪 (おおさか): 切符２枚 (きっぷにまい)',
+      en: 'Two train tickets from 東京 (とうきょう) to 大阪 (おおさか): 切符２枚 (きっぷにまい)'
     },
     winter: {
       vi: 'Mùa đông 冬 (ふゆ), cây trụi lá và người tuyết: 寒い (さむい), lạnh',
@@ -560,16 +560,16 @@ export const kanjiN4PictureAlts: PictureAlts = {
       en: 'A pay envelope 給料 (きゅうりょう) with bills and coins next to it'
     },
     price: {
-      vi: 'Củ cà rốt có thẻ giá 180円 (ひゃくはちじゅうえん): 値段 (ねだん)',
-      en: 'A carrot with a price tag of 180円 (ひゃくはちじゅうえん): 値段 (ねだん)'
+      vi: 'Củ cà rốt có thẻ giá １８０円 (ひゃくはちじゅうえん): 値段 (ねだん)',
+      en: 'A carrot with a price tag of １８０円 (ひゃくはちじゅうえん): 値段 (ねだん)'
     },
     rent: {
       vi: 'Tờ tiền và mũi tên chỉ về ngôi nhà: 家賃 (やちん), tiền thuê nhà',
       en: 'A banknote and an arrow pointing to a house: 家賃 (やちん), rent'
     },
     score: {
-      vi: 'Bài thi được 90点 (きゅうじゅってん): 点 (てん), điểm số',
-      en: 'A test with a score of 90点 (きゅうじゅってん): 点 (てん), points'
+      vi: 'Bài thi được ９０点 (きゅうじゅってん): 点 (てん), điểm số',
+      en: 'A test with a score of ９０点 (きゅうじゅってん): 点 (てん), points'
     },
     windy: {
       vi: 'Gió mạnh làm cong cây, tấm bảng ghi hội bắn pháo hoa 花火大会 (はなびたいかい) bị hủy 中止 (ちゅうし), hai người đứng nhìn, vẻ mặt buồn',

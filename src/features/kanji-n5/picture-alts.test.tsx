@@ -30,7 +30,7 @@ const entries = Object.entries(alts).flatMap(([folder, names]) =>
 
 /** A Japanese word with a kanji, and the kana in brackets that must come right after it. */
 const KANJI_WORD =
-  /[\d\p{Script=Hiragana}\p{Script=Katakana}ー]*\p{Script=Han}[\d\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]*(?<kana> \([\p{Script=Hiragana}\p{Script=Katakana}ー]+\))?/gu;
+  /[０-９\p{Script=Hiragana}\p{Script=Katakana}ー]*\p{Script=Han}[０-９\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]*(?<kana> \([\p{Script=Hiragana}\p{Script=Katakana}ー]+\))?/gu;
 
 /** Pictures that ask a question of a task: their alt text holds no Japanese, which would be the answer. */
 const PROMPTS =
