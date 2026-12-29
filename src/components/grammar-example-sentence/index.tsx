@@ -9,6 +9,7 @@ import { DialoguePlayButton } from '@/components/dialogue-play-button';
 import { ExampleBlock } from '@/components/example-block';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
+import { SENTENCE_VOICE } from '@/constants/voicevox.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 
@@ -41,6 +42,7 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
   const player = useDialoguePlayer([
     {
       text: formatJapaneseDisplay(spoken),
+      voice: SENTENCE_VOICE,
       speaker: 'example'
     }
   ]);
@@ -55,7 +57,7 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
       }
       action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
     >
-      <SpeakableSurface text={spoken} sx={SPEAKABLE_EXAMPLE_SX}>
+      <SpeakableSurface text={spoken} voice={SENTENCE_VOICE} sx={SPEAKABLE_EXAMPLE_SX}>
         <GrammarHighlightedText text={shown.jp} ruby={shown.ruby} variant="body1" lang="ja" />
       </SpeakableSurface>
       {/* Always in the page, hidden until asked for: see `translationHidden` in DialogueLineLayout. */}
