@@ -1,73 +1,56 @@
 /**
- * Speaks JLPT lesson vocab + phrases, grammar examples, grammar mini dialogues and lesson
- * conversations with a local VOICEVOX engine into .m4a clips that the site
- * plays instead of Web Speech (`src/utils/voicevox-audio.ts`), once uploaded to R2
- * (`scripts/voicevox-upload.ts`).
+ * Speaks the listening exercises and the JLPT mock tests' tape with a local VOICEVOX engine into
+ * .m4a clips that the site plays instead of Web Speech (`src/utils/voicevox-audio.ts`), once
+ * uploaded to R2 (`scripts/voicevox-upload.ts`). The lessons of N5, N4, Kanji N5 and N4 and the
+ * kanji tracks are read by Google voices since 29/12/2026 (per the user's choice): `pnpm google:audio`.
  *
  * Needs the VOICEVOX app (or engine) running: it serves http://127.0.0.1:50021.
  * Run with:
- *   pnpm voicevox:audio                                          (N5 lessons 1-5)
- *   pnpm voicevox:audio --level n5 --from 1 --to 25 --speed 1
- *   pnpm voicevox:audio --kinds grammar,dialogue   (vocab, grammar, dialogue, conversation, reference)
- *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: its example words)
- *   pnpm voicevox:audio --level mock        (the JLPT mock tests' listening: one clip per tape line, fixed voices)
- *   pnpm voicevox:audio --level kanji-n5    (the sentences and dialogues of the Kanji N5 units)
- *   pnpm voicevox:audio --level kanji-n4    (the same of the Kanji N4 units, 21 to 50)
  *   pnpm voicevox:audio --level listening   (the listening exercises: one clip per line, fixed voices, mora timings)
+ *   pnpm voicevox:audio --level mock        (the JLPT mock tests' listening: one clip per tape line, fixed voices)
+ *   pnpm voicevox:audio --level mock --speed 1
  *   pnpm voicevox:audio --list-speakers
  *   pnpm voicevox:audio --samples           (one sentence per character; --all-styles for every style)
- *   pnpm voicevox:audio --from 1 --to 1 --limit 5   (first 5 cards only)
- *   pnpm voicevox:audio --check-particles   (list texts that may misread は / へ: a particle read ハ / ヘ, a word read ワ / エ)
- *   pnpm voicevox:audio --dry-run           (print the texts, no engine)
+ *   pnpm voicevox:audio --level mock --limit 5   (first 5 cards only)
+ *   pnpm voicevox:audio --level mock --check-particles   (list texts that may misread は / へ: a particle read ハ / ヘ, a word read ワ / エ)
+ *   pnpm voicevox:audio --level mock --dry-run           (print the texts, no engine)
+ *   pnpm voicevox:audio --list-paths        (every clip the site can play, for pnpm voicevox:prune)
  *
  * Output goes to `voicevox-out/` (git-ignored): the clips in `audio/v{speaker}/{hash}.m4a`, laid
  * out as in the bucket, the hash coming from the text the site speaks (`voicevoxAudioPath`); per
- * run `{level}-{from}-{to}-{kinds}-x{speed}.json` + `.html`, a page to listen to every card
- * next to the Web Speech voice. Cards the site speaks the same way (two words with the same kana)
- * share one clip.
+ * run `{level}-x{speed}.json` + `.html`, a page to listen to every card next to the Web Speech
+ * voice. Cards the site speaks the same way share one clip.
  *
- * Reading check: each word is sent as written (kanji), since the engine picks a better
- * accent when it knows the word. If the reading the engine chose differs from our `kana`
- * (今日 read こんにち), the word is sent again as kana and marked "kana" on the page. In a sentence
+ * Reading check: each line is sent as written (kanji), since the engine picks a better accent when
+ * it knows the word. If the reading the engine chose differs from the furigana (今日 read こんにち),
  * only the words read wrong are spelled in katakana (お名前はナンですか？): kana such as the particle
- * は stays as written, and the other words keep the accent of their kanji.
+ * は stays as written, and the other words keep the accent of their kanji. A mock test line is kana
+ * already and is not checked.
  * A text whose furigana leaves a digit, a Latin letter or a kanji cannot be checked: no new clip is
  * made of it, its card id is listed and the run ends with exit code 1.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
-import { kanjiTracksIn } from '@/constants/kanji/tracks';
 import { MOCK_LEVELS, mockTestsIn } from '@/constants/mock-tests';
 import { mockTestClips } from '@/constants/mock-tests/tape';
 import { LISTENING_INTONATION, withRisingQuestions } from '@/constants/listening/intonation';
 import { listeningExercisesIn, LISTENING_LEVELS, listeningLineVoice } from '@/constants/listening';
 import { moraTimings, type MoraQuery, type MoraTime } from '@/utils/kana-timing';
-import {
-  conversationVoices,
-  miniDialogueVoices,
-  READING_VOICE,
-  voicevoxAudioPath,
-  voicevoxVoiceOf
-} from '@/constants/voicevox';
+import { READING_VOICE, voicevoxAudioPath, voicevoxVoiceOf } from '@/constants/voicevox';
 import { spokenJapanese } from '@/utils/japanese-display';
-import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
-import { parseRubyText, vocabKana, vocabKanji } from '@/utils/ruby-text';
+import type { GrammarExample, RubySegment } from '@/types/course';
+import { parseRubyText } from '@/utils/ruby-text';
 import {
-  engineWord,
   fewestForced,
   isKanaText,
   rubyWords,
   sentenceReading,
-  soundedReading,
-  wordReading
+  soundedReading
 } from '@/utils/spoken-reading';
 import { encodeM4a, ENCODE_VERSION } from './encode-audio';
 import { addTimepoints } from './timepoints';
-import { collectKanjiN4Speech } from '@/features/kanji-n4/spoken-texts';
-import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
-import { collectSiteSentences, collectSiteWords } from './site-words';
+import { collectSiteSentences, collectSiteWords, GOOGLE_LEVELS } from './site-words';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
@@ -77,23 +60,10 @@ type AccentPhrase = { moras: Mora[]; pause_mora: Mora | null };
 type AudioQuery = { accent_phrases: AccentPhrase[]; speedScale: number; [key: string]: unknown };
 type Speaker = { name: string; styles: { name: string; id: number }[] };
 
-const CARD_KINDS = [
-  'vocab',
-  'grammar',
-  'dialogue',
-  'conversation',
-  'reference',
-  'example',
-  'mock',
-  'listening'
-] as const;
+/** What VOICEVOX still reads: the mock tests' tape and the listening exercises. */
+const LEVELS = ['mock', 'listening'] as const;
 
-/**
- * vocab + phrases (also what the review flashcards speak), grammar examples + conjugation tables
- * + grammar flashcard sentences, grammar mini dialogues, lesson conversations, reference blocks;
- * on a kanji track (`--level kanji:<slug>`): each kanji's readings and its example words.
- */
-type CardKind = (typeof CARD_KINDS)[number];
+type CardKind = (typeof LEVELS)[number];
 
 type Card = {
   id: string;
@@ -112,8 +82,6 @@ type Card = {
   siteText: string;
   /** VOICEVOX speaker id. */
   voice: number;
-  /** A single word: no particles, so は / へ must be read ハ / ヘ. */
-  word?: boolean;
   /** `expected` with the particles は / へ spelled わ / え, to catch one read as written. */
   sounded?: string;
   /** The words with furigana: those read wrong are sent in katakana after a reading mismatch. */
@@ -148,13 +116,12 @@ const toHiragana = (text: string) =>
 const E_ROW = 'えぇけげせぜてでねへべぺめれ';
 const O_ROW = 'おぉこごそぞとどのほぼぽもろよょ';
 
-/** Folds spellings that sound the same (せんせい / せんせー, を / お) so readings compare by sound. */
 /**
+ * Folds spellings that sound the same (せんせい / せんせー, を / お) so readings compare by sound.
  * `particles`: the text may hold the particles は / へ, which the engine spells as they sound
  * (ワ / エ); a sentence has no spaces to tell a particle from a word, so は/わ and へ/え compare
- * equal there. A single word compares them strictly, except a final は (では, 実は, こんにちは are
- * read わ), but not
- * when the word is that kana alone (歯 は, read ハ): the engine reads a lone kana word like はは as ワワ.
+ * equal there. Without it they compare strictly, except a final は (では, 実は, こんにちは are
+ * read わ), but not when the word is that kana alone (歯 は, read ハ).
  */
 function soundKey(text: string, particles = true): string {
   const hiragana = toHiragana(text);
@@ -275,13 +242,12 @@ function forceWords(
 
 /** True when the engine reads the text as we expect, the particles は / へ aside. */
 const readsRight = (card: Card, query: AudioQuery) =>
-  card.expected === '' ||
-  soundKey(readingOf(query), !card.word) === soundKey(card.expected, !card.word);
+  card.expected === '' || soundKey(readingOf(query)) === soundKey(card.expected);
 
 /** The は / へ read the wrong way (a particle as written, a word as ワ / エ), else undefined. */
 function haHeMisread(card: Card, query: AudioQuery, spoken: string): string | undefined {
   const reading = readingOf(query);
-  const sounded = card.word ? card.expected : card.sounded;
+  const { sounded } = card;
 
   if (!sounded) {
     return particleSuspects(query, spoken).join(' / ') || undefined;
@@ -360,96 +326,6 @@ function sentenceCard(
   };
 }
 
-/** Plain examples get the reading voice; a mini dialogue line gets its speaker's voice. */
-function grammarExampleCards(
-  lessonNumber: number,
-  pointIndex: number,
-  listName: string,
-  examples: readonly GrammarExample[]
-): Card[] {
-  return examples.map((example, index) => {
-    const group = example.dialogueGroup;
-    const id = `${lessonNumber}:g${pointIndex}:${listName}${index}`;
-
-    if (!group) {
-      return sentenceCard(id, 'grammar', lessonNumber, example, READING_VOICE);
-    }
-
-    const lines = examples.filter((line) => line.dialogueGroup === group);
-
-    return sentenceCard(
-      id,
-      'dialogue',
-      lessonNumber,
-      example,
-      voicevoxVoiceOf(miniDialogueVoices(lines)[lines.indexOf(example)])
-    );
-  });
-}
-
-/**
- * A kanji track: what a kanji card, its writing page and its flashcards speak, which is only its
- * example words (a kanji that is no word on its own is silent). The site text is the word's joined
- * reading in kana; the word is sent as written first, for a better accent.
- */
-function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
-  const track = kanjiTracksIn('vi').find((candidate) => candidate.slug === slug);
-
-  if (!track) {
-    throw new Error(
-      `Unknown kanji track "${slug}": use ${kanjiTracksIn('vi')
-        .map((t) => t.slug)
-        .join(', ')}`
-    );
-  }
-
-  const kanaCard = (
-    id: string,
-    kind: CardKind,
-    lesson: number,
-    kanji: string,
-    reading: string,
-    meaning: string,
-    text = reading
-  ): Card => ({
-    id,
-    kind,
-    lesson,
-    kanji,
-    kana: reading,
-    meaning,
-    text,
-    expected: reading,
-    siteText: reading,
-    voice: READING_VOICE,
-    word: !/[\s、。！？!?]/u.test(reading),
-    fallback: toKatakana(reading)
-  });
-
-  return track.lessons
-    .filter((lesson) => lesson.number >= from && lesson.number <= to)
-    .flatMap((lesson) =>
-      lesson.kanji.flatMap((entry) => {
-        return kinds.has('example')
-          ? entry.examples.map((example) => {
-              const word = example.parts.map((part) => part.text).join('');
-              const reading = example.parts.map((part) => part.reading).join('');
-
-              return kanaCard(
-                `${lesson.number}:${entry.char}:${word}`,
-                'example',
-                lesson.number,
-                word,
-                reading,
-                example.meaning,
-                word
-              );
-            })
-          : [];
-      })
-    );
-}
-
 /**
  * The JLPT mock tests' listening (`--level mock`): every tape line is its own clip in its fixed voice
  * (`MOCK_TEST_VOICES`), so the silences between lines stay in code. The texts are kana, so the
@@ -506,11 +382,34 @@ function collectListeningCards(): Card[] {
 }
 
 /**
- * The listening cards to make: a line that a lesson, kanji card or mock test also speaks in the same
- * voice shares its clip (same text, same name), so it keeps the plain reading of that clip.
+ * The VOICEVOX clips the lessons had before they moved to Google voices: every text of
+ * `pnpm google:audio` in the reading voice and in the VOICEVOX voice that stood in for its Google
+ * voice. They are kept as they are on R2 until pruned, so a listening line with the same name
+ * still shares one.
+ */
+function oldLessonClipPaths(): Set<string> {
+  const paths = new Set<string>();
+
+  for (const level of GOOGLE_LEVELS) {
+    for (const { siteText, voice } of [
+      ...collectSiteWords(level),
+      ...collectSiteSentences(level)
+    ]) {
+      paths.add(voicevoxAudioPath(siteText, READING_VOICE));
+      paths.add(voicevoxAudioPath(siteText, voicevoxVoiceOf(voice)));
+    }
+  }
+
+  return paths;
+}
+
+/**
+ * The listening cards to make: a line that a mock test, or a lesson before the Google voices, also
+ * speaks in the same voice shares its clip (same text, same name), so it keeps the plain reading
+ * of that clip.
  */
 function listeningCardsToMake(cards: Card[]): Card[] {
-  const others = clipPathsOf([...LESSON_LEVELS, 'kanji-n5', 'kanji-n4', 'mock']);
+  const others = new Set([...clipPathsOf(['mock']), ...oldLessonClipPaths()]);
 
   return cards.map((card) => {
     if (!others.has(voicevoxAudioPath(card.siteText, card.voice))) {
@@ -534,149 +433,10 @@ const TIMINGS_PATH = join(
   '../src/constants/listening/timings.json'
 );
 
-function collectCards(level: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
-  if (level === 'mock') {
-    return kinds.has('mock') ? collectMockCards() : [];
-  }
+const isLevel = (level: string): level is CardKind => (LEVELS as readonly string[]).includes(level);
 
-  if (level === 'listening') {
-    return kinds.has('listening') ? collectListeningCards() : [];
-  }
-
-  if (level === 'kanji-n5' || level === 'kanji-n4') {
-    const collect = level === 'kanji-n5' ? collectKanjiN5Speech : collectKanjiN4Speech;
-
-    return kinds.has('dialogue')
-      ? collect(from, to).sentences.map(({ id, voice, ...sentence }) =>
-          sentenceCard(id, 'dialogue', Number(id.split(':')[0]), sentence, voicevoxVoiceOf(voice))
-        )
-      : [];
-  }
-
-  if (level.startsWith('kanji:')) {
-    return collectKanjiCards(level.slice('kanji:'.length), from, to, kinds);
-  }
-
-  if (!isCourseLevel(level)) {
-    throw new Error(`Unknown level "${level}"`);
-  }
-
-  const lessons = getCourse(level, 'vi').lessons.filter(
-    (lesson) => lesson.number >= from && lesson.number <= to
-  );
-
-  return lessons.flatMap((lesson) => {
-    const wordCard =
-      (kind: CardKind, prefix: string) =>
-      (item: VocabItem, index: number): Card => {
-        const kana = vocabKana(item);
-        const kanji = vocabKanji(item);
-        const { text, expected } = engineWord(item);
-        // `speech` spells a particle as it sounds (わ), so it is never a word to check strictly.
-        const word = !item.speech && !/[\s、。！？!?]/u.test(expected);
-        const sentence = !word && !item.speech;
-        const sounded = sentence ? soundedReading(item.word).replace(/[〜～]/g, '') : undefined;
-
-        return {
-          id: `${lesson.number}:${prefix}${index}`,
-          kind,
-          lesson: lesson.number,
-          kanji,
-          kana,
-          meaning: item.meaning,
-          text,
-          expected,
-          uncheckable: !isKanaText(wordReading(item)),
-          siteText: item.speech ?? kana,
-          voice: READING_VOICE,
-          word,
-          sounded,
-          rubyWords: sentence ? rubyWords(item.word) : undefined,
-          // Katakana keeps a lone kana word from being read as particles (はは -> ワワ).
-          fallback: toKatakana(sounded ?? expected)
-        };
-      };
-    const vocab = [...lesson.vocab, ...(lesson.phrases ?? [])].map(wordCard('vocab', ''));
-    const plain = (id: string, kind: CardKind, sentence: SentenceSource) =>
-      sentenceCard(`${lesson.number}:${id}`, kind, lesson.number, sentence, READING_VOICE);
-    const grammar = (lesson.grammar ?? []).flatMap((point, pointIndex) => {
-      const examples = [...point.examples, ...(point.answers?.examples ?? [])];
-
-      return [
-        ...grammarExampleCards(lesson.number, pointIndex, 'e', point.examples),
-        ...grammarExampleCards(lesson.number, pointIndex, 'a', point.answers?.examples ?? []),
-        // The grammar practice page reads every example, mini dialogue lines too, in the vocab voice.
-        ...examples
-          .filter((example) => example.dialogueGroup)
-          .map((example, index) => plain(`g${pointIndex}:q${index}`, 'grammar', example)),
-        ...(point.formTables ?? []).flatMap((table, tableIndex) =>
-          table.rows.flatMap((row, rowIndex) =>
-            [row.polite, row.plain].map((cell, cellIndex) =>
-              plain(`g${pointIndex}:t${tableIndex}.${rowIndex}.${cellIndex}`, 'grammar', {
-                ...cell,
-                meaning: row.label
-              })
-            )
-          )
-        ),
-        ...(point.flashcardSentences ?? []).map((sentence, index) =>
-          plain(`g${pointIndex}:f${index}`, 'grammar', sentence)
-        )
-      ];
-    });
-    const reference = (lesson.reference ?? []).flatMap((block, blockIndex): Card[] => {
-      const id = `r${blockIndex}:`;
-
-      if (block.kind === 'vocab') {
-        return block.items.map(wordCard('reference', id));
-      }
-
-      if (block.kind === 'list') {
-        return block.rows.flatMap((row, index) =>
-          row.ja && !row.number
-            ? [
-                plain(`${id}${index}`, 'reference', {
-                  ja: row.ja,
-                  meaning: row.meaning
-                })
-              ]
-            : []
-        );
-      }
-
-      if (block.kind === 'table') {
-        return block.rows.flatMap((row, rowIndex) =>
-          [row.country, row.person, ...row.languages].map((cell, index) =>
-            plain(`${id}${rowIndex}.${index}`, 'reference', {
-              // A cell's `speech` is what the site reads, so it names the clip too.
-              // `speech` is plain kana, so it carries no ruby.
-              ja: cell.speech ?? cell.ja,
-              meaning: cell.meaning ?? ''
-            })
-          )
-        );
-      }
-
-      return [];
-    });
-    const conversation = (lesson.conversation ?? []).flatMap((scene) => {
-      const voices = conversationVoices(scene.speakers, scene.lines);
-
-      return scene.lines.map((line, index) =>
-        sentenceCard(
-          `${lesson.number}:${scene.id}:${index}`,
-          'conversation',
-          lesson.number,
-          line,
-          voicevoxVoiceOf(voices.get(line.speakerId) ?? READING_VOICE)
-        )
-      );
-    });
-
-    return [...vocab, ...grammar, ...conversation, ...reference].filter((card) =>
-      kinds.has(card.kind)
-    );
-  });
+function collectCards(level: CardKind): Card[] {
+  return level === 'mock' ? collectMockCards() : collectListeningCards();
 }
 
 /**
@@ -862,18 +622,12 @@ ${sections.join('\n')}
   console.log('Open voicevox-out/samples.html');
 }
 
-const LESSON_LEVELS: readonly string[] = [
-  ...COURSE_LEVELS,
-  ...kanjiTracksIn('vi').map((track) => `kanji:${track.slug}`)
-];
-
-/** The clips the site can play for these levels. */
-function clipPathsOf(levels: readonly string[]): Set<string> {
-  const kinds = new Set(CARD_KINDS);
+/** The VOICEVOX clips the site can play for these levels. */
+function clipPathsOf(levels: readonly CardKind[]): Set<string> {
   const paths = new Set<string>();
 
   for (const level of levels) {
-    for (const card of collectCards(level, 1, Number.MAX_SAFE_INTEGER, kinds)) {
+    for (const card of collectCards(level)) {
       paths.add(voicevoxAudioPath(card.siteText, card.voice));
     }
   }
@@ -882,16 +636,14 @@ function clipPathsOf(levels: readonly string[]): Set<string> {
 }
 
 /**
- * Every clip the site can play: each JLPT and kanji lesson, every kind of card, the mock tests
- * and the listening exercises.
+ * Every clip the site can play: the mock tests and the listening exercises (VOICEVOX), and every
+ * lesson text in its Google voice (`pnpm google:audio`).
  * Written to `voicevox-out/expected-paths.json` for `pnpm voicevox:prune`.
  */
 function listExpectedPaths() {
-  const levels = [...LESSON_LEVELS, 'kanji-n5', 'kanji-n4', 'mock', 'listening'];
-  const paths = clipPathsOf(levels);
+  const paths = clipPathsOf(LEVELS);
 
-  // The Google clips (pnpm google:audio). The VOICEVOX clips of the same texts stay as fallback.
-  for (const level of [...LESSON_LEVELS, 'kanji-n5', 'kanji-n4']) {
+  for (const level of GOOGLE_LEVELS) {
     for (const { siteText, voice } of [
       ...collectSiteWords(level),
       ...collectSiteSentences(level)
@@ -902,7 +654,9 @@ function listExpectedPaths() {
 
   mkdirSync(outDir, { recursive: true });
   writeFileSync(join(outDir, 'expected-paths.json'), JSON.stringify([...paths].sort()));
-  console.log(`${paths.size} clips the site can play (${levels.join(', ')})`);
+  console.log(
+    `${paths.size} clips the site can play (${[...LEVELS, ...GOOGLE_LEVELS].join(', ')})`
+  );
 }
 
 /**
@@ -957,21 +711,17 @@ async function main() {
     return;
   }
 
-  const level = argValue('level', 'n5');
-  const from = Number(argValue('from', '1'));
-  const to = Number(argValue('to', '5'));
+  const level = argValue('level', '');
   const speed = Number(argValue('speed', '1'));
   const limit = Number(argValue('limit', '0'));
-  const kindArg = argValue('kinds', CARD_KINDS.join(','));
-  const kinds = new Set(kindArg.split(',') as CardKind[]);
 
-  for (const kind of kinds) {
-    if (!CARD_KINDS.includes(kind)) {
-      throw new Error(`Unknown kind "${kind}": use ${CARD_KINDS.join(', ')}`);
-    }
+  if (!isLevel(level)) {
+    throw new Error(
+      `Unknown level "${level}": use --level ${LEVELS.join(' or ')}. The lessons are read by Google voices: pnpm google:audio.`
+    );
   }
 
-  const allCards = collectCards(level, from, to, kinds);
+  const allCards = collectCards(level);
   const limited = limit > 0 ? allCards.slice(0, limit) : allCards;
   const cards = level === 'listening' ? listeningCardsToMake(limited) : limited;
 
@@ -1014,7 +764,7 @@ async function main() {
     throw new Error(`VOICEVOX engine not reachable at ${ENGINE}. Open the VOICEVOX app first.`);
   });
 
-  console.log(`VOICEVOX ${version}, speed ${speed}, ${cards.length} cards (${kindArg})`);
+  console.log(`VOICEVOX ${version}, speed ${speed}, ${cards.length} cards (${level})`);
   mkdirSync(outDir, { recursive: true });
 
   const entries: ManifestEntry[] = [];
@@ -1141,14 +891,10 @@ async function main() {
     await writeListeningTimings(entries, speed);
   }
 
-  const runName = `${level.replace(':', '-')}-${from}-${to}${limit > 0 ? `-first${limit}` : ''}-${[...kinds].join('-')}-x${speed}`;
+  const runName = `${level}${limit > 0 ? `-first${limit}` : ''}-x${speed}`;
 
   writeFileSync(join(outDir, `${runName}.json`), `${JSON.stringify(entries, null, 2)}\n`);
-  writePreview(
-    entries,
-    `VOICEVOX ${level.toUpperCase()} bài ${from}-${to} (${kindArg}, tốc độ ${speed})`,
-    `${runName}.html`
-  );
+  writePreview(entries, `VOICEVOX ${level} (tốc độ ${speed})`, `${runName}.html`);
 
   const fallbacks = entries.filter((entry) => entry.engineReading).length;
 
