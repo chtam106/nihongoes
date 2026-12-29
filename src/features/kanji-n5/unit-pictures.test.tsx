@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { createElement, type ReactNode } from 'react';
 import { cleanup, render } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { readPicture } from './picture-size.ts';
 
 type ChildrenProps = {
   children: ReactNode;
@@ -65,8 +66,8 @@ describe('the opening picture of a unit', () => {
         expect(existsSync(file), file).toBe(true);
 
         // The frame on the page has the shape of the file, so nothing is letterboxed.
-        const data = readFileSync(file);
-        const shape = data.readUInt32BE(16) / data.readUInt32BE(20);
+        const { width, height } = readPicture(readFileSync(file));
+        const shape = width / height;
         const frame = Number(image.getAttribute('width')) / Number(image.getAttribute('height'));
 
         expect(Math.abs(shape / frame - 1), file).toBeLessThan(0.02);
