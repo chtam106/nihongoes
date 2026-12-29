@@ -56,17 +56,18 @@ function Scene({ name, size, places, columns, caption }: SceneProps) {
           {
             width: '100%',
             maxWidth: 360,
-            mx: 'auto',
-            px: 2,
-            py: 1.5
+            mx: 'auto'
           }
         ]}
       >
-        <UnitImage unit={8} name={name} size={size} style={{ marginBottom: 4 }} />
+        <UnitImage unit={8} name={name} size={size} />
         <Box
           sx={{
             display: 'grid',
-            gridTemplateColumns: columns
+            gridTemplateColumns: columns,
+            px: 1,
+            pt: 0.5,
+            pb: 1
           }}
         >
           {places.map((place) => (

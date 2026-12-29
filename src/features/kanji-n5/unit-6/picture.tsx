@@ -90,23 +90,14 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
                 DRAWING_CARD_SX,
                 {
                   display: 'grid',
-                  gridTemplateColumns: 'repeat(2, 1fr)',
+                  gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
                   textAlign: 'center',
-                  px: 1,
-                  pt: 1.5,
                   pb: 1
                 }
               ]}
             >
               {PAIRS[id].map((drawing) => (
-                <UnitImage
-                  key={drawing}
-                  unit={6}
-                  name={drawing}
-                  size={[78, 104]}
-                  maxWidth={84}
-                  style={{ marginBottom: 4 }}
-                />
+                <UnitImage key={drawing} unit={6} name={drawing} size={[78, 104]} />
               ))}
               <WordUnder {...left} />
               <WordUnder {...right} />
@@ -134,20 +125,13 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
               },
               rowGap: 2,
               textAlign: 'center',
-              px: 1,
-              py: 2
+              pb: 1
             }
           ]}
         >
           {shirts.map((shirt, index) => (
             <div key={shirt.word}>
-              <UnitImage
-                unit={6}
-                name={SHIRTS[index]}
-                size={[100, 100]}
-                maxWidth={92}
-                style={{ marginBottom: 4 }}
-              />
+              <UnitImage unit={6} name={SHIRTS[index]} size={[100, 100]} />
               <WordUnder {...shirt} />
             </div>
           ))}
