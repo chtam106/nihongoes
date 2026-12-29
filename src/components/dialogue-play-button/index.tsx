@@ -39,8 +39,10 @@ export function DialoguePlayButton({ status, onToggle }: DialoguePlayButtonProps
 }
 
 /**
- * The line being read aloud: a light sakura tint behind its text only, not the whole row (the box
- * shrinks to the text; a wrapped line still fills the width it wraps at; per the user's choice).
+ * The line of a lesson conversation being read aloud: a light sakura tint behind its text only, not
+ * the whole row (the box shrinks to the text; a wrapped line still fills the width it wraps at; per
+ * the user's choice). Mini dialogues, example sentences and the Kanji N5 `使い方` blocks show no
+ * tint (per the user's choice).
  */
 export const playingLineSx = {
   bgcolor: (theme: Theme) => alpha(theme.palette.primary.main, 0.08),

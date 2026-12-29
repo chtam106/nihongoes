@@ -3,15 +3,19 @@ import { Box } from '@mui/material';
 import { TranslationToggleActions } from '@/components/section-header-with-translation';
 import { subtleSurfaceSx } from '@/theme/surfaces.ts';
 
-type ExampleBlockProps = ComponentProps<typeof TranslationToggleActions> & {
+type ExampleBlockProps = Omit<ComponentProps<typeof TranslationToggleActions>, 'vertical'> & {
+  /**
+   * The buttons in one column at the right of the text, centered on the block's height, at every
+   * width: a mini dialogue and a Kanji N5 `使い方` block (per the user's choice). Without it they
+   * sit in a row right of the text, or above it on a phone: an example sentence (per the user's
+   * choice).
+   */
+  vertical?: boolean;
   children: ReactNode;
 };
 
-/**
- * The grey block of an example sentence or a mini dialogue, with no label (per the user's choice):
- * its buttons sit on the right of the text, or above it on a phone, where the text needs the width.
- */
-export function ExampleBlock({ children, ...actions }: ExampleBlockProps) {
+/** The grey block of an example sentence or a mini dialogue, with no label (per the user's choice). */
+export function ExampleBlock({ vertical = false, children, ...actions }: ExampleBlockProps) {
   return (
     <Box
       sx={[
@@ -20,29 +24,36 @@ export function ExampleBlock({ children, ...actions }: ExampleBlockProps) {
           px: 1.5,
           py: 1.5,
           display: 'flex',
-          flexDirection: {
-            xs: 'column',
-            sm: 'row-reverse'
-          },
-          columnGap: 2,
-          rowGap: 1
+          flexDirection: vertical
+            ? 'row-reverse'
+            : {
+                xs: 'column',
+                sm: 'row-reverse'
+              },
+          columnGap: vertical ? 1 : 2,
+          rowGap: 1,
+          // Text and buttons centered on each other: with furigana off two lines are lower than
+          // the two buttons, and the text would otherwise stick to the top.
+          alignItems: vertical ? 'center' : undefined
         }
       ]}
     >
       <Box
         sx={{
           flexShrink: 0,
-          alignSelf: {
-            xs: 'flex-end',
-            sm: 'flex-start'
-          }
+          alignSelf: vertical
+            ? undefined
+            : {
+                xs: 'flex-end',
+                sm: 'flex-start'
+              }
         }}
       >
-        <TranslationToggleActions {...actions} />
+        <TranslationToggleActions {...actions} vertical={vertical} />
       </Box>
       <Box
         sx={{
-          flex: { sm: 1 },
+          flex: vertical ? 1 : { sm: 1 },
           minWidth: 0
         }}
       >

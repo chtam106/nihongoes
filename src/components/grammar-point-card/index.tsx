@@ -16,7 +16,7 @@ import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
 import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-pattern.ts';
 import { ExampleBlock } from '@/components/example-block';
 import { SpeakableSurface } from '@/components/speakable-surface';
-import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-button';
+import { DialoguePlayButton } from '@/components/dialogue-play-button';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
@@ -89,6 +89,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
         preferences.showTranslation ? () => setShowTranslation((previous) => !previous) : undefined
       }
       action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
+      vertical
     >
       <Stack spacing={1.5}>
         {examples.map((example, lineIndex) => {
@@ -109,16 +110,13 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
                 <SpeakableSurface
                   text={sentence.jp}
                   voice={voices[lineIndex]}
-                  sx={[
-                    {
-                      boxShadow: 'none',
-                      bgcolor: 'transparent',
-                      borderRadius: 1,
-                      px: 0.5,
-                      mx: -0.5
-                    },
-                    player.index === lineIndex && playingLineSx
-                  ]}
+                  sx={{
+                    boxShadow: 'none',
+                    bgcolor: 'transparent',
+                    borderRadius: 1,
+                    px: 0.5,
+                    mx: -0.5
+                  }}
                 >
                   <GrammarHighlightedText
                     text={sentence.jp}

@@ -2,9 +2,9 @@
 
 import { useState } from 'react';
 import SubtitlesOffOutlined from '@mui/icons-material/SubtitlesOffOutlined';
-import { Box, IconButton, Stack, Tooltip, Typography } from '@mui/material';
+import { Box, Stack, Typography } from '@mui/material';
 import { DialogueLineLayout } from '@/components/dialogue-line-layout';
-import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-button';
+import { DialoguePlayButton } from '@/components/dialogue-play-button';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
 import { ExampleBlock } from '@/components/example-block';
 import { HintText } from '@/components/hint-text';
@@ -17,7 +17,6 @@ import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
-import { ReadingIcon } from './reading-icon.tsx';
 import { SheetSection } from './sheet.tsx';
 import { TargetLine } from './target-line.tsx';
 import { withoutTargets } from './target-text.ts';
@@ -57,13 +56,14 @@ type UsageBlockProps = {
   lines: readonly UsageLine[];
 };
 
-/** One item in the look of the course's example sentence, or of its mini dialogue. */
+/**
+ * One item in the look of the course's example sentence, or of its mini dialogue: the play button
+ * and the translation toggle in a column at the right, every underlined word showing its reading
+ * on a click of that word, and no tint on the line being read (per the user's choice).
+ */
 function UsageBlock({ lines }: UsageBlockProps) {
-  const { t } = useTranslation();
   const [preferences] = useUserPreferences();
-  const [showReading, setShowReading] = useState(false);
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
-  const readingLabel = showReading ? t('kanjiN5.hideReading') : t('kanjiN5.showReading');
   const spoken = lines.map(({ ja }) => rubyPlain(withoutTargets(ja)));
   const voices = miniDialogueVoices(lines);
   const player = useDialoguePlayer(
@@ -80,32 +80,15 @@ function UsageBlock({ lines }: UsageBlockProps) {
       onToggle={
         preferences.showTranslation ? () => setShowTranslation((value) => !value) : undefined
       }
-      action={
-        <>
-          <DialoguePlayButton status={player.status} onToggle={player.toggle} />
-          <Tooltip title={readingLabel}>
-            <IconButton
-              aria-label={readingLabel}
-              aria-pressed={showReading}
-              onClick={() => setShowReading((value) => !value)}
-              sx={{ color: showReading ? 'secondary.main' : 'text.secondary' }}
-            >
-              <ReadingIcon off={!showReading} />
-            </IconButton>
-          </Tooltip>
-        </>
-      }
+      action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
+      vertical
     >
       <Stack spacing={1.5}>
         {lines.map(({ speaker, ja, meaning }, index) => {
           const japanese = (
-            <SpeakableSurface
-              text={spoken[index]}
-              voice={voices[index]}
-              sx={[LINE_SURFACE_SX, player.index === index && playingLineSx]}
-            >
+            <SpeakableSurface text={spoken[index]} voice={voices[index]} sx={LINE_SURFACE_SX}>
               <Typography component="div" variant="body1" sx={SENTENCE_SX}>
-                <TargetLine ja={ja} showReading={showReading} inherit />
+                <TargetLine ja={ja} revealOnClick inherit />
               </Typography>
             </SpeakableSurface>
           );
@@ -162,7 +145,7 @@ type UsageSectionProps = {
   numeral?: string;
 };
 
-/** `Ⅲ. 使い方`: sentences to read, each showing its own readings on demand. */
+/** `Ⅲ. 使い方`: sentences to read, each underlined word showing its own reading on demand. */
 export function UsageSection({ items, numeral = 'Ⅲ' }: UsageSectionProps) {
   const { t } = useTranslation();
   const [preferences] = useUserPreferences();
@@ -170,11 +153,11 @@ export function UsageSection({ items, numeral = 'Ⅲ' }: UsageSectionProps) {
   return (
     <SheetSection numeral={numeral} title="{使|つか}い{方|かた}" meaning={t('kanjiN5.usage')}>
       <HintText sx={{ mb: 1.5 }}>
-        {t('kanjiN5.usageHint')} <ReadingIcon off sx={HINT_ICON_SX} />{' '}
-        {t('kanjiN5.usageHintReading')}
+        {t('kanjiN5.usageHint')}
         {preferences.showTranslation && (
           <>
-            , <SubtitlesOffOutlined sx={HINT_ICON_SX} /> {t('kanjiN5.usageHintTranslation')}
+            , {t('kanjiN5.usageHintTranslation')} <SubtitlesOffOutlined sx={HINT_ICON_SX} />{' '}
+            {t('kanjiN5.usageHintTranslationEnd')}
           </>
         )}
         .
