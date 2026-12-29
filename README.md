@@ -95,9 +95,9 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 | `pnpm lesson:learners`    | Write lesson pages for the learner agents            |
 | `pnpm lesson:taught`      | List the words and grammar taught before a lesson    |
 | `pnpm listening:sheet`    | Write a listening exercise for its review agent      |
-| `pnpm google:audio`       | Make Google TTS clips: vocab, phrases, kanji         |
+| `pnpm google:audio`       | Make the Google TTS clips of the lessons and kanji   |
 | `pnpm elevenlabs:audio`   | Make ElevenLabs dialogue clips (not on the site yet) |
-| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese              |
+| `pnpm voicevox:audio`     | Make VOICEVOX clips: listening exercises, mock tests |
 | `pnpm voicevox:upload`    | Upload new or changed clips to R2                    |
 | `pnpm voicevox:serve`     | Serve the clips locally on port 5055                 |
 
@@ -194,16 +194,13 @@ Setup:
 
 ### VOICEVOX audio (Cloudflare R2)
 
-Lesson audio is made ahead of time with a local [VOICEVOX](https://voicevox.hiroshiba.jp/) engine and served from the R2 bucket `nihongoes-audio` at `https://audio.nihongoes.com`. The site reads `NEXT_PUBLIC_VOICEVOX_AUDIO_URL`; when it is unset, or a clip is missing, it speaks with the Web Speech API. Each clip is named after the text it speaks (`v{voice}/{hash}.m4a`), so no manifest is needed.
+Audio is made ahead of time and served from the R2 bucket `nihongoes-audio` at `https://audio.nihongoes.com`: the lessons, the kanji and the N5 reference page with Google Cloud Text-to-Speech, the listening exercises and the mock tests with a local [VOICEVOX](https://voicevox.hiroshiba.jp/) engine. The site reads `NEXT_PUBLIC_VOICEVOX_AUDIO_URL`; when it is unset, or a clip is missing, it speaks with the Web Speech API. Each clip is named after the text it speaks (`{voice}/{hash}.m4a`), so no manifest is needed.
 
 To add or refresh audio after a content change:
 
-1. Open the VOICEVOX app (its engine listens on `127.0.0.1:50021`).
-2. `pnpm voicevox:audio --level n5 --from 1 --to 25` (and `--level n4 --from 26 --to 50`). Clips go to the git-ignored `voicevox-out/`; unchanged clips are skipped.
-3. `pnpm voicevox:upload` sends new or changed clips. It needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` in `.env.local` (see Environment variables). Never put these on Vercel. Each upload also backs up `voicevox-out/cache.json` (what was made) and `uploaded.json` (what is on R2) to `_meta/` in the bucket. If `voicevox-out/` is lost, run `pnpm voicevox:upload --restore`: `pnpm voicevox:audio` then skips every clip already on R2.
-4. If the upload replaced clips already on R2 (a reading fix remakes a clip under the same name), it bumps their revision in `src/constants/voicevox-revisions.json`. Commit that file and deploy: the site then asks for those clips as `?v=N`, so browsers and Cloudflare fetch the new ones. Clips are cached for a year (`public, max-age=31536000, immutable`), so there is nothing to purge. Each upload counts its R2 requests by month in `voicevox-out/r2-usage.json`, keeps the size of the clips on R2, prints both against the free allowance (1M Class A and 10M Class B a month, 10 GB stored), and stops before a run that would pass it unless you add `--over-free`. `pnpm voicevox:upload --headers` sets that header again on every clip already on R2.
-
-Vocabulary, useful phrases, kanji, grammar flashcards, example sentences and dialogues have their own command, `pnpm google:audio --level n5` (or `--level kanji:grade-1`), which needs `GOOGLE_TTS_API_KEY` and not the VOICEVOX app. It skips clips already made and stops at 900,000 characters a month, under the free million; upload its clips with `pnpm voicevox:upload` too.
+1. Lessons and kanji: `pnpm google:audio --level n5` (or `n4`, `n5-reference`, `kanji-n5`, `kanji-n4`, `kanji:grade-1`, `all`), which needs `GOOGLE_TTS_API_KEY` in `.env.local`. It skips clips already made and stops at 900,000 characters a month, under the free million. Listening exercises and mock tests: open the VOICEVOX app (its engine listens on `127.0.0.1:50021`), then `pnpm voicevox:audio --level listening` or `--level mock`. Clips go to the git-ignored `voicevox-out/`; unchanged clips are skipped.
+2. `pnpm voicevox:upload` sends new or changed clips. It needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` in `.env.local` (see Environment variables). Never put these on Vercel. Each upload also backs up `voicevox-out/cache.json` (what was made) and `uploaded.json` (what is on R2) to `_meta/` in the bucket. If `voicevox-out/` is lost, run `pnpm voicevox:upload --restore`: `pnpm voicevox:audio` then skips every clip already on R2.
+3. If the upload replaced clips already on R2 (a reading fix remakes a clip under the same name), it bumps their revision in `src/constants/voicevox-revisions.json`. Commit that file and deploy: the site then asks for those clips as `?v=N`, so browsers and Cloudflare fetch the new ones. Clips are cached for a year (`public, max-age=31536000, immutable`), so there is nothing to purge. Each upload counts its R2 requests by month in `voicevox-out/r2-usage.json`, keeps the size of the clips on R2, prints both against the free allowance (1M Class A and 10M Class B a month, 10 GB stored), and stops before a run that would pass it unless you add `--over-free`. `pnpm voicevox:upload --headers` sets that header again on every clip already on R2.
 
 To listen locally before uploading, run `pnpm voicevox:serve` and set `NEXT_PUBLIC_VOICEVOX_AUDIO_URL=http://localhost:5055` in `.env.local`. On Vercel, set it to `https://audio.nihongoes.com` and redeploy (it is read at build time).
 

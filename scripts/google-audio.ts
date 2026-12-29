@@ -6,9 +6,11 @@
  * Needs `GOOGLE_TTS_API_KEY` in `.env.local`. Run with:
  *   pnpm google:audio --samples                       (a few words in Neural2 and Chirp 3 HD voices)
  *   pnpm google:audio --level n5 --from 1 --to 25     (everything the lessons read aloud)
+ *   pnpm google:audio --level n5-reference            (the N5 reference page: verb tables, charts, examples)
  *   pnpm google:audio --level kanji:grade-1           (a kanji track: readings + example words)
  *   pnpm google:audio --level kanji-n5 --from 1 --to 20   (the Kanji N5 units)
  *   pnpm google:audio --level kanji-n4 --from 21 --to 50  (the Kanji N4 units)
+ *   pnpm google:audio --level all                     (every level above, in that order)
  *   ... --reference                               (a JLPT level: only its reference blocks)
  *   ... --kinds words | sentences                     (one of the two; both when left out)
  *   ... --limit N, --dry-run                          (first N words; print the words, no request)
@@ -23,7 +25,12 @@ import { voicevoxAudioPath } from '@/constants/voicevox';
 import { yomiganaSsml } from '@/utils/yomigana';
 import { encodeM4a, ENCODE_VERSION } from './encode-audio';
 import { GOOGLE_SAMPLE_VOICES, googleSpeech, googleUsageLine } from './google-tts';
-import { collectSiteSentences, collectSiteWords, hasKanaReading } from './site-words';
+import {
+  collectSiteSentences,
+  collectSiteWords,
+  GOOGLE_LEVELS,
+  hasKanaReading
+} from './site-words';
 
 const rootDir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(rootDir, 'voicevox-out');
@@ -124,10 +131,12 @@ async function main() {
     throw new Error(`Unknown kind "${unknown}": use words, sentences`);
   }
 
-  const collected = [
-    ...(kinds.includes('words') ? collectSiteWords(level, from, to) : []),
-    ...(kinds.includes('sentences') ? collectSiteSentences(level, from, to) : [])
-  ];
+  // N5 and N4 first: words with the same kana share the clip of the first one made.
+  const levels = level === 'all' ? GOOGLE_LEVELS : [level];
+  const collected = levels.flatMap((one) => [
+    ...(kinds.includes('words') ? collectSiteWords(one, from, to) : []),
+    ...(kinds.includes('sentences') ? collectSiteSentences(one, from, to) : [])
+  ]);
   const all = hasFlag('reference') ? collected.filter(({ id }) => /:r\d+\./.test(id)) : collected;
   const words = limit > 0 ? all.slice(0, limit) : all;
   const unreadable = words.filter((word) => !hasKanaReading(word));

@@ -10,6 +10,8 @@ paths:
 
 # Chữ gửi cho VOICEVOX
 
+Từ 29/12/2026 VOICEVOX chỉ còn đọc bài luyện nghe và đề thi thử (`pnpm voicevox:audio --level listening` / `--level mock`, người dùng chọn); mọi bài N5, N4, Kanji N5, Kanji N4 và các track kanji do giọng Google đọc (`pnpm google:audio`, `audio.md`). Quy trình dưới đây là của script VOICEVOX; cách đọc lấy từ furigana (`spoken-reading.ts`, `yomigana.ts`) dùng chung cho cả hai.
+
 Gửi KANJI TRƯỚC, kèm dấu câu theo `japanese-punctuation.md` (người dùng chọn 24/12/2026, thay cho ý định gửi toàn hiragana). Engine nhận ra từ nhờ kanji nên đặt trọng âm và tách từ đúng hơn. `scripts/voicevox-audio.ts` đã làm theo cách này.
 
 ## Quy trình
@@ -18,8 +20,7 @@ Gửi KANJI TRƯỚC, kèm dấu câu theo `japanese-punctuation.md` (người d
 2. Gửi nguyên kanji và dấu câu. `、` `。` tạo chỗ nghỉ, `？` làm giọng lên cuối câu.
 3. **Bắt buộc so cách đọc** (người dùng chọn). So kana engine trả về từ `/audio_query` với cách đọc lấy từ furigana (`sentenceReading`, `wordReading` trong `src/utils/spoken-reading.ts`). Chuỗi này chỉ dùng để so, không phải chữ gửi đi đầu tiên.
    - Khớp: tạo audio từ bản kanji.
-   - Lệch, từ đơn: gửi lại cả từ bằng katakana (`はは` viết hiragana bị đọc `ワワ`).
-   - Lệch, trong câu (kể cả câu mẫu ở `phrases`): chỉ từ có kanji bị đọc sai viết bằng katakana (`お名前はナンですか？`), các từ khác giữ kanji để không lệch trọng âm (`fewestForced`). Không bao giờ viết cả câu bằng katakana: trợ từ `は` thành `ハ` và bị đọc "ha".
+   - Lệch, trong câu: chỉ từ có kanji bị đọc sai viết bằng katakana (`お名前はナンですか？`), các từ khác giữ kanji để không lệch trọng âm (`fewestForced`). Không bao giờ viết cả câu bằng katakana: trợ từ `は` thành `ハ` và bị đọc "ha".
    - Cách đọc còn kanji, số hoặc chữ Latin: script không tạo audio mới cho card đó, liệt kê id và kết thúc với mã lỗi 1. Audio đã tạo trước đây vẫn giữ. `--dry-run` cũng liệt kê các card này.
    - Khi so cả câu, `は`/`わ` và `へ`/`え` được coi là như nhau; sau đó `haHeMisread` so riêng trợ từ theo `soundedReading` và in `は / へ read the wrong way?`. Báo nhầm vì một từ kana có `は` / `へ` (`ごはん`) thì thêm từ đó vào `HA_HE_WORDS` (`src/utils/spoken-reading.ts`).
 4. Giữ nguyên chữ trợ từ `は` `へ` `を`. Không đổi thành `わ` `え` `お`.
