@@ -956,8 +956,8 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       en: 'The New Year holiday'
     },
     intro: {
-      vi: 'Nozomi kể cho Ivan nghe về chuyến về quê ở Hokkaido đầy tuyết dịp Tết.',
-      en: 'Nozomi tells Ivan about going back to snowy Hokkaido for the New Year.'
+      vi: 'Nozomi kể cho Ivan nghe về kỳ nghỉ Tết vừa rồi của mình.',
+      en: 'Nozomi tells Ivan about her New Year holiday.'
     },
     speakers: [
       {
@@ -1113,7 +1113,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           'のぞみさん',
           'のぞみさんの お{母|かあ}さん',
-          'イワンさん',
+          'のぞみさんの おばあさん',
           'のぞみさんの お{父|とう}さん'
         ],
         answer: 1
@@ -1121,7 +1121,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       {
         id: 'winter-holiday-3',
         prompt: 'イワンさんは お{正|しょう}{月|がつ}に どこに いましたか。',
-        choices: ['りょう', '{国|くに}の うち', 'おんせん', '{友|とも}だちの うち'],
+        choices: ['りょう', '{国|くに}の うち', 'おんせん', 'ほっかいどう'],
         answer: 0
       },
       {
@@ -2223,7 +2223,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'yuri',
         ja: 'じゃあ、わたしの CDも かして あげましょうか。ふるい ジャズの CDが ありますよ。',
         translation: {
-          vi: 'Vậy tôi cho anh mượn đĩa của tôi nhé? Tôi có một đĩa jazz xưa.',
+          vi: 'Vậy tôi cho anh mượn cả đĩa của tôi nữa nhé? Tôi có một đĩa jazz xưa.',
           en: 'Then shall I lend you mine too? I have an old jazz CD.'
         }
       },
@@ -2239,8 +2239,8 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'paul',
         ja: 'そうだ。{土|ど}{曜|よう}{日|び}に ジャズの コンサートが あります。いっしょに いかがですか。',
         translation: {
-          vi: 'À đúng rồi. Thứ bảy có buổi hòa nhạc jazz. Bạn đi cùng tôi không?',
-          en: 'Oh, I know. There is a jazz concert on Saturday. Would you like to come with me?'
+          vi: 'À đúng rồi. Thứ bảy có buổi hòa nhạc jazz. Chị đi cùng tôi không?',
+          en: 'Oh, that reminds me. There is a jazz concert on Saturday. Would you like to come with me?'
         }
       },
       {
@@ -2248,14 +2248,14 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{土|ど}{曜|よう}{日|び}ですか。ざんねんですが、その {日|ひ}は かぶきを {見|み}る やくそくが あります。',
         translation: {
           vi: 'Thứ bảy à? Tiếc quá, hôm đó tôi có hẹn đi xem kabuki rồi.',
-          en: "Saturday? I'm sorry, I have plans to see kabuki that day."
+          en: "Saturday? I'm sorry, but I have plans to see kabuki that day."
         }
       },
       {
         speakerId: 'paul',
         ja: 'かぶきですか。いいですね。ごしゅじんと {行|い}きますか。',
         translation: {
-          vi: 'Kabuki à. Hay nhỉ. Bạn đi với chồng à?',
+          vi: 'Kabuki à. Hay nhỉ. Chị đi với chồng à?',
           en: 'Kabuki? How nice. Are you going with your husband?'
         }
       },
@@ -2271,13 +2271,13 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'paul',
         ja: 'あ、すみません！かぶきの ことばは わかりますか。',
         translation: {
-          vi: 'A, xin lỗi! Bạn có hiểu lời thoại trong kabuki không?',
+          vi: 'A, xin lỗi! Chị có hiểu lời thoại trong kabuki không?',
           en: 'Oh, sorry! Do you understand the language in kabuki?'
         }
       },
       {
         speakerId: 'yuri',
-        ja: 'ううん……ぜんぜん わかりません。でも、きものが とても きれいです。',
+        ja: 'うーん……ぜんぜん わかりません。でも、きものが とても きれいです。',
         translation: {
           vi: 'Ừm... tôi chẳng hiểu gì cả. Nhưng kimono thì đẹp lắm.',
           en: 'Hmm... I do not understand it at all. But the kimonos are very beautiful.'
@@ -2311,7 +2311,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'paul',
         ja: 'わあ、よかった！じゃあ、チケットを {三|さん}まい {買|か}いますね。いもうとさんも ぜひ！',
         translation: {
-          vi: 'Ôi, hay quá! Vậy tôi mua 3 vé nhé. Em gái bạn nhất định phải đến đấy!',
+          vi: 'Ôi, hay quá! Vậy tôi mua 3 vé nhé. Em gái chị nhất định phải đến đấy!',
           en: 'Oh, great! Then I will buy three tickets. Your sister must come too!'
         }
       }
@@ -2340,11 +2340,11 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         prompt: 'コンサートは {何|なん}{時|じ}からですか。',
         choices: [
           '{五|ご}{時|じ}',
-          '{六|ろく}{時|じ}{半|はん}',
-          '{七|しち}{時|じ}{半|はん}',
-          '{八|はち}{時|じ}'
+          '{五|ご}{時|じ}{半|はん}',
+          '{七|しち}{時|じ}',
+          '{七|しち}{時|じ}{半|はん}'
         ],
-        answer: 2
+        answer: 3
       },
       {
         id: 'concert-ticket-5',
@@ -2390,7 +2390,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'nick',
-        ja: 'とうきょうが かつと {思|おも}います。さいきん、とても つよいですから。',
+        ja: '{東|とう}{京|きょう}が かつと {思|おも}います。さいきん、とても つよいですから。',
         translation: {
           vi: 'Tôi nghĩ Tokyo thắng. Dạo này họ mạnh lắm.',
           en: 'I think Tokyo will win. They have been very strong lately.'
@@ -2408,7 +2408,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'nick',
         ja: 'でも、けさの ニュースを {聞|き}きましたか。おおさかの いちばん いい {人|ひと}が びょうきだと {言|い}って いました。',
         translation: {
-          vi: 'Nhưng bạn nghe tin sáng nay chưa? Người ta nói cầu thủ giỏi nhất của Osaka bị ốm.',
+          vi: 'Nhưng chị nghe tin sáng nay chưa? Người ta nói cầu thủ giỏi nhất của Osaka bị ốm.',
           en: "But did you hear the news this morning? They said Osaka's best player is ill."
         }
       },
@@ -2438,10 +2438,10 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'nick',
-        ja: 'いいですね。でも、{六|ろく}{時|じ}まで かいぎに {出|で}なければ なりません。',
+        ja: 'いいですね。でも、{六|ろく}{時|じ}まで かいぎが あります。',
         translation: {
-          vi: 'Hay đấy. Nhưng tôi phải họp đến 6 giờ.',
-          en: 'Good idea. But I have to be in a meeting until six.'
+          vi: 'Hay đấy. Nhưng tôi có cuộc họp đến 6 giờ.',
+          en: 'Good idea. But I have a meeting until six.'
         }
       },
       {
@@ -2454,10 +2454,10 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'nick',
-        ja: 'じゃあ、{駅|えき}の {近|ちか}くの {店|みせ}に しませんか。{大|おお}きい テレビが ありますよ。',
+        ja: 'じゃあ、{駅|えき}の {近|ちか}くの {店|みせ}で {見|み}ませんか。{大|おお}きい テレビが ありますよ。',
         translation: {
-          vi: 'Vậy mình đến quán gần nhà ga nhé? Ở đó có ti vi to lắm.',
-          en: 'Then how about the place near the station? It has a big TV.'
+          vi: 'Vậy mình xem ở quán gần nhà ga nhé? Ở đó có ti vi to lắm.',
+          en: 'Then shall we watch it at the place near the station? It has a big TV.'
         }
       },
       {
@@ -2470,7 +2470,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'nick',
-        ja: 'じゃあ、すぐ よやくします。もし とうきょうが かったら、ぼくが お{金|かね}を はらいますよ。',
+        ja: 'じゃあ、すぐ よやくします。もし {東|とう}{京|きょう}が かったら、ぼくが お{金|かね}を はらいますよ。',
         translation: {
           vi: 'Vậy tôi đặt chỗ ngay. Nếu Tokyo thắng thì tôi trả tiền cho.',
           en: 'Then I will book now. If Tokyo wins, I will pay.'
@@ -2478,7 +2478,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'maki',
-        ja: 'えっ、ほんとうですか！じゃあ、わたしも とうきょうが かつと {思|おも}います！',
+        ja: 'えっ、ほんとうですか！じゃあ、わたしも {東|とう}{京|きょう}が かつと {思|おも}います！',
         translation: {
           vi: 'Ơ, thật à! Vậy tôi cũng nghĩ là Tokyo thắng!',
           en: 'What, really! Then I think Tokyo will win too!'
@@ -2488,7 +2488,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'nick',
         ja: 'ええっ、まきさん、おおさかは？',
         translation: {
-          vi: 'Ơ kìa, Maki, thế còn Osaka thì sao?',
+          vi: 'Ơ kìa, chị Maki, thế còn Osaka thì sao?',
           en: 'What? Maki, what about Osaka?'
         }
       }
@@ -2504,8 +2504,8 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         id: 'watching-baseball-2',
         prompt: 'ニックさんは ニュースで {何|なに}を {聞|き}きましたか。',
         choices: [
-          'しあいの {時|じ}{間|かん}が かわった こと',
-          'とうきょうが まけた こと',
+          'とうきょうが さいきん つよい こと',
+          'おおさかが {先|せん}{週|しゅう} まけた こと',
           'いちばん いい {人|ひと}が びょうきの こと',
           '{雨|あめ}で しあいが ない こと'
         ],
@@ -2518,7 +2518,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
           'やきゅうを します。',
           'ビールを {飲|の}みます。',
           '{店|みせ}で {待|ま}ちます。',
-          'かいぎに {出|で}ます。'
+          'かいぎを します。'
         ],
         answer: 3
       },
@@ -2528,8 +2528,8 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           '{会|かい}{社|しゃ}',
           '{駅|えき}の {近|ちか}くの {店|みせ}',
-          'まきさんの うち',
-          'やきゅうじょう'
+          '{会|かい}{社|しゃ}の {近|ちか}くの {店|みせ}',
+          'ニックさんの うち'
         ],
         answer: 1
       },
@@ -2817,7 +2817,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'okada',
-        ja: 'わたしの まちにも、さくらの きが {三|さん}{百|びゃく}{本|ぼん}ぐらい ありますよ。{川|かわ}の {近|ちか}くです。',
+        ja: 'わたしの まちにも、さくらの きが {三|さん}{百|びゃっ}{本|ぽん}ぐらい ありますよ。{川|かわ}の {近|ちか}くです。',
         translation: {
           vi: 'Thị trấn của bác cũng có khoảng 300 cây anh đào đấy. Ở gần sông.',
           en: 'In my town there are about three hundred cherry trees too. They are near the river.'
@@ -2825,7 +2825,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'emily',
-        ja: '{三|さん}{百|びゃく}{本|ぼん}！{見|み}たいです！',
+        ja: '{三|さん}{百|びゃっ}{本|ぽん}！{見|み}たいです！',
         translation: {
           vi: '300 cây ạ! Cháu muốn xem quá!',
           en: 'Three hundred! I want to see them!'
@@ -2843,7 +2843,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'okada',
         ja: 'あきは もみじも きれいです。{十|じゅう}{一|いち}{月|がつ}の おわりごろが いいですね。',
         translation: {
-          vi: 'Mùa thu lá phong cũng đẹp nữa. Khoảng cuối tháng 11 là đẹp nhất.',
+          vi: 'Mùa thu lá phong cũng đẹp nữa. Khoảng cuối tháng 11 là đẹp đấy.',
           en: 'In autumn the maple leaves are beautiful too. Around the end of November is good.'
         }
       },
@@ -2892,17 +2892,17 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       {
         id: 'seasons-talk-1',
         prompt: 'おかださんは いつが いちばん {好|す}きですか。',
-        choices: ['はる', '{夏|なつ}', 'あき', '{冬|ふゆ}'],
+        choices: ['はる', 'なつ', 'あき', 'ふゆ'],
         answer: 2
       },
       {
         id: 'seasons-talk-2',
-        prompt: 'エミリーさんは {四|し}{月|がつ}に {何|なに}を しましたか。',
+        prompt: 'うえのの こうえんは どうでしたか。',
         choices: [
-          '{海|うみ}へ {行|い}きました。',
-          'お{花|はな}{見|み}を しました。',
-          'もみじを {見|み}ました。',
-          '{山|やま}へ {行|い}きました。'
+          'しずかで、いい ところでした。',
+          '{人|ひと}が {多|おお}くて、にぎやかでした。',
+          'あまり ゆうめいじゃ ありませんでした。',
+          'きれいでしたが、さむかったです。'
         ],
         answer: 1
       },
@@ -2912,7 +2912,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           '{川|かわ}の {近|ちか}く',
           '{駅|えき}の {前|まえ}',
-          '{学|がっ}{校|こう}の {中|なか}',
+          'こうえんの {中|なか}',
           '{海|うみ}の {近|ちか}く'
         ],
         answer: 0
@@ -2921,7 +2921,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         id: 'seasons-talk-4',
         prompt: 'もみじは いつごろが いいですか。',
         choices: [
-          '{九|く}{月|がつ}の はじめ',
+          '{十|じゅう}{一|いち}{月|がつ}の はじめ',
           '{十|じゅう}{月|がつ}の はじめ',
           '{十|じゅう}{月|がつ}の おわり',
           '{十|じゅう}{一|いち}{月|がつ}の おわり'

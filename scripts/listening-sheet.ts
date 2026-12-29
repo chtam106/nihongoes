@@ -62,7 +62,9 @@ const VOWEL_ROWS = [
 
 /**
  * Moras as they are heard, so that only real differences are left between the text and the engine:
- * a long vowel takes the vowel before it (キョウ and キョー are read キョオ) and ヲ is オ.
+ * a long vowel takes the vowel before it (キョウ and キョー are read キョオ) and ヲ is オ. Both sides
+ * go through it: the engine spells the same long vowel now as オ (トオキョオ), now as ウ (フウトウ),
+ * so its spelling tells nothing about how the clip sounds; a split reading is only heard.
  */
 function heard(moras: readonly string[]): string {
   return moras
