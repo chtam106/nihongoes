@@ -49,7 +49,7 @@ export const unit17Strokes: Record<string, readonly string[]> = {
     'M32,29V79',
     'M13,54H52',
     'M13,79H52',
-    'M57,27H98',
+    'M60,27H99',
     'M79,27V87q0,9 -13,3'
   ],
   住: [

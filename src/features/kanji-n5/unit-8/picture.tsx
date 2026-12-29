@@ -25,7 +25,13 @@ type TaskFigureProps = {
 /** A dog beside, between, behind, in front of or in something. */
 export function TaskFigure({ name }: TaskFigureProps) {
   return (
-    <Box sx={{ mb: 1 }}>
+    // Full width, so the frame has its size before the picture loads.
+    <Box
+      sx={{
+        width: '100%',
+        mb: 1
+      }}
+    >
       <UnitImage unit={8} name={name} size={[240, 135]} maxWidth={220} align="start" />
     </Box>
   );

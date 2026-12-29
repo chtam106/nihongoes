@@ -65,6 +65,10 @@ const groupsA: WordGroup<Bilingual>[] = [
       b(
         'Thứ làm mốc đứng trước, vị trí đứng sau, nối bằng の: 駅の近く (えきのちかく) là gần ga. Mọi từ chỉ vị trí của bài này đều dùng như vậy.',
         'The landmark comes first and the position after it, joined by の: 駅の近く (えきのちかく) is near the station. All the position words of this unit work this way.'
+      ),
+      b(
+        'Thêm の và một danh từ vào sau 近く để nói thứ ở gần đó: 駅の近くの店 (えきのちかくのみせ) là cửa hàng gần ga.',
+        'Add の and a noun after 近く to talk about something nearby: 駅の近くの店 (えきのちかくのみせ) is a store near the station.'
       )
     ]
   },

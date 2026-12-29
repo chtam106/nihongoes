@@ -30,7 +30,13 @@ type TaskFigureProps = {
 /** A shirt of one color, or a big and a small box with an arrow at one of them. */
 export function TaskFigure({ name }: TaskFigureProps) {
   return (
-    <Box sx={{ mb: 1 }}>
+    // Full width, so the frame has its size before the picture loads.
+    <Box
+      sx={{
+        width: '100%',
+        mb: 1
+      }}
+    >
       <UnitImage
         unit={6}
         name={name}

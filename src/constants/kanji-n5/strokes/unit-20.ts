@@ -103,7 +103,7 @@ export const unit20Strokes: Record<string, readonly string[]> = {
     'M32,70H77',
     'M27,79C25,85 21,90 15,95',
     'M41,76V89q0,7 8,7H67q8,0 9,-10',
-    'M51,74L59,83',
+    'M52,78L59,86',
     'M80,77C86,82 91,87 95,93'
   ],
   味: [

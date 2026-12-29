@@ -340,7 +340,7 @@ const usageB: UsageLine<Bilingual>[][] = [
     {
       ja: 'きのうは{１２|じゅうに}{時|じ}に__{帰|かえ}りました__から、{今朝|けさ}は{９時|くじ}に__{起|お}きました__。',
       meaning: b(
-        'Hôm qua 12 giờ tôi mới về nên sáng nay 9 giờ tôi mới dậy.',
+        'Hôm qua 12 giờ đêm tôi mới về nên sáng nay 9 giờ tôi mới dậy.',
         'I got home at midnight yesterday, so I got up at 9 this morning.'
       )
     }
