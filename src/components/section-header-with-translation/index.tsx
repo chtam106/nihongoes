@@ -11,13 +11,16 @@ type TranslationToggleActionsProps = {
   onToggle?: () => void;
   /** More icon buttons before the toggle (the dialogue read-all button). */
   action?: ReactNode;
+  /** One column at the right of a block, centered on its height. */
+  vertical?: boolean;
 };
 
 /** The given action, then the show/hide translation toggle (an icon, per the user's choice). */
 export function TranslationToggleActions({
   showTranslation,
   onToggle,
-  action
+  action,
+  vertical = false
 }: TranslationToggleActionsProps) {
   const { t } = useTranslation();
   const toggleLabel = showTranslation ? t('course.hideTranslation') : t('course.showTranslation');
@@ -31,6 +34,12 @@ export function TranslationToggleActions({
           alignItems: 'center',
           gap: 0.5,
           my: -1
+        },
+        vertical && {
+          flexDirection: 'column',
+          gap: 0,
+          my: -1,
+          mr: -1
         }
       ]}
     >

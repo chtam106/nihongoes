@@ -106,14 +106,14 @@ export const kanjiN5 = {
     en: 'Click any kanji to see what it means.'
   },
   usageHint: {
-    vi: 'Tự đọc các từ gạch chân trước. Bấm',
-    en: 'First try to read the underlined words yourself. Tap'
-  },
-  usageHintReading: {
-    vi: 'để hiện cách đọc',
-    en: 'to show the readings'
+    vi: 'Tự đọc các từ gạch chân trước, rồi bấm vào từng từ để hiện cách đọc của từ đó',
+    en: 'First try to read the underlined words yourself, then tap a word to show its reading'
   },
   usageHintTranslation: {
+    vi: 'bấm',
+    en: 'tap'
+  },
+  usageHintTranslationEnd: {
     vi: 'để hiện bản dịch',
     en: 'to show the translation'
   },
