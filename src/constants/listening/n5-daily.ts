@@ -6,6 +6,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'new-neighbor',
     kind: 'dialogue',
+    afterLesson: 23,
     title: {
       vi: 'Người hàng xóm mới',
       en: 'The new neighbor'
@@ -31,7 +32,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
     lines: [
       {
         speakerId: 'nguyen',
-        ja: 'はじめまして。きのう となりの へやに {来|き}ました、グエンです。',
+        ja: 'はじめまして。きのう となりの へやに {来|き}ました。グエンです。',
         translation: {
           vi: 'Chào bác ạ. Cháu là Nguyen, hôm qua cháu mới chuyển đến phòng bên cạnh.',
           en: 'Nice to meet you. I am Nguyen, I moved into the room next door yesterday.'
@@ -146,7 +147,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       {
         id: 'new-neighbor-1',
         prompt: 'グエンさんは {佐|さ}{藤|とう}さんに {何|なに}を あげましたか。',
-        choices: ['お{茶|ちゃ}', 'コーヒー', 'おかし', '{花|はな}'],
+        choices: ['お{茶|ちゃ}', 'コーヒー', 'くだもの', '{花|はな}'],
         answer: 1
       },
       {
@@ -198,6 +199,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'garbage-day',
     kind: 'dialogue',
+    afterLesson: 20,
     title: {
       vi: 'Ngày đổ rác',
       en: 'Garbage day'
@@ -395,6 +397,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'greengrocer',
     kind: 'dialogue',
+    afterLesson: 19,
     title: {
       vi: 'Ở cửa hàng rau',
       en: "At the greengrocer's"
@@ -460,9 +463,9 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'ono',
-        ja: 'そうですか。こまりました。こんや、カレーを {作|つく}りたいんですが……。',
+        ja: 'そうですか。こまりました。こんばん、カレーを {作|つく}りたいんですが……。',
         translation: {
-          vi: 'Vậy à. Gay quá. Tối nay tôi định nấu cà ri...',
+          vi: 'Vậy à. Gay quá. Tối nay tôi muốn nấu cà ri...',
           en: 'I see. That is a problem. I want to make curry tonight...'
         }
       },
@@ -492,10 +495,10 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'ono',
-        ja: 'じゃあ、{作|つく}って みます。{小|ちい}さいのを {一|ひと}つ ください。',
+        ja: 'じゃあ、かぼちゃを {買|か}います。{小|ちい}さいのを {一|ひと}つ ください。',
         translation: {
-          vi: 'Vậy tôi nấu thử xem. Bán cho tôi một quả nhỏ.',
-          en: 'Then I will try making it. One small one, please.'
+          vi: 'Vậy tôi mua bí đỏ. Bán cho tôi một quả nhỏ.',
+          en: 'Then I will buy a pumpkin. One small one, please.'
         }
       },
       {
@@ -545,18 +548,13 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'greengrocer-2',
-        prompt: '{小|お}のさんは どうして こまりましたか。',
-        choices: [
-          'トマトが {高|たか}かったから',
-          'お{金|かね}が なかったから',
-          'じゃがいもが なかったから',
-          '{店|みせ}が {休|やす}みだったから'
-        ],
-        answer: 2
+        prompt: '{店|みせ}に {何|なに}が ありませんでしたか。',
+        choices: ['トマト', 'じゃがいも', 'かぼちゃ', 'バナナ'],
+        answer: 1
       },
       {
         id: 'greengrocer-3',
-        prompt: '{小|お}のさんは こんや {何|なに}を {作|つく}りますか。',
+        prompt: '{小|お}のさんは こんばん {何|なに}を {作|つく}りますか。',
         choices: ['かぼちゃの カレー', 'じゃがいもの カレー', 'トマトの サラダ', 'バナナの ケーキ'],
         answer: 0
       },
@@ -582,6 +580,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'busy-morning',
     kind: 'dialogue',
+    afterLesson: 22,
     title: {
       vi: 'Buổi sáng vội vàng',
       en: 'A busy morning'
@@ -762,197 +761,231 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
     ]
   },
   {
-    id: 'hair-salon',
+    id: 'bicycle-rental',
     kind: 'dialogue',
+    afterLesson: 25,
     title: {
-      vi: 'Ở tiệm làm tóc',
-      en: 'At the hair salon'
+      vi: 'Thuê xe đạp',
+      en: 'Renting a bicycle'
     },
     intro: {
-      vi: 'Nakayama muốn đổi kiểu tóc trước khi bắt đầu công việc mới.',
-      en: 'Nakayama wants a new hairstyle before starting a new job.'
+      vi: 'Julia đến cửa hàng cho thuê xe đạp trước nhà ga để đi thăm thị trấn.',
+      en: 'Julia goes to the bicycle rental shop in front of the station before looking around town.'
     },
     speakers: [
       {
-        id: 'nakayama',
-        name: '{中|なか}{山|やま}',
+        id: 'julia',
+        name: 'ジュリア',
         gender: 'female',
-        voice: 8
+        voice: 46
       },
       {
-        id: 'stylist',
-        name: 'びようし',
+        id: 'clerk',
+        name: '{店|みせ}の {人|ひと}',
         gender: 'male',
         voice: 13
       }
     ],
     lines: [
       {
-        speakerId: 'stylist',
-        ja: 'いらっしゃいませ。{三|さん}{時|じ}の よやくの {中|なか}{山|やま}さんですね。',
+        speakerId: 'julia',
+        ja: 'すみません。{自|じ}{転|てん}{車|しゃ}を {借|か}りたいです。いくらですか。',
         translation: {
-          vi: 'Kính chào quý khách. Chị là Nakayama, hẹn lúc 3 giờ đúng không ạ?',
-          en: "Welcome. You are Ms. Nakayama, with the three o'clock booking, right?"
+          vi: 'Xin lỗi, tôi muốn thuê xe đạp. Giá bao nhiêu vậy anh?',
+          en: 'Excuse me, I would like to rent a bicycle. How much is it?'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: 'はい。よろしく お{願|ねが}いします。',
+        speakerId: 'clerk',
+        ja: '{一|いち}{時|じ}{間|かん} {三|さん}{百|びゃく}{円|えん}、{三|さん}{時|じ}{間|かん}まで {六|ろっ}{百|ぴゃく}{円|えん}、{一|いち}{日|にち} {千|せん}{円|えん}です。どこへ {行|い}きますか。',
         translation: {
-          vi: 'Vâng. Nhờ anh nhé.',
-          en: 'Yes. Thank you.'
+          vi: 'Một tiếng 300 yên, tối đa 3 tiếng là 600 yên, cả ngày 1.000 yên. Chị định đi đâu ạ?',
+          en: 'It is 300 yen for an hour, 600 yen for up to three hours, and 1,000 yen for the day. Where are you going?'
         }
       },
       {
-        speakerId: 'stylist',
-        ja: 'きょうは どんな かみに しますか。',
+        speakerId: 'julia',
+        ja: 'おしろと こうえんへ {行|い}きたいです。とおいですか。',
         translation: {
-          vi: 'Hôm nay chị muốn làm kiểu tóc thế nào?',
-          en: 'What kind of hairstyle would you like today?'
+          vi: 'Tôi muốn đi lâu đài và công viên. Có xa không anh?',
+          en: 'I want to go to the castle and the park. Are they far?'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: 'みじかく きりたいです。なつは とても あついですから。',
+        speakerId: 'clerk',
+        ja: 'おしろは {近|ちか}いですよ。ここから {自|じ}{転|てん}{車|しゃ}で {十|じゅっ}{分|ぷん}です。こうえんは おしろから {二|に}{十|じゅっ}{分|ぷん}、ここから {三|さん}{十|じゅっ}{分|ぷん}ぐらい かかります。{歩|ある}いたら、{一|いち}{時|じ}{間|かん}ですね。',
         translation: {
-          vi: 'Tôi muốn cắt ngắn. Mùa hè nóng quá mà.',
-          en: 'I want to cut it short. Summer is so hot.'
+          vi: 'Lâu đài thì gần. Từ đây đi xe đạp 10 phút. Công viên thì từ lâu đài đi thêm 20 phút, từ đây mất khoảng 30 phút. Đi bộ thì mất một tiếng đấy.',
+          en: 'The castle is close: ten minutes by bicycle from here. The park is twenty minutes from the castle, about thirty minutes from here. On foot it would take an hour.'
         }
       },
       {
-        speakerId: 'stylist',
-        ja: 'いいですね。どのくらい きりましょうか。',
+        speakerId: 'julia',
+        ja: 'じゃあ、{一|いち}{日|にち} {借|か}ります。{小|ちい}さい {自|じ}{転|てん}{車|しゃ}は ありますか。わたしは せが ひくいですから。',
         translation: {
-          vi: 'Hay đấy ạ. Tôi cắt khoảng bao nhiêu thì được?',
-          en: 'Good idea. How much shall I cut?'
+          vi: 'Vậy tôi thuê cả ngày. Có xe đạp nhỏ không anh? Vì tôi thấp người.',
+          en: 'Then I will rent one for the day. Do you have a small bicycle? I am short.'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: '{十|じゅっ}センチぐらい きって ください。',
+        speakerId: 'clerk',
+        ja: '{小|ちい}さいのは {赤|あか}いのと {青|あお}いのが あります。どちらが いいですか。',
         translation: {
-          vi: 'Anh cắt khoảng 10 cm nhé.',
-          en: 'About ten centimeters, please.'
+          vi: 'Xe nhỏ có chiếc đỏ và chiếc xanh. Chị chọn chiếc nào ạ?',
+          en: 'The small ones come in red and blue. Which would you like?'
         }
       },
       {
-        speakerId: 'stylist',
-        ja: 'えっ、{十|じゅっ}センチも！だいじょうぶですか。',
+        speakerId: 'julia',
+        ja: '{青|あお}いのを お{願|ねが}いします。……あ、ちょっと {待|ま}って ください。こうえんまで {三|さん}{十|じゅっ}{分|ぷん}ですね。{小|ちい}さい {自|じ}{転|てん}{車|しゃ}で {三|さん}{十|じゅっ}{分|ぷん}は たいへんですか。',
         translation: {
-          vi: 'Ơ, tận 10 cm! Có ổn không ạ?',
-          en: 'Oh, that much! Are you sure?'
+          vi: 'Cho tôi chiếc xanh. ... À, khoan đã. Đến công viên mất 30 phút nhỉ. Đi xe nhỏ 30 phút có vất vả không anh?',
+          en: 'The blue one, please. ... Oh, wait a moment. The park is thirty minutes away, right? Is thirty minutes hard on a small bicycle?'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: 'はい！{来|らい}{月|げつ}から {新|あたら}しい しごとが はじまりますから。',
+        speakerId: 'clerk',
+        ja: 'そうですね。とおい ところへ {行|い}く {時|とき}は、{大|おお}きい ほうが はやくて、つかれませんよ。',
         translation: {
-          vi: 'Vâng! Tháng sau tôi bắt đầu công việc mới mà.',
-          en: 'Yes! I start a new job next month.'
+          vi: 'Vâng, đúng thế ạ. Đi xa thì xe lớn nhanh hơn và đỡ mệt hơn.',
+          en: 'Well, yes. When you go somewhere far, a big one is faster and less tiring.'
         }
       },
       {
-        speakerId: 'stylist',
-        ja: 'それは おめでとうございます！どんな しごとですか。',
+        speakerId: 'julia',
+        ja: 'じゃあ、{大|おお}きいのを {借|か}ります。{大|おお}きいのも {青|あお}いのが ありますか。',
         translation: {
-          vi: 'Chúc mừng chị! Công việc gì vậy ạ?',
-          en: 'Congratulations! What kind of job is it?'
+          vi: 'Vậy tôi thuê xe lớn. Xe lớn có chiếc xanh không anh?',
+          en: 'Then I will take a big one. Do the big ones come in blue too?'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: 'ようちえんの {先|せん}{生|せい}です。{子|こ}どもが {大|だい}{好|す}きですから、とても うれしいです。',
+        speakerId: 'clerk',
+        ja: 'すみません。{大|おお}きい {青|あお}いのは、{今|いま} ほかの {人|ひと}が {使|つか}って います。{大|おお}きいのは {白|しろ}いのと {黒|くろ}いのだけです。',
         translation: {
-          vi: 'Giáo viên mẫu giáo. Tôi rất thích trẻ con nên vui lắm.',
-          en: 'I will be a kindergarten teacher. I love children, so I am very happy.'
+          vi: 'Xin lỗi chị. Chiếc xanh cỡ lớn đang có người khác thuê. Xe lớn chỉ còn chiếc trắng và chiếc đen.',
+          en: 'I am sorry, someone else is using the big blue one right now. For big ones there are only white and black.'
         }
       },
       {
-        speakerId: 'stylist',
-        ja: 'わあ、いいですね！……はい、できましたよ。どうですか。',
+        speakerId: 'julia',
+        ja: 'きょうは あついですから、{黒|くろ}いのは ちょっと……。{白|しろ}いのを お{願|ねが}いします。',
         translation: {
-          vi: 'Ôi, tuyệt quá! ... Vâng, xong rồi đây. Chị thấy thế nào?',
-          en: 'Oh, how nice! ... There, it is done. How is it?'
+          vi: 'Hôm nay nóng nên chiếc đen thì hơi... Cho tôi chiếc trắng vậy.',
+          en: 'It is hot today, so black is not ideal... The white one, please.'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: 'わあ、かるい！とても いいです。',
+        speakerId: 'clerk',
+        ja: 'はい、{大|おお}きい {白|しろ}いのですね。かぎは これです。なくしたら {二|に}{千|せん}{円|えん}ですから、{気|き}を つけて ください。',
         translation: {
-          vi: 'Oa, nhẹ đầu quá! Đẹp lắm.',
-          en: 'Wow, it feels light! It is very nice.'
+          vi: 'Vâng, chiếc trắng cỡ lớn. Chìa khóa đây ạ. Làm mất thì phải đền 2.000 yên, chị cẩn thận nhé.',
+          en: 'Right, the big white one. Here is the key. If you lose it, there is a 2,000 yen charge, so please be careful.'
         }
       },
       {
-        speakerId: 'stylist',
-        ja: 'ありがとうございます。きょうは {四|よん}{千|せん}{円|えん}です。',
+        speakerId: 'julia',
+        ja: 'はい。{何|なん}{時|じ}までに かえしますか。',
         translation: {
-          vi: 'Cảm ơn chị. Hôm nay hết 4.000 yên ạ.',
-          en: 'Thank you. That is 4,000 yen today.'
+          vi: 'Vâng. Tôi phải trả xe trước mấy giờ ạ?',
+          en: 'Yes. What time do I need to return it by?'
         }
       },
       {
-        speakerId: 'nakayama',
-        ja: 'はい。ありがとうございました。また {来|き}ますね！',
+        speakerId: 'clerk',
+        ja: '{五|ご}{時|じ}までです。{店|みせ}の {前|まえ}に {止|と}めて、かぎを わたしに ください。おそく なったら、{電|でん}{話|わ}して くださいね。',
         translation: {
-          vi: 'Vâng. Cảm ơn anh. Tôi sẽ lại đến nhé!',
-          en: 'Here you are. Thank you. I will come again!'
+          vi: 'Trước 5 giờ ạ. Chị dựng xe trước cửa hàng rồi đưa chìa khóa cho tôi. Nếu về muộn thì gọi điện cho tôi nhé.',
+          en: 'By five. Park it in front of the shop and give me the key. If you are going to be late, please call.'
+        }
+      },
+      {
+        speakerId: 'julia',
+        ja: 'わかりました。あのう、おしろの {前|まえ}に {自|じ}{転|てん}{車|しゃ}を {止|と}めても いいですか。',
+        translation: {
+          vi: 'Tôi hiểu rồi. À, tôi dựng xe trước lâu đài có được không?',
+          en: 'Got it. Um, may I park the bicycle in front of the castle?'
+        }
+      },
+      {
+        speakerId: 'clerk',
+        ja: 'おしろの {前|まえ}は だめです。おしろの うしろに ちゅうしゃじょうが ありますから、そこに {止|と}めて ください。こうえんの {中|なか}は どこに {止|と}めても いいですよ。',
+        translation: {
+          vi: 'Trước lâu đài thì không được. Phía sau lâu đài có bãi đỗ xe, chị dựng ở đó nhé. Còn trong công viên thì dựng đâu cũng được.',
+          en: 'Not in front of the castle. There is a parking area behind the castle, so please leave it there. In the park you can park anywhere.'
         }
       }
     ],
     questions: [
       {
-        id: 'hair-salon-1',
-        prompt: 'よやくは {何|なん}{時|じ}でしたか。',
-        choices: ['{二|に}{時|じ}', '{三|さん}{時|じ}', '{四|よ}{時|じ}', '{五|ご}{時|じ}'],
-        answer: 1
-      },
-      {
-        id: 'hair-salon-2',
-        prompt: 'かみを どのくらい きりましたか。',
+        id: 'bicycle-rental-1',
+        prompt: 'ジュリアさんは どの {自|じ}{転|てん}{車|しゃ}を {借|か}りますか。',
         choices: [
-          '{三|さん}センチぐらい',
-          '{五|ご}センチぐらい',
-          '{七|なな}センチぐらい',
-          '{十|じゅっ}センチぐらい'
+          '{小|ちい}さい {赤|あか}い {自|じ}{転|てん}{車|しゃ}',
+          '{小|ちい}さい {青|あお}い {自|じ}{転|てん}{車|しゃ}',
+          '{大|おお}きい {青|あお}い {自|じ}{転|てん}{車|しゃ}',
+          '{大|おお}きい {白|しろ}い {自|じ}{転|てん}{車|しゃ}'
         ],
         answer: 3
       },
       {
-        id: 'hair-salon-3',
-        prompt: '{中|なか}{山|やま}さんの {新|あたら}しい しごとは {何|なん}ですか。',
-        choices: ['ようちえんの {先|せん}{生|せい}', 'びようし', '{店|みせ}の {人|ひと}', 'いしゃ'],
-        answer: 0
-      },
-      {
-        id: 'hair-salon-4',
-        prompt: '{新|あたら}しい しごとは いつから ですか。',
-        choices: ['あした', '{来|らい}{週|しゅう}', '{来|らい}{月|げつ}', '{来|らい}{年|ねん}'],
+        id: 'bicycle-rental-2',
+        prompt: 'ジュリアさんは いくら はらいますか。',
+        choices: [
+          '{三|さん}{百|びゃく}{円|えん}',
+          '{六|ろっ}{百|ぴゃく}{円|えん}',
+          '{千|せん}{円|えん}',
+          '{二|に}{千|せん}{円|えん}'
+        ],
         answer: 2
       },
       {
-        id: 'hair-salon-5',
-        prompt: 'ぜんぶで いくらでしたか。',
+        id: 'bicycle-rental-3',
+        prompt: '{店|みせ}から こうえんまで {自|じ}{転|てん}{車|しゃ}で どのくらい かかりますか。',
         choices: [
-          '{三|さん}{千|ぜん}{円|えん}',
-          '{四|よん}{千|せん}{円|えん}',
-          '{五|ご}{千|せん}{円|えん}',
-          '{八|はっ}{千|せん}{円|えん}'
+          '{十|じゅっ}{分|ぷん}',
+          '{二|に}{十|じゅっ}{分|ぷん}',
+          '{三|さん}{十|じゅっ}{分|ぷん}',
+          '{一|いち}{時|じ}{間|かん}'
         ],
-        answer: 1
+        answer: 2
+      },
+      {
+        id: 'bicycle-rental-4',
+        prompt:
+          'ジュリアさんは {自|じ}{転|てん}{車|しゃ}を かえす {時|とき}、{何|なに}を しますか。',
+        choices: [
+          'かぎを {店|みせ}の {人|ひと}に かえします。',
+          '{店|みせ}に {電|でん}{話|わ}します。',
+          '{二|に}{千|せん}{円|えん} はらいます。',
+          '{店|みせ}の うしろに {止|と}めます。'
+        ],
+        answer: 0
+      },
+      {
+        id: 'bicycle-rental-5',
+        prompt: 'おしろで、ジュリアさんは どこに {自|じ}{転|てん}{車|しゃ}を {止|と}めますか。',
+        choices: [
+          'おしろの {前|まえ}',
+          '{店|みせ}の {前|まえ}',
+          'おしろの うしろ',
+          'こうえんの {中|なか}'
+        ],
+        answer: 2
       }
     ]
   },
   {
     id: 'post-office',
     kind: 'dialogue',
+    afterLesson: 15,
     title: {
       vi: 'Ở bưu điện',
       en: 'At the post office'
     },
     intro: {
-      vi: 'Ali gửi quà sinh nhật cho mẹ ở Indonesia.',
-      en: 'Ali sends a birthday present to his mother in Indonesia.'
+      vi: 'Ali đến bưu điện gửi một bưu kiện về Indonesia.',
+      en: 'Ali is at the post office sending a parcel to Indonesia.'
     },
     speakers: [
       {
@@ -995,10 +1028,10 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'ali',
-        ja: 'ふくと おかしです。{母|はは}の たんじょうびの プレゼントです。',
+        ja: 'ふくと お{茶|ちゃ}です。{母|はは}の たんじょうびの プレゼントです。',
         translation: {
-          vi: 'Quần áo và bánh kẹo. Quà sinh nhật cho mẹ tôi.',
-          en: 'Clothes and sweets. It is a birthday present for my mother.'
+          vi: 'Quần áo và trà. Quà sinh nhật cho mẹ tôi.',
+          en: 'Clothes and tea. It is a birthday present for my mother.'
         }
       },
       {
@@ -1027,10 +1060,10 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'ali',
-        ja: '{母|はは}の たんじょうびは さらいしゅうですから、こうくうびんで お{願|ねが}いします。',
+        ja: '{母|はは}の たんじょうびは らいしゅうですから、こうくうびんで お{願|ねが}いします。',
         translation: {
-          vi: 'Sinh nhật mẹ tôi là tuần sau nữa nên cho tôi gửi đường hàng không.',
-          en: "My mother's birthday is the week after next, so by plane, please."
+          vi: 'Sinh nhật mẹ tôi là tuần sau nên cho tôi gửi đường hàng không.',
+          en: "My mother's birthday is next week, so by plane, please."
         }
       },
       {
@@ -1102,8 +1135,8 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         prompt: 'にもつの {中|なか}に {何|なに}が ありますか。',
         choices: [
           'ふくと {本|ほん}',
-          'ふくと おかし',
-          'おかしと お{茶|ちゃ}',
+          'ふくと お{茶|ちゃ}',
+          '{本|ほん}と お{茶|ちゃ}',
           '{本|ほん}と きって'
         ],
         answer: 1
@@ -1115,7 +1148,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
           'ふなびんより {安|やす}いから',
           'にもつが {大|おお}きいから',
           'ふなびんが ないから',
-          'たんじょうびが さらいしゅうだから'
+          'たんじょうびが らいしゅうだから'
         ],
         answer: 3
       },
@@ -1146,6 +1179,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'cooking-together',
     kind: 'dialogue',
+    afterLesson: 21,
     title: {
       vi: 'Cùng nhau nấu ăn',
       en: 'Cooking together'
@@ -1343,6 +1377,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'apartment-hunting',
     kind: 'dialogue',
+    afterLesson: 23,
     title: {
       vi: 'Tìm nhà thuê',
       en: 'Looking for an apartment'
@@ -1484,10 +1519,10 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         id: 'apartment-hunting-1',
         prompt: 'ソフィアさんは どんな へやが いいですか。',
         choices: [
-          '{駅|えき}の {近|ちか}くの {新|あたら}しい へや',
+          '{大|だい}{学|がく}の {近|ちか}くの {新|あたら}しい へや',
           '{大|だい}{学|がく}の {近|ちか}くの {安|やす}い へや',
-          '{会|かい}{社|しゃ}の {近|ちか}くの {大|おお}きい へや',
-          'しずかで {広|ひろ}い へや'
+          '{駅|えき}の {近|ちか}くの {安|やす}い へや',
+          '{大|だい}{学|がく}の {近|ちか}くの {広|ひろ}い へや'
         ],
         answer: 1
       },
@@ -1516,20 +1551,21 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'apartment-hunting-5',
-        prompt: 'ふたりは これから {何|なに}を しますか。',
+        prompt: 'へやは {何|なん}{階|がい}ですか。',
         choices: [
-          'じてんしゃを {買|か}います。',
-          '{大|だい}{学|がく}へ {行|い}きます。',
-          'へやを {見|み}に {行|い}きます。',
-          '{友|とも}だちに {会|あ}います。'
+          '{二|に}{階|かい}',
+          '{三|さん}{階|がい}',
+          '{四|よん}{階|かい}',
+          '{五|ご}{階|かい}'
         ],
-        answer: 2
+        answer: 1
       }
     ]
   },
   {
     id: 'taxi-ride',
     kind: 'dialogue',
+    afterLesson: 20,
     title: {
       vi: 'Trên taxi',
       en: 'In a taxi'
@@ -1659,10 +1695,10 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'emma',
-        ja: 'ありがとうございました。どうぞ お{元|げん}{気|き}で！',
+        ja: 'ありがとうございました。さようなら！',
         translation: {
-          vi: 'Cháu cảm ơn bác. Bác giữ gìn sức khỏe nhé!',
-          en: 'Thank you very much. Take care!'
+          vi: 'Cháu cảm ơn bác. Tạm biệt bác!',
+          en: 'Thank you very much. Goodbye!'
         }
       }
     ],
@@ -1722,6 +1758,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'dog-walk',
     kind: 'dialogue',
+    afterLesson: 23,
     title: {
       vi: 'Dắt chó đi dạo',
       en: 'Walking the dog'

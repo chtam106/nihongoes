@@ -7,8 +7,12 @@ export type JlptListeningKind = Extract<
   'taskListening' | 'pointListening' | 'utteranceListening' | 'quickResponse'
 >;
 
-/** What a listening exercise is: one voice, an announcement, or people talking. */
+/**
+ * What a listening exercise is: a short talk for the first half of the course, one voice, an
+ * announcement, or people talking.
+ */
 export type ListeningKind =
+  | 'short'
   | 'monologue'
   | 'announcement'
   | 'dialogue'
@@ -69,6 +73,11 @@ export type ListeningDrill = {
 export type ListeningExercise<T = string> = {
   id: string;
   kind: ListeningKind;
+  /**
+   * The course lesson after which the exercise can be followed: the lesson of its hardest word or
+   * pattern, shown on its card (`Sau bài 16`). The JLPT question types take the whole course.
+   */
+  afterLesson: number;
   title: T;
   /** Where and who: shown before listening, like the scene a test gives. */
   intro: T;
