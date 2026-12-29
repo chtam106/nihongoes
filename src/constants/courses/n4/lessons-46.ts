@@ -449,8 +449,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Sắp / đang / vừa xong (V ところです)',
-        en: 'About to / in the middle of / just finished (V ところです)'
+        vi: 'Sắp / đang / vừa xong',
+        en: 'About to / in the middle of / just finished'
       },
       explanation: {
         vi: 'ところ ở đây chỉ thời điểm: việc đang ở giai đoạn nào.\n- Sắp làm, sắp xảy ra: thể nguyên dạng + ところです, hay đi với これから, {今|いま}から, ちょうど.\n- Đang làm dở: thể て + いる ところです, hay đi với {今|いま}.\n- Vừa xong đúng lúc này: thể た + ところです, hay đi với たった{今|いま}.\nところ là danh từ nên nối với phần sau giống danh từ: ところなんです, ところなので.',
@@ -568,8 +568,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vừa mới làm (V-た ばかり)',
-        en: 'Just did (V-た ばかり)'
+        vi: 'Vừa mới làm',
+        en: 'Just did'
       },
       explanation: {
         vi: 'Việc xảy ra chưa lâu theo cảm nhận của người nói. Thời gian thật dài hay ngắn không quan trọng: việc từ tháng trước hay năm ngoái vẫn dùng được, miễn là người nói thấy còn mới.\nKhác với V-た ところです (điểm 1): mẫu đó chỉ dùng khi việc vừa xong đúng lúc này.\nばかり nối với phần sau giống danh từ: ばかりなので (mới ... nên), ばかりなのに (mới ... vậy mà).',
@@ -651,8 +651,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chắc chắn là (はずです)',
-        en: 'Should be, supposed to be (はずです)'
+        vi: 'Chắc chắn là (có căn cứ)',
+        en: 'Should be (with good reason)'
       },
       explanation: {
         vi: 'Người nói tin chắc một điều vì có căn cứ (đã nghe báo trước, đã xem lịch, ...): "chắc chắn là". Khác với でしょう (bài 32) chỉ là phỏng đoán, はずです phải có lý do rõ ràng.\n- Động từ: thể thường ({来|く}る はずです, {飲|の}まない はずです).\n- Tính từ い: giữ nguyên ({忙|いそが}しい はずです).\n- Tính từ な: giữ な ({上手|じょうず}な はずです).\n- Danh từ: thêm の ({留|る}{守|す}の はずです).\n- Tính từ な và danh từ ở dạng phủ định hoặc quá khứ: thể thường ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nKhông dùng はずです cho việc mình tự quyết định. "Ngày mai tôi chắc chắn sẽ đi" là あした {必|かなら}ず {行|い}きます, không nói {行|い}く はずです.\nはずでした, はずだったんですが: đáng lẽ là vậy, nhưng thực tế lại khác.\nMuốn nói "không thể nào có chuyện đó" thì dùng はずが ありません.',

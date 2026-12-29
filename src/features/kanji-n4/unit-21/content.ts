@@ -1304,19 +1304,19 @@ const unit21Content: Unit21Content<Bilingual> = {
       {
         id: 'rest',
         equation: '亻＋木 ＝ 休',
-        word: '休みます',
+        word: '{休|やす}みます',
         meaning: b('nghỉ', 'to rest')
       },
       {
         id: 'bright',
         equation: '日＋月 ＝ 明',
-        word: '明るい',
+        word: '{明|あか}るい',
         meaning: b('sáng', 'bright')
       },
       {
         id: 'town',
         equation: '田＋丁 ＝ 町',
-        word: '町',
+        word: '{町|まち}',
         meaning: b('thị trấn', 'town')
       }
     ],

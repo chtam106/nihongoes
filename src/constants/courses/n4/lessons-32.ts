@@ -651,8 +651,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Lời khuyên (〜ほうがいいです)',
-        en: 'Advice (〜ほうがいいです)'
+        vi: 'Nên, không nên',
+        en: "Should, shouldn't"
       },
       explanation: {
         vi: 'Dùng để khuyên hoặc nhắc người nghe:\n- Nên làm: thể た + ほうが いいです. Động từ ở thể た nhưng không nói chuyện quá khứ.\n- Không nên làm: thể ない + ほうが いいです.\nMẫu này nghe khá mạnh, có ý "không làm vậy thì sẽ không tốt". Muốn gợi ý nhẹ nhàng hơn thì dùng 〜たら いいです (bài 26).',
@@ -736,8 +736,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Phỏng đoán (〜でしょう)',
-        en: 'Guessing (〜でしょう)'
+        vi: 'Phỏng đoán: chắc là ~',
+        en: 'Guessing: probably ~'
       },
       explanation: {
         vi: 'Ở bài 21, でしょう lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này. Không dùng でしょう cho việc do chính mình quyết định. Muốn nói "Chắc tối nay tôi ở nhà" thì dùng と {思|おも}います (bài 21): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
@@ -833,8 +833,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Khả năng (〜かもしれません)',
-        en: 'Possibility (〜かもしれません)'
+        vi: 'Có thể, biết đâu',
+        en: 'Maybe, might'
       },
       explanation: {
         vi: 'Nghĩa là "có thể", "biết đâu": người nói thấy có khả năng, dù chỉ một chút, nên kém chắc chắn hơn でしょう. Cách ghép giống でしょう:\n- Động từ, tính từ い: thể thường ({降|ふ}るかもしれません, {寒|さむ}いかもしれません).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}かもしれません, {雨|あめ}かもしれません).',
@@ -918,8 +918,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Để tôi làm cho (〜ましょう)',
-        en: "I'll do it for you (〜ましょう)"
+        vi: 'Để tôi làm cho',
+        en: "I'll do it for you"
       },
       explanation: {
         vi: 'Ở bài 6, V-ましょう dùng để rủ hoặc nhận lời cùng làm. Ở đây người nói tự nhận làm việc gì đó giúp người nghe: "để tôi ... cho". Khác với V-ましょうか (bài 14), mẫu này không hỏi ý người nghe nên nghe dứt khoát hơn. Muốn nói rõ người làm là mình thì thêm {私|わたし}が.',
@@ -1000,8 +1000,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Giới hạn (lượng từ + で)',
-        en: 'Limit (quantity + で)'
+        vi: 'Bấy nhiêu là đủ',
+        en: 'That much is enough'
       },
       explanation: {
         vi: 'Lượng từ + で cho biết chỉ cần bấy nhiêu thời gian, tiền hay người là đủ để làm việc phía sau: "một tiếng là xong", "500 yên là mua được". Khác với giờ + に: {１|いち}{時|じ}{間|かん}で là trong vòng một tiếng, còn {１|いち}{時|じ}に là lúc 1 giờ.',
@@ -1089,8 +1089,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chuyện gì đó ... (何か + tính từ + こと)',
-        en: 'Something ... (何か + adjective + こと)'
+        vi: 'Chuyện gì đó ~',
+        en: 'Something ~'
       },
       explanation: {
         vi: 'Khi thêm tính từ cho {何|なに}か (bài 13), tính từ đứng sau {何|なに}か và phải có danh từ đi kèm:\n- {何|なに}か ～こと: chuyện gì đó ...\n- {何|なに}か ～もの: thứ gì đó ...\n- どこか ～ところ: chỗ nào đó ...\n- だれか ～{人|ひと}: ai đó ...\n- いつか ～とき: lúc nào đó ...\nTính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと). Không nói {心|しん}{配|ぱい}な {何|なに}か.',

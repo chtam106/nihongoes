@@ -707,10 +707,6 @@ export const n5Lesson3: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'ここ / そこ / あそこ / こちら / そちら / あちら',
-        en: 'ここ / そこ / あそこ / こちら / そちら / あちら'
-      },
       explanation: {
         vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら còn dùng để giới thiệu người: こちらは ～さんです (Đây là anh/chị ~).\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.',
         en: 'These words point to places. ここ is near the speaker, そこ is near the listener, and あそこ is far from both. When two people are in the same spot, ここ is where they both are, そこ is a little way off, and あそこ is clearly far away. こちら/そちら/あちら are the polite forms and also point out directions. こちら is also used to introduce a person: こちらは ～さんです (This is Mr. / Ms. ~).\nAll of these words follow the same pattern:\n- Things: これ, それ, あれ, どれ.\n- Before a noun: この, その, あの, どの.\n- Places: ここ, そこ, あそこ, どこ. When you are in a room and say "This is a classroom", use ここ, not これ.\n- Directions, and places in polite speech: こちら, そちら, あちら, どちら.'
@@ -790,8 +786,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Danh từ は です (địa điểm)',
-        en: 'Noun は (place) です (where something is)'
+        vi: 'Nói N ở đâu',
+        en: 'Saying where N is'
       },
       explanation: {
         vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng đầu câu, theo sau là は. Nơi chốn đứng ngay trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{１階|いっかい} (tầng hầm 1).',
@@ -886,8 +882,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'どこ / どちら (câu hỏi)',
-        en: 'どこ / どちら (questions)'
+        vi: 'Hỏi ở đâu',
+        en: 'Asking where'
       },
       explanation: {
         vi: 'どこ hỏi vật, người hoặc địa điểm ở đâu. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên nước, trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん ({会|かい}{社|しゃ}は どちらですか). Câu ví dụ này thường dùng để hỏi tên công ty, không phải hỏi địa chỉ.',

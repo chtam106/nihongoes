@@ -928,22 +928,22 @@ const unit42Content: Unit42Content<Bilingual> = {
       },
       {
         id: 'law',
-        word: '法{律|りつ}',
+        word: '{法|ほう}{律|りつ}',
         meaning: b('pháp luật', 'law')
       },
       {
         id: 'society',
-        word: '社会',
+        word: '{社|しゃ}{会|かい}',
         meaning: b('xã hội', 'society')
       },
       {
         id: 'education',
-        word: '教育',
+        word: '{教|きょう}{育|いく}',
         meaning: b('giáo dục', 'education')
       },
       {
         id: 'culture',
-        word: '文{化|か}',
+        word: '{文|ぶん}{化|か}',
         meaning: b('văn hóa', 'culture')
       }
     ],
@@ -951,12 +951,12 @@ const unit42Content: Unit42Content<Bilingual> = {
     people: [
       {
         id: 'parents',
-        word: '{両|りょう}親',
+        word: '{両|りょう}{親|しん}',
         meaning: b('bố mẹ', 'parents')
       },
       {
         id: 'musician',
-        word: '音楽家',
+        word: '{音|おん}{楽|がく}{家|か}',
         meaning: b('nhạc sĩ', 'musician')
       },
       {
@@ -987,7 +987,7 @@ const unit42Content: Unit42Content<Bilingual> = {
       },
       {
         id: 'queue',
-        word: '並びます',
+        word: '{並|なら}びます',
         meaning: b('xếp hàng', 'to line up')
       }
     ]

@@ -65,7 +65,10 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
         <Box
           sx={{
             ...GRID_SX,
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
+            gridTemplateColumns: {
+              xs: 'minmax(0, 1fr)',
+              sm: 'repeat(3, minmax(0, 1fr))'
+            }
           }}
         >
           {picture.people.map(({ id, word, meaning }) => (

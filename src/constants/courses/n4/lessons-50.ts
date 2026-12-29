@@ -432,10 +432,6 @@ export const n4Lesson50: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Khiêm nhường ngữ I (お／ご ～ します)',
-        en: 'Humble language I (お／ご ～ します)'
-      },
       explanation: {
         vi: 'Khiêm nhường ngữ I ({謙|けん}{譲|じょう}{語|ご} I) hạ thấp hành động của mình hoặc của người phía mình (gia đình, đồng nghiệp, ...), để tỏ lòng kính trọng với người nghe hoặc người mà hành động đó hướng tới. Chỉ dùng cho việc mình làm cho người đó hoặc có liên quan tới người đó. Việc chỉ của riêng mình thì không dùng: うちへ {帰|かえ}ります, không nói お{帰|かえ}りします.\n- Động từ nhóm I, II: お + V-ます (bỏ ます) + します ({持|も}ちます → お{持|も}ちします).\n- Động từ nhóm III (N + します): ご + N + します ({案|あん}{内|ない}します → ご{案|あん}{内|ない}します). Riêng {電|でん}{話|わ}します, {約|やく}{束|そく}します, ... dùng お (お{電|でん}{話|わ}します).\nKhông dùng mẫu này khi phần trước ます chỉ có một âm tiết, như みます, います.\nĐừng nhầm với お V-ます (bỏ ます) に なります (bài 49): mẫu đó nói về hành động của người mình kính trọng, còn mẫu này nói về hành động của mình.',
         en: 'Humble language I ({謙|けん}{譲|じょう}{語|ご} I) lowers your own action, or that of someone on your side (family, coworkers, ...), to show respect to the listener or to the person the action is for. Use it only for something you do for that person or that involves them, not for something that concerns only you: うちへ {帰|かえ}ります, not お{帰|かえ}りします.\n- Group 1 and 2 verbs: お + V-ます (without ます) + します ({持|も}ちます → お{持|も}ちします).\n- Group 3 verbs (N + します): ご + N + します ({案|あん}{内|ない}します → ご{案|あん}{内|ない}します). A few, such as {電|でん}{話|わ}します and {約|やく}{束|そく}します, take お (お{電|でん}{話|わ}します).\nDo not use this pattern when the part before ます is a single syllable, as in みます and います.\nDo not mix it up with お V-ます (without ます) に なります (Lesson 49): that pattern is about the action of someone you respect, while this one is about your own action.'
@@ -552,10 +548,6 @@ export const n4Lesson50: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Động từ khiêm nhường đặc biệt',
-        en: 'Special humble verbs'
-      },
       explanation: {
         vi: 'Một số động từ có dạng khiêm nhường riêng, dùng thay cho お／ご ～ します (không nói お{行|い}きします, お{食|た}べします). Riêng あいます, ききます dùng được cả hai cách: お{会|あ}いします, お{聞|き}きします.\nCác dạng riêng:\n- あいます → お{目|め}に かかります\n- みます (đồ của người mình kính trọng) → {拝|はい}{見|けん}します\n- ききます (hỏi hoặc nghe người mình kính trọng) → {伺|うかが}います\n- いきます, きます (đến chỗ người mình kính trọng) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nXem tivi, nghe nhạc thì vẫn dùng みます, ききます.\nKhi nơi đến không liên quan tới người mình kính trọng thì không dùng {伺|うかが}います mà dùng {参|まい}ります (điểm ngữ pháp tiếp theo).',
         en: 'Some verbs have their own humble form, used instead of お／ご ～ します (do not say お{行|い}きします or お{食|た}べします). あいます and ききます can take either: お{会|あ}いします, お{聞|き}きします.\nTheir own forms:\n- あいます → お{目|め}に かかります\n- みます (something that belongs to someone you respect) → {拝|はい}{見|けん}します\n- ききます (asking someone you respect, or listening to them) → {伺|うかが}います\n- いきます, きます (to the place of someone you respect) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nFor watching TV or listening to music, keep using みます and ききます.\nWhen the place has nothing to do with someone you respect, use {参|まい}ります (the next grammar point), not {伺|うかが}います.'
@@ -650,10 +642,6 @@ export const n4Lesson50: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Khiêm nhường ngữ II ({参|まい}ります, {申|もう}します)',
-        en: 'Humble language II ({参|まい}ります, {申|もう}します)'
-      },
       explanation: {
         vi: 'Khiêm nhường ngữ II ({謙|けん}{譲|じょう}{語|ご} II) cũng nói về hành động của mình hoặc của người phía mình, nhưng chỉ để nói lịch sự với người nghe. Khác với khiêm nhường ngữ I, hành động không cần hướng tới ai. Hay dùng khi tự giới thiệu.\n- いきます, きます → {参|まい}ります\n- いいます → {申|もう}します\n- します → いたします, N + します → N + いたします ({感|かん}{謝|しゃ}いたします)\n- います → おります, V-て います → V-て おります\nKhông dùng những từ này cho hành động của người nghe. Khi đó dùng tôn kính ngữ (bài 49).',
         en: "Humble language II ({謙|けん}{譲|じょう}{語|ご} II) is also about your own action or that of someone on your side, but it only makes your speech polite to the listener. Unlike humble language I, the action does not have to be for anyone. It is common when you introduce yourself.\n- いきます, きます → {参|まい}ります\n- いいます → {申|もう}します\n- します → いたします, N + します → N + いたします ({感|かん}{謝|しゃ}いたします)\n- います → おります, V-て います → V-て おります\nDo not use these words for the listener's actions. Use respectful language (Lesson 49) for those."

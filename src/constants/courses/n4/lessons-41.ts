@@ -692,8 +692,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm giúp, được làm giúp: với người trên, người dưới',
-        en: 'Favors to and from people above or below you'
+        vi: 'Làm giúp với người trên, dưới',
+        en: 'Favors with people above or below you'
       },
       explanation: {
         vi: 'いただきます, くださいます, やります cũng đứng sau thể て để nói việc làm giúp, thay cho V-て もらいます, V-て くれます, V-て あげます (bài 24):\n- V-て いただきます: tôi được người trên làm giúp. Người làm đi với に.\n- V-て くださいます: người trên làm giúp tôi. Người làm đi với が.\n- V-て やります: tôi làm giúp người dưới hoặc con vật. Với người thì nay hay dùng V-て あげます.\nCùng một việc nói được hai cách: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (trưởng phòng đã sửa báo cáo giúp tôi).',
@@ -774,8 +774,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhờ lịch sự (～て くださいませんか)',
-        en: 'Asking politely (～て くださいませんか)'
+        vi: 'Nhờ lịch sự',
+        en: 'Asking politely'
       },
       explanation: {
         vi: 'Dùng để nhờ người nghe làm giúp. Mức lịch sự tăng dần: ～て ください (bài 14), ～て くださいませんか, ～て いただけませんか (bài 26).\nTrước lời nhờ hay nói lý do bằng ～んですが.',
@@ -859,8 +859,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Để làm quà, làm kỷ niệm (N に)',
-        en: 'As a gift, as a memento (N に)'
+        vi: 'Để làm quà, kỷ niệm',
+        en: 'As a gift, as a memento'
       },
       explanation: {
         vi: 'に ở đây nghĩa là "để làm ~", nói món đồ hay việc làm đó dùng làm gì: làm quà cưới ({結|けっ}{婚|こん}の お{祝|いわ}いに), làm quà đi xa về (お{土産|みやげ}に), làm kỷ niệm ({記|き}{念|ねん}に), ...\nKhác に chỉ thời gian: {誕|たん}{生|じょう}{日|び}に là "vào ngày sinh nhật", {誕|たん}{生|じょう}{日|び}の プレゼントに là "để làm quà sinh nhật".',

@@ -847,7 +847,7 @@ const unit25Content: Unit25Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '{急|きゅう}行',
+        word: '{急|きゅう}{行|こう}',
         meaning: b('tàu tốc hành', 'express train')
       },
       {
@@ -877,7 +877,7 @@ const unit25Content: Unit25Content<Bilingual> = {
       },
       {
         id: 'newYear',
-        word: 'お{正|しょう}月',
+        word: 'お{正|しょう}{月|がつ}',
         meaning: b('Tết Dương lịch', 'New Year')
       },
       {

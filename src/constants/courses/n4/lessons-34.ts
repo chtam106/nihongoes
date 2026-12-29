@@ -607,8 +607,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm theo đúng (〜とおりに)',
-        en: 'Doing exactly as shown or told (〜とおりに)'
+        vi: 'Làm đúng theo',
+        en: 'Doing exactly as shown'
       },
       explanation: {
         vi: 'A とおりに、B: làm B đúng như A, không khác đi.\n- Động từ: thể た. A là điều đã làm, đã nói, đã thấy, đã học, ...\n- Danh từ: thêm の. A là thứ để làm theo: đường kẻ, bản đồ, sách hướng dẫn, ...\nとおり là danh từ nên đứng ngay sau この, その, あの, không thêm の (この とおりに: đúng như thế này).',
@@ -703,8 +703,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Sau khi (〜あとで)',
-        en: 'After (〜あとで)'
+        vi: 'Sau khi ~',
+        en: 'After ~'
       },
       explanation: {
         vi: 'A あとで、B: A xảy ra trước, B xảy ra sau. Ngược với まえに (bài 18).\n- Động từ: luôn ở thể た, kể cả khi nói việc sắp làm ({食|た}べた あとで).\n- Danh từ: thêm の ({仕|し}{事|ごと}の あとで).\nKhác V-てから (bài 16): V-てから coi A là việc cần xong trước, hoặc là bước chuẩn bị cho B. あとで chỉ nói rõ việc nào trước, việc nào sau, A không cần là bước chuẩn bị cho B.',
@@ -806,8 +806,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hành động kèm theo (V-て + V)',
-        en: 'Accompanying action (V-て + V)'
+        vi: 'Hành động kèm theo',
+        en: 'Accompanying action'
       },
       explanation: {
         vi: 'V1-て V2: làm V2 kèm theo việc V1 hoặc trong trạng thái V1. V1 cho biết làm V2 như thế nào.\nNgười làm V1 và V2 là một.\n- Khác V1-て、V2-て (bài 16): mẫu đó kể các việc nối tiếp nhau.\n- Khác V-ながら (bài 28): ở mẫu đó hai việc cùng kéo dài một lúc. Ở đây V1 thường chỉ làm một lần rồi giữ nguyên trong lúc làm V2 ({傘|かさ}を {持|も}って {出|で}かけます: mang ô theo khi ra ngoài).',
@@ -881,8 +881,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Không làm mà (V-ないで + V)',
-        en: 'Without doing, instead of doing (V-ないで + V)'
+        vi: 'Không làm ~ mà ~',
+        en: 'Without doing ~, ~'
       },
       explanation: {
         vi: 'V1-ないで V2: lấy thể ない rồi thêm で (つけない → つけないで). Người làm V1 và V2 là một.\nMẫu này có hai nghĩa:\n- Làm V2 mà không làm V1, ngược với V1-て V2: しょうゆを つけないで {食|た}べます (ăn mà không chấm xì dầu).\n- Không làm V1 mà làm V2. Hai việc không thể làm cùng lúc nên chọn V2: どこも {行|い}かないで、{家|うち}で {休|やす}みます (không đi đâu mà nghỉ ở nhà).',

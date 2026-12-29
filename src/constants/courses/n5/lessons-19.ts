@@ -427,10 +427,6 @@ export const n5Lesson19: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thể た (V-た)',
-        en: 'た form (V-た)'
-      },
       explanation: {
         vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ました. Thể た còn dùng để tạo các mẫu たことが あります và たり trong bài này.\nCách đổi giống hệt thể て (bài 14), chỉ đổi て thành た, で thành だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.',
         en: 'The た form is the casual way to talk about the past, used with friends and family. In polite speech you still use ～ました. The た form is also used to make the patterns たことが あります and たり in this lesson.\nMake it exactly like the て form (Lesson 14), but change て to た and で to だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
@@ -526,8 +522,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Việc đã từng làm (～たことがあります)',
-        en: 'Things you have done before (～たことがあります)'
+        vi: 'Đã từng làm',
+        en: 'Have done before'
       },
       explanation: {
         vi: 'Thể た + ことが あります nói mình từng có kinh nghiệm làm việc gì, giống "đã từng". Chưa từng thì dùng ことが ありません. Nếu chỉ kể một việc đã làm vào lúc nào đó (hôm qua, năm ngoái) thì dùng ～ました, không dùng mẫu này. Tiếng Việt có chữ "đã" nhưng cuối câu vẫn là あります, không đổi thành ありました.',
@@ -660,8 +656,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Liệt kê hoạt động (～たり～たり)',
-        en: 'Listing activities (～たり～たり)'
+        vi: 'Kể vài việc làm ví dụ',
+        en: 'Giving a few activities as examples'
       },
       explanation: {
         vi: 'V-たり、V-たり します kể ra hai, ba việc làm ví dụ, ngoài ra còn việc khác, không theo thứ tự nào. Kể vài danh từ làm ví dụ thì dùng や (bài 10), còn kể vài việc làm thì dùng mẫu này. Lấy thể た thêm り cho mọi động từ, kể cả động từ cuối, rồi kết thúc bằng します. Chỉ します ở cuối đổi theo thời gian: chuyện đã qua thì nói たり しました.\nCòn nối bằng thể て (bài 16) là kể các việc theo thứ tự xảy ra. Không dùng たり cho việc ai cũng làm mỗi ngày như thức dậy, đi ngủ.',
@@ -749,8 +745,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trở nên (～く/～に なります)',
-        en: 'Become (～く/～に なります)'
+        vi: 'Trở nên, trở thành',
+        en: 'Become'
       },
       explanation: {
         vi: 'なります nói sự việc đổi sang trạng thái mới, giống "trở nên, trở thành".\n- Tính từ い: đổi い cuối thành く ({寒|さむ}い → {寒|さむ}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({元|げん}{気|き}に).\n- Danh từ: thêm に ({医|い}{者|しゃ}に).\nThay đổi từ từ thì thêm だんだん.',

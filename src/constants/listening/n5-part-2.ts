@@ -6,6 +6,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
   {
     id: 'my-day',
     kind: 'monologue',
+    afterLesson: 22,
     title: {
       vi: 'Một ngày của tôi',
       en: 'My day'
@@ -73,10 +74,10 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'yuki',
-        ja: 'いちばん にんきが ある パンは、カレーパンです。',
+        ja: 'お{客|きゃく}さんが いちばん たくさん {買|か}う パンは、カレーパンです。',
         translation: {
-          vi: 'Loại bánh được ưa chuộng nhất là bánh mì cà ri.',
-          en: 'The most popular bread is the curry bread.'
+          vi: 'Loại bánh khách mua nhiều nhất là bánh mì cà ri.',
+          en: 'The bread our customers buy most is the curry bread.'
         }
       },
       {
@@ -168,6 +169,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
   {
     id: 'restaurant',
     kind: 'dialogue',
+    afterLesson: 23,
     title: {
       vi: 'Ở nhà hàng',
       en: 'At a restaurant'
@@ -196,7 +198,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
         ja: 'いらっしゃいませ。おひとりですか。',
         translation: {
           vi: 'Xin mời quý khách. Quý khách đi một mình ạ?',
-          en: 'Welcome. Just yourself?'
+          en: 'Welcome. Table for one?'
         }
       },
       {
@@ -257,10 +259,10 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'waitress',
-        ja: 'はい、ありますよ。お{金|かね}は おなじです。',
+        ja: 'はい、ありますよ。{大|おお}きいのも {九|きゅう}{百|ひゃく}{円|えん}です。',
         translation: {
-          vi: 'Dạ có ạ. Giá vẫn như vậy.',
-          en: 'Yes, we do. The price is the same.'
+          vi: 'Dạ có ạ. Suất lớn cũng 900 yên.',
+          en: 'Yes, we do. The large one is 900 yen too.'
         }
       },
       {
@@ -275,7 +277,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
         speakerId: 'waitress',
         ja: 'お{飲|の}み{物|もの}は いかがですか。コーヒーと こうちゃが あります。',
         translation: {
-          vi: 'Quý khách dùng đồ uống gì ạ? Có cà phê và hồng trà.',
+          vi: 'Quý khách dùng đồ uống gì ạ? Có cà phê và trà đen.',
           en: 'How about a drink? We have coffee and tea.'
         }
       },
@@ -320,7 +322,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
           'ひとりで {食|た}べます。',
           '{友|とも}だちと {食|た}べます。',
           'かぞくと {食|た}べます。',
-          '{店|みせ}の {人|ひと}と {食|た}べます。'
+          '{会|かい}{社|しゃ}の {人|ひと}と {食|た}べます。'
         ],
         answer: 1
       },
@@ -347,7 +349,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
         choices: [
           '{今|いま} すぐ',
           'ごはんと いっしょに',
-          '{友|とも}だちが {来|き}た とき',
+          '{帰|かえ}る とき',
           '{食|しょく}{事|じ}の あと'
         ],
         answer: 3
@@ -357,6 +359,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
   {
     id: 'at-the-doctor',
     kind: 'dialogue',
+    afterLesson: 21,
     title: {
       vi: 'Đi khám bệnh',
       en: "At the doctor's"
@@ -540,8 +543,13 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'at-the-doctor-4',
-        prompt: 'いしゃは {何|なに}が いちばん たいせつだと {言|い}いましたか。',
-        choices: ['からだ', 'テスト', 'くすり', '{学|がっ}{校|こう}'],
+        prompt: 'いしゃは リンさんに なんと {言|い}いましたか。',
+        choices: [
+          '{先|せん}{生|せい}に {電|でん}{話|わ}を して ください。',
+          'あした {学|がっ}{校|こう}へ {来|き}て ください。',
+          'くすりを {飲|の}まないで ください。',
+          '{朝|あさ} びょういんへ {来|き}て ください。'
+        ],
         answer: 0
       }
     ]
@@ -549,6 +557,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
   {
     id: 'which-train',
     kind: 'directions',
+    afterLesson: 23,
     title: {
       vi: 'Đi tàu nào?',
       en: 'Which train?'
@@ -616,7 +625,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
         speakerId: 'staff',
         ja: 'いいえ、とまりません！{赤|あか}い {電|でん}{車|しゃ}は きゅうこうですから、{気|き}を つけて ください。',
         translation: {
-          vi: 'Không, không dừng đâu! Tàu màu đỏ là tàu nhanh nên chị chú ý nhé.',
+          vi: 'Không, không dừng đâu! Tàu màu đỏ là tàu tốc hành nên chị chú ý nhé.',
           en: 'No, it does not! The red train is an express, so be careful.'
         }
       },
@@ -721,20 +730,21 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'which-train-4',
-        prompt: 'みどり{駅|えき}から どうぶつえんまで どうやって {行|い}きますか。',
+        prompt: 'きっぷは いくらですか。',
         choices: [
-          '{歩|ある}いて {行|い}きます。',
-          'バスで {行|い}きます。',
-          'タクシーで {行|い}きます。',
-          'じてんしゃで {行|い}きます。'
+          '{二|に}{百|ひゃく}{十|じゅう}{円|えん}',
+          '{二|に}{百|ひゃく}{四|よん}{十|じゅう}{円|えん}',
+          '{二|に}{百|ひゃく}{四|よん}{円|えん}',
+          '{四|よん}{百|ひゃく}{二|に}{十|じゅう}{円|えん}'
         ],
-        answer: 0
+        answer: 1
       }
     ]
   },
   {
     id: 'lost-cat-story',
     kind: 'story',
+    afterLesson: 23,
     title: {
       vi: 'Chú mèo đi lạc',
       en: 'The cat that went missing'
@@ -908,7 +918,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'lost-cat-story-3',
-        prompt: 'けんくんが モモを {見|み}つけた とき、モモは {何|なに}を して いましたか。',
+        prompt: 'けんくんが さかなやに {来|き}た とき、モモは {何|なに}を して いましたか。',
         choices: [
           'ねて いました。',
           '{走|はし}って いました。',
@@ -919,20 +929,21 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'lost-cat-story-4',
-        prompt: 'けんくんは {今|いま}、{出|で}かける とき {何|なに}を しますか。',
+        prompt: 'けんくんは さかなやで {何|なに}を しましたか。',
         choices: [
-          'モモと いっしょに {行|い}きます。',
-          'まどを しめます。',
-          'さかなを {買|か}います。',
-          'まどを あけます。'
+          'さかなを {食|た}べました。',
+          'モモに さかなを あげました。',
+          'さかなの お{金|かね}を はらいました。',
+          'おばあさんと {話|はな}しました。'
         ],
-        answer: 1
+        answer: 2
       }
     ]
   },
   {
     id: 'weather-forecast',
     kind: 'announcement',
+    afterLesson: 22,
     title: {
       vi: 'Dự báo thời tiết',
       en: 'The weather forecast'
@@ -1008,10 +1019,10 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'announcer',
-        ja: '{土|ど}{曜|よう}{日|び}の {朝|あさ}、{雨|あめ}は やみます。でも、まだ くもって います。',
+        ja: '{土|ど}{曜|よう}{日|び}の {朝|あさ}まで {雨|あめ}が {降|ふ}ります。でも、{土|ど}{曜|よう}{日|び}は まだ くもりでしょう。',
         translation: {
-          vi: 'Sáng thứ bảy mưa sẽ tạnh, nhưng trời vẫn còn nhiều mây.',
-          en: 'The rain will stop on Saturday morning, but it will still be cloudy.'
+          vi: 'Mưa kéo dài đến sáng thứ bảy. Nhưng thứ bảy trời vẫn còn nhiều mây.',
+          en: 'It will rain until Saturday morning. But it will still be cloudy on Saturday.'
         }
       },
       {
@@ -1061,7 +1072,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'weather-forecast-2',
-        prompt: 'あしたは きょうと くらべて どうですか。',
+        prompt: 'あしたは どんな {天|てん}{気|き}ですか。',
         choices: [
           'きょうより さむいです。',
           'きょうより あたたかいです。',
@@ -1072,7 +1083,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'weather-forecast-3',
-        prompt: '{雨|あめ}は いつ やみますか。',
+        prompt: '{雨|あめ}は いつまで {降|ふ}りますか。',
         choices: [
           'きょうの よる',
           'あしたの {午|ご}{後|ご}',

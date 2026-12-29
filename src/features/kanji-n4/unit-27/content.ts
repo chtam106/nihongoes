@@ -908,7 +908,7 @@ const unit27Content: Unit27Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '花火',
+        word: '{花|はな}{火|び}',
         meaning: b('pháo hoa', 'fireworks')
       },
       {
@@ -944,7 +944,7 @@ const unit27Content: Unit27Content<Bilingual> = {
       },
       {
         id: 'tool',
-        word: '道{具|ぐ}',
+        word: '{道|どう}{具|ぐ}',
         meaning: b('dụng cụ', 'tool')
       }
     ]

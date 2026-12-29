@@ -37,8 +37,8 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
     {
       id: 'jlpt-task',
       title: {
-        vi: 'もんだい１: Chọn việc cần làm',
-        en: 'もんだい１: Choose what to do'
+        vi: 'Chọn việc cần làm',
+        en: 'Choose what to do'
       },
       intro: {
         vi: 'Nghe câu hỏi trước rồi nghe hội thoại, tìm việc người nói sẽ làm.',
@@ -407,6 +407,152 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
           'りょうりを {作|つく}ります。'
         ],
         answer: 2
+      },
+      {
+        scene: [
+          'バスのりばで {女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。',
+          {
+            vi: 'Ở bến xe buýt, người phụ nữ và người đàn ông đang nói chuyện.',
+            en: 'A woman and a man are talking at a bus stop.'
+          }
+        ],
+        question: [
+          '{女|おんな}の {人|ひと}は {何|なん}ばんの バスに {乗|の}りますか。',
+          {
+            vi: 'Người phụ nữ lên xe buýt số mấy?',
+            en: 'Which bus does the woman take?'
+          }
+        ],
+        talk: [
+          [
+            'f2',
+            'すみません、この {六|ろく}ばんの バスは みどり{大|だい}{学|がく}へ {行|い}きますか。',
+            {
+              vi: 'Xin lỗi, xe buýt số 6 này có đi Đại học Midori không ạ?',
+              en: 'Excuse me, does this number 6 bus go to Midori University?'
+            }
+          ],
+          [
+            'm2',
+            'いいえ、{六|ろく}ばんは {駅|えき}へ {行|い}きます。{大|だい}{学|がく}は {三|さん}ばんですよ。……あ、すみません、{三|さん}ばんは くうこうでした。{大|だい}{学|がく}は {九|きゅう}ばんです。',
+            {
+              vi: 'Không, số 6 đi nhà ga. Đại học thì số 3. ... À, xin lỗi, số 3 đi sân bay. Đại học là số 9.',
+              en: 'No, number 6 goes to the station. The university is number 3. ... Oh, sorry, number 3 was the airport. The university is number 9.'
+            }
+          ],
+          [
+            'f2',
+            '{九|きゅう}ばんですね。',
+            {
+              vi: 'Số 9 phải không ạ?',
+              en: 'Number 9, right.'
+            }
+          ],
+          [
+            'm2',
+            'ええ。{七|なな}ばんも {大|だい}{学|がく}の {近|ちか}くへ {行|い}きますが、バスを おりてから {大|だい}{学|がく}まで {十|じゅう}{五|ご}{分|ふん} {歩|ある}きますよ。',
+            {
+              vi: 'Vâng. Số 7 cũng đi đến gần trường đại học, nhưng xuống xe rồi phải đi bộ 15 phút nữa mới tới trường đấy.',
+              en: 'Yes. Number 7 also goes near the university, but after you get off you walk fifteen minutes to the university.'
+            }
+          ],
+          [
+            'f2',
+            'そうですか。じゃあ、{九|きゅう}ばんを {待|ま}ちます。ありがとうございました。',
+            {
+              vi: 'Vậy à. Thế thì tôi đợi xe số 9. Cảm ơn anh.',
+              en: 'I see. Then I will wait for number 9. Thank you very much.'
+            }
+          ]
+        ],
+        choices: ['{三|さん}ばん', '{六|ろく}ばん', '{七|なな}ばん', '{九|きゅう}ばん'],
+        choicePictures: [
+          {
+            kind: 'bus',
+            number: 3
+          },
+          {
+            kind: 'bus',
+            number: 6
+          },
+          {
+            kind: 'bus',
+            number: 7
+          },
+          {
+            kind: 'bus',
+            number: 9
+          }
+        ],
+        answer: 3
+      },
+      {
+        scene: [
+          '{会|かい}{社|しゃ}で {男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。',
+          {
+            vi: 'Ở công ty, người đàn ông và người phụ nữ đang nói chuyện.',
+            en: 'A man and a woman are talking at the office.'
+          }
+        ],
+        question: [
+          '{女|おんな}の {人|ひと}は コピーを {何|なん}まい しますか。',
+          {
+            vi: 'Người phụ nữ photocopy mấy tờ?',
+            en: 'How many copies does the woman make?'
+          }
+        ],
+        talk: [
+          [
+            'm',
+            '{山|やま}{田|だ}さん、この {紙|かみ}を コピーして ください。あしたの かいぎは {八|はち}{人|にん}です。',
+            {
+              vi: 'Cô Yamada photocopy giúp tôi tờ giấy này nhé. Cuộc họp ngày mai có 8 người.',
+              en: "Ms. Yamada, please copy this sheet. Tomorrow's meeting has eight people."
+            }
+          ],
+          [
+            'f',
+            'はい。{十|じゅう}まい コピーしましょうか。',
+            {
+              vi: 'Vâng. Tôi photocopy 10 tờ nhé?',
+              en: 'Yes. Shall I make ten copies?'
+            }
+          ],
+          [
+            'm',
+            'いいえ、{八|はち}まいで いいです。あ、{田|た}{中|なか}さんと {小|お}{川|がわ}さんは あした {休|やす}みですから、{六|ろく}まいですね。',
+            {
+              vi: 'Không, 8 tờ là được. À, anh Tanaka và anh Ogawa ngày mai nghỉ, nên là 6 tờ nhỉ.',
+              en: 'No, eight is fine. Oh, Mr. Tanaka and Mr. Ogawa are off tomorrow, so six copies.'
+            }
+          ],
+          [
+            'f',
+            'わかりました。あのう、わたしも かいぎに {行|い}きますが、わたしのも いりますか。',
+            {
+              vi: 'Tôi hiểu rồi. À, tôi cũng đi họp, có cần cả bản của tôi không ạ?',
+              en: 'All right. Um, I am going to the meeting too. Do I need one for myself as well?'
+            }
+          ],
+          [
+            'm',
+            'ああ、そうでしたね。{山|やま}{田|だ}さんのも お{願|ねが}いします。',
+            {
+              vi: 'À, đúng rồi nhỉ. Cô làm cả bản của mình nữa nhé.',
+              en: 'Oh, that is right. Please make one for yourself too.'
+            }
+          ],
+          [
+            'f',
+            'はい、わかりました。',
+            {
+              vi: 'Vâng, tôi hiểu rồi.',
+              en: 'Yes, understood.'
+            }
+          ]
+        ],
+        choices: ['{六|ろく}まい', '{七|なな}まい', '{八|はち}まい', '{十|じゅう}まい'],
+        answer: 1
       }
     ]
   ),
@@ -415,8 +561,8 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
     {
       id: 'jlpt-point',
       title: {
-        vi: 'もんだい２: Nghe bắt ý chính',
-        en: 'もんだい２: Listen for the key point'
+        vi: 'Nghe bắt ý chính',
+        en: 'Listen for the key point'
       },
       intro: {
         vi: 'Sau câu hỏi có 10 giây để đọc lựa chọn, rồi nghe hội thoại để bắt đúng ý được hỏi.',
@@ -763,6 +909,79 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
           '{黒|くろ}くて {小|ちい}さい かばん'
         ],
         answer: 0
+      },
+      {
+        scene: [
+          '{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。',
+          {
+            vi: 'Người phụ nữ và người đàn ông đang nói chuyện.',
+            en: 'A woman and a man are talking.'
+          }
+        ],
+        question: [
+          '{男|おとこ}の {人|ひと}は どんな スポーツを しますか。',
+          {
+            vi: 'Người đàn ông chơi môn thể thao nào?',
+            en: 'What sport does the man play?'
+          }
+        ],
+        talk: [
+          [
+            'f',
+            'スポーツが {好|す}きですか。',
+            {
+              vi: 'Anh có thích thể thao không?',
+              en: 'Do you like sports?'
+            }
+          ],
+          [
+            'm2',
+            'ええ、{好|す}きです。テレビで サッカーと やきゅうを よく {見|み}ます。',
+            {
+              vi: 'Có, tôi thích. Tôi hay xem bóng đá và bóng chày trên tivi.',
+              en: 'Yes, I do. I often watch soccer and baseball on TV.'
+            }
+          ],
+          [
+            'f',
+            'じゃあ、サッカーを しますか。',
+            {
+              vi: 'Vậy anh có chơi bóng đá không?',
+              en: 'So do you play soccer?'
+            }
+          ],
+          [
+            'm2',
+            'いいえ、サッカーは {見|み}ますが、しません。でも、{日|にち}{曜|よう}{日|び}は いつも {友|とも}だちと テニスを します。',
+            {
+              vi: 'Không, bóng đá thì tôi chỉ xem chứ không chơi. Nhưng chủ nhật nào tôi cũng chơi quần vợt với bạn bè.',
+              en: 'No, I watch soccer, but I do not play it. But on Sundays I always play tennis with friends.'
+            }
+          ],
+          [
+            'f',
+            'いいですね。わたしは {日|にち}{曜|よう}{日|び}に プールで およぎます。',
+            {
+              vi: 'Hay nhỉ. Còn tôi thì chủ nhật đi bơi ở bể bơi.',
+              en: 'That is nice. On Sundays I swim at the pool.'
+            }
+          ],
+          [
+            'm2',
+            'プールですか。それも いいですね。',
+            {
+              vi: 'Bể bơi à. Thế cũng hay nhỉ.',
+              en: 'The pool? That is nice too.'
+            }
+          ]
+        ],
+        choices: [
+          'やきゅうを します。',
+          'テニスを します。',
+          'サッカーを します。',
+          'およぎます。'
+        ],
+        answer: 1
       }
     ]
   ),
@@ -771,8 +990,8 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
     {
       id: 'jlpt-utterance',
       title: {
-        vi: 'もんだい３: Chọn câu nên nói',
-        en: 'もんだい３: Choose what to say'
+        vi: 'Chọn câu nên nói',
+        en: 'Choose what to say'
       },
       intro: {
         vi: 'Đọc tình huống rồi chọn câu nên nói. Ba lựa chọn chỉ được đọc, không in.',
@@ -926,10 +1145,10 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
       },
       {
         situation: [
-          '{先|せん}{生|せい}の {話|はなし}が よく {聞|き}こえませんでした。',
+          '{先|せん}{生|せい}の {話|はなし}が よく わかりませんでした。',
           {
-            vi: 'Bạn không nghe rõ lời giáo viên nói.',
-            en: 'You could not hear well what the teacher said.'
+            vi: 'Bạn không hiểu rõ điều giáo viên vừa nói.',
+            en: 'You did not quite understand what the teacher said.'
           }
         ],
         replyBy: 'f',
@@ -999,8 +1218,8 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
     {
       id: 'jlpt-response',
       title: {
-        vi: 'もんだい４: Đáp lại nhanh',
-        en: 'もんだい４: Quick response'
+        vi: 'Đáp lại nhanh',
+        en: 'Quick response'
       },
       intro: {
         vi: 'Nghe một câu ngắn rồi chọn câu đáp lại phù hợp. Không có gì in trên đề.',

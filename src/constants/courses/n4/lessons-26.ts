@@ -634,8 +634,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thể giải thích (〜んです)',
-        en: 'Explaining (〜んです)'
+        vi: 'Giải thích lý do',
+        en: 'Explaining a reason'
       },
       explanation: {
         vi: 'Dùng thể thường + んです khi muốn giải thích: nêu lý do của điều người nghe đang hỏi hay đang thấy, hoặc nói thêm lý do cho điều mình vừa nói. Khi nói dùng んです, khi viết dùng のです.\n- Động từ: thể thường ({行|い}くんです, {行|い}ったんです).\n- Tính từ い: giữ nguyên ({痛|いた}いんです).\n- Tính từ な: giữ な ({暇|ひま}なんです).\n- Danh từ: thêm な ({休|やす}みなんです).\nChỉ だ (thể thường của です) mới đổi thành な. Phủ định và quá khứ giữ nguyên ({休|やす}みじゃ ないんです, {休|やす}みだったんです).\nChỉ kể một sự thật mà không giải thích gì thì không dùng: tự giới thiệu là {私|わたし}は ミラーです, không nói ミラーなんです.\nKhác với から (bài 9): から chỉ nêu lý do, còn 〜んです cho thấy mình đang giải thích tình hình cho người nghe hiểu, nên nghe mềm hơn. Trả lời どうして thì chọn một trong hai: {時|じ}{間|かん}が ありませんから hoặc {時|じ}{間|かん}が ないんです.',
@@ -778,8 +778,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mở đầu nhẹ nhàng (〜んですが)',
-        en: 'A soft opening (〜んですが)'
+        vi: 'Mở lời trước khi nhờ',
+        en: 'Opening before a request'
       },
       explanation: {
         vi: 'Dùng 〜んですが để nói hoàn cảnh của mình trước, rồi mới nhờ, mời, xin phép hoặc hỏi cách làm. Cách ghép giống 〜んです. が ở đây không có nghĩa là "nhưng" như ở bài 8, chỉ để mở lời cho nhẹ nhàng, giống が trong すみませんが (bài 14) và けど mở đầu câu nói thân mật (bài 20). Khi người nghe tự đoán được phần sau thì có thể bỏ lửng.',
@@ -902,8 +902,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhờ vả lịch sự (〜ていただけませんか)',
-        en: 'Polite requests (〜ていただけませんか)'
+        vi: 'Nhờ rất lịch sự',
+        en: 'Very polite request'
       },
       explanation: {
         vi: 'V-て いただけませんか là lời nhờ rất lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". いただきます ở đây là cách nói khiêm nhường của もらいます, nên người làm V là người nghe, giống V-て もらいます (bài 24). Có ませんか nhưng đây là lời nhờ, không phải lời rủ như V-ませんか (bài 6). Vì là hỏi chứ không phải bảo nên lịch sự hơn V-て ください (bài 14). Dùng với người trên, người lạ, hoặc khi nhờ việc lớn. Thường đi sau 〜んですが. Phải nói いただけませんか (thể khả năng, học ở bài 27), không nói いただきませんか.',
@@ -1022,8 +1022,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Xin lời khuyên (từ để hỏi + V-たら いいですか)',
-        en: 'Asking for advice (question word + V-たら いいですか)'
+        vi: 'Xin lời khuyên',
+        en: 'Asking for advice'
       },
       explanation: {
         vi: 'Dùng từ để hỏi (どこ, いつ, {何|なに}, どう, ...) + V-たら いいですか khi không biết phải làm thế nào và muốn người nghe khuyên hoặc chỉ cho mình. V-たら là thể đã học ở bài 25, nên nghĩa đen của câu hỏi là "làm gì thì được?".\nĐừng nhầm với V-ても いいですか (bài 15): V-ても いいですか là xin phép làm việc mình đã định, còn từ để hỏi + V-たら いいですか là hỏi xem nên làm thế nào.\nどうやって {行|い}きますか (bài 16) chỉ hỏi cách đi, còn どうやって {行|い}ったら いいですか là nhờ người nghe khuyên nên đi cách nào.',

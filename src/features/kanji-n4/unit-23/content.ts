@@ -935,32 +935,32 @@ const unit23Content: Unit23Content<Bilingual> = {
     scenes: [
       {
         id: 'opinion',
-        word: '意見',
+        word: '{意|い}{見|けん}',
         meaning: b('ý kiến', 'opinion')
       },
       {
         id: 'blossoms',
-        word: 'お花見',
+        word: 'お{花|はな}{見|み}',
         meaning: b('ngắm hoa anh đào', 'blossom viewing')
       },
       {
         id: 'president',
-        word: '社長',
+        word: '{社|しゃ}{長|ちょう}',
         meaning: b('giám đốc công ty', 'company president')
       },
       {
         id: 'careful',
-        word: '気をつけます',
+        word: '{気|き}をつけます',
         meaning: b('cẩn thận', 'to be careful')
       },
       {
         id: 'meal',
-        word: '食事します',
+        word: '{食|しょく}{事|じ}します',
         meaning: b('dùng bữa', 'to have a meal')
       },
       {
         id: 'enough',
-        word: '足りません',
+        word: '{足|た}りません',
         meaning: b('thiếu, không đủ', 'not enough')
       }
     ],

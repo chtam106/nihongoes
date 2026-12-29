@@ -28,18 +28,10 @@ export function Unit12Picture({ picture }: Unit12PictureProps) {
               xs: 'repeat(2, minmax(0, 1fr))',
               sm: 'repeat(3, minmax(0, 1fr))'
             },
-            // Two in a row on a phone, where a longer sign would break: the ninth stands in the middle.
+            // Two in a row on a phone, where a longer sign would break: the ninth takes the whole last row.
             '& > :last-child': {
               gridColumn: {
                 xs: '1 / -1',
-                sm: 'auto'
-              },
-              justifySelf: {
-                xs: 'center',
-                sm: 'stretch'
-              },
-              width: {
-                xs: 'calc(50% - 4px)',
                 sm: 'auto'
               }
             },

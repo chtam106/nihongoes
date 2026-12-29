@@ -866,11 +866,11 @@ const unit30Content: Unit30Content<Bilingual> = {
         meaning: b('bàn học, bàn làm việc', 'desk')
       },
       {
-        word: '{引|ひ}き出し',
+        word: '{引|ひ}き{出|だ}し',
         meaning: b('ngăn kéo', 'drawer')
       },
       {
-        word: '人形',
+        word: '{人|にん}{形|ぎょう}',
         meaning: b('búp bê', 'doll')
       },
       {

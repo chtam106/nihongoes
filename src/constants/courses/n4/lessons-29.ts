@@ -588,10 +588,6 @@ export const n4Lesson29: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Trạng thái kết quả (V-ています)',
-        en: 'Resulting states (V-ています)'
-      },
       explanation: {
         vi: 'Nội động từ là động từ không có tân ngữ. Ở bài này, đó là các động từ nói sự vật thay đổi mà không nói ai làm: {窓|まど}が {開|あ}きます (cửa sổ mở ra). Ngoại động từ nói ai đó làm việc gì: {窓|まど}を {開|あ}けます (mở cửa sổ, bài 14). Nội động từ chỉ sự thay đổi + V-て います tả trạng thái còn lại sau sự thay đổi đó. {窓|まど}が {割|わ}れました là cửa sổ đã vỡ, {窓|まど}が {割|わ}れて います là bây giờ cửa sổ vẫn đang ở tình trạng vỡ.\n- Dùng が khi tả điều đang thấy trước mắt (bài 14), dùng は khi sự vật đã là chủ đề.\n- {窓|まど}を {開|あ}けて います là ai đó đang mở cửa sổ (bài 14). {窓|まど}が {開|あ}いて います là cửa sổ đang ở trạng thái mở, cùng loại với {結|けっ}{婚|こん}して います ở bài 15.\n- Hay dùng: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.',
         en: 'An intransitive verb is a verb with no object. In this lesson, these are verbs that say something changes without saying who did it: {窓|まど}が {開|あ}きます (the window opens). A transitive verb says that someone does something: {窓|まど}を {開|あ}けます (to open the window, Lesson 14). With an intransitive verb of change, V-て います describes the state that remains after the change. {窓|まど}が {割|わ}れました means the window broke, and {窓|まど}が {割|わ}れて います means the window is broken now.\n- Use が to describe what you see in front of you (Lesson 14), and は when the thing is already the topic.\n- {窓|まど}を {開|あ}けて います means someone is opening the window (Lesson 14). {窓|まど}が {開|あ}いて います means the window is open, the same type as {結|けっ}{婚|こん}して います in Lesson 15.\n- Common verbs: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.'
@@ -685,8 +681,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)',
-        en: 'Completion or regret (V-てしまいました)'
+        vi: 'Xong hẳn, hoặc tiếc nuối',
+        en: 'Completely done, or regret'
       },
       explanation: {
         vi: 'V-て しまいます có hai nghĩa:\n- Làm xong hẳn, làm hết. V-て しまいました là đã xong hẳn, V-て しまいます là sẽ làm xong hẳn, hay đi với までに (bài 17). もう V ました (bài 7) chỉ nói đã làm rồi, còn mẫu này nhấn mạnh là xong hết, không còn gì.\n- Tiếc nuối, hoặc lỡ xảy ra ngoài ý muốn, giống "mất rồi", "lỡ". Nghĩa này thường dùng V-て しまいました.\nNghĩa nào thì nhìn vào việc được nói tới: làm bài tập là xong, đánh rơi ví là tiếc.\nKhi giải thích chuyện vừa xảy ra thì dùng V-て しまったんです (んです: bài 26).',
@@ -875,8 +871,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhắc lại điều vừa nói (それ/その/そう)',
-        en: 'Referring to what was just said (それ/その/そう)'
+        vi: 'Nhắc lại điều vừa nói',
+        en: 'Referring to what was just said'
       },
       explanation: {
         vi: 'Ở bài 2, それ và その chỉ vật ở gần người nghe. Ở đây chúng chỉ điều vừa được nói tới, không cần nhìn thấy.\n- それ: cả điều người kia vừa nói (それは {大|たい}{変|へん}ですね).\n- その + danh từ: người, vật vừa được nhắc tới.\n- そう: thay cho việc vừa được nói tới. そう します là "tôi sẽ làm vậy", dùng để nhận lời khuyên, lời đề nghị.\nTrong văn viết, その chỉ điều đã nói ở câu trước.',
@@ -1020,8 +1016,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tìm thấy (ありました)',
-        en: 'Finding something (ありました)'
+        vi: 'Tìm thấy rồi',
+        en: 'Found it'
       },
       explanation: {
         vi: 'Ngoài nghĩa "đã có" (きのう {会|かい}{議|ぎ}が ありました: hôm qua có cuộc họp), ありました còn dùng khi vừa tìm thấy thứ đang tìm. Khác với あります (bài 10) chỉ nói là có. Tìm thấy người hay con vật thì dùng いました.',
@@ -1122,8 +1118,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Ở đâu đó (どこかで/に)',
-        en: 'Somewhere (どこかで/に)'
+        vi: 'Ở đâu đó',
+        en: 'Somewhere'
       },
       explanation: {
         vi: 'Ở bài 13, sau どこか và {何|なに}か có thể bỏ へ và を. Nhưng で và に với các nghĩa dưới đây thì phải giữ:\n- どこかで: nơi một việc xảy ra (đánh rơi, gặp, nghỉ).\n- どこかに: nơi có vật gì, hoặc nơi để, bỏ quên vật gì.\nRiêng に chỉ nơi đến (điểm 3) thì có thể bỏ như へ: どこかに {行|い}きます → どこか {行|い}きます.',

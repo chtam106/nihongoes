@@ -590,8 +590,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Xin phép (〜ても いいですか)',
-        en: 'Asking permission (〜ても いいですか)'
+        vi: 'Xin phép, cho phép',
+        en: 'Asking and giving permission'
       },
       explanation: {
         vi: 'Thể て + も いいですか ({吸|す}って → {吸|す}っても いいですか) hỏi có được làm gì không. V-ても いいです (không có か) cho phép.',
@@ -701,8 +701,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cấm (〜ては いけません)',
-        en: 'Not allowed (〜ては いけません)'
+        vi: 'Cấm, không được làm',
+        en: 'Not allowed'
       },
       explanation: {
         vi: 'Thể て + は いけません ({吸|す}って → {吸|す}っては いけません) nói không được phép làm gì. Thường dùng khi nêu quy định, nội quy, hoặc khi thầy cô, bố mẹ nhắc. Nói ngắn: だめです.',
@@ -776,10 +776,6 @@ export const n5Lesson15: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Trạng thái kết quả (〜ています)',
-        en: 'A continuing state (〜ています)'
-      },
       explanation: {
         vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có), {結|けっ}{婚|こん}しています (tôi đã có gia đình).\n- Hỏi "có biết không" là {知|し}っていますか. Phủ định là {知|し}りません, không phải {知|し}っていません. Các từ khác vẫn theo quy tắc: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています là thể て います của {持|も}ちます, có hai nghĩa: đang cầm trên tay (bài 14), và có một đồ vật thuộc về mình. Ví dụ: {車|くるま}を {持|も}っています. Nói {車|くるま}が あります (bài 9) cũng được. Nhưng với {時|じ}{間|かん} và {約|やく}{束|そく} thì dùng あります, không dùng {持|も}っています.\n- {行|い}っています, {来|き}ています cũng thường chỉ trạng thái. Ví dụ: ミラーさんは {東|とう}{京|きょう}へ {行|い}っています (anh Miller đã đi Tokyo và đang ở đó), không phải đang trên đường đi.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.',
         en: 'V-ています can describe a state that continues because of an earlier action. For example: {知|し}っています (I know), {住|す}んでいます (I live), {持|も}っています (I have), {結|けっ}{婚|こん}しています (I am married).\n- To ask "do you know?", say {知|し}っていますか. The negative is {知|し}りません, not {知|し}っていません. The other verbs follow the rule: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています is the て います form of {持|も}ちます and has two meanings: holding something in your hand (lesson 14), and owning a thing. For example: {車|くるま}を {持|も}っています. {車|くるま}が あります (lesson 9) is fine too. But with {時|じ}{間|かん} and {約|やく}{束|そく}, use あります, not {持|も}っています.\n- {行|い}っています and {来|き}ています usually describe a state too. For example: ミラーさんは {東|とう}{京|きょう}へ {行|い}っています (Mr. Miller has gone to Tokyo and is there now), not that he is on his way.\n- The place where you live takes に, not で: {大|おお}{阪|さか}に {住|す}んでいます. The place where you work takes で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
@@ -910,10 +906,6 @@ export const n5Lesson15: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Nghề nghiệp (〜ています)',
-        en: 'Jobs (〜ています)'
-      },
       explanation: {
         vi: 'V-ています cũng dùng để nói nghề nghiệp, thường kèm nơi làm việc. Cũng dùng cho việc lặp lại đều đặn trong thời gian dài: cửa hàng bán gì, công ty làm ra gì, ai đang học ở đâu.',
         en: 'V-ています is also used to say what someone does for a living, often with the place where they work. It also covers things that happen regularly over a long time: what a shop sells, what a company makes, where someone is studying.'
@@ -993,8 +985,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vào hoặc ngồi (N に V)',
-        en: 'Entering or sitting (N に V)'
+        vi: 'Vào, ngồi ở đâu',
+        en: 'Where you enter or sit'
       },
       explanation: {
         vi: 'Với {入|はい}ります (vào) và {座|すわ}ります (ngồi), に chỉ nơi mình có mặt sau khi vào hoặc ngồi xuống.',
@@ -1068,8 +1060,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đặt vào/lên (N1 に N2 を V)',
-        en: 'Putting something in or on a place (N1 に N2 を V)'
+        vi: 'Đặt, để vào đâu',
+        en: 'Where you put something'
       },
       explanation: {
         vi: 'N1 に N2 を V: đặt, đỗ hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ đỗ, chỗ viết. Đỗ xe rồi để xe ở đó thì dùng に: ここに {車|くるま}を {止|と}めます. Còn chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nNơi làm một việc cũng dùng で như bài 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. So sánh: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (viết tên lên giấy, tên nằm trên giấy) và {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở trong phòng họp). Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.',

@@ -1430,8 +1430,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhận từ ai đó (に / から)',
-        en: 'Receiving from someone (に / から)'
+        vi: 'Nhận từ ai đó',
+        en: 'Receiving from someone'
       },
       explanation: {
         vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu người cho bằng に hoặc から. Khi bên cho là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Người nhận là chủ đề, đi với は: {私|わたし}は {友|とも}{達|だち}に {花|はな}を もらいました (tôi được một người bạn tặng hoa). Khi người nhận là tôi thì thường lược {私|わたし}は. Người cho không thể là "tôi": khi mình cho người khác thì dùng あげます.',

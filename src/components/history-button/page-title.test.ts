@@ -51,7 +51,7 @@ describe('pageTitleFromPath', () => {
 
   it('names listening exercises and mock tests', () => {
     expect(title('/listening')).toBe('Luyện nghe');
-    expect(title('/listening/n5/my-day')).toBe('Luyện nghe / JLPT N5 / 2');
+    expect(title('/listening/n5/my-day')).toBe('Luyện nghe / JLPT N5 / 14');
     expect(title('/mock-test#jlpt-n5')).toBe('Thi thử JLPT');
     expect(title('/mock-test/n5/test-1')).toBe('Thi thử JLPT / N5 / 1');
   });

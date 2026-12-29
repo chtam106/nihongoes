@@ -729,8 +729,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'これ / それ / あれ (cái này / cái đó / cái kia)',
-        en: 'これ / それ / あれ (this / that / that over there)'
+        vi: 'Cái này / cái đó / cái kia',
+        en: 'This / that / that over there'
       },
       explanation: {
         vi: 'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは ～さんです.',
@@ -803,10 +803,6 @@ export const n5Lesson2: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'この / その / あの + danh từ',
-        en: 'この / その / あの + noun'
-      },
       explanation: {
         vi: 'Khác với これ/それ/あれ, nhóm này không đứng một mình mà phải có danh từ theo sau: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
         en: 'Unlike これ/それ/あれ, these words cannot stand alone. A noun has to follow: この{本|ほん} = "this book". You cannot say これ{本|ほん}.\nThe distances are the same as for これ, それ, あれ: この is near the speaker, その is near the listener, あの is far from both. You can use these words for people too: あの{人|ひと} (that person over there).\nTo ask "which" out of three or more, use どれ (on its own, like これ) or どの + noun (like この). For example: リンさんの {傘|かさ}は どれですか (Which one is Ms. Lin\'s umbrella?).'
@@ -1024,8 +1020,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi "là cái gì?" với {何|なん}',
-        en: 'Asking "what is it?" with {何|なん}'
+        vi: 'Hỏi cái gì',
+        en: 'Asking what'
       },
 
       explanation: {
@@ -1154,8 +1150,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trả lời câu hỏi có/không về danh từ',
-        en: 'Answering yes/no questions about nouns'
+        vi: 'Trả lời có / không',
+        en: 'Answering yes / no'
       },
       explanation: {
         vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói {違|ちが}います hoặc nói luôn câu trả lời đúng. そうではありません cùng nghĩa nhưng ít dùng, nghe hiểu là đủ.',

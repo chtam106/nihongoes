@@ -626,8 +626,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thể phủ định (thể ない)',
-        en: 'The negative form (ない form)'
+        vi: 'Phủ định thân mật',
+        en: 'Casual negative'
       },
       explanation: {
         vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ～ないで ください, ～なければ なりません, ～なくても いいです trong bài này.',
@@ -708,8 +708,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Xin đừng ~ (V-ないでください)',
-        en: "Please don't ~ (V-ないでください)"
+        vi: 'Xin đừng ~',
+        en: "Please don't ~"
       },
       explanation: {
         vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください. Mẫu này còn dùng để trấn an người nghe, chẳng hạn khi bảo ai đó đừng lo. Còn muốn nói một việc không bắt buộc phải làm thì dùng V-なくても いいです (điểm 4).',
@@ -783,8 +783,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Phải ~ (V-なければなりません)',
-        en: 'Have to ~ (V-なければなりません)'
+        vi: 'Phải ~',
+        en: 'Have to ~'
       },
       explanation: {
         vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない → {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Mẫu này làm từ thể ない và kết thúc bằng ません, nhưng câu không có nghĩa phủ định. Cách nói khác cùng nghĩa: V-ないと いけません.',
@@ -901,8 +901,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Không cần ~ (V-なくてもいいです)',
-        en: "Don't have to ~ (V-なくてもいいです)"
+        vi: 'Không cần ~',
+        en: "Don't have to ~"
       },
       explanation: {
         vi: 'V-なくても いいです nghĩa là không cần làm. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: {書|か}かない → {書|か}かなくても いいです (không cần viết). Đừng nhầm với V-ないで ください (đừng làm).',
@@ -1003,10 +1003,6 @@ export const n5Lesson17: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Đưa chủ đề lên (を→は)',
-        en: 'Making the object the topic (を→は)'
-      },
       explanation: {
         vi: 'Đưa thứ được nói tới lên đầu câu và thay を bằng は. Tiếng Việt thường dịch bằng "thì". Mẫu này hay dùng khi so sánh hai thứ đối lập.',
         en: 'Move the thing you are talking about to the front of the sentence and replace を with は. It is a little like saying "as for ~" in English. This pattern is often used to contrast two things.'
@@ -1086,8 +1082,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chậm nhất là ~ (N までに V)',
-        en: 'By ~ (N までに V)'
+        vi: 'Chậm nhất là ~',
+        en: 'By ~'
       },
       explanation: {
         vi: 'N までに V: việc phải xong chậm nhất vào lúc N, đúng lúc N vẫn được. {金|きん}{曜|よう}{日|び}までに {出|だ}します là nộp chậm nhất vào thứ sáu. Còn まで một mình là việc kéo dài suốt đến lúc đó. {金|きん}{曜|よう}{日|び}まで {休|やす}みます là nghỉ đến hết thứ sáu.',

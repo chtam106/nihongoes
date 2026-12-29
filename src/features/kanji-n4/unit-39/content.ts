@@ -955,12 +955,12 @@ const unit39Content: Unit39Content<Bilingual> = {
     scenes: [
       {
         id: 'quake',
-        word: '地{震|しん}',
+        word: '{地|じ}{震|しん}',
         meaning: b('động đất', 'earthquake')
       },
       {
         id: 'fire',
-        word: '火事',
+        word: '{火|か}{事|じ}',
         meaning: b('hỏa hoạn', 'fire')
       },
       {

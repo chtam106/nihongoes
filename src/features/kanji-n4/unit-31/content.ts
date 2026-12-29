@@ -865,19 +865,19 @@ const unit31Content: Unit31Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '{飛|ひ}行{機|き}',
+        word: '{飛|ひ}{行|こう}{機|き}',
         meaning: b('máy bay', 'airplane')
       },
       {
-        word: '{神|じん}社',
+        word: '{神|じん}{社|じゃ}',
         meaning: b('đền thờ Thần đạo', 'Shinto shrine')
       },
       {
-        word: '教会',
+        word: '{教|きょう}{会|かい}',
         meaning: b('nhà thờ', 'church')
       },
       {
-        word: '動物{園|えん}',
+        word: '{動|どう}{物|ぶつ}{園|えん}',
         meaning: b('sở thú', 'zoo')
       }
     ],
@@ -893,7 +893,7 @@ const unit31Content: Unit31Content<Bilingual> = {
     scenes: [
       {
         id: 'takeAlong',
-        word: '連れて行きます',
+        word: '{連|つ}れて{行|い}きます',
         meaning: b('dẫn đi', 'to take along')
       },
       {
@@ -908,7 +908,7 @@ const unit31Content: Unit31Content<Bilingual> = {
       },
       {
         id: 'find',
-        word: '見つけます',
+        word: '{見|み}つけます',
         meaning: b('tìm thấy', 'to find')
       }
     ]
