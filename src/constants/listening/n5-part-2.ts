@@ -43,7 +43,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
         speakerId: 'yuki',
         ja: '{四|よ}{時|じ}ですよ。まだ そとは くらいです。',
         translation: {
-          vi: 'Tận 4 giờ sáng đấy. Bên ngoài trời vẫn còn tối.',
+          vi: 'Mới 4 giờ sáng thôi đấy. Bên ngoài trời vẫn còn tối.',
           en: 'Four! It is still dark outside.'
         }
       },
@@ -139,8 +139,8 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
         id: 'my-day-2',
         prompt: 'ゆきさんは どうして じてんしゃで {行|い}きますか。',
         choices: [
-          '{店|みせ}が {近|ちか}いから',
-          '{電|でん}{車|しゃ}が {高|たか}いから',
+          'そとが まだ くらいから',
+          '{朝|あさ}は いそがしいから',
           '{電|でん}{車|しゃ}が まだ ないから',
           'じてんしゃが {好|す}きだから'
         ],
@@ -281,7 +281,7 @@ export const N5_LISTENING_PART_2: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'brown',
-        ja: 'つめたい コーヒーを ください。さとうは いりません。',
+        ja: 'つめたい コーヒーを ください。さとうは、いりません。',
         translation: {
           vi: 'Cho tôi cà phê đá. Tôi không cần đường.',
           en: 'An iced coffee, please. No sugar.'
