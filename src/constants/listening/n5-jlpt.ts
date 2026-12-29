@@ -124,7 +124,7 @@ export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
         talk: [
           [
             'f2',
-            '{先|せん}{生|せい}、あしたは プールですね。タオルは いりますか。',
+            '{先|せん}{生|せい}、あしたは プールですね。タオルは、いりますか。',
             {
               vi: 'Thầy ơi, mai học bơi nhỉ. Có cần khăn tắm không ạ?',
               en: 'Tomorrow is the pool, right? Do I need a towel?'

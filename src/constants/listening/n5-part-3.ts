@@ -160,19 +160,19 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           'うたを うたう こと',
           'やきゅうを する こと',
-          'りょうりを する こと',
+          'かんじを おぼえる こと',
           '{本|ほん}を {読|よ}む こと'
         ],
         answer: 0
       },
       {
         id: 'self-introduction-4',
-        prompt: 'やきゅうは どうですか。',
+        prompt: 'パクさんは やきゅうが {好|す}きですか。',
         choices: [
-          'じょうずですが、きらいです。',
-          '{好|す}きで、じょうずです。',
-          '{好|す}きですが、へたです。',
-          'した ことが ありません。'
+          'はい、{好|す}きで、じょうずです。',
+          'はい、{好|す}きですが、した ことが ありません。',
+          'はい、{好|す}きですが、へたです。',
+          'いいえ、あまり {好|す}きじゃ ありません。'
         ],
         answer: 2
       },
@@ -1633,7 +1633,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'mei',
-        ja: 'はい。……できました。つぎは {何|なん}ですか。',
+        ja: 'はい。……できました。つぎは、{何|なん}ですか。',
         translation: {
           vi: 'Vâng. ... Xong rồi. Tiếp theo là gì ạ?',
           en: 'Yes. ... Done. What is next?'
@@ -2579,7 +2579,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'ann',
         ja: 'おはようございます。よろしく お{願|ねが}いします。',
         translation: {
-          vi: 'Chào anh. Nhờ anh ạ.',
+          vi: 'Chào anh. Nhờ anh giúp ạ.',
           en: 'Good morning. Thank you.'
         }
       },
@@ -2620,7 +2620,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: 'かいぎしつの となりです。かいだんの {前|まえ}には じどうはんばいきも ありますよ。',
         translation: {
           vi: 'Cạnh phòng họp. Trước cầu thang còn có máy bán hàng tự động nữa.',
-          en: 'Next to the meeting room. There is a vending machine in front of the stairs too.'
+          en: 'Next to the meeting room. There is also a vending machine in front of the stairs.'
         }
       },
       {
@@ -2727,23 +2727,23 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'new-office-4',
-        prompt: '{帰|かえ}る まえに、{何|なに}を しますか。',
+        prompt: '{帰|かえ}る まえに、{何|なに}を けしますか。',
         choices: [
-          'まどを あけます。',
-          'コピーを します。',
-          'パソコンと {電|でん}{気|き}を けします。',
-          'しゃちょうに {会|あ}います。'
+          '{電|でん}{気|き}だけ',
+          'エアコンと {電|でん}{気|き}',
+          'パソコンと {電|でん}{気|き}',
+          'パソコンと エアコン'
         ],
         answer: 2
       },
       {
         id: 'new-office-5',
-        prompt: 'しゃちょうは どんな {人|ひと}ですか。',
+        prompt: '{中|なか}むらさんは あとで {何|なに}を しますか。',
         choices: [
-          'わかい {人|ひと}',
-          'せが {高|たか}い {人|ひと}',
-          'めがねの {人|ひと}',
-          'こわい {人|ひと}'
+          'しゃちょうを しょうかいします。',
+          'じむしょを あんないします。',
+          'アンさんの めいしを つくります。',
+          'コピーを します。'
         ],
         answer: 0
       }
