@@ -12,6 +12,9 @@ import {
   type KanjiN4Unit
 } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
+import { kanjiN4PictureAlts } from '@/constants/kanji-n4/picture-alts.ts';
+import { PictureAltsProvider } from '@/features/kanji-n5/picture-alts-context.tsx';
+import { inLocale } from '@/i18n/bilingual.ts';
 import { TrackCurrentLesson } from '@/features/course/current-lesson';
 import type { Locale } from '@/i18n/locale.ts';
 
@@ -38,6 +41,14 @@ export async function KanjiN4UnitPage({ locale, unit, children }: KanjiN4UnitPag
     label: t('kanjiN4.previousSeries', { number: lastN5Unit.number }),
     to: kanjiN5UnitPath(lastN5Unit.id)
   };
+
+  const folder = `unit-${unit.number}`;
+  const alts = inLocale(
+    {
+      [folder]: kanjiN4PictureAlts[folder] ?? {}
+    },
+    locale
+  );
 
   return (
     <PageContainer bottomGutter>
@@ -79,7 +90,7 @@ export async function KanjiN4UnitPage({ locale, unit, children }: KanjiN4UnitPag
             })}
           </Typography>
         </div>
-        {children}
+        <PictureAltsProvider alts={alts}>{children}</PictureAltsProvider>
         <LessonPager
           previous={linkTo(units[index - 1]) ?? previousSeries}
           next={linkTo(units[index + 1])}

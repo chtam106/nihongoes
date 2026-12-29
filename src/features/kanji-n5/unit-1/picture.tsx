@@ -148,13 +148,7 @@ export function Unit1Picture({ labels }: LabelsProps) {
       <Calendar labels={labels} />
       <SheetNote lines={[labels.weekdayNote]} />
       <div>
-        <UnitImage
-          unit={1}
-          name="landscape"
-          size={[640, 360]}
-          maxWidth={640}
-          alt={labels.landscape}
-        />
+        <UnitImage unit={1} name="landscape" size={[640, 360]} maxWidth={640} />
         <WordRow words={labels.landscapeWords} />
       </div>
       <Box
