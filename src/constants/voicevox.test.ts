@@ -125,13 +125,14 @@ describe('conversationVoices', () => {
 });
 
 describe('clipVoices', () => {
-  it('falls back to a VOICEVOX voice of the same gender, then to the reading voice', () => {
-    expect(clipVoices(WOMAN)).toEqual([WOMAN, 14, READING_VOICE]);
-    expect(clipVoices(SECOND_MAN)).toEqual([SECOND_MAN, 11, READING_VOICE]);
+  it('tries only the Google clip of a Google voice', () => {
+    expect(clipVoices(WOMAN)).toEqual([WOMAN]);
+    expect(clipVoices(SECOND_MAN)).toEqual([SECOND_MAN]);
+    expect(clipVoices(SENTENCE_VOICE)).toEqual([SENTENCE_VOICE]);
   });
 
-  it('tries no clip twice', () => {
-    expect(clipVoices(SENTENCE_VOICE)).toEqual([SENTENCE_VOICE, READING_VOICE]);
+  it('falls back from a VOICEVOX voice to the reading voice, trying no clip twice', () => {
+    expect(clipVoices(14)).toEqual([14, READING_VOICE]);
     expect(clipVoices(READING_VOICE)).toEqual([READING_VOICE]);
   });
 });

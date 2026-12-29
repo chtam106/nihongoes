@@ -7,6 +7,7 @@ import type {
 } from '@/constants/courses/n5/reference/types.ts';
 import { Heading } from '@/components/heading';
 import { SpeakableTableText } from '@/components/speakable-table-text';
+import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
@@ -48,7 +49,9 @@ function ReferenceTableCellView({ cell }: ReferenceTableCellViewProps) {
 
   if (cell.ja) {
     return (
-      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)}>{content}</SpeakableTableText>
+      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)} voice={WORD_VOICE}>
+        {content}
+      </SpeakableTableText>
     );
   }
 

@@ -2,7 +2,8 @@
  * What the site reads in a Google voice: course vocab, useful phrases, reference words, kanji and
  * grammar flashcards (`collectSiteWords`), example sentences and dialogues (`collectSiteSentences`).
  */
-import { getCourse, isCourseLevel } from '@/constants/courses';
+import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
+import { getN5Reference } from '@/constants/courses/n5/reference';
 import {
   conversationVoices,
   GOOGLE_GRAMMAR_LEVELS,
@@ -20,6 +21,22 @@ import { spokenJapanese } from '@/utils/japanese-display';
 import { rubyPlain, vocabKana, type RubyText } from '@/utils/ruby-text';
 import { phraseSsml, wordYomigana, yomiganaSsml } from '@/utils/yomigana';
 import type { GrammarExample, ReferenceBlock, VocabItem } from '@/types/course';
+
+/** The N5 reference page (`/n5/reference`): its verb tables, charts and example sentences. */
+const N5_REFERENCE = 'n5-reference';
+
+/**
+ * Every level `pnpm google:audio` makes, in the order to make them (words with the same kana share
+ * the clip of the first one made): the courses, the N5 reference page, the Kanji N5 and N4 units
+ * and the kanji tracks.
+ */
+export const GOOGLE_LEVELS: readonly string[] = [
+  ...COURSE_LEVELS,
+  N5_REFERENCE,
+  'kanji-n5',
+  'kanji-n4',
+  ...kanjiTracksIn('vi').map(({ slug }) => `kanji:${slug}`)
+];
 
 export type SiteWord = {
   id: string;
@@ -69,18 +86,30 @@ const kanjiWord = (id: string, text: string, reading: string): SiteWord => ({
   voice: KANJI_VOICE
 });
 
+/** A word of a table the site speaks as written (`text`), such as a verb form. */
+const tableWord = (id: string, text: string, reading: string): SiteWord => ({
+  id,
+  text,
+  reading,
+  siteText: text,
+  ssml: yomiganaSsml(text, wordYomigana(reading)),
+  voice: WORD_VOICE
+});
+
+/** A phrase or table cell with furigana, spoken as its `speech` when it has one. */
+const phraseWord = (id: string, ja: RubyText, speech?: string): SiteWord => ({
+  id,
+  text: spokenJapanese(rubyPlain(ja)),
+  reading: speech ?? spokenJapanese(sentenceReading(ja)),
+  siteText: speech ?? rubyPlain(ja),
+  ssml: speech ? yomiganaSsml(spokenJapanese(rubyPlain(ja)), wordYomigana(speech)) : phraseSsml(ja),
+  voice: WORD_VOICE
+});
+
 /** What a reference block reads aloud: its words, the phrases of a list, the cells of a table. */
 function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
-  const phrase = (key: string, ja: RubyText, speech?: string): SiteWord => ({
-    id: `${id}.${key}`,
-    text: spokenJapanese(rubyPlain(ja)),
-    reading: speech ?? spokenJapanese(sentenceReading(ja)),
-    siteText: speech ?? rubyPlain(ja),
-    ssml: speech
-      ? yomiganaSsml(spokenJapanese(rubyPlain(ja)), wordYomigana(speech))
-      : phraseSsml(ja),
-    voice: WORD_VOICE
-  });
+  const phrase = (key: string, ja: RubyText, speech?: string) =>
+    phraseWord(`${id}.${key}`, ja, speech);
 
   if (block.kind === 'vocab') {
     return block.items.map((item, index) => courseWord(`${id}.${index}`, item));
@@ -103,13 +132,59 @@ function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
   return [];
 }
 
-/** `level`: n5, n4, `kanji-n5` / `kanji-n4` (their units) or a kanji track (`kanji:grade-1`). */
+/**
+ * The words of the N5 reference page: the verb tables (each ます form as written, its て and
+ * dictionary forms, each た form) and the cells of the appendix charts.
+ */
+function n5ReferenceWords(): SiteWord[] {
+  const { verbs, appendix } = getN5Reference('vi');
+
+  return [
+    ...Object.entries(verbs).flatMap(([group, { masu, nai }]) => [
+      ...masu.flatMap((row, index) => [
+        tableWord(`${group}:masu${index}`, row.surface, `${row.reading}ます`),
+        tableWord(`${group}:te${index}`, row.te, row.te),
+        tableWord(`${group}:dict${index}`, row.dict, row.dict)
+      ]),
+      ...nai.map((row, index) => tableWord(`${group}:ta${index}`, row.ta, row.ta))
+    ]),
+    ...appendix.flatMap((section) =>
+      section.rows.flatMap((row, rowIndex) =>
+        row.flatMap((cell, cellIndex) =>
+          cell.ja
+            ? [phraseWord(`${section.id}:${rowIndex}.${cellIndex}`, cell.ja, cell.speech)]
+            : []
+        )
+      )
+    )
+  ];
+}
+
+/** The example sentences of the N5 reference page's articles, each read in SENTENCE_VOICE. */
+function n5ReferenceSentences(): SiteWord[] {
+  return getN5Reference('vi').columns.flatMap((article) =>
+    [article, ...(article.subsections ?? [])].flatMap((part, partIndex) =>
+      (part.examples ?? []).map(({ ja }, index) =>
+        sentence(`${article.id}:${partIndex}.${index}`, ja, SENTENCE_VOICE)
+      )
+    )
+  );
+}
+
+/**
+ * `level`: n5, n4, `n5-reference` (the reference page), `kanji-n5` / `kanji-n4` (their units) or a
+ * kanji track (`kanji:grade-1`).
+ */
 export function collectSiteWords(
   level: string,
   from = 1,
   to = Number.MAX_SAFE_INTEGER
 ): SiteWord[] {
   const inRange = (lesson: { number: number }) => lesson.number >= from && lesson.number <= to;
+
+  if (level === N5_REFERENCE) {
+    return n5ReferenceWords();
+  }
 
   if (isCourseLevel(level)) {
     return getCourse(level, 'vi')
@@ -205,6 +280,10 @@ export function collectSiteSentences(
   from = 1,
   to = Number.MAX_SAFE_INTEGER
 ): SiteWord[] {
+  if (level === N5_REFERENCE) {
+    return n5ReferenceSentences();
+  }
+
   if (level === 'kanji-n5' || level === 'kanji-n4') {
     const collect = level === 'kanji-n5' ? collectKanjiN5Speech : collectKanjiN4Speech;
 

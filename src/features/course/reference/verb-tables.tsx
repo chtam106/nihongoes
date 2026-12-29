@@ -4,6 +4,7 @@ import { Box, Paper, Stack, Typography } from '@mui/material';
 import type { VerbMasuRow, VerbNaiRow } from '@/constants/courses/n5/reference/types.ts';
 import { Heading } from '@/components/heading';
 import { SpeakableTableText } from '@/components/speakable-table-text';
+import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
@@ -80,7 +81,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.surface}>
+                  <SpeakableTableText text={row.surface} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
                       {row.surface}
                       {row.context && (
@@ -116,7 +117,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.te}>
+                  <SpeakableTableText text={row.te} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja">
                       {row.te}
                     </Typography>
@@ -130,7 +131,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.dict}>
+                  <SpeakableTableText text={row.dict} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja">
                       {row.dict}
                     </Typography>
@@ -233,7 +234,7 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
                       verticalAlign: 'top'
                     }}
                   >
-                    <SpeakableTableText text={row.ta}>
+                    <SpeakableTableText text={row.ta} voice={WORD_VOICE}>
                       <Typography variant="body1" lang="ja">
                         {row.ta}
                       </Typography>

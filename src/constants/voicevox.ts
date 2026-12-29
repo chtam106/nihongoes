@@ -19,15 +19,16 @@ export const VOICEVOX_AUDIO_BASE_URL = (process.env.NEXT_PUBLIC_VOICEVOX_AUDIO_U
 );
 
 /**
- * The VOICEVOX voice of what no Google voice reads, and the last clip tried before the browser
- * voice: 剣崎雌雄 (per the user's choice).
+ * The VOICEVOX voice of what no Google voice reads (the kana charts, the radicals), and the clip
+ * tried after another VOICEVOX voice before the browser voice: 剣崎雌雄 (per the user's choice).
  */
 export const READING_VOICE = 21;
 
 /**
- * The Google Cloud Text-to-Speech voice of course vocab, useful phrases, reference words, the words
- * of Kanji N5 and the grammar
- * flashcards of GOOGLE_GRAMMAR_LEVELS (per the user's choice), made by `pnpm google:audio`. A word with no Google clip yet falls back to READING_VOICE.
+ * The Google Cloud Text-to-Speech voice of course vocab, useful phrases, reference words and
+ * tables (the N5 reference page too), the words of Kanji N5 and N4, the kanji tracks' words and
+ * the grammar flashcards of GOOGLE_GRAMMAR_LEVELS (per the user's choice), made by
+ * `pnpm google:audio`.
  */
 export const WORD_VOICE = 'ja-JP-Neural2-C';
 
@@ -54,8 +55,9 @@ export type GoogleVoice = (typeof DIALOGUE_VOICES)[Gender][number];
 export type SpeechVoice = number | GoogleVoice;
 
 /**
- * The VOICEVOX voice heard while a Google clip is missing, a woman for a woman and a man for a man:
- * 冥鳴ひまり, No.7 アナウンス, 春日部つむぎ; 剣崎雌雄, 玄野武宏.
+ * The VOICEVOX voice that read each Google voice's lines before the lessons moved to Google voices
+ * (29/12/2026), a woman for a woman and a man for a man: 冥鳴ひまり, No.7 アナウンス, 春日部つむぎ;
+ * 剣崎雌雄, 玄野武宏. The site no longer plays them; the scripts still name the old clips by them.
  */
 const VOICEVOX_STAND_INS: Record<GoogleVoice, number> = {
   'ja-JP-Neural2-B': 14,
@@ -65,14 +67,17 @@ const VOICEVOX_STAND_INS: Record<GoogleVoice, number> = {
   'ja-JP-Chirp3-HD-Charon': 11
 };
 
-/** The VOICEVOX voice that reads a line of `voice`. */
+/** The VOICEVOX voice that read a line of `voice` before the Google voices. */
 export const voicevoxVoiceOf = (voice: SpeechVoice): number =>
   typeof voice === 'number' ? voice : VOICEVOX_STAND_INS[voice];
 
-/** The voices whose clip is tried for a text, in order, before the browser's own voice. */
-export const clipVoices = (voice: SpeechVoice): SpeechVoice[] => [
-  ...new Set([voice, voicevoxVoiceOf(voice), READING_VOICE])
-];
+/**
+ * The voices whose clip is tried for a text, in order, before the browser's own voice: a Google
+ * voice has no VOICEVOX stand-in (per the user's choice, 29/12/2026), another VOICEVOX voice falls
+ * back to the reading voice.
+ */
+export const clipVoices = (voice: SpeechVoice): SpeechVoice[] =>
+  typeof voice === 'number' ? [...new Set([voice, READING_VOICE])] : [voice];
 
 /** The levels whose grammar flashcards are read in WORD_VOICE. */
 export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5', 'n4'];
