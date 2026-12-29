@@ -371,6 +371,14 @@ export const course = {
     vi: 'Đọc tiếp',
     en: 'Resume'
   },
+  restartDialogue: {
+    vi: 'Nghe lại từ đầu',
+    en: 'Play again from the start'
+  },
+  transcriptHeading: {
+    vi: 'Lời thoại',
+    en: 'Transcript'
+  },
   showPhonetics: {
     vi: 'Hiện phiên âm',
     en: 'Show phonetics'

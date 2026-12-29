@@ -272,6 +272,10 @@ export const n5Lesson22: Lesson<Bilingual> = {
         vi: 'Tìm căn hộ',
         en: 'Looking for an apartment'
       },
+      summary: {
+        vi: 'Anh Miller nhờ nhân viên tìm giúp một căn hộ gần ga.',
+        en: 'Mr. Miller asks an agent to help him find an apartment near the station.'
+      },
       speakers: [
         {
           id: 'agent',
@@ -348,6 +352,10 @@ export const n5Lesson22: Lesson<Bilingual> = {
       title: {
         vi: 'Tiệc sinh nhật',
         en: 'Birthday party'
+      },
+      summary: {
+        vi: 'Chị Sato đến mừng sinh nhật chị Kim và hỏi về một vị khách.',
+        en: "Ms. Sato celebrates Ms. Kim's birthday and asks about one of the guests."
       },
       speakers: [
         {

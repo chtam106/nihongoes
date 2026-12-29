@@ -215,6 +215,11 @@ export type ConversationLine<T = string> = {
 export type ConversationScene<T = string> = {
   id: string;
   title: T;
+  /**
+   * One sentence on what happens (who meets whom, about what), shown under the title; only where
+   * the title does not already say it.
+   */
+  summary?: T;
   speakers: ConversationSpeaker[];
   lines: ConversationLine<T>[];
 };

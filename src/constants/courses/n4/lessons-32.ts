@@ -491,6 +491,10 @@ export const n4Lesson32: Lesson<Bilingual> = {
         vi: 'Có thể là cúm đấy',
         en: 'It might be the flu'
       },
+      summary: {
+        vi: 'Anh Takahashi thấy chị Hayashi không khỏe nên hỏi thăm và khuyên chị.',
+        en: 'Mr. Takahashi sees that Ms. Hayashi is not well, asks how she is and gives her advice.'
+      },
       speakers: [
         {
           id: 'takahashi',

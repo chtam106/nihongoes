@@ -346,6 +346,10 @@ export const n5Lesson17: Lesson<Bilingual> = {
         vi: 'Ở phòng khám',
         en: 'At the clinic'
       },
+      summary: {
+        vi: 'Chị Maria bị ốm, đi khám và nghe bác sĩ dặn dò.',
+        en: 'Maria is sick, so she sees a doctor and gets some advice.'
+      },
       speakers: [
         {
           id: 'nurse',
@@ -452,6 +456,10 @@ export const n5Lesson17: Lesson<Bilingual> = {
         vi: 'Nộp báo cáo',
         en: 'Handing in a report'
       },
+      summary: {
+        vi: 'Anh Miller hỏi trưởng phòng về hạn nộp báo cáo và việc làm thêm giờ.',
+        en: 'Mr. Miller asks his manager about a report deadline and working overtime.'
+      },
       speakers: [
         {
           id: 'miller',
@@ -528,6 +536,10 @@ export const n5Lesson17: Lesson<Bilingual> = {
       title: {
         vi: 'Đừng lo',
         en: "Don't worry"
+      },
+      summary: {
+        vi: 'Lin nói chuyện với anh Yamada về việc anh Miller bị ốm.',
+        en: 'Lin talks with Mr. Yamada about Mr. Miller being sick.'
       },
       speakers: [
         {

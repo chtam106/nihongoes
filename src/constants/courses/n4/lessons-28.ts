@@ -450,6 +450,10 @@ export const n4Lesson28: Lesson<Bilingual> = {
         vi: 'Nhờ hát ở sự kiện của thị trấn',
         en: 'Asked to sing at a town event'
       },
+      summary: {
+        vi: 'Chị Sato nhờ anh Miller lên hát ở nhà thi đấu vào tháng sau.',
+        en: 'Ms. Sato asks Mr. Miller to sing at the gym next month.'
+      },
       speakers: [
         {
           id: 'sato',

@@ -194,6 +194,10 @@ export const n5Lesson25: Lesson<Bilingual> = {
         vi: 'Chuyển công tác',
         en: 'Job transfer'
       },
+      summary: {
+        vi: 'Anh Miller báo với anh Yamada là mình sắp chuyển đến Osaka làm việc.',
+        en: 'Mr. Miller tells Mr. Yamada that he is being transferred to Osaka.'
+      },
       speakers: [
         {
           id: 'miller',
@@ -270,6 +274,10 @@ export const n5Lesson25: Lesson<Bilingual> = {
       title: {
         vi: 'Chia tay',
         en: 'Saying goodbye'
+      },
+      summary: {
+        vi: 'Anh Miller chào tạm biệt chị Kimura trước khi đi Osaka.',
+        en: 'Mr. Miller says goodbye to Ms. Kimura before leaving for Osaka.'
       },
       speakers: [
         {

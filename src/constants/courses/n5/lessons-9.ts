@@ -448,6 +448,10 @@ export const n5Lesson9: Lesson<Bilingual> = {
         vi: 'Mời đi xem kabuki',
         en: 'An invitation to kabuki'
       },
+      summary: {
+        vi: 'Tom có vé xem kabuki và rủ Yuki đi cùng.',
+        en: 'Tom has kabuki tickets and invites Yuki to come along.'
+      },
       speakers: [
         {
           id: 'tom',
@@ -516,6 +520,10 @@ export const n5Lesson9: Lesson<Bilingual> = {
       title: {
         vi: 'Phim và karaoke',
         en: 'Movies and karaoke'
+      },
+      summary: {
+        vi: 'Ken và Lin hỏi nhau về sở thích.',
+        en: 'Ken and Lin talk about what they like.'
       },
       speakers: [
         {
@@ -601,6 +609,10 @@ export const n5Lesson9: Lesson<Bilingual> = {
       title: {
         vi: 'Vẽ và chữ Hán',
         en: 'Drawing and kanji'
+      },
+      summary: {
+        vi: 'Mai khen anh Alex vẽ giỏi, rồi hai người nói về chữ Hán.',
+        en: 'Mai compliments Alex on his drawing, and they talk about kanji.'
       },
       speakers: [
         {

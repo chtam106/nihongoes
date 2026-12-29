@@ -281,6 +281,10 @@ export const n4Lesson31: Lesson<Bilingual> = {
         vi: 'Chuyển công tác một mình',
         en: 'Transferring without the family'
       },
+      summary: {
+        vi: 'Anh Ogawa kể với thầy Yamada về việc sắp chuyển đến Osaka làm việc.',
+        en: 'Mr. Ogawa tells Mr. Yamada about his upcoming job transfer to Osaka.'
+      },
       speakers: [
         {
           id: 'yamada',

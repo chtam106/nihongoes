@@ -220,6 +220,10 @@ export const n4Lesson47: Lesson<Bilingual> = {
         vi: 'Nghe nói chị ấy đính hôn',
         en: 'I hear she got engaged'
       },
+      summary: {
+        vi: 'Anh Takahashi và chị Hayashi nói chuyện về chị Watanabe, đồng nghiệp của họ.',
+        en: 'Mr. Takahashi and Ms. Hayashi talk about their coworker, Ms. Watanabe.'
+      },
       speakers: [
         {
           id: 'watanabe',

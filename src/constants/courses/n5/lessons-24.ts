@@ -208,6 +208,10 @@ export const n5Lesson24: Lesson<Bilingual> = {
         vi: 'Thăm ông bà',
         en: 'Visiting Grandpa and Grandma'
       },
+      summary: {
+        vi: 'Hai mẹ con nói chuyện về việc chủ nhật đến nhà ông bà.',
+        en: "A mother and her child talk about going to the grandparents' house on Sunday."
+      },
       speakers: [
         {
           id: 'mother',
@@ -284,6 +288,10 @@ export const n5Lesson24: Lesson<Bilingual> = {
       title: {
         vi: 'Chuẩn bị chuyển nhà',
         en: 'Getting ready to move'
+      },
+      summary: {
+        vi: 'Anh Miller hỏi thăm chị Sato về việc chuyển nhà và ngỏ ý giúp.',
+        en: 'Mr. Miller asks Ms. Sato about her move and offers to help.'
       },
       speakers: [
         {

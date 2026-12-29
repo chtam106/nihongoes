@@ -445,6 +445,10 @@ export const n4Lesson40: Lesson<Bilingual> = {
         vi: 'Hans ở trường thế nào?',
         en: 'How is Hans doing at school?'
       },
+      summary: {
+        vi: 'Chị Klara gặp cô Ito, hỏi chuyện bạn bè và việc học của con trai ở trường.',
+        en: "Klara talks with Ms. Ito, her son's teacher, about his friends and studies at school."
+      },
       speakers: [
         {
           id: 'klara',

@@ -300,6 +300,10 @@ export const n5Lesson13: Lesson<Bilingual> = {
         vi: 'Đi ăn trưa',
         en: 'Going out for lunch'
       },
+      summary: {
+        vi: 'Ken rủ Tom đi ăn trưa, rồi hai người gọi món ở nhà hàng.',
+        en: 'Ken invites Tom to lunch, and they order at a restaurant.'
+      },
       speakers: [
         {
           id: 'ken',
@@ -438,6 +442,10 @@ export const n5Lesson13: Lesson<Bilingual> = {
         vi: 'Kế hoạch cuối tuần',
         en: 'Weekend plans'
       },
+      summary: {
+        vi: 'Yuki hỏi Tom cuối tuần làm gì, rồi hai người hẹn đi cùng nhau.',
+        en: 'Yuki asks Tom about his weekend, and they arrange to go out together.'
+      },
       speakers: [
         {
           id: 'yuki',
@@ -515,6 +523,10 @@ export const n5Lesson13: Lesson<Bilingual> = {
         vi: 'Quà sinh nhật',
         en: 'A birthday present'
       },
+      summary: {
+        vi: 'Ken hỏi Lin muốn quà gì cho sinh nhật tuần sau.',
+        en: 'Ken asks Lin what she wants for her birthday next week.'
+      },
       speakers: [
         {
           id: 'ken',
@@ -567,6 +579,10 @@ export const n5Lesson13: Lesson<Bilingual> = {
       title: {
         vi: 'Sau cuộc họp dài',
         en: 'After a long meeting'
+      },
+      summary: {
+        vi: 'Họp xong, chị Sato than mệt và nói chuyện với anh Miller.',
+        en: 'After a meeting, Ms. Sato tells Mr. Miller how tired she is.'
       },
       speakers: [
         {

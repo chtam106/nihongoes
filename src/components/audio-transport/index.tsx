@@ -47,6 +47,15 @@ type AudioTransportProps = {
   aside?: ReactNode;
   /** What the instruction being read says, on one sliding row: beside the buttons from `md`, under them on a phone. */
   caption?: AudioCaption;
+  /**
+   * The total clock before the start, while no clip length is known: `-:--` by default; a lesson
+   * conversation, whose clips load only on play, shows nothing there (per the user's choice).
+   */
+  unknownTotal?: string;
+  /** A smaller play / pause button (32px, not 40px): a lesson conversation's player in its card. */
+  compact?: boolean;
+  /** Fills the start of the button row (a conversation's title), the buttons after it at the right. */
+  leading?: ReactNode;
 };
 
 type TransportButtonProps = {
@@ -97,17 +106,19 @@ const GLIDE_SECONDS = 1.5;
  * Keeps the bar and its clocks in step with `times`: one animation-frame loop for the life of the
  * player reads the latest times and writes only what changed (no re-render).
  */
-function useLiveTimes(times: () => AudioTimes) {
+function useLiveTimes(times: () => AudioTimes, unknownTotal: string) {
   const fill = useRef<HTMLDivElement>(null);
   const elapsedClock = useRef<HTMLSpanElement>(null);
   const totalClock = useRef<HTMLSpanElement>(null);
   const read = useRef(times);
+  const unknown = useRef(unknownTotal);
   /** Where the pointer holds the bar (0 to 1), null while it is not being dragged. */
   const heldRef = useRef<number | null>(null);
   const shown = useRef('');
 
   useEffect(() => {
     read.current = times;
+    unknown.current = unknownTotal;
   });
 
   useEffect(() => {
@@ -137,7 +148,7 @@ function useLiveTimes(times: () => AudioTimes) {
       before = elapsed;
       write(elapsedClock.current, formatClock(elapsed));
       // Before the start, wait for every clip's length rather than show a guess that changes.
-      write(totalClock.current, exact || elapsed > 0 ? formatClock(total) : UNKNOWN_TIME);
+      write(totalClock.current, exact || elapsed > 0 ? formatClock(total) : unknown.current);
       frame = requestAnimationFrame(tick);
     };
 
@@ -228,10 +239,11 @@ const PHONE_ONLY_SX = {
 } as const;
 
 /**
- * Audio player controls in one layout from start to end (per the user's choice): previous, the
- * play / pause button between 5 seconds back and forward, next, replay; then where the audio is, and under them a progress bar between
- * the time played and the total, always shown, a click on which plays on from there (per the user's choice). Used by the mock test tape
- * and the listening exercises.
+ * Audio player controls in one layout from start to end (per the user's choice): the play / pause
+ * button first, then 5 seconds back and forward, previous and next part, replay, the extras; then
+ * where the audio is, and under them a progress bar between the time played and the total, always
+ * shown, a click on which plays on from there (per the user's choice). Used by the mock test tape,
+ * the listening exercises and the lesson conversations.
  */
 export function AudioTransport({
   playing,
@@ -245,10 +257,13 @@ export function AudioTransport({
   extra,
   transcript,
   aside,
-  caption
+  caption,
+  unknownTotal = UNKNOWN_TIME,
+  compact = false,
+  leading
 }: AudioTransportProps) {
   const { t } = useTranslation();
-  const { fill, elapsedClock, totalClock, heldRef, jump } = useLiveTimes(times);
+  const { fill, elapsedClock, totalClock, heldRef, jump } = useLiveTimes(times, unknownTotal);
   const replayButton = replay && (
     <TransportButton action={replay}>
       <ReplayRounded />
@@ -263,15 +278,11 @@ export function AudioTransport({
     onSeek(seconds);
     jump();
   };
-  // Two buttons a side leave room to spread them out on a phone, three do not.
-  const phoneGap = previous ? 0.5 : 2;
+  // The buttons stand edge to edge, on a phone as on a PC (per the user's choice): each 40px button
+  // keeps 8px of its own padding around the icon, so the icons are still 16px apart.
   const sideSx = {
     display: 'flex',
-    alignItems: 'center',
-    gap: {
-      xs: phoneGap,
-      md: 0.5
-    }
+    alignItems: 'center'
   } as const;
   const skip = (seconds: number) => seek(times().elapsed + seconds);
   /** Moves the bar and the time with the pointer; the audio goes there on release. */
@@ -303,58 +314,29 @@ export function AudioTransport({
           flexWrap: 'wrap'
         }}
       >
-        {/* Below `md` the play button is at the very middle of the bar with as many buttons on each
-            side. From `md` the row starts at
-            the left, pulled there by the first button's padding (8px) and its icon's own inset, so
-            that icon lines up with the time and bar below. */}
+        {leading && (
+          <Box
+            sx={{
+              flex: '1 1 0',
+              minWidth: 0
+            }}
+          >
+            {leading}
+          </Box>
+        )}
+        {/* Play first, then the buttons by group: 5 seconds back / forward, previous / next part,
+            replay, the extras (speed, the line being read), the transcript on a phone (per the
+            user's choice). The row starts at the left edge of the bar below. */}
         <Box
           onPointerDown={flashPress}
           sx={[
             pressSx,
             {
-              display: {
-                xs: 'grid',
-                md: 'flex'
-              },
-              gridTemplateColumns: 'minmax(0, 1fr) auto minmax(0, 1fr)',
-              alignItems: 'center',
-              gap: {
-                xs: phoneGap,
-                md: 0.5
-              },
-              width: {
-                xs: '100%',
-                md: 'auto'
-              },
-              ml: {
-                xs: 0,
-                md: previous ? '-14px' : '-11px'
-              }
+              display: 'flex',
+              alignItems: 'center'
             }
           ]}
         >
-          <Box
-            sx={{
-              ...sideSx,
-              justifyContent: 'flex-end'
-            }}
-          >
-            {replay && <Box sx={PHONE_ONLY_SX}>{replayButton}</Box>}
-            {transcript && !replay && <Box sx={PHONE_ONLY_SX}>{transcriptButton}</Box>}
-            {previous && (
-              <TransportButton action={previous}>
-                <SkipPreviousRounded />
-              </TransportButton>
-            )}
-            <TransportButton
-              action={{
-                label: t('listening.back5'),
-                onClick: () => skip(-SKIP_SECONDS)
-              }}
-            >
-              <Replay5Rounded />
-            </TransportButton>
-          </Box>
           <Tooltip title={main.label}>
             <IconButton
               aria-label={main.label}
@@ -363,19 +345,27 @@ export function AudioTransport({
                 // Without this, touch resets the pressed button to transparent: white on white.
                 '--button-rest-bg': theme.palette.primary.main,
                 '--button-press-bg': theme.palette.primary.dark,
-                width: 40,
-                height: 40,
+                width: compact ? 32 : 40,
+                height: compact ? 32 : 40,
                 bgcolor: 'primary.main',
                 color: 'primary.contrastText',
                 '&:hover': { bgcolor: 'primary.dark' },
                 '@media (hover: none)': { '&:hover': { bgcolor: 'primary.main' } }
               })}
             >
-              {playing && <PauseRounded />}
-              {!playing && <PlayArrowRounded />}
+              {playing && <PauseRounded fontSize={compact ? 'small' : 'medium'} />}
+              {!playing && <PlayArrowRounded fontSize={compact ? 'small' : 'medium'} />}
             </IconButton>
           </Tooltip>
           <Box sx={sideSx}>
+            <TransportButton
+              action={{
+                label: t('listening.back5'),
+                onClick: () => skip(-SKIP_SECONDS)
+              }}
+            >
+              <Replay5Rounded />
+            </TransportButton>
             <TransportButton
               action={{
                 label: t('listening.forward5'),
@@ -384,25 +374,24 @@ export function AudioTransport({
             >
               <Forward5Rounded />
             </TransportButton>
-            {next && (
-              <TransportButton action={next}>
-                <SkipNextRounded />
-              </TransportButton>
-            )}
-            {replay && (
-              <Box
-                sx={{
-                  display: {
-                    xs: 'none',
-                    md: 'block'
-                  }
-                }}
-              >
-                {replayButton}
-              </Box>
-            )}
-            {extra}
           </Box>
+          {(previous || next) && (
+            <Box sx={sideSx}>
+              {previous && (
+                <TransportButton action={previous}>
+                  <SkipPreviousRounded />
+                </TransportButton>
+              )}
+              {next && (
+                <TransportButton action={next}>
+                  <SkipNextRounded />
+                </TransportButton>
+              )}
+            </Box>
+          )}
+          {replayButton}
+          {extra}
+          {transcript && <Box sx={PHONE_ONLY_SX}>{transcriptButton}</Box>}
         </Box>
         <Box
           sx={{
@@ -430,7 +419,6 @@ export function AudioTransport({
               {status}
             </Typography>
           )}
-          {transcript && replay && <Box sx={PHONE_ONLY_SX}>{transcriptButton}</Box>}
         </Box>
         {caption && (
           <Box
@@ -544,7 +532,7 @@ export function AudioTransport({
             textAlign: 'right'
           }}
         >
-          {UNKNOWN_TIME}
+          {unknownTotal}
         </Typography>
       </Box>
     </Box>

@@ -385,6 +385,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
         vi: 'Đi taxi đến bảo tàng mỹ thuật',
         en: 'Taking a taxi to the art museum'
       },
+      summary: {
+        vi: 'Chị Karina đi taxi và chỉ đường cho tài xế.',
+        en: 'Karina takes a taxi and gives the driver directions.'
+      },
       speakers: [
         {
           id: 'karina',
@@ -502,6 +506,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
         vi: 'Chị Sato đang ở đâu?',
         en: 'Where is Ms. Sato?'
       },
+      summary: {
+        vi: 'Một đồng nghiệp đến tìm chị Sato và hỏi chị Kimura.',
+        en: 'A coworker comes looking for Ms. Sato and asks Ms. Kimura.'
+      },
       speakers: [
         {
           id: 'kimura',
@@ -562,6 +570,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
       title: {
         vi: 'Ở nhà ga',
         en: 'At the station'
+      },
+      summary: {
+        vi: 'Lin gặp Ken đang mang hành lý nặng và ngỏ ý giúp.',
+        en: 'Lin sees Ken with heavy luggage and offers to help.'
       },
       speakers: [
         {

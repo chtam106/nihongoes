@@ -1272,6 +1272,10 @@ export const n5Lesson1: Lesson<Bilingual> = {
         vi: 'Lần đầu gặp mặt',
         en: 'Meeting for the first time'
       },
+      summary: {
+        vi: 'Anh Alex gặp anh Yamada lần đầu, hai người tự giới thiệu.',
+        en: 'Alex meets Mr. Yamada for the first time, and they introduce themselves.'
+      },
       speakers: [
         {
           id: 'alex',
@@ -1324,6 +1328,10 @@ export const n5Lesson1: Lesson<Bilingual> = {
       title: {
         vi: 'Làm cùng công ty',
         en: 'Working at the same company'
+      },
+      summary: {
+        vi: 'Anh Alex làm quen với chị Maria và hỏi về công việc của chị.',
+        en: 'Alex gets to know Maria and asks about her job.'
       },
       speakers: [
         {
@@ -1394,6 +1402,10 @@ export const n5Lesson1: Lesson<Bilingual> = {
         vi: 'Vị kia là ai?',
         en: 'Who is that?'
       },
+      summary: {
+        vi: 'Anh Alex hỏi chị Maria về một người anh chưa quen.',
+        en: "Alex asks Maria about someone he doesn't know yet."
+      },
       speakers: [
         {
           id: 'alex',
@@ -1446,6 +1458,10 @@ export const n5Lesson1: Lesson<Bilingual> = {
       title: {
         vi: 'Giới thiệu Yuki',
         en: 'Introducing Yuki'
+      },
+      summary: {
+        vi: 'Chị Maria giới thiệu một bé gái với anh Alex.',
+        en: 'Maria introduces a little girl to Alex.'
       },
       speakers: [
         {

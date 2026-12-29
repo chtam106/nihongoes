@@ -14,6 +14,26 @@ export const DIALOGUE_LINE_PAUSE_MS = 500;
 /** Silence before another speaker answers. */
 export const DIALOGUE_SPEAKER_PAUSE_MS = 1000;
 
+/** The silences between lines, in ms at normal speed. */
+export type DialoguePauses = {
+  /** Between two lines of the same speaker. */
+  line: number;
+  /** Before another speaker answers. */
+  speaker: number;
+};
+
+/** The listening exercises and the mock tape: paced like the real test. */
+export const DEFAULT_DIALOGUE_PAUSES: DialoguePauses = {
+  line: DIALOGUE_LINE_PAUSE_MS,
+  speaker: DIALOGUE_SPEAKER_PAUSE_MS
+};
+
+/** A lesson conversation: the answers come quicker, as in talk (per the user's choice). */
+export const CONVERSATION_PAUSES: DialoguePauses = {
+  line: 250,
+  speaker: 500
+};
+
 export type DialoguePlayLine = {
   /** The text exactly as the line's own speak button passes it, so the same clip plays. */
   text: string;
@@ -76,6 +96,7 @@ const IDLE: DialoguePlayerState = {
  */
 function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   let lines: DialoguePlayLine[] = [];
+  let pauses: DialoguePauses = DEFAULT_DIALOGUE_PAUSES;
   let status: DialoguePlayerStatus = 'idle';
   let index: number | null = null;
   let last: number | null = null;
@@ -100,10 +121,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       return 0;
     }
 
-    return (
-      line.pauseAfterMs ??
-      (next.speaker === line.speaker ? DIALOGUE_LINE_PAUSE_MS : DIALOGUE_SPEAKER_PAUSE_MS)
-    );
+    return line.pauseAfterMs ?? (next.speaker === line.speaker ? pauses.line : pauses.speaker);
   };
 
   /** Each line's start and clip length, kept until the lines or a known clip length change. */
@@ -321,6 +339,10 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       lines = next;
     },
 
+    setPauses(next: DialoguePauses) {
+      pauses = next;
+    },
+
     /** Changes the speed, also of the line being read now (a Web Speech line keeps its own). */
     setRate(next: number) {
       rate = next;
@@ -434,35 +456,46 @@ export function usePreloadLines(
   lines: readonly { text: string; voice?: SpeechVoice }[],
   enabled = true
 ) {
-  const key = lines.map((line) => `${line.voice ?? ''}:${line.text}`).join('\n');
+  const key = linesKey(lines);
 
   useEffect(() => {
-    if (!enabled) {
-      return;
-    }
-
-    for (const line of key.split('\n')) {
-      const split = line.indexOf(':');
-      const voice = line.slice(0, split);
-
-      if (voice) {
-        // A VOICEVOX speaker id is a number, a Google voice a name.
-        preloadVoicevoxAudio(
-          line.slice(split + 1),
-          Number.isNaN(Number(voice)) ? (voice as SpeechVoice) : Number(voice)
-        );
-      }
+    if (enabled) {
+      preloadLines(key);
     }
   }, [key, enabled]);
 }
 
+/** The lines as one string, so an effect reruns only when a text or voice changes. */
+const linesKey = (lines: readonly { text: string; voice?: SpeechVoice }[]) =>
+  lines.map((line) => `${line.voice ?? ''}:${line.text}`).join('\n');
+
+function preloadLines(key: string) {
+  for (const line of key.split('\n')) {
+    const split = line.indexOf(':');
+    const voice = line.slice(0, split);
+
+    if (voice) {
+      // A VOICEVOX speaker id is a number, a Google voice a name.
+      preloadVoicevoxAudio(
+        line.slice(split + 1),
+        Number.isNaN(Number(voice)) ? (voice as SpeechVoice) : Number(voice)
+      );
+    }
+  }
+}
+
 /** Read-all control for one dialogue: its state and the play / pause / resume toggle. */
-export function useDialoguePlayer(lines: DialoguePlayLine[], rate = 1) {
+export function useDialoguePlayer(
+  lines: DialoguePlayLine[],
+  rate = 1,
+  pauses: DialoguePauses = DEFAULT_DIALOGUE_PAUSES
+) {
   const [state, setState] = useState<DialoguePlayerState>(IDLE);
   const [player] = useState(() => createDialoguePlayer(setState));
 
   useEffect(() => {
     player.setLines(lines);
+    player.setPauses(pauses);
   });
 
   useEffect(() => {
