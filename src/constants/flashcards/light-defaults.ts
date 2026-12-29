@@ -5,6 +5,7 @@ import {
   type ResolvableFlashcard
 } from '@/constants/flashcards/catalog.ts';
 import {
+  lessonCollectionId,
   radicalVariantCardId,
   type DefaultCollection
 } from '@/constants/flashcards/collections.ts';
@@ -136,7 +137,7 @@ function jlptLessonCollections(level: CourseLevel, locale: Locale): DefaultColle
   return getAllCourseLessons(locale)
     .filter((entry) => entry.level === level)
     .map(({ lesson }) => ({
-      id: `default-${level}-${lesson.id}`,
+      id: lessonCollectionId(level, lesson.id),
       name: `${label} | ${COLLECTION_NAMES[locale].lesson} ${lesson.number}: ${lesson.title}`,
       cards: flashcardRefsForLesson(lesson)
     }));

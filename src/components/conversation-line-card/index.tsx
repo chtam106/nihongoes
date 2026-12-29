@@ -135,11 +135,7 @@ export function ConversationTurnGroup({
           playing={line === playingLine}
           icon={
             index === 0 ? (
-              <SpeakerIconColumn
-                color={turn.color}
-                label={turn.speakerName}
-                hasRuby={Boolean(rubySegments(line.ja))}
-              />
+              <SpeakerIconColumn color={turn.color} label={turn.speakerName} />
             ) : (
               <SpeakerIconSpacer />
             )
