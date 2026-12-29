@@ -888,7 +888,7 @@ const unit43Content: Unit43Content<Bilingual> = {
       },
       {
         id: 'autumn',
-        word: '涼しい',
+        word: '{涼|すず}しい',
         meaning: b('mát', 'cool')
       },
       {
@@ -899,19 +899,19 @@ const unit43Content: Unit43Content<Bilingual> = {
     ],
     words: [
       {
-        word: '春',
+        word: '{春|はる}',
         meaning: b('mùa xuân', 'spring')
       },
       {
-        word: '夏',
+        word: '{夏|なつ}',
         meaning: b('mùa hè', 'summer')
       },
       {
-        word: '秋',
+        word: '{秋|あき}',
         meaning: b('mùa thu', 'autumn')
       },
       {
-        word: '冬',
+        word: '{冬|ふゆ}',
         meaning: b('mùa đông', 'winter')
       }
     ],
@@ -922,7 +922,7 @@ const unit43Content: Unit43Content<Bilingual> = {
     scenes: [
       {
         id: 'tickets',
-        word: '切{符|ぷ}２{枚|まい}',
+        word: '{切|きっ}{符|ぷ}２{枚|まい}',
         meaning: b('2 vé tàu', 'two tickets')
       },
       {

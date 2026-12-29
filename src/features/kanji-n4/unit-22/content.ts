@@ -1623,19 +1623,19 @@ const unit22Content: Unit22Content<Bilingual> = {
       {
         id: 'man',
         equation: '田＋力 ＝ 男',
-        word: '男の人',
+        word: '{男|おとこ}の{人|ひと}',
         meaning: b('đàn ông', 'man')
       },
       {
         id: 'calm',
         equation: '宀＋女 ＝ 安',
-        word: '安{心|しん}します',
+        word: '{安|あん}{心|しん}します',
         meaning: b('yên tâm', 'to feel at ease')
       },
       {
         id: 'between',
         equation: '門＋日 ＝ 間',
-        word: '間',
+        word: '{間|あいだ}',
         meaning: b('ở giữa', 'between')
       }
     ],

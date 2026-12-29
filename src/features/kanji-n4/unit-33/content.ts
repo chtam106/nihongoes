@@ -948,11 +948,11 @@ const unit33Content: Unit33Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '入口',
+        word: '{入|いり}{口|ぐち}',
         meaning: b('lối vào', 'entrance')
       },
       {
-        word: '出口',
+        word: '{出|で}{口|ぐち}',
         meaning: b('lối ra', 'exit')
       },
       {
@@ -960,11 +960,11 @@ const unit33Content: Unit33Content<Bilingual> = {
         meaning: b('nguy hiểm', 'danger')
       },
       {
-        word: '立入{禁|きん}止',
+        word: '{立|たち}{入|いり}{禁|きん}{止|し}',
         meaning: b('cấm vào', 'No Entry')
       },
       {
-        word: '{荷|に}物',
+        word: '{荷|に}{物|もつ}',
         meaning: b('hành lý', 'luggage')
       }
     ],

@@ -858,23 +858,23 @@ const unit34Content: Unit34Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '家具',
+        word: '{家|か}{具|ぐ}',
         meaning: b('đồ nội thất', 'furniture')
       },
       {
-        word: '図',
+        word: '{図|ず}',
         meaning: b('hình vẽ minh họa', 'diagram')
       },
       {
-        word: '説明書',
+        word: '{説|せつ}{明|めい}{書|しょ}',
         meaning: b('sách hướng dẫn', 'instruction manual')
       },
       {
-        word: '茶道',
+        word: '{茶|さ}{道|どう}',
         meaning: b('trà đạo', 'tea ceremony')
       },
       {
-        word: 'お{菓|か}子',
+        word: 'お{菓|か}{子|し}',
         meaning: b('bánh kẹo', 'sweets')
       }
     ],

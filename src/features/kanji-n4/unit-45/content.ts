@@ -862,11 +862,11 @@ const unit45Content: Unit45Content<Bilingual> = {
     ),
     words: [
       {
-        word: '花火大会',
+        word: '{花|はな}{火|び}{大|たい}{会|かい}',
         meaning: b('hội bắn pháo hoa', 'fireworks festival')
       },
       {
-        word: '中止',
+        word: '{中|ちゅう}{止|し}',
         meaning: b('hủy, không tổ chức nữa', 'called off')
       },
       {
@@ -887,7 +887,7 @@ const unit45Content: Unit45Content<Bilingual> = {
       },
       {
         id: 'papers',
-        word: '{資|し}料',
+        word: '{資|し}{料|りょう}',
         meaning: b('tài liệu', 'documents')
       },
       {
@@ -897,12 +897,12 @@ const unit45Content: Unit45Content<Bilingual> = {
       },
       {
         id: 'pay',
-        word: '{給|きゅう}料',
+        word: '{給|きゅう}{料|りょう}',
         meaning: b('tiền lương', 'salary')
       },
       {
         id: 'rent',
-        word: '家{賃|ちん}',
+        word: '{家|や}{賃|ちん}',
         meaning: b('tiền thuê nhà', 'rent')
       },
       {

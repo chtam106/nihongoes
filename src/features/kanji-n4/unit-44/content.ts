@@ -923,12 +923,12 @@ const unit44Content: Unit44Content<Bilingual> = {
       },
       {
         id: 'western',
-        word: '{洋|よう}食',
+        word: '{洋|よう}{食|しょく}',
         meaning: b('món Tây', 'Western food')
       },
       {
         id: 'quiet',
-        word: '{静|しず}かな夜',
+        word: '{静|しず}かな{夜|よる}',
         meaning: b('buổi tối yên tĩnh', 'a quiet night')
       }
     ]

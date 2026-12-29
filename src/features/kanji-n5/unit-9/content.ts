@@ -86,7 +86,7 @@ const moments: DayMoment<Bilingual>[] = [
   },
   {
     scene: 'meet',
-    word: '会います',
+    word: '{会|あ}います',
     meaning: b('gặp một người bạn', 'meet a friend')
   },
   {
@@ -101,7 +101,7 @@ const moments: DayMoment<Bilingual>[] = [
   },
   {
     scene: 'phone',
-    word: '電{話|わ}',
+    word: '{電|でん}{話|わ}',
     meaning: b('điện thoại', 'telephone')
   },
   {

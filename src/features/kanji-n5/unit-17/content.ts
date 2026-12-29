@@ -843,19 +843,19 @@ const unit17Content: Unit17Content<Bilingual> = {
   picture: {
     places: [
       {
-        word: '{図|と}書{館|かん}',
+        word: '{図|と}{書|しょ}{館|かん}',
         meaning: b('thư viện', 'library')
       },
       {
-        word: '映画{館|かん}',
+        word: '{映|えい}{画|が}{館|かん}',
         meaning: b('rạp chiếu phim', 'movie theater')
       },
       {
-        word: '{銀|ぎん}行',
+        word: '{銀|ぎん}{行|こう}',
         meaning: b('ngân hàng', 'bank')
       },
       {
-        word: '駅',
+        word: '{駅|えき}',
         meaning: b('nhà ga', 'station')
       }
     ],
