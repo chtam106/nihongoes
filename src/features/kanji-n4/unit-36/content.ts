@@ -901,7 +901,7 @@ const unit36Content: Unit36Content<Bilingual> = {
     scenes: [
       {
         id: 'diary',
-        word: '日{記|き}',
+        word: '{日|にっ}{記|き}',
         meaning: b('nhật ký', 'diary')
       },
       {

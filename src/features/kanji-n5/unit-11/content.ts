@@ -127,7 +127,7 @@ const scenes: SmallScene<Bilingual>[] = [
   },
   {
     scene: 'trip',
-    word: '{旅|りょ}行',
+    word: '{旅|りょ}{行|こう}',
     meaning: b('du lịch', 'trip')
   },
   {

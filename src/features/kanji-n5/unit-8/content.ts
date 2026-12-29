@@ -731,7 +731,7 @@ const unit8Content: Unit8Content<Bilingual> = {
     ),
     house: [
       {
-        word: '中',
+        word: '{中|なか}',
         meaning: b('bên trong', 'inside')
       },
       {

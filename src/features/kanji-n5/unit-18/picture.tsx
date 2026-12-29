@@ -109,7 +109,10 @@ export function Unit18Picture({ picture }: Unit18PictureProps) {
         <Box
           sx={{
             ...GRID_SX,
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
+            gridTemplateColumns: {
+              xs: 'minmax(0, 1fr)',
+              sm: 'repeat(3, minmax(0, 1fr))'
+            }
           }}
         >
           {picture.scenes.map(({ id, ja, meaning }) => (

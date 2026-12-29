@@ -881,7 +881,7 @@ const unit26Content: Unit26Content<Bilingual> = {
         meaning: b('tòa thị chính', 'city hall')
       },
       {
-        word: '{駐|ちゅう}車場',
+        word: '{駐|ちゅう}{車|しゃ}{場|じょう}',
         meaning: b('bãi đỗ xe', 'parking lot')
       },
       {
@@ -901,7 +901,7 @@ const unit26Content: Unit26Content<Bilingual> = {
     cards: [
       {
         id: 'hat',
-        word: '{帽|ぼう}子',
+        word: '{帽|ぼう}{子|し}',
         meaning: b('mũ, nón', 'hat, cap')
       },
       {

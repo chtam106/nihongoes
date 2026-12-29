@@ -914,11 +914,11 @@ const unit49Content: Unit49Content<Bilingual> = {
     ),
     words: [
       {
-        word: '旅館',
+        word: '{旅|りょ}{館|かん}',
         meaning: b('nhà khách kiểu Nhật', 'Japanese inn')
       },
       {
-        word: '{鈴|すず}木{様|さま}',
+        word: '{鈴|すず}{木|き}{様|さま}',
         meaning: b('anh Suzuki (kính trọng)', 'Mr. Suzuki (respectful)')
       },
       {
@@ -935,12 +935,12 @@ const unit49Content: Unit49Content<Bilingual> = {
       },
       {
         id: 'move',
-        word: '引っ{越|こ}し',
+        word: '{引|ひ}っ{越|こ}し',
         meaning: b('chuyển nhà', 'moving house')
       },
       {
         id: 'pass',
-        word: '合{格|かく}',
+        word: '{合|ごう}{格|かく}',
         meaning: b('thi đỗ', 'passing an exam')
       }
     ]

@@ -938,11 +938,11 @@ const unit38Content: Unit38Content<Bilingual> = {
         meaning: b('làng', 'village')
       },
       {
-        word: '{工|こう}場',
+        word: '{工|こう}{場|じょう}',
         meaning: b('nhà máy', 'factory')
       },
       {
-        word: '海{岸|がん}',
+        word: '{海|かい}{岸|がん}',
         meaning: b('bờ biển', 'coast, seashore')
       }
     ],
@@ -973,7 +973,7 @@ const unit38Content: Unit38Content<Bilingual> = {
       },
       {
         id: 'walk',
-        word: '{散|さん}歩します',
+        word: '{散|さん}{歩|ぽ}します',
         meaning: b('đi dạo', 'to take a walk')
       }
     ]

@@ -913,7 +913,7 @@ const unit50Content: Unit50Content<Bilingual> = {
     ),
     words: [
       {
-        word: '自{然|ぜん}',
+        word: '{自|し}{然|ぜん}',
         meaning: b('thiên nhiên', 'nature')
       },
       {
@@ -932,17 +932,17 @@ const unit50Content: Unit50Content<Bilingual> = {
     scenes: [
       {
         id: 'wedding',
-        word: '結婚{式|しき}',
+        word: '{結|けっ}{婚|こん}{式|しき}',
         meaning: b('lễ cưới', 'wedding')
       },
       {
         id: 'guide',
-        word: '{案|あん}内',
+        word: '{案|あん}{内|ない}',
         meaning: b('hướng dẫn', 'showing around')
       },
       {
         id: 'win',
-        word: '{優|ゆう}勝',
+        word: '{優|ゆう}{勝|しょう}',
         meaning: b('vô địch', 'winning')
       }
     ]

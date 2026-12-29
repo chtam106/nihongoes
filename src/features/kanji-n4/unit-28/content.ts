@@ -898,7 +898,7 @@ const unit28Content: Unit28Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '台所',
+        word: '{台|だい}{所|どころ}',
         meaning: b('nhà bếp', 'kitchen')
       },
       {

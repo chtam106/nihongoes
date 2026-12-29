@@ -118,7 +118,7 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
               gridTemplateColumns: 'repeat(2, minmax(0, 1fr))'
             }}
           >
-            <BusLabel word="雨が{降|ふ}ります" meaning={picture.rainMeaning} />
+            <BusLabel word="{雨|あめ}が{降|ふ}ります" meaning={picture.rainMeaning} />
             <BusLabel word="バスを{降|お}ります" meaning={picture.getOffMeaning} />
           </Box>
         </Box>

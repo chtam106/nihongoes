@@ -910,7 +910,7 @@ const unit37Content: Unit37Content<Bilingual> = {
     scenes: [
       {
         id: 'export',
-        word: '{輸|ゆ}出します',
+        word: '{輸|ゆ}{出|しゅつ}します',
         meaning: b('xuất khẩu', 'to export')
       },
       {
@@ -920,12 +920,12 @@ const unit37Content: Unit37Content<Bilingual> = {
       },
       {
         id: 'invite',
-        word: '{招|しょう}待します',
+        word: '{招|しょう}{待|たい}します',
         meaning: b('mời', 'to invite')
       },
       {
         id: 'warn',
-        word: '{注|ちゅう}意します',
+        word: '{注|ちゅう}{意|い}します',
         meaning: b('nhắc nhở', 'to warn')
       }
     ]

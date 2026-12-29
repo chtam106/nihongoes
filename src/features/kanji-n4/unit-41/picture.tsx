@@ -41,7 +41,10 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
         <Box
           sx={{
             ...gridSx,
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))'
+            gridTemplateColumns: {
+              xs: 'minmax(0, 1fr)',
+              sm: 'repeat(3, minmax(0, 1fr))'
+            }
           }}
         >
           {picture.occasions.map(({ id, word, meaning }) => (

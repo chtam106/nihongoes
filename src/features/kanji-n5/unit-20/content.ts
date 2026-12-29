@@ -715,11 +715,11 @@ const unit20Content: Unit20Content<Bilingual> = {
   picture: {
     street: [
       {
-        word: '本{屋|や}',
+        word: '{本|ほん}{屋|や}',
         meaning: b('hiệu sách', 'bookstore')
       },
       {
-        word: '花{屋|や}',
+        word: '{花|はな}{屋|や}',
         meaning: b('hiệu hoa', 'flower shop')
       },
       {
@@ -727,11 +727,11 @@ const unit20Content: Unit20Content<Bilingual> = {
         meaning: b('tiệm bánh mì', 'bakery')
       },
       {
-        word: '山',
+        word: '{山|やま}',
         meaning: b('núi', 'mountain')
       },
       {
-        word: '川',
+        word: '{川|かわ}',
         meaning: b('sông', 'river')
       }
     ],

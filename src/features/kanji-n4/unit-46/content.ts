@@ -935,7 +935,7 @@ const unit46Content: Unit46Content<Bilingual> = {
     scenes: [
       {
         id: 'couple',
-        word: '{彼|かれ}と{彼|かの}女',
+        word: '{彼|かれ}と{彼|かの}{女|じょ}',
         meaning: b('bạn trai và bạn gái', 'boyfriend and girlfriend')
       },
       {
@@ -945,12 +945,12 @@ const unit46Content: Unit46Content<Bilingual> = {
       },
       {
         id: 'staff',
-        word: '{係|かかり}員',
+        word: '{係|かかり}{員|いん}',
         meaning: b('người phụ trách', 'attendant')
       },
       {
         id: 'cause',
-        word: '原{因|いん}',
+        word: '{原|げん}{因|いん}',
         meaning: b('nguyên nhân', 'cause')
       }
     ]

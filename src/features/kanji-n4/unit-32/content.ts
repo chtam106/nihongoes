@@ -936,7 +936,7 @@ const unit32Content: Unit32Content<Bilingual> = {
         meaning: b('bầu trời', 'sky')
       },
       {
-        word: '月',
+        word: '{月|つき}',
         meaning: b('mặt trăng', 'moon')
       },
       {
@@ -965,7 +965,7 @@ const unit32Content: Unit32Content<Bilingual> = {
       },
       {
         id: 'practice',
-        word: '{練|れん}習します',
+        word: '{練|れん}{習|しゅう}します',
         meaning: b('luyện tập', 'to practice')
       },
       {

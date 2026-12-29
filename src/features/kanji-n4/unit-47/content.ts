@@ -938,7 +938,7 @@ const unit47Content: Unit47Content<Bilingual> = {
         meaning: b('lễ hội', 'festival')
       },
       {
-        word: 'たこ焼き',
+        word: 'たこ{焼|や}き',
         meaning: b('bánh bạch tuộc nướng', 'octopus balls')
       }
     ],
@@ -946,7 +946,7 @@ const unit47Content: Unit47Content<Bilingual> = {
     scenes: [
       {
         id: 'experiment',
-        word: '{実|じっ}験',
+        word: '{実|じっ}{験|けん}',
         meaning: b('thí nghiệm', 'experiment')
       },
       {
@@ -956,17 +956,17 @@ const unit47Content: Unit47Content<Bilingual> = {
       },
       {
         id: 'magazine',
-        word: '雑{誌|し}',
+        word: '{雑|ざっ}{誌|し}',
         meaning: b('tạp chí', 'magazine')
       },
       {
         id: 'typhoon',
-        word: '台風',
+        word: '{台|たい}{風|ふう}',
         meaning: b('bão', 'typhoon')
       },
       {
         id: 'police',
-        word: '交番',
+        word: '{交|こう}{番|ばん}',
         meaning: b('bốt cảnh sát', 'police box')
       },
       {
