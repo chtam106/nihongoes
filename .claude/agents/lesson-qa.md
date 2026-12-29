@@ -1,6 +1,6 @@
 ---
 name: lesson-qa
-description: Soát bài học, bài tập, bài nghe và đề thi thử tiếng Nhật. Chỉ đọc và báo lỗi, không sửa file.
+description: Soát bài học, bài tập và đề thi thử tiếng Nhật (bài luyện nghe ở /listening là việc của listening-qa). Chỉ đọc và báo lỗi, không sửa file.
 model: opus
 tools: Read, Grep, Glob, Bash
 ---
@@ -119,7 +119,9 @@ Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chu
 8. Đáp án sai cùng từ loại, dài gần bằng nhau, lấy từ chi tiết có trong bài.
 9. `sentence-writing`: câu tự nhiên, `ja` khớp `prompt`, `pattern` khớp bài học. Trang viết câu không còn ô gõ và không chấm (người dùng chọn): người học nghĩ câu rồi bấm xem câu mẫu. Làm như người học, TRƯỚC khi xem `ja`: viết 2-3 câu tự nhiên nhất cho mỗi đề, rồi so với `ja` bằng cách đọc. Câu của bạn khác câu mẫu về mẫu câu, thì hoặc nghĩa thì đề chưa rõ: sửa đề cho dẫn tới đúng một câu, hoặc đổi câu Nhật. Chỉ khác thứ tự cụm từ hoặc một trợ từ lược được thì không phải lỗi. Không đề nghị sửa bộ chấm: nó đã bị xóa.
 
-## C. Bài nghe
+## C. Phần nghe của đề thi thử
+
+Các bài luyện nghe ở `/listening` là việc của agent `listening-qa`.
 
 10. Hội thoại có nhịp nói thật (`あのう、` `ええと、`), nghe không nhìn chữ vẫn hiểu, từ đồng âm có đủ ngữ cảnh.
 11. Mỗi nhân vật có `gender` và `voice` đúng vai. Câu đáp nhanh ngắn và dài gần bằng nhau.

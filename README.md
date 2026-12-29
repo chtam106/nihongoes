@@ -94,6 +94,7 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 | `pnpm download:audio`     | Download kana audio assets                           |
 | `pnpm lesson:learners`    | Write lesson pages for the learner agents            |
 | `pnpm lesson:taught`      | List the words and grammar taught before a lesson    |
+| `pnpm listening:sheet`    | Write a listening exercise for its review agent      |
 | `pnpm google:audio`       | Make Google TTS clips: vocab, phrases, kanji         |
 | `pnpm elevenlabs:audio`   | Make ElevenLabs dialogue clips (not on the site yet) |
 | `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese              |

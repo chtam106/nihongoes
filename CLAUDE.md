@@ -23,7 +23,7 @@ Course content:
 - `kanji.md`: the Jōyō kanji data (no pages of its own), radicals, the `radical-expert` agent for the radicals page (`pnpm radicals:list`)
 - `kanji-n5.md`: the Kanji N5 units (`/kanji-n5`), separate from the kanji tracks, with its own review agents (`kanji-qa`, `kanji-translation-checker`, `kanji-ui-ux-reviewer`, `kanji-learner`)
 - `kanji-n4.md`: the Kanji N4 units (`/kanji-n4`), which go on from Kanji N5 with the same frame and agents
-- `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice
+- `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice (reviewed by the `listening-qa` agent, `pnpm listening:sheet`)
 - `learner-check.md`: review by `lesson-qa`, `translation-checker` and the learner agent
 
 Pages and code:
