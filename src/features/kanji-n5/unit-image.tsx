@@ -16,6 +16,9 @@ type UnitImageProps = {
   style?: CSSProperties;
 };
 
+/** Scenes kept as JPEG; every other picture is a PNG. */
+const JPEG_PICTURES = new Set(['unit-9/buy', 'unit-12/handmade']);
+
 export function unitImagePath(unit: UnitImageProps['unit'], name: string) {
   const file = name.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
 
@@ -23,12 +26,15 @@ export function unitImagePath(unit: UnitImageProps['unit'], name: string) {
     return `/people/${file}.png`;
   }
 
+  const path = `unit-${unit}/${file}`;
+  const extension = JPEG_PICTURES.has(path) ? 'jpg' : 'png';
+
   // Kanji N4 goes on with the numbers of Kanji N5, from Unit 21.
-  return `/kanji-n${unit > 20 ? 4 : 5}/unit-${unit}/${file}.png`;
+  return `/kanji-n${unit > 20 ? 4 : 5}/${path}.${extension}`;
 }
 
 /**
- * A picture of a unit: a PNG file in `public/kanji-n5`, `public/kanji-n4` or `public/people`, never drawn in code.
+ * A picture of a unit: a PNG or JPEG file in `public/kanji-n5`, `public/kanji-n4` or `public/people`, never drawn in code.
  * Its size on the page comes from here only, so a sharper file never makes it bigger.
  */
 export function UnitImage({
