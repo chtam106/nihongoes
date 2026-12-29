@@ -23,12 +23,22 @@ describe('listening exercises', () => {
     }
   });
 
-  it('keeps the exercises of one kind together', () => {
+  it('orders the exercises by the lesson they come after, the JLPT question types last', () => {
     for (const level of LISTENING_LEVELS) {
-      const kinds = listeningExercisesIn(level, 'vi').map((exercise) => exercise.kind);
-      const runs = kinds.filter((kind, index) => kind !== kinds[index - 1]);
+      const exercises = listeningExercisesIn(level, 'vi');
+      const firstDrill = exercises.findIndex((exercise) => exercise.drill);
 
-      expect(runs).toEqual([...new Set(kinds)]);
+      for (const [index, exercise] of exercises.entries()) {
+        expect(exercise.afterLesson, exercise.id).toBeGreaterThanOrEqual(1);
+        expect(exercise.afterLesson, exercise.id).toBeLessThanOrEqual(25);
+        expect(Boolean(exercise.drill), exercise.id).toBe(firstDrill !== -1 && index >= firstDrill);
+
+        const previous = exercises[index - 1];
+
+        if (previous && !exercise.drill) {
+          expect(exercise.afterLesson, exercise.id).toBeGreaterThanOrEqual(previous.afterLesson);
+        }
+      }
     }
   });
 

@@ -177,6 +177,8 @@ function drillExercise<Item extends { answer: number }>(
     ...base,
     kind,
     speakers: [NARRATOR, ...speakers],
+    // A question type of the real test takes the whole course.
+    afterLesson: 25,
     lines,
     drill: {
       instruction: instruction[0],

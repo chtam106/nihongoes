@@ -3,13 +3,17 @@ export const listening = {
     vi: 'Luyện nghe',
     en: 'Listening practice'
   },
-  hubIntro: {
-    vi: 'Nghe hiểu là một phần thi riêng của JLPT, chiếm một phần ba tổng điểm. Mỗi bài có câu hỏi trắc nghiệm và lời thoại đánh dấu từng chữ đang đọc, để nghe lại và đối chiếu chỗ chưa nghe ra.',
-    en: 'Listening is a paper of its own in the JLPT, worth a third of the total score. Each exercise has multiple-choice questions and a transcript that marks every character as it is read, so you can listen again and find what you missed.'
-  },
   levelHeading: {
     vi: '{level} ({count})',
     en: '{level} ({count})'
+  },
+  groupPractice: {
+    vi: 'Bài nghe ({count})',
+    en: 'Listening exercises ({count})'
+  },
+  groupJlpt: {
+    vi: 'Theo dạng đề thi JLPT ({count})',
+    en: 'JLPT question types ({count})'
   },
   exerciseMetaTitle: {
     vi: 'Luyện nghe {level}',
@@ -27,7 +31,15 @@ export const listening = {
     vi: 'Có lời thoại tiếng Nhật sau khi xem kết quả.',
     en: 'Japanese transcript shown with the results.'
   },
+  afterLesson: {
+    vi: 'Sau bài {lesson}',
+    en: 'After Lesson {lesson}'
+  },
   kinds: {
+    short: {
+      vi: 'Bài ngắn',
+      en: 'Short exercise'
+    },
     monologue: {
       vi: 'Độc thoại',
       en: 'Monologue'
