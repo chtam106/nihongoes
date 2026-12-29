@@ -7,191 +7,205 @@ import type { ListeningExercise } from '@/types/listening.ts';
  */
 export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
-    id: 'self-introduction',
+    id: 'part-time-job-message',
     kind: 'monologue',
+    afterLesson: 25,
     title: {
-      vi: 'Tự giới thiệu',
-      en: 'Self-introduction'
+      vi: 'Lời nhắn về việc làm thêm',
+      en: 'A message about the part-time job'
     },
     intro: {
-      vi: 'Park tự giới thiệu trong ngày đầu đi làm ở công ty mới.',
-      en: 'Park introduces himself on his first day at a new company.'
+      vi: 'Hoa vừa được nhận làm thêm ở quán cà phê Sakura. Chị Kimura ở quán để lại lời nhắn thoại dặn dò trước buổi làm đầu tiên.',
+      en: 'Hoa has just been taken on part-time at Café Sakura. Ms. Kimura from the café leaves her a voice message before her first shift.'
     },
     speakers: [
       {
-        id: 'park',
-        name: 'パク',
-        gender: 'male',
-        voice: 21
+        id: 'kimura',
+        name: 'きむら',
+        gender: 'female',
+        voice: 10
       }
     ],
     lines: [
       {
-        speakerId: 'park',
-        ja: 'はじめまして。きょうから この {会|かい}{社|しゃ}で はたらきます、パクです。',
+        speakerId: 'kimura',
+        ja: 'もしもし、ホアさん。カフェ・さくらの きむらです。きのうは ありがとうございました。',
         translation: {
-          vi: 'Xin chào mọi người. Tôi là Park, từ hôm nay tôi làm việc ở công ty này.',
-          en: 'Nice to meet you. I am Park, and I start working at this company today.'
+          vi: 'A lô, Hoa ơi. Chị là Kimura ở quán cà phê Sakura. Hôm qua cảm ơn em nhé.',
+          en: 'Hello, Hoa. This is Kimura from Café Sakura. Thank you for coming in yesterday.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'かんこくから {来|き}ました。エンジニアです。',
+        speakerId: 'kimura',
+        ja: 'アルバイトの ことを {話|はな}しますから、よく {聞|き}いて ください。',
         translation: {
-          vi: 'Tôi đến từ Hàn Quốc. Tôi là kỹ sư.',
-          en: 'I come from South Korea. I am an engineer.'
+          vi: 'Chị nói về việc làm thêm, em nghe kỹ nhé.',
+          en: 'I am going to tell you about the job, so please listen carefully.'
         }
       },
       {
-        speakerId: 'park',
-        ja: '{日|に}{本|ほん}へは、きょねんの {四|し}{月|がつ}に {来|き}ました。',
+        speakerId: 'kimura',
+        ja: '{仕|し}{事|ごと}は {来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}からです。……あ、ちがいます。{月|げつ}{曜|よう}{日|び}は {店|みせ}が {休|やす}みですから、{火|か}{曜|よう}{日|び}からです。',
         translation: {
-          vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
-          en: 'I came to Japan in April last year.'
+          vi: 'Em bắt đầu làm từ thứ hai tuần sau. ... À, không phải. Thứ hai quán nghỉ, nên là từ thứ ba.',
+          en: 'You start next Monday. ... Oh, sorry, that is wrong. The café is closed on Mondays, so you start on Tuesday.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'まえは {大|だい}{学|がく}の りょうに すんで いました。{今|いま}は {会|かい}{社|しゃ}の {近|ちか}くの アパートに {一人|ひとり}で すんで います。',
+        speakerId: 'kimura',
+        ja: '{店|みせ}は {十|じゅう}{時|じ}に {開|あ}けますから、アルバイトの {人|ひと}は いつも {九|く}{時|じ}{半|はん}に {来|き}ます。',
         translation: {
-          vi: 'Trước đây tôi sống ở ký túc xá của trường đại học. Bây giờ tôi sống một mình trong căn hộ gần công ty.',
-          en: 'I used to live in a university dormitory. Now I live alone in an apartment near the company.'
+          vi: 'Quán mở cửa lúc 10 giờ, nên người làm thêm lúc nào cũng đến lúc 9 giờ rưỡi.',
+          en: 'We open the café at ten, so the part-timers always come at half past nine.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'どくしんです。りょうしんと あねは、ソウルに います。',
+        speakerId: 'kimura',
+        ja: 'でも、{一|いち}{日|にち}{目|め}は {九|く}{時|じ}に {来|き}て ください。{店|みせ}の {中|なか}を {見|み}せてから、{仕|し}{事|ごと}を {教|おし}えます。',
         translation: {
-          vi: 'Tôi còn độc thân. Bố mẹ và chị gái tôi ở Seoul.',
-          en: 'I am single. My parents and my older sister are in Seoul.'
+          vi: 'Nhưng ngày đầu tiên em hãy đến lúc 9 giờ. Chị dẫn em xem bên trong quán rồi mới chỉ việc.',
+          en: 'But on your first day, please come at nine. I will show you around the café and then teach you the work.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'しゅみは、うたを うたう ことです。',
+        speakerId: 'kimura',
+        ja: 'ホアさんの {仕|し}{事|ごと}は {火|か}{曜|よう}{日|び}と {木|もく}{曜|よう}{日|び}と {土|ど}{曜|よう}{日|び}、{一|いっ}{週|しゅう}{間|かん}に {三|さん}かいです。{時|じ}{間|かん}は {九|く}{時|じ}{半|はん}から {二|に}{時|じ}までです。',
         translation: {
-          vi: 'Sở thích của tôi là hát.',
-          en: 'My hobby is singing.'
+          vi: 'Em làm thứ ba, thứ năm và thứ bảy, một tuần 3 buổi. Giờ làm từ 9 giờ rưỡi đến 2 giờ.',
+          en: 'You work on Tuesdays, Thursdays and Saturdays, three times a week, from half past nine to two.'
         }
       },
       {
-        speakerId: 'park',
-        ja: '{休|やす}みの {日|ひ}は、カラオケに {行|い}ったり、うちで ギターを ひいたり します。',
+        speakerId: 'kimura',
+        ja: 'お{金|かね}は {一|いち}{時|じ}{間|かん} {千|せん}{円|えん}です。{土|ど}{曜|よう}{日|び}は {人|ひと}が {多|おお}いですから、{千|せん}{百|ひゃく}{円|えん}に なります。',
         translation: {
-          vi: 'Ngày nghỉ, tôi thường đi hát karaoke, chơi guitar ở nhà.',
-          en: 'On my days off, I do things like go to karaoke and play the guitar at home.'
+          vi: 'Tiền công là 1.000 yên một giờ. Thứ bảy đông khách nên thành 1.100 yên.',
+          en: 'The pay is 1,000 yen an hour. Saturdays are busy, so it goes up to 1,100 yen.'
         }
       },
       {
-        speakerId: 'park',
-        ja: '{日|に}{本|ほん}の うたも たくさん おぼえました。',
+        speakerId: 'kimura',
+        ja: '{昼|ひる}ごはんは {店|みせ}で {食|た}べる ことが できます。いつもは {八|はっ}{百|ぴゃく}{円|えん}ですが、アルバイトの {人|ひと}は {三|さん}{百|びゃく}{円|えん}です。',
         translation: {
-          vi: 'Tôi cũng đã thuộc nhiều bài hát Nhật Bản.',
-          en: 'I have learned a lot of Japanese songs too.'
+          vi: 'Bữa trưa em có thể ăn ở quán. Bình thường là 800 yên, nhưng người làm thêm chỉ trả 300 yên.',
+          en: 'You can have lunch at the café. It is normally 800 yen, but for part-timers it is 300 yen.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'スポーツは やきゅうが {好|す}きですが、とても へたです。',
+        speakerId: 'kimura',
+        ja: '{服|ふく}は {黒|くろ}い ズボンと {黒|くろ}い くつ、{黒|くろ}い ぼうしです。なかったら、{買|か}って ください。',
         translation: {
-          vi: 'Về thể thao thì tôi thích bóng chày, nhưng chơi rất dở.',
-          en: 'As for sports, I like baseball, but I am very bad at it.'
+          vi: 'Trang phục là quần đen, giày đen và mũ đen. Nếu chưa có thì em mua nhé.',
+          en: 'The uniform is black pants, black shoes and a black cap. If you do not have them, please buy them.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'ひらがなと カタカナは だいじょうぶですが、かんじは まだ むずかしいです。',
+        speakerId: 'kimura',
+        ja: '{白|しろ}い シャツと エプロンは {店|みせ}に ありますから、{買|か}わなくても いいです。',
         translation: {
-          vi: 'Hiragana và katakana thì ổn, nhưng kanji vẫn còn khó với tôi.',
-          en: 'I am fine with hiragana and katakana, but kanji is still hard.'
+          vi: 'Áo sơ mi trắng và tạp dề thì quán có sẵn, em không cần mua.',
+          en: 'The white shirt and the apron are at the café, so you do not need to buy those.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'まいばん、ねる まえに、かんじを {五|いつ}つ おぼえて います。',
+        speakerId: 'kimura',
+        ja: 'それから、{一|いち}{日|にち}{目|め}に {銀|ぎん}{行|こう}の カードを {持|も}って {来|き}て ください。お{金|かね}は {二|に}{十|じゅう}{五|ご}{日|にち}に {銀|ぎん}{行|こう}に {入|い}れます。',
         translation: {
-          vi: 'Mỗi tối trước khi ngủ, tôi học thuộc 5 chữ kanji.',
-          en: 'Every night before going to bed, I learn five kanji.'
+          vi: 'Với lại, ngày đầu tiên em mang thẻ ngân hàng đến nhé. Tiền công thì ngày 25 quán chuyển vào tài khoản cho em.',
+          en: 'Also, please bring your bank card on the first day. Your pay goes into your bank account on the 25th.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'わからない ことが たくさん ありますから、いろいろ おしえて ください。',
+        speakerId: 'kimura',
+        ja: '{店|みせ}は {駅|えき}から {歩|ある}いて {五|ご}{分|ふん}です。{自|じ}{転|てん}{車|しゃ}で {来|き}ても いいです。{店|みせ}の うしろに {止|と}めて ください。',
         translation: {
-          vi: 'Còn nhiều điều tôi chưa biết, mong mọi người chỉ bảo thêm.',
-          en: 'There are many things I do not know, so please teach me.'
+          vi: 'Quán cách ga 5 phút đi bộ. Em đi xe đạp đến cũng được, dựng xe ở phía sau quán nhé.',
+          en: 'The café is a five-minute walk from the station. You may come by bicycle; please park it behind the café.'
         }
       },
       {
-        speakerId: 'park',
-        ja: 'がんばります。どうぞ よろしく お{願|ねが}いします。',
+        speakerId: 'kimura',
+        ja: 'でも、{車|くるま}は だめです。{店|みせ}の {近|ちか}くに ちゅうしゃじょうが ありませんから。',
         translation: {
-          vi: 'Tôi sẽ cố gắng. Rất mong được mọi người giúp đỡ.',
-          en: 'I will do my best. I look forward to working with you.'
+          vi: 'Nhưng ô tô thì không được, vì gần quán không có bãi đỗ xe.',
+          en: 'But not by car: there is no parking near the café.'
+        }
+      },
+      {
+        speakerId: 'kimura',
+        ja: 'わからない ことが あったら、{店|みせ}に {電|でん}{話|わ}して ください。{店|みせ}の {電|でん}{話|わ}は {朝|あさ} {九|く}{時|じ}から {夜|よる} {八|はち}{時|じ}までです。',
+        translation: {
+          vi: 'Có gì chưa rõ thì em gọi điện đến quán nhé. Quán nghe điện thoại từ 9 giờ sáng đến 8 giờ tối.',
+          en: 'If there is anything you do not understand, please call the café. The phone is answered from nine in the morning to eight at night.'
+        }
+      },
+      {
+        speakerId: 'kimura',
+        ja: 'じゃあ、{来|らい}{週|しゅう}、{待|ま}って います。いっしょに がんばりましょう。',
+        translation: {
+          vi: 'Vậy nhé, tuần sau chị đợi em. Chị em mình cùng cố gắng nhé!',
+          en: "See you next week, then. Let's do our best together!"
         }
       }
     ],
     questions: [
       {
-        id: 'self-introduction-1',
-        prompt: 'パクさんは いつ {日|に}{本|ほん}へ {来|き}ましたか。',
+        id: 'part-time-job-message-1',
+        prompt: 'ホアさんは いつから アルバイトを しますか。',
         choices: [
-          'きょう',
-          '{先|せん}{月|げつ}',
-          'ことしの {四|し}{月|がつ}',
-          'きょねんの {四|し}{月|がつ}'
-        ],
-        answer: 3
-      },
-      {
-        id: 'self-introduction-2',
-        prompt: 'パクさんは {今|いま} どこに すんで いますか。',
-        choices: [
-          '{大|だい}{学|がく}の りょう',
-          '{会|かい}{社|しゃ}の {近|ちか}くの アパート',
-          'あねの うち',
-          'ソウルの アパート'
+          '{来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}',
+          '{来|らい}{週|しゅう}の {火|か}{曜|よう}{日|び}',
+          '{来|らい}{週|しゅう}の {木|もく}{曜|よう}{日|び}',
+          '{来|らい}{週|しゅう}の {土|ど}{曜|よう}{日|び}'
         ],
         answer: 1
       },
       {
-        id: 'self-introduction-3',
-        prompt: 'パクさんの しゅみは {何|なん}ですか。',
+        id: 'part-time-job-message-2',
+        prompt:
+          'アルバイトの {一|いち}{日|にち}{目|め}、ホアさんは {何|なん}{時|じ}に {店|みせ}へ {行|い}きますか。',
         choices: [
-          'うたを うたう こと',
-          'やきゅうを する こと',
-          'かんじを おぼえる こと',
-          '{本|ほん}を {読|よ}む こと'
+          '{九|く}{時|じ}',
+          '{九|く}{時|じ}{半|はん}',
+          '{十|じゅう}{時|じ}',
+          '{二|に}{時|じ}'
         ],
         answer: 0
       },
       {
-        id: 'self-introduction-4',
-        prompt: 'パクさんは やきゅうが {好|す}きですか。',
+        id: 'part-time-job-message-3',
+        prompt: '{土|ど}{曜|よう}{日|び}は {一|いち}{時|じ}{間|かん} いくらですか。',
         choices: [
-          'はい、{好|す}きで、じょうずです。',
-          'はい、{好|す}きですが、した ことが ありません。',
-          'はい、{好|す}きですが、へたです。',
-          'いいえ、あまり {好|す}きじゃ ありません。'
+          '{三|さん}{百|びゃく}{円|えん}',
+          '{八|はっ}{百|ぴゃく}{円|えん}',
+          '{千|せん}{百|ひゃく}{円|えん}',
+          '{千|せん}{円|えん}'
         ],
         answer: 2
       },
       {
-        id: 'self-introduction-5',
-        prompt: 'パクさんは まいばん {何|なに}を しますか。',
+        id: 'part-time-job-message-4',
+        prompt: 'ホアさんは {何|なに}を {買|か}わなくても いいですか。',
         choices: [
-          'カラオケに {行|い}きます。',
-          'かんじを おぼえます。',
-          'りょうしんに {電|でん}{話|わ}します。',
-          'ひらがなを {書|か}きます。'
+          '{黒|くろ}い ズボン',
+          '{黒|くろ}い くつ',
+          '{黒|くろ}い ぼうし',
+          '{白|しろ}い シャツ'
         ],
-        answer: 1
+        answer: 3
+      },
+      {
+        id: 'part-time-job-message-5',
+        prompt: '{店|みせ}の {電|でん}{話|わ}は {何|なん}{時|じ}までですか。',
+        choices: ['{二|に}{時|じ}', '{九|く}{時|じ}', '{八|はち}{時|じ}', '{十|じゅう}{時|じ}'],
+        answer: 2
       }
     ]
   },
   {
     id: 'shopping',
     kind: 'dialogue',
+    afterLesson: 25,
     title: {
       vi: 'Ở cửa hàng điện máy',
       en: 'At an electronics shop'
@@ -219,7 +233,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'clerk',
         ja: 'いらっしゃいませ。{何|なに}か おさがしですか。',
         translation: {
-          vi: 'Kính chào quý khách. Anh đang tìm gì ạ?',
+          vi: 'Kính chào quý khách. Anh đang tìm gì đó phải không ạ?',
           en: 'Welcome. Are you looking for something?'
         }
       },
@@ -283,8 +297,8 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'clerk',
         ja: 'はい。{英|えい}{語|ご}と フランス{語|ご}が {入|はい}って います。おとも きれいですよ。',
         translation: {
-          vi: 'Có ạ. Có tiếng Anh và tiếng Pháp. Âm thanh cũng hay lắm ạ.',
-          en: 'Yes. It has English and French. The sound is good too.'
+          vi: 'Có ạ. Có tiếng Anh và tiếng Pháp. Âm thanh cũng rõ lắm ạ.',
+          en: 'Yes. It has English and French. The sound is clear too.'
         }
       },
       {
@@ -349,10 +363,10 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         id: 'shopping-1',
         prompt: 'ダンさんは {何|なに}を しらべたいですか。',
         choices: [
-          '{英|えい}{語|ご}の ことば',
+          '{英|えい}{語|ご}の ことばの いみ',
           'かんじの {読|よ}み{方|かた}',
-          'フランス{語|ご}の うた',
-          '{店|みせ}の じゅうしょ'
+          'かんじの {書|か}き{方|かた}',
+          '{日|に}{本|ほん}{語|ご}の ことばの いみ'
         ],
         answer: 1
       },
@@ -395,7 +409,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           'ダンさんが {買|か}います。',
           '{来|らい}{週|しゅう} {買|か}います。',
-          'いりません。',
+          '{店|みせ}の {人|ひと}が これから {入|い}れます。',
           'もう {入|はい}って います。'
         ],
         answer: 3
@@ -405,13 +419,14 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'directions',
     kind: 'directions',
+    afterLesson: 23,
     title: {
       vi: 'Hỏi đường',
       en: 'Asking the way'
     },
     intro: {
-      vi: 'Tom hỏi chú cảnh sát đường đến tòa thị chính.',
-      en: 'Tom asks a police officer the way to the city hall.'
+      vi: 'Tom hỏi chú cảnh sát đường đi.',
+      en: 'Tom asks a police officer the way.'
     },
     speakers: [
       {
@@ -557,7 +572,12 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       {
         id: 'directions-3',
         prompt: 'はしを わたると、{何|なに}が ありますか。',
-        choices: ['{花|はな}や', 'ちゅうしゃじょう', '{高|たか}い ビル', 'ふるい じんじゃ'],
+        choices: [
+          '{大|おお}きい こうさてん',
+          'ふるい たてもの',
+          '{白|しろ}い じんじゃ',
+          'ふるい じんじゃ'
+        ],
         answer: 3
       },
       {
@@ -587,6 +607,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'class-notice',
     kind: 'announcement',
+    afterLesson: 25,
     title: {
       vi: 'Thông báo của cô giáo',
       en: 'A notice from the teacher'
@@ -712,9 +733,14 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'class-notice-1',
-        prompt: 'あした {何|なに}で びじゅつかんへ {行|い}きますか。',
-        choices: ['バス', 'ちかてつ', '{歩|ある}いて', '{車|くるま}'],
-        answer: 1
+        prompt: 'あした {何|なん}{時|じ}に どこに {来|き}ますか。',
+        choices: [
+          '{九|く}{時|じ}に {駅|えき}',
+          '{九|く}{時|じ}{半|はん}に {駅|えき}',
+          '{九|く}{時|じ}に {学|がっ}{校|こう}',
+          '{九|く}{時|じ}{半|はん}に {学|がっ}{校|こう}'
+        ],
+        answer: 0
       },
       {
         id: 'class-notice-2',
@@ -755,6 +781,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'school-festival',
     kind: 'group',
+    afterLesson: 25,
     title: {
       vi: 'Chuẩn bị cho lễ hội trường',
       en: 'Getting ready for the festival'
@@ -858,18 +885,18 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'yuta',
-        ja: 'だいじょうぶ！れんしゅうしたら、だんだん じょうずに なりますよ。',
+        ja: 'だいじょうぶ！{毎|まい}{週|しゅう} {水|すい}{曜|よう}{日|び}に れんしゅうしたら、だんだん じょうずに なりますよ。',
         translation: {
-          vi: 'Không sao! Tập thì sẽ dần dần giỏi lên thôi.',
-          en: 'It is fine! If you practice, you will get better little by little.'
+          vi: 'Không sao! Tập mỗi thứ tư thì sẽ dần dần giỏi lên thôi.',
+          en: "Don't worry! If we practice every Wednesday, you will get better little by little."
         }
       },
       {
         speakerId: 'leo',
-        ja: 'れんしゅうは {水|すい}{曜|よう}{日|び}ですか。ぼくは {水|すい}{曜|よう}{日|び}に アルバイトが あります。',
+        ja: 'すみません、ぼくは {水|すい}{曜|よう}{日|び}に アルバイトが あります。',
         translation: {
-          vi: 'Tập vào thứ tư à? Thứ tư tớ phải đi làm thêm.',
-          en: 'Is practice on Wednesday? I have a part-time job on Wednesdays.'
+          vi: 'Xin lỗi, thứ tư tớ phải đi làm thêm.',
+          en: 'Sorry, I have a part-time job on Wednesdays.'
         }
       },
       {
@@ -908,7 +935,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'school-festival-1',
-        prompt: 'どうして てんぷらを {作|つく}りませんか。',
+        prompt: 'てんぷらは どうして だめですか。',
         choices: [
           'おいしくないから',
           '{高|たか}いから',
@@ -943,7 +970,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       {
         id: 'school-festival-5',
         prompt: 'みかさんは {何|なに}を かきますか。',
-        choices: ['レポート', 'てがみ', 'ポスター', '{名|な}{前|まえ}'],
+        choices: ['え', 'てがみ', 'ポスター', '{名|な}{前|まえ}'],
         answer: 2
       }
     ]
@@ -951,6 +978,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'winter-holiday',
     kind: 'dialogue',
+    afterLesson: 25,
     title: {
       vi: 'Kỳ nghỉ Tết',
       en: 'The New Year holiday'
@@ -1066,7 +1094,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'ivan',
         ja: 'はい。でも、テレビで すもうを {見|み}ました。おもしろかったです。',
         translation: {
-          vi: 'Vâng. Nhưng tôi có xem sumo trên ti vi. Hay lắm.',
+          vi: 'Vâng. Nhưng tôi có xem sumo trên tivi. Hay lắm.',
           en: 'Yes. But I watched sumo on TV. It was interesting.'
         }
       },
@@ -1109,20 +1137,25 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'winter-holiday-2',
-        prompt: 'だれが すきやきを {作|つく}りましたか。',
+        prompt: 'スキーは どうですか。',
         choices: [
-          'のぞみさん',
-          'のぞみさんの お{母|かあ}さん',
-          'のぞみさんの おばあさん',
-          'のぞみさんの お{父|とう}さん'
+          'はじめから たのしいです。',
+          'はじめは むずかしいですが、だんだん たのしく なります。',
+          'はじめは たのしいですが、だんだん むずかしく なります。',
+          'ずっと むずかしいです。'
         ],
         answer: 1
       },
       {
         id: 'winter-holiday-3',
-        prompt: 'イワンさんは お{正|しょう}{月|がつ}に どこに いましたか。',
-        choices: ['りょう', '{国|くに}の うち', 'おんせん', 'ほっかいどう'],
-        answer: 0
+        prompt: 'イワンさんは どうして どこも {行|い}きませんでしたか。',
+        choices: [
+          'お{金|かね}が なかったから',
+          '{雪|ゆき}が たくさん {降|ふ}ったから',
+          'つかれて いたから',
+          'すもうを {見|み}たかったから'
+        ],
+        answer: 2
       },
       {
         id: 'winter-holiday-4',
@@ -1141,6 +1174,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'old-watch-story',
     kind: 'story',
+    afterLesson: 25,
     title: {
       vi: 'Chiếc đồng hồ của ông',
       en: "Grandfather's watch"
@@ -1308,55 +1342,66 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'old-watch-story-1',
-        prompt: 'とけいは だれが くれましたか。',
-        choices: ['お{父|とう}さん', 'おじいさん', 'お{母|かあ}さん', 'とけいやの {人|ひと}'],
-        answer: 1
+        prompt: 'この とけいは、はじめ だれの とけいでしたか。',
+        choices: [
+          'なおとさんの お{父|とう}さんの とけい',
+          'おじいさんの とけい',
+          'おじいさんの お{父|とう}さんの とけい',
+          'とけいやの {人|ひと}の とけい'
+        ],
+        answer: 2
       },
       {
         id: 'old-watch-story-2',
-        prompt: '{子|こ}どもの とき、なおとさんは いなかで {何|なに}を しましたか。',
-        choices: ['すいえいと つり', 'スキーと さんぽ', 'つりと サッカー', 'とけいの べんきょう'],
+        prompt: 'なおとさんは いつ とけいを もらいましたか。',
+        choices: [
+          '{子|こ}どもの とき、おじいさんの いなかで',
+          '{会|かい}{社|しゃ}{員|いん}に なった とき',
+          'きのう、とけいやで',
+          '{次|つぎ}の {週|しゅう}{末|まつ}、いなかで'
+        ],
         answer: 0
       },
       {
         id: 'old-watch-story-3',
-        prompt: 'きのうの {朝|あさ}、とけいは どう なりましたか。',
+        prompt: 'なおとさんは いつ とけいやへ {行|い}きましたか。',
         choices: [
-          'なくなりました。',
-          '{大|おお}きい おとが しました。',
-          'うごきませんでした。',
-          '{新|あたら}しく なりました。'
+          '{朝|あさ}、{会|かい}{社|しゃ}へ {行|い}く {前|まえ}に',
+          'しごとの あとで',
+          '{三|みっ}{日|か}あと',
+          '{次|つぎ}の {週|しゅう}{末|まつ}'
         ],
-        answer: 2
+        answer: 1
       },
       {
         id: 'old-watch-story-4',
-        prompt: 'なおす {時|じ}{間|かん}は どのくらい かかりましたか。',
+        prompt: 'だれが とけいを なおしましたか。',
         choices: [
-          '{一|いち}{日|にち}',
-          '{二|ふつ}{日|か}',
-          '{三|みっ}{日|か}',
-          '{一|いっ}{週|しゅう}{間|かん}'
+          'なおとさん',
+          'おじいさん',
+          'おじいさんの お{父|とう}さん',
+          'とけいやの {人|ひと}'
         ],
-        answer: 2
+        answer: 3
       },
       {
         id: 'old-watch-story-5',
         prompt:
-          '{次|つぎ}の {週|しゅう}{末|まつ}、なおとさんは どうして いなかへ {行|い}きましたか。',
+          'なおとさんは どうして {次|つぎ}の {週|しゅう}{末|まつ} いなかへ {帰|かえ}りましたか。',
         choices: [
-          'つりを するから',
+          'おじいさんと つりを するから',
           '{夏|なつ}{休|やす}みだから',
-          '{新|あたら}しい とけいを {買|か}うから',
-          'とけいを {見|み}せるから'
+          'おじいさんに とけいを {見|み}せるから',
+          'とけいを なおして もらうから'
         ],
-        answer: 3
+        answer: 2
       }
     ]
   },
   {
     id: 'overtime-call',
     kind: 'phone',
+    afterLesson: 24,
     title: {
       vi: 'Tối nay tăng ca',
       en: 'Working late'
@@ -1486,10 +1531,10 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'aya',
-        ja: 'じゃあ、くだものを れいぞうこに {入|い}れて おくね。',
+        ja: 'じゃあ、くだものは れいぞうこに {入|い}れるね。',
         translation: {
-          vi: 'Vậy em để sẵn trái cây trong tủ lạnh nhé.',
-          en: 'Then I will put some fruit in the fridge for you.'
+          vi: 'Vậy em cất trái cây vào tủ lạnh nhé.',
+          en: 'Then I will put the fruit in the fridge.'
         }
       },
       {
@@ -1504,12 +1549,12 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'overtime-call-1',
-        prompt: 'だいすけさんは こんばん どうして おそく {帰|かえ}りますか。',
+        prompt: 'だいすけさんは こんばん {会|かい}{社|しゃ}で {何|なに}を しますか。',
         choices: [
-          'はいしゃに {行|い}くから',
-          'ざんぎょうが あるから',
-          '{友|とも}だちと {食|た}べるから',
-          '{電|でん}{車|しゃ}が ないから'
+          'かいぎを します。',
+          'しりょうを {作|つく}ります。',
+          '{友|とも}だちと ごはんを {食|た}べます。',
+          'ぎゅうどんを {食|た}べます。'
         ],
         answer: 1
       },
@@ -1552,13 +1597,14 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'using-the-atm',
     kind: 'dialogue',
+    afterLesson: 24,
     title: {
       vi: 'Cách dùng máy ATM',
       en: 'How to use the ATM'
     },
     intro: {
-      vi: 'Mei rút tiền ở máy ATM lần đầu, nhờ nhân viên ngân hàng hướng dẫn.',
-      en: 'Mei withdraws money from an ATM for the first time, with help from the bank.'
+      vi: 'Mei đến ngân hàng rút tiền và nói chuyện với nhân viên.',
+      en: 'Mei goes to the bank to take out money and talks to a clerk.'
     },
     speakers: [
       {
@@ -1675,7 +1721,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'banker',
         ja: 'お{金|かね}が {出|で}ますよ。カードも わすれないで ください。',
         translation: {
-          vi: 'Tiền ra rồi đấy ạ. Chị đừng quên lấy cả thẻ nhé.',
+          vi: 'Tiền sắp ra đấy ạ. Chị đừng quên lấy cả thẻ nhé.',
           en: 'Your money is coming out. Do not forget your card either.'
         }
       },
@@ -1740,7 +1786,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'using-the-atm-4',
-        prompt: 'メイさんは どうして びっくりしましたか。',
+        prompt: 'メイさんは どうして 「たいへん」と {言|い}いましたか。',
         choices: [
           'カードが なかったから',
           'きかいが とまったから',
@@ -1765,6 +1811,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'moving-day',
     kind: 'group',
+    afterLesson: 25,
     title: {
       vi: 'Ngày chuyển nhà',
       en: 'Moving day'
@@ -1878,8 +1925,8 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'rie',
         ja: 'おさらと コップです。あぶないですから、ゆっくり お{願|ねが}いしますね。',
         translation: {
-          vi: 'Bát đĩa và cốc. Dễ vỡ lắm nên anh nhẹ tay giúp nhé.',
-          en: 'Plates and glasses. They break easily, so go slowly, please.'
+          vi: 'Bát đĩa và cốc. Rơi vỡ thì nguy hiểm nên anh nhẹ tay giúp nhé.',
+          en: 'Plates and glasses. They could break, so go slowly, please.'
         }
       },
       {
@@ -1934,54 +1981,65 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'moving-day-1',
-        prompt: '{車|くるま}は どう しましたか。',
+        prompt: 'ワゴン{車|しゃ}は だれの {車|くるま}ですか。',
         choices: [
-          'りえさんが {買|か}いました。',
-          '{木|きの}{下|した}さんが {会|かい}{社|しゃ}で かりました。',
+          'りえさんの {車|くるま}です。',
           'トニーさんの {車|くるま}です。',
-          'タクシーを よびました。'
-        ],
-        answer: 1
-      },
-      {
-        id: 'moving-day-2',
-        prompt: 'つくえは どうして おもかったですか。',
-        choices: [
-          '{大|おお}きかったから',
-          'おさらが {入|はい}って いたから',
-          'ふるかったから',
-          'ざっしが {入|はい}って いたから'
+          '{木|きの}{下|した}さんの {車|くるま}です。',
+          '{会|かい}{社|しゃ}の {車|くるま}です。'
         ],
         answer: 3
       },
       {
-        id: 'moving-day-3',
-        prompt: 'ざっしは どう しますか。',
+        id: 'moving-day-2',
+        prompt: 'ふるい ざっしは どう しますか。',
         choices: [
-          'すてます。',
-          '{新|あたら}しい うちで {読|よ}みます。',
-          'トニーさんに あげます。',
-          '{会|かい}{社|しゃ}へ もって {行|い}きます。'
+          'つくえの {中|なか}に {入|い}れて、いっしょに {持|も}ちます。',
+          'つくえから {出|だ}して、すてます。',
+          'つくえから {出|だ}して、{新|あたら}しい うちへ {持|も}って {行|い}きます。',
+          'はこに {入|い}れて、{持|も}ちます。'
+        ],
+        answer: 1
+      },
+      {
+        id: 'moving-day-3',
+        prompt: 'おさらと コップは どこに ありますか。',
+        choices: [
+          'はこの {中|なか}',
+          'つくえの {中|なか}',
+          'ワゴン{車|しゃ}の {中|なか}',
+          '{新|あたら}しい うち'
         ],
         answer: 0
       },
       {
         id: 'moving-day-4',
-        prompt: '{新|あたら}しい うちから {何|なに}が {見|み}えますか。',
-        choices: ['{山|やま}', '{駅|えき}', '{海|うみ}', '{川|かわ}'],
+        prompt: '{新|あたら}しい うちは どんな ところですか。',
+        choices: [
+          '{広|ひろ}くて、{駅|えき}に {近|ちか}いです。',
+          '{駅|えき}に {近|ちか}いですが、やちんが {高|たか}いです。',
+          '{広|ひろ}いですが、{駅|えき}から {遠|とお}いです。',
+          '{駅|えき}から {遠|とお}くて、やちんが {高|たか}いです。'
+        ],
         answer: 2
       },
       {
         id: 'moving-day-5',
-        prompt: 'やちんは どうして {安|やす}いですか。',
-        choices: ['せまいから', 'ふるいから', 'くらいから', '{駅|えき}から {遠|とお}いから'],
-        answer: 3
+        prompt: '{全|ぜん}{部|ぶ} おわったら、みんなは {何|なに}を しますか。',
+        choices: [
+          '{海|うみ}を {見|み}に {行|い}きます。',
+          'おすしを {食|た}べに {行|い}きます。',
+          'ワゴン{車|しゃ}を {会|かい}{社|しゃ}へ かえします。',
+          'つくえと はこを {車|くるま}に {入|い}れます。'
+        ],
+        answer: 1
       }
     ]
   },
   {
     id: 'transfer-news',
     kind: 'dialogue',
+    afterLesson: 25,
     title: {
       vi: 'Chuyển công tác',
       en: 'A transfer to Kyushu'
@@ -2057,7 +2115,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'nishi',
         ja: 'じゃあ、{一人|ひとり}で……。さびしく なりますね。',
         translation: {
-          vi: 'Vậy là anh đi một mình... Buồn nhỉ.',
+          vi: 'Vậy là anh đi một mình... Chắc sẽ buồn lắm anh nhỉ.',
           en: 'Then you are going alone... You will be lonely.'
         }
       },
@@ -2081,7 +2139,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'murata',
         ja: 'はい、かちょうに なります。たぶん たいへんでしょうね。',
         translation: {
-          vi: 'Có, tôi lên làm trưởng nhóm. Chắc là sẽ vất vả.',
+          vi: 'Có, tôi lên làm tổ trưởng. Chắc là sẽ vất vả.',
           en: 'Yes, I will be a section chief. It will probably be tough.'
         }
       },
@@ -2089,7 +2147,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'nishi',
         ja: 'えっ、かちょうですか！おめでとうございます！すごいですね。',
         translation: {
-          vi: 'Ơ, trưởng nhóm ạ! Chúc mừng anh! Giỏi quá.',
+          vi: 'Ơ, tổ trưởng ạ! Chúc mừng anh! Giỏi quá.',
           en: 'What, a section chief! Congratulations! That is amazing.'
         }
       },
@@ -2129,12 +2187,12 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'transfer-news-1',
-        prompt: 'むらたさんは {来|らい}{月|げつ} どう しますか。',
+        prompt: 'むらたさんは いつ てんきんしますか。',
         choices: [
-          '{会|かい}{社|しゃ}を やめます。',
-          'りょこうに {行|い}きます。',
-          'てんきんします。',
-          'けっこんします。'
+          '{来|らい}{週|しゅう}',
+          '{今|こん}{月|げつ}',
+          '{来|らい}{月|げつ}',
+          '{来|らい}{年|ねん}'
         ],
         answer: 2
       },
@@ -2172,6 +2230,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'concert-ticket',
     kind: 'dialogue',
+    afterLesson: 24,
     title: {
       vi: 'Nhạc jazz và kabuki',
       en: 'Jazz and kabuki'
@@ -2319,44 +2378,60 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'concert-ticket-1',
-        prompt: 'ポールさんは だれに CDを もらいましたか。',
-        choices: ['ユリさん', 'お{兄|にい}さん', 'お{父|とう}さん', '{友|とも}だち'],
-        answer: 1
+        prompt: 'ユリさんは ポールさんに {何|なに}を しますか。',
+        choices: [
+          'CDを あげます。',
+          'CDを {借|か}ります。',
+          'CDを {貸|か}します。',
+          'チケットを {三|さん}まい {買|か}います。'
+        ],
+        answer: 2
       },
       {
         id: 'concert-ticket-2',
-        prompt: 'ユリさんは {土|ど}{曜|よう}{日|び} だれと かぶきを {見|み}ますか。',
-        choices: ['ごしゅじん', 'ポールさん', 'お{母|かあ}さん', 'いもうとさん'],
-        answer: 3
-      },
-      {
-        id: 'concert-ticket-3',
-        prompt: 'ユリさんは かぶきの {何|なに}が きれいだと {言|い}いましたか。',
-        choices: ['きもの', 'おんがく', 'ことば', 'たてもの'],
+        prompt: 'ポールさんは どうして 「すみません」と {言|い}いましたか。',
+        choices: [
+          'ユリさんは けっこんして いないから',
+          'ユリさんは かぶきの ことばが わからないから',
+          '{土|ど}{曜|よう}{日|び}に ユリさんは やくそくが あるから',
+          'ユリさんの CDが ふるいから'
+        ],
         answer: 0
       },
       {
+        id: 'concert-ticket-3',
+        prompt: 'ユリさんは {何|なに}が きれいだと {言|い}いましたか。',
+        choices: ['かぶきの ことば', 'かぶきの きもの', 'ジャズの おんがく', 'ふるい CD'],
+        answer: 1
+      },
+      {
         id: 'concert-ticket-4',
-        prompt: 'コンサートは {何|なん}{時|じ}からですか。',
+        prompt: 'かぶきが おわってから、コンサートまで どのくらい {時|じ}{間|かん}が ありますか。',
         choices: [
-          '{五|ご}{時|じ}',
-          '{五|ご}{時|じ}{半|はん}',
-          '{七|しち}{時|じ}',
-          '{七|しち}{時|じ}{半|はん}'
+          '{三|さん}{十|じゅっ}{分|ぷん}',
+          '{二|に}{時|じ}{間|かん}',
+          '{二|に}{時|じ}{間|かん}{半|はん}',
+          '{五|ご}{時|じ}{間|かん}'
         ],
-        answer: 3
+        answer: 2
       },
       {
         id: 'concert-ticket-5',
-        prompt: 'コンサートに {何|なん}{人|にん}で {行|い}きますか。',
-        choices: ['{一人|ひとり}', '{二人|ふたり}', '{三|さん}{人|にん}', '{四|よ}{人|にん}'],
-        answer: 2
+        prompt: '{土|ど}{曜|よう}{日|び}の よる、だれが コンサートへ {行|い}きますか。',
+        choices: [
+          'ポールさんと ユリさん',
+          'ポールさんと お{兄|にい}さん',
+          'ユリさんと いもうとさん',
+          'ポールさんと ユリさんと いもうとさん'
+        ],
+        answer: 3
       }
     ]
   },
   {
     id: 'watching-baseball',
     kind: 'dialogue',
+    afterLesson: 25,
     title: {
       vi: 'Đội nào sẽ thắng?',
       en: 'Which team will win?'
@@ -2456,7 +2531,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'nick',
         ja: 'じゃあ、{駅|えき}の {近|ちか}くの {店|みせ}で {見|み}ませんか。{大|おお}きい テレビが ありますよ。',
         translation: {
-          vi: 'Vậy mình xem ở quán gần nhà ga nhé? Ở đó có ti vi to lắm.',
+          vi: 'Vậy mình xem ở quán gần nhà ga nhé? Ở đó có tivi to lắm.',
           en: 'Then shall we watch it at the place near the station? It has a big TV.'
         }
       },
@@ -2496,54 +2571,66 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'watching-baseball-1',
-        prompt: 'ニックさんは どちらが かつと {思|おも}いますか。',
-        choices: ['とうきょう', 'おおさか', 'どちらも つよくない', 'わからない'],
-        answer: 0
+        prompt: 'ニックさんは けさ、ニュースで {何|なに}を {聞|き}きましたか。',
+        choices: [
+          '{東|とう}{京|きょう}が さいきん つよい こと',
+          'おおさかの いちばん いい {人|ひと}が びょうきの こと',
+          'おおさかが {先|せん}{週|しゅう} {一|いち}{度|ど}も まけなかった こと',
+          '{東|とう}{京|きょう}の いちばん いい {人|ひと}が びょうきの こと'
+        ],
+        answer: 1
       },
       {
         id: 'watching-baseball-2',
-        prompt: 'ニックさんは ニュースで {何|なに}を {聞|き}きましたか。',
+        prompt: 'ニュースを {聞|き}いて、ふたりは どう {思|おも}いましたか。',
         choices: [
-          'とうきょうが さいきん つよい こと',
-          'おおさかが {先|せん}{週|しゅう} まけた こと',
-          'いちばん いい {人|ひと}が びょうきの こと',
-          '{雨|あめ}で しあいが ない こと'
+          'まきさんも ニックさんも、おおさかは まけると {思|おも}いました。',
+          'まきさんも ニックさんも、まだ わからないと {思|おも}いました。',
+          'まきさんは まけると {思|おも}いましたが、ニックさんは まだ わからないと {言|い}いました。',
+          'ニックさんは まけると {思|おも}いましたが、まきさんは まだ わからないと {言|い}いました。'
         ],
         answer: 2
       },
       {
         id: 'watching-baseball-3',
-        prompt: 'ニックさんは {六|ろく}{時|じ}まで {何|なに}を しますか。',
+        prompt: 'ニックさんの かいぎが おわってから、しあいまで どのくらいですか。',
         choices: [
-          'やきゅうを します。',
-          'ビールを {飲|の}みます。',
-          '{店|みせ}で {待|ま}ちます。',
-          'かいぎを します。'
+          '{三|さん}{十|じゅっ}{分|ぷん}',
+          '{一|いち}{時|じ}{間|かん}',
+          '{一|いち}{時|じ}{間|かん}{半|はん}',
+          '{六|ろく}{時|じ}{間|かん}'
+        ],
+        answer: 0
+      },
+      {
+        id: 'watching-baseball-4',
+        prompt: 'ニックさんは どうして {店|みせ}を よやくしますか。',
+        choices: [
+          '{大|おお}きい テレビが あるから',
+          '{駅|えき}の {近|ちか}くだから',
+          '{東|とう}{京|きょう}が かつから',
+          'こんばんは {人|ひと}が {多|おお}いから'
         ],
         answer: 3
       },
       {
-        id: 'watching-baseball-4',
-        prompt: 'ふたりは どこで しあいを {見|み}ますか。',
-        choices: [
-          '{会|かい}{社|しゃ}',
-          '{駅|えき}の {近|ちか}くの {店|みせ}',
-          '{会|かい}{社|しゃ}の {近|ちか}くの {店|みせ}',
-          'ニックさんの うち'
-        ],
-        answer: 1
-      },
-      {
         id: 'watching-baseball-5',
-        prompt: 'とうきょうが かったら、だれが お{金|かね}を はらいますか。',
-        choices: ['まきさん', 'ふたり', 'ニックさん', '{会|かい}{社|しゃ}の {人|ひと}'],
-        answer: 2
+        prompt:
+          'さいごに、まきさんは どうして 「{東|とう}{京|きょう}が かつ」と {言|い}いましたか。',
+        choices: [
+          '{東|とう}{京|きょう}が かったら、ニックさんが お{金|かね}を はらうから',
+          '{東|とう}{京|きょう}は さいきん とても つよいから',
+          'おおさかの いちばん いい {人|ひと}が びょうきだから',
+          'やきゅうは おもしろいから'
+        ],
+        answer: 0
       }
     ]
   },
   {
     id: 'new-office',
     kind: 'dialogue',
+    afterLesson: 24,
     title: {
       vi: 'Tham quan văn phòng mới',
       en: 'Around the new office'
@@ -2721,9 +2808,14 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'new-office-3',
-        prompt: 'エレベーターの {後|うし}ろに {何|なに}が ありますか。',
-        choices: ['じどうはんばいき', 'かいぎしつ', 'たな', 'おてあらい'],
-        answer: 3
+        prompt: 'アンさんは どこで のみものを {買|か}う ことが できますか。',
+        choices: [
+          'かいぎしつの となり',
+          'かいだんの {前|まえ}',
+          'エレベーターの {後|うし}ろ',
+          'まどの {近|ちか}く'
+        ],
+        answer: 1
       },
       {
         id: 'new-office-4',
@@ -2752,6 +2844,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'seasons-talk',
     kind: 'dialogue',
+    afterLesson: 21,
     title: {
       vi: 'Bạn thích mùa nào?',
       en: 'Which season do you like?'
@@ -2944,13 +3037,14 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
   {
     id: 'hotel-booking',
     kind: 'phone',
+    afterLesson: 25,
     title: {
       vi: 'Đặt phòng khách sạn',
       en: 'Booking a hotel'
     },
     intro: {
-      vi: 'Kumar gọi điện đặt phòng cho gia đình ở một khách sạn gần biển.',
-      en: 'Kumar calls a hotel by the sea to book a room for his family.'
+      vi: 'Kumar gọi điện đến một khách sạn để đặt phòng.',
+      en: 'Kumar calls a hotel to book a room.'
     },
     speakers: [
       {
@@ -3003,7 +3097,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         speakerId: 'front',
         ja: 'はい。{何|なん}{人|にん}ですか。',
         translation: {
-          vi: 'Vâng ạ. Mình đi mấy người ạ?',
+          vi: 'Vâng ạ. Anh đi mấy người ạ?',
           en: 'Yes. For how many people?'
         }
       },
@@ -3120,7 +3214,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           'ベッドの へやが ないから',
           'わしつが {安|やす}いから',
-          'ひろい へやが {好|す}きだから',
+          '{子|こ}どもが ベッドで ねた ことが ないから',
           '{子|こ}どもが ふとんで ねた ことが ないから'
         ],
         answer: 3

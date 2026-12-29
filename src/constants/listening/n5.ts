@@ -4,6 +4,7 @@ import { N5_LISTENING_DAILY } from './n5-daily.ts';
 import { N5_LISTENING_JLPT } from './n5-jlpt.ts';
 import { N5_LISTENING_PART_2 } from './n5-part-2.ts';
 import { N5_LISTENING_PART_3 } from './n5-part-3.ts';
+import { N5_LISTENING_SHORT } from './n5-short.ts';
 
 /**
  * N5 listening exercises, written by hand: N5 words and grammar, N5 kanji with furigana like the
@@ -13,6 +14,7 @@ export const N5_LISTENING: ListeningExercise<Bilingual>[] = [
   {
     id: 'phone-call',
     kind: 'phone',
+    afterLesson: 23,
     title: {
       vi: 'Gọi điện thoại',
       en: 'A phone call'
@@ -244,6 +246,7 @@ export const N5_LISTENING: ListeningExercise<Bilingual>[] = [
   {
     id: 'store-announcement',
     kind: 'announcement',
+    afterLesson: 22,
     title: {
       vi: 'Thông báo ở cửa hàng bách hóa',
       en: 'A department store announcement'
@@ -303,10 +306,10 @@ export const N5_LISTENING: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'announcer',
-        ja: '{午|ご}{後|ご} {二|に}{時|じ}から、{三|さん}{階|がい}で {子|こ}どもの ための ピアノの コンサートが あります。',
+        ja: '{午|ご}{後|ご} {二|に}{時|じ}から、{三|さん}{階|がい}で {子|こ}どもの ピアノの コンサートが あります。',
         translation: {
-          vi: 'Từ 2 giờ chiều, ở tầng 3 có buổi hòa nhạc piano dành cho trẻ em.',
-          en: 'From 2 p.m. there is a piano concert for children on the third floor.'
+          vi: 'Từ 2 giờ chiều, ở tầng 3 có buổi hòa nhạc piano của các em nhỏ.',
+          en: "From 2 p.m. there is a children's piano concert on the third floor."
         }
       },
       {
@@ -343,10 +346,10 @@ export const N5_LISTENING: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'announcer',
-        ja: 'かさを なくした かたは、{一|いっ}{階|かい}の うけつけへ {来|き}て ください。',
+        ja: 'かさを なくした かたは、{三|さん}{階|がい}の うけつけへ {来|き}て ください。',
         translation: {
-          vi: 'Quý khách nào bị mất ô, xin mời đến quầy lễ tân ở tầng 1.',
-          en: 'If you lost an umbrella, please come to the information desk on the first floor.'
+          vi: 'Quý khách nào bị mất ô, xin mời đến quầy lễ tân ở tầng 3.',
+          en: 'If you lost an umbrella, please come to the information desk on the third floor.'
         }
       },
       {
@@ -372,11 +375,11 @@ export const N5_LISTENING: ListeningExercise<Bilingual>[] = [
         prompt: 'きょう、{一|いっ}{階|かい}の くつは いくらですか。',
         choices: [
           '{百|ひゃく}{円|えん}',
-          '{千|せん}{円|えん}',
           '{二|に}{千|せん}{円|えん}',
+          '{千|せん}{円|えん}',
           '{八|はっ}{千|せん}{円|えん}'
         ],
-        answer: 1
+        answer: 2
       },
       {
         id: 'store-announcement-2',
@@ -400,27 +403,28 @@ export const N5_LISTENING: ListeningExercise<Bilingual>[] = [
         prompt: 'かさを なくした {人|ひと}は どこへ {行|い}きますか。',
         choices: [
           '{一|いっ}{階|かい}の トイレ',
-          '{一|いっ}{階|かい}の うけつけ',
           '{四|よん}{階|かい}の きっさてん',
-          '{五|ご}{階|かい}の ほんや'
+          '{一|いっ}{階|かい}の うけつけ',
+          '{三|さん}{階|がい}の うけつけ'
         ],
-        answer: 1
+        answer: 3
       },
       {
         id: 'store-announcement-5',
         prompt: 'レストランは {何|なん}{時|じ}まで あいて いますか。',
         choices: [
           '{夜|よる} {八|はち}{時|じ}',
-          '{夜|よる} {九|く}{時|じ}',
           '{夜|よる} {十|じゅう}{時|じ}',
-          '{午|ご}{前|ぜん} {十|じゅう}{一|いち}{時|じ}'
+          '{午|ご}{前|ぜん} {十|じゅう}{一|いち}{時|じ}',
+          '{夜|よる} {九|く}{時|じ}'
         ],
-        answer: 1
+        answer: 3
       }
     ]
   },
   ...N5_LISTENING_PART_2,
   ...N5_LISTENING_PART_3,
   ...N5_LISTENING_DAILY,
+  ...N5_LISTENING_SHORT,
   ...N5_LISTENING_JLPT
 ];
