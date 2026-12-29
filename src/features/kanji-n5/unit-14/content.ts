@@ -781,7 +781,7 @@ const unit14Content: Unit14Content<Bilingual> = {
   picture: {
     street: [
       {
-        word: '{地|ち}下{鉄|てつ}',
+        word: '{地|ち}{下|か}{鉄|てつ}',
         meaning: b('tàu điện ngầm', 'subway')
       },
       {
@@ -805,7 +805,7 @@ const unit14Content: Unit14Content<Bilingual> = {
       },
       {
         scene: 'kind',
-        word: '{親|しん}切',
+        word: '{親|しん}{切|せつ}',
         meaning: b('tốt bụng', 'kind')
       },
       {
@@ -820,7 +820,7 @@ const unit14Content: Unit14Content<Bilingual> = {
       },
       {
         scene: 'light',
-        word: '電{気|き}',
+        word: '{電|でん}{気|き}',
         meaning: b('đèn điện', 'electric light')
       },
       {

@@ -208,7 +208,7 @@ const people: Person<Bilingual>[] = [
   {
     name: '山田',
     job: '{先|せん}{生|せい}',
-    country: '日{本|ほん}',
+    country: '{日|に}{本|ほん}',
     jobMeaning: b('giáo viên', 'teacher'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#bbdefb'
@@ -216,7 +216,7 @@ const people: Person<Bilingual>[] = [
   {
     name: '山川',
     job: '{銀|ぎん}{行|こう}{員|いん}',
-    country: '日{本|ほん}',
+    country: '{日|に}{本|ほん}',
     jobMeaning: b('nhân viên ngân hàng', 'bank employee'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#f8bbd0'
@@ -224,7 +224,7 @@ const people: Person<Bilingual>[] = [
   {
     name: '田中',
     job: '{会|かい}{社|しゃ}{員|いん}',
-    country: '日{本|ほん}',
+    country: '{日|に}{本|ほん}',
     jobMeaning: b('nhân viên công ty', 'company employee'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#c8e6c9'
@@ -232,7 +232,7 @@ const people: Person<Bilingual>[] = [
   {
     name: '中川',
     job: '{学|がく}{生|せい}',
-    country: '日{本|ほん}',
+    country: '{日|に}{本|ほん}',
     jobMeaning: b('sinh viên', 'student'),
     countryMeaning: b('Nhật Bản', 'Japan'),
     color: '#ffe0b2'

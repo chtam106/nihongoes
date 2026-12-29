@@ -774,7 +774,7 @@ const unit18Content: Unit18Content<Bilingual> = {
       },
       {
         id: 'drive',
-        ja: '{運|うん}転します',
+        ja: '{運|うん}{転|てん}します',
         meaning: b('lái xe', 'to drive')
       },
       {

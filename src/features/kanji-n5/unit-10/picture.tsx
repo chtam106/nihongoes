@@ -33,7 +33,10 @@ export function Unit10Picture({ picture }: Unit10PictureProps) {
         <Box
           sx={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+            gridTemplateColumns: {
+              xs: 'repeat(2, minmax(0, 1fr))',
+              sm: 'repeat(3, minmax(0, 1fr))'
+            },
             gap: {
               xs: 1,
               sm: 2

@@ -89,7 +89,7 @@ const signs: StreetSign<Bilingual>[] = [
   },
   {
     sign: 'pedestrians',
-    word: '{歩|ほ}行者{専|せん}{用|よう}',
+    word: '{歩|ほ}{行|こう}{者|しゃ}{専|せん}{用|よう}',
     meaning: b('chỉ dành cho người đi bộ', 'pedestrians only')
   },
   {
@@ -99,17 +99,17 @@ const signs: StreetSign<Bilingual>[] = [
   },
   {
     sign: 'soldOut',
-    word: '{売|う}り切れ',
+    word: '{売|う}り{切|き}れ',
     meaning: b('đã bán hết', 'sold out')
   },
   {
     sign: 'inUse',
-    word: '{使|し}{用|よう}中',
+    word: '{使|し}{用|よう}{中|ちゅう}',
     meaning: b('đang có người dùng', 'in use')
   },
   {
     sign: 'handmade',
-    word: '手{作|づく}り',
+    word: '{手|て}{作|づく}り',
     meaning: b('làm bằng tay', 'handmade')
   }
 ];

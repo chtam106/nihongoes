@@ -1,7 +1,7 @@
 'use client';
 
 import type { MouseEvent } from 'react';
-import VolumeUpIcon from '@mui/icons-material/VolumeUpOutlined';
+import GraphicEqIcon from '@mui/icons-material/GraphicEqRounded';
 import { IconButton } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
@@ -42,7 +42,7 @@ export function SpeakButton({ text, size = 'small', voice, disabled = false }: S
       disabled={disabled}
       aria-label={t('common.playAudio')}
     >
-      <VolumeUpIcon fontSize="inherit" />
+      <GraphicEqIcon fontSize="inherit" />
     </IconButton>
   );
 }

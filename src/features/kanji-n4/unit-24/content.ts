@@ -831,7 +831,7 @@ const unit24Content: Unit24Content<Bilingual> = {
       },
       {
         id: 'errand',
-        word: '{用|よう}事',
+        word: '{用|よう}{事|じ}',
         meaning: b('việc bận', 'something to do')
       },
       {

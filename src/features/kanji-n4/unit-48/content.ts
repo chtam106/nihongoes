@@ -903,11 +903,11 @@ const unit48Content: Unit48Content<Bilingual> = {
     ),
     words: [
       {
-        word: '{準|じゅん}{備|び}中',
+        word: '{準|じゅん}{備|び}{中|ちゅう}',
         meaning: b('đang chuẩn bị', 'getting ready')
       },
       {
-        word: '{営|えい}業中',
+        word: '{営|えい}{業|ぎょう}{中|ちゅう}',
         meaning: b('đang mở cửa', 'open')
       }
     ],
@@ -920,7 +920,7 @@ const unit48Content: Unit48Content<Bilingual> = {
       },
       {
         id: 'judo',
-        word: '{柔|じゅう}道',
+        word: '{柔|じゅう}{道|どう}',
         meaning: b('judo', 'judo')
       },
       {

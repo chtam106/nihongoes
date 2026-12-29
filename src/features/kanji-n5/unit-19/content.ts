@@ -783,12 +783,12 @@ const unit19Content: Unit19Content<Bilingual> = {
     parents: [
       {
         id: 'father',
-        ja: '父',
+        ja: '{父|ちち}',
         meaning: b('bố', 'father')
       },
       {
         id: 'mother',
-        ja: '母',
+        ja: '{母|はは}',
         meaning: b('mẹ', 'mother')
       }
     ],

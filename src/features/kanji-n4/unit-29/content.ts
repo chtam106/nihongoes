@@ -942,7 +942,7 @@ const unit29Content: Unit29Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '{忘|わす}れ物',
+        word: '{忘|わす}れ{物|もの}',
         meaning: b('đồ bỏ quên', 'thing left behind')
       },
       {
@@ -954,7 +954,7 @@ const unit29Content: Unit29Content<Bilingual> = {
         meaning: b('túi', 'bag')
       },
       {
-        word: '駅員',
+        word: '{駅|えき}{員|いん}',
         meaning: b('nhân viên nhà ga', 'station employee')
       }
     ],

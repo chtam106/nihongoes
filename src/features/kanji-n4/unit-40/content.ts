@@ -929,7 +929,7 @@ const unit40Content: Unit40Content<Bilingual> = {
   picture: {
     words: [
       {
-        word: '忘年会',
+        word: '{忘|ぼう}{年|ねん}{会|かい}',
         meaning: b('tiệc cuối năm, tiệc tất niên', 'year-end party')
       }
     ],

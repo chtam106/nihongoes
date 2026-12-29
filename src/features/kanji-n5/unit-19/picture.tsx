@@ -171,7 +171,10 @@ export function Unit19Picture({ picture }: Unit19PictureProps) {
         <Box
           sx={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+            gridTemplateColumns: {
+              xs: 'minmax(0, 1fr)',
+              sm: 'repeat(3, minmax(0, 1fr))'
+            },
             gap: {
               xs: 1,
               sm: 2

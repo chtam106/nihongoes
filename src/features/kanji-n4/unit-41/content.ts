@@ -943,7 +943,7 @@ const unit41Content: Unit41Content<Bilingual> = {
       },
       {
         id: 'hospital',
-        word: 'お見{舞|ま}い',
+        word: 'お{見|み}{舞|ま}い',
         meaning: b('quà thăm người ốm', 'a gift for someone ill')
       },
       {
@@ -954,7 +954,7 @@ const unit41Content: Unit41Content<Bilingual> = {
     ],
     words: [
       {
-        word: '{祖|そ}母',
+        word: '{祖|そ}{母|ぼ}',
         meaning: b('bà của tôi', 'my grandmother')
       },
       {
@@ -966,7 +966,7 @@ const unit41Content: Unit41Content<Bilingual> = {
         meaning: b('con gái tôi', 'my daughter')
       },
       {
-        word: '{息|むす}子',
+        word: '{息|むす}{子|こ}',
         meaning: b('con trai tôi', 'my son')
       }
     ],
@@ -979,22 +979,22 @@ const unit41Content: Unit41Content<Bilingual> = {
     gifts: [
       {
         id: 'book',
-        word: '絵本',
+        word: '{絵|え}{本|ほん}',
         meaning: b('sách tranh', 'picture book')
       },
       {
         id: 'postcard',
-        word: '絵はがき',
+        word: '{絵|え}はがき',
         meaning: b('bưu thiếp tranh', 'picture postcard')
       },
       {
         id: 'gloves',
-        word: '手袋',
+        word: '{手|て}{袋|ぶくろ}',
         meaning: b('găng tay', 'gloves')
       },
       {
         id: 'socks',
-        word: '靴下',
+        word: '{靴|くつ}{下|した}',
         meaning: b('tất, vớ', 'socks')
       }
     ]

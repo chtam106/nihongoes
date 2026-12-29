@@ -844,7 +844,7 @@ const unit15Content: Unit15Content<Bilingual> = {
       },
       {
         kanji: '手',
-        word: '手',
+        word: '{手|て}',
         meaning: b('tay', 'hand')
       },
       {
@@ -859,7 +859,7 @@ const unit15Content: Unit15Content<Bilingual> = {
         meaning: b('buổi tối', 'night')
       },
       {
-        word: '中国{料|りょう}{理|り}',
+        word: '{中|ちゅう}{国|ごく}{料|りょう}{理|り}',
         meaning: b('món ăn Trung Quốc', 'Chinese food')
       }
     ],

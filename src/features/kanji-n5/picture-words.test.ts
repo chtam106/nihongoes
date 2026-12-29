@@ -45,27 +45,15 @@ async function pictureOf(number: number): Promise<unknown> {
 
 describe('the words in the opening pictures', () => {
   it.each(kanjiN5Units.map(({ number }) => number))(
-    'has furigana in Unit %i on every kanji but those of earlier units',
+    'has furigana in Unit %i on every kanji',
     async (number) => {
-      const known = kanjiN5Units
-        .slice(0, number - 1)
-        .map(({ kanji }) => kanji)
-        .join('');
-      const isNew = (char: string) => !known.includes(char);
       const words = pictureWords(await pictureOf(number));
 
       // Unit 2 opens with prices, a notice and coins only.
       expect(words.length > 0).toBe(number !== 2);
 
       for (const word of words) {
-        const bare = word.replace(/\{[^}]*\}/g, '').match(KANJI) ?? [];
-        const marked = [...word.matchAll(/\{([^|]*)\|/g)].map(([, base]) => base);
-
-        expect(bare.filter(isNew), rubyPlain(word)).toEqual([]);
-        expect(
-          marked.filter((base) => ![...base].some(isNew)),
-          rubyPlain(word)
-        ).toEqual([]);
+        expect(word.replace(/\{[^}]*\}/g, '').match(KANJI) ?? [], rubyPlain(word)).toEqual([]);
         expect(wordSpeech(word), rubyPlain(word)).not.toMatch(/\p{Script=Han}/u);
       }
     }
