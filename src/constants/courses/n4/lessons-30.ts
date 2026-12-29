@@ -545,8 +545,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đã được làm sẵn, còn để nguyên đó (V-てあります)',
-        en: 'Done by someone and left that way (V-てあります)'
+        vi: 'Đã được làm sẵn',
+        en: 'Done and left that way'
       },
       explanation: {
         vi: 'V-て あります tả trạng thái hiện tại, là kết quả của việc ai đó đã chủ ý làm từ trước. Động từ là ngoại động từ (động từ đi với を), nhưng đồ vật trong mẫu này đi với が.\n- N1 (nơi chốn) に N2 (đồ vật) が V-て あります: nói ở đó có gì.\n- N2 (đồ vật) は N1 (nơi chốn) に V-て あります: đồ vật đã là chủ đề, nói nó ở đâu. Không cần nói nơi chốn thì bỏ N1 に.\nSo sánh: {窓|まど}が {閉|し}まって います chỉ nói cửa sổ đang đóng. {窓|まど}が {閉|し}めて あります còn cho biết có người đã đóng nó vì một mục đích nào đó. Khi tả trạng thái như vậy, nội động từ ({閉|し}まります) đi với V-て います (bài 29), ngoại động từ ({閉|し}めます) đi với V-て あります.\nしまって あります là động từ しまいます (cất vào) ghép với あります, không phải V-て しまいます ở bài 29.',
@@ -662,8 +662,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm sẵn, để nguyên (V-ておきます)',
-        en: 'Doing ahead of time, leaving as it is (V-ておきます)'
+        vi: 'Làm sẵn, để nguyên',
+        en: 'Doing ahead of time, leaving as it is'
       },
       explanation: {
         vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます (để nguyên như thế) và この ままに して おきます (để nguyên thế này). {窓|まど}を {開|あ}けて おきます cũng có thể là cứ để cửa sổ mở.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhác với V-て しまいます (bài 29): V-て しまいます nhấn mạnh làm cho xong hết, V-て おきます nhấn mạnh làm trước để chuẩn bị.\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.',
@@ -960,10 +960,6 @@ export const n4Lesson30: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'も đứng sau trợ từ khác',
-        en: 'も after another particle'
-      },
       explanation: {
         vi: 'Danh từ đã có trợ từ vẫn thêm được も, nghĩa là "cũng" (も: bài 1):\n- が và を bị bỏ: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から, まで giữ nguyên, も đứng ngay sau: にも, でも, とも, からも, までも.\n- へ giữ hay bỏ đều được: どこへも hoặc どこも.\nĐi với từ để hỏi và động từ phủ định thì nghĩa là "không ... cả" (bài 5): だれにも, どこへも.\nでも ở đây là で + も (スーパーでも: ở siêu thị cũng), khác với N でも nghĩa là "N hay gì đó" (bài 21).',
         en: 'You can add も, meaning "too, also" (も: Lesson 1), to a noun that already has a particle:\n- が and を are dropped: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から and まで stay, and も comes right after them: にも, でも, とも, からも, までも.\n- へ can stay or be dropped: どこへも or どこも.\nWith a question word and a negative verb, it means "not ... any" (Lesson 5): だれにも (not to anyone), どこへも (not anywhere).\nThis でも is で + も (スーパーでも: at supermarkets too), and it is different from N でも meaning "N or something" (Lesson 21).'

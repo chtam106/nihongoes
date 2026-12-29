@@ -1058,8 +1058,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nơi nào đó, thứ gì đó (どこか / {何|なに}か)',
-        en: 'Somewhere, something (どこか / {何|なに}か)'
+        vi: 'Nơi nào đó, thứ gì đó',
+        en: 'Somewhere, something'
       },
       explanation: {
         vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", nên phải trả lời bằng tên một nơi.\nCó thể thêm は sau từ chỉ thời gian để lấy lúc đó làm chủ đề: {冬|ふゆ}{休|やす}みは (nghỉ đông thì), きのうは (hôm qua thì).',

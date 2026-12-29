@@ -863,10 +863,6 @@ export const n5Lesson6: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Hỏi ai đó làm gì',
-        en: 'Asking what someone does'
-      },
       explanation: {
         vi: 'Dùng {何|なに}を để hỏi ai đó làm gì. Thời của câu nằm ở します: しますか cho tương lai hoặc thói quen, しましたか cho quá khứ.',
         en: 'Use {何|なに}を to ask what someone does. します shows the tense: しますか for the future or a habit, しましたか for the past.'

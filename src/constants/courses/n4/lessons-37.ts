@@ -549,8 +549,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mình được hay bị ai làm gì (bị động)',
-        en: 'Someone does something to you (passive)'
+        vi: 'Được, bị ai làm gì',
+        en: 'Having something done to you'
       },
       explanation: {
         vi: 'Khi ai làm gì với mình, nói từ phía mình: mình đi với は (thường lược), người làm đi với に. Tùy việc tốt hay xấu mà dịch là "được" hay "bị". Người làm cũng có thể là con vật hay xe cộ. Việc được nhờ, được hỏi vẫn đi với を: {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました.\nCách chia xem bảng bên dưới. Chia xong, động từ này đổi dạng như nhóm II ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nĐộng từ nhóm II và {来|き}ます có thể bị động giống hệt thể khả năng (bài 27), nên nhìn trợ từ và ngữ cảnh để phân biệt.',
@@ -758,8 +758,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Bị động: việc bị làm với đồ của mình',
-        en: 'Passive: something is done to your belongings'
+        vi: 'Bị làm gì với đồ của mình',
+        en: 'Something done to your belongings'
       },
       explanation: {
         vi: 'Người khác làm gì đó với đồ vật hay bộ phận cơ thể của mình, và thường là mình thấy phiền: mình đi với は (thường lược), người làm đi với に, đồ vật đi với を. Người làm cũng có thể là con vật.\n- Chủ đề là người bị phiền, không phải đồ vật.\nSai: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nĐúng: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- Khi được giúp và thấy biết ơn thì không dùng mẫu này, mà dùng V-て もらいます (bài 24). Ví dụ: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- Riêng {褒|ほ}めます thì không có ý phiền: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (tranh của tôi được thầy khen).',
@@ -826,8 +826,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Bị động sự kiện (không nêu tác nhân)',
-        en: 'Passive for events (the doer is not named)'
+        vi: 'Bị động không nêu ai làm',
+        en: 'Passive without naming the doer'
       },
       explanation: {
         vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Sự vật hay sự việc đi với が (báo tin mới) hoặc は (khi đang nói về nó). Hay gặp khi nói về sự kiện, công trình, sản phẩm. Việc đang diễn ra rộng rãi hoặc lặp lại thường xuyên thì dùng ～て います ({読|よ}まれて います).',
@@ -909,8 +909,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nguyên liệu: から và で',
-        en: 'Materials: から and で'
+        vi: 'Nguyên liệu, vật liệu',
+        en: 'Materials, ingredients'
       },
       explanation: {
         vi: 'から chỉ nguyên liệu bị biến đổi khi làm ra sản phẩm. で chỉ vật liệu vẫn nhìn thấy được trong sản phẩm.\nNói chung về cách một thứ được làm ra thì hay dùng bị động つくられます. {造|つく}ります đọc và nghĩa như {作|つく}ります, thường viết khi nói về rượu bia, nhà cửa, tàu thuyền, ...',
@@ -985,8 +985,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'N1 cho biết N2 là gì ({原|げん}{料|りょう}の {麦|むぎ})',
-        en: 'N1 tells what N2 is ({原|げん}{料|りょう}の {麦|むぎ})'
+        vi: 'N1 cho biết N2 là gì',
+        en: 'N1 tells what N2 is'
       },
       explanation: {
         vi: 'N1 và N2 là cùng một thứ hoặc cùng một người: N1 cho biết N2 là gì. {原|げん}{料|りょう}の {麦|むぎ} là "lúa mạch, thứ dùng làm nguyên liệu".\nKhác với の chỉ sở hữu (bài 2): {私|わたし}の {犬|いぬ} là con chó của tôi, còn ペットの {犬|いぬ} là con chó nuôi làm thú cưng, không phải chó của thú cưng.',
@@ -1053,8 +1053,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trong đó, trên đó, ... (この / その / あの ＋ từ chỉ vị trí)',
-        en: 'In there, on it, ... (この / その / あの ＋ position word)'
+        vi: 'Trong đó, trên đó, ~',
+        en: 'In there, on it, ~'
       },
       explanation: {
         vi: 'この, その, あの đứng trước từ chỉ vị trí ({上|うえ}, {下|した}, {中|なか}, {隣|となり}, {近|ちか}く, ...) để khỏi nhắc lại đồ vật hay nơi vừa nói tới. Ví dụ: chỉ vào một tòa nhà rồi nói あの {中|なか}, tức là あの {建|たて}{物|もの}の {中|なか} (bên trong tòa nhà kia).\nLần đầu nói tới đồ vật thì vẫn dùng N の + từ chỉ vị trí (bài 10).',

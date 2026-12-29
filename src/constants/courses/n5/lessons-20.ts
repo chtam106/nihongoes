@@ -525,8 +525,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nói thân mật bằng thể thường',
-        en: 'Casual speech with the plain form'
+        vi: 'Nói thân mật',
+        en: 'Casual speech'
       },
 
       formTables: [
@@ -861,10 +861,6 @@ export const n5Lesson20: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Bỏ trợ từ',
-        en: 'Dropping particles'
-      },
       explanation: {
         vi: 'Khi nói thân mật, các trợ từ は、が、を、へ thường được bỏ nếu nghĩa vẫn rõ. Các trợ từ で、に、から、まで、と thì giữ lại, vì bỏ đi câu sẽ không rõ nghĩa. Trong các câu ví dụ, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.',
         en: 'In casual speech, the particles は、が、を and へ are often dropped when the meaning is still clear. Keep で、に、から、まで and と, because the sentence is unclear without them. In the examples, a particle crossed out in red is dropped, and a green particle must stay.'
@@ -964,8 +960,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhưng, khi nói thân mật (けど)',
-        en: '"But" in casual speech (けど)'
+        vi: 'Nhưng (thân mật)',
+        en: 'But (casual)'
       },
       explanation: {
         vi: 'けど nối hai ý trái nhau, giống が trong ～ですが khi nói lịch sự (bài 8). Đặt sau thể thường.\n- Động từ, tính từ い: thêm けど ({高|たか}いけど).\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).\nけど còn dùng để nói trước một điều rồi mới rủ, hỏi hay nhờ. Lúc đó không dịch là "nhưng", giống が trong すみませんが (bài 14).\nから (vì, bài 9) khi nói thân mật cũng đặt sau thể thường như vậy: {忙|いそが}しいから, {暇|ひま}だから.',

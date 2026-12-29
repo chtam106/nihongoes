@@ -913,10 +913,6 @@ export const n5Lesson8: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Tính từ đứng trước danh từ',
-        en: 'Adjectives before nouns'
-      },
       explanation: {
         vi: 'Đặt tính từ ngay trước danh từ. Tính từ な giữ な, tính từ い giữ い, không thêm trợ từ.',
         en: 'Put the adjective right before the noun. な-adjectives keep な and い-adjectives keep い, with no particle in between.'
@@ -1071,8 +1067,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mức độ: とても và あまり',
-        en: 'Degree: とても and あまり'
+        vi: 'Rất / không ~ lắm',
+        en: 'Very / not very'
       },
       explanation: {
         vi: 'Cả hai đứng trước tính từ. とても nghĩa "rất" trong câu khẳng định. あまり nghĩa "không ~ lắm" và phải đi với vị ngữ phủ định.',

@@ -502,8 +502,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Quá mức (〜すぎます)',
-        en: 'Too much (〜すぎます)'
+        vi: 'Quá mức',
+        en: 'Too much'
       },
       explanation: {
         vi: '〜すぎます nói một việc hay một trạng thái quá mức cần thiết, nên thường mang ý không tốt.\n- Động từ: bỏ ます ({飲|の}みます → {飲|の}みすぎます).\n- Tính từ い: bỏ い ({大|おお}きい → {大|おお}きすぎます). Riêng いい thành よすぎます.\n- Tính từ な: bỏ な ({簡|かん}{単|たん}な → {簡|かん}{単|たん}すぎます).\nすぎます chia như động từ nhóm II: {飲|の}みすぎる, {飲|の}みすぎない, {飲|の}みすぎた, {飲|の}みすぎて.\nKhen "ngon quá" thì nói とても おいしいです, không dùng すぎます.',
@@ -627,8 +627,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Dễ ~, khó ~ (〜やすい, 〜にくい)',
-        en: 'Easy to ~, hard to ~ (〜やすい, 〜にくい)'
+        vi: 'Dễ ~, khó ~',
+        en: 'Easy to ~, hard to ~'
       },
       explanation: {
         vi: 'Bỏ ます rồi thêm やすい (dễ) hoặc にくい (khó): {使|つか}います → {使|つか}いやすい, {使|つか}いにくい.\n- Việc mình chủ động làm ({使|つか}います, {住|す}みます): làm việc đó dễ hay khó.\n- Việc tự xảy ra ({汚|よご}れます, {乾|かわ}きます): việc đó dễ hay khó xảy ra.\nやすい và にくい chia như tính từ い: {割|わ}れにくくて, {飲|の}みやすく なります.',
@@ -759,8 +759,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm cho N1 thay đổi (〜く / 〜に します)',
-        en: 'Make N1 change (〜く / 〜に します)'
+        vi: 'Làm cho thay đổi',
+        en: 'Making something change'
       },
       explanation: {
         vi: '〜く / 〜に なります (bài 19) nói N1 tự thay đổi. 〜く / 〜に します nói có người làm cho N1 thay đổi.\n- Tính từ い: đổi い thành く ({大|おお}きい → {大|おお}きく します).\n- Tính từ な: thay な bằng に (きれいな → きれいに します).\n- Danh từ: thêm に để nói đổi N1 thành N2, hay gặp với số lượng ({半|はん}{分|ぶん}に します).',
@@ -863,8 +863,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chọn, quyết định ~ (N に します)',
-        en: 'Choose or decide on ~ (N に します)'
+        vi: 'Chọn, quyết định',
+        en: 'Choosing, deciding'
       },
       explanation: {
         vi: 'N に します: chọn hoặc quyết định N, hay dùng khi gọi món, chọn phòng, chọn ngày, ...\nThứ được đem ra chọn thường đi với は: {飲|の}み{物|もの}は コーヒーに します.\nKhác với N1 を N2 に します ở điểm trên: ở đây không làm cho gì thay đổi, chỉ chọn N.',

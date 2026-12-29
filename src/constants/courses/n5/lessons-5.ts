@@ -1331,8 +1331,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi khi nào (いつ)',
-        en: 'Asking when (いつ)'
+        vi: 'Hỏi khi nào',
+        en: 'Asking when'
       },
       explanation: {
         vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今年|ことし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau). Riêng năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. Giờ đứng sau các từ như あした, {毎|まい}{朝|あさ} cũng không cần の: あした {６|ろく}{時|じ}に {起|お}きます.\n- Cách đọc đặc biệt: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
@@ -1446,8 +1446,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trợ từ cuối câu よ',
-        en: 'よ at the end of a sentence'
+        vi: 'よ (đấy, nhấn mạnh)',
+        en: 'よ (stressing new information)'
       },
       explanation: {
         vi: 'よ ở cuối câu nhấn mạnh điều người nghe có thể chưa biết, hoặc nêu ý kiến của người nói.',
@@ -1529,8 +1529,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'そうですね (đồng ý)',
-        en: 'そうですね (agreeing)'
+        vi: 'Đồng ý, đồng cảm',
+        en: 'Agreeing, sympathizing'
       },
       explanation: {
         vi: 'そうですね thể hiện đồng ý hoặc đồng cảm với điều đối phương nói. Còn そうですか (bài 2) dùng khi vừa nghe điều mình chưa biết.',
