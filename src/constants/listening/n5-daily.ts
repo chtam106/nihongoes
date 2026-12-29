@@ -165,9 +165,9 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         prompt: 'グエンさんは どこで はたらいて いますか。',
         choices: [
           '{駅|えき}の {近|ちか}くの {会|かい}{社|しゃ}',
-          'こうえんの {後|うし}ろの スーパー',
-          '{日|に}{本|ほん}{語|ご}{学|がっ}{校|こう}',
-          'きっさてん'
+          '{駅|えき}の {近|ちか}くの スーパー',
+          'こうえんの {近|ちか}くの {会|かい}{社|しゃ}',
+          'アパートの {近|ちか}くの スーパー'
         ],
         answer: 0
       },
@@ -184,14 +184,14 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'new-neighbor-5',
-        prompt: 'スーパーの {休|やす}みは {何|なん}{曜|よう}{日|び}ですか。',
+        prompt: 'グエンさんは いつ スーパーで {買|か}い{物|もの}が できますか。',
         choices: [
-          '{月|げつ}{曜|よう}{日|び}',
-          '{火|か}{曜|よう}{日|び}',
-          '{水|すい}{曜|よう}{日|び}',
-          '{日|にち}{曜|よう}{日|び}'
+          '{水|すい}{曜|よう}{日|び}の よる {八|はち}{時|じ}',
+          '{火|か}{曜|よう}{日|び}の よる {九|く}{時|じ}',
+          '{木|もく}{曜|よう}{日|び}の よる {十|じゅう}{一|いち}{時|じ}',
+          '{水|すい}{曜|よう}{日|び}の よる {九|く}{時|じ}'
         ],
-        answer: 2
+        answer: 1
       }
     ]
   },
@@ -241,7 +241,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         speakerId: 'owner',
         ja: 'すみません、きょうは びんと かんの {日|ひ}じゃ ありませんよ。',
         translation: {
-          vi: 'Tiếc quá, hôm nay không phải ngày đổ chai lọ và lon đâu.',
+          vi: 'Cháu ơi, hôm nay không phải ngày đổ chai lọ và lon đâu.',
           en: 'I am sorry, but today is not the day for bottles and cans.'
         }
       },
@@ -273,7 +273,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         speakerId: 'owner',
         ja: '{食|た}べ{物|もの}や かみの ごみですよ。',
         translation: {
-          vi: 'Là rác thức ăn, giấy các thứ đó cháu.',
+          vi: 'Là thức ăn này, giấy này cháu ạ.',
           en: 'Things like food and paper.'
         }
       },
@@ -362,9 +362,9 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         prompt: 'ごみは いつ {出|だ}しますか。',
         choices: [
           'まえの {日|ひ}の よる',
-          '{朝|あさ} {八|はち}{時|じ}まで',
-          '{昼|ひる} {十|じゅう}{二|に}{時|じ}まで',
-          'いつでも いいです'
+          '{朝|あさ} {八|はち}{時|じ}までに',
+          '{朝|あさ} {八|はち}{時|じ}から',
+          '{朝|あさ} {七|しち}{時|じ}までに'
         ],
         answer: 1
       },
@@ -373,8 +373,8 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         prompt: 'どうして よるに ごみを {出|だ}しては いけませんか。',
         choices: [
           'くらいから',
-          'うるさいから',
-          '{雨|あめ}が {降|ふ}るから',
+          '{大|おお}やさんが {来|く}るから',
+          'びんと かんの {日|ひ}じゃ ないから',
           'ねこが {来|く}るから'
         ],
         answer: 3
@@ -384,9 +384,9 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         prompt: '{大|おお}やさんは あとで {何|なに}を あげますか。',
         choices: [
           'ねこの しゃしん',
-          'ごみの カレンダー',
+          'カレンダー',
           '{英|えい}{語|ご}の {本|ほん}',
-          'びんと かん'
+          '{食|た}べ{物|もの}'
         ],
         answer: 1
       }
@@ -587,8 +587,8 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       en: 'A busy morning'
     },
     intro: {
-      vi: 'Takeru ngủ quên đúng hôm có trận đấu, mẹ phải gọi dậy.',
-      en: 'Takeru oversleeps on the day of a match, and his mother wakes him.'
+      vi: 'Takeru ngủ quên, mẹ phải gọi dậy.',
+      en: 'Takeru oversleeps, and his mother has to wake him.'
     },
     speakers: [
       {
@@ -633,7 +633,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         speakerId: 'takeru',
         ja: 'あっ、そうだ！しあいだ！{八|はち}{時|じ}の バスに のります！',
         translation: {
-          vi: 'A, đúng rồi! Trận đấu! Con phải đi xe buýt lúc 8 giờ!',
+          vi: 'A, đúng rồi! Trận đấu! Con đi chuyến xe buýt 8 giờ!',
           en: "Oh, right! The match! I am taking the eight o'clock bus!"
         }
       },
@@ -723,17 +723,17 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         id: 'busy-morning-1',
         prompt: 'たけるくんは きょう {何|なに}を しますか。',
         choices: [
-          'テスト',
+          'サッカーの れんしゅう',
           'サッカーの しあい',
-          '{友|とも}だちの たんじょうびパーティー',
-          'りょこう'
+          'やきゅうの れんしゅう',
+          'やきゅうの しあい'
         ],
         answer: 1
       },
       {
         id: 'busy-morning-2',
         prompt: 'たけるくんは どこで {朝|あさ}ごはんを {食|た}べますか。',
-        choices: ['うち', '{学|がっ}{校|こう}', '{友|とも}だちの うち', 'バスの {中|なか}'],
+        choices: ['うち', '{学|がっ}{校|こう}', 'バスの のりば', 'バスの {中|なか}'],
         answer: 3
       },
       {
@@ -1152,7 +1152,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
     },
     intro: {
       vi: 'Nana dạy Carlos làm okonomiyaki, món bánh xèo kiểu Nhật.',
-      en: 'Nana teaches Carlos to make okonomiyaki, a savory pancake.'
+      en: 'Nana teaches Carlos to make okonomiyaki, a savory Japanese pancake.'
     },
     speakers: [
       {
@@ -1187,7 +1187,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'carlos',
-        ja: 'さいしょに {何|なに}を しますか。',
+        ja: 'まず {何|なに}を しますか。',
         translation: {
           vi: 'Đầu tiên mình làm gì?',
           en: 'What do we do first?'
@@ -1195,7 +1195,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'nana',
-        ja: 'さいしょに {手|て}を あらいましょう。それから、キャベツを きります。',
+        ja: 'まず {手|て}を あらいましょう。それから、キャベツを きります。',
         translation: {
           vi: 'Đầu tiên mình rửa tay đã. Sau đó cắt bắp cải.',
           en: "First, let's wash our hands. Then we cut the cabbage."
@@ -1235,15 +1235,15 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'carlos',
-        ja: 'でも、{日|に}{本|ほん}の りょうりは はじめてです。にくも {入|い}れますか。',
+        ja: 'でも、{日|に}{本|ほん}の りょうりは はじめてです。{肉|にく}も {入|い}れますか。',
         translation: {
-          vi: 'Nhưng món Nhật thì đây là lần đầu. Mình có cho thịt vào không?',
+          vi: 'Nhưng món Nhật thì đây là lần đầu. Mình có cho cả thịt vào không?',
           en: 'But this is my first time making Japanese food. Do we put meat in too?'
         }
       },
       {
         speakerId: 'nana',
-        ja: 'わたしは にくを {食|た}べませんから、えびを {入|い}れます。えびは だいじょうぶですか。',
+        ja: 'わたしは {肉|にく}を {食|た}べませんから、えびを {入|い}れます。えびは だいじょうぶですか。',
         translation: {
           vi: 'Tôi không ăn thịt nên sẽ cho tôm. Anh ăn tôm được không?',
           en: "I don't eat meat, so I will put in shrimp. Is shrimp all right?"
@@ -1285,7 +1285,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
     questions: [
       {
         id: 'cooking-together-1',
-        prompt: 'ふたりは さいしょに {何|なに}を しましたか。',
+        prompt: 'ふたりは まず {何|なに}を しましたか。',
         choices: [
           '{手|て}を あらいました。',
           'キャベツを きりました。',
@@ -1296,23 +1296,33 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       },
       {
         id: 'cooking-together-2',
-        prompt: 'カルロスさんは {国|くに}で どこで はたらいて いましたか。',
-        choices: ['{学|がっ}{校|こう}', 'スーパー', 'レストラン', 'びょういん'],
-        answer: 2
-      },
-      {
-        id: 'cooking-together-3',
-        prompt: 'おこのみやきに {何|なに}を {入|い}れましたか。',
-        choices: ['にく', 'えび', 'さかな', 'チーズ'],
+        prompt: 'ナナさんは キャベツを {見|み}て、なんと {言|い}いましたか。',
+        choices: [
+          'もう すこし はやく きって ください。',
+          'もう すこし {小|ちい}さく きって ください。',
+          'もう すこし {大|おお}きく きって ください。',
+          'もう すこし たくさん きって ください。'
+        ],
         answer: 1
       },
       {
-        id: 'cooking-together-4',
-        prompt: 'どうして にくを {入|い}れませんでしたか。',
+        id: 'cooking-together-3',
+        prompt: 'カルロスさんは どうして りょうりが じょうずですか。',
         choices: [
-          'にくが {高|たか}いから',
+          'お{母|かあ}さんに ならったから',
+          '{国|くに}で りょうりの {学|がっ}{校|こう}へ {行|い}ったから',
+          'レストランで はたらいて いたから',
+          '{日|に}{本|ほん}の りょうりを べんきょうしたから'
+        ],
+        answer: 2
+      },
+      {
+        id: 'cooking-together-4',
+        prompt: 'どうして {肉|にく}を {入|い}れませんでしたか。',
+        choices: [
+          '{肉|にく}が {高|たか}いから',
           'カルロスさんが きらいだから',
-          '{買|か}う {時|じ}{間|かん}が なかったから',
+          'えびの ほうが おいしいから',
           'ナナさんが {食|た}べないから'
         ],
         answer: 3
@@ -1756,14 +1766,14 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         ja: 'モカちゃん、こんにちは！{何|なん}さいですか。',
         translation: {
           vi: 'Chào Mocha nhé! Bé mấy tuổi rồi?',
-          en: 'Hello, Mocha! How old is it?'
+          en: 'Hello, Mocha! How old are you?'
         }
       },
       {
         speakerId: 'ishikawa',
         ja: 'まだ {一|いっ}さいです。とても {元|げん}{気|き}ですよ。',
         translation: {
-          vi: 'Mới 1 tuổi thôi. Nghịch lắm.',
+          vi: 'Mới 1 tuổi thôi. Hiếu động lắm.',
           en: 'Only one. Very lively.'
         }
       },
@@ -1779,7 +1789,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         speakerId: 'ishikawa',
         ja: 'でも、とても やさしい {犬|いぬ}ですね。よく この こうえんに {来|き}ますか。',
         translation: {
-          vi: 'Nhưng nó hiền thật đấy. Bạn hay đến công viên này không?',
+          vi: 'Nhưng nó hiền thật đấy. Chị có hay đến công viên này không?',
           en: 'But he is a very gentle dog. Do you often come to this park?'
         }
       },
@@ -1852,7 +1862,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
       {
         id: 'dog-walk-1',
         prompt: 'モカは {何|なん}さいですか。',
-        choices: ['{一|いっ}さい', '{二|に}さい', '{五|ご}さい', '{十|じゅっ}さい'],
+        choices: ['{一|いっ}さい', '{二|に}さい', '{八|はっ}さい', '{十|じゅっ}さい'],
         answer: 0
       },
       {
@@ -1862,7 +1872,7 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
           '{小|ちい}さくて、よく {走|はし}る {犬|いぬ}',
           '{水|みず}が {好|す}きな {犬|いぬ}',
           'やさしくて、あまり {走|はし}らない {犬|いぬ}',
-          '{白|しろ}くて {大|おお}きい {犬|いぬ}'
+          '{元|げん}{気|き}で、かわいい {犬|いぬ}'
         ],
         answer: 2
       },
@@ -1870,17 +1880,22 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         id: 'dog-walk-3',
         prompt: '{林|はやし}さんは きょう どうして {午|ご}{後|ご}に {来|き}ましたか。',
         choices: [
-          '{朝|あさ}は {雨|あめ}だったから',
+          '{朝|あさ} しごとが あったから',
           'しごとが {休|やす}みだから',
-          '{朝|あさ} おそく おきたから',
-          '{友|とも}だちに {会|あ}うから'
+          '{先|せん}{週|しゅう} ひっこしたから',
+          '{犬|いぬ}が あまり {走|はし}らないから'
         ],
         answer: 1
       },
       {
         id: 'dog-walk-4',
-        prompt: '{石|いし}{川|かわ}さんは いつ ひっこしましたか。',
-        choices: ['きのう', '{今|こん}{週|しゅう}', '{先|せん}{月|げつ}', '{先|せん}{週|しゅう}'],
+        prompt: '{石|いし}{川|かわ}さんは よく この こうえんに {来|き}ますか。',
+        choices: [
+          'はい、{毎|まい}{日|にち} {来|き}ます',
+          'はい、いつも {朝|あさ} {来|き}ます',
+          'いいえ、{日|にち}{曜|よう}{日|び}だけ {来|き}ます',
+          'いいえ、きょうが はじめてです'
+        ],
         answer: 3
       },
       {
@@ -1888,9 +1903,9 @@ export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
         prompt: 'ふたりは {日|にち}{曜|よう}{日|び}に どこへ {行|い}きますか。',
         choices: [
           '{川|かわ}の むこうの こうえん',
+          '{林|はやし}さんが {毎|まい}{日|にち} {行|い}く こうえん',
           '{石|いし}{川|かわ}さんの うち',
-          '{駅|えき}の {前|まえ}の きっさてん',
-          'どうぶつえん'
+          '{駅|えき}の {前|まえ}の プール'
         ],
         answer: 0
       }
