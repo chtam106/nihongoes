@@ -103,7 +103,6 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
                 <SpeakerIconColumn
                   color={DIALOGUE_SPEAKER_COLORS[speakerIndex]}
                   label={names[lineIndex]}
-                  hasRuby={hasRuby}
                 />
               }
               japanese={
@@ -312,7 +311,10 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
                 keepSpaces
                 variant="body2"
                 color="text.secondary"
-                sx={{ mb: 1.5 }}
+                sx={{
+                  whiteSpace: 'pre-line',
+                  mb: 1.5
+                }}
               />
             )}
             <ExampleList examples={point.answers.examples} />
