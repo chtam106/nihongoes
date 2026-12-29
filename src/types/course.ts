@@ -149,8 +149,12 @@ export type GrammarPoint<T = string> = {
    * negative, present and past, ...). Each uses the pattern and reads on its own.
    */
   flashcardSentences?: GrammarFlashcardSentence<T>[];
-  /** May cite Japanese with ruby markup (`Hỏi "là cái gì?" với {何|なん}`). */
-  title: T;
+  /**
+   * Short name of what the pattern does (`Hỏi tuổi`, `も (cũng)`), shown under the pattern.
+   * Leave it out when it would only repeat the pattern or the explanation's first sentence,
+   * and do not repeat the pattern in parentheses (per the user's choice). May cite Japanese with ruby markup.
+   */
+  title?: T;
   /** May cite Japanese with ruby markup. */
   explanation: T;
   /** Conjugation tables under the explanation, one per word class. */

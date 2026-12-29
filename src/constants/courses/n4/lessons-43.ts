@@ -344,8 +344,8 @@ export const n4Lesson43: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Có vẻ (~そうです)',
-        en: 'Looks like (~そうです)'
+        vi: 'Có vẻ, trông như',
+        en: 'Looks like'
       },
       explanation: {
         vi: 'Nhìn dấu hiệu trước mắt rồi đoán: "có vẻ sắp ~", "trông có vẻ ~".\n- Động từ: bỏ ます ({降|ふ}ります → {降|ふ}りそうです). Nói một việc có vẻ sắp xảy ra. Hay đi với {今|いま}にも (sắp ~ đến nơi), もうすぐ (sắp), これから (từ giờ).\n- Tính từ い: bỏ い ({辛|から}い → {辛|から}そうです). Riêng いい thành よさそうです.\n- Tính từ な: bỏ な ({丈|じょう}{夫|ぶ}な → {丈|じょう}{夫|ぶ}そうです).\n- Tính từ ở thể phủ định: đổi ない thành なさそうです ({辛|から}くない → {辛|から}くなさそうです, {丈|じょう}{夫|ぶ}じゃない → {丈|じょう}{夫|ぶ}じゃなさそうです).\nVới tính từ, đây là đoán theo vẻ ngoài, chưa biết thật ra thế nào. Chưa ăn thì nói おいしそうです, ăn rồi thì nói おいしいです. Điều nhìn là biết ngay (きれいな, かわいい, {赤|あか}い, ...) thì không dùng そうです, nói thẳng きれいです, かわいいです. かわいそうです có nghĩa khác: tội nghiệp.\nVới tâm trạng của người khác (うれしい, {悲|かな}しい, {寂|さび}しい, ...), không nói thẳng bằng tính từ mà phải thêm そうです:\nSai: {彼|かの}{女|じょ}は うれしいです。\nĐúng: {彼|かの}{女|じょ}は うれしそうです。\nKhác với でしょう (bài 32): でしょう đoán dựa trên điều mình biết, còn そうです đoán từ dấu hiệu đang thấy trước mắt.',
@@ -449,8 +449,8 @@ export const n4Lesson43: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đi làm gì đó rồi về (V-て {来|き}ます)',
-        en: 'Go do something and come back (V-て {来|き}ます)'
+        vi: 'Đi làm gì rồi về',
+        en: 'Go do something and come back'
       },
       explanation: {
         vi: 'V-て {来|き}ます: đi đâu đó làm một việc rồi quay về.\n- Nơi làm việc đó đi với で: スーパーで {買|か}って {来|き}ます.\n- Lấy thứ gì từ nơi đó về thì dùng から (hay đi với {取|と}って, {持|も}って, {運|はこ}んで): {台|だい}{所|どころ}から {取|と}って {来|き}ます.\n- Không cần nói đi làm gì: N へ {行|い}って {来|き}ます.\n- Không cần nói đi đâu, làm gì: {出|で}かけて {来|き}ます.\nKhác với V-ます に {行|い}きます (bài 13): {買|か}いに {行|い}きます chỉ nói đi để mua, còn {買|か}って {来|き}ます nói cả việc quay về.',
@@ -543,8 +543,8 @@ export const n4Lesson43: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: '~ giúp tôi được không? (V-て くれませんか)',
-        en: 'Could you ~ for me? (V-て くれませんか)'
+        vi: 'Nhờ người ngang hàng',
+        en: 'Asking an equal for help'
       },
       explanation: {
         vi: 'V-て くれませんか là lời nhờ lịch sự hơn 〜て ください (bài 14), nhưng không bằng 〜て いただけませんか (bài 26) và 〜て くださいませんか (bài 41).\nDùng với người ngang hàng (bạn bè, đồng nghiệp) hoặc người dưới mình.',

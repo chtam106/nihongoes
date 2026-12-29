@@ -717,10 +717,6 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thời gian, lời hẹn, việc phải làm',
-        en: 'Time, plans and errands'
-      },
       explanation: {
         vi: '{時|じ}{間|かん} (thời gian), {約|やく}{束|そく} (lời hẹn), {用|よう}{事|じ} (việc bận) cũng là danh từ, nên việc sẽ làm đứng ngay trước, động từ ở thể nguyên dạng:\n- V {時|じ}{間|かん}が あります: có thời gian để làm V.\n- V {約|やく}{束|そく}を します / が あります: hẹn làm V / có hẹn làm V.\n- V {用|よう}{事|じ}が あります: có việc phải làm V.',
         en: '{時|じ}{間|かん} (time), {約|やく}{束|そく} (a promise, plans with someone) and {用|よう}{事|じ} (an errand) are nouns too, so what you are going to do comes right before them, with the verb in the dictionary form:\n- V {時|じ}{間|かん}が あります: have time to do V.\n- V {約|やく}{束|そく}を します / が あります: make plans to do V / have plans to do V.\n- V {用|よう}{事|じ}が あります: have to do V (an errand).'
@@ -899,10 +895,6 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Mình ... nhé?',
-        en: 'Shall we ...?'
-      },
       explanation: {
         vi: 'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?". Khác với V-ませんか (bài 6): V-ませんか hỏi xem người nghe có muốn không, còn V-ましょうか dùng khi gần như chắc người nghe cũng muốn.',
         en: 'In Lesson 14, V-ましょうか was an offer to do something for the listener. The same pattern is also used to suggest doing something together, like "Shall we ...?". It differs from V-ませんか (Lesson 6): V-ませんか asks whether the listener wants to, while V-ましょうか is used when you are fairly sure they do.'

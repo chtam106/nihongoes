@@ -626,10 +626,6 @@ export const n4Lesson33: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Ra lệnh và cấm đoán',
-        en: 'Giving orders and forbidding'
-      },
       explanation: {
         vi: 'Thể mệnh lệnh bắt người nghe làm gì đó, thể cấm chỉ thì không cho người nghe làm ("đừng ...", "cấm ..."). Hai thể này nghe rất gắt, gắt hơn cả V-ないで ください (bài 17) và V-ては いけません (bài 15). Phần lớn là nam giới dùng. Khi đứng ở cuối câu, chúng chỉ dùng trong những trường hợp sau:\n- Nam giới nói với người ít tuổi hơn, cấp dưới, hoặc bố nói với con.\n- Bạn bè nam thân thiết nói với nhau, thường thêm よ cho nhẹ bớt.\n- Lúc gấp, không kịp nói lịch sự: khi có động đất, hỏa hoạn, khi chỉ đạo công việc ở xưởng.\n- Khi hô khẩu lệnh trong giờ tập thể thao.\n- Cổ vũ thi đấu. Lúc này nữ giới cũng dùng.\n- Biển báo, khẩu hiệu.\nĐộng từ chỉ trạng thái như ある, できる, わかる không có thể mệnh lệnh.',
         en: 'The imperative form orders the listener to do something, and the prohibitive form forbids it ("don\'t ...", "no ..."). Both sound very harsh, harsher than V-ないで ください (Lesson 17) and V-ては いけません (Lesson 15). They are mostly used by men. At the end of a sentence, they are used only in these cases:\n- A man speaking to someone younger or lower in rank, or a father to his child.\n- Close male friends, often with よ added to soften it.\n- Emergencies, when there is no time to be polite: an earthquake, a fire, or directing work in a factory.\n- Calling out commands during sports training.\n- Cheering at a game. Women use them here too.\n- Signs and slogans.\nVerbs that show a state, such as ある, できる and わかる, have no imperative form.'
@@ -880,8 +876,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mệnh lệnh nhẹ (〜なさい)',
-        en: 'Soft command (〜なさい)'
+        vi: 'Mệnh lệnh nhẹ',
+        en: 'Soft command'
       },
       explanation: {
         vi: 'Bỏ ます rồi thêm なさい. Bố mẹ dùng để bảo con, thầy cô dùng để bảo học sinh, và mẫu này cũng hay gặp trong đề bài. Nghe nhẹ hơn thể mệnh lệnh nên nữ giới thường dùng mẫu này hơn, nhưng vẫn không dùng với người trên.',
@@ -1055,8 +1051,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Giải thích nghĩa (〜という意味です)',
-        en: 'Explaining a meaning (〜という意味です)'
+        vi: 'Giải thích nghĩa',
+        en: 'Explaining a meaning'
       },
       explanation: {
         vi: 'Dùng để giải thích nghĩa của một từ, ký hiệu hay biển báo. Y là câu ở thể thường, thể mệnh lệnh hoặc thể cấm chỉ, không dùng です, ます. Y cũng có thể chỉ là một từ. Khi đó đặt từ ấy trong 「」, không thêm だ. Ví dụ: 「ブック」は 「{本|ほん}」という {意|い}{味|み}です ("ブック" nghĩa là "sách"). という vốn là と {言|い}います ở thể nguyên dạng (と {言|い}う), nhưng trong mẫu này viết bằng hiragana.',
@@ -1148,8 +1144,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhắn lại lời người khác (〜と言っていました)',
-        en: 'Passing on what someone said (〜と言っていました)'
+        vi: 'Nhắn lại lời người khác',
+        en: 'Passing on what someone said'
       },
       explanation: {
         vi: 'Dùng để nhắn lại cho người nghe lời của người thứ ba. ～と {言|い}いました (bài 21) thì chỉ thuật lại ai đó đã nói gì. Trước と là:\n- Nguyên văn lời nói, đặt trong 「」.\n- Ý chính của lời nói, ở thể thường.',
@@ -1272,8 +1268,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhờ nhắn lại (〜と伝えていただけませんか)',
-        en: 'Asking someone to pass on a message (〜と伝えていただけませんか)'
+        vi: 'Nhờ nhắn lại',
+        en: 'Asking someone to pass on a message'
       },
       explanation: {
         vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và V-て いただけませんか (bài 26). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống ～と {言|い}って いました.',

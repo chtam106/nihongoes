@@ -787,8 +787,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cách đếm trong tiếng Nhật',
-        en: 'Counting in Japanese'
+        vi: 'Đơn vị đếm',
+        en: 'Counters'
       },
       explanation: {
         vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Đếm người thì dùng ひとり/ふたり/〜にん, máy móc và xe dùng 〜だい, vật mỏng (giấy, tem, áo sơ mi, ...) dùng 〜まい, số lần dùng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
@@ -1015,8 +1015,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thời gian và chi phí (どのくらい)',
-        en: 'Time and cost (どのくらい)'
+        vi: 'Hỏi mất bao lâu, bao nhiêu',
+        en: 'Asking how long, how much'
       },
       explanation: {
         vi: 'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります. Hỏi giá một món đồ thì dùng いくら. Khoảng thời gian không cần trợ từ: ３{年|ねん} {勉|べん}{強|きょう}しました. Có thể đặt trước cả cụm danh từ + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.',
@@ -1140,8 +1140,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tần suất (に ... {回|かい})',
-        en: 'How often (に ... {回|かい})'
+        vi: 'Tần suất',
+        en: 'How often'
       },
       explanation: {
         vi: 'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, ví dụ: １か{月|げつ}に ２{回|かい} (một tháng 2 lần).',

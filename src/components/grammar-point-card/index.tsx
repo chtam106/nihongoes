@@ -189,12 +189,12 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
   // Pattern, title and explanations carry their furigana as ruby markup.
   const pattern = rubyParts(point.pattern);
   const patternText = localizeGrammarPattern(pattern.jp, usePageLocale());
-  const title = rubyParts(point.title);
+  const title = point.title ? rubyParts(point.title) : undefined;
   const explanation = rubyParts(point.explanation);
   const answersExplanation = point.answers?.explanation
     ? rubyParts(point.answers.explanation)
     : undefined;
-  const showTitle = !isGrammarTitleRedundant(patternText, title.jp);
+  const showTitle = title !== undefined && !isGrammarTitleRedundant(patternText, title.jp);
 
   return (
     <Card elevation={0} sx={elevatedSurfaceSx}>
@@ -261,7 +261,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
               />
             </Box>
           </Box>
-          {showTitle && (
+          {showTitle && title && (
             <GrammarHighlightedText
               text={title.jp}
               ruby={title.ruby}

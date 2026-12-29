@@ -523,8 +523,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vì ... nên ... (〜て, 〜くて, 〜で)',
-        en: 'Because ..., ... (〜て, 〜くて, 〜で)'
+        vi: 'Vì ~ nên ~',
+        en: 'Because ~, ~'
       },
       explanation: {
         vi: 'Vế trước nêu nguyên nhân, vế sau nêu kết quả do nguyên nhân đó. Ở bài 16, 〜て nối các việc theo thứ tự, còn ở bài 34 thì nói cách làm.\n- Động từ: thể て ({聞|き}いて), phủ định đổi ない thành なくて ({会|あ}えない → {会|あ}えなくて)\n- Tính từ い: bỏ い thêm くて ({悪|わる}い → {悪|わる}くて)\n- Tính từ な: bỏ な thêm で ({複|ふく}{雑|ざつ}で)\n- Danh từ: thêm で, thường là thiên tai, sự cố, bệnh tật ({地|じ}{震|しん}で, {事|じ}{故|こ}で, {病|びょう}{気|き}で)\nVế sau là cảm xúc (びっくりします, {安|あん}{心|しん}します, {寂|さび}しい, うれしい, ...), việc không làm được, việc tự xảy ra, hoặc việc mình đã làm vì lý do đó ({病|びょう}{気|き}で {会|かい}{社|しゃ}を {休|やす}みました: tôi nghỉ làm vì bị ốm).\nKhi vế sau là ý định, lời nhờ, lời mời hay mệnh lệnh thì không dùng 〜て mà dùng から:\nSai: {危|あぶ}なくて、{機|き}{械|かい}に {触|さわ}らないで ください。\nĐúng: {危|あぶ}ないですから、{機|き}{械|かい}に {触|さわ}らないで ください。\nĐừng nhầm なくて với V-ないで (bài 34): なくて nêu nguyên nhân ({会|あ}えなくて、{寂|さび}しいです), còn ないで nói làm việc này mà không làm việc kia (つけないで {食|た}べます).',
@@ -619,8 +619,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Lý do với ので (nhẹ nhàng hơn)',
-        en: 'Reasons with ので (softer)'
+        vi: 'Nêu lý do nhẹ nhàng',
+        en: 'Giving a reason softly'
       },
       explanation: {
         vi: 'ので nêu lý do, giống から (bài 9) nhưng nghe nhẹ nhàng hơn, nên hợp khi xin phép, nhờ vả hoặc xin lỗi. Khác với 〜て ở điểm 1, sau ので được nói lời nhờ và ý định của mình.\n- Động từ: thể thường (わからないので, {遅|おく}れたので)\n- Tính từ い: giữ nguyên ({悪|わる}いので)\n- Tính từ な: giữ な ({暇|ひま}なので)\n- Danh từ: thêm な ({休|やす}みなので)\nQuá khứ của tính từ な và danh từ là だったので.\nTrước から thì khác: ở thể thường, tính từ な và danh từ thêm だ ({暇|ひま}だから, {休|やす}みだから).',
@@ -694,8 +694,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trên đường, giữa chừng (〜途中で)',
-        en: 'On the way, in the middle of (〜途中で)'
+        vi: 'Trên đường, giữa chừng',
+        en: 'On the way, in the middle of'
       },
       explanation: {
         vi: '{途|と}{中|ちゅう}で nói có chuyện xảy ra khi đang trên đường tới một nơi, hoặc khi đang làm dở một việc.\n- Động từ: thể nguyên dạng ({来|く}る {途|と}{中|ちゅう}で), kể cả khi chuyện đã qua\n- Danh từ: thêm の ({散|さん}{歩|ぽ}の {途|と}{中|ちゅう}で)',

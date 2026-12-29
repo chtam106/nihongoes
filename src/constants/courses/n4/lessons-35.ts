@@ -496,8 +496,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thể điều kiện (V-ば)',
-        en: 'Conditional form (V-ば)'
+        vi: 'Thể điều kiện',
+        en: 'Conditional form'
       },
       explanation: {
         vi: 'A ば、B: nếu A thì B. Cách chia xem các bảng bên dưới. Mẫu này có hai cách dùng:\n- A là điều kiện cần có để B xảy ra.\n- Nghe người kia nói hoặc nhìn tình huống rồi đưa ra ý kiến: nếu đã như vậy thì B.\nThường B không phải là ý định, mong muốn, mệnh lệnh hay lời nhờ (～たいです, ～て ください, ...). Những câu như vậy chỉ dùng ば được khi:\n- A và B khác chủ ngữ, hoặc\n- A chỉ trạng thái: あります, います, わかります, thể khả năng (bài 27), thể ない, tính từ, danh từ, ...\nSo với hai mẫu đã học:\n- ～と (bài 23): hễ A thì lần nào cũng B. B không thể là ý định hay lời nhờ.\n- ～たら (bài 25): dùng rộng nhất, B là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện hơn là khi viết.\nVí dụ, câu "nếu đến Tokyo thì hãy liên lạc với tôi" có người đến và người liên lạc là một:\nSai: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nĐúng: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。',
@@ -879,8 +879,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nếu là N thì (N なら)',
-        en: "If it's N (N なら)"
+        vi: 'Nói về N thì ~',
+        en: 'Speaking of N, ~'
       },
       explanation: {
         vi: 'Người kia vừa nhắc tới N, mình tiếp lời bằng N なら rồi đưa ra lời khuyên hay thông tin về N.\nKhác N なら ở điểm 1:\n- Điểm 1: N là điều kiện, "nếu là N thì ..." ({雨|あめ}なら: nếu trời mưa).\n- Ở đây: N là chủ đề, "nói về N thì ..." ({温|おん}{泉|せん}なら: nói về suối nước nóng thì).',
@@ -977,8 +977,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi lịch sự bằng câu phủ định (～は ありませんか)',
-        en: 'Asking politely with a negative question (～は ありませんか)'
+        vi: 'Hỏi lịch sự bằng phủ định',
+        en: 'Polite negative question'
       },
       explanation: {
         vi: 'N は ありませんか: hỏi có N hay không, cùng nghĩa với N は ありますか.\nHỏi bằng dạng phủ định thì người nghe dễ trả lời là "không có" hơn, nên nghe lịch sự hơn. Dịch ra tiếng Việt vẫn là "có ... không ạ?".\nKhác V-ませんか ở bài 6 là lời rủ ({行|い}きませんか: đi cùng tôi không?).',
@@ -1094,8 +1094,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nên làm thế nào? (từ nghi vấn + V-ば いいですか)',
-        en: 'What should I do? (question word + V-ば いいですか)'
+        vi: 'Xin lời khuyên',
+        en: 'Asking for advice'
       },
       explanation: {
         vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn: từ nghi vấn (どこ, いつ, だれ, {何|なに}, どう, ...) + thể ば + いいですか.\nNghĩa giống ～たら いいですか ở bài 26.',
@@ -1207,8 +1207,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Càng... càng... (～ば ～ほど)',
-        en: 'The more..., the more... (～ば ～ほど)'
+        vi: 'Càng ~ càng ~',
+        en: 'The more ~, the more ~'
       },
       explanation: {
         vi: 'Lặp lại cùng một từ để nói "càng ... càng ...": lần đầu ở thể ば, lần sau thêm ほど.\n- Động từ: lần sau ở thể nguyên dạng ({練|れん}{習|しゅう}すれば {練|れん}{習|しゅう}するほど, hay nói gọn là {練|れん}{習|しゅう}すれば するほど).\n- Tính từ い: lần sau giữ nguyên ({安|やす}ければ {安|やす}いほど).\n- Tính từ な: lần đầu dùng なら, lần sau giữ な ({便|べん}{利|り}なら {便|べん}{利|り}なほど).',

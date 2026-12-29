@@ -565,8 +565,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Câu hỏi lồng (か / かどうか)',
-        en: 'Questions inside a sentence (か / かどうか)'
+        vi: 'Câu hỏi lồng trong câu',
+        en: 'A question inside a sentence'
       },
       explanation: {
         vi: 'Đặt một câu hỏi vào trong câu khác. Phần sau hay là わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- Câu hỏi có từ để hỏi (どこ, いつ, {何|なん}{時|じ}, ...): thể thường + か.\n- Câu hỏi có hay không: thể thường + かどうか. Phải có どうか.\nCách ghép trước か và かどうか giống nhau:\n- Động từ, tính từ い: thể thường ({来|く}るかどうか, {安|やす}いかどうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nTừ để hỏi đứng cuối câu hỏi thì thêm か ngay sau nó: {会|あ}ったのは いつか.\nKhi muốn chắc là không có sai sót thì nói まちがいが ないかどうか, không nói あるかどうか, vì điều cần xác nhận là "không có".',
@@ -675,8 +675,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thử làm (てみます)',
-        en: 'Trying something out (てみます)'
+        vi: 'Thử làm xem sao',
+        en: 'Trying something out'
       },
       explanation: {
         vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao".\nV-て みたいです: muốn thử làm V, nghe nhẹ nhàng hơn V-たいです.',
@@ -775,8 +775,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Danh từ hóa với ～さ',
-        en: 'Turning adjectives into nouns with ～さ'
+        vi: 'Danh từ hóa tính từ',
+        en: 'Adjectives as nouns'
       },
       explanation: {
         vi: 'Bỏ い của tính từ い (hoặc lấy thân tính từ な) rồi thêm さ để tạo danh từ chỉ mức độ: {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい thành よさ.',
@@ -864,8 +864,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi nhẹ nhàng (～でしょうか)',
-        en: 'Asking gently (～でしょうか)'
+        vi: 'Hỏi nhẹ nhàng, lịch sự',
+        en: 'Asking gently, politely'
       },
       explanation: {
         vi: 'Dùng でしょう (bài 32) trong câu hỏi. Cách hỏi này không đòi người nghe trả lời chắc chắn, nên nghe nhẹ nhàng, lịch sự hơn ですか và ますか.\n- Động từ, tính từ い: thể thường ({来|く}るでしょうか, {安|やす}いでしょうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}でしょうか, いつでしょうか).\nどうでしょうか là cách nói lịch sự của どうですか.',

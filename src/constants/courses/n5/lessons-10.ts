@@ -670,8 +670,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Có cái gì, có ai (あります / います)',
-        en: 'There is, there are (あります / います)'
+        vi: 'Có cái gì, có ai',
+        en: 'There is, there are'
       },
       explanation: {
         vi: 'Dùng あります cho đồ vật, cây cối, địa điểm. Dùng います cho người và động vật. Cả hai nghĩa là "có". あります ở bài 9 (có xe hơi, có thời gian) cũng là từ này.\nCâu phủ định hay dùng は: {猫|ねこ}は いません (mèo thì không có). Dùng が cũng đúng, như お{金|かね}が ありません.',
@@ -915,8 +915,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cái đó ở đâu (は làm chủ đề)',
-        en: 'Where something is (topic with は)'
+        vi: 'Cái đó ở đâu',
+        en: 'Where something is'
       },
       explanation: {
         vi: 'Khi đã biết đang nói về vật nào, người nào thì đặt は sau vật hoặc người đó, rồi nói nơi chốn kèm に. So với điểm 2: "nơi chốn に N が" cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.',
@@ -1018,8 +1018,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Ở trên, dưới, bên cạnh cái gì (N1 の N2)',
-        en: 'On, under or next to something (N1 の N2)'
+        vi: 'Vị trí: trên, dưới, cạnh',
+        en: 'Position: on, under, next to'
       },
       explanation: {
         vi: 'Đặt từ chỉ vị trí sau N の để nói vị trí so với N. Thứ tự ngược với tiếng Việt: "trên bàn" là {机|つくえ}の {上|うえ}, không phải {上|うえ}の {机|つくえ}. Thêm に trước あります/います. Làm việc gì ở chỗ đó thì dùng で: {駅|えき}の {近|ちか}くで {友|とも}{達|だち}に {会|あ}いました (Tôi đã gặp một người bạn ở gần ga). Riêng {間|あいだ} thì nêu cả hai vật: A と B の {間|あいだ} (ở giữa A và B).',
@@ -1094,8 +1094,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Liệt kê một phần (や / など)',
-        en: 'Listing some examples (や / など)'
+        vi: 'Liệt kê một phần',
+        en: 'Listing some examples'
       },
       explanation: {
         vi: 'や liệt kê vài ví dụ, không phải tất cả (khác と). Thêm など sau từ cuối cùng, nghĩa là "v.v.". Có など hay không thì nghĩa cũng gần như nhau.',
@@ -1161,10 +1161,6 @@ export const n5Lesson10: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Xác nhận lại điều vừa nghe',
-        en: 'Confirming what you heard'
-      },
       explanation: {
         vi: 'Nhắc lại từ chính trong câu hỏi rồi thêm ですか, để chắc là mình nghe đúng trước khi trả lời.',
         en: "Repeat the key word from the other person's question with ですか to make sure you heard it right before you answer."

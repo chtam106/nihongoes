@@ -461,8 +461,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Khi nào (〜とき)',
-        en: 'When something happens (〜とき)'
+        vi: 'Khi ~, lúc ~',
+        en: 'When ~'
       },
       explanation: {
         vi: 'A とき、B: khi A thì B. Trước とき dùng dạng giống như trước danh từ (bài 22):\n- Động từ: thể thường ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- Tính từ い: giữ nguyên ({若|わか}い とき).\n- Tính từ な: giữ な ({暇|ひま}な とき).\n- Danh từ: thêm の ({子|こ}どもの とき).\nĐộng từ trước とき không theo thì của cuối câu, mà cho biết việc nào xong trước:\n- Thể nguyên dạng: lúc B xảy ra thì A chưa xong ({行|い}く とき: chưa đến nơi).\n- Thể た: lúc B xảy ra thì A đã xong ({行|い}った とき: đã đến nơi).\nTính từ và danh từ cũng không theo thì của cuối câu: kể chuyện đã qua vẫn dùng {若|わか}い とき, {子|こ}どもの とき.',
@@ -686,8 +686,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nói điều mình cảm nhận (N が 〜)',
-        en: 'Saying what you notice (N が 〜)'
+        vi: 'Điều mình cảm nhận',
+        en: 'What you notice'
       },
       explanation: {
         vi: 'Ở bài 14, が dùng khi kể lại đúng điều mình thấy hay nghe được ({雨|あめ}が {降|ふ}って います). Câu tính từ cũng vậy: khi chỉ nói lại điều mình đang thấy, đang nghe, đang chạm vào, chủ ngữ dùng が ({音|おと}が {小|ちい}さいです: tiếng nhỏ).',
@@ -769,8 +769,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Di chuyển qua nơi chốn (N を V)',
-        en: 'Moving through a place (N を V)'
+        vi: 'Nơi đi qua',
+        en: 'Place you move through'
       },
       explanation: {
         vi: '{散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります dùng を cho nơi mình đi qua ({公|こう}{園|えん}を {散|さん}{歩|ぽ}します, {交|こう}{差|さ}{点|てん}を {右|みぎ}へ {曲|ま}がります). を ở đây không phải là "cái bị tác động" như trong ごはんを {食|た}べます. Nơi mình làm một việc gì đó, chứ không phải đi qua, thì vẫn dùng で ({公|こう}{園|えん}で {遊|あそ}びます).',

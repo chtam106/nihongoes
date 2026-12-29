@@ -425,10 +425,6 @@ export const n4Lesson31: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thể ý định',
-        en: 'Volitional form'
-      },
       explanation: {
         vi: 'Thể ý định là dạng thân mật của V-ましょう (bài 6), dùng để rủ bạn bè, người nhà cùng làm việc gì. Cách chia xem bảng bên dưới.\nThêm か ở cuối thì thành dạng thân mật của V-ましょうか, dùng để đề nghị làm giúp người nghe (bài 14) hoặc rủ cùng làm (bài 22). Câu hỏi thân mật thường không có か (bài 20), nhưng ở đây phải giữ か, vì bỏ か thì không còn là câu hỏi.',
         en: 'The volitional form is the casual form of V-ましょう (Lesson 6). Use it to suggest doing something together to friends or family. See the table below for how to make it.\nAdd か at the end and it becomes the casual form of V-ましょうか, used to offer to do something for the listener (Lesson 14) or to suggest doing something together (Lesson 22). Casual questions usually have no か (Lesson 20), but here you must keep it, because without か it is no longer a question.'
@@ -674,8 +670,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Ý định đã có (〜と思っています)',
-        en: 'An intention you already have (〜と思っています)'
+        vi: 'Ý định đã có từ trước',
+        en: 'An intention you already have'
       },
       explanation: {
         vi: 'Thể ý định + と {思|おも}っています nói ý định đã có từ trước và bây giờ vẫn giữ. と {思|おも}います cũng nói ý định, nhưng là điều vừa quyết định lúc nói.\nNói ý định của người khác thì chỉ dùng と {思|おも}っています.',
@@ -756,8 +752,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Ý định chắc chắn (つもりです)',
-        en: 'Firm intention (つもりです)'
+        vi: 'Ý định đã quyết',
+        en: 'A firm intention'
       },
       explanation: {
         vi: '- Định làm: thể nguyên dạng + つもりです.\n- Định không làm: thể ない + つもりです.\nNghĩa gần giống V-ý định + と {思|おも}っています và nhiều khi dùng thay nhau được. Khác ở mức chắc chắn: と {思|おも}っています nghe như đang dự tính, còn つもりです nghe như đã quyết chắc. Không dùng つもりですか để hỏi người trên, vì nghe thiếu lịch sự.',
@@ -835,8 +831,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Kế hoạch (予定です)',
-        en: 'Schedules and plans (予定です)'
+        vi: 'Kế hoạch đã định',
+        en: 'A fixed plan'
       },
       explanation: {
         vi: '{予|よ}{定|てい}です nói việc đã lên lịch.\n- Động từ: thể nguyên dạng.\n- Danh từ: thêm の.\nつもりです chỉ nói ý định của người, còn {予|よ}{定|てい}です dùng được cả cho việc không phải ý định của riêng ai, như giờ họp kết thúc hay giờ tàu đến.',
@@ -917,8 +913,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chưa làm (まだ〜ていません)',
-        en: 'Not done yet (まだ〜ていません)'
+        vi: 'Vẫn chưa làm',
+        en: 'Not yet done'
       },
       explanation: {
         vi: 'まだ + V-て いません: đến bây giờ việc đó vẫn chưa xảy ra hoặc chưa làm xong. まだ đi với câu khẳng định thì nghĩa là "vẫn còn" (bài 30), đi với phủ định thì nghĩa là "vẫn chưa".',
@@ -1009,10 +1005,6 @@ export const n4Lesson31: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Bỏ ます thành danh từ',
-        en: 'Dropping ます to make a noun'
-      },
       explanation: {
         vi: 'Một số động từ bỏ ます thì thành danh từ: {行|い}きます → {行|い}き (lượt đi), {帰|かえ}ります → {帰|かえ}り (lượt về), {休|やす}みます → {休|やす}み (ngày nghỉ), {終|お}わります → {終|お}わり (phần cuối), {答|こた}えます → {答|こた}え (câu trả lời), {申|もう}し{込|こ}みます → {申|もう}し{込|こ}み (việc đăng ký), {遊|あそ}びます → {遊|あそ}び (trò chơi, việc đi chơi), {楽|たの}しみます (tận hưởng) → {楽|たの}しみ (niềm vui, điều mong chờ).\nDùng như danh từ thường, đứng trước danh từ khác thì thêm の. Không phải động từ nào cũng làm được vậy, nên hãy học từng từ.',
         en: 'Some verbs become nouns when you drop ます: {行|い}きます → {行|い}き (the way there), {帰|かえ}ります → {帰|かえ}り (the way back), {休|やす}みます → {休|やす}み (day off), {終|お}わります → {終|お}わり (end), {答|こた}えます → {答|こた}え (answer), {申|もう}し{込|こ}みます → {申|もう}し{込|こ}み (application, sign-up), {遊|あそ}びます → {遊|あそ}び (play, game), {楽|たの}しみます (to enjoy) → {楽|たの}しみ (pleasure, something to look forward to).\nUse them like ordinary nouns, and add の before another noun. Not every verb can do this, so learn them one by one.'
