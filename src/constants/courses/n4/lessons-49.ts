@@ -504,8 +504,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Kính trọng hơn V-られます (お～になります)',
-        en: 'More respectful than V-られます (お～になります)'
+        vi: 'Kính trọng hơn V-られます',
+        en: 'More respectful than V-られます'
       },
       explanation: {
         vi: 'Bỏ ます của động từ, thêm お ở trước và になります ở sau: {帰|かえ}ります → お{帰|かえ}りになります. Cách nói này kính trọng hơn V-られます.\nKhông dùng mẫu này với:\n- Động từ chỉ có một âm tiết trước ます: みます, ねます, ...\n- Động từ nhóm III.\n- Động từ có dạng kính ngữ riêng, như {行|い}きます → いらっしゃいます (xem điểm sau).',
@@ -607,10 +607,6 @@ export const n4Lesson49: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Động từ kính ngữ đặc biệt',
-        en: 'Special respectful verbs'
-      },
       explanation: {
         vi: 'Một số động từ có dạng kính ngữ riêng, mức kính trọng ngang お～になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- V-て います: V-て いらっしゃいます ({住|す}んで います → {住|す}んで いらっしゃいます)\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (bài 41)\nいらっしゃいます, なさいます, くださいます, おっしゃいます là động từ nhóm I, thể nguyên dạng là いらっしゃる, なさる, くださる, おっしゃる. Chỉ thể ます là đặc biệt: trước ます là い, không phải り. Các thể khác chia như thường: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nSai: いらっしゃります\nĐúng: いらっしゃいます\nKhi nói với khách hay người công ty khác, cấp trên của mình cũng là người phía mình, nên không dùng tôn kính ngữ. "Trưởng phòng đang ở phòng họp" là {部|ぶ}{長|ちょう}は {会|かい}{議|ぎ}{室|しつ}に おります (bài 50), không nói いらっしゃいます.',
         en: 'Some verbs have their own respectful form, about as respectful as お～になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- V-て います: V-て いらっしゃいます ({住|す}んで います → {住|す}んで いらっしゃいます)\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (Lesson 41)\nいらっしゃいます, なさいます, くださいます and おっしゃいます are Group 1 verbs, with the dictionary forms いらっしゃる, なさる, くださる and おっしゃる. Only the ます form is special: it has い before ます, not り. The other forms are regular: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nWrong: いらっしゃります\nRight: いらっしゃいます\nWhen you talk to a customer or someone from another company, your own boss is on your side too, so do not use respectful language for them. "The department manager is in the meeting room" is {部|ぶ}{長|ちょう}は {会|かい}{議|ぎ}{室|しつ}に おります (Lesson 50), not いらっしゃいます.'
@@ -747,8 +743,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mời, hướng dẫn lịch sự (お／ご ～ ください)',
-        en: 'Polite invitations and instructions (お／ご ～ ください)'
+        vi: 'Mời, hướng dẫn lịch sự',
+        en: 'Polite invitations and instructions'
       },
       explanation: {
         vi: 'Dùng để mời, hướng dẫn hoặc nhờ, kính trọng hơn ～てください (bài 14):\n- Nhóm I, II: お + động từ bỏ ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Nhóm III (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). Riêng {電|でん}{話|わ}します dùng お: お{電|でん}{話|わ}ください.\nĐộng từ chỉ có một âm tiết trước ます (みます, ねます, ...) không dùng mẫu này.\nĐộng từ có dạng kính ngữ riêng thì lấy thể て của dạng đó + ください: {召|め}し{上|あ}がってください, いらっしゃってください. Riêng ご{覧|らん}になってください hay nói gọn là ご{覧|らん}ください.',
@@ -1024,8 +1020,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'V-て lịch sự hơn (～まして)',
-        en: 'A more polite V-て (～まして)'
+        vi: 'V-て lịch sự hơn',
+        en: 'A more polite V-て'
       },
       explanation: {
         vi: 'Muốn nói lịch sự hơn thì đổi V-て ở giữa câu thành V-まして: bỏ ます rồi thêm まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nNghĩa vẫn như V-て, hay gặp nhất khi nêu nguyên nhân (bài 39) để giải thích hoặc xin lỗi.\nChữ て nằm trong một mẫu khác thì không đổi:\nSai: {待|ま}ちましてください\nĐúng: {待|ま}ってください',
@@ -1092,8 +1088,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'ので lịch sự hơn (～ますので)',
-        en: 'A more polite ので (～ますので)'
+        vi: 'ので lịch sự hơn',
+        en: 'A more polite ので'
       },
       explanation: {
         vi: 'Trước ので thường là thể thường (bài 39). Muốn nói lịch sự hơn thì giữ ます, です:\n- {休|やす}ませるので → {休|やす}ませますので\n- {休|やす}みなので → {休|やす}みですので\nHay gặp khi nhờ việc, xin phép hoặc thông báo cho khách.',

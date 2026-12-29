@@ -332,8 +332,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thể sai khiến (V-させる)',
-        en: 'Causative form (V-させる)'
+        vi: 'Thể sai khiến',
+        en: 'Causative form'
       },
       explanation: {
         vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, anh chị với em, cấp trên với cấp dưới, ... Phải dựa vào ngữ cảnh để biết là bắt hay cho phép.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).\nSau khi đổi, động từ chia tiếp như nhóm II: かかせます → かかせる, かかせない, かかせて.\nKhông dùng thể này để kể việc người khác giúp mình. Người trên giúp thì dùng V-て いただきます (bài 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (Tôi được trưởng phòng giải thích cho). Bạn bè hoặc người dưới giúp thì dùng V-て もらいます (bài 24).\nĐừng nhầm với thể bị động (bài 37): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
@@ -400,10 +400,6 @@ export const n4Lesson48: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Trợ từ đối tượng bị sai khiến (を / に)',
-        en: 'Particles for the person who is made or allowed to act (を / に)'
-      },
       explanation: {
         vi: 'Người bị bắt hoặc được cho phép làm đi với を hay に, tùy động từ:\n- Nội động từ: người + を.\n- Ngoại động từ: người + に, tân ngữ + を.\n- Nội động từ có nơi đi qua + を ({道|みち}を {歩|ある}きます): người + に, để câu không có hai を.',
         en: 'The person who is made or allowed to act takes を or に, depending on the verb:\n- Intransitive verb: person + を.\n- Transitive verb: person + に, object + を.\n- Intransitive verb with a place passed through + を ({道|みち}を {歩|ある}きます): person + に, so that the sentence does not have two を.'
@@ -476,8 +472,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cho phép tôi ~? (V-させて いただけませんか)',
-        en: 'Could you let me ~? (V-させて いただけませんか)'
+        vi: 'Xin phép rất lịch sự',
+        en: 'Asking permission very politely'
       },
       explanation: {
         vi: 'Dùng để xin phép người nghe cho mình làm gì, một cách rất lịch sự.\n- V-て いただけませんか (bài 26): nhờ người nghe làm.\n- V-させて いただけませんか: người nói xin được làm.\nV-ても いいですか (bài 15) cũng là xin phép nhưng không lịch sự bằng.',

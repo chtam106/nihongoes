@@ -854,10 +854,6 @@ export const n5Lesson4: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Động từ thể ます',
-        en: 'Verbs in the ます form'
-      },
       explanation: {
         vi: 'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). ます và ません dùng cho thói quen, sự thật chung hoặc việc sẽ làm. ました và ませんでした dùng cho việc đã qua, kể cả khi tiếng Việt không nói "đã". に sau giờ ({６|ろく}{時|じ}に) được giải thích ở mục bên dưới.',
         en: 'The ます form is the polite form of a verb: ます (present/future), ません (negative), ました (past), ませんでした (past negative). ます and ません are used for habits, general facts and future actions, so the same form can mean "I study" or "I will study". ました and ませんでした are used for what is already past. The verb does not change with the person: "I", "you" and "she" all take the same form. The に after a time ({６|ろく}{時|じ}に) is explained in a point below.'
@@ -961,10 +957,6 @@ export const n5Lesson4: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Câu hỏi với động từ',
-        en: 'Questions with verbs'
-      },
       explanation: {
         vi: 'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi.',
         en: 'Add か to make a yes/no question. The word order stays the same. Put a question word where the answer would go.'
@@ -1074,10 +1066,6 @@ export const n5Lesson4: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thời gian + に + động từ',
-        en: 'Time + に + verb'
-      },
       explanation: {
         vi: 'Thêm に sau danh từ chỉ thời điểm ({６|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.',
         en: 'Add に after a noun that names a point in time ({６|ろく}{時|じ}{半|はん}に {起|お}きます). Do NOT use に after {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. With days of the week and with {朝|あさ}, {昼|ひる}, {晩|ばん}, よる, you can use に or leave it out.'
@@ -1144,8 +1132,8 @@ export const n5Lesson4: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Từ ~ đến ~ (から / まで)',
-        en: 'From ~ to ~ (から / まで)'
+        vi: 'Từ ~ đến ~',
+        en: 'From ~ to ~'
       },
       explanation: {
         vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました (bài 1) cũng là から này: "từ Mỹ".',

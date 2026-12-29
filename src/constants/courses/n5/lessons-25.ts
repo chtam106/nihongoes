@@ -393,8 +393,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nếu / khi (V-たら)',
-        en: 'If / when (V-たら)'
+        vi: 'Nếu, khi',
+        en: 'If, when'
       },
       explanation: {
         vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" ({１０|じゅう}{時|じ}に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら). Riêng いい đổi thành よかったら (đã gặp ở bài 20).\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).\n- Phủ định (động từ, tính từ, danh từ): đổi ない ở cuối thành なかったら ({来|こ}ない → {来|こ}なかったら, {高|たか}くない → {高|たか}くなかったら, {暇|ひま}じゃない → {暇|ひま}じゃなかったら).',
@@ -518,8 +518,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Dù / dù cho (V-ても)',
-        en: 'Even if (V-ても)'
+        vi: 'Dù, dù cho',
+        en: 'Even if'
       },
       explanation: {
         vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も ({考|かんが}えて → {考|かんが}えても).\n- Tính từ い: bỏ い, thêm くても ({高|たか}い → {高|たか}くても). Riêng いい đổi thành よくても.\n- Tính từ な và danh từ: thêm でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).\n- Phủ định (động từ, tính từ, danh từ): đổi ない ở cuối thành なくても ({行|い}かない → {行|い}かなくても, {高|たか}くない → {高|たか}くなくても, {日|にち}{曜|よう}{日|び}じゃない → {日|にち}{曜|よう}{日|び}じゃなくても).',
@@ -671,8 +671,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhấn mạnh giả định (もし〜たら)',
-        en: 'Stressing a supposition (もし〜たら)'
+        vi: 'Nhấn mạnh giả định',
+        en: 'Stressing a supposition'
       },
       explanation: {
         vi: 'もし đứng đầu vế 〜たら để báo trước rằng đây chỉ là giả định, giống "nếu như", "giả sử". Nghĩa của たら không đổi, もし chỉ làm rõ ý "nếu". Không dùng もし khi A chắc chắn sẽ xảy ra (không nói もし {１０|じゅう}{時|じ}に なったら).',
@@ -740,8 +740,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Dù bao nhiêu (いくら〜ても)',
-        en: 'No matter how much (いくら〜ても)'
+        vi: 'Dù bao nhiêu',
+        en: 'No matter how much'
       },
       explanation: {
         vi: 'いくら đứng đầu vế 〜ても để nhấn mạnh: dù làm bao nhiêu, dù đến mức nào thì kết quả vẫn vậy.\n- Với động từ: "dù ... bao nhiêu", "dù ... đến đâu" (いくら {考|かんが}えても).\n- Với tính từ: "dù ... đến đâu" (いくら {高|たか}くても).\nいくら ở đây không phải là câu hỏi "bao nhiêu tiền".',
@@ -815,8 +815,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'が trong vế ～たら, ～ても, ～とき',
-        en: 'が in the ～たら, ～ても and ～とき parts'
+        vi: 'Chủ ngữ vế phụ dùng が',
+        en: 'Subject of a subordinate clause takes が'
       },
       explanation: {
         vi: 'Khi vế ～たら, ～ても, ～とき có chủ ngữ riêng, khác với chủ ngữ của vế chính, thì chủ ngữ riêng đó dùng が, không dùng は. Vế ～てから (bài 16), ～{前|まえ}に (bài 18) và ～と (bài 23) cũng vậy. Vế chính vẫn dùng は như bình thường.\nCòn khi một người làm cả hai việc thì người đó là chủ đề của cả câu và vẫn dùng は. Ví dụ: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (tôi đến ga, và cũng chính tôi gọi điện).',
@@ -890,8 +890,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Danh từ hóa động từ (〜こと)',
-        en: 'Turning a verb into a noun (〜こと)'
+        vi: 'Danh từ hóa động từ',
+        en: 'Turning a verb into a noun'
       },
       explanation: {
         vi: 'Thể thường + こと biến một cụm động từ thành danh từ, giống "việc ..." trong tiếng Việt, nên có thể gắn trợ từ và đứng ở chỗ của danh từ. Bạn đã gặp cách này ở 〜ことが できます và {趣|しゅ}{味|み}は 〜ことです (bài 18).',

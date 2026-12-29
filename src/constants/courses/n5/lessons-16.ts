@@ -734,8 +734,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chuỗi hành động (V-て、V-て、V)',
-        en: 'A series of actions (V-て、V-て、V)'
+        vi: 'Chuỗi hành động',
+        en: 'A series of actions'
       },
       explanation: {
         vi: 'Nối các việc theo thứ tự xảy ra: đổi động từ sang thể て (bài 14), thêm dấu phẩy rồi nói việc tiếp theo. Chỉ động từ cuối cho biết thì (ます, ました). と chỉ nối danh từ, không dùng để nối các việc. {歩|ある}いて (đi bộ, bài 5) cũng là thể て, của động từ {歩|ある}きます.',
@@ -809,8 +809,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nối tính từ い (〜くて、〜)',
-        en: 'Linking い-adjectives (〜くて、〜)'
+        vi: 'Nối tính từ い',
+        en: 'Linking い-adjectives'
       },
       explanation: {
         vi: 'Bỏ い cuối của tính từ い rồi thêm くて ({広|ひろ}い → {広|ひろ}くて). Riêng いい đổi thành よくて. Chỉ tính từ cuối mang đuôi câu (です, でした). Mẫu này nối hai ý cùng chiều (cùng khen hoặc cùng chê). Hai ý trái nhau thì dùng が. Ví dụ: {広|ひろ}いですが、{古|ふる}いです (rộng nhưng cũ).',
@@ -891,8 +891,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nối danh từ/tính từ な (N/な-adj で、～)',
-        en: 'Linking nouns and な-adjectives (N/な-adjective で、～)'
+        vi: 'Nối danh từ, tính từ な',
+        en: 'Linking nouns and な-adjectives'
       },
       explanation: {
         vi: 'Danh từ và tính từ な nối bằng で (tính từ な bỏ な: {静|しず}か [な] → {静|しず}かで). きれい cũng là tính từ な nên nối thành きれいで, không phải きれくて. Chỉ vế cuối cho biết thì. Giống くて, mẫu này nối hai ý cùng chiều.',
@@ -970,8 +970,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Sau khi ~ (V-てから、V)',
-        en: 'After doing ~ (V-てから、V)'
+        vi: 'Sau khi ~',
+        en: 'After doing ~'
       },
       explanation: {
         vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2. Mẫu này nhấn mạnh thứ tự hơn て đơn thuần. Chỉ động từ cuối cho biết thì. から này đi sau thể て, nghĩa là "sau khi". Còn から đứng sau です, ます (bài 9) nghĩa là "vì". Khi vế てから có chủ ngữ riêng thì chủ ngữ đó đi với が.',
@@ -1052,8 +1052,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'N1 có N2 thế nào (N1 は N2 が Adj)',
-        en: 'What N1 is like (N1 は N2 が Adj)'
+        vi: 'Tả bộ phận, đặc điểm',
+        en: 'Describing a part or a trait'
       },
       explanation: {
         vi: 'は đánh dấu người hoặc vật đang nói tới, が đánh dấu một bộ phận hay đặc điểm của người, vật đó, còn tính từ tả bộ phận hay đặc điểm ấy. Cụm hay gặp: {背|せ}が {高|たか}い (cao), {頭|あたま}が いい (thông minh). Cả cụm đứng được trước danh từ: {背|せ}が {高|たか}い {人|ひと} (người cao).',
@@ -1135,8 +1135,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Rời khỏi (N を 出ます)',
-        en: 'Leaving a place (N を 出ます)'
+        vi: 'Rời khỏi, xuống xe',
+        en: 'Leaving a place, getting off'
       },
       explanation: {
         vi: 'Với {出|で}ます (ra khỏi) và {降|お}ります (xuống xe), を chỉ nơi hoặc xe mà mình rời đi. Nơi xuống xe thì dùng で. Chiều ngược lại dùng に ({電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります).',
@@ -1217,8 +1217,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm sao để ~ (どうやって V)',
-        en: 'How to do something (どうやって V)'
+        vi: 'Hỏi cách làm',
+        en: 'Asking how'
       },
       explanation: {
         vi: 'どうやって hỏi cách làm một việc hoặc cách đi đến một nơi. Chỉ hỏi đi bằng phương tiện gì thì dùng {何|なん}で (bài 5). Nơi đến dùng まで hay へ đều được, まで thì nhấn vào cả quãng đường tới đó.',
@@ -1351,8 +1351,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cái nào (どの N / どれ)',
-        en: 'Which one (どの N / どれ)'
+        vi: 'Hỏi cái nào',
+        en: 'Asking which one'
       },
       explanation: {
         vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの phải có danh từ theo sau (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng どちら.',

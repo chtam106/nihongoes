@@ -371,8 +371,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nghe nói ~ (そうです truyền tin)',
-        en: 'I hear that ~ (そうです for passing on information)'
+        vi: 'Nghe nói ~',
+        en: 'I hear that ~'
       },
       explanation: {
         vi: 'Truyền lại tin mình nghe hoặc đọc được, không thêm ý kiến của mình. Muốn nói rõ nguồn tin thì đặt ～に よると ở đầu câu.\n- Động từ: thể thường ({降|ふ}る そうです, {降|ふ}らない そうです).\n- Tính từ い: giữ nguyên (おいしい そうです).\n- Tính từ な, danh từ: thêm だ (きれいだ そうです, {曇|くも}りだ そうです).\nĐừng nhầm với そうです ở bài 43:\n- {雨|あめ}が {降|ふ}りそうです: trông trời sắp mưa. {雨|あめ}が {降|ふ}る そうです: nghe nói trời mưa.\n- おいしそうです: trông ngon. おいしい そうです: nghe nói ngon.\nKhác với ～と {言|い}って いました (bài 33): mẫu đó cho biết chính người được nhắc đến đã nói, còn với そうです thì có thể nghe từ người đó hoặc từ người khác.',
@@ -462,8 +462,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hình như ~ (～ようです)',
-        en: 'It seems ~ (～ようです)'
+        vi: 'Hình như ~',
+        en: 'It seems ~'
       },
       explanation: {
         vi: 'Người nói đoán dựa vào điều mình thấy, nghe hoặc cảm nhận được: "hình như". Hay đi với どうも, cho biết người nói không dám khẳng định chắc.\n- Động từ: thể thường (いる ようです, {降|ふ}った ようです).\n- Tính từ い: giữ nguyên ({寒|さむ}い ようです).\n- Tính từ な: giữ な ({好|す}きな ようです).\n- Danh từ: thêm の ({事|じ}{故|こ}の ようです).\n- Tính từ な, danh từ ở quá khứ hoặc phủ định: thể thường ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nSo với hai mẫu そうです:\n- {忙|いそが}しい ようです: đoán từ tình huống, ví dụ gọi mãi không được nên nghĩ là đang bận.\n- {忙|いそが}しそうです (bài 43): chỉ tả vẻ bề ngoài, trông có vẻ bận.\n- {忙|いそが}しい そうです (điểm 1): nghe người khác nói là bận.',
@@ -561,8 +561,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Có mùi/tiếng/vị ~ (～がします)',
-        en: 'There is a smell/sound/taste of ~ (～がします)'
+        vi: 'Có mùi, tiếng, vị ~',
+        en: 'There is a smell, sound, taste of ~'
       },
       explanation: {
         vi: 'Nói về tiếng, mùi, vị mà người nói cảm nhận được: {音|おと} (âm thanh), {声|こえ} (tiếng người, con vật), におい (mùi), {味|あじ} (vị) + が します. Dùng が, không dùng を.\nVới tiếng thì nói ～が {聞|き}こえます (bài 27) cũng được, còn ～が します dùng được cả cho mùi và vị.',

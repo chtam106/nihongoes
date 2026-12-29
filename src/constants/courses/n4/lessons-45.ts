@@ -399,8 +399,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trong trường hợp ~ (〜場合は)',
-        en: 'In case ~, if ~ (〜場合は)'
+        vi: 'Trong trường hợp ~',
+        en: 'In case ~, if ~'
       },
       explanation: {
         vi: 'A {場|ば}{合|あい}は、B: nếu rơi vào tình huống A thì B. B là cách xử lý, hoặc điều sẽ xảy ra.\n{場|ば}{合|あい} là danh từ nên cách ghép giống とき (bài 23):\n- Động từ: thể thường ({遅|おく}れる {場|ば}{合|あい}, {動|うご}かない {場|ば}{合|あい}, {故|こ}{障|しょう}した {場|ば}{合|あい}).\n- Tính từ い: giữ nguyên ({悪|わる}い {場|ば}{合|あい}).\n- Tính từ な: giữ な ({必|ひつ}{要|よう}な {場|ば}{合|あい}).\n- Danh từ: thêm の ({火|か}{事|じ}の {場|ば}{合|あい}).\nKhác với たら (bài 25), cũng là "nếu":\n- 〜{場|ば}{合|あい}は trang trọng hơn, hay gặp trong hướng dẫn và thông báo.\n- 〜{場|ば}{合|あい}は chỉ dùng cho việc có thể xảy ra. Việc chắc chắn sẽ đến thì dùng たら. Ví dụ: {１０|じゅう}{時|じ}に なったら、{出|で}かけましょう.',
@@ -518,8 +518,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mặc dù ~ (〜のに)',
-        en: 'Even though ~ (〜のに)'
+        vi: 'Mặc dù ~ mà ~',
+        en: 'Even though ~, ~'
       },
       explanation: {
         vi: 'A のに、B: A là thật, nhưng B lại trái với điều A khiến người ta chờ đợi. のに thường mang cảm xúc của người nói: tiếc, bực hoặc bất ngờ.\n- Động từ: thể thường ({約|やく}{束|そく}を した のに).\n- Tính từ い: thể thường ({高|たか}い のに, おいしくない のに).\n- Tính từ な: giữ な ({暇|ひま}な のに).\n- Danh từ: thêm な ({休|やす}みな のに), không thêm の.\nChỉ だ mới đổi thành な. Phủ định và quá khứ giữ nguyên ({休|やす}みじゃ ない のに, {休|やす}みだった のに).\nVế B không thể là lời nhờ, lời rủ, ý định hay mong muốn. Muốn nói những ý đó thì dùng が hoặc けど. Ví dụ: {雨|あめ}ですが、{出|で}かけましょう (trời mưa nhưng mình cứ đi nhé).\nKhi vế B đã rõ thì câu có thể dừng ở のに. Ví dụ: もう {１０|じゅう}{月|がつ}なのに (đã tháng 10 rồi mà).\nKhác với các mẫu dễ nhầm:\n- が / けど: chỉ nêu hai ý trái nhau, không có cảm xúc như のに.\n- ても (bài 25): dùng được cho việc mới giả sử, còn のに chỉ nói việc có thật. Ví dụ: あした {雨|あめ}が {降|ふ}っても、サッカーを します (mai dù có mưa tôi vẫn đá bóng). Câu này không dùng {降|ふ}るのに.\n- のに ở bài 42 ({花|はな}を {切|き}るのに {使|つか}います): là mẫu khác, chỉ mục đích.',

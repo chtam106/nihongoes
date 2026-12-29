@@ -649,8 +649,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nói ý kiến (〜と思います)',
-        en: 'Giving your opinion (〜と思います)'
+        vi: 'Nói ý kiến, phỏng đoán',
+        en: 'Opinions and guesses'
       },
       explanation: {
         vi: 'Thể thường (bài 20) + と{思|おも}います nói điều mình đoán hoặc ý kiến của mình.\n- Động từ, tính từ い: thêm thẳng と{思|おも}います, không thêm だ.\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Ý phủ định: chia phủ định ở vế trước と ({来|こ}ないと {思|おも}います), không phủ định {思|おも}います.\nCâu kết thúc bằng と{思|おも}います là ý của người nói, không dùng để kể người khác nghĩ gì. Kể ý của người khác thì dùng と{思|おも}って います.',
@@ -808,8 +808,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trích dẫn lời nói (〜と言います)',
-        en: 'Reporting what someone said (〜と言います)'
+        vi: 'Trích dẫn lời nói',
+        en: 'Reporting what someone said'
       },
       explanation: {
         vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います. Phần trích dẫn giữ thì của lúc nói: anh ấy bảo là sẽ đi thì nói {行|い}くと {言|い}いました, không đổi thành {行|い}った. Người nghe lời nói đó thì thêm に.',
@@ -923,8 +923,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Xác nhận và phỏng đoán (〜でしょう)',
-        en: 'Checking and guessing (〜でしょう)'
+        vi: 'Xác nhận, phỏng đoán',
+        en: 'Checking and guessing'
       },
       explanation: {
         vi: 'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng ～ですか, ～ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.',
@@ -1041,8 +1041,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Sự kiện ở địa điểm (N で 〜が あります)',
-        en: 'Events at a place (N で 〜が あります)'
+        vi: 'Sự kiện diễn ra ở đâu',
+        en: 'Where an event takes place'
       },
       explanation: {
         vi: 'Sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).',
@@ -1102,10 +1102,6 @@ export const n5Lesson21: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Tình huống (N で)',
-        en: 'The occasion (N で)'
-      },
       explanation: {
         vi: 'N で cho biết việc gì đó xảy ra trong tình huống hay dịp nào: trong cuộc họp, trong bài phát biểu, trong trận đấu.',
         en: 'N で tells you on what occasion something happens: at a meeting, in a speech, in a match.'
@@ -1185,8 +1181,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Gợi ý một ví dụ (N でも)',
-        en: 'Suggesting one example (N でも)'
+        vi: 'N hay gì đó',
+        en: 'N or something'
       },
       explanation: {
         vi: 'Khi mời, đề nghị hay nói điều mình muốn, N でも đưa N ra làm một ví dụ, không nhất thiết phải là N, giống "N hay gì đó". でも này đứng ngay sau danh từ, khác với でも (nhưng) đứng đầu câu.',
@@ -1275,8 +1271,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Phải làm (V-ないと)',
-        en: 'Have to (V-ないと)'
+        vi: 'Phải làm ~',
+        en: 'Have to ~'
       },
       explanation: {
         vi: 'Lấy thể ない rồi thêm と. Đây là cách nói tắt của V-ないと いけません, bỏ phần いけません. Nghĩa gần giống V-なければ なりません (bài 17), hay dùng khi nói chuyện, chẳng hạn để báo mình phải đi.',

@@ -547,10 +547,6 @@ export const n4Lesson27: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Động từ thể khả năng',
-        en: 'Potential verbs'
-      },
       explanation: {
         vi: 'Thể khả năng nghĩa là "làm được, có thể làm", cùng nghĩa với thể nguyên dạng + ことが できます (bài 18) nhưng gọn hơn và hay dùng hơn khi nói chuyện. Dùng khi một người có năng lực làm việc đó, hoặc khi hoàn cảnh cho phép.\nCách chia xem bảng bên dưới. Chia xong, động từ này đổi dạng như nhóm II ({書|か}ける, {書|か}けない, {書|か}けて).\n- を đổi thành が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます).\n- Các trợ từ khác giữ nguyên ({友|とも}{達|だち}に {会|あ}えます). を chỉ nơi đi qua (bài 23) cũng giữ nguyên ({空|そら}を {飛|と}べます).\n- わかります tự nó đã nghĩa là "hiểu được" nên không nói わかれます.\nいただけませんか ở bài 26 chính là thể khả năng của いただきます.',
         en: 'The potential form means "can do, to be able to do". It means the same as the dictionary form + ことが できます (Lesson 18), but it is shorter and more common in conversation. Use it when someone has the ability to do something, or when the situation allows it.\nSee the table below for how to make it. The new verb then conjugates like a Group 2 verb ({書|か}ける, {書|か}けない, {書|か}けて).\n- を becomes が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます).\n- Other particles stay the same ({友|とも}{達|だち}に {会|あ}えます). The を that marks a place you pass through (Lesson 23) also stays ({空|そら}を {飛|と}べます).\n- わかります already includes the idea of "can understand", so わかれます is not used.\nいただけませんか in Lesson 26 is in fact the potential form of いただきます.'
@@ -820,8 +816,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhìn/nghe thấy tự nhiên (見えます/聞こえます)',
-        en: 'Seeing and hearing without trying (見えます/聞こえます)'
+        vi: 'Tự nhìn thấy, nghe thấy',
+        en: 'Seeing and hearing without trying'
       },
       explanation: {
         vi: '{見|み}えます và {聞|き}こえます dùng khi cảnh hay âm thanh tự lọt vào mắt, vào tai, mình không cần cố. {見|み}られます và {聞|き}けます là thể khả năng của {見|み}ます, {聞|き}きます: mình muốn xem, muốn nghe và có điều kiện để làm việc đó. Thứ nhìn thấy, nghe thấy đi với が.',
@@ -935,8 +931,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Xong, mới có (できます)',
-        en: 'Being finished, newly appearing (できます)'
+        vi: 'Mới có, làm xong',
+        en: 'Newly made, finished'
       },
       explanation: {
         vi: 'Ngoài nghĩa "có thể", できます còn dùng khi một thứ mới xuất hiện (cửa hàng, con đường, tòa nhà mới xây xong) hoặc khi làm xong một thứ (bữa ăn, đồ giặt). Thứ mới có hoặc làm xong đi với が, nơi chốn đi với に.',
@@ -1033,8 +1029,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Chỉ ~ (しか + phủ định)',
-        en: 'Only ~ (しか + negative)'
+        vi: 'Chỉ ~, ý ít',
+        en: 'Only ~ (and that is little)'
       },
       explanation: {
         vi: 'しか đi với động từ phủ định nhưng cả câu nghĩa là "chỉ ~", kèm cảm giác là ít, không đủ. だけ (bài 11) thì động từ vẫn khẳng định và chỉ nêu giới hạn, không có ý chê ít. Ví dụ: ローマ{字|じ}だけ {書|か}けます.\nしか thay chỗ が và を, còn với các trợ từ khác thì đứng sau (にしか, でしか).',

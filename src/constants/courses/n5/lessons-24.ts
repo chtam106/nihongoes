@@ -394,8 +394,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Ai đó cho tôi (N に N を くれます)',
-        en: 'Someone gives me something (N に N を くれます)'
+        vi: 'Người khác cho tôi',
+        en: 'Someone gives me something'
       },
       explanation: {
         vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo ai cho và ai nhận:\n- くれます: người khác cho tôi hoặc cho người nhà tôi.\n- あげます: tôi cho người khác, kể cả người nhà tôi ({私|わたし}は {妹|いもうと}に お{菓|か}{子|し}を あげました), hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます. Ví dụ: {私|わたし}は {母|はは}に {時計|とけい}を もらいました (mẹ tặng tôi chiếc đồng hồ).',
@@ -470,8 +470,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Làm giúp ai (V-て あげます)',
-        en: 'Doing something for someone (V-て あげます)'
+        vi: 'Làm giúp ai',
+        en: 'Doing something for someone'
       },
       explanation: {
         vi: 'A は B に (hoặc を, の) V-て あげます: A làm V giúp B. Người làm là chủ đề. Khi người được giúp là tôi thì không dùng mẫu này mà dùng V-て くれます (điểm 4). Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nDùng mẫu này khi nói với người trên thì dễ bị hiểu là kể công. Khi đó nên dùng 〜ましょうか.',
@@ -539,8 +539,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Được ai làm giúp (V-て もらいます)',
-        en: 'Having someone do something for you (V-て もらいます)'
+        vi: 'Được ai làm giúp',
+        en: 'Having someone do something for you'
       },
       explanation: {
         vi: 'A は B に V-て もらいます: A được B làm V giúp, hoặc A nhờ B làm V. Người thật sự làm V là B, đi với に. A là người được giúp, làm chủ đề. Khi A là tôi thì {私|わたし}は thường được lược đi.',
@@ -621,8 +621,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Ai đó giúp tôi (V-て くれます)',
-        en: 'Someone does something for me (V-て くれます)'
+        vi: 'Ai đó làm giúp tôi',
+        en: 'Someone does something for me'
       },
       explanation: {
         vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が (hoặc は khi đang nói về người đó), người nhận là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi.\nTrợ từ chỉ người được giúp giữ như câu không có くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (cho tôi xem ảnh).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (dẫn tôi ra ga).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (giúp tôi chuyển nhà).',

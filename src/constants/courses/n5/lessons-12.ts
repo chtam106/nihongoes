@@ -1288,8 +1288,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tính từ い + の (cái to, cái đỏ, ...)',
-        en: 'い-adjective + の (the big one, the red one, ...)'
+        vi: 'の thay cho danh từ',
+        en: 'の in place of a noun'
       },
       explanation: {
         vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Giống の trong {私|わたし}のです (cái của tôi) ở bài 2. Với tính từ な thì giữ な: きれいなの (cái đẹp).',

@@ -459,8 +459,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Để, để không (ように chỉ mục đích)',
-        en: 'So that, so as not to (ように for purpose)'
+        vi: 'Để ~, để không ~',
+        en: 'So that ~, so as not to ~'
       },
       explanation: {
         vi: 'V1 ように、V2: làm V2 để đạt được điều nêu ở V1. V1 là việc mình không tự quyết định được bằng ý muốn:\n- Thể từ điển của động từ khả năng (bài 27), わかります, {見|み}えます, {聞|き}こえます, なります, ...\n- Thể ない, khi muốn nói "để không ~".\nKhác với V-ます に {行|い}きます (bài 13): mẫu đó nói đi đâu để làm một việc mình chủ động làm.',
@@ -535,8 +535,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trở nên làm được, bắt đầu có thói quen (ようになります)',
-        en: 'Coming to be able to do, starting a new habit (ようになります)'
+        vi: 'Trở nên làm được',
+        en: 'Coming to be able to'
       },
       explanation: {
         vi: 'Thể từ điển + ように なります nói về sự thay đổi:\n- Với động từ khả năng, わかります, {見|み}えます, ...: trước đây không làm được, nay làm được.\n- Với động từ khác: có một thói quen mới mà trước đây không có.\nMuốn nói "không còn ~ nữa" thì dùng ～なく なりました ({食|た}べない → {食|た}べなく なりました).\nTính từ và danh từ thì dùng ～く / ～に なります (bài 19).',
@@ -658,8 +658,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cố gắng làm, cố gắng không làm (ようにします)',
-        en: 'Try to do, try not to do (ようにします)'
+        vi: 'Cố gắng làm, không làm',
+        en: 'Trying to do, trying not to do'
       },
       explanation: {
         vi: 'Thể từ điển hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- ～ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- ～ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn ～て ください / ～ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với ように なります ở điểm trên: します là mình cố gắng, なります là kết quả đã thay đổi.',
@@ -747,8 +747,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Tính từ bổ nghĩa cho động từ (～く / ～に)',
-        en: 'Adjectives that describe verbs (～く / ～に)'
+        vi: 'Tính từ bổ nghĩa động từ',
+        en: 'Adjectives describing verbs'
       },
       explanation: {
         vi: 'Khi tính từ đứng trước động từ (hoặc một tính từ khác) để nói làm việc đó như thế nào, tính từ đổi đuôi:\n- Tính từ い: đổi い cuối thành く ({早|はや}い → {早|はや}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({上手|じょうず}に).\nCách đổi đuôi giống ～く / ～に なります (bài 19), nhưng ở đây động từ nào cũng đi sau được.',

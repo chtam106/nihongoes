@@ -528,8 +528,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhận xét về một việc (〜のは + tính từ)',
-        en: 'Commenting on an activity (〜のは + adjective)'
+        vi: 'Nhận xét về một việc',
+        en: 'Commenting on an activity'
       },
       explanation: {
         vi: 'の biến một cụm động từ thành danh từ ("việc ..."), nên cụm đó gắn được trợ từ và đứng ở chỗ của danh từ. Trước の không dùng thể ます.\nThể nguyên dạng + のは + tính từ dùng để nhận xét về một việc. Tính từ hay gặp: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです chỉ nói chung là quần vợt thú vị. テニスを {見|み}るのは おもしろいです nói rõ là việc xem quần vợt thú vị.\nの ở đây gần nghĩa với こと (bài 25), khi trò chuyện hay dùng の hơn. Riêng 〜ことが できます, 〜ことが あります và {趣|しゅ}{味|み}は 〜ことです thì phải dùng こと.',
@@ -610,8 +610,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thích, giỏi, nhanh ở việc gì (〜のが + tính từ)',
-        en: 'Liking, being good at or being fast at something (〜のが + adjective)'
+        vi: 'Thích, giỏi, nhanh ở việc gì',
+        en: 'Liking, being good at or being fast at something'
       },
       explanation: {
         vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた}, {速|はや}い, {遅|おそ}い.\nỞ bài 9, trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです). Khi nói giỏi, kém, nhanh, chậm thì dùng の, không thay bằng こと ({歩|ある}くのが {速|はや}いです).',
@@ -692,8 +692,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Quên làm việc gì (〜のを 忘れました)',
-        en: 'Forgetting to do something (〜のを 忘れました)'
+        vi: 'Quên làm việc gì',
+        en: 'Forgetting to do something'
       },
       explanation: {
         vi: 'Thể nguyên dạng + のを {忘|わす}れました nói rõ mình quên làm việc gì. {鍵|かぎ}を {忘|わす}れました là quên chìa khóa, còn {鍵|かぎ}を {掛|か}けるのを {忘|わす}れました là quên khóa cửa.\nTrước の dùng thể nguyên dạng, không dùng thể た, dù chuyện đã qua.',
@@ -782,8 +782,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Anh/Chị có biết...? (〜のを 知っていますか)',
-        en: 'Do you know that...? (〜のを 知っていますか)'
+        vi: 'Hỏi có biết việc gì không',
+        en: 'Asking whether someone knows'
       },
       explanation: {
         vi: 'Thể thường + のを {知|し}っていますか hỏi người nghe có biết một sự việc không. Trước の dùng được cả việc đã xảy ra ({生|う}まれたの) và việc sắp xảy ra ({結|けっ}{婚|こん}するの). Tính từ な thì giữ な, danh từ thì thêm な (あした {休|やす}みなのを {知|し}って いますか). Chủ ngữ của sự việc đó dùng が, không dùng は: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.',
@@ -874,8 +874,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhấn mạnh danh từ (〜のは + danh từ)',
-        en: 'Stressing a noun (〜のは + noun)'
+        vi: 'Nhấn mạnh danh từ',
+        en: 'Stressing a noun'
       },
       explanation: {
         vi: 'Thể thường + のは N です nhấn mạnh N: nói trước điều người nghe đã biết, rồi mới nêu điều muốn cho biết hoặc muốn hỏi. Hay dùng để hỏi đúng một điều, hoặc để sửa lại điều người kia vừa nói.\nỞ điểm 1, sau のは là tính từ. Ở đây, sau のは là danh từ hoặc từ để hỏi.\n- Động từ: thể thường ({生|う}まれたのは)\n- Tính từ い: giữ nguyên ({欲|ほ}しいのは)\n- Tính từ な: giữ な ({大|たい}{切|せつ}なのは)\n- Danh từ: thêm な ({休|やす}みなのは)\nChủ ngữ đứng trước のは dùng が, không dùng は. Ở mẫu này không thay の bằng こと được.',

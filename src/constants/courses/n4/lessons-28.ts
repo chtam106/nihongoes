@@ -594,10 +594,6 @@ export const n4Lesson28: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Trợ từ sau とき',
-        en: 'Particles after とき'
-      },
       explanation: {
         vi: 'とき (bài 23) là danh từ nên thêm trợ từ được như mọi danh từ. ときは lấy lúc đó làm chủ đề ("những lúc ... thì"). ときや kể ra vài thời điểm ("những lúc ... hay lúc ...").',
         en: 'とき (Lesson 23) is a noun, so it can take particles like any other noun. ときは makes that time the topic ("when ..., I ..."). ときや lists a few such times ("when ... or when ...").'
@@ -688,8 +684,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vừa ... vừa ... (V-ながら)',
-        en: 'Doing two things at once (V-ながら)'
+        vi: 'Vừa ~ vừa ~',
+        en: 'Doing two things at once'
       },
       explanation: {
         vi: 'Bỏ ます của V1 rồi thêm ながら ({見|み}ます → {見|み}ながら): cùng một người vừa làm V1 vừa làm V2. V2 đứng cuối câu là hành động chính, và cũng cho biết thì của câu. V-ながら còn dùng cho hai việc cùng kéo dài trong một thời gian dài ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).\nThể て (bài 16) kể xong việc này đến việc kia, ～たり (bài 19) kể vài việc làm ví dụ, còn ながら là hai việc cùng lúc. ながら ở đây chỉ nối hai hành động. Khi tả người hay vật "vừa rẻ vừa ngon" thì dùng ～し (điểm 4).',
@@ -818,10 +814,6 @@ export const n4Lesson28: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thói quen (〜ています)',
-        en: 'Habits (〜ています)'
-      },
       explanation: {
         vi: 'Bài 14 dùng V-て います cho việc đang làm ngay lúc này, bài 15 cho trạng thái và nghề nghiệp. V-て います còn dùng cho việc lặp đi lặp lại thành thói quen. Nhìn từ chỉ thời gian để phân biệt: đi với {今|いま} là đang làm, đi với {毎|まい}{朝|あさ}, いつも, たいてい là thói quen. Nói {毎|まい}{朝|あさ} {走|はし}ります cũng đúng, còn V-て います nhấn mạnh thói quen đó đang được duy trì. Thói quen trong quá khứ dùng V-て いました.',
         en: 'Lesson 14 used V-て います for what is happening right now, and Lesson 15 for states and jobs. V-て います is also used for something you do again and again as a habit. The time word tells you which one it is: with {今|いま} the action is going on now, and with {毎|まい}{朝|あさ}, いつも or たいてい it is a habit. {毎|まい}{朝|あさ} {走|はし}ります is also correct, but V-て います stresses that you are keeping the habit up. For a habit in the past, use V-て いました.'
@@ -938,8 +930,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Liệt kê đặc điểm/lý do (〜し〜し)',
-        en: 'Listing qualities or reasons (〜し〜し)'
+        vi: 'Kể nhiều đặc điểm, lý do',
+        en: 'Giving several traits or reasons'
       },
       explanation: {
         vi: 'Dùng し để kể ra các đặc điểm của cùng một người, một vật, hoặc các lý do cho ý phía sau, thường từ hai trở lên. Các ý phải cùng chiều: cùng khen, cùng chê, hoặc cùng là lý do dẫn tới một kết quả. Nghĩa là "vừa ... vừa ..., lại còn ..." nên が và を thường đổi thành も. Có thể thêm それに trước ý cuối.\n- Động từ: thể thường (できるし).\n- Tính từ い: giữ nguyên ({安|やす}いし).\n- Tính từ な: thêm だ ({親|しん}{切|せつ}だし).\n- Danh từ: thêm だ ({休|やす}みだし).\nPhủ định và quá khứ giữ thể thường ({休|やす}みじゃ ないし, {休|やす}みだったし). Chỉ dùng một し cũng được, khi đó ngầm ý còn lý do khác. Khi nêu lý do, có thể bỏ lửng phần kết quả (……し), hoặc kết lý do cuối bằng から (～ですから, ～ますから).\n～くて, ～で (bài 16) chỉ nối các ý lại, còn し có ý "không chỉ vậy, còn nữa". から (bài 9) nêu một lý do, còn し kể nhiều lý do.',
@@ -1074,8 +1066,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vì thế (それで)',
-        en: "That's why (それで)"
+        vi: 'Vì thế, thế nên',
+        en: "That's why, so"
       },
       explanation: {
         vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên". Đừng nhầm với それに ("hơn nữa", thêm một ý) và それから ("sau đó" ở bài 6, "rồi còn" ở bài 17). Sau それで không nhờ, rủ hay ra lệnh. Khi đó dùng から hoặc ですから. ですから (bài 17) cũng nghĩa là "vì vậy" và cũng đứng đầu câu sau, nhưng sau ですから nhờ, rủ được. Ví dụ: {時|じ}{間|かん}が ありません。ですから、{急|いそ}いで ください (Không có thời gian. Vì vậy hãy nhanh lên). Khi nghe lý do rồi hiểu ra, nói それで ～んですね ("thảo nào ...").',

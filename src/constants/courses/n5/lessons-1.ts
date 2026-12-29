@@ -1553,8 +1553,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'N1 là N2 (câu khẳng định với です)',
-        en: 'N1 is N2 (statements with です)'
+        vi: 'N1 là N2',
+        en: 'N1 is N2'
       },
       explanation: {
         vi: 'は (đọc là "wa") đánh dấu chủ đề. です kết thúc câu lịch sự, tương đương "là".',
@@ -1621,8 +1621,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'N1 không phải là N2 (phủ định)',
-        en: 'N1 is not N2 (negative)'
+        vi: 'N1 không phải là N2',
+        en: 'N1 is not N2'
       },
       explanation: {
         vi: 'Thay です bằng じゃありません hoặc ではありません để phủ định. Hai cách cùng nghĩa, nhưng ではありません trang trọng hơn, dùng khi phát biểu và trong văn viết. は trong ではありません đọc là "wa".',
@@ -1884,8 +1884,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'の (nói người thuộc công ty, trường học nào)',
-        en: 'の (which company or school someone belongs to)'
+        vi: 'Thuộc công ty, trường nào',
+        en: 'Belonging to a company or school'
       },
       explanation: {
         vi: 'の nối hai danh từ, danh từ chính đứng sau. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết người ở danh từ sau thuộc nơi nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Khi có nêu tên công ty thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.',
@@ -1966,8 +1966,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi "ai" (だれ / どなた)',
-        en: 'Asking "who" (だれ / どなた)'
+        vi: 'Hỏi ai',
+        en: 'Asking who'
       },
       explanation: {
         vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの{方|かた}.',
@@ -2102,8 +2102,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi tuổi ({何|なん}{歳|さい} / おいくつ)',
-        en: 'Asking someone’s age ({何|なん}{歳|さい} / おいくつ)'
+        vi: 'Hỏi tuổi',
+        en: 'Asking someone’s age'
       },
 
       explanation: {

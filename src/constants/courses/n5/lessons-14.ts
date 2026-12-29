@@ -668,8 +668,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhờ hoặc bảo ai làm gì (〜てください)',
-        en: 'Asking or telling someone to do something (〜てください)'
+        vi: 'Nhờ, bảo ai làm gì',
+        en: 'Asking or telling someone to do something'
       },
       explanation: {
         vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng すみませんが. Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).',
@@ -789,8 +789,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đang làm gì (〜ています)',
-        en: 'Doing something right now (〜ています)'
+        vi: 'Đang làm gì',
+        en: 'Doing something right now'
       },
       explanation: {
         vi: 'V-て います diễn tả hành động đang xảy ra. {食|た}べます là "thường ăn" hoặc "sẽ ăn", còn ngay lúc này thì phải nói {食|た}べて います (đang ăn).\n- Phủ định: 〜て いません (hiện không ~).\n- Quá khứ: 〜て いました (lúc đó đang ~).\nCũng dùng cho mưa, tuyết đang rơi: {雨|あめ}が {降|ふ}って います.',
@@ -925,8 +925,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đề nghị làm giúp (〜ましょうか)',
-        en: 'Offering to help (〜ましょうか)'
+        vi: 'Đề nghị làm giúp',
+        en: 'Offering to help'
       },
       explanation: {
         vi: 'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- V-ましょう: chúng ta cùng làm.\n- V-ませんか: mời bạn cùng làm với tôi.',
@@ -1039,8 +1039,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Điều đang thấy hoặc vừa nhận ra (N が V)',
-        en: 'Something you see or have just noticed (N が V)'
+        vi: 'Điều đang thấy, vừa nhận ra',
+        en: 'What you see or have just noticed'
       },
       explanation: {
         vi: 'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は. Ví dụ: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. Trả lời câu hỏi về người đó cũng dùng は. Ví dụ: いいえ、ミラーさんは いません.',
@@ -1111,8 +1111,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mở đầu lịch sự (すみませんが)',
-        en: 'Opening politely (すみませんが)'
+        vi: 'Mở lời lịch sự',
+        en: 'Opening politely'
       },
       explanation: {
         vi: 'すみませんが và {失|しつ}{礼|れい}ですが đều dùng để mở lời lịch sự, が ở đây không mang nghĩa "nhưng".\n- すみませんが: trước khi nhờ ai làm gì.\n- {失|しつ}{礼|れい}ですが: trước khi hỏi chuyện riêng như tên, tuổi.',

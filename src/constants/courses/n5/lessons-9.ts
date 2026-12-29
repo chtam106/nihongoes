@@ -716,8 +716,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trợ từ が với một số động từ và tính từ',
-        en: 'が with certain verbs and adjectives'
+        vi: 'Tân ngữ đi với が',
+        en: 'Objects that take が'
       },
       explanation: {
         vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ. Còn が nghĩa là "nhưng" ở bài 8 thì đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上手|じょうず}です, vì nghe như khoe (phủ định thì được).',
@@ -837,10 +837,6 @@ export const n5Lesson9: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thích loại ~ nào?',
-        en: 'What kind of ~ do you like?'
-      },
       explanation: {
         vi: 'Hỏi bằng どんな + danh từ + が {好|す}きですか.',
         en: 'Ask with どんな + noun + が {好|す}きですか.'
@@ -1159,8 +1155,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi tại sao (どうして)',
-        en: 'Asking why (どうして)'
+        vi: 'Hỏi tại sao',
+        en: 'Asking why'
       },
       explanation: {
         vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì ～ませんか chỉ để hỏi "tại sao không ...?", không phải lời mời.',

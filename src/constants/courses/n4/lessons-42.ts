@@ -518,8 +518,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mục đích (〜ために)',
-        en: 'Purpose (〜ために)'
+        vi: 'Mục đích: để ~',
+        en: 'Purpose: in order to ~'
       },
       explanation: {
         vi: 'V thể nguyên dạng hoặc N の ＋ ために nói mục đích: "để ~".\nN の ために còn có nghĩa "vì N, cho N", tức là vì lợi ích của N: {家|か}{族|ぞく}の ために (vì gia đình).\nKhác với ように (bài 36):\n- Trước ために là việc mình chủ ý làm: {店|みせ}を {持|も}つ ために (để mở cửa hàng, đó là mục tiêu mình đặt ra).\n- Trước ように là điều mình không tự quyết được, nên hay dùng thể khả năng hoặc thể ない: {店|みせ}が {持|も}てる ように (để có được cửa hàng, mình mong đến lúc đó).\nなります dùng được với cả hai: {弁|べん}{護|ご}{士|し}に なる ために (để trở thành luật sư), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (để giỏi tiếng Nhật).',
@@ -647,8 +647,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Công dụng hoặc phù hợp (〜のに / N に)',
-        en: 'Use or suitability (〜のに / N に)'
+        vi: 'Công dụng, tiện cho việc gì',
+        en: 'What something is good for'
       },
       explanation: {
         vi: 'V thể nguyên dạng の hoặc N, rồi thêm に. Mẫu này nói một vật dùng để làm gì, tốt hay tiện cho việc gì, hoặc một việc tốn bao nhiêu thời gian, tiền bạc.\nHay đi với: {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます, {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nKhác với ために: ために nói mình làm một việc để đạt mục đích gì, còn mẫu này nói về công dụng, sự tiện lợi hoặc thời gian, tiền bạc phải bỏ ra.',
@@ -793,8 +793,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhấn mạnh số lượng (は / も)',
-        en: 'Stressing an amount (は / も)'
+        vi: 'Ít nhất / tới tận',
+        en: 'At least / as many as'
       },
       explanation: {
         vi: 'Thêm は hoặc も ngay sau số lượng:\n- は nghĩa là "ít nhất": {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}します (để dành ít nhất một nửa).\n- も nghĩa là "tới tận", người nói thấy như vậy là nhiều: {半|はん}{分|ぶん}も {貯|ちょ}{金|きん}します (để dành tới tận một nửa).',
@@ -880,8 +880,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Do ai làm ra (〜によって)',
-        en: 'Who made it (〜によって)'
+        vi: 'Do ai làm ra',
+        en: 'Who made it'
       },
       explanation: {
         vi: 'Khi câu bị động nói về việc sáng tác, phát minh, phát hiện ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), người làm ra đi với によって, không dùng に như ở bài 37.',

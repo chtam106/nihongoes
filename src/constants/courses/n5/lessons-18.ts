@@ -499,10 +499,6 @@ export const n5Lesson18: Lesson<Bilingual> = {
           }
         }
       ],
-      title: {
-        vi: 'Thể nguyên dạng',
-        en: 'Dictionary form'
-      },
       explanation: {
         vi: 'Thể nguyên dạng là dạng dùng để tra từ điển. Khi nói thân mật với bạn bè, người nhà thì dùng thể này thay cho ます. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は ～ことです và {前|まえ}に.',
         en: 'The dictionary form is the form you look up in a dictionary. In casual speech with friends and family, it takes the place of ます. In this lesson it is used in the patterns ことが できます, {趣|しゅ}{味|み}は ～ことです and {前|まえ}に.'
@@ -584,8 +580,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nói khả năng (～ことができます)',
-        en: 'Saying what you can do (～ことができます)'
+        vi: 'Nói khả năng',
+        en: 'Saying what you can do'
       },
       explanation: {
         vi: 'できます nghĩa là biết làm, hoặc làm được vì hoàn cảnh cho phép.\n- Danh từ (ngôn ngữ, môn thể thao, kỹ năng): N が できます. Động từ dạng danh từ + します thì bỏ します là ra danh từ: {運|うん}{転|てん}します → {運|うん}{転|てん}が できます.\n- Động từ: thể nguyên dạng + ことが できます. こと nghĩa là "việc", đặt sau động từ để biến nó thành danh từ ({読|よ}む こと: việc đọc), vì が phải đứng sau danh từ. Tân ngữ của động từ vẫn giữ を ({漢|かん}{字|じ}を {読|よ}む ことが できます).',
@@ -916,8 +912,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Khó mà (なかなか)',
-        en: 'Not easily (なかなか)'
+        vi: 'Mãi mà không ~',
+        en: "Just can't ~"
       },
       explanation: {
         vi: 'なかなか đi với động từ phủ định: việc khó làm được, hoặc chờ mãi mà không xảy ra.\n{日|に}{本|ほん}では: thêm は sau で để đưa nơi chốn lên làm chủ đề, nghĩa là "ở Nhật thì".',
