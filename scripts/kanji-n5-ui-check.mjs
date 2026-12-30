@@ -416,12 +416,16 @@ function measure() {
     }
   }
 
-  // A link inside a sentence is as tall as its line; everything else is pressed with a thumb.
+  // A link or a word inside a sentence is as tall as its line; everything else is pressed with a
+  // thumb.
   if (innerWidth < 600) {
     for (const control of main.querySelectorAll('section button, section [role=button]')) {
       const { width, height } = box(control);
 
-      if (visible(control) && Math.min(width, height) < 40) {
+      const inSentence =
+        getComputedStyle(control).display.startsWith('inline') && control.closest('[lang=ja]');
+
+      if (visible(control) && !inSentence && Math.min(width, height) < 40) {
         const label = control.getAttribute('aria-label') ?? words(control);
         add('touch', control, `${label} (${Math.round(width)}x${Math.round(height)}px)`);
       }

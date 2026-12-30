@@ -1,5 +1,6 @@
 import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
+import { shuffle } from '@/utils/shuffle.ts';
 import type { RubySegment } from '@/types/course.ts';
 
 export const PARTICLES = [
@@ -94,7 +95,7 @@ export type ParticleQuestion<T = string> = {
   level: ParticleLevel;
 };
 
-/** Short rule shown after each answer, and in the guide. */
+/** Short rule of the guide, also shown under a missed question. Kanji in ruby markup (`{春|はる}`). */
 export const PARTICLE_USES: Record<ParticleUse, { particle: Particle; rule: Bilingual }> = {
   topic: {
     particle: 'は',
@@ -302,22 +303,22 @@ export const PARTICLE_USES: Record<ParticleUse, { particle: Particle; rule: Bili
   niBecome: {
     particle: 'に',
     rule: {
-      vi: 'Danh từ + に + なる: trở thành, đến lúc (医者に なる, 春に なる).',
-      en: 'A noun + に + なる: become, or turn into (医者に なる, 春に なる).'
+      vi: 'Danh từ + に + なる: trở thành, đến lúc ({医|い}{者|しゃ}に なる, {春|はる}に なる).',
+      en: 'A noun + に + なる: become, or turn into ({医|い}{者|しゃ}に なる, {春|はる}に なる).'
     }
   },
   toQuote: {
     particle: 'と',
     rule: {
-      vi: 'と + 思う / 言う: dẫn lại điều mình nghĩ hoặc người khác nói.',
-      en: 'と + 思う / 言う: quotes what you think or what someone said.'
+      vi: 'と + {思|おも}う / {言|い}う: dẫn lại điều mình nghĩ hoặc người khác nói.',
+      en: 'と + {思|おも}う / {言|い}う: quotes what you think or what someone said.'
     }
   },
   gaIntransitive: {
     particle: 'が',
     rule: {
-      vi: 'Tự động từ (開く, 閉まる, つく…): vật tự thay đổi đi với が. Tha động từ (開ける…) mới đi với を.',
-      en: 'Intransitive verbs (開く, 閉まる, つく…): the thing that changes takes が. Transitive ones (開ける…) take を.'
+      vi: 'Tự động từ ({開|あ}く, {閉|し}まる, つく…): vật tự thay đổi đi với が. Tha động từ ({開|あ}ける…) mới đi với を.',
+      en: 'Intransitive verbs ({開|あ}く, {閉|し}まる, つく…): the thing that changes takes が. Transitive ones ({開|あ}ける…) take を.'
     }
   },
   niPassive: {
@@ -344,7 +345,7 @@ export const PARTICLE_USES: Record<ParticleUse, { particle: Particle; rule: Bili
   madeniDeadline: {
     particle: 'までに',
     rule: {
-      vi: 'までに: hạn chót, xong trước lúc đó. まで thì là làm liên tục cho đến lúc đó.',
+      vi: 'までに: hạn chót, chậm nhất là lúc đó phải xong. まで thì là làm liên tục cho đến lúc đó.',
       en: 'までに: a deadline, done by then. まで means doing it all the way until then.'
     }
   },
@@ -389,7 +390,8 @@ const RUBY_MARK = /(\{[^}]+\}|[㐀-鿿々])\[([^\]]+)\]/gu;
 
 /**
  * Parse `図[と]書[しょ]館[かん]で` into text plus furigana. A kanji followed by
- * `[reading]` gets that reading; `{今日}[きょう]` reads a whole word at once.
+ * `[reading]` gets that reading; `{今日}[きょう]` reads a whole word at once, and so does a number
+ * with an irregular reading (`{９時}[くじ]`, `japanese-punctuation.md`).
  */
 export function rubyText(source: string): RubyText {
   const ruby: RubySegment[] = [];
@@ -431,9 +433,12 @@ function q(
   };
 }
 
-/** One blank per sentence. Distractors leave out any particle that would also be right. */
+/**
+ * One blank per sentence. Distractors leave out any particle that would also be right, and any that
+ * makes another correct sentence (母が花をあげました): the translation alone should not decide.
+ */
 export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
-  q('wa-student', '私[わたし]', 'は', ' 学[がく]生[せい]です。', ['が', 'を', 'の'], 'topic', {
+  q('wa-student', '私[わたし]', 'は', ' 学[がく]生[せい]です。', ['を', 'に', 'で'], 'topic', {
     vi: 'Tôi là sinh viên.',
     en: 'I am a student.'
   }),
@@ -441,7 +446,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     vi: 'Hôm nay nóng nhỉ.',
     en: "It's hot today, isn't it?"
   }),
-  q('wa-this', 'これ', 'は', ' 私[わたし]の 本[ほん]です。', ['を', 'で', 'に'], 'topic', {
+  q('wa-this', 'これ', 'は', ' 私[わたし]の 本[ほん]です。', ['を', 'へ', 'に'], 'topic', {
     vi: 'Đây là sách của tôi.',
     en: 'This is my book.'
   }),
@@ -454,7 +459,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '私[わたし]は 日[に]本[ほん]語[ご]',
     'が',
     ' 少[すこ]し わかります。',
-    ['を', 'で', 'に'],
+    ['を', 'へ', 'に'],
     'gaObject',
     {
       vi: 'Tôi hiểu một chút tiếng Nhật.',
@@ -466,7 +471,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '私[わたし]は 新[あたら]しい 車[くるま]',
     'が',
     ' ほしいです。',
-    ['を', 'に', 'で'],
+    ['を', 'へ', 'で'],
     'gaObject',
     {
       vi: 'Tôi muốn có một chiếc xe mới.',
@@ -477,7 +482,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     vi: 'Ở đằng kia có ngân hàng.',
     en: 'There is a bank over there.'
   }),
-  q('ga-who', '誰[だれ]', 'が', ' 来[き]ましたか。', ['は', 'を', 'に'], 'gaQuestion', {
+  q('ga-who', '誰[だれ]', 'が', ' 来[き]ましたか。', ['は', 'を', 'で'], 'gaQuestion', {
     vi: 'Ai đã đến vậy?',
     en: 'Who came?'
   }),
@@ -485,7 +490,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     vi: 'Tôi bị đau đầu.',
     en: 'I have a headache.'
   }),
-  q('wo-bread', '毎[まい]朝[あさ] パン', 'を', ' 食[た]べます。', ['が', 'に', 'で'], 'woObject', {
+  q('wo-bread', '毎[まい]朝[あさ] パン', 'を', ' 食[た]べます。', ['が', 'へ', 'に'], 'woObject', {
     vi: 'Sáng nào tôi cũng ăn bánh mì.',
     en: 'I eat bread every morning.'
   }),
@@ -494,7 +499,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '友[とも]達[だち]に 手[て]紙[がみ]',
     'を',
     ' 書[か]きます。',
-    ['が', 'に', 'で'],
+    ['が', 'へ', 'や'],
     'woObject',
     {
       vi: 'Tôi viết thư cho bạn.',
@@ -505,11 +510,11 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     vi: 'Tối nào tôi cũng xem tivi.',
     en: 'I watch TV every evening.'
   }),
-  q('wo-home', '７時[じ]に 家[うち]', 'を', ' 出[で]ます。', ['に', 'へ', 'が'], 'woLeave', {
+  q('wo-home', '{７時}[しちじ]に 家[うち]', 'を', ' 出[で]ます。', ['へ', 'が', 'と'], 'woLeave', {
     vi: 'Tôi ra khỏi nhà lúc 7 giờ.',
     en: 'I leave home at 7.'
   }),
-  q('wo-bridge', 'この 橋[はし]', 'を', ' 渡[わた]って ください。', ['に', 'で', 'が'], 'woLeave', {
+  q('wo-bridge', 'この 橋[はし]', 'を', ' 渡[わた]って ください。', ['に', 'が', 'と'], 'woLeave', {
     vi: 'Hãy đi qua cây cầu này.',
     en: 'Please cross this bridge.'
   }),
@@ -529,7 +534,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
       en: 'I play tennis on Sundays.'
     }
   ),
-  q('ni-mother', '母[はは]', 'に', ' 花[はな]を あげました。', ['を', 'が', 'で'], 'niTarget', {
+  q('ni-mother', '母[はは]', 'に', ' 花[はな]を あげました。', ['を', 'で', 'や'], 'niTarget', {
     vi: 'Tôi đã tặng hoa cho mẹ.',
     en: 'I gave my mother flowers.'
   }),
@@ -538,7 +543,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '友[とも]達[だち]',
     'に',
     ' 電[でん]話[わ]を かけます。',
-    ['を', 'が', 'で'],
+    ['を', 'で', 'や'],
     'niTarget',
     {
       vi: 'Tôi gọi điện cho bạn.',
@@ -550,7 +555,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '友[とも]達[だち]',
     'に',
     ' 本[ほん]を もらいました。',
-    ['を', 'が', 'で'],
+    ['を', 'で', 'へ'],
     'niReceive',
     {
       vi: 'Tôi đã nhận được sách từ bạn.',
@@ -598,7 +603,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     'デパートへ 買[か]い物[もの]',
     'に',
     ' 行[い]きます。',
-    ['を', 'で', 'が'],
+    ['を', 'が', 'と'],
     'niPurpose',
     {
       vi: 'Tôi đến trung tâm thương mại để mua sắm.',
@@ -610,7 +615,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '図[と]書[しょ]館[かん]',
     'で',
     ' 勉[べん]強[きょう]します。',
-    ['に', 'を', 'が'],
+    ['に', 'へ', 'が'],
     'dePlace',
     {
       vi: 'Tôi học ở thư viện.',
@@ -629,7 +634,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
       en: 'I have dinner at a restaurant.'
     }
   ),
-  q('de-bus', 'バス', 'で', ' 学[がっ]校[こう]へ 行[い]きます。', ['に', 'を', 'が'], 'deMeans', {
+  q('de-bus', 'バス', 'で', ' 学[がっ]校[こう]へ 行[い]きます。', ['に', 'を', 'へ'], 'deMeans', {
     vi: 'Tôi đi học bằng xe buýt.',
     en: 'I go to school by bus.'
   }),
@@ -662,17 +667,25 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '{果物}[くだもの]',
     'で',
     ' 何[なに]が 一[いち]番[ばん] 好[す]きですか。',
-    ['に', 'を', 'と'],
+    ['に', 'を', 'へ'],
     'deScope',
     {
       vi: 'Trong các loại hoa quả, bạn thích loại nào nhất?',
       en: 'Which fruit do you like best?'
     }
   ),
-  q('de-apples', 'りんごは ３つ', 'で', ' ３００円[えん]です。', ['に', 'を', 'が'], 'deTotal', {
-    vi: 'Táo 3 quả 300 yên.',
-    en: 'Apples are 300 yen for three.'
-  }),
+  q(
+    'de-apples',
+    'りんごは {３}[みっ]つ',
+    'で',
+    ' ３００円[えん]です。',
+    ['に', 'を', 'へ'],
+    'deTotal',
+    {
+      vi: 'Táo 3 quả 300 yên.',
+      en: 'Apples are 300 yen for three.'
+    }
+  ),
   q(
     'he-kyoto',
     'あした 京[きょう]都[と]',
@@ -702,14 +715,14 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '友[とも]達[だち]',
     'と',
     ' 映[えい]画[が]を 見[み]ます。',
-    ['に', 'を', 'が'],
+    ['に', 'を', 'へ'],
     'toWith',
     {
       vi: 'Tôi xem phim với bạn.',
       en: 'I watch a movie with a friend.'
     }
   ),
-  q('to-eggs', 'パン', 'と', ' 卵[たまご]を 買[か]います。', ['に', 'で', 'が'], 'toAnd', {
+  q('to-eggs', 'パン', 'と', ' 卵[たまご]を 買[か]います。', ['へ', 'を', 'が'], 'toAnd', {
     vi: 'Tôi mua bánh mì và trứng.',
     en: 'I buy bread and eggs.'
   }),
@@ -718,7 +731,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '机[つくえ]の 上[うえ]に 本[ほん]',
     'や',
     ' ノートが あります。',
-    ['を', 'で', 'に'],
+    ['を', 'で', 'へ'],
     'yaList',
     {
       vi: 'Trên bàn có sách, vở, v.v.',
@@ -753,13 +766,13 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     vi: 'Đây là ô của tôi.',
     en: 'This is my umbrella.'
   }),
-  q('no-book', 'それは 日[に]本[ほん]語[ご]', 'の', ' 本[ほん]です。', ['に', 'で', 'を'], 'noOf', {
+  q('no-book', 'それは 日[に]本[ほん]語[ご]', 'の', ' 本[ほん]です。', ['に', 'へ', 'を'], 'noOf', {
     vi: 'Đó là sách tiếng Nhật.',
     en: 'That is a Japanese-language book.'
   }),
   q(
     'kara-bank',
-    '銀[ぎん]行[こう]は ９時[じ]',
+    '銀[ぎん]行[こう]は {９時}[くじ]',
     'から',
     ' ３時[じ]までです。',
     ['まで', 'に', 'で'],
@@ -771,7 +784,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
   ),
   q(
     'made-bank',
-    '銀[ぎん]行[こう]は ９時[じ]から ３時[じ]',
+    '銀[ぎん]行[こう]は {９時}[くじ]から ３時[じ]',
     'まで',
     'です。',
     ['から', 'に', 'で'],
@@ -802,7 +815,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '時[じ]間[かん]が ありません',
     'から',
     '、タクシーで 行[い]きます。',
-    ['を', 'に', 'で'],
+    ['を', 'に', 'へ'],
     'karaBecause',
     {
       vi: 'Vì không có thời gian nên tôi đi taxi.',
@@ -904,7 +917,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '先[せん]生[せい]',
     'に',
     ' 褒[ほ]められました。',
-    ['が', 'を', 'で'],
+    ['へ', 'で', 'しか'],
     'niPassive',
     {
       vi: 'Tôi được thầy giáo khen.',
@@ -917,7 +930,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     'となりの 人[ひと]',
     'に',
     ' 足[あし]を 踏[ふ]まれました。',
-    ['が', 'を', 'で'],
+    ['を', 'で', 'へ'],
     'niPassive',
     {
       vi: 'Tôi bị người bên cạnh giẫm vào chân.',
@@ -930,7 +943,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '母[はは]は 子[こ]ども',
     'に',
     ' 野[や]菜[さい]を 食[た]べさせます。',
-    ['が', 'を', 'で'],
+    ['を', 'で', 'しか'],
     'niCausative',
     {
       vi: 'Mẹ bắt con ăn rau.',
@@ -956,10 +969,10 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '金[きん]曜[よう]日[び]',
     'までに',
     ' レポートを 出[だ]して ください。',
-    ['まで', 'から', 'で'],
+    ['まで', 'で', 'を'],
     'madeniDeadline',
     {
-      vi: 'Hãy nộp báo cáo trước thứ sáu.',
+      vi: 'Hãy nộp báo cáo chậm nhất là thứ sáu.',
       en: 'Please hand in the report by Friday.'
     },
     'n4'
@@ -1018,7 +1031,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
   ),
   q(
     'ni-twice',
-    '１週[しゅう]間[かん]',
+    '{１週}[いっしゅう]間[かん]',
     'に',
     ' ２回[かい] プールへ 行[い]きます。',
     ['と', 'を', 'が'],
@@ -1052,17 +1065,6 @@ export function particleQuestionsFor(filter: ParticleLevelFilter): ParticleQuest
 }
 
 export type ParticleRoundQuestion<T = string> = ParticleQuestion<T> & { options: Particle[] };
-
-function shuffle<T>(items: readonly T[]): T[] {
-  const copy = [...items];
-
-  for (let index = copy.length - 1; index > 0; index -= 1) {
-    const other = Math.floor(Math.random() * (index + 1));
-    [copy[index], copy[other]] = [copy[other], copy[index]];
-  }
-
-  return copy;
-}
 
 /**
  * A round goes through every question of the level once, in random order, with

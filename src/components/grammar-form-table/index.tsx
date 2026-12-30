@@ -1,6 +1,7 @@
 'use client';
 
 import { Box, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import type { GrammarFormCell, GrammarFormTable } from '@/types/course.ts';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import { SENTENCE_VOICE } from '@/constants/voicevox.ts';
@@ -60,7 +61,7 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
               mb: 0.5
             }}
           >
-            {table.title}
+            <RubyProse text={table.title} />
           </Typography>
           {table.summary && (
             <Typography variant="body1" color="text.secondary" sx={{ mb: 0.5 }}>
@@ -104,7 +105,7 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
                       ]}
                     >
                       <Typography variant="body1" component="span" color="text.secondary">
-                        {label}
+                        <RubyProse text={label} />
                       </Typography>
                     </Box>
                   )
@@ -123,7 +124,7 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
                 >
                   <Box component="th" scope="row" sx={[CELL_SX, { textAlign: 'left' }]}>
                     <Typography variant="body1" component="span" color="text.secondary">
-                      {row.label}
+                      <RubyProse text={row.label} />
                     </Typography>
                   </Box>
                   <Box component="td" sx={CELL_SX}>

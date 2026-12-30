@@ -54,6 +54,7 @@ import { ReviewPoolSizeSelect } from '@/features/flashcards/review-pool-size-sel
 import { ReviewKindIcon } from '@/features/flashcards/review-kind-icon.tsx';
 import { END_CARD_SX, ReviewSession } from '@/features/flashcards/review-session.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
+import type { CourseCardNeed } from '@/features/flashcards/use-course-cards.ts';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -132,6 +133,12 @@ function EmptyReviewList({ kind, chart = false, onAction }: EmptyReviewListProps
   );
 }
 
+/** The part of the course each page shows; the other pages have their cards already. */
+const COURSE_CARDS_OF: Partial<Record<ReviewKind, CourseCardNeed>> = {
+  vocab: 'words',
+  grammar: 'grammar'
+};
+
 type DailyReviewProps = {
   kind: ReviewKind;
 };
@@ -209,13 +216,14 @@ export function ReviewPage({ kind, defaults, extraCards, kanjiGlosses }: ReviewP
 function DailyReview({ kind }: DailyReviewProps) {
   const { t } = useTranslation();
   const { collections } = useFlashcardCollections();
-  const resolveCards = useFlashcardResolver();
+  const { resolveCards, cardsReady } = useFlashcardResolver(COURSE_CARDS_OF[kind] ?? 'none');
   const { store, addAll, removeAll } = useFlashcardReviews();
   // Until `CardIdMigration` has moved old ids, their cards would look unresolved and be removed.
   const moving = Object.keys(store.cards).some(
     (id) => reviewKindOf(id) === kind && isOldCardId(id)
   );
-  const ready = useClientReady() && !moving;
+  // The same for the cards of the course, until their data is here.
+  const ready = useClientReady() && !moving && cardsReady;
   const [sharedFront, setSharedFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     DEFAULT_COLLECTION_FRONT,

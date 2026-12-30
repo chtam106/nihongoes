@@ -6,6 +6,7 @@ import { AppRouterCacheProvider } from '@mui/material-nextjs/v16-appRouter';
 import { Providers } from '@/components/providers';
 import { SITE_NAME, SITE_URL } from '@/constants/site.ts';
 import type { Locale } from '@/i18n/locale.ts';
+import { EARLY_SCRIPT } from './early-script.ts';
 import '@/index.css';
 
 export const rootMetadata: Metadata = {
@@ -35,7 +36,7 @@ export const rootMetadata: Metadata = {
 };
 
 export const rootViewport: Viewport = {
-  themeColor: '#faf7f0'
+  themeColor: '#ffffff'
 };
 
 type RootShellProps = {
@@ -46,8 +47,10 @@ type RootShellProps = {
 /** The document itself, with nothing but the font preload and the style cache. */
 export function RootShell({ locale, children }: RootShellProps) {
   return (
-    <html lang={locale}>
+    // The script in the head sets `data-*` of the reader's settings on this element.
+    <html lang={locale} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: EARLY_SCRIPT }} />
         <link
           rel="preload"
           href="/fonts/noto-sans-latin.woff2"

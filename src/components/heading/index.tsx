@@ -1,3 +1,4 @@
+import { RubyProse } from '@/components/ruby-prose';
 import { Typography, type TypographyProps } from '@mui/material';
 import type { SxProps, Theme } from '@mui/material/styles';
 
@@ -54,7 +55,8 @@ export type HeadingProps = Omit<TypographyProps, 'variant'> & {
   scale?: HeadingScale;
 };
 
-export function Heading({ scale, sx, component, ...props }: HeadingProps) {
+export function Heading({ scale, sx, component, children, ...props }: HeadingProps) {
+  const content = typeof children === 'string' ? <RubyProse text={children} /> : children;
   const inferredScale =
     typeof component === 'string' && component in SCALE_FROM_COMPONENT
       ? SCALE_FROM_COMPONENT[component as SemanticHeading]
@@ -71,9 +73,15 @@ export function Heading({ scale, sx, component, ...props }: HeadingProps) {
         variant={HEADING_VARIANT[resolvedScale]}
         sx={mergedSx}
         {...props}
-      />
+      >
+        {content}
+      </Typography>
     );
   }
 
-  return <Typography variant={HEADING_VARIANT[resolvedScale]} sx={mergedSx} {...props} />;
+  return (
+    <Typography variant={HEADING_VARIANT[resolvedScale]} sx={mergedSx} {...props}>
+      {content}
+    </Typography>
+  );
 }

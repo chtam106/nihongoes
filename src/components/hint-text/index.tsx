@@ -1,3 +1,4 @@
+import { RubyProse } from '@/components/ruby-prose';
 import type { ReactNode } from 'react';
 import type { SxProps, Theme } from '@mui/material';
 import { Typography } from '@mui/material';
@@ -23,7 +24,7 @@ export function HintText({ children, sx }: HintTextProps) {
         ...sxOverrides
       ]}
     >
-      {children}
+      {typeof children === 'string' ? <RubyProse text={children} /> : children}
     </Typography>
   );
 }

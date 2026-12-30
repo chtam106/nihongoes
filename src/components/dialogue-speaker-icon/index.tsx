@@ -1,3 +1,4 @@
+import { hasJapanese } from '@/utils/japanese-text.tsx';
 import RecordVoiceOverOutlinedIcon from '@mui/icons-material/RecordVoiceOverOutlined';
 import { Box } from '@mui/material';
 
@@ -25,6 +26,7 @@ export function SpeakerIconColumn({ color, label }: SpeakerIconColumnProps) {
       {/* `titleAccess`, not `aria-label`: an icon without it is `aria-hidden`, which hid the name. */}
       <RecordVoiceOverOutlinedIcon
         titleAccess={label}
+        lang={label && hasJapanese(label) ? 'ja' : undefined}
         sx={{
           color,
           fontSize: '1.125rem',

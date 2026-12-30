@@ -198,8 +198,8 @@ export const seo = {
         en: 'Japanese Particle Quiz'
       },
       description: {
-        vi: 'Điền は, が, を, に, で, へ và các trợ từ N5 khác, có giải thích ngắn cho từng câu.',
-        en: 'Fill in は, が, を, に, で, へ and other N5 particles, with a short note on each answer.'
+        vi: 'Điền は, が, を, に, で, へ và các trợ từ N5, N4 khác. Câu nào chọn sai sẽ có giải thích ngắn.',
+        en: 'Fill in は, が, を, に, で, へ and other N5 and N4 particles. Each question you miss gets a short explanation.'
       }
     }
   },

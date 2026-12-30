@@ -78,7 +78,8 @@ export function AccountButton() {
         <IconButton
           onClick={(event) => setAnchorEl(event.currentTarget)}
           aria-label={signedIn ? t('account.menuLabel') : t('account.signIn')}
-          aria-haspopup="true"
+          aria-haspopup="dialog"
+          aria-expanded={Boolean(anchorEl)}
           color="primary"
           sx={hoverFillNoneSx}
         >
@@ -105,6 +106,12 @@ export function AccountButton() {
         open={Boolean(anchorEl)}
         anchorEl={anchorEl}
         onClose={close}
+        slotProps={{
+          paper: {
+            role: 'dialog',
+            'aria-label': signedIn ? t('account.menuLabel') : t('account.signIn')
+          }
+        }}
         anchorOrigin={{
           vertical: 'bottom',
           horizontal: 'right'

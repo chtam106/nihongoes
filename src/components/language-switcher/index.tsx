@@ -2,7 +2,6 @@
 
 import { Fragment, type MouseEvent } from 'react';
 import { Box, ButtonBase } from '@mui/material';
-import { LOCALE_COOKIE, LOCALE_COOKIE_MAX_AGE } from '@/constants/site.ts';
 import { pathInLocale, type Locale } from '@/i18n/locale.ts';
 import { useBarePathname, usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -22,10 +21,20 @@ const LANGUAGES: { locale: Locale; short: string; name: string }[] = [
   }
 ];
 
-/** Remembers the language and keeps the tab (`?tab=mine`) and the place, known only in the browser. */
-function rememberLocale(link: HTMLAnchorElement, path: string, locale: Locale) {
-  document.cookie = `${LOCALE_COOKIE}=${locale}; path=/; max-age=${LOCALE_COOKIE_MAX_AGE}; samesite=lax`;
+/**
+ * Opens the page in the other language, with its tab (`?tab=mine`) and place, known only in the
+ * browser. It takes the place of this page in the history: Back to an address of the old language
+ * would only be sent here again. The early script of the document has saved the choice.
+ */
+function openInLocale(event: MouseEvent<HTMLAnchorElement>, path: string, locale: Locale) {
+  const link = event.currentTarget;
+
   link.href = `${pathInLocale(path, locale)}${window.location.search}${window.location.hash}`;
+
+  if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    window.location.replace(link.href);
+  }
 }
 
 /**
@@ -71,6 +80,7 @@ export function LanguageSwitcher() {
               component="a"
               href={pathInLocale(path, locale)}
               hrefLang={locale}
+              data-locale={locale}
               lang={locale}
               aria-label={name}
               aria-current={selected ? 'true' : undefined}
@@ -78,7 +88,7 @@ export function LanguageSwitcher() {
                 if (selected) {
                   event.preventDefault();
                 } else {
-                  rememberLocale(event.currentTarget, path, locale);
+                  openInLocale(event, path, locale);
                 }
               }}
               sx={(theme) => ({
@@ -102,7 +112,7 @@ export function LanguageSwitcher() {
                 '&::after': {
                   content: '""',
                   position: 'absolute',
-                  inset: '-16px -4px'
+                  inset: '-16px -8px'
                 },
                 '&:hover': {
                   bgcolor: 'transparent',

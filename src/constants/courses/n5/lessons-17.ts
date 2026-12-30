@@ -457,8 +457,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Handing in a report'
       },
       summary: {
-        vi: 'Anh Miller hỏi trưởng phòng về hạn nộp báo cáo và việc làm thêm giờ.',
-        en: 'Mr. Miller asks his manager about a report deadline and working overtime.'
+        vi: 'Anh Miller hỏi tổ trưởng về hạn nộp báo cáo và việc làm thêm giờ.',
+        en: 'Mr. Miller asks his section chief about a report deadline and working overtime.'
       },
       speakers: [
         {

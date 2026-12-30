@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { Box } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import type { ListeningKind } from '@/types/listening.ts';
 
 type ListeningKindTagProps = {
@@ -33,7 +34,7 @@ export function ListeningKindTag({ kind, afterLesson }: ListeningKindTagProps) {
       }}
     >
       <Box component="span" sx={{ color: 'primary.main' }}>
-        {t(`kinds.${kind}`)}
+        <RubyProse text={t(`kinds.${kind}`)} />
       </Box>
       {afterLesson !== undefined && (
         <Box component="span" sx={{ color: 'text.secondary' }}>

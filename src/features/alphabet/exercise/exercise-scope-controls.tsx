@@ -70,7 +70,14 @@ export function ExerciseScopeControls({
             : {
                 xs: '1 / -1',
                 lg: 'span 2'
-              }
+              },
+          // Five labels side by side: tighter on a phone, so none breaks into two lines.
+          '& .MuiToggleButton-root': {
+            px: {
+              xs: 0.5,
+              sm: 1.5
+            }
+          }
         }}
       >
         {overviewScopeOptions.map((option) => (

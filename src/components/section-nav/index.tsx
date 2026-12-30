@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import KeyboardArrowUpIcon from '@mui/icons-material/KeyboardArrowUp';
 import FormatListBulletedOutlinedIcon from '@mui/icons-material/FormatListBulletedOutlined';
-import { Box, Backdrop, Stack, Typography } from '@mui/material';
+import { Box, Backdrop, GlobalStyles, Stack, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
@@ -241,6 +241,16 @@ export function SectionNav({ items }: SectionNavProps) {
 
   return (
     <Box className="no-print">
+      {/* On a phone the button rests over the end of the page: the footer ends above it. */}
+      <GlobalStyles
+        styles={(theme) => ({
+          [theme.breakpoints.down('md')]: {
+            footer: {
+              paddingBottom: `calc(${TAB_TOUCH_MIN_HEIGHT + 32}px + env(safe-area-inset-bottom)) !important`
+            }
+          }
+        })}
+      />
       <Backdrop
         open={open}
         onClick={closeMenu}

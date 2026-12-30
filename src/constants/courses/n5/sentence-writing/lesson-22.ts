@@ -118,6 +118,13 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
+        vi: 'Ừm... Tiền thuê nhà là 60.000 yên. (nói khi đang nghĩ, dùng えーと)',
+        en: 'Um... The rent is 60,000 yen. (said while thinking, use えーと)'
+      },
+      ja: 'えーと……。{家|や}{賃|ちん}は{６|ろく}{万|まん}{円|えん}です。'
+    },
+    {
+      prompt: {
         vi: 'Anh/Chị đang tìm căn hộ phải không ạ? (nhân viên hỏi khách rất lịch sự)',
         en: 'Are you looking for an apartment? (staff to a customer, very polite)'
       },

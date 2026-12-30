@@ -1,5 +1,6 @@
 'use client';
 
+import { RubyProse } from '@/components/ruby-prose';
 import { vocabFlashcardItem } from '@/constants/flashcards/card-item.ts';
 import { rubyPlain, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
@@ -182,7 +183,7 @@ function PhrasesSection({ level, lesson }: PhrasesSectionProps) {
               >
                 <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                 <Typography variant="body2" sx={{ mt: 0.5 }}>
-                  {phrase.meaning}
+                  <RubyProse text={phrase.meaning} />
                 </Typography>
                 <WordKanjiGlossList word={headword.kanji} />
               </SpeakableSurface>
@@ -624,7 +625,7 @@ function LessonPage({
               />
 
               <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-                {lesson.focus}
+                <RubyProse text={lesson.focus} />
               </Typography>
             </Box>
 

@@ -463,7 +463,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'So that ~, so as not to ~'
       },
       explanation: {
-        vi: 'V1 ように、V2: làm V2 để đạt được điều nêu ở V1. V1 là việc mình không tự quyết định được bằng ý muốn:\n- Thể từ điển của động từ khả năng (bài 27), わかります, {見|み}えます, {聞|き}こえます, なります, ...\n- Thể ない, khi muốn nói "để không ~".\nKhác với V-ます に {行|い}きます (bài 13): mẫu đó nói đi đâu để làm một việc mình chủ động làm.',
+        vi: 'V1 ように、V2: làm V2 để đạt được điều nêu ở V1. V1 là việc mình không tự quyết định được bằng ý muốn:\n- Thể nguyên dạng của động từ khả năng (bài 27), わかります, {見|み}えます, {聞|き}こえます, なります, ...\n- Thể ない, khi muốn nói "để không ~".\nKhác với V-ます に {行|い}きます (bài 13): mẫu đó nói đi đâu để làm một việc mình chủ động làm.',
         en: 'V1 ように、V2: do V2 so that V1 comes true. V1 is something you cannot decide just by wanting it:\n- The dictionary form of potential verbs (Lesson 27), わかります, {見|み}えます, {聞|き}こえます, なります, ...\n- The ない form, to say "so that ... not".\nIt differs from V-ます に {行|い}きます (Lesson 13), which says you go somewhere to do something you choose to do.'
       },
       examples: [
@@ -539,7 +539,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Coming to be able to'
       },
       explanation: {
-        vi: 'Thể từ điển + ように なります nói về sự thay đổi:\n- Với động từ khả năng, わかります, {見|み}えます, ...: trước đây không làm được, nay làm được.\n- Với động từ khác: có một thói quen mới mà trước đây không có.\nMuốn nói "không còn ~ nữa" thì dùng ～なく なりました ({食|た}べない → {食|た}べなく なりました).\nTính từ và danh từ thì dùng ～く / ～に なります (bài 19).',
+        vi: 'Thể nguyên dạng + ように なります nói về sự thay đổi:\n- Với động từ khả năng, わかります, {見|み}えます, ...: trước đây không làm được, nay làm được.\n- Với động từ khác: có một thói quen mới mà trước đây không có.\nMuốn nói "không còn ~ nữa" thì dùng ～なく なりました ({食|た}べない → {食|た}べなく なりました).\nTính từ và danh từ thì dùng ～く / ～に なります (bài 19).',
         en: 'Dictionary form + ように なります talks about a change:\n- With potential verbs, わかります, {見|み}えます, ...: you could not do it before, and now you can.\n- With other verbs: there is a new habit that was not there before.\nTo say "not ~ any more", use ～なく なりました ({食|た}べない → {食|た}べなく なりました).\nAdjectives and nouns take ～く / ～に なります (Lesson 19).'
       },
       examples: [
@@ -662,7 +662,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Trying to do, trying not to do'
       },
       explanation: {
-        vi: 'Thể từ điển hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- ～ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- ～ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn ～て ください / ～ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với ように なります ở điểm trên: します là mình cố gắng, なります là kết quả đã thay đổi.',
+        vi: 'Thể nguyên dạng hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- ～ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- ～ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn ～て ください / ～ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với ように なります ở điểm trên: します là mình cố gắng, なります là kết quả đã thay đổi.',
         en: 'Dictionary form or ない form + ように します: make an effort to do (or not to do) something.\n- ～ように して います: something you are trying to keep doing regularly, like a habit.\n- ～ように して ください: ask the listener to try to do (or avoid doing) something. It is softer and more polite than ～て ください / ～ないで ください. Do not use it for something you want done on the spot, like passing the salt.\nDo not mix it up with ように なります in the point above: します is your effort, なります is the change that results.'
       },
       examples: [

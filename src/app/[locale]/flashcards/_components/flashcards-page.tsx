@@ -36,16 +36,20 @@ import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { PageContainer } from '@/components/page-container';
-import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
+import type { ResolvableFlashcard } from '@/constants/flashcards/card-item.ts';
 import {
+  isClipCard,
   isDefaultCollectionId,
+  isEphemeralUntitled,
   MAX_NAME_LENGTH,
   type DefaultCollection,
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { groupDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
-import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
-import { useFlashcardResolver } from '@/features/flashcards/use-flashcard-resolver.ts';
+import {
+  FlashcardDefaultsProvider,
+  useFlashcardDefaults
+} from '@/features/flashcards/flashcard-defaults.tsx';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useRouter } from 'next/navigation';
@@ -146,7 +150,16 @@ function CollectionsGrid({
   onDelete
 }: CollectionsGridProps) {
   const { t } = useTranslation();
-  const resolveCards = useFlashcardResolver();
+  const { defaults, extraCards } = useFlashcardDefaults();
+  // The built-in collections hold every card there is, so counting needs no lesson.
+  const knownIds = useMemo(
+    () =>
+      new Set([
+        ...defaults.flatMap(({ cards }) => cards.map((card) => card.id)),
+        ...extraCards.map((card) => card.id)
+      ]),
+    [defaults, extraCards]
+  );
   const { store: reviews } = useFlashcardReviews();
 
   if (collections.length === 0) {
@@ -172,7 +185,9 @@ function CollectionsGrid({
       }}
     >
       {collections.map((collection) => {
-        const studyCards = studyFlashcards(collection.cards, resolveCards);
+        const studyCards = collection.cards.filter(
+          (card) => isClipCard(card) || knownIds.has(card.id)
+        );
         const count = studyCards.length;
         const inReview = studyCards.filter((card) => card.id in reviews.cards).length;
 
@@ -245,7 +260,8 @@ function CollectionsGrid({
               <CollectionMenu
                 collection={collection}
                 onRename={allowRename ? onRename : undefined}
-                onDelete={allowDelete ? onDelete : undefined}
+                // Nothing to delete: it is not saved, and would be back at once.
+                onDelete={allowDelete && !isEphemeralUntitled(collection) ? onDelete : undefined}
               />
             )}
           </Paper>
@@ -655,7 +671,7 @@ function FlashcardsView({ tabFromUrl }: FlashcardsViewProps) {
         </DialogTitle>
         <DialogCloseButton onClick={() => setDeleteOpen(false)} />
         <DialogContent>
-          <Typography variant="body1">
+          <Typography variant="body1" sx={{ overflowWrap: 'anywhere' }}>
             {t('flashcards.deleteBody', { name: pendingDelete?.name ?? '' })}
           </Typography>
         </DialogContent>

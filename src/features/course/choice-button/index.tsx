@@ -6,7 +6,7 @@ import { pink } from '@mui/material/colors';
 import { alpha } from '@mui/material/styles';
 import { QUIZ_CORRECT_COLOR } from '@/constants/quiz.ts';
 import { quizChoiceSx } from '@/theme/quiz-choice.ts';
-import { hasTextSelection } from '@/utils/text-selection.ts';
+import { endsTextSelection } from '@/utils/text-selection.ts';
 
 type ChoiceState = 'default' | 'correct' | 'wrong';
 
@@ -73,7 +73,7 @@ export function ChoiceButton({
       }}
       onClick={(event) => {
         // A drag that highlights the answer text should not also submit it.
-        if (hasTextSelection(event.currentTarget)) {
+        if (endsTextSelection(event)) {
           event.preventDefault();
           return;
         }

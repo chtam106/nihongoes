@@ -487,21 +487,24 @@ export function sanitizeReviewCard(value: unknown): ReviewCard | null {
     return null;
   }
 
+  // A damaged day far ahead would hide the card for good.
+  const due = Math.min(card.due, dayNumber() + MAX_INTERVAL);
+
   return {
-    due: card.due,
+    due,
     interval: Math.min(card.interval, MAX_INTERVAL),
     ease: clampEase(card.ease),
     reps: card.reps,
     lapses: card.lapses,
     last: card.last,
-    ...(isWholeNumber(card.planned, 0) && card.planned < card.due ? { planned: card.planned } : {}),
+    ...(isWholeNumber(card.planned, 0) && card.planned < due ? { planned: card.planned } : {}),
     // Stores from before `missed` was saved: a card graded "again" came back a day
     // or more after its last review; a card only added is due the day it was added.
     ...(card.missed === false ? { missed: false } : {}),
     ...(card.missed === true ||
     (card.missed === undefined &&
       card.interval === 0 &&
-      (isWholeNumber(card.planned, 0) ? card.planned : card.due) > card.last)
+      (isWholeNumber(card.planned, 0) ? card.planned : due) > card.last)
       ? { missed: true as const }
       : {}),
     ...(card.pulledOn === card.due ? { pulledOn: card.due } : {}),

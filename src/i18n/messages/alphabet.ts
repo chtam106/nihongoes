@@ -40,8 +40,8 @@ export const alphabet = {
     en: 'Practice hiragana and katakana'
   },
   hiraganaPageDescription: {
-    vi: 'Hiragana là nền tảng của chữ viết tiếng Nhật. 46 âm cơ bản (seion) dùng để viết trợ từ ngữ pháp, đuôi động từ và tính từ, cùng các từ thuần Nhật. Dấu hữu thanh (tenten và maru) và âm ghép yoon với ゃ/ゅ/ょ nhỏ mở rộng bộ này để bao trùm mọi âm tiếng Nhật.',
-    en: 'Hiragana is the foundation of written Japanese. Its 46 basic sounds (seion) spell grammar particles, verb and adjective endings, and native words. Voicing marks (tenten and maru) and the small ゃ/ゅ/ょ of yoon extend the same set to cover every Japanese sound.'
+    vi: 'Hiragana là nền tảng của chữ viết tiếng Nhật. 46 âm cơ bản (seion) dùng để viết trợ từ ngữ pháp, đuôi động từ và tính từ, cùng các từ thuần Nhật. Dấu tenten (âm hữu thanh), dấu maru (âm p) và âm ghép yoon với ゃ/ゅ/ょ nhỏ mở rộng bộ này để bao trùm mọi âm tiếng Nhật.',
+    en: 'Hiragana is the foundation of written Japanese. Its 46 basic sounds (seion) spell grammar particles, verb and adjective endings, and native words. The tenten mark (voiced sounds), the maru mark (p sounds) and the small ゃ/ゅ/ょ of yoon extend the same set to cover every Japanese sound.'
   },
   katakanaPageDescription: {
     vi: 'Katakana có đúng các âm như hiragana nhưng nét vuông và sắc hơn. Nó dùng cho từ ngoại lai, tên nước ngoài, từ tượng thanh, thuật ngữ khoa học và những từ cần nhấn mạnh. Học cùng hiragana giúp bạn đọc được biển hiệu, thực đơn và tên sản phẩm.',

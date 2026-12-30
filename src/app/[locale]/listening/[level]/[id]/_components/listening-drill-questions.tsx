@@ -1,11 +1,11 @@
 'use client';
 
-import { memo, useState } from 'react';
+import { Fragment, memo, useState } from 'react';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
 import { HintText } from '@/components/hint-text';
-import { MockChoice } from '@/components/mock-choice';
-import { MockPictureView } from '@/components/mock-picture';
+import { MockChoice, MockChoiceGroup } from '@/components/mock-choice';
+import { MockPictureChoice, PICTURE_CHOICES_SX } from '@/components/mock-picture';
 import { ChoiceButton } from '@/features/course/choice-button';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
@@ -20,6 +20,16 @@ function Ruby({ text }: RubyProps) {
   const parts = rubyTextParts(text);
 
   return <FuriganaText text={parts.text} ruby={parts.ruby} />;
+}
+
+/** The words under a picture: shown without their spaces, a narrow card still breaks at one. */
+function PictureWords({ text }: RubyProps) {
+  return text.split(' ').map((word, index) => (
+    <Fragment key={index}>
+      {index > 0 && <wbr />}
+      <Ruby text={word} />
+    </Fragment>
+  ));
 }
 
 type DrillQuestionProps = {
@@ -62,9 +72,9 @@ function DrillQuestion({
           </Box>
         )}
       </Typography>
-      <Box
-        role={example || showResults ? undefined : 'radiogroup'}
-        aria-label={label}
+      <MockChoiceGroup
+        label={label}
+        onSelect={example || showResults ? undefined : onPick}
         sx={{
           display: 'grid',
           gap: 1.5,
@@ -79,27 +89,15 @@ function DrillQuestion({
                   sm: 'repeat(2, minmax(0, 1fr))'
                 }
               : 'repeat(3, minmax(0, 1fr))',
-          // Picture choices start at the top, so the numbers of one row line up.
-          ...(pictures && {
-            '& > [role=button]': { alignItems: 'flex-start' },
-            '& > [role=button] > span': { width: '100%' }
-          })
+          ...(pictures && PICTURE_CHOICES_SX)
         }}
       >
         {question.choices.map((choice, index) => {
           const words = showWords ? <Ruby text={choice} /> : undefined;
           const content = pictures ? (
-            <Stack
-              spacing={0.5}
-              sx={{
-                alignItems: 'center',
-                width: '100%'
-              }}
-            >
-              <MockPictureView picture={pictures[index]} label={rubyTextParts(choice).text} />
-              {/* One box: each ruby piece would else be its own row of the stack. */}
-              {showResults && <Box sx={{ textAlign: 'center' }}>{words}</Box>}
-            </Stack>
+            <MockPictureChoice picture={pictures[index]} choice={choice}>
+              {showResults && <PictureWords text={choice} />}
+            </MockPictureChoice>
           ) : (
             words
           );
@@ -111,6 +109,7 @@ function DrillQuestion({
                 number={index + 1}
                 selected={index === (example ? question.answer : picked)}
                 readOnly={example}
+                tabStop={index === (picked ?? 0)}
                 onSelect={() => onPick?.(index)}
               >
                 {content}
@@ -127,7 +126,7 @@ function DrillQuestion({
             </ChoiceButton>
           );
         })}
-      </Box>
+      </MockChoiceGroup>
     </Box>
   );
 }
@@ -138,7 +137,9 @@ type ListeningDrillQuestionsProps = {
   /** The recording has played to its end. */
   finished: boolean;
   showResults: boolean;
-  onShowResults: (show: boolean) => void;
+  onShowResults: () => void;
+  /** Takes the exercise again from the start (the answers are cleared here). */
+  onRetake: () => void;
 };
 
 /**
@@ -151,7 +152,8 @@ export const ListeningDrillQuestions = memo(function ListeningDrillQuestions({
   questions,
   finished,
   showResults,
-  onShowResults
+  onShowResults,
+  onRetake
 }: ListeningDrillQuestionsProps) {
   const { t } = useTranslation();
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -219,7 +221,7 @@ export const ListeningDrillQuestions = memo(function ListeningDrillQuestions({
               variant="outlined"
               onClick={() => {
                 setAnswers({});
-                onShowResults(false);
+                onRetake();
               }}
             >
               {t('listening.retake')}
@@ -228,7 +230,7 @@ export const ListeningDrillQuestions = memo(function ListeningDrillQuestions({
         )}
         {!showResults && (
           <>
-            <Button variant="contained" disabled={!canShow} onClick={() => onShowResults(true)}>
+            <Button variant="contained" disabled={!canShow} onClick={onShowResults}>
               {t('listening.showResults')}
             </Button>
             {!canShow && <HintText>{t('listening.showResultsHint')}</HintText>}

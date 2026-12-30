@@ -69,20 +69,23 @@ function Cell({ cell, scope }: CellProps) {
 }
 
 type SummaryProps = {
+  titleComponent?: 'h3' | 'h4';
   table: SummaryTable;
   /** Widths of the columns in percent, for tables that share one shape; by default as wide as the text. */
   widths?: Readonly<Record<'xs' | 'sm', readonly number[]>>;
 };
 
 /** A small table that sums up the words of a page. */
-export function Summary({ table, widths }: SummaryProps) {
+export function Summary({ titleComponent, table, widths }: SummaryProps) {
   const furigana = table.rows.some((row) =>
     row.some((cell) => typeof cell !== 'string' && cell.ja.includes('{'))
   );
 
   return (
     <>
-      <WordGroupTitle sx={{ mt: 4 }}>{table.title}</WordGroupTitle>
+      <WordGroupTitle component={titleComponent} sx={{ mt: 4 }}>
+        {table.title}
+      </WordGroupTitle>
       <Box sx={{ overflowX: 'auto' }}>
         <Box
           component="table"

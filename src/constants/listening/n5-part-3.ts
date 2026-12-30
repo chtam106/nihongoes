@@ -16,7 +16,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
     },
     intro: {
       vi: 'Hoa vừa được nhận làm thêm ở quán cà phê Sakura. Chị Kimura ở quán để lại lời nhắn thoại dặn dò trước buổi làm đầu tiên.',
-      en: 'Hoa has just been taken on part-time at Café Sakura. Ms. Kimura from the café leaves her a voice message before her first shift.'
+      en: 'Hoa has just been taken on part-time at Café Sakura. Ms. Kimura from the cafe leaves her a voice message before her first shift.'
     },
     speakers: [
       {
@@ -48,7 +48,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{仕|し}{事|ごと}は {来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}からです。……あ、ちがいます。{月|げつ}{曜|よう}{日|び}は {店|みせ}が {休|やす}みですから、{火|か}{曜|よう}{日|び}からです。',
         translation: {
           vi: 'Em bắt đầu làm từ thứ hai tuần sau. ... À, không phải. Thứ hai quán nghỉ, nên là từ thứ ba.',
-          en: 'You start next Monday. ... Oh, sorry, that is wrong. The café is closed on Mondays, so you start on Tuesday.'
+          en: 'You start next Monday. ... Oh, sorry, that is wrong. The cafe is closed on Mondays, so you start on Tuesday.'
         }
       },
       {
@@ -56,7 +56,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{店|みせ}は {十|じゅう}{時|じ}に {開|あ}けますから、アルバイトの {人|ひと}は いつも {九|く}{時|じ}{半|はん}に {来|き}ます。',
         translation: {
           vi: 'Quán mở cửa lúc 10 giờ, nên người làm thêm lúc nào cũng đến lúc 9 giờ rưỡi.',
-          en: 'We open the café at ten, so the part-timers always come at half past nine.'
+          en: 'We open the cafe at ten, so the part-timers always come at half past nine.'
         }
       },
       {
@@ -64,7 +64,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: 'でも、{一|いち}{日|にち}{目|め}は {九|く}{時|じ}に {来|き}て ください。{店|みせ}の {中|なか}を {見|み}せてから、{仕|し}{事|ごと}を {教|おし}えます。',
         translation: {
           vi: 'Nhưng ngày đầu tiên em hãy đến lúc 9 giờ. Chị dẫn em xem bên trong quán rồi mới chỉ việc.',
-          en: 'But on your first day, please come at nine. I will show you around the café and then teach you the work.'
+          en: 'But on your first day, please come at nine. I will show you around the cafe and then teach you the work.'
         }
       },
       {
@@ -88,7 +88,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{昼|ひる}ごはんは {店|みせ}で {食|た}べる ことが できます。いつもは {八|はっ}{百|ぴゃく}{円|えん}ですが、アルバイトの {人|ひと}は {三|さん}{百|びゃく}{円|えん}です。',
         translation: {
           vi: 'Bữa trưa em có thể ăn ở quán. Bình thường là 800 yên, nhưng người làm thêm chỉ trả 300 yên.',
-          en: 'You can have lunch at the café. It is normally 800 yen, but for part-timers it is 300 yen.'
+          en: 'You can have lunch at the cafe. It is normally 800 yen, but for part-timers it is 300 yen.'
         }
       },
       {
@@ -104,7 +104,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{白|しろ}い シャツと エプロンは {店|みせ}に ありますから、{買|か}わなくても いいです。',
         translation: {
           vi: 'Áo sơ mi trắng và tạp dề thì quán có sẵn, em không cần mua.',
-          en: 'The white shirt and the apron are at the café, so you do not need to buy those.'
+          en: 'The white shirt and the apron are at the cafe, so you do not need to buy those.'
         }
       },
       {
@@ -120,7 +120,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{店|みせ}は {駅|えき}から {歩|ある}いて {五|ご}{分|ふん}です。{自|じ}{転|てん}{車|しゃ}で {来|き}ても いいです。{店|みせ}の うしろに {止|と}めて ください。',
         translation: {
           vi: 'Quán cách ga 5 phút đi bộ. Em đi xe đạp đến cũng được, dựng xe ở phía sau quán nhé.',
-          en: 'The café is a five-minute walk from the station. You may come by bicycle; please park it behind the café.'
+          en: 'The cafe is a five-minute walk from the station. You may come by bicycle; please park it behind the cafe.'
         }
       },
       {
@@ -128,7 +128,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: 'でも、{車|くるま}は だめです。{店|みせ}の {近|ちか}くに ちゅうしゃじょうが ありませんから。',
         translation: {
           vi: 'Nhưng ô tô thì không được, vì gần quán không có bãi đỗ xe.',
-          en: 'But not by car: there is no parking near the café.'
+          en: 'But not by car: there is no parking near the cafe.'
         }
       },
       {
@@ -136,7 +136,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: 'わからない ことが あったら、{店|みせ}に {電|でん}{話|わ}して ください。{店|みせ}の {電|でん}{話|わ}は {朝|あさ} {九|く}{時|じ}から {夜|よる} {八|はち}{時|じ}までです。',
         translation: {
           vi: 'Có gì chưa rõ thì em gọi điện đến quán nhé. Quán nghe điện thoại từ 9 giờ sáng đến 8 giờ tối.',
-          en: 'If there is anything you do not understand, please call the café. The phone is answered from nine in the morning to eight at night.'
+          en: 'If there is anything you do not understand, please call the cafe. The phone is answered from nine in the morning to eight at night.'
         }
       },
       {
@@ -1268,10 +1268,10 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
       },
       {
         speakerId: 'narrator',
-        ja: 'きのうの {朝|あさ}、とけいの おとが {聞|き}こえませんでした。',
+        ja: 'ある {朝|あさ}、とけいの おとが {聞|き}こえませんでした。',
         translation: {
-          vi: 'Sáng hôm qua, anh không nghe thấy tiếng đồng hồ.',
-          en: 'Yesterday morning, he could not hear the sound of the watch.'
+          vi: 'Một buổi sáng, anh không nghe thấy tiếng đồng hồ.',
+          en: 'One morning, he could not hear the sound of the watch.'
         }
       },
       {
@@ -1357,7 +1357,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         choices: [
           '{子|こ}どもの とき、おじいさんの いなかで',
           '{会|かい}{社|しゃ}{員|いん}に なった とき',
-          'きのう、とけいやで',
+          'しごとの あとで、とけいやで',
           '{次|つぎ}の {週|しゅう}{末|まつ}、いなかで'
         ],
         answer: 0

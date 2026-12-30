@@ -1,6 +1,7 @@
 'use client';
 
 import { Box, Stack, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import {
   hiraganaChartRows,
   hiraganaYoonChartRows,
@@ -166,7 +167,7 @@ export function CombinedChart() {
       >
         <ChartBlock heading={sectionLabels.seion}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {t('chart.seionIntro', { n: 'ん/ン' })}
+            <RubyProse text={t('chart.seionIntro', { n: 'ん/ン' })} />
           </Typography>
           <GojuonGrid
             rows={seionRows}
@@ -179,7 +180,7 @@ export function CombinedChart() {
 
         <ChartBlock heading={sectionLabels.voiced}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {getVoicedDescription(t, hiraganaChartRows)}
+            <RubyProse text={getVoicedDescription(t, hiraganaChartRows)} />
           </Typography>
           <GojuonGrid
             rows={voicedRows}
@@ -192,7 +193,7 @@ export function CombinedChart() {
 
         <ChartBlock heading={sectionLabels.yoon}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {getYoonDescription(t, hiraganaYoonChartRows)}
+            <RubyProse text={getYoonDescription(t, hiraganaYoonChartRows)} />
           </Typography>
           <GojuonGrid
             rows={yoonRows}

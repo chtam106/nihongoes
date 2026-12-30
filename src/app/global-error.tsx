@@ -2,7 +2,8 @@
 
 import { useEffect, type CSSProperties } from 'react';
 import * as Sentry from '@sentry/nextjs';
-import { splitLocale, type Locale } from '@/i18n/locale.ts';
+import { splitLocale } from '@/i18n/locale.ts';
+import { errorBoundary } from '@/i18n/messages/error-boundary.ts';
 
 type GlobalErrorProps = {
   error: Error & { digest?: string };
@@ -12,9 +13,9 @@ type GlobalErrorProps = {
 // This boundary replaces the whole document (the root layout crashed), so it
 // cannot use MUI/theme/i18n - the providers are gone, and reusing them risks the
 // fallback crashing for the same reason. So it is intentionally self-contained
-// with plain markup + inline styles that MIRROR the themed ErrorFallbackContent (default
-// MUI palette: primary #1976d2, error #d32f2f, text 0.87/0.6 alpha; uppercase
-// buttons; Noto Sans with a sans-serif fallback).
+// with plain markup + inline styles that MIRROR the themed ErrorFallbackContent (the Sakura
+// primary #D63A6F, error #d32f2f, text 0.87/0.6 alpha; Noto Sans with a sans-serif fallback).
+// Its texts are the messages of `errorBoundary`, read as plain data.
 const FONT_FAMILY =
   '"Noto Sans Variable", "Noto Sans", "Noto Sans JP Variable", "Noto Sans JP", sans-serif';
 
@@ -22,30 +23,15 @@ const containedButton: CSSProperties = {
   padding: '8px 22px',
   borderRadius: 4,
   border: 'none',
-  background: '#1976d2',
+  background: '#D63A6F',
   color: '#fff',
   fontFamily: 'inherit',
   fontSize: '1rem',
   fontWeight: 500,
   lineHeight: 1.75,
-  letterSpacing: '0.02857em',
-  textTransform: 'uppercase',
   cursor: 'pointer',
   boxShadow:
     '0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12)'
-};
-
-const TEXT: Record<Locale, { title: string; body: string; reload: string }> = {
-  en: {
-    title: 'Something went wrong',
-    body: 'An unexpected error occurred. Please reload the page to continue.',
-    reload: 'Reload page'
-  },
-  vi: {
-    title: 'Đã có lỗi xảy ra',
-    body: 'Trang gặp lỗi ngoài ý muốn. Vui lòng tải lại trang để tiếp tục.',
-    reload: 'Tải lại trang'
-  }
 };
 
 export default function GlobalError({ error }: GlobalErrorProps) {
@@ -54,7 +40,6 @@ export default function GlobalError({ error }: GlobalErrorProps) {
   }, [error]);
 
   const { locale } = splitLocale(typeof window === 'undefined' ? '/' : window.location.pathname);
-  const text = TEXT[locale];
 
   return (
     <html lang={locale}>
@@ -101,7 +86,7 @@ export default function GlobalError({ error }: GlobalErrorProps) {
                 margin: '0 0 8px'
               }}
             >
-              {text.title}
+              {errorBoundary.title[locale]}
             </h1>
             <p
               style={{
@@ -111,7 +96,7 @@ export default function GlobalError({ error }: GlobalErrorProps) {
                 color: 'rgba(0,0,0,0.6)'
               }}
             >
-              {text.body}
+              {errorBoundary.body[locale]}
             </p>
           </div>
 
@@ -125,7 +110,7 @@ export default function GlobalError({ error }: GlobalErrorProps) {
             }}
           >
             <button type="button" onClick={() => window.location.reload()} style={containedButton}>
-              {text.reload}
+              {errorBoundary.reload[locale]}
             </button>
           </div>
         </div>

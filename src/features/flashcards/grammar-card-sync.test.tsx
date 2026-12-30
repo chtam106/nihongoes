@@ -1,4 +1,6 @@
+import { getAllCourseLessons } from '@/constants/courses/index.ts';
 import { render, waitFor } from '@testing-library/react';
+import { NextIntlClientProvider } from 'next-intl';
 import { afterEach, expect, it, vi } from 'vitest';
 import { grammarCardIdsByPoint } from '@/constants/flashcards/catalog.ts';
 import {
@@ -31,7 +33,7 @@ const stored = () =>
   };
 
 it('moves grammar schedules saved by position, and leaves off a card the learner took off', async () => {
-  const points = grammarCardIdsByPoint();
+  const points = grammarCardIdsByPoint(getAllCourseLessons('vi'));
   const point = points.find((ids) => ids.length >= 3 && ids[0]?.startsWith('grammar:n5:5:'))!;
   const position = points
     .filter((ids) => ids[0]?.startsWith('grammar:n5:5:'))
@@ -59,10 +61,10 @@ it('moves grammar schedules saved by position, and leaves off a card the learner
   window.localStorage.setItem(GRAMMAR_CARDS_KNOWN_KEY, JSON.stringify([old, `${old}:1`]));
 
   render(
-    <>
+    <NextIntlClientProvider locale="vi" messages={{}}>
       <CardIdMigration />
       <GrammarCardSync />
-    </>
+    </NextIntlClientProvider>
   );
 
   await waitFor(() =>

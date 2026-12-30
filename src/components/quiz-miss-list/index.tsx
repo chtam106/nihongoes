@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import BookmarkAddOutlined from '@mui/icons-material/BookmarkAddOutlined';
 import { Box, Button, IconButton, Stack, Typography } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
@@ -32,7 +32,7 @@ export type QuizMiss = {
   id: string;
   prompt: QuizMissPart[];
   /** Gloss under the prompt, such as a translation or the cloze meaning. */
-  note?: string;
+  note?: ReactNode;
   answer: QuizMissChoice;
   /** Lesson word, kana, kanji, or radical this question studies. */
   card?: FlashcardCard;
@@ -64,11 +64,16 @@ type SaveMissButtonProps = {
   onSave: (card: FlashcardCard) => void;
 };
 
-function promptIsGlyph(parts: QuizMissPart[]): boolean {
-  const [part] = parts;
+/** The quizzes that ask one character. A word is never enlarged, even a one-kanji word (塾). */
+const GLYPH_CARD_TYPES: readonly FlashcardCard['type'][] = ['kana', 'kanji', 'radical'];
+
+function promptIsGlyph({ prompt, card }: QuizMiss): boolean {
+  const [part] = prompt;
 
   return (
-    parts.length === 1 &&
+    card !== undefined &&
+    GLYPH_CARD_TYPES.includes(card.type) &&
+    prompt.length === 1 &&
     Boolean(part?.japanese) &&
     !part?.blank &&
     [...(part?.text ?? '')].length === 1
@@ -244,7 +249,7 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
         }}
       >
         {misses.map((miss, missIndex) => {
-          const glyph = promptIsGlyph(miss.prompt);
+          const glyph = promptIsGlyph(miss);
           const canSave = Boolean(miss.card && onSave);
           const iconOnPrompt = canSave && promptIsJapanese(miss);
           const iconOnAnswer = canSave && !iconOnPrompt;
@@ -256,6 +261,8 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
               sx={{
                 display: 'grid',
                 gridTemplateColumns: 'auto 1fr',
+                // The number stands on the line of the prompt, with or without furigana.
+                alignItems: 'baseline',
                 columnGap: 1,
                 py: 1.5,
                 '&:first-of-type': { pt: 0 },
@@ -266,15 +273,26 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
                 }
               }}
             >
-              <Box component="span" aria-hidden sx={{ lineHeight: 1.5 }}>
+              <Box
+                component="span"
+                aria-hidden
+                sx={{
+                  lineHeight: 1.5,
+                  // Every row is as wide as the last number, so question 10 starts where the others do.
+                  minWidth: `${String(misses.length).length + 0.5}ch`,
+                  fontVariantNumeric: 'tabular-nums'
+                }}
+              >
                 {missIndex + 1}.
               </Box>
               <Box sx={{ minWidth: 0 }}>
                 <Box
                   sx={{
                     display: 'flex',
-                    alignItems: 'center',
-                    gap: 0.5
+                    alignItems: 'baseline',
+                    gap: 0.5,
+                    // On the baseline an icon stands too high beside 16px text.
+                    '& .MuiIconButton-root': { top: glyph ? 0 : 6 }
                   }}
                 >
                   {iconOnPrompt && miss.card && onSave && (

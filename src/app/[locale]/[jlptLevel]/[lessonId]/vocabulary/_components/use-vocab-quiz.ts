@@ -1,6 +1,5 @@
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useEffect, useRef, useState } from 'react';
-import type { CourseLevel, Lesson } from '@/constants/courses/index.ts';
+import type { CourseLessonRef, CourseLevel, Lesson } from '@/constants/courses/index.ts';
 import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import type { QuizSegmentResult } from '@/components/quiz-progress-bar';
 import type { QuizMiss } from '@/components/quiz-miss-list';
@@ -62,6 +61,7 @@ function fixedSession(questions: VocabQuestion[]): VocabSession {
 
 type UseVocabQuizOptions = {
   lesson: Lesson;
+  lessons: readonly CourseLessonRef[];
   level: CourseLevel;
 
   mode: VocabMode;
@@ -73,14 +73,14 @@ type UseVocabQuizOptions = {
 // the session in place (same as radical/kanji quizzes).
 export function useVocabQuiz({
   lesson,
+  lessons,
   level,
 
   mode,
   includeReference
 }: UseVocabQuizOptions) {
-  const locale = usePageLocale();
   const [initial] = useState(() => {
-    const session = createVocabSession(lesson, mode, level, locale, includeReference);
+    const session = createVocabSession(lesson, mode, level, lessons, includeReference);
 
     return {
       session,
@@ -137,7 +137,7 @@ export function useVocabQuiz({
   };
 
   const handleRetry = () =>
-    startRound(createVocabSession(lesson, mode, level, locale, includeReference));
+    startRound(createVocabSession(lesson, mode, level, lessons, includeReference));
   const handleRetryMisses = () => startRound(fixedSession(missed));
 
   useEffect(() => {

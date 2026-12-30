@@ -24,6 +24,7 @@ import {
 } from '@/constants/flashcards/srs.ts';
 import { notifyReviewAdded } from '@/features/flashcards/review-toast.tsx';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
+import { useToday } from '@/utils/use-today.ts';
 
 const NO_POOL_SIZES: ReviewPoolSizes = {};
 
@@ -44,7 +45,8 @@ export function useFlashcardReviews() {
     sanitizeReviewStore
   );
   const [poolSizes] = useReviewPoolSizes();
-  const today = dayNumber();
+  // Read here, so every page of the review list follows the day past midnight.
+  const today = useToday();
   const store = useMemo(
     () => packPools(savedStore, today, (kind) => poolSizes[kind] ?? 0, reviewKindOf),
     [savedStore, today, poolSizes]

@@ -81,6 +81,10 @@ export const nav = {
       en: 'Radicals'
     }
   },
+  skipToContent: {
+    vi: 'Đến nội dung chính',
+    en: 'Skip to content'
+  },
   collapse: {
     vi: 'Thu gọn {label}',
     en: 'Collapse {label}'

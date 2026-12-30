@@ -1,6 +1,7 @@
 'use client';
 
 import { Box, Paper, Stack, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import type { VerbMasuRow, VerbNaiRow } from '@/constants/courses/n5/reference/types.ts';
 import { Heading } from '@/components/heading';
 import { SpeakableTableText } from '@/components/speakable-table-text';
@@ -24,7 +25,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
 
   return (
     <Box id={id}>
-      <Heading scale="subsection" component="h4" sx={{ mb: 1.5 }}>
+      <Heading scale="card" component="h4" sx={{ mb: 1.5 }}>
         {t('course.referenceVerbMasuTableTitle')}
       </Heading>
       <Paper elevation={0} sx={[elevatedSurfaceSx, { overflowX: 'auto' }]}>
@@ -57,7 +58,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                   }}
                 >
                   <Typography variant="body1" component="span">
-                    {t(`course.${key}`)}
+                    <RubyProse text={t(`course.${key}`)} />
                   </Typography>
                 </Box>
               ))}
@@ -162,7 +163,7 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
 
   return (
     <Box id={id}>
-      <Heading scale="subsection" component="h4" sx={{ mb: 1.5 }}>
+      <Heading scale="card" component="h4" sx={{ mb: 1.5 }}>
         {t('course.referenceVerbNaiTableTitle')}
       </Heading>
       <Paper elevation={0} sx={[elevatedSurfaceSx, { overflowX: 'auto' }]}>
@@ -195,7 +196,7 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
                   }}
                 >
                   <Typography variant="body1" component="span">
-                    {t(`course.${key}`)}
+                    <RubyProse text={t(`course.${key}`)} />
                   </Typography>
                 </Box>
               ))}
@@ -248,7 +249,9 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
                       verticalAlign: 'top'
                     }}
                   >
-                    <Typography variant="body1">{row.meaning}</Typography>
+                    <Typography variant="body1">
+                      <RubyProse text={row.meaning} />
+                    </Typography>
                   </Box>
                   <Box
                     component="td"
@@ -284,7 +287,7 @@ export function VerbGroupSection({ groupId, group, masu, nai }: VerbGroupSection
 
   return (
     <Stack spacing={3}>
-      <Heading component="h4" sx={{ fontWeight: 600 }}>
+      <Heading scale="subsection" component="h3">
         {t(`course.referenceVerbGroup${group}`)}
       </Heading>
       <VerbMasuTable id={`${groupId}-masu`} rows={masu} />

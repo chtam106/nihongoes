@@ -605,7 +605,9 @@ function wrongDictionaryAnswers(verb: PracticeVerb, subgroup: VerbSubgroupId) {
       others.push('くう', 'きく');
     } else {
       const prefix = verb.dictionary.slice(0, -2);
-      traps.push(`${prefix}しる`, `${prefix}す`);
+      traps.push(`${prefix}しる`);
+      // する alone would leave a lone す, plainly wrong.
+      if (prefix) traps.push(`${prefix}す`);
       others.push(`${prefix}さる`, `${prefix}せる`);
     }
     return {
@@ -614,9 +616,10 @@ function wrongDictionaryAnswers(verb: PracticeVerb, subgroup: VerbSubgroupId) {
     };
   }
   if (subgroup === 'ichidan') {
-    // Treating a Group 2 verb as Group 1: みます → みむ, たべます → たぶ.
+    // Treating a Group 2 verb as Group 1: たべます → たぶ. A stem of one kana keeps it (みます → みむ),
+    // or the choice would be a lone む.
     const shifted = TO_U_ROW[masuStem.slice(-1)];
-    if (shifted) traps.push(`${masuStem.slice(0, -1)}${shifted}`);
+    if (shifted) traps.push(`${masuStem.length > 1 ? masuStem.slice(0, -1) : masuStem}${shifted}`);
     traps.push(`${masuStem}う`);
     others.push(...['く', 'す', 'む', 'ぶ'].map((ending) => `${masuStem}${ending}`));
     return {

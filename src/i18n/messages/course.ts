@@ -49,15 +49,15 @@ export const course = {
   },
   referenceVerbGroup1: {
     vi: 'Nhóm I (động từ u)',
-    en: 'Group I (u-verbs)'
+    en: 'Group 1 (u-verbs)'
   },
   referenceVerbGroup2: {
     vi: 'Nhóm II (động từ ru)',
-    en: 'Group II (ru-verbs)'
+    en: 'Group 2 (ru-verbs)'
   },
   referenceVerbGroup3: {
     vi: 'Nhóm III (bất quy tắc)',
-    en: 'Group III (irregular verbs)'
+    en: 'Group 3 (irregular verbs)'
   },
   referenceVerbMasuTableTitle: {
     vi: 'Thể lịch sự, thể て và nguyên thể',
@@ -396,12 +396,12 @@ export const course = {
     en: 'Check'
   },
   correct: {
-    vi: 'Correct',
+    vi: 'Đúng',
     en: 'Correct'
   },
   incorrect: {
-    vi: 'Incorrect',
-    en: 'Incorrect'
+    vi: 'Chưa đúng, thử lại',
+    en: 'Not quite, try again'
   },
   next: {
     vi: 'Tiếp theo',

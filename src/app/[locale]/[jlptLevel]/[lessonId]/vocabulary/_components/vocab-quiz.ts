@@ -1,12 +1,8 @@
-import type { Locale } from '@/i18n/locale.ts';
 import { withoutAnswer } from '@/utils/hidden-answer.ts';
 import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
-import {
-  courseLevelOf,
-  getAllCourseLessons,
-  referenceVocabItems
-} from '@/constants/courses/index.ts';
+import { courseLevelOf, referenceVocabItems } from '@/constants/courses/lesson-helpers.ts';
 import type {
+  CourseLessonRef,
   Lesson,
   CourseLevel,
   RubySegment,
@@ -331,11 +327,10 @@ export function createVocabSession(
 
   mode: VocabMode,
   level: CourseLevel,
-  locale: Locale,
+  lessons: readonly CourseLessonRef[],
   includeReference = false
 ): VocabSession {
   const entries = buildVocabEntries(lesson, includeReference);
-  const lessons = getAllCourseLessons(locale);
   const currentIndex = lessons.findIndex(
     (candidate) => candidate.level === level && candidate.lesson.id === lesson.id
   );

@@ -88,7 +88,7 @@ const BASE_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: 'cũng đọc là し, hoặc よ trong một số từ như よじ (4 giờ), よえん (4 yên). Khi ghép số lớn như 40, 400, 4.000 thì dùng よん',
-      en: 'also read し, or よ in some words such as よじ (4 o’clock) and よえん (4 yen). In larger numbers such as 40, 400 and 4,000, use よん'
+      en: "also read し, or よ in some words such as よじ (4 o'clock) and よえん (4 yen). In larger numbers such as 40, 400 and 4,000, use よん"
     }
   },
   {
@@ -516,7 +516,7 @@ const JOINED_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '2 x 10',
-      en: '2 × 10'
+      en: '2 x 10'
     }
   },
   {
@@ -536,7 +536,7 @@ const JOINED_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '2 x 10 + 5',
-      en: '2 × 10 + 5'
+      en: '2 x 10 + 5'
     }
   },
   {
@@ -556,7 +556,7 @@ const JOINED_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '9 x 10 + 9',
-      en: '9 × 10 + 9'
+      en: '9 x 10 + 9'
     }
   },
   {
@@ -660,7 +660,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '1 vạn + 2.000 + 500',
-      en: '1 × 10,000 + 2,000 + 500'
+      en: '1 x 10,000 + 2,000 + 500'
     }
   },
   {
@@ -680,7 +680,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '3 vạn + 8.000',
-      en: '3 × 10,000 + 8,000'
+      en: '3 x 10,000 + 8,000'
     }
   },
   {
@@ -700,7 +700,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '10 vạn',
-      en: '10 × 10,000'
+      en: '10 x 10,000'
     }
   },
   {
@@ -720,7 +720,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '12 vạn + 5.000 + 600 + 80',
-      en: '12 × 10,000 + 5,000 + 600 + 80'
+      en: '12 x 10,000 + 5,000 + 600 + 80'
     }
   },
   {
@@ -740,7 +740,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '100 vạn',
-      en: '100 × 10,000'
+      en: '100 x 10,000'
     }
   },
   {
@@ -760,7 +760,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '1.000 vạn',
-      en: '1,000 × 10,000'
+      en: '1,000 x 10,000'
     }
   },
   {
@@ -780,7 +780,7 @@ const MYRIAD_ROWS: ReferenceCompareRow<Bilingual>[] = [
     ],
     note: {
       vi: '2 ức + 5.000 vạn',
-      en: '2 × 100 million + 5,000 × 10,000'
+      en: '2 x 100 million + 5,000 x 10,000'
     }
   }
 ];
@@ -2103,7 +2103,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
       ],
       title: {
         vi: 'Hỏi tuổi',
-        en: 'Asking someone’s age'
+        en: "Asking someone's age"
       },
 
       explanation: {
@@ -2221,7 +2221,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
       },
       explanation: {
         vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん, với bé trai cũng hay dùng くん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là sinh viên à?).',
-        en: 'Add さん after another person’s name. Do not add it to your own name. It also goes with first names: アレックスさん is translated simply as "Alex", because English has no word for さん there, but in Japanese you still need it. For small children use ちゃん, and for boys くん is also common.\nOnce you know someone’s name, call them by name + さん, not あなた. あなた is mainly used between husband and wife or partners, and can sound rude to anyone else. If you do not know the name, simply leave out "you". For example: {学|がく}{生|せい}ですか (Are you a student?).'
+        en: 'Add さん after another person\'s name. Do not add it to your own name. It also goes with first names: アレックスさん is translated simply as "Alex", because English has no word for さん there, but in Japanese you still need it. For small children use ちゃん, and for boys くん is also common.\nOnce you know someone\'s name, call them by name + さん, not あなた. あなた is mainly used between husband and wife or partners, and can sound rude to anyone else. If you do not know the name, simply leave out "you". For example: {学|がく}{生|せい}ですか (Are you a student?).'
       },
       examples: [
         {
@@ -2377,7 +2377,7 @@ export const n5Lesson1: Lesson<Bilingual> = {
       notes: [
         {
           vi: 'Tiếng Nhật không có từ riêng cho "triệu": 1 triệu là 100 vạn, 10 triệu là 1.000 vạn. Riêng 10 triệu phải có いっ ở đầu: いっせんまん. Từ 100 triệu trở lên thì tách thêm một nhóm 4 chữ số nữa, đọc với おく (ức).',
-          en: 'Japanese has no separate word for "million": 1 million is 100 × 10,000 and 10 million is 1,000 × 10,000. For 10 million you must say いっ at the start: いっせんまん. From 100 million up, split off one more group of four digits and read it with おく (100 million).'
+          en: 'Japanese has no separate word for "million": 1 million is 100 x 10,000 and 10 million is 1,000 x 10,000. For 10 million you must say いっ at the start: いっせんまん. From 100 million up, split off one more group of four digits and read it with おく (100 million).'
         }
       ]
     },

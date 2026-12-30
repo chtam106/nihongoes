@@ -4,7 +4,7 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import SubtitlesOffOutlined from '@mui/icons-material/SubtitlesOffOutlined';
 import SubtitlesOutlined from '@mui/icons-material/SubtitlesOutlined';
-import { useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { Box, Button, IconButton, Stack, Tooltip, Typography } from '@mui/material';
 import { AudioTransport } from '@/components/audio-transport';
 import { BottomBar } from '@/components/bottom-bar';
@@ -75,7 +75,7 @@ function ExerciseHeader({ exercise, level, number }: ExerciseHeaderProps) {
   );
 }
 
-const ignoreResults = () => {};
+const ignore = () => {};
 
 type ListeningExerciseFallbackProps = Pick<
   ListeningExercisePageProps,
@@ -113,7 +113,8 @@ export function ListeningExerciseFallback({
               questions={exercise.questions}
               finished={false}
               showResults={false}
-              onShowResults={ignoreResults}
+              onShowResults={ignore}
+              onRetake={ignore}
             />
           )}
           {!drill && <ListeningQuestions questions={exercise.questions} />}
@@ -201,6 +202,15 @@ export function ListeningExercisePage({
     setTranscriptOpen(true);
   };
   const [showResults, setShowResults] = useState(false);
+  const openResults = useCallback(() => setShowResults(true), []);
+  const questionsRef = useRef<HTMLDivElement>(null);
+  const { rewind } = player;
+  /** A new attempt like the first: the tape at its start, the page at the first question. */
+  const retake = useCallback(() => {
+    rewind();
+    setShowResults(false);
+    questionsRef.current?.scrollIntoView();
+  }, [rewind]);
   // The real test has no script: a JLPT question type shows it with the results.
   const showScript = !drill || showResults;
   const part = parts?.findLastIndex((start) => start <= (at ?? 0)) ?? 0;
@@ -219,7 +229,16 @@ export function ListeningExercisePage({
           {!canSpeak && <HintText sx={{ mt: 1 }}>{t('listening.speechOff')}</HintText>}
         </Box>
 
-        <Box component="section">
+        <Box
+          component="section"
+          ref={questionsRef}
+          sx={{
+            scrollMarginTop: {
+              xs: 72,
+              md: 88
+            }
+          }}
+        >
           <Heading component="h2" scale="section" sx={{ mb: 1.5 }}>
             {t('listening.questionsHeading')}
           </Heading>
@@ -227,9 +246,10 @@ export function ListeningExercisePage({
             <ListeningDrillQuestions
               drill={drill}
               questions={exercise.questions}
-              finished={done && player.last === exercise.lines.length - 1}
+              finished={player.ended}
               showResults={showResults}
-              onShowResults={setShowResults}
+              onShowResults={openResults}
+              onRetake={retake}
             />
           )}
           {!drill && <ListeningQuestions questions={exercise.questions} />}

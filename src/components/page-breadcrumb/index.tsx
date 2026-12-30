@@ -100,7 +100,10 @@ export function PageBreadcrumb({ items, title, pageName }: PageBreadcrumbProps) 
           <BreadcrumbCrumb key={`${index}-${item.label}`} label={item.label} to={item.to} />
         ))}
       </Breadcrumbs>
-      <Heading component="h1">{title}</Heading>
+      {/* A collection may have one long word for a name. */}
+      <Heading component="h1" sx={{ overflowWrap: 'anywhere' }}>
+        {title}
+      </Heading>
     </Box>
   );
 }
