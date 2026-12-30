@@ -19,6 +19,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { VOCABULARY_PATH } from '@/constants/courses/levels.ts';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
@@ -130,6 +131,50 @@ function NavItemIcon({ item }: NavItemIconProps) {
     >
       {item.symbol}
     </Typography>
+  );
+}
+
+type NavLabelProps = {
+  /** May hold ruby markup. */
+  label: string;
+};
+
+/**
+ * Label of a menu row, two lines at most. A hidden copy with a line height 8px
+ * taller sets the height: it replaces the text margin of a one-line row (same
+ * height as before) and gives a two-line row 8px more space around the text.
+ */
+function NavLabel({ label }: NavLabelProps) {
+  return (
+    <Box
+      component="span"
+      data-label={rubyPlain(label)}
+      sx={{
+        display: 'grid',
+        alignItems: 'center',
+        '&::before': {
+          content: 'attr(data-label)',
+          gridArea: '1 / 1',
+          visibility: 'hidden',
+          lineHeight: 'calc(1lh + 8px)',
+          maxHeight: '2lh',
+          overflow: 'hidden'
+        }
+      }}
+    >
+      <Box
+        component="span"
+        sx={{
+          gridArea: '1 / 1',
+          display: '-webkit-box',
+          WebkitLineClamp: 2,
+          WebkitBoxOrient: 'vertical',
+          overflow: 'hidden'
+        }}
+      >
+        <RubyProse text={label} />
+      </Box>
+    </Box>
   );
 }
 
@@ -315,7 +360,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       <ListItemIcon sx={{ minWidth: 40 }}>
                         <NavItemIcon item={group} />
                       </ListItemIcon>
-                      <ListItemText primary={groupLabel} />
+                      <ListItemText primary={<NavLabel label={groupLabel} />} sx={{ my: 0 }} />
                     </ListItemButton>
                   )}
                   {!group.toggleOnly && (
@@ -334,7 +379,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       <ListItemIcon sx={{ minWidth: 40 }}>
                         <NavItemIcon item={group} />
                       </ListItemIcon>
-                      <ListItemText primary={groupLabel} />
+                      <ListItemText primary={<NavLabel label={groupLabel} />} sx={{ my: 0 }} />
                       {group.path === REVIEW_NAV_GROUP_PATH && <DueReviewBadge />}
                     </ListItemButton>
                   )}
@@ -376,7 +421,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                   <ListItemIcon sx={{ minWidth: 40 }}>
                     <NavItemIcon item={group} />
                   </ListItemIcon>
-                  <ListItemText primary={groupLabel} />
+                  <ListItemText primary={<NavLabel label={groupLabel} />} sx={{ my: 0 }} />
                 </ListItemButton>
               )}
 
@@ -433,8 +478,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                           onClick={onNavigate}
                           sx={{
                             pl: isAlphabetGroup ? 7 : 2,
-                            // Room for two lines of a long title in the same 56px as one line.
-                            py: 0.5,
+                            py: NAV_ROW_PY,
                             borderRadius: 0,
                             minHeight: 56,
                             ...NAV_ITEM_HOVER_SX
@@ -448,17 +492,13 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                             <NavItemIcon item={child} />
                           </ListItemIcon>
                           <ListItemText
+                            primary={<NavLabel label={child.label ?? t(child.labelKey ?? '')} />}
                             sx={{ my: 0 }}
-                            primary={<RubyProse text={child.label ?? t(child.labelKey ?? '')} />}
                             slotProps={{
                               primary: {
                                 variant: 'body2',
                                 sx: {
-                                  lineHeight: 1.35,
-                                  display: '-webkit-box',
-                                  WebkitLineClamp: 2,
-                                  WebkitBoxOrient: 'vertical',
-                                  overflow: 'hidden'
+                                  lineHeight: 1.35
                                 }
                               }
                             }}
