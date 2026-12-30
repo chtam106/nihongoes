@@ -1,13 +1,12 @@
-import { rubyPlain, rubySegments } from '@/utils/ruby-text.ts';
+import { rubySegments } from '@/utils/ruby-text.ts';
 import type { ReactNode } from 'react';
-import { Stack, Typography } from '@mui/material';
+import { Box, Stack, Typography } from '@mui/material';
 import {
   DialogueLineLayout,
   dialogueJapaneseTypographySx
 } from '@/components/dialogue-line-layout';
 import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-speaker-icon';
 import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/index.ts';
-import { SpeakableSurface } from '@/components/speakable-surface';
 import { playingLineSx } from '@/components/dialogue-play-button';
 import { conversationVoices, type SpeechVoice } from '@/constants/voicevox.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
@@ -57,9 +56,8 @@ export function groupConversationTurns(
   return turns;
 }
 
-const speakableSurfaceSx = {
-  boxShadow: 'none',
-  bgcolor: 'transparent',
+/** Room around the text for the tint of the line being read. */
+const LINE_SX = {
   borderRadius: 1,
   px: 0.5,
   mx: -0.5
@@ -70,17 +68,16 @@ type ConversationLineRowProps = {
 
   showTranslation: boolean;
   icon: ReactNode;
-  voice?: SpeechVoice;
   /** The line is being read by the scene's read-all button. */
   playing: boolean;
 };
 
+/** One line: a click on it reads nothing, only the player of the scene does (per the user's choice). */
 function ConversationLineRow({
   line,
 
   showTranslation,
   icon,
-  voice,
   playing
 }: ConversationLineRowProps) {
   const hasRuby = Boolean(rubySegments(line.ja));
@@ -89,15 +86,11 @@ function ConversationLineRow({
     <DialogueLineLayout
       icon={icon}
       japanese={
-        <SpeakableSurface
-          text={rubyPlain(line.ja)}
-          voice={voice}
-          sx={[speakableSurfaceSx, playing && playingLineSx]}
-        >
+        <Box sx={[LINE_SX, playing && playingLineSx]}>
           <Typography variant="body1" lang="ja" sx={dialogueJapaneseTypographySx(hasRuby)}>
             {renderRubyText(line.ja)}
           </Typography>
-        </SpeakableSurface>
+        </Box>
       }
       translation={
         <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
@@ -131,7 +124,6 @@ export function ConversationTurnGroup({
           key={`${line.ja}-${index}`}
           line={line}
           showTranslation={showTranslation}
-          voice={turn.voice}
           playing={line === playingLine}
           icon={
             index === 0 ? (

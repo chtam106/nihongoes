@@ -17,7 +17,12 @@ type FuriganaTextProps = {
 export function FuriganaText({ text, ruby, always = false }: FuriganaTextProps): ReactNode {
   const [preferences] = useUserPreferences();
 
-  if ((always || preferences.showFurigana) && ruby?.length) {
+  if (always && ruby?.length) {
+    // Marked for `index.css`, which hides every other reading while furigana is off.
+    return <span data-furigana="always">{renderJapaneseText(text, ruby)}</span>;
+  }
+
+  if (preferences.showFurigana && ruby?.length) {
     return renderJapaneseText(text, ruby);
   }
 

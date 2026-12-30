@@ -66,6 +66,7 @@ type DialogueExampleGroupProps = {
   examples: GrammarExample[];
 };
 
+/** A mini dialogue: a click on any line reads the whole of it, like the play button. */
 function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useTranslationShown();
@@ -109,6 +110,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
                 <SpeakableSurface
                   text={sentence.jp}
                   voice={voices[lineIndex]}
+                  onSpeak={player.toggle}
                   sx={{
                     boxShadow: 'none',
                     bgcolor: 'transparent',

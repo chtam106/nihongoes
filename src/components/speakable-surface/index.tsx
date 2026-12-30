@@ -32,6 +32,11 @@ type SpeakableSurfaceProps = {
   voice?: SpeechVoice;
   /** What a screen reader calls the play button; defaults to the play label with the text. */
   label?: string;
+  /**
+   * What a click does in place of reading `text` (a dialogue line plays the whole dialogue). The
+   * play button that does the same stands beside it, so the surface adds no hidden one.
+   */
+  onSpeak?: () => void;
   children: ReactNode;
 };
 
@@ -48,6 +53,7 @@ export function SpeakableSurface({
   askContext,
   voice,
   label,
+  onSpeak,
   children
 }: SpeakableSurfaceProps) {
   const { t } = useTranslation();
@@ -56,7 +62,7 @@ export function SpeakableSurface({
   const spokenText = formatJapaneseDisplay(text ?? '');
   const sxOverrides = Array.isArray(sx) ? sx : [sx];
   const handleSpeak = useCallback(() => speakJapanese(spokenText, voice), [spokenText, voice]);
-  const speechClick = useSpeechClickHandler(handleSpeak);
+  const speechClick = useSpeechClickHandler(onSpeak ?? handleSpeak);
   const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(spokenText, voice);
 
   return (
@@ -77,7 +83,7 @@ export function SpeakableSurface({
       ]}
     >
       {children}
-      {canSpeak && (
+      {canSpeak && !onSpeak && (
         <Box
           component="button"
           type="button"
