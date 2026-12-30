@@ -20,13 +20,10 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit41Picture<T = string> = {
-  occasionsCaption: T;
   occasions: { id: 'wedding' | 'hospital' | 'trip'; word: string; meaning: T }[];
   /** The words of the drawing, listed under it. */
   words: { word: string; meaning: T }[];
-  familyCaption: T;
   familyNote: T;
-  giftsCaption: T;
   gifts: { id: 'book' | 'postcard' | 'gloves' | 'socks'; word: string; meaning: T }[];
 };
 
@@ -934,7 +931,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit41Content: Unit41Content<Bilingual> = {
   picture: {
-    occasionsCaption: b('Ba dịp, ba loại quà', 'Three occasions, three kinds of gifts'),
     occasions: [
       {
         id: 'wedding',
@@ -970,12 +966,10 @@ const unit41Content: Unit41Content<Bilingual> = {
         meaning: b('con trai tôi', 'my son')
       }
     ],
-    familyCaption: b('Ảnh gia đình của một người mẹ', "A mother's family photo"),
     familyNote: b(
       'Tên gọi theo lời người mẹ (わたし): 祖母 là bà của tôi, 娘 là con gái tôi, 息子 là con trai tôi.',
       'The mother (わたし) names the people: 祖母 is my grandmother, 娘 my daughter and 息子 my son.'
     ),
-    giftsCaption: b('Những món quà nhỏ', 'Small gifts'),
     gifts: [
       {
         id: 'book',

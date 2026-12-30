@@ -20,9 +20,6 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit7Picture<T = string> = {
-  roomCaption: T;
-  familyCaption: T;
-  shopCaption: T;
   shopNote: T;
   /** 上 and 下 under the drawing of the room. */
   places: PictureWord<T>[];
@@ -873,10 +870,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit7Content: Unit7Content<Bilingual> = {
   picture: {
-    roomCaption: b(
-      'Mèo ở trên bàn, chó ở dưới bàn',
-      'The cat is on the table, the dog is under it'
-    ),
     places: [
       {
         word: '{上|うえ}',
@@ -887,7 +880,6 @@ const unit7Content: Unit7Content<Bilingual> = {
         meaning: b('dưới', 'under')
       }
     ],
-    familyCaption: b('Bố, mẹ và con', 'Father, mother and child'),
     family: [
       {
         word: '{父|ちち}',
@@ -902,7 +894,6 @@ const unit7Content: Unit7Content<Bilingual> = {
         meaning: b('con', 'child')
       }
     ],
-    shopCaption: b('Ba quầy trong một siêu thị', 'Three sections of a supermarket'),
     signs: [
       {
         id: 'meat',

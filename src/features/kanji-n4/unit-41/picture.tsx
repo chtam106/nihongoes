@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit41Content } from './content.ts';
 
@@ -53,7 +47,6 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.occasionsCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>
@@ -68,7 +61,6 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
           <UnitImage unit={41} name="family-photo" size={[400, 225]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.familyCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.familyNote]} />
 
@@ -88,7 +80,6 @@ export function Unit41Picture({ picture }: Unit41PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.giftsCaption}</Caption>
       </Box>
     </Box>
   );

@@ -31,9 +31,7 @@ export type Unit30Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  roomCaption: T;
   roomNote: T;
-  scenesCaption: T;
   scenes: Unit30Scene<T>[];
 };
 
@@ -886,14 +884,9 @@ const unit30Content: Unit30Content<Bilingual> = {
         meaning: b('góc', 'corner')
       }
     ],
-    roomCaption: b('Đồ đạc trong một căn phòng', 'Things in a room'),
     roomNote: b(
       'Cái bàn (机) có ba ngăn kéo (引き出し). Ở góc phòng (隅) có thùng rác (ごみ箱), trên kệ có búp bê (人形) và một cái hộp (箱).',
       'The desk (机) has three drawers (引き出し). In the corner (隅) there is a trash can (ごみ箱), and on the shelf a doll (人形) and a box (箱).'
-    ),
-    scenesCaption: b(
-      'Dọn gọn, bày đĩa, đặt trước và liên lạc',
-      'Tidying up, setting out plates, booking and contacting'
     ),
     scenes: [
       {

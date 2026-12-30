@@ -36,7 +36,6 @@ export type SmallScene<T = string> = PictureLabel<T> & {
 };
 
 export type Unit11Picture<T = string> = {
-  caption: T;
   note: T;
   pairs: PairScene<T>[];
   scenes: SmallScene<T>[];
@@ -941,10 +940,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit11Content: Unit11Content<Bilingual> = {
   picture: {
-    caption: b(
-      'Hai cặp động từ ngược chiều nhau, và bốn từ khác của bài',
-      'Two pairs of verbs that go opposite ways, and four more words of the unit'
-    ),
     note: b(
       'Ở hai hình trên, một người đưa và một người nhận: người bên trái 貸します, người bên phải 借ります. Thầy giáo 教えます, học sinh 習います.',
       'In the two pictures on top, one person gives and the other receives: the one on the left 貸します and the one on the right 借ります. The teacher 教えます and the student 習います.'

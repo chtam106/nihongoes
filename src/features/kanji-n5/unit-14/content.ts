@@ -27,8 +27,6 @@ export type Unit14Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  subwayCaption: T;
-  scenesCaption: T;
   scenes: {
     scene: Unit14Scene;
     word: string;
@@ -789,14 +787,6 @@ const unit14Content: Unit14Content<Bilingual> = {
         meaning: b('bản đồ', 'map')
       }
     ],
-    subwayCaption: b(
-      'Lối xuống tàu điện ngầm. Biển ghi 地下鉄 (tàu điện ngầm), cạnh đó là bản đồ: 地図.',
-      'The way down to the subway. The sign says 地下鉄 (subway), next to a map: 地図.'
-    ),
-    scenesCaption: b(
-      'Sáu từ của bài: bốn tính từ, "đèn điện" và "công việc"',
-      'Six words of the unit: four adjectives, "electric light" and "work"'
-    ),
     scenes: [
       {
         scene: 'well',

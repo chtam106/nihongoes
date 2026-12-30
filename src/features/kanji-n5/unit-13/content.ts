@@ -43,7 +43,6 @@ export type SceneWord<T = string> = {
 
 /** What the opening picture says. */
 export type Unit13Picture<T = string> = {
-  caption: T;
   /** Two opposites side by side. */
   pairs: SceneWord<T>[][];
 };
@@ -784,7 +783,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit13Content: Unit13Content<Bilingual> = {
   picture: {
-    caption: b('Bảy cặp từ trái nghĩa', 'Seven pairs of opposites'),
     pairs: [
       [
         {

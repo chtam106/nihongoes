@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit35Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit35Picture({ picture }: Unit35PictureProps) {
           <UnitImage unit={35} name="harbor" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.harborCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.harborNote]} />
 
@@ -76,7 +69,6 @@ export function Unit35Picture({ picture }: Unit35PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

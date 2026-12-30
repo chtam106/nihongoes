@@ -214,7 +214,6 @@ export function Unit22Picture({ picture }: Unit22PictureProps) {
               );
             })}
           </Box>
-          <Caption>{picture.scenesCaption}</Caption>
         </Box>
       </Box>
       <SheetNote lines={[picture.note]} />

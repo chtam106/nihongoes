@@ -39,7 +39,6 @@ export type Unit3Content<T = string> = {
 };
 
 export type Unit3Labels<T = string> = {
-  peopleCaption: T;
   /** Column heads of the table of people: name, job, country. */
   peopleColumns: T[];
   readingTableTitle: T;
@@ -131,7 +130,6 @@ const words = {
 };
 
 const labels: Unit3Labels<Bilingual> = {
-  peopleCaption: b('Năm người: tên, nghề và đất nước', 'Five people: name, job and country'),
   peopleColumns: [b('Tên', 'Name'), b('Nghề', 'Job'), b('Đất nước', 'Country')],
   readingTableTitle: b('Tóm tắt: cách đọc của 人 và 国', 'Summary: how 人 and 国 are read'),
   readingColumns: [

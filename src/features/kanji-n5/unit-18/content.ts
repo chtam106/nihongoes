@@ -21,8 +21,6 @@ export type SeasonKanji = '春' | '夏' | '秋' | '冬';
 
 /** What the opening picture says. */
 export type Unit18Picture<T = string> = {
-  seasonsCaption: T;
-  scenesCaption: T;
   openingNote: T;
   seasons: { kanji: SeasonKanji; ja: string; meaning: T }[];
   scenes: Unit18Scene<T>[];
@@ -738,8 +736,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit18Content: Unit18Content<Bilingual> = {
   picture: {
-    seasonsCaption: b('Bốn mùa ở Nhật', 'The four seasons in Japan'),
-    scenesCaption: b('Đi xe, lái xe và bệnh viện', 'Riding, driving and a hospital'),
     openingNote: b(
       'Trên biển của bệnh viện ở Nhật, chữ 病院 đứng sau tên riêng: さくら病院 là bệnh viện Sakura.',
       'A hospital in Japan shows its name followed by 病院: さくら病院 is Sakura Hospital.'

@@ -26,7 +26,6 @@ export type DayMoment<T = string> = {
 };
 
 export type Unit9Picture<T = string> = {
-  caption: T;
   note: T;
   moments: DayMoment<T>[];
 };
@@ -827,7 +826,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit9Content: Unit9Content<Bilingual> = {
   picture: {
-    caption: b('Một ngày, từ lúc thức dậy đến tối', 'A day, from getting up to the evening'),
     note: b(
       'Hầu hết các hình là việc ta làm hàng ngày. Kanji cho biết nghĩa, phần hiragana ở cuối (きます, みます, ...) cho biết đó là động từ. Báo Nhật thường có chữ 新聞 trong tên.',
       'Most of the pictures show something people do every day. The kanji carries the meaning, and the hiragana at the end (きます, みます, ...) shows that it is a verb. Many Japanese newspapers have 新聞 in their name.'

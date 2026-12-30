@@ -31,9 +31,7 @@ export type Unit36Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  coastCaption: T;
   coastNote: T;
-  scenesCaption: T;
   scenes: Unit36Scene<T>[];
 };
 
@@ -889,14 +887,9 @@ const unit36Content: Unit36Content<Bilingual> = {
         meaning: b('rau', 'vegetable')
       }
     ],
-    coastCaption: b('Một ngày ở bờ biển', 'A day by the sea'),
     coastNote: b(
       'Ngoài biển có một con tàu (船), gần bờ có người đang bơi (泳ぎます). Trên đất liền là ruộng rau (野菜).',
       'There is a ship (船) out at sea and someone is swimming (泳ぎます) near the shore. On land there is a vegetable garden (野菜).'
-    ),
-    scenesCaption: b(
-      'Nhật ký, qua đường và khác nhau',
-      'A diary, crossing a street and being different'
     ),
     scenes: [
       {

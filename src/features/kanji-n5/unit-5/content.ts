@@ -20,8 +20,6 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit5Picture<T = string> = {
-  sceneCaption: T;
-  yearsCaption: T;
   openingNote: T;
   /** What the calendar of the first task shows, for a screen reader. */
   calendarLabel: T;
@@ -812,7 +810,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit5Content: Unit5Content<Bilingual> = {
   picture: {
-    sceneCaption: b('Trước nhà ga', 'In front of a station'),
     scene: [
       {
         word: '{駅|えき}',
@@ -831,7 +828,6 @@ const unit5Content: Unit5Content<Bilingual> = {
         meaning: b('xe hơi', 'car')
       }
     ],
-    yearsCaption: b('Ba năm liền nhau', 'Three years in a row'),
     years: [
       {
         word: '{去|きょ}{年|ねん}',

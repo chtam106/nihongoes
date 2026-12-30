@@ -3,7 +3,6 @@
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
-  Caption,
   DRAWING_CARD_SX,
   DrawingCard,
   FIGURE_SX,
@@ -69,7 +68,6 @@ export function Unit11Picture({ picture }: Unit11PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.caption}</Caption>
       </Box>
       <SheetNote lines={[picture.note]} />
     </>

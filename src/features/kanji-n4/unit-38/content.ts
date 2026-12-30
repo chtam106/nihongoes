@@ -24,9 +24,7 @@ export type Unit38Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  coastCaption: T;
   coastNote: T;
-  scenesCaption: T;
   scenes: Unit38Scene<T>[];
 };
 
@@ -946,14 +944,9 @@ const unit38Content: Unit38Content<Bilingual> = {
         meaning: b('bờ biển', 'coast, seashore')
       }
     ],
-    coastCaption: b('Một ngôi làng bên bờ biển', 'A village on the coast'),
     coastNote: b(
       'Bên trái là ngôi làng (村) nhỏ, bên phải là nhà máy (工場) có ống khói. Dải cát ở phía trước là bờ biển (海岸).',
       'On the left is a small village (村), on the right a factory (工場) with chimneys. The strip of sand in front is the shore (海岸).'
-    ),
-    scenesCaption: b(
-      'Trứng, trồng cây, thua cuộc và đi dạo',
-      'Eggs, growing plants, losing and taking a walk'
     ),
     scenes: [
       {

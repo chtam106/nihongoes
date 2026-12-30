@@ -20,7 +20,6 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit4Picture<T = string> = {
-  scenesCaption: T;
   boardCaption: T;
   openingNote: T;
   /** What a clock shows, for a screen reader: `Đồng hồ chỉ {time}`. */
@@ -950,7 +949,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit4Content: Unit4Content<Bilingual> = {
   picture: {
-    scenesCaption: b('Ba buổi trong ngày', 'Three parts of the day'),
     boardCaption: b('Giờ mở cửa của một thư viện', 'The opening hours of a library'),
     openingNote: b(
       'Trên bảng giờ, người Nhật viết số bằng chữ số, còn giờ, phút, sáng, chiều viết bằng kanji. Dấu 〜 nghĩa là "đến": 午前９時〜午後７時 là từ 9 giờ sáng đến 7 giờ tối. Tên các thứ trong tuần được viết tắt bằng chữ đầu: 火〜金 là từ 火曜日 đến 金曜日, 土・日 là 土曜日 và 日曜日.',

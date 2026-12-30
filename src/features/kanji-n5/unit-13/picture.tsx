@@ -1,7 +1,7 @@
 'use client';
 
 import { Box } from '@mui/material';
-import { Caption, DrawingCard } from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit13Content } from './content.ts';
 
@@ -83,7 +83,6 @@ export function Unit13Picture({ picture }: Unit13PictureProps) {
           </Box>
         ))}
       </Box>
-      <Caption>{picture.caption}</Caption>
     </Box>
   );
 }

@@ -65,7 +65,6 @@ export function Unit50Picture({ picture }: Unit50PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

@@ -145,7 +145,6 @@ export function Unit16Picture({ picture }: Unit16PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>

@@ -24,9 +24,7 @@ export type Unit39Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  townCaption: T;
   townNote: T;
-  scenesCaption: T;
   scenes: Unit39Scene<T>[];
 };
 
@@ -943,14 +941,9 @@ const unit39Content: Unit39Content<Bilingual> = {
         meaning: b('hẹp, chật', 'narrow, small (of a space)')
       }
     ],
-    townCaption: b('Một thị trấn đi lại thuận tiện', 'A town that is easy to get around'),
     townNote: b(
       'Có cả tàu điện, xe buýt và taxi nên giao thông (交通) thuận tiện. Giữa hai tòa nhà là một con đường hẹp (狭い).',
       'With trains, buses and taxis, transportation (交通) is easy. Between the two buildings is a narrow (狭い) street.'
-    ),
-    scenesCaption: b(
-      'Động đất, hỏa hoạn, cây đổ và lúc khó khăn',
-      'An earthquake, a fire, a fallen tree and being in trouble'
     ),
     scenes: [
       {

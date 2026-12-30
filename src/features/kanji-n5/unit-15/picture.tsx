@@ -2,7 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import { Caption, FIGURE_SX, INK, WordRow } from '@/features/kanji-n5/drawing.tsx';
+import { FIGURE_SX, INK, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit15Content } from './content.ts';
 
@@ -60,7 +60,6 @@ export function Unit15Picture({ picture }: Unit15PictureProps) {
             <UnitImage unit={15} name="station" size={[480, 360]} />
           </Box>
           <WordRow words={picture.exits} />
-          <Caption>{picture.stationCaption}</Caption>
         </Box>
         <SheetNote lines={[picture.stationNote]} flush />
       </div>
@@ -86,14 +85,12 @@ export function Unit15Picture({ picture }: Unit15PictureProps) {
             <UnitImage unit={15} name="body" size={[300, 300]} />
           </Box>
           <WordRow words={picture.body} />
-          <Caption>{picture.bodyCaption}</Caption>
         </Box>
         <Box component="figure" sx={COLUMN_FIGURE_SX}>
           <Box sx={FRAME_SX}>
             <UnitImage unit={15} name="night" size={[300, 300]} />
           </Box>
           <WordRow words={picture.night} />
-          <Caption>{picture.nightCaption}</Caption>
         </Box>
       </Box>
     </Box>

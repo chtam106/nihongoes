@@ -3,7 +3,6 @@
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
-  Caption,
   DRAWING_CARD_SX,
   FIGURE_SX,
   PictureWord,
@@ -62,7 +61,6 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
           <WordUnder {...on} />
           <WordUnder {...under} />
         </Box>
-        <Caption>{picture.roomCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={COLUMN_FIGURE_SX}>
@@ -86,7 +84,6 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
             </div>
           ))}
         </Box>
-        <Caption>{picture.familyCaption}</Caption>
       </Box>
 
       <Box
@@ -127,7 +124,6 @@ export function Unit7Picture({ picture }: Unit7PictureProps) {
             </SpeakingBox>
           ))}
         </Box>
-        <Caption>{picture.shopCaption}</Caption>
       </Box>
       <Box sx={{ gridColumn: '1 / -1' }}>
         <SheetNote lines={[picture.shopNote]} />

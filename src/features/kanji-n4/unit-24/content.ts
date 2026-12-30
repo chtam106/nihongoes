@@ -25,9 +25,7 @@ export type Unit24Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  examCaption: T;
   examNote: T;
-  scenesCaption: T;
   scenes: Unit24Scene<T>[];
 };
 
@@ -814,14 +812,9 @@ const unit24Content: Unit24Content<Bilingual> = {
         meaning: b('câu trả lời', 'answer')
       }
     ],
-    examCaption: b('Một bài thi nhỏ', 'A short test'),
     examNote: b(
       'Trên tờ giấy có ba từ của bài: 試験 là bài thi, 問題 là câu hỏi, 答え là câu trả lời.',
       'The sheet shows three words of this unit: 試験 is the exam, 問題 the question and 答え the answer.'
-    ),
-    scenesCaption: b(
-      'Tai, việc bận, bắt đầu, sưu tầm, nghiên cứu và đếm xe',
-      'Ears, errands, starting, collecting, research and counting cars'
     ),
     scenes: [
       {
