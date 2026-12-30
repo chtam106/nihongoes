@@ -24,6 +24,7 @@ import type { CourseLevel } from '@/constants/courses/types.ts';
 import { KANJI_RADICALS_PATH } from '@/constants/kanji/index.ts';
 import { kanjiN4UnitPath, kanjiN4UnitsIn } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5UnitPath, kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
+import { REVIEW_KIND_MARKERS } from '@/constants/flashcards/review-kind-markers.ts';
 import { routes } from '@/constants/routes.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 import { inLocale } from '@/i18n/bilingual.ts';
@@ -153,27 +154,33 @@ export const navGroupsIn = perLocale((locale): NavGroup[] => [
     children: [
       {
         label: LABELS[locale].vocabulary,
-        path: routes.reviewVocabulary
+        path: routes.reviewVocabulary,
+        ...REVIEW_KIND_MARKERS.vocab
       },
       {
         label: LABELS[locale].grammar,
-        path: routes.reviewGrammar
+        path: routes.reviewGrammar,
+        ...REVIEW_KIND_MARKERS.grammar
       },
       {
         label: 'Kanji',
-        path: routes.reviewKanji
+        path: routes.reviewKanji,
+        ...REVIEW_KIND_MARKERS.kanji
       },
       {
         label: LABELS[locale].radicals,
-        path: routes.reviewRadicals
+        path: routes.reviewRadicals,
+        ...REVIEW_KIND_MARKERS.radical
       },
       {
         label: 'Katakana',
-        path: routes.reviewKatakana
+        path: routes.reviewKatakana,
+        ...REVIEW_KIND_MARKERS.katakana
       },
       {
         label: 'Hiragana',
-        path: routes.reviewHiragana
+        path: routes.reviewHiragana,
+        ...REVIEW_KIND_MARKERS.hiragana
       }
     ]
   },

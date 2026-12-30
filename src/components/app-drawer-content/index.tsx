@@ -19,7 +19,6 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { VOCABULARY_PATH } from '@/constants/courses/levels.ts';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
-import { rubyPlain } from '@/utils/ruby-text.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
@@ -30,7 +29,10 @@ import {
   type NavItem
 } from '@/constants/nav-items.ts';
 
+// The min height is that of a one-line row; the padding shows only around a label of two lines.
 const NAV_ROW_PY = 1.5;
+const NAV_ROW_MIN_HEIGHT = 59;
+const NAV_CHILD_ROW_MIN_HEIGHT = 56;
 
 type DueReviewBadgeProps = {
   /** One review list; leave it out to count both. */
@@ -131,50 +133,6 @@ function NavItemIcon({ item }: NavItemIconProps) {
     >
       {item.symbol}
     </Typography>
-  );
-}
-
-type NavLabelProps = {
-  /** May hold ruby markup. */
-  label: string;
-};
-
-/**
- * Label of a menu row, two lines at most. A hidden copy with a line height 8px
- * taller sets the height: it replaces the text margin of a one-line row (same
- * height as before) and gives a two-line row 8px more space around the text.
- */
-function NavLabel({ label }: NavLabelProps) {
-  return (
-    <Box
-      component="span"
-      data-label={rubyPlain(label)}
-      sx={{
-        display: 'grid',
-        alignItems: 'center',
-        '&::before': {
-          content: 'attr(data-label)',
-          gridArea: '1 / 1',
-          visibility: 'hidden',
-          lineHeight: 'calc(1lh + 8px)',
-          maxHeight: '2lh',
-          overflow: 'hidden'
-        }
-      }}
-    >
-      <Box
-        component="span"
-        sx={{
-          gridArea: '1 / 1',
-          display: '-webkit-box',
-          WebkitLineClamp: 2,
-          WebkitBoxOrient: 'vertical',
-          overflow: 'hidden'
-        }}
-      >
-        <RubyProse text={label} />
-      </Box>
-    </Box>
   );
 }
 
@@ -312,7 +270,8 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
           const children = group.courseLevel ? dynamicChildren : group.children;
           const hasChildren = group.courseLevel ? true : children.length > 0;
           const isLoadingChildren = group.courseLevel ? loadingLevels[group.courseLevel] : false;
-          const isAlphabetGroup = group.labelKey === 'nav.alphabet';
+          // Their icons or glyphs start where the parent's text starts, not under its icon.
+          const hasChildMarkers = children.some((child) => child.icon ?? child.symbol);
           const isGroupHighlighted =
             logicalPathname === group.path ||
             // A page under a row with no rows of its own (an exercise, a test, a quiz).
@@ -353,6 +312,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       sx={{
                         flex: 1,
                         py: NAV_ROW_PY,
+                        minHeight: NAV_ROW_MIN_HEIGHT,
                         borderRadius: 0,
                         ...NAV_ITEM_HOVER_SX
                       }}
@@ -360,7 +320,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       <ListItemIcon sx={{ minWidth: 40 }}>
                         <NavItemIcon item={group} />
                       </ListItemIcon>
-                      <ListItemText primary={<NavLabel label={groupLabel} />} sx={{ my: 0 }} />
+                      <ListItemText primary={groupLabel} sx={{ my: 0 }} />
                     </ListItemButton>
                   )}
                   {!group.toggleOnly && (
@@ -372,6 +332,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       sx={{
                         flex: 1,
                         py: NAV_ROW_PY,
+                        minHeight: NAV_ROW_MIN_HEIGHT,
                         borderRadius: 0,
                         ...NAV_ITEM_HOVER_SX
                       }}
@@ -379,7 +340,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       <ListItemIcon sx={{ minWidth: 40 }}>
                         <NavItemIcon item={group} />
                       </ListItemIcon>
-                      <ListItemText primary={<NavLabel label={groupLabel} />} sx={{ my: 0 }} />
+                      <ListItemText primary={groupLabel} sx={{ my: 0 }} />
                       {group.path === REVIEW_NAV_GROUP_PATH && <DueReviewBadge />}
                     </ListItemButton>
                   )}
@@ -414,6 +375,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                   onClick={onNavigate}
                   sx={{
                     py: NAV_ROW_PY,
+                    minHeight: NAV_ROW_MIN_HEIGHT,
                     borderRadius: 0,
                     ...NAV_ITEM_HOVER_SX
                   }}
@@ -421,7 +383,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                   <ListItemIcon sx={{ minWidth: 40 }}>
                     <NavItemIcon item={group} />
                   </ListItemIcon>
-                  <ListItemText primary={<NavLabel label={groupLabel} />} sx={{ my: 0 }} />
+                  <ListItemText primary={groupLabel} sx={{ my: 0 }} />
                 </ListItemButton>
               )}
 
@@ -431,7 +393,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                     component="div"
                     disablePadding
                     sx={(muiTheme) => {
-                      const insetLeft = isAlphabetGroup
+                      const insetLeft = hasChildMarkers
                         ? `calc(${muiTheme.spacing(7)} + 32px)`
                         : `calc(${muiTheme.spacing(2)} + 40px)`;
                       const insetRight = muiTheme.spacing(1);
@@ -477,28 +439,32 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                           }
                           onClick={onNavigate}
                           sx={{
-                            pl: isAlphabetGroup ? 7 : 2,
+                            pl: hasChildMarkers ? 7 : 2,
                             py: NAV_ROW_PY,
                             borderRadius: 0,
-                            minHeight: 56,
+                            minHeight: NAV_CHILD_ROW_MIN_HEIGHT,
                             ...NAV_ITEM_HOVER_SX
                           }}
                         >
                           <ListItemIcon
                             sx={{
-                              minWidth: isAlphabetGroup ? 32 : 40
+                              minWidth: hasChildMarkers ? 32 : 40
                             }}
                           >
                             <NavItemIcon item={child} />
                           </ListItemIcon>
                           <ListItemText
-                            primary={<NavLabel label={child.label ?? t(child.labelKey ?? '')} />}
+                            primary={<RubyProse text={child.label ?? t(child.labelKey ?? '')} />}
                             sx={{ my: 0 }}
                             slotProps={{
                               primary: {
                                 variant: 'body2',
                                 sx: {
-                                  lineHeight: 1.35
+                                  lineHeight: 1.35,
+                                  display: '-webkit-box',
+                                  WebkitLineClamp: 2,
+                                  WebkitBoxOrient: 'vertical',
+                                  overflow: 'hidden'
                                 }
                               }
                             }}
