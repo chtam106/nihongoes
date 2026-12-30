@@ -1,6 +1,8 @@
+import { notFound } from 'next/navigation';
 import SentenceWritingPage from './_components/sentence-writing-page.tsx';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing.ts';
 import { isCourseLevel, lessonSentencesPath } from '@/constants/courses/levels.ts';
+import { getLesson } from '@/constants/courses/index.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { courseLessonParams, pageParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -22,6 +24,12 @@ export default async function Page({ params }: PageProps<{ jlptLevel: string; le
     ? getSentenceWriting(level, lessonId, locale)
     : undefined;
 
+  const lesson = getLesson(level, lessonId, locale);
+
+  if (!lesson) {
+    notFound();
+  }
+
   // Nothing here is random or read from the browser, so the whole list is in the server HTML.
-  return <SentenceWritingPage level={level} writing={writing} />;
+  return <SentenceWritingPage level={level} lesson={lesson} writing={writing} />;
 }

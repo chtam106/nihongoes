@@ -41,8 +41,11 @@ describe('FlashcardsPage tabs', () => {
       `${path}?tab=mine`
     ]);
 
+    const replaceState = vi.spyOn(window.history, 'replaceState');
+
     fireEvent.click(screen.getAllByRole('tab')[1]);
 
-    expect(navigation.router.replace.mock.lastCall?.[0]).toBe(`${path}?tab=default`);
+    expect(replaceState.mock.lastCall?.[2]).toBe(`${path}?tab=default`);
+    replaceState.mockRestore();
   });
 });

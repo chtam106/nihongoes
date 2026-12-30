@@ -91,7 +91,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                           color="text.secondary"
                           sx={{ ml: 0.5 }}
                         >
-                          [{row.context}〜]
+                          [{row.context}]
                         </Typography>
                       )}
                     </Typography>

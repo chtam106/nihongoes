@@ -91,8 +91,8 @@ function MatchChip({
       tabIndex={locked ? -1 : 0}
       aria-disabled={locked || undefined}
       lang={ja ? 'ja' : undefined}
-      onClick={() => {
-        if (hasTextSelection() || locked) {
+      onClick={(event) => {
+        if (hasTextSelection(event.currentTarget) || locked) {
           return;
         }
 
@@ -105,7 +105,7 @@ function MatchChip({
 
         event.preventDefault();
 
-        if (hasTextSelection() || locked) {
+        if (locked) {
           return;
         }
 

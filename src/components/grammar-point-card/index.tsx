@@ -1,5 +1,5 @@
 import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
-import { useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { AppLink } from '@/components/app-link';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
@@ -20,7 +20,7 @@ import { DialoguePlayButton } from '@/components/dialogue-play-button';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
-import { useUserPreferences } from '@/utils/user-preferences.ts';
+import { useTranslationShown, useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
 type ExampleSegment =
@@ -68,7 +68,7 @@ type DialogueExampleGroupProps = {
 
 function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const [preferences] = useUserPreferences();
-  const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
+  const [showTranslation, setShowTranslation] = useTranslationShown();
   const names = examples.map((example) => example.speaker?.name ?? '');
   const speakerNames = [...new Set(names)];
   const revealTranslation = showTranslation;
@@ -83,7 +83,6 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
 
   return (
     <ExampleBlock
-      key={String(preferences.showTranslationsByDefault)}
       showTranslation={showTranslation}
       onToggle={
         preferences.showTranslation ? () => setShowTranslation((previous) => !previous) : undefined

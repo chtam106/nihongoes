@@ -91,8 +91,8 @@ export const n5ReferenceColumns: ReferenceArticle<Bilingual>[] = [
         },
         paragraphs: [
           {
-            vi: 'Chủ đề và chủ ngữ là hai khái niệm khác nhau nhưng thường trùng nhau. Ở (7)-(8) chủ đề cũng là chủ ngữ. Ở (9) chủ đề (わたし) khác chủ ngữ của 怖い (犬). Ở (10) chủ đề là この本 còn Tanaka (が) là chủ ngữ. Các trợ từ kết hợp như には, からは cũng xuất hiện với chủ đề.',
-            en: 'Topic and subject are different ideas but often coincide. In (7)-(8) the topic is also the subject. In (9) the topic (わたし) and the subject of 怖い (犬) differ. In (10) the topic is この本 while Tanaka (が) is the subject. Particle combinations like には and からは also appear with topics.'
+            vi: 'Chủ đề và chủ ngữ là hai khái niệm khác nhau nhưng thường trùng nhau. Ở hai câu đầu dưới đây, chủ đề cũng là chủ ngữ. Ở câu thứ ba, chủ đề là わたし còn chủ ngữ của 怖い là 犬. Ở câu thứ tư, chủ đề là この本 còn chủ ngữ là 田中さん (đi với が). Chủ đề cũng có thể đi với các trợ từ kết hợp như からは hay には (xem câu cuối).',
+            en: 'Topic and subject are different ideas but often coincide. In the first two sentences below, the topic is also the subject. In the third, the topic is わたし while the subject of 怖い is 犬. In the fourth, the topic is この本 while the subject is 田中さん (marked with が). A topic can also take combined particles like からは or には (see the last sentence).'
           }
         ],
         examples: [

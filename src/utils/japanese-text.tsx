@@ -6,6 +6,9 @@ import type { KanjiReadingPart } from '@/types/kanji.ts';
 import { shownRuby } from '@/utils/number-ruby.ts';
 import { parseRubyText, type RubyText } from '@/utils/ruby-text.ts';
 
+/** Kana, kanji or a Japanese mark: a title or note without any is read in the page's language. */
+const JAPANESE = /[\u3001-\u30ff\u3400-\u9fff\uff01-\uff9f]/;
+
 const kanjiChar = /[\u4e00-\u9fff]/;
 
 /** Blue + orange alternate on consecutive kanji; singles use blue. */
@@ -151,9 +154,11 @@ const KEPT_STYLE: CSSProperties = {
 };
 
 function japaneseLangSpan(text: string, key?: string): ReactNode {
+  const lang = JAPANESE.test(text) ? 'ja' : undefined;
+
   if (!text.includes('〔') && !text.includes('《')) {
     return (
-      <span lang="ja" key={key}>
+      <span lang={lang} key={key}>
         {text}
       </span>
     );
@@ -161,7 +166,7 @@ function japaneseLangSpan(text: string, key?: string): ReactNode {
 
   // split() with two capture groups gives: plain, dropped, kept, plain, ...
   return (
-    <span lang="ja" key={key}>
+    <span lang={lang} key={key}>
       {text.split(PARTICLE_MARK).map((piece, index) => (
         <Fragment key={index}>
           {piece !== undefined && index % 3 === 0 && piece}

@@ -7,7 +7,7 @@ import { VocabHeadword } from '@/components/vocab-headword';
 import { cardVoice } from '@/constants/voicevox.ts';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
-import type { FlashcardItem } from '@/constants/flashcards/catalog.ts';
+import type { FlashcardItem } from '@/constants/flashcards/card-item.ts';
 import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts';
 
 type VocabGridCard = {

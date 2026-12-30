@@ -38,9 +38,9 @@ export function MockChoice({
       disableFocusRipple={readOnly}
       variant="outlined"
       fullWidth
-      onClick={() => {
+      onClick={(event) => {
         // A drag that highlights the answer text should not also pick it.
-        if (!readOnly && !hasTextSelection()) {
+        if (!readOnly && !hasTextSelection(event.currentTarget)) {
           onSelect?.();
         }
       }}

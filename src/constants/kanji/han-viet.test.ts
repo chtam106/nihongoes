@@ -12,6 +12,9 @@ function exampleOf(track: string, char: string, word: string) {
   );
 }
 
+/** Kanji made in Japan that Vietnamese has no reading for. */
+const NO_HAN_VIET = /[峠枠]/;
+
 describe('example word Hán-Việt', () => {
   it('is given to a kanji-only word whatever its reading', () => {
     expect(exampleOf('grade-1', '一', '一人')?.hanViet).toBe('nhất nhân');
@@ -26,7 +29,10 @@ describe('example word Hán-Việt', () => {
         example,
         word: example.parts.map((part) => part.text).join('')
       }))
-      .filter(({ example, word }) => !/[\u3040-\u30ff]/.test(word) && !example.hanViet)
+      .filter(
+        ({ example, word }) =>
+          !/[\u3040-\u30ff]/.test(word) && !NO_HAN_VIET.test(word) && !example.hanViet
+      )
       .map(({ word }) => word);
 
     expect(missing).toEqual([]);

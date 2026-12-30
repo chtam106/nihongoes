@@ -50,7 +50,7 @@ function pointLine(number: number, index: number, point: GrammarPoint) {
   return [
     `${number}.${index + 1}`,
     rubyPlain(localizeGrammarPattern(point.pattern)),
-    rubyPlain(point.title),
+    rubyPlain(point.title ?? ''),
     explanation,
     example ? rubyPlain(example.ja) : '-'
   ].join(' | ');

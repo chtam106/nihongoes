@@ -84,7 +84,7 @@ type TargetWordProps = {
 function TargetWord({ text, showReading }: TargetWordProps) {
   return (
     <Box component="span" sx={TARGET_SX}>
-      {showReading && <FuriganaText {...rubyTextParts(text)} />}
+      {showReading && <FuriganaText {...rubyTextParts(text)} always />}
       {!showReading && <FuriganaText text={rubyPlain(text)} />}
     </Box>
   );
@@ -128,7 +128,7 @@ function RevealableWord({ text }: Pick<TargetWordProps, 'text'>) {
         (theme) => ({ '&:focus-visible': focusVisibleSx(theme) })
       ]}
     >
-      {showReading && <FuriganaText {...rubyTextParts(text)} />}
+      {showReading && <FuriganaText {...rubyTextParts(text)} always />}
       {!showReading && <FuriganaText text={rubyPlain(text)} />}
     </Box>
   );

@@ -71462,7 +71462,7 @@ export const kanken4Lessons: KanjiLesson<Bilingual>[] = withSequentialNumbers([
       {
         char: '咲',
         meaning: {
-          vi: '(kokuji) - nở hoa',
+          vi: 'tiếu - nở hoa',
           en: 'bloom, blossom'
         },
         onyomi: [],
@@ -72314,7 +72314,7 @@ export const kanken4Lessons: KanjiLesson<Bilingual>[] = withSequentialNumbers([
       {
         char: '峠',
         meaning: {
-          vi: '(kokuji) - đèo; đỉnh điểm',
+          vi: 'đèo; đỉnh điểm (chữ do người Nhật tạo)',
           en: 'mountain pass; peak, crisis'
         },
         onyomi: [],
@@ -78950,7 +78950,7 @@ export const kanken4Lessons: KanjiLesson<Bilingual>[] = withSequentialNumbers([
       {
         char: '込',
         meaning: {
-          vi: '(kokuji) - đông; nhồi vào',
+          vi: 'đông; nhồi vào (chữ do người Nhật tạo)',
           en: 'be crowded; put into'
         },
         onyomi: [],
@@ -114544,7 +114544,7 @@ export const kankenPre2Lessons: KanjiLesson<Bilingual>[] = withSequentialNumbers
       {
         char: '枠',
         meaning: {
-          vi: '(kokuji) - khung',
+          vi: 'khung (chữ do người Nhật tạo)',
           en: 'frame, framework; limit'
         },
         onyomi: [],
@@ -140997,7 +140997,7 @@ export const kanken2Lessons: KanjiLesson<Bilingual>[] = withSequentialNumbers([
       {
         char: '匂',
         meaning: {
-          vi: '(kokuji) - mùi hương',
+          vi: 'mùi hương (chữ do người Nhật tạo)',
           en: 'smell, scent'
         },
         onyomi: [],

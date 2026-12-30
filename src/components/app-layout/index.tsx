@@ -1,11 +1,12 @@
 'use client';
 
 import { useEffect, useState, type ReactNode } from 'react';
-import { Box, Toolbar } from '@mui/material';
+import { Box, Toolbar, useTheme } from '@mui/material';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { Menu } from '@/components/menu';
 import { ScrollManager } from '@/components/scroll-manager';
+import { StorageWarning } from '@/components/storage-warning';
 import { AccountSyncRunner } from '@/features/account-sync/account-sync-runner.tsx';
 import { CardIdMigration } from '@/features/flashcards/card-id-migration.tsx';
 import { DailyReviewPrompt } from '@/features/flashcards/daily-review-prompt.tsx';
@@ -26,6 +27,19 @@ function AppLayout({ children }: AppLayoutProps) {
   // server-rendered markup is correct at first paint - no `useMediaQuery` flash
   // where the desktop drawer briefly appears on mobile.
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  const theme = useTheme();
+  const desktopQuery = theme.breakpoints.up('md').replace('@media ', '');
+
+  // Turning a tablet to landscape hides the phone menu with CSS only: close it, or it would keep
+  // the page from scrolling with nothing left to tap.
+  useEffect(() => {
+    const desktop = window.matchMedia(desktopQuery);
+    const closeMobileMenu = () => setMobileOpen(false);
+
+    desktop.addEventListener('change', closeMobileMenu);
+    return () => desktop.removeEventListener('change', closeMobileMenu);
+  }, [desktopQuery]);
 
   // Load on every page, the home page included: its nav cards show kana/kanji
   // symbols (あ, ア, 漢, 部). Loading after hydration keeps it off the critical
@@ -50,6 +64,7 @@ function AppLayout({ children }: AppLayoutProps) {
       <DailyReviewPrompt />
       <GrammarCardSync />
       <ReviewToast />
+      <StorageWarning />
 
       <Header
         drawerWidth={drawerWidth}

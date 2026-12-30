@@ -56,6 +56,8 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
   const [index, setIndex] = useState(0);
   const [value, setValue] = useState('');
   const [status, setStatus] = useState<AnswerStatus>('idle');
+  /** A wrong answer was checked on this sentence. Editing it clears `status`, never this. */
+  const [failed, setFailed] = useState(false);
   const [revealed, setRevealed] = useState(false);
   const [correctCount, setCorrectCount] = useState(0);
   const [results, setResults] = useState<QuizSegmentResult[]>([]);
@@ -74,7 +76,7 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
     }
 
     if (isSentenceAnswerCorrect(value, accepted)) {
-      const firstTry = status === 'idle';
+      const firstTry = !failed;
       setResults((previous) => [...previous, firstTry ? 'correct' : 'incorrect']);
 
       if (firstTry) {
@@ -85,6 +87,7 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
       setStatus('correct');
     } else {
       setStatus('wrong');
+      setFailed(true);
     }
   };
 
@@ -107,6 +110,7 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
       setIndex(nextIndex);
       setValue('');
       setStatus('idle');
+      setFailed(false);
       setRevealed(false);
     }, QUIZ_ADVANCE_DELAY_MS);
 
@@ -119,6 +123,7 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
     setIndex(0);
     setValue('');
     setStatus('idle');
+    setFailed(false);
     setRevealed(false);
     setCorrectCount(0);
     setResults([]);

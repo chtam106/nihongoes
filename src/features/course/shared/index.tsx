@@ -1,6 +1,5 @@
 'use client';
 
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { ResultScore } from '@/components/result-score';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Box, Button, Paper, Typography } from '@mui/material';
@@ -10,13 +9,8 @@ import { LessonPracticeNav, type LessonPracticeSection } from '@/components/less
 import { QuizMissList, type QuizMiss } from '@/components/quiz-miss-list';
 import { ResultRetryButtons } from '@/features/course/result-actions';
 import { TrackCurrentLesson } from '@/features/course/current-lesson';
-import {
-  coursePath,
-  getCourse,
-  lessonPath,
-  type CourseLevel,
-  type Lesson
-} from '@/constants/courses/index.ts';
+import { coursePath, courseCode, lessonPath } from '@/constants/courses/levels.ts';
+import type { CourseLevel, Lesson } from '@/types/course.ts';
 import { PageContainer } from '@/components/page-container';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
@@ -46,13 +40,12 @@ function practiceTitleKey(section: LessonPracticeSection): `course.${string}` {
  */
 export function LessonQuizHeader({ level, lesson, section }: LessonQuizHeaderProps) {
   const { t } = useTranslation();
-  const course = getCourse(level, usePageLocale());
 
   return (
     <>
       <TrackCurrentLesson
         trackKey={level}
-        course={`JLPT ${course.code}`}
+        course={`JLPT ${courseCode(level)}`}
         lessonId={lesson.id}
         number={lesson.number}
         title={lesson.title}
@@ -62,7 +55,7 @@ export function LessonQuizHeader({ level, lesson, section }: LessonQuizHeaderPro
         title={t(practiceTitleKey(section))}
         items={[
           {
-            label: `JLPT ${course.code}`,
+            label: `JLPT ${courseCode(level)}`,
             to: coursePath(level)
           },
           {

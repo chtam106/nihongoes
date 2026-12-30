@@ -16,6 +16,7 @@ import {
   Typography
 } from '@mui/material';
 import {
+  MAX_NAME_LENGTH,
   isDefaultCollectionId,
   type FlashcardCard,
   type FlashcardCollection
@@ -206,11 +207,12 @@ export function SaveToCollectionDialogView({
               value={name}
               onChange={(event) => setName(event.target.value)}
               onKeyDown={(event) => {
-                if (event.key === 'Enter') {
+                if (event.key === 'Enter' && !event.nativeEvent.isComposing) {
                   event.preventDefault();
                   handleCreate();
                 }
               }}
+              slotProps={{ htmlInput: { maxLength: MAX_NAME_LENGTH } }}
             />
             <Button
               variant="contained"

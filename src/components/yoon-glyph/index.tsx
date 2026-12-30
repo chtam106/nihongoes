@@ -1,4 +1,4 @@
-import { Box, Typography } from '@mui/material';
+import { Typography } from '@mui/material';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 
 /** A fixed size or a responsive `{ breakpoint: value }` map for `sx`. */
@@ -18,41 +18,17 @@ type YoonGlyphProps = {
   size?: YoonGlyphSize;
 };
 
-type Metrics = {
-  baseFontSize: ResponsiveSize;
-  suffixSize: ResponsiveSize;
-  suffixMb: ResponsiveSize;
-};
-
-const METRICS: Record<YoonGlyphSize, Metrics> = {
-  sm: {
-    baseFontSize: '1.25rem',
-    suffixSize: '0.55rem',
-    suffixMb: '0.08em'
-  },
-  md: {
-    baseFontSize: '2.125rem',
-    suffixSize: '0.95rem',
-    suffixMb: '0.12em'
-  },
-  lg: {
-    baseFontSize: '3.75rem',
-    suffixSize: '1.35rem',
-    suffixMb: '0.18em'
-  },
+/**
+ * One size for both characters: the small ゃ ゅ ょ are already drawn small in the font, and shrinking
+ * them again made ゃ and ょ look the same.
+ */
+const FONT_SIZES: Record<YoonGlyphSize, ResponsiveSize> = {
+  sm: '1.25rem',
+  md: '2.125rem',
+  lg: '3.75rem',
   responsive: {
-    baseFontSize: {
-      xs: '1.25rem',
-      md: '1.75rem'
-    },
-    suffixSize: {
-      xs: '0.55rem',
-      md: '0.85rem'
-    },
-    suffixMb: {
-      xs: '0.08em',
-      md: '0.12em'
-    }
+    xs: '1.25rem',
+    md: '1.75rem'
   }
 };
 
@@ -63,39 +39,17 @@ const kanaFontSx = {
 } as const;
 
 export function YoonGlyph({ base, suffix, size = 'md' }: YoonGlyphProps) {
-  const metrics = METRICS[size];
-
   return (
-    <Box
+    <Typography
       component="span"
       sx={{
-        display: 'inline-flex',
-        alignItems: 'flex-end',
-        justifyContent: 'center',
-        lineHeight: 1,
-        fontFamily: FONT_FAMILY_JP
+        ...kanaFontSx,
+        whiteSpace: 'nowrap',
+        fontSize: FONT_SIZES[size]
       }}
     >
-      <Typography
-        component="span"
-        sx={{
-          ...kanaFontSx,
-          fontSize: metrics.baseFontSize
-        }}
-      >
-        {base}
-      </Typography>
-      <Typography
-        component="span"
-        sx={{
-          ...kanaFontSx,
-          fontSize: metrics.suffixSize,
-          mb: metrics.suffixMb,
-          ml: '-0.06em'
-        }}
-      >
-        {suffix}
-      </Typography>
-    </Box>
+      {base}
+      {suffix}
+    </Typography>
   );
 }

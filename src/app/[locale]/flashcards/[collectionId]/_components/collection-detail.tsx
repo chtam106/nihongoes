@@ -16,7 +16,7 @@ import {
 } from '@/app/[locale]/flashcards/_components/flashcards-list-tab.ts';
 import { isOldCardId } from '@/constants/flashcards/card-ids.ts';
 import { adjacentDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
-import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
+import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/card-item.ts';
 import {
   DEFAULT_COLLECTION_FRONT,
   FLASHCARD_COLLECTIONS_FRONT_KEY,
@@ -24,10 +24,8 @@ import {
   sanitizeCollectionFront,
   type DefaultCollection
 } from '@/constants/flashcards/collections.ts';
-import {
-  FlashcardDefaultsProvider,
-  useFlashcardResolver
-} from '@/features/flashcards/flashcard-defaults.tsx';
+import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
+import { useFlashcardResolver } from '@/features/flashcards/use-flashcard-resolver.ts';
 import { ReviewSession } from '@/features/flashcards/review-session.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';

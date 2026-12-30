@@ -10,11 +10,10 @@ import {
   lessonPath,
   lessonReadingPath,
   lessonSentencesPath,
-  lessonVocabularyPath,
-  lessonHasReading,
-  type CourseLevel,
-  type Lesson
-} from '@/constants/courses/index.ts';
+  lessonVocabularyPath
+} from '@/constants/courses/levels.ts';
+import { lessonHasReading } from '@/constants/courses/lesson-helpers.ts';
+import type { CourseLevel, Lesson } from '@/types/course.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
   FLOATING_RAIL_EDGE_OPEN_SHADOW,

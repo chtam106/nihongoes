@@ -6,6 +6,7 @@ import { alpha } from '@mui/material/styles';
 import { Brand } from '@/components/brand';
 import { LastPageSaver } from '@/components/history-button';
 import { LanguageSwitcher } from '@/components/language-switcher';
+import { OptionalPart } from '@/components/optional-part';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 
@@ -120,28 +121,30 @@ export function Header({ drawerWidth, mobileOpen, onToggleMobile }: HeaderProps)
               }}
             >
               <LanguageSwitcher />
-              <Suspense
-                fallback={
+              <OptionalPart>
+                <Suspense
+                  fallback={
+                    <Box
+                      sx={{
+                        width: 92,
+                        height: 40
+                      }}
+                      aria-hidden
+                    />
+                  }
+                >
                   <Box
                     sx={{
-                      width: 92,
-                      height: 40
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: 1.5
                     }}
-                    aria-hidden
-                  />
-                }
-              >
-                <Box
-                  sx={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 1.5
-                  }}
-                >
-                  <AppSettings />
-                  <AccountButton />
-                </Box>
-              </Suspense>
+                  >
+                    <AppSettings />
+                    <AccountButton />
+                  </Box>
+                </Suspense>
+              </OptionalPart>
             </Box>
           </Stack>
         </Box>

@@ -7,7 +7,7 @@ import { Box, Button, Dialog, IconButton } from '@mui/material';
 import { AppLink } from '@/components/app-link';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import type { GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
+import type { GrammarFlashcardData } from '@/constants/flashcards/card-item.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
 type GrammarDetailsDialogProps = {

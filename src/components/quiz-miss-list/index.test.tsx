@@ -57,7 +57,7 @@ describe('QuizMissList', () => {
     expect(screen.getByText(/Đáp án đúng:/)).toBeInTheDocument();
     expect(screen.getByText('water')).toBeInTheDocument();
     expect(screen.queryByText(/You chose:/)).not.toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: 'Nghe phát âm' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Nghe phát âm/ })).not.toBeInTheDocument();
   });
 
   it('puts one save icon before the missed word', () => {

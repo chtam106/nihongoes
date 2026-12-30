@@ -71,6 +71,9 @@ export function readStorageItem(key: string): string | null {
   }
 }
 
+/** Sent on `window` when a value could not be saved (`StorageWarning` tells the learner). */
+export const STORAGE_FAILED_EVENT = 'nihongoes-storage-failed';
+
 export function writeStorageItem(key: string, value: string) {
   if (typeof window === 'undefined') {
     return;
@@ -78,6 +81,12 @@ export function writeStorageItem(key: string, value: string) {
 
   try {
     window.localStorage.setItem(key, value);
+  } catch {
+    window.dispatchEvent(new Event(STORAGE_FAILED_EVENT));
+    return;
+  }
+
+  try {
     dropLegacyStorageKey(key);
     markSettingChanged(key);
     emitSyncedChange(key);

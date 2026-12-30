@@ -16,12 +16,14 @@ import { RollingNumber } from '@/components/rolling-number';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
+  isDue,
   isMissed,
   reviewedCardIdsOn,
   dayNumber,
   type ReviewCard,
   type ReviewGrade
 } from '@/constants/flashcards/srs.ts';
+import { hasOpenDialog } from '@/features/flashcards/card-menu.tsx';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
@@ -286,11 +288,17 @@ export function ReviewSession({
   const gradedIds = new Set(session.history.map((entry) => entry.cardId));
   // On a collection page the round follows the collection instead of the review list.
   const present = new Set(cards.map((item) => item.id));
-  const queue = shuffled.filter(
-    (item) => (collection ? present.has(item.id) : item.id in store.cards) || gradedIds.has(item.id)
-  );
   // Only a real review round writes grades to the schedule.
   const schedules = !practice && !collection;
+  const today = dayNumber();
+  // Graded today in another tab: grading it here again would push it too far ahead.
+  const doneElsewhere = (id: string) =>
+    schedules && store.cards[id]?.graded === today && !isDue(store.cards[id], today);
+  const queue = shuffled.filter(
+    (item) =>
+      gradedIds.has(item.id) ||
+      (collection ? present.has(item.id) : item.id in store.cards && !doneElsewhere(item.id))
+  );
   const card = queue[session.index];
   const [shownId, setShownId] = useState(card?.id);
 
@@ -386,7 +394,8 @@ export function ReviewSession({
         return;
       }
 
-      if (isOwnKeyTarget(event.target, event.key)) {
+      // Behind a dialog (statistics, schedule, add, remove) a key must not grade the card.
+      if (isOwnKeyTarget(event.target, event.key) || hasOpenDialog()) {
         return;
       }
 
@@ -439,7 +448,6 @@ export function ReviewSession({
 
   if (finished) {
     const reviewed = session.history.length;
-    const today = dayNumber();
     const reviewedTodayIds = reviewedCardIdsOn(store, today).filter(include);
     const reviewedToday = reviewedTodayIds.length;
 
@@ -771,7 +779,15 @@ export function ReviewSession({
                 key={swipeFeedback?.grade === value ? `${value}-${swipeFeedback.run}` : value}
                 variant="outlined"
                 color={GRADE_COLORS[value]}
-                onClick={() => act(value)}
+                onClick={(event) => {
+                  // After a mouse click or a tap the button lets go of the focus, so Space flips
+                  // the next card instead of pressing the button again.
+                  if (event.detail > 0) {
+                    event.currentTarget.blur();
+                  }
+
+                  act(value);
+                }}
                 aria-keyshortcuts={String(index + 1)}
                 sx={{
                   ...buttonSx,

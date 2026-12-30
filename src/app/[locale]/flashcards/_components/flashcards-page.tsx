@@ -39,14 +39,13 @@ import { PageContainer } from '@/components/page-container';
 import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import {
   isDefaultCollectionId,
+  MAX_NAME_LENGTH,
   type DefaultCollection,
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { groupDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
-import {
-  FlashcardDefaultsProvider,
-  useFlashcardResolver
-} from '@/features/flashcards/flashcard-defaults.tsx';
+import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
+import { useFlashcardResolver } from '@/features/flashcards/use-flashcard-resolver.ts';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useRouter } from 'next/navigation';
@@ -218,7 +217,8 @@ function CollectionsGrid({
                 component="span"
                 sx={{
                   fontWeight: 600,
-                  overflowWrap: 'break-word'
+                  maxWidth: '100%',
+                  overflowWrap: 'anywhere'
                 }}
               >
                 {collection.name}
@@ -370,7 +370,9 @@ function FlashcardsView({ tabFromUrl }: FlashcardsViewProps) {
   }, [locale, router, tabFromUrl]);
 
   const handleListTabChange = (_event: SyntheticEvent, value: FlashcardsListTab) => {
-    router.replace(pathInLocale(flashcardsListPath(value), locale), { scroll: false });
+    // Not `router.replace`: on this static page the router keeps the query the page was opened with,
+    // so after a reload on `?tab=mine` the tabs did nothing. `useSearchParams` follows this call.
+    window.history.replaceState(null, '', pathInLocale(flashcardsListPath(value), locale));
   };
   const [draft, setDraft] = useState('');
   const [createOpen, setCreateOpen] = useState(false);
@@ -542,11 +544,12 @@ function FlashcardsView({ tabFromUrl }: FlashcardsViewProps) {
             value={draft}
             onChange={(event) => setDraft(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === 'Enter') {
+              if (event.key === 'Enter' && !event.nativeEvent.isComposing) {
                 event.preventDefault();
                 handleCreate();
               }
             }}
+            slotProps={{ htmlInput: { maxLength: MAX_NAME_LENGTH } }}
             sx={{ mt: 1 }}
           />
         </DialogContent>
@@ -602,11 +605,12 @@ function FlashcardsView({ tabFromUrl }: FlashcardsViewProps) {
             value={renameValue}
             onChange={(event) => setRenameValue(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === 'Enter') {
+              if (event.key === 'Enter' && !event.nativeEvent.isComposing) {
                 event.preventDefault();
                 handleRename();
               }
             }}
+            slotProps={{ htmlInput: { maxLength: MAX_NAME_LENGTH } }}
             sx={{ mt: 1 }}
           />
         </DialogContent>

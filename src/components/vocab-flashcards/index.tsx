@@ -29,7 +29,7 @@ import {
   type FlashcardItem,
   type FlashcardLesson,
   type GrammarFlashcardData
-} from '@/constants/flashcards/catalog.ts';
+} from '@/constants/flashcards/card-item.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarDetailsDialog } from '@/components/grammar-details-dialog';
 import { hasOpenDialog } from '@/features/flashcards/card-menu.tsx';
@@ -613,12 +613,7 @@ export function FlipCard({
 
   const handleFlip = (event?: MouseEvent<HTMLElement>) => {
     const selection = window.getSelection();
-    const selectedHere = Boolean(
-      event &&
-      hasTextSelection() &&
-      selection?.anchorNode &&
-      event.currentTarget.contains(selection.anchorNode)
-    );
+    const selectedHere = Boolean(event && hasTextSelection(event.currentTarget));
     const press = pressRef.current;
     const dragged =
       event && press
@@ -658,15 +653,10 @@ export function FlipCard({
       // Flipping back and forth fast is a double or triple click, which would select the
       // word or the whole face. A single press still starts a drag selection.
       onMouseDown={(event) => {
-        const selection = window.getSelection();
         pressRef.current = {
           x: event.clientX,
           y: event.clientY,
-          hadSelection: Boolean(
-            hasTextSelection() &&
-            selection?.anchorNode &&
-            event.currentTarget.contains(selection.anchorNode)
-          )
+          hadSelection: hasTextSelection(event.currentTarget)
         };
 
         if (event.detail > 1) {
@@ -1200,9 +1190,14 @@ export function FlashcardStage({
         )}
       </Box>
       {/* Above both faces, and outside the sliding content so they stand still with the
-          card when it moves to another card; their own keys and clicks must not flip it. */}
+          card when it moves to another card; their own keys and clicks must not flip it. Every
+          other key goes on to the shortcuts (1, 2, Z, D...), also right after a click here. */}
       <Box
-        onKeyDown={(event) => event.stopPropagation()}
+        onKeyDown={(event) => {
+          if (event.key === ' ' || event.key === 'Enter') {
+            event.stopPropagation();
+          }
+        }}
         onPointerDown={(event) => event.stopPropagation()}
         sx={{
           position: 'absolute',
