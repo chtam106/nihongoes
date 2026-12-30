@@ -108,7 +108,7 @@ Lỗi logic là PHẢI SỬA: viết sẵn câu thay thế (câu Nhật và bả
 Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chuẩn, có gì khác với mục này thì theo file đó). Đọc từng câu trong file dữ liệu, vì trang thật đã tự bỏ khoảng trắng. Gồm cả bài viết câu.
 
 - Dấu câu: `、` đúng chỗ ngắt, không thiếu ở câu dài, không thừa ở câu ngắn. Câu hỏi có `？`, câu kể có `。`, `そうですか。` nghĩa "ra vậy" giữ `。`. Xét theo nghĩa của câu và bản dịch, đừng chỉ nhìn chữ `か`.
-- Các phần còn lại của file: dấu toàn chiều, `……`, `／`, `～` và `[ ]`, khoảng trắng, furigana, số đếm, số điện thoại, chữ Latin, và ID cũ trong `RENAMED_CARD_IDS` khi sửa câu đã đăng.
+- Các phần còn lại của file: dấu toàn chiều, `……`, `／`, `〜` và `[ ]`, khoảng trắng, furigana, số đếm, số điện thoại, chữ Latin, và ID cũ trong `RENAMED_CARD_IDS` khi sửa câu đã đăng.
 - Bài CHƯA có trong `CONVERTED` (`src/constants/courses/spoken-text.test.ts`) còn theo kiểu viết cũ: khoảng trắng, `か。` và số để trần thì chỉ ghi một dòng "bài chưa chuyển chuẩn", không báo từng câu. Vẫn báo từng câu nếu dấu câu thiếu hoặc sai làm hỏng nghĩa hay chỗ ngắt, hoặc furigana, cách đọc số sai.
 - Đề thi thử và luyện nghe không theo file này: soát dấu câu theo kiểu đề thật (`か。`, có khoảng trắng) như `mock-tests.md` và `listening.md`.
 

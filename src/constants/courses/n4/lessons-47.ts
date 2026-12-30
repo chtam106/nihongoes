@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 47 (hearsay そうです, ～ようです, ～がします). */
+/** Minna no Nihongo Shokyu II - Lesson 47 (hearsay そうです, 〜ようです, 〜がします). */
 export const n4Lesson47: Lesson<Bilingual> = {
   id: 'lesson-47',
   number: 47,
@@ -10,16 +10,16 @@ export const n4Lesson47: Lesson<Bilingual> = {
     en: 'I hear it will snow tomorrow'
   },
   focus: {
-    vi: 'Truyền đạt tin nghe được với thể thường + そうです, suy đoán từ dấu hiệu với ～ようです, và mô tả giác quan với ～がします.',
-    en: 'Pass on what you heard with plain form + そうです, make a guess from what you notice with ～ようです, and describe sounds, smells and tastes with ～がします.'
+    vi: 'Truyền đạt tin nghe được với thể thường + そうです, suy đoán từ dấu hiệu với 〜ようです, và mô tả giác quan với 〜がします.',
+    en: 'Pass on what you heard with plain form + そうです, make a guess from what you notice with 〜ようです, and describe sounds, smells and tastes with 〜がします.'
   },
   vocab: [
     {
       word: '{吹|ふ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thổi [風が～: gió thổi]',
-        en: 'to blow [風が～: the wind blows]'
+        vi: 'thổi [風が〜: gió thổi]',
+        en: 'to blow [風が〜: the wind blows]'
       }
     },
     {
@@ -34,16 +34,16 @@ export const n4Lesson47: Lesson<Bilingual> = {
       word: '{集|あつ}まります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tập trung [人が～: mọi người tập trung]',
-        en: 'to gather [人が～: people gather]'
+        vi: 'tập trung [人が〜: mọi người tập trung]',
+        en: 'to gather [人が〜: people gather]'
       }
     },
     {
       word: 'します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có (tiếng, mùi, vị, ...) [音が～: có tiếng động, においが～: có mùi]',
-        en: 'to be heard, smelled, tasted, ... [音が～: there is a sound, においが～: there is a smell]'
+        vi: 'có (tiếng, mùi, vị, ...) [音が〜: có tiếng động, においが〜: có mùi]',
+        en: 'to be heard, smelled, tasted, ... [音が〜: there is a sound, においが〜: there is a smell]'
       }
     },
     {
@@ -153,7 +153,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～によると',
+      word: '〜によると',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'theo ~ (nguồn thông tin)',
@@ -182,8 +182,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'trang điểm (～を します: trang điểm)',
-        en: 'makeup (～を します: to put on makeup)'
+        vi: 'trang điểm (〜を します: trang điểm)',
+        en: 'makeup (〜を します: to put on makeup)'
       }
     },
     {
@@ -207,8 +207,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'sống thọ (～します: sống lâu)',
-        en: 'long life (～します: to live a long life)'
+        vi: 'sống thọ (〜します: sống lâu)',
+        en: 'long life (〜します: to live a long life)'
       }
     }
   ],
@@ -375,8 +375,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         en: 'I hear that ~'
       },
       explanation: {
-        vi: 'Truyền lại tin mình nghe hoặc đọc được, không thêm ý kiến của mình. Muốn nói rõ nguồn tin thì đặt ～に よると ở đầu câu.\n- Động từ: thể thường ({降|ふ}る そうです, {降|ふ}らない そうです).\n- Tính từ い: giữ nguyên (おいしい そうです).\n- Tính từ な, danh từ: thêm だ (きれいだ そうです, {曇|くも}りだ そうです).\nĐừng nhầm với そうです ở bài 43:\n- {雨|あめ}が {降|ふ}りそうです: trông trời sắp mưa. {雨|あめ}が {降|ふ}る そうです: nghe nói trời mưa.\n- おいしそうです: trông ngon. おいしい そうです: nghe nói ngon.\nKhác với ～と {言|い}って いました (bài 33): mẫu đó cho biết chính người được nhắc đến đã nói, còn với そうです thì có thể nghe từ người đó hoặc từ người khác.',
-        en: 'Passes on something you heard or read, without adding your own opinion. To name the source, put ～に よると at the start of the sentence.\n- Verbs: plain form ({降|ふ}る そうです, {降|ふ}らない そうです).\n- い-adjectives: no change (おいしい そうです).\n- な-adjectives, nouns: add だ (きれいだ そうです, {曇|くも}りだ そうです).\nDo not mix it up with そうです from Lesson 43:\n- {雨|あめ}が {降|ふ}りそうです: it looks like rain. {雨|あめ}が {降|ふ}る そうです: I hear it will rain.\n- おいしそうです: it looks delicious. おいしい そうです: I hear it is delicious.\nIt also differs from ～と {言|い}って いました (Lesson 33): that pattern says the person themselves said it, while with そうです you may have heard it from that person or from someone else.'
+        vi: 'Truyền lại tin mình nghe hoặc đọc được, không thêm ý kiến của mình. Muốn nói rõ nguồn tin thì đặt 〜に よると ở đầu câu.\n- Động từ: thể thường ({降|ふ}る そうです, {降|ふ}らない そうです).\n- Tính từ い: giữ nguyên (おいしい そうです).\n- Tính từ な, danh từ: thêm だ (きれいだ そうです, {曇|くも}りだ そうです).\nĐừng nhầm với そうです ở bài 43:\n- {雨|あめ}が {降|ふ}りそうです: trông trời sắp mưa. {雨|あめ}が {降|ふ}る そうです: nghe nói trời mưa.\n- おいしそうです: trông ngon. おいしい そうです: nghe nói ngon.\nKhác với 〜と {言|い}って いました (bài 33): mẫu đó cho biết chính người được nhắc đến đã nói, còn với そうです thì có thể nghe từ người đó hoặc từ người khác.',
+        en: 'Passes on something you heard or read, without adding your own opinion. To name the source, put 〜に よると at the start of the sentence.\n- Verbs: plain form ({降|ふ}る そうです, {降|ふ}らない そうです).\n- い-adjectives: no change (おいしい そうです).\n- な-adjectives, nouns: add だ (きれいだ そうです, {曇|くも}りだ そうです).\nDo not mix it up with そうです from Lesson 43:\n- {雨|あめ}が {降|ふ}りそうです: it looks like rain. {雨|あめ}が {降|ふ}る そうです: I hear it will rain.\n- おいしそうです: it looks delicious. おいしい そうです: I hear it is delicious.\nIt also differs from 〜と {言|い}って いました (Lesson 33): that pattern says the person themselves said it, while with そうです you may have heard it from that person or from someone else.'
       },
       examples: [
         {
@@ -565,8 +565,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         en: 'There is a smell, sound, taste of ~'
       },
       explanation: {
-        vi: 'Nói về tiếng, mùi, vị mà người nói cảm nhận được: {音|おと} (âm thanh), {声|こえ} (tiếng người, con vật), におい (mùi), {味|あじ} (vị) + が します. Dùng が, không dùng を.\nVới tiếng thì nói ～が {聞|き}こえます (bài 27) cũng được, còn ～が します dùng được cả cho mùi và vị.',
-        en: 'Describes a sound, smell or taste that the speaker notices: {音|おと} (sound), {声|こえ} (the voice of a person or animal), におい (smell), {味|あじ} (taste) + が します. Use が, not を.\nFor sounds you can also say ～が {聞|き}こえます (Lesson 27), but ～が します works for smells and tastes too.'
+        vi: 'Nói về tiếng, mùi, vị mà người nói cảm nhận được: {音|おと} (âm thanh), {声|こえ} (tiếng người, con vật), におい (mùi), {味|あじ} (vị) + が します. Dùng が, không dùng を.\nVới tiếng thì nói 〜が {聞|き}こえます (bài 27) cũng được, còn 〜が します dùng được cả cho mùi và vị.',
+        en: 'Describes a sound, smell or taste that the speaker notices: {音|おと} (sound), {声|こえ} (the voice of a person or animal), におい (smell), {味|あじ} (taste) + が します. Use が, not を.\nFor sounds you can also say 〜が {聞|き}こえます (Lesson 27), but 〜が します works for smells and tastes too.'
       },
 
       examples: [

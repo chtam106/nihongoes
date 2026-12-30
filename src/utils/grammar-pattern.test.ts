@@ -65,8 +65,8 @@ describe('localizeGrammarPattern', () => {
     );
     expect(localizeGrammarPattern('i-adj さ / na-adj さ', 'en')).toBe('い-adj さ/な-adj さ');
     expect(localizeGrammarPattern('お V-ます-stem になります', 'en')).toBe('お V-stem になります');
-    expect(localizeGrammarPattern('plain し、plain し、～', 'en')).toBe(
-      'Plain form し、Plain form し、～'
+    expect(localizeGrammarPattern('plain し、plain し、〜', 'en')).toBe(
+      'Plain form し、Plain form し、〜'
     );
     expect(localizeGrammarPattern('Relative clause (plain form ＋ N)', 'en')).toBe(
       'Relative clause (plain form ＋ N)'

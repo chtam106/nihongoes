@@ -18,7 +18,10 @@ paths:
 - `、` đặt sau trạng ngữ hoặc chủ đề dài, giữa hai mệnh đề, và sau `はい` `いいえ` `じゃ` `ええと` `あのう`. Sau từ chỉ thời gian: chỉ có một cụm thì không chèn (`{毎|まい}{朝|あさ}パンを{食|た}べます。`), từ hai cụm trở lên thì chèn (`きのう、{京|きょう}{都|と}で{写|しゃ}{真|しん}を{撮|と}りました。`), hai từ kanji dính nhau khó đọc thì được chèn (`{月|げつ}{曜|よう}{日|び}、{何|なに}をしますか？`).
 - Từ vựng đơn không có `。` ở cuối. Câu chào hoàn chỉnh thì có (`ただいま。`).
 - Hai cách viết cùng âm trong một từ vựng ngăn bằng `／`: `{速|はや}い／{早|はや}い`, kèm `reading: 'はやい'` (người dùng chọn).
-- `～` và ghi chú `[ ]` chỉ dùng ở pattern, lời giải thích và headword (`{好|す}き [な]`), không đưa vào câu ví dụ.
+- `〜` và ghi chú `[ ]` chỉ dùng ở pattern, lời giải thích và headword (`{好|す}き [な]`), không đưa vào câu ví dụ.
+- Cả project chỉ dùng dấu `〜` (U+301C, dấu chuẩn của tiếng Nhật) cạnh chữ Nhật, không dùng `～` (U+FF5E, dấu mà bộ gõ Windows cho ra), ở từ vựng, mẫu ngữ pháp, lời giải thích, đề thi và chữ trên trang (theo ý người dùng, 30/12/2026): hai dấu nhìn gần như nhau nhưng cho ra hai mã card khác nhau. `src/constants/wave-dash.test.ts` báo lỗi khi có `～`. Dấu đó chỉ còn trong mã card cũ (`card-ids.ts`, `legacy-vocab-words.json`) và trong code bỏ dấu trước khi đọc.
+- Câu bỏ lửng kết thúc bằng `……。`, không để trần `……` (từ vựng `ちょっと……` giữ nguyên).
+- Viết `いっしょに` bằng kana trong mọi bài của khóa JLPT, không viết `一緒に` (theo ý người dùng, 30/12/2026).
 
 ## Khoảng trắng
 

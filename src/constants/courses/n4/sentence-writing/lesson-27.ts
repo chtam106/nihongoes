@@ -81,7 +81,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'N1 は ～ N2 は ～',
+      pattern: 'N1 は 〜 N2 は 〜',
       items: [
         {
           prompt: {

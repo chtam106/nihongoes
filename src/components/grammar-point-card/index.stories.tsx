@@ -55,7 +55,7 @@ export const MiniDialogue: Story = {
   args: {
     index: 12,
     point: {
-      pattern: '～ ね',
+      pattern: '〜 ね',
       title: 'ね (nhỉ / đúng không ạ)',
       explanation:
         'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại — giống "nhỉ", "đúng không" trong tiếng Việt.',

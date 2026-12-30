@@ -10,24 +10,24 @@ export const n4Lesson49: Lesson<Bilingual> = {
     en: 'The company president will be here soon'
   },
   focus: {
-    vi: 'Kính trọng hành động của người khác bằng V-られます, お～になります, động từ kính ngữ riêng, お／ご～ください và tiền tố お／ご, dùng kính ngữ ở thể thường, và nói lịch sự hơn với ～まして, ～ますので.',
-    en: 'Show respect for what other people do with V-られます, お～になります, verbs with their own respectful form, お／ご～ください and the prefixes お／ご, use respectful verbs in the plain form, and speak more politely with ～まして and ～ますので.'
+    vi: 'Kính trọng hành động của người khác bằng V-られます, お〜になります, động từ kính ngữ riêng, お／ご〜ください và tiền tố お／ご, dùng kính ngữ ở thể thường, và nói lịch sự hơn với 〜まして, 〜ますので.',
+    en: 'Show respect for what other people do with V-られます, お〜になります, verbs with their own respectful form, お／ご〜ください and the prefixes お／ご, use respectful verbs in the plain form, and speak more politely with 〜まして and 〜ますので.'
   },
   vocab: [
     {
       word: '{勤|つと}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm việc [会社に～: ở công ty] (khác 働きます: 会社で働きます)',
-        en: 'to work [会社に～: at a company] (unlike 働きます: 会社で働きます)'
+        vi: 'làm việc [会社に〜: ở công ty] (khác 働きます: 会社で働きます)',
+        en: 'to work [会社に〜: at a company] (unlike 働きます: 会社で働きます)'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ngồi xuống [いすに～: ghế] (chỉ ngồi lên ghế, lịch sự hơn すわります)',
-        en: 'to sit down [いすに～: on a chair] (only on a seat, more polite than すわります)'
+        vi: 'ngồi xuống [いすに〜: ghế] (chỉ ngồi lên ghế, lịch sự hơn すわります)',
+        en: 'to sit down [いすに〜: on a chair] (only on a seat, more polite than すわります)'
       }
     },
     {
@@ -216,7 +216,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{年|ねん}～{組|くみ}',
+      word: '〜{年|ねん}〜{組|くみ}',
       partOfSpeech: 'noun',
       meaning: {
         vi: 'lớp ~ khối ~ (５年２組: lớp 2 khối 5)',
@@ -608,8 +608,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Một số động từ có dạng kính ngữ riêng, mức kính trọng ngang お～になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- V-て います: V-て いらっしゃいます ({住|す}んで います → {住|す}んで いらっしゃいます)\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (bài 41)\nいらっしゃいます, なさいます, くださいます, おっしゃいます là động từ nhóm I, thể nguyên dạng là いらっしゃる, なさる, くださる, おっしゃる. Chỉ thể ます là đặc biệt: trước ます là い, không phải り. Các thể khác chia như thường: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nSai: いらっしゃります\nĐúng: いらっしゃいます\nKhi nói với khách hay người công ty khác, cấp trên của mình cũng là người phía mình, nên không dùng tôn kính ngữ. "Trưởng phòng đang ở phòng họp" là {部|ぶ}{長|ちょう}は {会|かい}{議|ぎ}{室|しつ}に おります (bài 50), không nói いらっしゃいます.',
-        en: 'Some verbs have their own respectful form, about as respectful as お～になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- V-て います: V-て いらっしゃいます ({住|す}んで います → {住|す}んで いらっしゃいます)\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (Lesson 41)\nいらっしゃいます, なさいます, くださいます and おっしゃいます are Group 1 verbs, with the dictionary forms いらっしゃる, なさる, くださる and おっしゃる. Only the ます form is special: it has い before ます, not り. The other forms are regular: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nWrong: いらっしゃります\nRight: いらっしゃいます\nWhen you talk to a customer or someone from another company, your own boss is on your side too, so do not use respectful language for them. "The department manager is in the meeting room" is {部|ぶ}{長|ちょう}は {会|かい}{議|ぎ}{室|しつ}に おります (Lesson 50), not いらっしゃいます.'
+        vi: 'Một số động từ có dạng kính ngữ riêng, mức kính trọng ngang お〜になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- V-て います: V-て いらっしゃいます ({住|す}んで います → {住|す}んで いらっしゃいます)\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (bài 41)\nいらっしゃいます, なさいます, くださいます, おっしゃいます là động từ nhóm I, thể nguyên dạng là いらっしゃる, なさる, くださる, おっしゃる. Chỉ thể ます là đặc biệt: trước ます là い, không phải り. Các thể khác chia như thường: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nSai: いらっしゃります\nĐúng: いらっしゃいます\nKhi nói với khách hay người công ty khác, cấp trên của mình cũng là người phía mình, nên không dùng tôn kính ngữ. "Trưởng phòng đang ở phòng họp" là {部|ぶ}{長|ちょう}は {会|かい}{議|ぎ}{室|しつ}に おります (bài 50), không nói いらっしゃいます.',
+        en: 'Some verbs have their own respectful form, about as respectful as お〜になります:\n- {行|い}きます, {来|き}ます, います: いらっしゃいます\n- V-て います: V-て いらっしゃいます ({住|す}んで います → {住|す}んで いらっしゃいます)\n- たべます, のみます: {召|め}し{上|あ}がります\n- いいます: おっしゃいます\n- します: なさいます ({出|しゅっ}{張|ちょう}します → {出|しゅっ}{張|ちょう}なさいます)\n- みます: ご{覧|らん}になります\n- しっています: ご{存|ぞん}じです\n- くれます: くださいます (Lesson 41)\nいらっしゃいます, なさいます, くださいます and おっしゃいます are Group 1 verbs, with the dictionary forms いらっしゃる, なさる, くださる and おっしゃる. Only the ます form is special: it has い before ます, not り. The other forms are regular: いらっしゃらない, いらっしゃった, いらっしゃらなかった.\nWrong: いらっしゃります\nRight: いらっしゃいます\nWhen you talk to a customer or someone from another company, your own boss is on your side too, so do not use respectful language for them. "The department manager is in the meeting room" is {部|ぶ}{長|ちょう}は {会|かい}{議|ぎ}{室|しつ}に おります (Lesson 50), not いらっしゃいます.'
       },
 
       examples: [
@@ -700,7 +700,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'お／ご ～ ください',
+      pattern: 'お／ご 〜 ください',
       flashcardSentences: [
         {
           ja: 'どうぞお{掛|か}けください。',
@@ -747,8 +747,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Polite invitations and instructions'
       },
       explanation: {
-        vi: 'Dùng để mời, hướng dẫn hoặc nhờ, kính trọng hơn ～てください (bài 14):\n- Nhóm I, II: お + động từ bỏ ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Nhóm III (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). Riêng {電|でん}{話|わ}します dùng お: お{電|でん}{話|わ}ください.\nĐộng từ chỉ có một âm tiết trước ます (みます, ねます, ...) không dùng mẫu này.\nĐộng từ có dạng kính ngữ riêng thì lấy thể て của dạng đó + ください: {召|め}し{上|あ}がってください, いらっしゃってください. Riêng ご{覧|らん}になってください hay nói gọn là ご{覧|らん}ください.',
-        en: 'Use it to invite someone to do something, to give instructions or to make a request. It is more respectful than ～てください (Lesson 14):\n- Groups 1 and 2: お + the verb without ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Group 3 (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). {電|でん}{話|わ}します takes お: お{電|でん}{話|わ}ください.\nVerbs with only one syllable before ます (みます, ねます, ...) do not take this pattern.\nVerbs with their own respectful form use the て form of that form + ください: {召|め}し{上|あ}がってください, いらっしゃってください. ご{覧|らん}になってください is often shortened to ご{覧|らん}ください.'
+        vi: 'Dùng để mời, hướng dẫn hoặc nhờ, kính trọng hơn 〜てください (bài 14):\n- Nhóm I, II: お + động từ bỏ ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Nhóm III (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). Riêng {電|でん}{話|わ}します dùng お: お{電|でん}{話|わ}ください.\nĐộng từ chỉ có một âm tiết trước ます (みます, ねます, ...) không dùng mẫu này.\nĐộng từ có dạng kính ngữ riêng thì lấy thể て của dạng đó + ください: {召|め}し{上|あ}がってください, いらっしゃってください. Riêng ご{覧|らん}になってください hay nói gọn là ご{覧|らん}ください.',
+        en: 'Use it to invite someone to do something, to give instructions or to make a request. It is more respectful than 〜てください (Lesson 14):\n- Groups 1 and 2: お + the verb without ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Group 3 (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). {電|でん}{話|わ}します takes お: お{電|でん}{話|わ}ください.\nVerbs with only one syllable before ます (みます, ねます, ...) do not take this pattern.\nVerbs with their own respectful form use the て form of that form + ください: {召|め}し{上|あ}がってください, いらっしゃってください. ご{覧|らん}になってください is often shortened to ご{覧|らん}ください.'
       },
 
       examples: [
@@ -977,7 +977,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'V-まして、～',
+      pattern: 'V-まして、〜',
       flashcardSentences: [
         {
           ja: '{電|でん}{車|しゃ}が{遅|おく}れまして、{会|かい}{議|ぎ}に{間|ま}に{合|あ}いませんでした。',
@@ -1045,7 +1045,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-ますので、～',
+      pattern: 'V-ますので、〜',
       flashcardSentences: [
         {
           ja: 'きょうは{母|はは}が{来|き}ますので、{早|はや}く{帰|かえ}ってもいいですか？',

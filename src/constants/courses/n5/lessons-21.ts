@@ -43,24 +43,24 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: '{勝|か}ちます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thắng (試合に～: thắng trận đấu)',
-        en: 'to win (試合に～: win a match)'
+        vi: 'thắng (試合に〜: thắng trận đấu)',
+        en: 'to win (試合に〜: win a match)'
       }
     },
     {
       word: '{負|ま}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thua (試合に～: thua trận đấu)',
-        en: 'to lose, to be beaten (試合に～: lose a match)'
+        vi: 'thua (試合に〜: thua trận đấu)',
+        en: 'to lose, to be beaten (試合に〜: lose a match)'
       }
     },
     {
       word: 'あります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'được tổ chức, diễn ra (お祭りが～: lễ hội được tổ chức)',
-        en: 'to be held, to take place (お祭りが～: a festival is held)'
+        vi: 'được tổ chức, diễn ra (お祭りが〜: lễ hội được tổ chức)',
+        en: 'to be held, to take place (お祭りが〜: a festival is held)'
       }
     },
     {
@@ -84,16 +84,16 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: '{辞|や}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bỏ, nghỉ hẳn (会社を～: nghỉ việc ở công ty)',
-        en: "to quit (会社を～: quit one's job at a company)"
+        vi: 'bỏ, nghỉ hẳn (会社を〜: nghỉ việc ở công ty)',
+        en: "to quit (会社を〜: quit one's job at a company)"
       }
     },
     {
       word: '{気|き}をつけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cẩn thận, chú ý (車に～: coi chừng xe)',
-        en: 'to be careful, to watch out (車に～: watch out for cars)'
+        vi: 'cẩn thận, chú ý (車に〜: coi chừng xe)',
+        en: 'to be careful, to watch out (車に〜: watch out for cars)'
       }
     },
     {
@@ -244,24 +244,24 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: 'スピーチ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'speech - bài phát biểu (～を します: phát biểu)',
-        en: 'speech (～を します: to give a speech)'
+        vi: 'speech - bài phát biểu (〜を します: phát biểu)',
+        en: 'speech (〜を します: to give a speech)'
       }
     },
     {
       word: '{試|し}{合|あい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'trận đấu (～を します: thi đấu)',
-        en: 'match, game (～を します: play a match)'
+        vi: 'trận đấu (〜を します: thi đấu)',
+        en: 'match, game (〜を します: play a match)'
       }
     },
     {
       word: 'アルバイト',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc làm thêm (～を します: làm thêm)',
-        en: 'part-time job (～を します: work part-time)'
+        vi: 'việc làm thêm (〜を します: làm thêm)',
+        en: 'part-time job (〜を します: work part-time)'
       }
     },
     {
@@ -276,8 +276,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: '{話|はなし}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'câu chuyện, bài nói chuyện (～を します: nói chuyện)',
-        en: 'story, talk (～を します: to talk)'
+        vi: 'câu chuyện, bài nói chuyện (〜を します: nói chuyện)',
+        en: 'story, talk (〜を します: to talk)'
       }
     },
     {
@@ -369,7 +369,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～について',
+      word: '〜について',
       partOfSpeech: 'particle',
       meaning: {
         vi: 'về ~ (chủ đề nói tới)',
@@ -411,7 +411,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～でも{飲|の}みませんか？',
+      word: '〜でも{飲|の}みませんか？',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Mình uống ~ hay gì đó nhé?',
@@ -750,7 +750,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '「～」／Plain form ＋ と{言|い}います',
+      pattern: '「〜」／Plain form ＋ と{言|い}います',
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんはあした{休|やす}むと{言|い}いました。',
@@ -927,8 +927,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Checking and guessing'
       },
       explanation: {
-        vi: 'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng ～ですか, ～ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.',
-        en: 'Plain form + でしょう has two uses.\n- With a rising voice (でしょう？): you check something you think the listener also knows or agrees with, like "..., right?". It is better not to use it with your superiors. Ask them with ～ですか or ～ますか.\n- With a falling voice (でしょう。): you make a guess, like "probably". It often goes with たぶん or きっと, and you often hear it in weather forecasts.\nWith nouns and な-adjectives, drop だ: say {暇|ひま}でしょう, not {暇|ひま}だでしょう.'
+        vi: 'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng 〜ですか, 〜ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.',
+        en: 'Plain form + でしょう has two uses.\n- With a rising voice (でしょう？): you check something you think the listener also knows or agrees with, like "..., right?". It is better not to use it with your superiors. Ask them with 〜ですか or 〜ますか.\n- With a falling voice (でしょう。): you make a guess, like "probably". It often goes with たぶん or きっと, and you often hear it in weather forecasts.\nWith nouns and な-adjectives, drop だ: say {暇|ひま}でしょう, not {暇|ひま}だでしょう.'
       },
 
       examples: [

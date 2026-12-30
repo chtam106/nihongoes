@@ -18,8 +18,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{売|う}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bán được, bán chạy [パンがよく～: bánh mì bán chạy]',
-        en: 'to sell, to be sold [パンがよく～: bread sells well]'
+        vi: 'bán được, bán chạy [パンがよく〜: bánh mì bán chạy]',
+        en: 'to sell, to be sold [パンがよく〜: bread sells well]'
       }
     },
     {
@@ -50,8 +50,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{通|かよ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'theo học, đi đều đặn đến một nơi [大学に～: đại học]',
-        en: 'to attend, to go to a place regularly [大学に～: university]'
+        vi: 'theo học, đi đều đặn đến một nơi [大学に〜: đại học]',
+        en: 'to attend, to go to a place regularly [大学に〜: university]'
       }
     },
     {
@@ -122,8 +122,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{経|けい}{験|けん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'kinh nghiệm [～が あります: có ~] [～を します: trải qua, có thêm ~]',
-        en: 'experience [～が あります: to have ~] [～を します: to go through, to gain ~]'
+        vi: 'kinh nghiệm [〜が あります: có ~] [〜を します: trải qua, có thêm ~]',
+        en: 'experience [〜が あります: to have ~] [〜を します: to go through, to gain ~]'
       }
     },
     {
@@ -139,8 +139,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'được yêu thích [学生に ～が あります: được sinh viên yêu thích]',
-        en: 'popularity [学生に ～が あります: to be popular with students]'
+        vi: 'được yêu thích [学生に 〜が あります: được sinh viên yêu thích]',
+        en: 'popularity [学生に 〜が あります: to be popular with students]'
       }
     },
     {
@@ -256,7 +256,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{家|か}',
+      word: '〜{家|か}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'nhà ~ (người làm nghề, 小説家: nhà văn)',
@@ -264,7 +264,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{機|き}',
+      word: '〜{機|き}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'máy ~ (洗濯機: máy giặt)',
@@ -331,8 +331,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: 'それに',
       partOfSpeech: 'conjunction',
       meaning: {
-        vi: 'hơn nữa, lại còn (thêm một ý cùng chiều, hay đi với ～し)',
-        en: 'besides, on top of that (adds a similar point, often used with ～し)'
+        vi: 'hơn nữa, lại còn (thêm một ý cùng chiều, hay đi với 〜し)',
+        en: 'besides, on top of that (adds a similar point, often used with 〜し)'
       }
     },
     {
@@ -371,8 +371,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{参|さん}{加|か}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tham gia [イベントに～: sự kiện]',
-        en: 'to take part, to participate [イベントに～: in an event]'
+        vi: 'tham gia [イベントに〜: sự kiện]',
+        en: 'to take part, to participate [イベントに〜: in an event]'
       }
     },
     {
@@ -688,8 +688,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
         en: 'Doing two things at once'
       },
       explanation: {
-        vi: 'Bỏ ます của V1 rồi thêm ながら ({見|み}ます → {見|み}ながら): cùng một người vừa làm V1 vừa làm V2. V2 đứng cuối câu là hành động chính, và cũng cho biết thì của câu. V-ながら còn dùng cho hai việc cùng kéo dài trong một thời gian dài ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).\nThể て (bài 16) kể xong việc này đến việc kia, ～たり (bài 19) kể vài việc làm ví dụ, còn ながら là hai việc cùng lúc. ながら ở đây chỉ nối hai hành động. Khi tả người hay vật "vừa rẻ vừa ngon" thì dùng ～し (điểm 4).',
-        en: 'Drop the ます of V1 and add ながら ({見|み}ます → {見|み}ながら): one person does V2 while doing V1. V2, at the end of the sentence, is the main action, and it also shows the tense of the sentence. V-ながら is also used for two things that go on together over a long period ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).\nThe て form (Lesson 16) tells one action after another, ～たり (Lesson 19) gives a few actions as examples, and ながら is for two actions at the same time. ながら is like "while" in "I listen to music while I cook", and it only joins two actions.'
+        vi: 'Bỏ ます của V1 rồi thêm ながら ({見|み}ます → {見|み}ながら): cùng một người vừa làm V1 vừa làm V2. V2 đứng cuối câu là hành động chính, và cũng cho biết thì của câu. V-ながら còn dùng cho hai việc cùng kéo dài trong một thời gian dài ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).\nThể て (bài 16) kể xong việc này đến việc kia, 〜たり (bài 19) kể vài việc làm ví dụ, còn ながら là hai việc cùng lúc. ながら ở đây chỉ nối hai hành động. Khi tả người hay vật "vừa rẻ vừa ngon" thì dùng 〜し (điểm 4).',
+        en: 'Drop the ます of V1 and add ながら ({見|み}ます → {見|み}ながら): one person does V2 while doing V1. V2, at the end of the sentence, is the main action, and it also shows the tense of the sentence. V-ながら is also used for two things that go on together over a long period ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).\nThe て form (Lesson 16) tells one action after another, 〜たり (Lesson 19) gives a few actions as examples, and ながら is for two actions at the same time. ながら is like "while" in "I listen to music while I cook", and it only joins two actions.'
       },
       examples: [
         {
@@ -872,7 +872,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'plain し、plain し、～',
+      pattern: 'plain し、plain し、〜',
       flashcardSentences: [
         {
           ja: 'この{店|みせ}は{安|やす}いし、おいしいし、よく{来|き}ます。',
@@ -934,8 +934,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
         en: 'Giving several traits or reasons'
       },
       explanation: {
-        vi: 'Dùng し để kể ra các đặc điểm của cùng một người, một vật, hoặc các lý do cho ý phía sau, thường từ hai trở lên. Các ý phải cùng chiều: cùng khen, cùng chê, hoặc cùng là lý do dẫn tới một kết quả. Nghĩa là "vừa ... vừa ..., lại còn ..." nên が và を thường đổi thành も. Có thể thêm それに trước ý cuối.\n- Động từ: thể thường (できるし).\n- Tính từ い: giữ nguyên ({安|やす}いし).\n- Tính từ な: thêm だ ({親|しん}{切|せつ}だし).\n- Danh từ: thêm だ ({休|やす}みだし).\nPhủ định và quá khứ giữ thể thường ({休|やす}みじゃ ないし, {休|やす}みだったし). Chỉ dùng một し cũng được, khi đó ngầm ý còn lý do khác. Khi nêu lý do, có thể bỏ lửng phần kết quả (……し), hoặc kết lý do cuối bằng から (～ですから, ～ますから).\n～くて, ～で (bài 16) chỉ nối các ý lại, còn し có ý "không chỉ vậy, còn nữa". から (bài 9) nêu một lý do, còn し kể nhiều lý do.',
-        en: 'Use し to list qualities of one person or thing, or reasons for what comes next, usually two or more. The points must go in the same direction: all good, all bad, or all reasons for the same result. It means "... and ..., and what\'s more ...", so が and を often become も. You can add それに before the last point.\n- Verbs: plain form (できるし).\n- い-adjectives: no change ({安|やす}いし).\n- な-adjectives: add だ ({親|しん}{切|せつ}だし).\n- Nouns: add だ ({休|やす}みだし).\nNegatives and the past also use the plain form ({休|やす}みじゃ ないし, {休|やす}みだったし). You can use し just once, which hints that there are other reasons. When giving reasons, you can leave the result unsaid (……し), or end the last reason with から (～ですから, ～ますから).\n～くて and ～で (Lesson 16) just join points together, while し adds the idea of "and that\'s not all". から (Lesson 9) gives one reason, while し lists several.'
+        vi: 'Dùng し để kể ra các đặc điểm của cùng một người, một vật, hoặc các lý do cho ý phía sau, thường từ hai trở lên. Các ý phải cùng chiều: cùng khen, cùng chê, hoặc cùng là lý do dẫn tới một kết quả. Nghĩa là "vừa ... vừa ..., lại còn ..." nên が và を thường đổi thành も. Có thể thêm それに trước ý cuối.\n- Động từ: thể thường (できるし).\n- Tính từ い: giữ nguyên ({安|やす}いし).\n- Tính từ な: thêm だ ({親|しん}{切|せつ}だし).\n- Danh từ: thêm だ ({休|やす}みだし).\nPhủ định và quá khứ giữ thể thường ({休|やす}みじゃ ないし, {休|やす}みだったし). Chỉ dùng một し cũng được, khi đó ngầm ý còn lý do khác. Khi nêu lý do, có thể bỏ lửng phần kết quả (……し), hoặc kết lý do cuối bằng から (〜ですから, 〜ますから).\n〜くて, 〜で (bài 16) chỉ nối các ý lại, còn し có ý "không chỉ vậy, còn nữa". から (bài 9) nêu một lý do, còn し kể nhiều lý do.',
+        en: 'Use し to list qualities of one person or thing, or reasons for what comes next, usually two or more. The points must go in the same direction: all good, all bad, or all reasons for the same result. It means "... and ..., and what\'s more ...", so が and を often become も. You can add それに before the last point.\n- Verbs: plain form (できるし).\n- い-adjectives: no change ({安|やす}いし).\n- な-adjectives: add だ ({親|しん}{切|せつ}だし).\n- Nouns: add だ ({休|やす}みだし).\nNegatives and the past also use the plain form ({休|やす}みじゃ ないし, {休|やす}みだったし). You can use し just once, which hints that there are other reasons. When giving reasons, you can leave the result unsaid (……し), or end the last reason with から (〜ですから, 〜ますから).\n〜くて and 〜で (Lesson 16) just join points together, while し adds the idea of "and that\'s not all". から (Lesson 9) gives one reason, while し lists several.'
       },
       examples: [
         {
@@ -1070,8 +1070,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
         en: "That's why, so"
       },
       explanation: {
-        vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên". Đừng nhầm với それに ("hơn nữa", thêm một ý) và それから ("sau đó" ở bài 6, "rồi còn" ở bài 17). Sau それで không nhờ, rủ hay ra lệnh. Khi đó dùng から hoặc ですから. ですから (bài 17) cũng nghĩa là "vì vậy" và cũng đứng đầu câu sau, nhưng sau ですから nhờ, rủ được. Ví dụ: {時|じ}{間|かん}が ありません。ですから、{急|いそ}いで ください (Không có thời gian. Vì vậy hãy nhanh lên). Khi nghe lý do rồi hiểu ra, nói それで ～んですね ("thảo nào ...").',
-        en: 'それで links two sentences: the first gives a cause or reason, and the second gives the result. It means "that\'s why, so". Do not confuse it with それに ("besides", adding a point) or それから ("after that" in Lesson 6, "and also" in Lesson 17). A request, an invitation or a command cannot follow それで. Use から or ですから for those. ですから (Lesson 17) also means "so" and also starts the second sentence, but requests and invitations can follow it. Example: {時|じ}{間|かん}が ありません。ですから、{急|いそ}いで ください (There is no time. So please hurry). When you hear a reason and something suddenly makes sense, say それで ～んですね ("so that\'s why ...").'
+        vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên". Đừng nhầm với それに ("hơn nữa", thêm một ý) và それから ("sau đó" ở bài 6, "rồi còn" ở bài 17). Sau それで không nhờ, rủ hay ra lệnh. Khi đó dùng から hoặc ですから. ですから (bài 17) cũng nghĩa là "vì vậy" và cũng đứng đầu câu sau, nhưng sau ですから nhờ, rủ được. Ví dụ: {時|じ}{間|かん}が ありません。ですから、{急|いそ}いで ください (Không có thời gian. Vì vậy hãy nhanh lên). Khi nghe lý do rồi hiểu ra, nói それで 〜んですね ("thảo nào ...").',
+        en: 'それで links two sentences: the first gives a cause or reason, and the second gives the result. It means "that\'s why, so". Do not confuse it with それに ("besides", adding a point) or それから ("after that" in Lesson 6, "and also" in Lesson 17). A request, an invitation or a command cannot follow それで. Use から or ですから for those. ですから (Lesson 17) also means "so" and also starts the second sentence, but requests and invitations can follow it. Example: {時|じ}{間|かん}が ありません。ですから、{急|いそ}いで ください (There is no time. So please hurry). When you hear a reason and something suddenly makes sense, say それで 〜んですね ("so that\'s why ...").'
       },
       examples: [
         {

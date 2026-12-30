@@ -42,7 +42,7 @@ export const n4Lesson35SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～は ありませんか',
+      pattern: '〜は ありませんか',
       items: [
         {
           prompt: {
@@ -81,7 +81,7 @@ export const n4Lesson35SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～ば ～ほど',
+      pattern: '〜ば 〜ほど',
       items: [
         {
           prompt: {

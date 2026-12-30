@@ -18,64 +18,64 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: '{増|ふ}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tăng (về số lượng) [輸出が～: xuất khẩu tăng]',
-        en: 'to increase (in amount) [輸出が～: exports increase]'
+        vi: 'tăng (về số lượng) [輸出が〜: xuất khẩu tăng]',
+        en: 'to increase (in amount) [輸出が〜: exports increase]'
       }
     },
     {
       word: '{減|へ}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'giảm (về số lượng) [輸出が～: xuất khẩu giảm]',
-        en: 'to decrease (in amount) [輸出が～: exports decrease]'
+        vi: 'giảm (về số lượng) [輸出が〜: xuất khẩu giảm]',
+        en: 'to decrease (in amount) [輸出が〜: exports decrease]'
       }
     },
     {
       word: '{上|あ}がります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tăng, lên [値段が～: giá tăng]',
-        en: 'to go up, to rise [値段が～: prices go up]'
+        vi: 'tăng, lên [値段が〜: giá tăng]',
+        en: 'to go up, to rise [値段が〜: prices go up]'
       }
     },
     {
       word: '{下|さ}がります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'giảm, xuống [値段が～: giá giảm]',
-        en: 'to go down [値段が～: prices go down]'
+        vi: 'giảm, xuống [値段が〜: giá giảm]',
+        en: 'to go down [値段が〜: prices go down]'
       }
     },
     {
       word: '{切|き}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bị đứt [ひもが～: dây bị đứt]',
-        en: 'to snap, to break [ひもが～: a string snaps]'
+        vi: 'bị đứt [ひもが〜: dây bị đứt]',
+        en: 'to snap, to break [ひもが〜: a string snaps]'
       }
     },
     {
       word: 'とれます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bị đứt, rời ra [ボタンが～: cúc áo bị đứt]',
-        en: 'to come off [ボタンが～: a button comes off]'
+        vi: 'bị đứt, rời ra [ボタンが〜: cúc áo bị đứt]',
+        en: 'to come off [ボタンが〜: a button comes off]'
       }
     },
     {
       word: '{落|お}ちます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bị rơi [荷物が～: hành lý bị rơi]',
-        en: 'to fall [荷物が～: luggage falls]'
+        vi: 'bị rơi [荷物が〜: hành lý bị rơi]',
+        en: 'to fall [荷物が〜: luggage falls]'
       }
     },
     {
       word: 'なくなります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hết [ガソリンが～: hết xăng]; mất, không thấy đâu nữa',
-        en: 'to run out [ガソリンが～: gasoline runs out]; to be lost, to disappear'
+        vi: 'hết [ガソリンが〜: hết xăng]; mất, không thấy đâu nữa',
+        en: 'to run out [ガソリンが〜: gasoline runs out]; to be lost, to disappear'
       }
     },
     {
@@ -267,7 +267,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
         },
         {
           speakerId: 'schmidt',
-          ja: 'ありがとうございます。{妻|つま}はいろいろなことに{興|きょう}{味|み}があって、{一|いっ}{緒|しょ}にいると、{楽|たの}しいです。',
+          ja: 'ありがとうございます。{妻|つま}はいろいろなことに{興|きょう}{味|み}があって、いっしょにいると、{楽|たの}しいです。',
           meaning: {
             vi: 'Cảm ơn chị. Vợ tôi thích và quan tâm nhiều thứ, nên khi ở cùng nhau rất là thú vị.',
             en: "Thank you. My wife is interested in all kinds of things, so it's fun being with her."

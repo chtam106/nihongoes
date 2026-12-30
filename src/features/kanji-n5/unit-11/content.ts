@@ -282,7 +282,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     {
       speaker: person('リン'),
       ja: '{夏|なつ}{休|やす}みに{何|なに}をしたいですか？',
-      meaning: b('Kỳ nghỉ hè bạn muốn làm gì?', 'What do you want to do during the summer break?')
+      meaning: b('Kỳ nghỉ hè bạn muốn làm gì?', 'What do you want to do during summer vacation?')
     },
     {
       speaker: person('トム'),
@@ -679,10 +679,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
   },
   {
     ja: '{夏|なつ}{休|やす}みに__外国__へ{行|い}きたいです。',
-    meaning: b(
-      'Kỳ nghỉ hè tôi muốn đi nước ngoài.',
-      'I want to go abroad during the summer break.'
-    ),
+    meaning: b('Kỳ nghỉ hè tôi muốn đi nước ngoài.', 'I want to go abroad during summer vacation.'),
     choices: ['そとくに', 'がいごく', 'がいこく'],
     answer: 'がいこく',
     word: words.abroad

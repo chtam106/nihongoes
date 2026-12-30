@@ -34,8 +34,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{売|う}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bán (車を～: bán xe hơi)',
-        en: 'to sell (車を～: sell cars)'
+        vi: 'bán (車を〜: bán xe hơi)',
+        en: 'to sell (車を〜: sell cars)'
       }
     },
     {
@@ -66,8 +66,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{思|おも}い{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhớ ra, nhớ lại (名前を～: nhớ ra tên)',
-        en: 'to remember, to recall (名前を～: recall a name)'
+        vi: 'nhớ ra, nhớ lại (名前を〜: nhớ ra tên)',
+        en: 'to remember, to recall (名前を〜: recall a name)'
       }
     },
     {

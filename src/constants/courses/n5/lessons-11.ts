@@ -143,7 +143,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{人|にん}',
+      word: '〜{人|にん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm người',
@@ -151,7 +151,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{台|だい}',
+      word: '〜{台|だい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm máy móc, xe cộ',
@@ -159,7 +159,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{枚|まい}',
+      word: '〜{枚|まい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm vật mỏng (giấy, tem, áo sơ mi, ...)',
@@ -167,7 +167,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{回|かい}',
+      word: '〜{回|かい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm số lần',
@@ -343,7 +343,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{時|じ}{間|かん}',
+      word: '〜{時|じ}{間|かん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm số giờ (khoảng thời gian)',
@@ -351,7 +351,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{週|しゅう}{間|かん}',
+      word: '〜{週|しゅう}{間|かん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm số tuần',
@@ -359,7 +359,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～か{月|げつ}',
+      word: '〜か{月|げつ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm số tháng',
@@ -367,7 +367,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{年|ねん}',
+      word: '〜{年|ねん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm số năm',
@@ -375,7 +375,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～ぐらい',
+      word: '〜ぐらい',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'adverb',
       meaning: {
@@ -408,7 +408,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～だけ',
+      word: '〜だけ',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'adverb',
       meaning: {
@@ -443,7 +443,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～でお{願|ねが}いします。',
+      word: '〜でお{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Cho tôi ~ ạ. (khi chọn một trong vài lựa chọn: cách gửi, món ăn, ...)',
@@ -467,7 +467,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'ちょっと～まで。',
+      word: 'ちょっと〜まで。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Tôi ra ~ một lát. (đáp khi được hỏi đi đâu đấy)',
@@ -791,8 +791,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         en: 'Counters'
       },
       explanation: {
-        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Đếm người thì dùng ひとり/ふたり/〜にん, máy móc và xe dùng 〜だい, vật mỏng (giấy, tem, áo sơ mi, ...) dùng 〜まい, số lần dùng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
-        en: 'In Japanese, a number usually needs a counter, a small word that depends on what you count, a bit like "sheets" in "two sheets of paper". Use ひとつ～とお to count things from 1 to 10. Count people with ひとり/ふたり/〜にん, machines and vehicles with 〜だい, thin, flat things (paper, stamps, shirts, ...) with 〜まい, and the number of times with 〜かい. The number + counter goes right before the verb, with no particle: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the noun + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ is read よっつ, as in the vocabulary list. From 11 up, use the ordinary numbers without つ.\nSome readings change: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ or はっかげつ (both are correct), {１０|じゅっ}か{月|げつ} じゅっかげつ. A number of days is read like the dates on a calendar: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. But one day is {１日|いちにち} いちにち, not ついたち. {台|だい} and {枚|まい} do not change.'
+        vi: 'Dùng ひとつ〜とお để đếm đồ vật từ 1 đến 10. Đếm người thì dùng ひとり/ふたり/〜にん, máy móc và xe dùng 〜だい, vật mỏng (giấy, tem, áo sơ mi, ...) dùng 〜まい, số lần dùng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
+        en: 'In Japanese, a number usually needs a counter, a small word that depends on what you count, a bit like "sheets" in "two sheets of paper". Use ひとつ〜とお to count things from 1 to 10. Count people with ひとり/ふたり/〜にん, machines and vehicles with 〜だい, thin, flat things (paper, stamps, shirts, ...) with 〜まい, and the number of times with 〜かい. The number + counter goes right before the verb, with no particle: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the noun + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ is read よっつ, as in the vocabulary list. From 11 up, use the ordinary numbers without つ.\nSome readings change: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ or はっかげつ (both are correct), {１０|じゅっ}か{月|げつ} じゅっかげつ. A number of days is read like the dates on a calendar: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. But one day is {１日|いちにち} いちにち, not ついたち. {台|だい} and {枚|まい} do not change.'
       },
       examples: [
         {

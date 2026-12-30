@@ -34,8 +34,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{迎|むか}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đón (友達を～: đón bạn bè)',
-        en: 'to pick up, to go to meet (友達を～: pick up a friend)'
+        vi: 'đón (友達を〜: đón bạn bè)',
+        en: 'to pick up, to go to meet (友達を〜: pick up a friend)'
       }
     },
     {
@@ -75,8 +75,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{散|さん}{歩|ぽ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đi dạo (公園を～: dạo ở công viên)',
-        en: 'to take a walk (公園を～: walk in the park)'
+        vi: 'đi dạo (公園を〜: dạo ở công viên)',
+        en: 'to take a walk (公園を〜: walk in the park)'
       }
     },
     {
@@ -140,16 +140,16 @@ export const n5Lesson13: Lesson<Bilingual> = {
       word: '{釣|つ}り',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc câu cá (～を します: câu cá)',
-        en: 'fishing (～を します: to fish)'
+        vi: 'việc câu cá (〜を します: câu cá)',
+        en: 'fishing (〜を します: to fish)'
       }
     },
     {
       word: 'スキー',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ski - môn trượt tuyết (～を します: trượt tuyết)',
-        en: 'skiing (～を します: to ski)'
+        vi: 'ski - môn trượt tuyết (〜を します: trượt tuyết)',
+        en: 'skiing (〜を します: to ski)'
       }
     },
     {
@@ -185,7 +185,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～ごろ',
+      word: '〜ごろ',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'khoảng ~ (mốc thời gian: khoảng 3 giờ, khoảng tháng 5, ...)',
@@ -285,7 +285,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～でございます。',
+      word: '〜でございます。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Là ~ ạ. (nghĩa giống です, nhân viên dùng thay です để rất lịch sự với khách: １,６８０円です → １,６８０円で ございます)',
@@ -1107,7 +1107,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'ご～',
+      pattern: 'ご〜',
       flashcardSentences: [
         {
           ja: 'ご{家|か}{族|ぞく}は{何|なん}{人|にん}ですか？',

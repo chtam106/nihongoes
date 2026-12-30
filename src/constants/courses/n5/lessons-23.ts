@@ -18,8 +18,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
       word: '{聞|き}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hỏi (先生に～: hỏi thầy/cô), cùng từ với 聞きます "nghe"',
-        en: 'to ask (先生に～: ask a teacher), the same word as 聞きます "to listen"'
+        vi: 'hỏi (先生に〜: hỏi thầy/cô), cùng từ với 聞きます "nghe"',
+        en: 'to ask (先生に〜: ask a teacher), the same word as 聞きます "to listen"'
       }
     },
     {
@@ -50,40 +50,40 @@ export const n5Lesson23: Lesson<Bilingual> = {
       word: '{触|さわ}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chạm, sờ (機械に～: chạm vào máy)',
-        en: 'to touch (機械に～: touch a machine)'
+        vi: 'chạm, sờ (機械に〜: chạm vào máy)',
+        en: 'to touch (機械に〜: touch a machine)'
       }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ra (お釣りが～: tiền thừa ra từ máy)',
-        en: 'to come out (お釣りが～: change comes out of a machine)'
+        vi: 'ra (お釣りが〜: tiền thừa ra từ máy)',
+        en: 'to come out (お釣りが〜: change comes out of a machine)'
       }
     },
     {
       word: '{歩|ある}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đi bộ (道を～: đi trên đường)',
-        en: 'to walk (道を～: walk along a road)'
+        vi: 'đi bộ (道を〜: đi trên đường)',
+        en: 'to walk (道を〜: walk along a road)'
       }
     },
     {
       word: '{渡|わた}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'băng qua (橋を～: qua cầu)',
-        en: 'to cross (橋を～: cross a bridge)'
+        vi: 'băng qua (橋を〜: qua cầu)',
+        en: 'to cross (橋を〜: cross a bridge)'
       }
     },
     {
       word: '{曲|ま}がります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'rẽ, quẹo (右へ～: rẽ phải)',
-        en: 'to turn, to make a turn (右へ～: turn right)'
+        vi: 'rẽ, quẹo (右へ〜: rẽ phải)',
+        en: 'to turn, to make a turn (右へ〜: turn right)'
       }
     },
     {
@@ -199,7 +199,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{目|め}',
+      word: '〜{目|め}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'thứ ... (chỉ thứ tự, 二つ目: cái thứ hai)',
@@ -529,8 +529,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi ai đó làm gì trong một lúc nào đó thì dùng ～とき、どうしますか. Trả lời bằng việc mình làm.',
-          en: 'To ask what someone does at a certain time, use ～とき、どうしますか. Answer with what you do.'
+          vi: 'Hỏi ai đó làm gì trong một lúc nào đó thì dùng 〜とき、どうしますか. Trả lời bằng việc mình làm.',
+          en: 'To ask what someone does at a certain time, use 〜とき、どうしますか. Answer with what you do.'
         },
         examples: [
           {
@@ -608,8 +608,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'What always follows (〜と)'
       },
       explanation: {
-        vi: 'A と、B: hễ A thì B. A là động từ thể nguyên dạng, hoặc thể ない (この ボタンを {押|お}さないと、{動|うご}きません: không bấm nút này thì máy không chạy). Còn ～ないと đứng cuối câu, không có vế sau, thì là "phải ..." (bài 21). B là điều lần nào cũng xảy ra: máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng ～たいです, ～ましょう, ～て ください).',
-        en: 'A と、B: whenever A happens, B follows. A is a verb in the dictionary form or the ない form (この ボタンを {押|お}さないと、{動|うご}きません: if you don\'t press this button, the machine doesn\'t run). When ～ないと comes at the end of a sentence with nothing after it, it means "must ..." (Lesson 21). B is something that happens every time: machines, directions, weather, seasons. So B cannot be a plan, an invitation or a request (no ～たいです, ～ましょう or ～て ください).'
+        vi: 'A と、B: hễ A thì B. A là động từ thể nguyên dạng, hoặc thể ない (この ボタンを {押|お}さないと、{動|うご}きません: không bấm nút này thì máy không chạy). Còn 〜ないと đứng cuối câu, không có vế sau, thì là "phải ..." (bài 21). B là điều lần nào cũng xảy ra: máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng 〜たいです, 〜ましょう, 〜て ください).',
+        en: 'A と、B: whenever A happens, B follows. A is a verb in the dictionary form or the ない form (この ボタンを {押|お}さないと、{動|うご}きません: if you don\'t press this button, the machine doesn\'t run). When 〜ないと comes at the end of a sentence with nothing after it, it means "must ..." (Lesson 21). B is something that happens every time: machines, directions, weather, seasons. So B cannot be a plan, an invitation or a request (no 〜たいです, 〜ましょう or 〜て ください).'
       },
       examples: [
         {

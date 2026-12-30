@@ -42,7 +42,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'な-adj / N で、～',
+      pattern: 'な-adj / N で、〜',
       items: [
         {
           prompt: {

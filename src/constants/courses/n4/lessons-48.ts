@@ -64,7 +64,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{間|かん}',
+      word: '〜{間|かん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'trong ~ (khoảng thời gian, ３日間: trong 3 ngày)',
@@ -113,7 +113,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～パーセント',
+      word: '〜パーセント',
       partOfSpeech: 'suffix',
       meaning: {
         vi: '~ phần trăm',
@@ -214,7 +214,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
         },
         {
           speakerId: 'miller',
-          ja: '{実|じつ}はお{願|ねが}いがあって……',
+          ja: '{実|じつ}はお{願|ねが}いがあって……。',
           meaning: {
             vi: 'Thực ra tôi có chuyện muốn xin phép...',
             en: 'Actually, I have a favor to ask...'

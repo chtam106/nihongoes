@@ -11,48 +11,48 @@ export const n5Lesson18: Lesson<Bilingual> = {
     en: 'Can you swim?'
   },
   focus: {
-    vi: 'Dùng thể nguyên dạng, nói khả năng với ～ことができます, nói về sở thích, và nói "trước khi".',
-    en: 'Use the dictionary form, say what you can do with ～ことができます, talk about hobbies, and say "before".'
+    vi: 'Dùng thể nguyên dạng, nói khả năng với 〜ことができます, nói về sở thích, và nói "trước khi".',
+    en: 'Use the dictionary form, say what you can do with 〜ことができます, talk about hobbies, and say "before".'
   },
   vocab: [
     {
       word: 'できます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có thể, biết (làm gì) (日本語が～: biết tiếng Nhật)',
-        en: 'can, to be able to (日本語が～: can speak Japanese)'
+        vi: 'có thể, biết (làm gì) (日本語が〜: biết tiếng Nhật)',
+        en: 'can, to be able to (日本語が〜: can speak Japanese)'
       }
     },
     {
       word: '{洗|あら}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'rửa, giặt (手を～: rửa tay)',
-        en: "to wash (手を～: wash one's hands)"
+        vi: 'rửa, giặt (手を〜: rửa tay)',
+        en: "to wash (手を〜: wash one's hands)"
       }
     },
     {
       word: '{弾|ひ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chơi, đánh (đàn) (ピアノを～: chơi đàn piano)',
-        en: 'to play (a piano, a guitar, ...) (ピアノを～: play the piano)'
+        vi: 'chơi, đánh (đàn) (ピアノを〜: chơi đàn piano)',
+        en: 'to play (a piano, a guitar, ...) (ピアノを〜: play the piano)'
       }
     },
     {
       word: '{歌|うた}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hát (歌を～: hát một bài hát)',
-        en: 'to sing (歌を～: sing a song)'
+        vi: 'hát (歌を〜: hát một bài hát)',
+        en: 'to sing (歌を〜: sing a song)'
       }
     },
     {
       word: '{集|あつ}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'sưu tầm, thu thập (切手を～: sưu tầm tem)',
-        en: 'to collect, to gather (切手を～: collect stamps)'
+        vi: 'sưu tầm, thu thập (切手を〜: sưu tầm tem)',
+        en: 'to collect, to gather (切手を〜: collect stamps)'
       }
     },
     {
@@ -67,8 +67,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
       word: '{換|か}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổi (tiền) (円に～: đổi sang yên)',
-        en: 'to exchange (money) (円に～: change into yen)'
+        vi: 'đổi (tiền) (円に〜: đổi sang yên)',
+        en: 'to exchange (money) (円に〜: change into yen)'
       }
     },
     {
@@ -83,8 +83,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
       word: '{予|よ}{約|やく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đặt trước (ホテルを～: đặt khách sạn)',
-        en: 'to reserve, to book (ホテルを～: book a hotel)'
+        vi: 'đặt trước (ホテルを〜: đặt khách sạn)',
+        en: 'to reserve, to book (ホテルを〜: book a hotel)'
       }
     },
     {
@@ -96,7 +96,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～メートル',
+      word: '〜メートル',
       partOfSpeech: 'suffix',
       meaning: {
         vi: '~ mét (１００メートル: 100 mét)',
@@ -131,8 +131,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
       word: 'お{祈|いの}り',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc cầu nguyện (～を します: cầu nguyện)',
-        en: 'prayer (～を します: to pray)'
+        vi: 'việc cầu nguyện (〜を します: cầu nguyện)',
+        en: 'prayer (〜を します: to pray)'
       }
     },
     {
@@ -500,8 +500,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể nguyên dạng là dạng dùng để tra từ điển. Khi nói thân mật với bạn bè, người nhà thì dùng thể này thay cho ます. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は ～ことです và {前|まえ}に.',
-        en: 'The dictionary form is the form you look up in a dictionary. In casual speech with friends and family, it takes the place of ます. In this lesson it is used in the patterns ことが できます, {趣|しゅ}{味|み}は ～ことです and {前|まえ}に.'
+        vi: 'Thể nguyên dạng là dạng dùng để tra từ điển. Khi nói thân mật với bạn bè, người nhà thì dùng thể này thay cho ます. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は 〜ことです và {前|まえ}に.',
+        en: 'The dictionary form is the form you look up in a dictionary. In casual speech with friends and family, it takes the place of ます. In this lesson it is used in the patterns ことが できます, {趣|しゅ}{味|み}は 〜ことです and {前|まえ}に.'
       },
 
       link: {
@@ -829,8 +829,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trước khi (～{前|まえ}に)',
-        en: 'Before (～{前|まえ}に)'
+        vi: 'Trước khi (〜{前|まえ}に)',
+        en: 'Before (〜{前|まえ}に)'
       },
       explanation: {
         vi: 'A {前|まえ}に、B: việc B làm trước, việc A làm sau. Muốn biết là chuyện đã qua hay chưa thì nhìn động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (１{時|じ}{間|かん} {前|まえ}に: cách đây 1 tiếng).',
@@ -984,8 +984,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         en: 'By all means (ぜひ)'
       },
       explanation: {
-        vi: 'ぜひ làm mạnh thêm điều mình muốn (～たいです), lời nhờ hoặc lời mời (～て ください). Không dùng ぜひ trong câu phủ định.',
-        en: 'ぜひ makes a wish (～たいです), a request or an invitation (～て ください) stronger. Do not use ぜひ in a negative sentence.'
+        vi: 'ぜひ làm mạnh thêm điều mình muốn (〜たいです), lời nhờ hoặc lời mời (〜て ください). Không dùng ぜひ trong câu phủ định.',
+        en: 'ぜひ makes a wish (〜たいです), a request or an invitation (〜て ください) stronger. Do not use ぜひ in a negative sentence.'
       },
       examples: [
         {

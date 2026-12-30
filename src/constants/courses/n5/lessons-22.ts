@@ -18,40 +18,40 @@ export const n5Lesson22: Lesson<Bilingual> = {
       word: '{着|き}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mặc (áo sơ mi, áo khoác, com lê, ...) (シャツを～: mặc áo sơ mi)',
-        en: 'to put on, to wear (a shirt, a coat, a suit, ...) (シャツを～: put on a shirt)'
+        vi: 'mặc (áo sơ mi, áo khoác, com lê, ...) (シャツを〜: mặc áo sơ mi)',
+        en: 'to put on, to wear (a shirt, a coat, a suit, ...) (シャツを〜: put on a shirt)'
       }
     },
     {
       word: 'はきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đi (giày, tất, ...), mặc (quần, váy, ...) (靴を～: đi giày)',
-        en: 'to put on, to wear (shoes, socks, pants, a skirt, ...) (靴を～: put on shoes)'
+        vi: 'đi (giày, tất, ...), mặc (quần, váy, ...) (靴を〜: đi giày)',
+        en: 'to put on, to wear (shoes, socks, pants, a skirt, ...) (靴を〜: put on shoes)'
       }
     },
     {
       word: 'かぶります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đội (mũ: 帽子を～)',
-        en: 'to put on, to wear (a hat: 帽子を～)'
+        vi: 'đội (mũ: 帽子を〜)',
+        en: 'to put on, to wear (a hat: 帽子を〜)'
       }
     },
     {
       word: 'かけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đeo (kính: 眼鏡を～)',
-        en: 'to put on, to wear (glasses: 眼鏡を～)'
+        vi: 'đeo (kính: 眼鏡を〜)',
+        en: 'to put on, to wear (glasses: 眼鏡を〜)'
       }
     },
     {
       word: 'します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đeo (cà vạt: ネクタイを～)',
-        en: 'to put on, to wear (a tie: ネクタイを～)'
+        vi: 'đeo (cà vạt: ネクタイを〜)',
+        en: 'to put on, to wear (a tie: ネクタイを〜)'
       }
     },
     {
@@ -816,8 +816,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
         en: 'Wearing clothes'
       },
       explanation: {
-        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng ～て います. Ví dụ: {眼鏡|めがね}を かけて います (đang đeo kính).',
-        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use ～て います. For example: {眼鏡|めがね}を かけて います (is wearing glasses).'
+        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng 〜て います. Ví dụ: {眼鏡|めがね}を かけて います (đang đeo kính).',
+        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use 〜て います. For example: {眼鏡|めがね}を かけて います (is wearing glasses).'
       },
 
       examples: [

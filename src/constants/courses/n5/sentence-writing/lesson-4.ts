@@ -119,7 +119,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～ ね',
+      pattern: '〜 ね',
       items: [
         {
           prompt: {

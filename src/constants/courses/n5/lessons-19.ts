@@ -11,8 +11,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
     en: 'Have you ever climbed Mount Fuji?'
   },
   focus: {
-    vi: 'Nói về việc đã từng làm với ～たことがあります, liệt kê hoạt động với ～たり～たり, và miêu tả sự thay đổi với ～く/～に なります.',
-    en: 'Talk about things you have done before with ～たことがあります, list activities with ～たり～たり, and describe changes with ～く/～に なります.'
+    vi: 'Nói về việc đã từng làm với 〜たことがあります, liệt kê hoạt động với 〜たり〜たり, và miêu tả sự thay đổi với 〜く/〜に なります.',
+    en: 'Talk about things you have done before with 〜たことがあります, list activities with 〜たり〜たり, and describe changes with 〜く/〜に なります.'
   },
   vocab: [
     {
@@ -20,16 +20,16 @@ export const n5Lesson19: Lesson<Bilingual> = {
       reading: 'のぼります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'leo, lên (山に～: leo núi)',
-        en: 'to climb, to go up (山に～: climb a mountain)'
+        vi: 'leo, lên (山に〜: leo núi)',
+        en: 'to climb, to go up (山に〜: climb a mountain)'
       }
     },
     {
       word: '{泊|と}まります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ở lại, nghỉ lại qua đêm (ホテルに～: ở khách sạn)',
-        en: 'to stay (overnight) (ホテルに～: stay at a hotel)'
+        vi: 'ở lại, nghỉ lại qua đêm (ホテルに〜: ở khách sạn)',
+        en: 'to stay (overnight) (ホテルに〜: stay at a hotel)'
       }
     },
     {
@@ -84,32 +84,32 @@ export const n5Lesson19: Lesson<Bilingual> = {
       word: '{練|れん}{習|しゅう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc luyện tập (～を します: luyện tập)',
-        en: 'practice (～を します: to practice)'
+        vi: 'việc luyện tập (〜を します: luyện tập)',
+        en: 'practice (〜を します: to practice)'
       }
     },
     {
       word: 'ゴルフ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'golf - gôn (～を します: chơi gôn)',
-        en: 'golf (～を します: play golf)'
+        vi: 'golf - gôn (〜を します: chơi gôn)',
+        en: 'golf (〜を します: play golf)'
       }
     },
     {
       word: '{相撲|すもう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vật Sumo (～を します: đấu vật Sumo)',
-        en: 'sumo wrestling (～を します: do sumo)'
+        vi: 'vật Sumo (〜を します: đấu vật Sumo)',
+        en: 'sumo wrestling (〜を します: do sumo)'
       }
     },
     {
       word: 'お{茶|ちゃ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'trà đạo (～を します: làm trà đạo, cũng là từ chỉ trà để uống)',
-        en: 'tea ceremony (～を します: do the tea ceremony; also the word for the tea you drink)'
+        vi: 'trà đạo (〜を します: làm trà đạo, cũng là từ chỉ trà để uống)',
+        en: 'tea ceremony (〜を します: do the tea ceremony; also the word for the tea you drink)'
       }
     },
     {
@@ -172,8 +172,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
       word: 'ダイエット',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'diet - việc ăn kiêng, việc giảm cân (～を します: ăn kiêng, giảm cân)',
-        en: 'diet, effort to lose weight (～を します: go on a diet, try to lose weight)'
+        vi: 'diet - việc ăn kiêng, việc giảm cân (〜を します: ăn kiêng, giảm cân)',
+        en: 'diet, effort to lose weight (〜を します: go on a diet, try to lose weight)'
       }
     },
     {
@@ -428,8 +428,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ました. Thể た còn dùng để tạo các mẫu たことが あります và たり trong bài này.\nCách đổi giống hệt thể て (bài 14), chỉ đổi て thành た, で thành だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.',
-        en: 'The た form is the casual way to talk about the past, used with friends and family. In polite speech you still use ～ました. The た form is also used to make the patterns たことが あります and たり in this lesson.\nMake it exactly like the て form (Lesson 14), but change て to た and で to だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
+        vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng 〜ました. Thể た còn dùng để tạo các mẫu たことが あります và たり trong bài này.\nCách đổi giống hệt thể て (bài 14), chỉ đổi て thành た, で thành だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.',
+        en: 'The た form is the casual way to talk about the past, used with friends and family. In polite speech you still use 〜ました. The た form is also used to make the patterns たことが あります and たり in this lesson.\nMake it exactly like the て form (Lesson 14), but change て to た and で to だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
       },
 
       link: {
@@ -526,8 +526,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         en: 'Have done before'
       },
       explanation: {
-        vi: 'Thể た + ことが あります nói mình từng có kinh nghiệm làm việc gì, giống "đã từng". Chưa từng thì dùng ことが ありません. Nếu chỉ kể một việc đã làm vào lúc nào đó (hôm qua, năm ngoái) thì dùng ～ました, không dùng mẫu này. Tiếng Việt có chữ "đã" nhưng cuối câu vẫn là あります, không đổi thành ありました.',
-        en: 'た form + ことが あります says that you have the experience of doing something, like "have (ever) done" in English. If you have never done it, use ことが ありません. When you simply tell what you did at a certain time (yesterday, last year), use ～ました, not this pattern. The experience is in the past, but the sentence still ends in あります, not ありました.'
+        vi: 'Thể た + ことが あります nói mình từng có kinh nghiệm làm việc gì, giống "đã từng". Chưa từng thì dùng ことが ありません. Nếu chỉ kể một việc đã làm vào lúc nào đó (hôm qua, năm ngoái) thì dùng 〜ました, không dùng mẫu này. Tiếng Việt có chữ "đã" nhưng cuối câu vẫn là あります, không đổi thành ありました.',
+        en: 'た form + ことが あります says that you have the experience of doing something, like "have (ever) done" in English. If you have never done it, use ことが ありません. When you simply tell what you did at a certain time (yesterday, last year), use 〜ました, not this pattern. The experience is in the past, but the sentence still ends in あります, not ありました.'
       },
 
       examples: [
@@ -548,8 +548,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi bằng ～た ことが ありますか. Trả lời ngắn: はい、あります (rồi) hoặc いいえ、ありません (chưa). Muốn nói rõ số lần thì nói はい、{一|いち}{度|ど} あります (rồi, một lần). Hai, ba lần trở lên thì đếm bằng ～{回|かい} ({３|さん}{回|かい} あります). Chưa lần nào thì nói いいえ、{一|いち}{度|ど}も ありません. {一|いち}{度|ど}も chỉ đi với phủ định.',
-          en: "Ask with ～た ことが ありますか. Short answers: はい、あります (yes, I have) or いいえ、ありません (no, I haven't). To say how many times, say はい、{一|いち}{度|ど} あります (yes, once). For two, three or more times, count with ～{回|かい} ({３|さん}{回|かい} あります). If you have never done it, say いいえ、{一|いち}{度|ど}も ありません. {一|いち}{度|ど}も is only used with a negative."
+          vi: 'Hỏi bằng 〜た ことが ありますか. Trả lời ngắn: はい、あります (rồi) hoặc いいえ、ありません (chưa). Muốn nói rõ số lần thì nói はい、{一|いち}{度|ど} あります (rồi, một lần). Hai, ba lần trở lên thì đếm bằng 〜{回|かい} ({３|さん}{回|かい} あります). Chưa lần nào thì nói いいえ、{一|いち}{度|ど}も ありません. {一|いち}{度|ど}も chỉ đi với phủ định.',
+          en: "Ask with 〜た ことが ありますか. Short answers: はい、あります (yes, I have) or いいえ、ありません (no, I haven't). To say how many times, say はい、{一|いち}{度|ど} あります (yes, once). For two, three or more times, count with 〜{回|かい} ({３|さん}{回|かい} あります). If you have never done it, say いいえ、{一|いち}{度|ど}も ありません. {一|いち}{度|ど}も is only used with a negative."
         },
         examples: [
           {

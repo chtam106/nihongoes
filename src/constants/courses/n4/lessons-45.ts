@@ -138,7 +138,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{位|い}',
+      word: '〜{位|い}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'hạng ~, thứ ~ (trong cuộc thi)',
@@ -181,16 +181,16 @@ export const n4Lesson45: Lesson<Bilingual> = {
       word: '{回|かい}{答|とう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'câu trả lời (cho khảo sát, thư hỏi ý kiến, ...) (～します: trả lời)',
-        en: 'response (to a survey, a letter asking for advice, ...) (～します: to respond)'
+        vi: 'câu trả lời (cho khảo sát, thư hỏi ý kiến, ...) (〜します: trả lời)',
+        en: 'response (to a survey, a letter asking for advice, ...) (〜します: to respond)'
       }
     },
     {
       word: '{鳴|な}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'kêu, reo [目覚まし時計が～: đồng hồ báo thức reo]',
-        en: 'to ring, to go off [目覚まし時計が～: an alarm clock goes off]'
+        vi: 'kêu, reo [目覚まし時計が〜: đồng hồ báo thức reo]',
+        en: 'to ring, to go off [目覚まし時計が〜: an alarm clock goes off]'
       }
     },
     {

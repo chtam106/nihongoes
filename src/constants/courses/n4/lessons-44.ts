@@ -35,8 +35,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'khô [シャツが～: áo sơ mi khô]',
-        en: 'to dry [シャツが～: a shirt dries]'
+        vi: 'khô [シャツが〜: áo sơ mi khô]',
+        en: 'to dry [シャツが〜: a shirt dries]'
       }
     },
     {
@@ -44,8 +44,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'ướt [シャツが～: áo sơ mi ướt]',
-        en: 'to get wet [シャツが～: a shirt gets wet]'
+        vi: 'ướt [シャツが〜: áo sơ mi ướt]',
+        en: 'to get wet [シャツが〜: a shirt gets wet]'
       }
     },
     {
@@ -161,7 +161,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{倍|ばい}',
+      word: '〜{倍|ばい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'gấp ~ lần',
@@ -280,8 +280,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
       word: 'シャンプー',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'shampoo - dầu gội (～を します: gội đầu)',
-        en: "shampoo (～を します: to wash one's hair)"
+        vi: 'shampoo - dầu gội (〜を します: gội đầu)',
+        en: "shampoo (〜を します: to wash one's hair)"
       }
     },
     {
@@ -311,7 +311,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～みたいにしてください。',
+      word: '〜みたいにしてください。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Anh/Chị cắt giống ~ giúp tôi nhé. (nói với thợ cắt tóc)',

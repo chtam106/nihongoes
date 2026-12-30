@@ -42,8 +42,8 @@ const words = {
   fall: w('{秋|あき}', 'mùa thu', 'fall, autumn'),
   winter: w('{冬|ふゆ}', 'mùa đông', 'winter'),
   springBreak: w('{春|はる}{休|やす}み', 'kỳ nghỉ xuân', 'spring break'),
-  summerBreak: w('{夏|なつ}{休|やす}み', 'kỳ nghỉ hè', 'summer break'),
-  winterBreak: w('{冬|ふゆ}{休|やす}み', 'kỳ nghỉ đông', 'winter break'),
+  summerBreak: w('{夏|なつ}{休|やす}み', 'kỳ nghỉ hè', 'summer vacation'),
+  winterBreak: w('{冬|ふゆ}{休|やす}み', 'kỳ nghỉ đông', 'winter vacation'),
   road: w('{道|みち}', 'đường, lối đi', 'road, way'),
   hokkaido: w(
     '{北|ほっ}{海|かい}{道|どう}',
@@ -169,7 +169,7 @@ const usageA: UsageLine<Bilingual>[][] = [
     {
       speaker: person('マリア'),
       ja: '__{夏|なつ}{休|やす}み__はどこへ{行|い}きますか？',
-      meaning: b('Nghỉ hè anh đi đâu?', 'Where are you going for summer break?')
+      meaning: b('Nghỉ hè anh đi đâu?', 'Where are you going for summer vacation?')
     },
     {
       speaker: person('鈴木'),
@@ -437,7 +437,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
 const readingQuiz: WordQuestion<Bilingual>[] = [
   {
     ja: '__夏休み__に{海|うみ}で{泳|およ}ぎました。',
-    meaning: b('Kỳ nghỉ hè tôi đã bơi ở biển.', 'I swam in the sea during summer break.'),
+    meaning: b('Kỳ nghỉ hè tôi đã bơi ở biển.', 'I swam in the sea during summer vacation.'),
     choices: ['ふゆやすみ', 'なつやすみ', 'はるやすみ'],
     answer: 'なつやすみ',
     word: words.summerBreak

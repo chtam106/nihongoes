@@ -42,7 +42,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'もし ～ たら',
+      pattern: 'もし 〜 たら',
       items: [
         {
           prompt: {
@@ -61,7 +61,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'いくら ～ ても',
+      pattern: 'いくら 〜 ても',
       items: [
         {
           prompt: {

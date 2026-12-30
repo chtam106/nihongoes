@@ -188,7 +188,7 @@ type RadicalInfoLinesProps = {
    */
   shownGlyph?: string;
   /**
-   * Glyphs a question asks for (a flashcard whose meaning face is the front): shown as ～ in the
+   * Glyphs a question asks for (a flashcard whose meaning face is the front): shown as 〜 in the
    * lines, and the look-alike line, which names the radical, is left out.
    */
   hiddenGlyphs?: readonly string[];
@@ -211,7 +211,7 @@ export function RadicalInfoLines({
   const { t } = useTranslation();
   const locale = usePageLocale();
   const hide = (text: string) =>
-    (hiddenGlyphs ?? []).reduce((shown, glyph) => shown.replaceAll(glyph, '～'), text);
+    (hiddenGlyphs ?? []).reduce((shown, glyph) => shown.replaceAll(glyph, '〜'), text);
   const hanViet = capitalizeHanViet(radical.hanViet);
   const componentMeaning = formatRadicalComponentMeaning(radical);
   const otherForms = (radical.variants ?? []).filter((variant) => variant !== shownGlyph);

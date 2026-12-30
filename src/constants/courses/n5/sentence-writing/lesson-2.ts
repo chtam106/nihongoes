@@ -101,7 +101,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～か、～か',
+      pattern: '〜か、〜か',
       items: [
         {
           prompt: {
@@ -120,7 +120,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'お～',
+      pattern: 'お〜',
       items: [
         {
           prompt: {

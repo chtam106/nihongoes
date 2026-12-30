@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 41 (いただきます/くださいます/やります, ～て いただきます/くださいます/やります, ～て くださいませんか, N に). */
+/** Minna no Nihongo Shokyu II - Lesson 41 (いただきます/くださいます/やります, 〜て いただきます/くださいます/やります, 〜て くださいませんか, N に). */
 export const n4Lesson41: Lesson<Bilingual> = {
   id: 'lesson-41',
   number: 41,
@@ -10,8 +10,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
     en: 'My teacher corrected my composition for me'
   },
   focus: {
-    vi: 'Nói về cho và nhận với người trên, người dưới bằng いただきます, くださいます, やります, nhờ vả với ～て くださいませんか, và nói "để làm quà" với N に.',
-    en: 'Talk about giving to and receiving from people above or below you with いただきます, くださいます, やります, make requests with ～て くださいませんか, and say "as a gift" with N に.'
+    vi: 'Nói về cho và nhận với người trên, người dưới bằng いただきます, くださいます, やります, nhờ vả với 〜て くださいませんか, và nói "để làm quà" với N に.',
+    en: 'Talk about giving to and receiving from people above or below you with いただきます, くださいます, やります, make requests with 〜て くださいませんか, and say "as a gift" with N に.'
   },
   vocab: [
     {
@@ -75,8 +75,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: 'お{祝|いわ}い',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lời chúc mừng, quà mừng (～を します: chúc mừng)',
-        en: 'congratulations, congratulatory gift (～を します: to congratulate)'
+        vi: 'lời chúc mừng, quà mừng (〜を します: chúc mừng)',
+        en: 'congratulations, congratulatory gift (〜を します: to congratulate)'
       }
     },
     {
@@ -100,8 +100,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{興|きょう}{味|み}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'sự hứng thú, sự quan tâm (コンピューターに ～が あります: có hứng thú với máy tính)',
-        en: 'interest (コンピューターに ～が あります: to be interested in computers)'
+        vi: 'sự hứng thú, sự quan tâm (コンピューターに 〜が あります: có hứng thú với máy tính)',
+        en: 'interest (コンピューターに 〜が あります: to be interested in computers)'
       }
     },
     {
@@ -314,7 +314,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～ずつ',
+      word: '〜ずつ',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'từng ~',
@@ -634,7 +634,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～て いただきます / ～て くださいます / ～て やります',
+      pattern: '〜て いただきます / 〜て くださいます / 〜て やります',
       flashcardSentences: [
         {
           ja: '{先|せん}{生|せい}に{作|さく}{文|ぶん}を{直|なお}していただきました。',
@@ -724,7 +724,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: '～て くださいませんか',
+      pattern: '〜て くださいませんか',
       flashcardSentences: [
         {
           ja: 'もう{少|すこ}し{大|おお}きい{声|こえ}で{話|はな}してくださいませんか？',
@@ -778,8 +778,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         en: 'Asking politely'
       },
       explanation: {
-        vi: 'Dùng để nhờ người nghe làm giúp. Mức lịch sự tăng dần: ～て ください (bài 14), ～て くださいませんか, ～て いただけませんか (bài 26).\nTrước lời nhờ hay nói lý do bằng ～んですが.',
-        en: 'Use it to ask the listener to do something for you. From less to more polite: ～て ください (Lesson 14), ～て くださいませんか, ～て いただけませんか (Lesson 26).\nThe reason often comes before the request, with ～んですが.'
+        vi: 'Dùng để nhờ người nghe làm giúp. Mức lịch sự tăng dần: 〜て ください (bài 14), 〜て くださいませんか, 〜て いただけませんか (bài 26).\nTrước lời nhờ hay nói lý do bằng 〜んですが.',
+        en: 'Use it to ask the listener to do something for you. From less to more polite: 〜て ください (Lesson 14), 〜て くださいませんか, 〜て いただけませんか (Lesson 26).\nThe reason often comes before the request, with 〜んですが.'
       },
       examples: [],
       answers: {

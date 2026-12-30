@@ -9,7 +9,7 @@ const PUNCTUATION = /[。、\s\u3000]/g;
 
 /**
  * The parts of a phrase a sentence must hold, in order: without its `[ ]` notes, cut at the slot
- * `～` (`もう～ですね。`), and a verb only up to its ます, which the sentence may conjugate (`すきました`).
+ * `〜` (`もう〜ですね。`), and a verb only up to its ます, which the sentence may conjugate (`すきました`).
  */
 function phraseParts(item: VocabItem): string[] {
   return withoutBracketNotes(vocabKana(item))

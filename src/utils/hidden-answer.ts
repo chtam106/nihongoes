@@ -1,5 +1,5 @@
-/** Marks at the edge of a headword that its examples do not repeat: ～ごろ, どうも。, もう～. */
-const EDGE_MARKS = /^[～\s]+|[～。？！\s]+$|\s*\[.*?\]/g;
+/** Marks at the edge of a headword that its examples do not repeat: 〜ごろ, どうも。, もう〜. */
+const EDGE_MARKS = /^[〜\s]+|[〜。？！\s]+$|\s*\[.*?\]/g;
 const JAPANESE = /[\u3040-\u30ff\u3400-\u9fff]/;
 /** お or ご that only makes the word polite: お仕事 also hides 仕事. */
 const POLITE_START = /^[おご](?=.{2})/;
@@ -23,8 +23,8 @@ function isPartOf(sentence: string, run: string): boolean {
 }
 
 /**
- * The meaning with the word itself shown as ～ (すぐ `ngay, lập tức (すぐ 行きます: ...)` ->
- * `ngay, lập tức (～ 行きます: ...)`), for a question that asks for that word. A verb is hidden in
+ * The meaning with the word itself shown as 〜 (すぐ `ngay, lập tức (すぐ 行きます: ...)` ->
+ * `ngay, lập tức (〜 行きます: ...)`), for a question that asks for that word. A verb is hidden in
  * its other forms too: 知っています in the meaning of 知ります.
  */
 export function withoutAnswer(kana: string, kanji: string | undefined, meaning: string): string {
@@ -44,19 +44,19 @@ export function withoutAnswer(kana: string, kanji: string | undefined, meaning: 
   for (const form of forms) {
     // A lone kana is part of too many other words to hide.
     if (JAPANESE.test(form) && !/^[\u3040-\u30ff]$/.test(form)) {
-      shown = shown.replaceAll(form, '～');
+      shown = shown.replaceAll(form, '〜');
     }
   }
 
   if (verbKanji) {
-    shown = shown.replace(new RegExp(`${verbKanji}(?![をはの])[\\u3040-\\u309f]+`, 'g'), '～');
+    shown = shown.replace(new RegExp(`${verbKanji}(?![をはの])[\\u3040-\\u309f]+`, 'g'), '〜');
   }
 
   // A set phrase: its meaning may explain one part of it, or show it in another form.
   if (/[。？]$/.test(kana)) {
     shown = shown
-      .replace(JAPANESE_RUN, (run) => (forms.some((form) => isPartOf(form, run)) ? '～' : run))
-      .replace(/～(?:\s*～)+/g, '～');
+      .replace(JAPANESE_RUN, (run) => (forms.some((form) => isPartOf(form, run)) ? '〜' : run))
+      .replace(/〜(?:\s*〜)+/g, '〜');
   }
 
   return shown;

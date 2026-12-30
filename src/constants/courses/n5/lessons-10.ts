@@ -240,7 +240,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{屋|や}',
+      word: '〜{屋|や}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'hiệu ~, cửa hàng ~ (đứng sau tên món hàng: sách, hoa, ...)',
@@ -361,7 +361,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～や～[など]',
+      word: '〜や〜[など]',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
       meaning: {
@@ -940,8 +940,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng ～は どこですか (bài 3). Khi nói vị trí, "N は nơi chốn です" và "N は nơi chốn に あります / います" cùng một nghĩa, dùng câu nào cũng được. Trước です không có に: {千|ち}{葉|ば}{県|けん}です, không nói {千|ち}{葉|ば}{県|けん}に です.',
-          en: 'Ask where something is with どこに ありますか / いますか. You can also ask with ～は どこですか (lesson 3). To say where something is, "N は place です" and "N は place に あります / います" mean the same, so you can use either one. Do not put に before です: say {千|ち}{葉|ば}{県|けん}です, not {千|ち}{葉|ば}{県|けん}に です.'
+          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng 〜は どこですか (bài 3). Khi nói vị trí, "N は nơi chốn です" và "N は nơi chốn に あります / います" cùng một nghĩa, dùng câu nào cũng được. Trước です không có に: {千|ち}{葉|ば}{県|けん}です, không nói {千|ち}{葉|ば}{県|けん}に です.',
+          en: 'Ask where something is with どこに ありますか / いますか. You can also ask with 〜は どこですか (lesson 3). To say where something is, "N は place です" and "N は place に あります / います" mean the same, so you can use either one. Do not put に before です: say {千|ち}{葉|ば}{県|けん}です, not {千|ち}{葉|ば}{県|けん}に です.'
         },
         examples: [
           {

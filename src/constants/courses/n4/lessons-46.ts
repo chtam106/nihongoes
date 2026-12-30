@@ -34,24 +34,24 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xuất phát, rời bến [バスが～: xe buýt xuất phát]',
-        en: 'to leave, to depart [バスが～: a bus leaves]'
+        vi: 'xuất phát, rời bến [バスが〜: xe buýt xuất phát]',
+        en: 'to leave, to depart [バスが〜: a bus leaves]'
       }
     },
     {
       word: '{届|とど}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đến, được giao [荷物が～: đồ gửi được giao đến]',
-        en: 'to arrive, to be delivered [荷物が～: a package arrives]'
+        vi: 'đến, được giao [荷物が〜: đồ gửi được giao đến]',
+        en: 'to arrive, to be delivered [荷物が〜: a package arrives]'
       }
     },
     {
       word: '{入|にゅう}{学|がく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhập học [大学に～: vào đại học]',
-        en: 'to enter (a school) [大学に～: to enter a university]'
+        vi: 'nhập học [大学に〜: vào đại học]',
+        en: 'to enter (a school) [大学に〜: to enter a university]'
       }
     },
     {
@@ -66,8 +66,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{焼|や}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chín (khi nướng) [パンが～: bánh mì chín, 肉が～: thịt chín]',
-        en: 'to be baked, to be grilled [パンが～: bread is baked, 肉が～: meat is grilled]'
+        vi: 'chín (khi nướng) [パンが〜: bánh mì chín, 肉が〜: thịt chín]',
+        en: 'to be baked, to be grilled [パンが〜: bread is baked, 肉が〜: meat is grilled]'
       }
     },
     {
@@ -104,7 +104,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～の{所|ところ}',
+      word: '〜の{所|ところ}',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'chỗ ~, gần ~',
@@ -293,7 +293,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
         },
         {
           speakerId: 'thawaphon',
-          ja: 'すみません。うちのガスレンジの{具|ぐ}{合|あい}が{悪|わる}いんですが……',
+          ja: 'すみません。うちのガスレンジの{具|ぐ}{合|あい}が{悪|わる}いんですが……。',
           meaning: {
             vi: 'Xin lỗi, cái bếp ga nhà tôi bị trục trặc...',
             en: "Excuse me. There's something wrong with our gas stove..."
@@ -357,7 +357,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
         },
         {
           speakerId: 'thawaphon',
-          ja: '{昼|ひる}に{電|でん}{話|わ}したタワポンですが、{修|しゅう}{理|り}の{人|ひと}がまだ{来|き}ません。{５|ご}{時|じ}に{来|く}るはずだったんですが……',
+          ja: '{昼|ひる}に{電|でん}{話|わ}したタワポンですが、{修|しゅう}{理|り}の{人|ひと}がまだ{来|き}ません。{５|ご}{時|じ}に{来|く}るはずだったんですが……。',
           meaning: {
             vi: 'Tôi là Thawaphon, lúc trưa có gọi. Thợ sửa vẫn chưa đến. Đáng lẽ 5 giờ là có người đến rồi...',
             en: "This is Thawaphon. I called around noon. The repair person still isn't here. They were supposed to come at 5 o'clock..."
@@ -489,8 +489,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Mẫu này hay dùng để trả lời câu hỏi もう ～ましたか (đã ... chưa), cho biết việc đang ở giai đoạn nào.',
-          en: 'This pattern is often the answer to もう ～ましたか (have you ... yet?), to say what stage things are at.'
+          vi: 'Mẫu này hay dùng để trả lời câu hỏi もう 〜ましたか (đã ... chưa), cho biết việc đang ở giai đoạn nào.',
+          en: 'This pattern is often the answer to もう 〜ましたか (have you ... yet?), to say what stage things are at.'
         },
         examples: [
           {

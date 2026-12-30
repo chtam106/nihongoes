@@ -1713,8 +1713,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Câu hỏi có/không thì trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"). Cũng có thể trả lời bằng cả câu - khẳng định (はい、～です) hoặc phủ định (いいえ、～じゃありません).',
-          en: 'Answer a yes/no question with はい、そうです ("yes, that\'s right") or いいえ、ちがいます ("no, that\'s not right"). You can also answer with a sentence: はい、～です for yes, or いいえ、～じゃありません for no.'
+          vi: 'Câu hỏi có/không thì trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"). Cũng có thể trả lời bằng cả câu - khẳng định (はい、〜です) hoặc phủ định (いいえ、〜じゃありません).',
+          en: 'Answer a yes/no question with はい、そうです ("yes, that\'s right") or いいえ、ちがいます ("no, that\'s not right"). You can also answer with a sentence: はい、〜です for yes, or いいえ、〜じゃありません for no.'
         },
         examples: [
           {

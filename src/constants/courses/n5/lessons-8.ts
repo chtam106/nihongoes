@@ -435,7 +435,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'もう～ですね。',
+      word: 'もう〜ですね。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Đã ~ rồi nhỉ. / Đã ~ rồi, đúng không?',
@@ -805,8 +805,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、～です hoặc いいえ、～じゃ ありません / ～くないです, không dùng そうです hay ちがいます.',
-          en: 'Add か to ask a question. Answer with the adjective itself: はい、～です or いいえ、～じゃ ありません / ～くないです. Do not use そうです or ちがいます.'
+          vi: 'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、〜です hoặc いいえ、〜じゃ ありません / 〜くないです, không dùng そうです hay ちがいます.',
+          en: 'Add か to ask a question. Answer with the adjective itself: はい、〜です or いいえ、〜じゃ ありません / 〜くないです. Do not use そうです or ちがいます.'
         },
         examples: [
           {
@@ -1357,6 +1357,14 @@ export const n5Lesson8: Lesson<Bilingual> = {
           meaning: {
             vi: 'mùa đông (tháng 12-2)',
             en: 'winter (December to February)'
+          }
+        },
+        {
+          word: '{北|ペ}{京|キン}',
+          partOfSpeech: 'noun',
+          meaning: {
+            vi: 'Bắc Kinh',
+            en: 'Beijing'
           }
         },
         {

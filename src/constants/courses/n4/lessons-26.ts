@@ -26,16 +26,16 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '{遅|おく}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đến muộn, bị trễ (時間に～: trễ giờ)',
-        en: 'to be late (時間に～: be late for a set time)'
+        vi: 'đến muộn, bị trễ (時間に〜: trễ giờ)',
+        en: 'to be late (時間に〜: be late for a set time)'
       }
     },
     {
       word: '{間|ま}に{合|あ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'kịp giờ, đến kịp (会議に～: kịp cuộc họp)',
-        en: 'to be in time, to make it (会議に～: be in time for a meeting)'
+        vi: 'kịp giờ, đến kịp (会議に〜: kịp cuộc họp)',
+        en: 'to be in time, to make it (会議に〜: be in time for a meeting)'
       }
     },
     {
@@ -116,8 +116,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: 'ボランティア',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'volunteer - tình nguyện viên; việc tình nguyện (～を します: làm tình nguyện)',
-        en: 'volunteer; volunteer work (～を します: do volunteer work)'
+        vi: 'volunteer - tình nguyện viên; việc tình nguyện (〜を します: làm tình nguyện)',
+        en: 'volunteer; volunteer work (〜を します: do volunteer work)'
       }
     },
     {
@@ -153,7 +153,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{弁|べん}',
+      word: '〜{弁|べん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'giọng ~, tiếng địa phương ~ (大阪弁: giọng Osaka)',
@@ -217,7 +217,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'こんな～',
+      word: 'こんな〜',
       partOfSpeech: 'determiner',
       meaning: {
         vi: '~ như thế này (こんな 本: sách như thế này)',
@@ -225,7 +225,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'そんな～',
+      word: 'そんな〜',
       partOfSpeech: 'determiner',
       meaning: {
         vi: '~ như thế đó (gần người nghe, hoặc điều vừa nói tới)',
@@ -233,7 +233,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'あんな～',
+      word: 'あんな〜',
       partOfSpeech: 'determiner',
       meaning: {
         vi: '~ như thế kia (xa cả người nói và người nghe)',
@@ -244,16 +244,16 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '{片|かた}づきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'được dọn gọn, dọn xong (荷物が～: đồ đạc đã dọn xong)',
-        en: 'to be tidied up, to be put away (荷物が～: the belongings are put away)'
+        vi: 'được dọn gọn, dọn xong (荷物が〜: đồ đạc đã dọn xong)',
+        en: 'to be tidied up, to be put away (荷物が〜: the belongings are put away)'
       }
     },
     {
       word: '{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổ (rác), đem rác ra chỗ thu gom (ごみを～: đổ rác)',
-        en: 'to take out (the trash), to put out for collection (ごみを～: take out the trash)'
+        vi: 'đổ (rác), đem rác ra chỗ thu gom (ごみを〜: đổ rác)',
+        en: 'to take out (the trash), to put out for collection (ごみを〜: take out the trash)'
       }
     },
     {
@@ -305,7 +305,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{会|がい}{社|しゃ}',
+      word: '〜{会|がい}{社|しゃ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'công ty ~ (ガス会社: công ty khí ga)',
@@ -321,11 +321,11 @@ export const n4Lesson26: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{様|さま}',
+      word: '〜{様|さま}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'ông/bà/ngài ~ (trang trọng hơn ～さん, dùng với khách hàng, ở đầu thư, trên phong bì, ...)',
-        en: 'Mr. ~, Ms. ~ (more formal than ～さん; for customers, at the start of a letter, on envelopes, ...)'
+        vi: 'ông/bà/ngài ~ (trang trọng hơn 〜さん, dùng với khách hàng, ở đầu thư, trên phong bì, ...)',
+        en: 'Mr. ~, Ms. ~ (more formal than 〜さん; for customers, at the start of a letter, on envelopes, ...)'
       }
     },
     {
@@ -357,8 +357,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'khác, khác nhau (A は B と～: A khác B)',
-        en: 'to be different, to differ (A は B と～: A is different from B)'
+        vi: 'khác, khác nhau (A は B と〜: A khác B)',
+        en: 'to be different, to differ (A は B と〜: A is different from B)'
       }
     },
     {
