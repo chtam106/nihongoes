@@ -358,14 +358,14 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
     rows: [
       [
         {
-          ja: 'せんしゅう',
+          ja: 'せんせんしゅう',
           meaning: {
             vi: 'tuần trước nữa',
             en: 'week before last'
           }
         },
         {
-          ja: 'せんげつ',
+          ja: 'せんせんげつ',
           meaning: {
             vi: 'tháng trước nữa',
             en: 'month before last'
@@ -376,6 +376,29 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
           meaning: {
             vi: 'năm kia',
             en: 'year before last'
+          }
+        }
+      ],
+      [
+        {
+          ja: 'せんしゅう',
+          meaning: {
+            vi: 'tuần trước',
+            en: 'last week'
+          }
+        },
+        {
+          ja: 'せんげつ',
+          meaning: {
+            vi: 'tháng trước',
+            en: 'last month'
+          }
+        },
+        {
+          ja: 'きょねん',
+          meaning: {
+            vi: 'năm ngoái',
+            en: 'last year'
           }
         }
       ],

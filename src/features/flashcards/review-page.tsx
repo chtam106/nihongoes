@@ -15,7 +15,7 @@ import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { IconBadge } from '@/components/icon-badge';
 import { PageContainer } from '@/components/page-container';
-import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
+import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/card-item.ts';
 import {
   DEFAULT_COLLECTION_FRONT,
   FLASHCARD_COLLECTIONS_FRONT_KEY,
@@ -44,10 +44,8 @@ import {
   reviewListBreakdown,
   reviewSchedule
 } from '@/constants/flashcards/srs.ts';
-import {
-  FlashcardDefaultsProvider,
-  useFlashcardResolver
-} from '@/features/flashcards/flashcard-defaults.tsx';
+import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
+import { useFlashcardResolver } from '@/features/flashcards/use-flashcard-resolver.ts';
 import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
 import { ReviewRemoveDialog } from '@/features/flashcards/review-remove-dialog.tsx';
 import { ReviewScheduleDialog } from '@/features/flashcards/review-schedule-dialog.tsx';

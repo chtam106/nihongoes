@@ -4,8 +4,8 @@ export const privacy = {
     en: 'Privacy'
   },
   updated: {
-    vi: 'Cập nhật ngày 22 tháng 12 năm 2026.',
-    en: 'Updated 22 December 2026.'
+    vi: 'Cập nhật ngày 30 tháng 12 năm 2026.',
+    en: 'Updated 30 December 2026.'
   },
   intro: {
     vi: 'Nihongoes là trang học tiếng Nhật. Trang này nói rõ trang lưu những gì khi bạn đăng nhập để đồng bộ, và dữ liệu đó được dùng thế nào. Trên màn hình đồng ý của Google, app có tên nihongoes.',
@@ -27,8 +27,8 @@ export const privacy = {
       en: 'What is stored'
     },
     body: {
-      vi: 'Tài khoản của bạn lưu các collection bạn tạo, những thay đổi bạn làm với collection có sẵn, tiến độ ôn tập (khi nào mỗi card đến hạn ôn), kết quả thi thử lần gần nhất và cài đặt của bạn, như furigana, tốc độ đọc và mặt trước của flashcard. Tài khoản không lưu mật khẩu Google.',
-      en: 'Your account holds the collections you create, any edits you make to the built-in collections, your review progress (when each card is next due), your last mock test results, and your settings, such as furigana, reading speed and the flashcard front side. It does not hold your Google password.'
+      vi: 'Tài khoản của bạn lưu các collection bạn tạo, những thay đổi bạn làm với collection có sẵn, tiến độ ôn tập (khi nào mỗi card đến hạn ôn), kết quả thi thử lần gần nhất và cài đặt của bạn, như furigana và mặt trước của flashcard. Tài khoản không lưu mật khẩu Google.',
+      en: 'Your account holds the collections you create, any edits you make to the built-in collections, your review progress (when each card is next due), your last mock test results, and your settings, such as furigana and the flashcard front side. It does not hold your Google password.'
     }
   },
   use: {
@@ -77,8 +77,8 @@ export const privacy = {
       en: 'Data that stays in your browser'
     },
     body: {
-      vi: 'Giọng đọc, ngôn ngữ trang, trang bạn mở gần nhất và bài đang học chỉ nằm trên trình duyệt này, không được gửi lên máy chủ.',
-      en: 'The voice, the site language, the last page you opened and the lessons you are studying stay in this browser and are not sent to the server.'
+      vi: 'Trang bạn mở gần nhất và bài đang học chỉ nằm trên trình duyệt này, không được gửi lên máy chủ. Ngôn ngữ bạn chọn ở đầu trang được lưu trong một cookie. Cookie này được gửi lên máy chủ mỗi khi bạn mở một trang, để Nihongoes hiện đúng ngôn ngữ đó.',
+      en: 'The last page you opened and the lessons you are studying stay in this browser and are not sent to the server. The language you pick at the top of the page is kept in a cookie, which is sent with each page you open so the site shows that language.'
     }
   },
   contact: {

@@ -6,6 +6,11 @@ export function isCourseLevel(value: string): value is CourseLevel {
   return (COURSE_LEVELS as string[]).includes(value);
 }
 
+/** The level as it is written: `N5`. */
+export function courseCode(level: CourseLevel): string {
+  return level.toUpperCase();
+}
+
 export function coursePath(level: CourseLevel): string {
   return `/${level}`;
 }

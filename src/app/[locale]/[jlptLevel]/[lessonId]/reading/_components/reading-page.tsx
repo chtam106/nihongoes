@@ -1,17 +1,9 @@
 'use client';
 
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { rubyTextParts } from '@/utils/ruby-text.ts';
 import { useEffect, useRef, useState } from 'react';
-import { useParams } from 'next/navigation';
 import { Box, Collapse, Link, Paper, Stack, Typography } from '@mui/material';
-import {
-  getLesson,
-  type CourseLevel,
-  type Lesson,
-  type ReadingPassage,
-  type ReadingQuestion
-} from '@/constants/courses/index.ts';
+import type { CourseLevel, Lesson, ReadingPassage, ReadingQuestion } from '@/types/course.ts';
 import { Heading } from '@/components/heading';
 import type { QuizMiss } from '@/components/quiz-miss-list';
 import { QuizProgressBar, type QuizSegmentResult } from '@/components/quiz-progress-bar';
@@ -442,14 +434,11 @@ function ReadingQuiz({ level, lesson }: ReadingQuizProps) {
 
 type ReadingPageProps = {
   level: CourseLevel;
+  lesson: Lesson;
 };
 
-function ReadingPage({ level }: ReadingPageProps) {
-  const { lessonId } = useParams<{ lessonId: string }>();
-  const locale = usePageLocale();
-  const lesson = lessonId ? getLesson(level, lessonId, locale) : undefined;
-
-  if (!lesson || !lesson.reading || lesson.reading.length === 0) {
+function ReadingPage({ level, lesson }: ReadingPageProps) {
+  if (!lesson.reading || lesson.reading.length === 0) {
     return <LessonNotFound level={level} />;
   }
 

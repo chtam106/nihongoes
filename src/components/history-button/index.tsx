@@ -27,8 +27,9 @@ function isSavedPage(value: string | null): value is string {
   );
 }
 
-/** The kanji pages and flashcards by school grade and Kanken level are gone; a page saved there has nothing to open. */
-const REMOVED_PAGE = /^\/(?:kanji(?:$|\/(?:grade|kanken)-)|flashcards\/default-(?:grade|kanken)-)/;
+/** Pages that are gone (kanji by school grade and Kanken level, the old sync pages) and the error test page. */
+const REMOVED_PAGE =
+  /^\/(?:(?:drive|sync|sentry-test)$|kanji(?:$|\/(?:grade|kanken)-)|flashcards\/default-(?:grade|kanken)-)/;
 
 function readLastPage() {
   try {
@@ -46,9 +47,12 @@ function readLastPage() {
   }
 }
 
-/** The home page is where the row shows, so it is never saved: the page saved before it stays. */
+/**
+ * The home page is where the row shows, so it is never saved, nor is an address with no page
+ * (`NotFoundPage`): the page saved before it stays.
+ */
 function saveLastPage() {
-  if (barePath(currentPage()) === routes.home) {
+  if (barePath(currentPage()) === routes.home || document.querySelector('[data-not-found-page]')) {
     return;
   }
 

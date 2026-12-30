@@ -1,14 +1,18 @@
+'use client';
+
 import { Box, Container, Link, Typography } from '@mui/material';
 import { AppLink } from '@/components/app-link';
 import { routes } from '@/constants/routes.ts';
+import { useCurrentYear } from '@/utils/use-current-year.ts';
 
 // The footer copy stays in English (per the user's choice).
 const FOOTER_VIBE = 'Designed by CHT, coded with AI.';
 const CONTACT_EMAIL = 'chtam106@gmail.com';
 const CONTACT_HREF = `mailto:${CONTACT_EMAIL}?subject=Nihongoes`;
 
+/** The foot of every page. Its year is the reader's, so it changes at New Year without a new build. */
 export function Footer() {
-  const year = new Date().getFullYear();
+  const year = useCurrentYear();
 
   return (
     <Box

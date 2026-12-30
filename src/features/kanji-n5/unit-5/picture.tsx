@@ -12,6 +12,8 @@ import {
   WordUnder
 } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
+import { fullWidth } from '@/features/kanji-n5/unit-parts.tsx';
+import { useCurrentYear } from '@/utils/use-current-year.ts';
 import type { Unit5Content } from './content.ts';
 
 const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
@@ -90,6 +92,7 @@ type Unit5PictureProps = {
 /** A street in front of a station, three years in a row, and someone asked when they came. */
 export function Unit5Picture({ picture }: Unit5PictureProps) {
   const { scene, years } = picture;
+  const currentYear = useCurrentYear();
 
   return (
     <Box
@@ -144,18 +147,18 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
             mx: 'auto'
           }}
         >
-          {years.map(({ word, year, meaning, now }) => (
+          {years.map(({ word, fromNow, meaning }) => (
             <DrawingCard key={word} word={word} meaning={meaning}>
               <Box
                 lang="ja"
                 sx={{
-                  bgcolor: now ? '#f8bbd0' : '#eceff1',
+                  bgcolor: fromNow === 0 ? '#f8bbd0' : '#eceff1',
                   pt: 0.5,
                   pb: 0.5,
                   whiteSpace: 'nowrap'
                 }}
               >
-                {year}
+                {`${fullWidth(currentYear + fromNow)}年`}
               </Box>
             </DrawingCard>
           ))}

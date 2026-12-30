@@ -63,9 +63,13 @@ export const mockTest = {
     vi: 'Muốn đỗ, tổng điểm phải đạt mức đỗ của cấp đó và không phần nào dưới điểm liệt. Điểm liệt là 19 cho mỗi phần 60 điểm và 38 cho phần 120 điểm của N4, N5.',
     en: 'To pass, the total must reach the pass mark of the level and no score may fall below its minimum: 19 for each score out of 60, and 38 for the score out of 120 at N4 and N5.'
   },
+  leaveWarning: {
+    vi: 'Rời trang bây giờ thì các câu đã làm sẽ mất. Bạn vẫn muốn rời đi?',
+    en: 'If you leave now, the answers you have given will be lost. Leave anyway?'
+  },
   siteNote: {
-    vi: 'Đề ở đây theo đúng dạng câu và số câu của đề thật. Phần Nghe đọc bằng giọng của site thay cho băng thi, tranh được thay bằng một câu tả tình huống. Điểm là ước tính theo tỉ lệ câu đúng.',
-    en: 'The tests here follow the question types and counts of the real paper. Listening is read by the site voices in place of the recording, and a short line describing the scene stands in for each picture. Scores are estimates from the share of right answers.'
+    vi: 'Đề ở đây theo đúng dạng câu và số câu của đề thật. Phần Nghe đọc bằng giọng của site thay cho băng thi, tranh do site tự vẽ. Điểm là ước tính theo tỉ lệ câu đúng.',
+    en: 'The tests here follow the question types and counts of the real paper. Listening is read by the site voices in place of the recording, and the pictures are drawn for this site. Scores are estimates from the share of right answers.'
   },
   paperDetailsHeading: {
     vi: 'Chi tiết từng phần của đề {level}',
@@ -137,8 +141,8 @@ export const mockTest = {
       en: 'Hear the question and read the choices, then listen for the exact detail asked (a reason, a time, an object...).'
     },
     utteranceListening: {
-      vi: 'Nhìn tranh tình huống (ở đây là một câu tả) và chọn câu người trong tranh nên nói. Ba lựa chọn chỉ được đọc, không in.',
-      en: 'Look at a picture of a situation (here a line describing it) and choose what the person should say. The three choices are only spoken.'
+      vi: 'Nhìn tranh tình huống và chọn câu người trong tranh nên nói. Ba lựa chọn chỉ được đọc, không in.',
+      en: 'Look at a picture of a situation and choose what the person should say. The three choices are only spoken.'
     },
     quickResponse: {
       vi: 'Nghe một câu nói ngắn và chọn câu đáp lại phù hợp. Không có gì in trên đề, ba lựa chọn chỉ được đọc.',

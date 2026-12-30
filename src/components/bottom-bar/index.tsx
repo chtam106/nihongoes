@@ -32,8 +32,8 @@ function useElementHeight() {
 
 /**
  * A bar fixed to the bottom of the screen, over the content column, that stays on screen even at the
- * end of the page (a mock test's timer and submit, a listening player). `main` gets a bottom padding
- * as tall as the bar, so the footer sits above it; the scroll button finds it by `data-bottom-bar`.
+ * end of the page (a mock test's timer and submit, a listening player). The footer gets a bottom
+ * margin as tall as the bar, so it ends above it; the scroll button finds it by `data-bottom-bar`.
  */
 export function BottomBar({ children }: BottomBarProps) {
   const [barRef, barHeight] = useElementHeight();
@@ -77,7 +77,7 @@ export function BottomBar({ children }: BottomBarProps) {
           {children}
         </Box>
       </Box>
-      <GlobalStyles styles={{ main: { paddingBottom: barHeight } }} />
+      <GlobalStyles styles={{ footer: { marginBottom: `${barHeight}px` } }} />
     </>
   );
 }

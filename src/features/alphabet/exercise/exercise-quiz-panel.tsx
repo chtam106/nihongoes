@@ -297,8 +297,8 @@ export function ExerciseQuizPanel({
                 role="button"
                 variant="outlined"
                 disabled={answeredCorrectly || isWrongAnswer}
-                onClick={() => {
-                  if (hasTextSelection()) {
+                onClick={(event) => {
+                  if (hasTextSelection(event.currentTarget)) {
                     return;
                   }
 

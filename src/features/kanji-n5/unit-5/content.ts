@@ -34,7 +34,8 @@ export type Unit5Content<T = string> = UnitContent<T> & { picture: Unit5Picture<
 
 export type SceneWord<T = string> = { word: string; meaning: T };
 
-export type YearCard<T = string> = { word: string; year: string; meaning: T; now?: boolean };
+/** `fromNow`: how many years from the reader's year, which the card shows. */
+export type YearCard<T = string> = { word: string; fromNow: number; meaning: T };
 
 const words = {
   go: w('{行|い}きます', 'đi', 'to go'),
@@ -834,18 +835,17 @@ const unit5Content: Unit5Content<Bilingual> = {
     years: [
       {
         word: '{去|きょ}{年|ねん}',
-        year: '２０２５年',
+        fromNow: -1,
         meaning: b('năm ngoái', 'last year')
       },
       {
         word: '{今年|ことし}',
-        year: '２０２６年',
-        meaning: b('năm nay', 'this year'),
-        now: true
+        fromNow: 0,
+        meaning: b('năm nay', 'this year')
       },
       {
         word: '{来|らい}{年|ねん}',
-        year: '２０２７年',
+        fromNow: 1,
         meaning: b('sang năm', 'next year')
       }
     ],

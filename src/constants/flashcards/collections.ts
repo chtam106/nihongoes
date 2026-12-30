@@ -57,7 +57,18 @@ export function sanitizeCollectionFront(value: unknown): CollectionFront {
   return front;
 }
 
-const MAX_NAME_LENGTH = 80;
+export const MAX_NAME_LENGTH = 80;
+
+/**
+ * A collection name as it is saved. An emoji on the limit is dropped whole: half of one shows as a
+ * broken character, and the account database refuses it.
+ */
+function collectionName(name: string) {
+  return name
+    .trim()
+    .slice(0, MAX_NAME_LENGTH)
+    .replace(/[\uD800-\uDBFF]$/, '');
+}
 
 /** `n5:16:飲みます`, or a position (`16:10`) saved before, until `CardIdMigration` moves it. */
 const VOCAB_CARD_ID = /^(?:n[1-5]:\d+:.+|\d+:\d+)$/u;
@@ -469,8 +480,7 @@ export function sanitizeFlashcardCollections(
 
     const record = entry as Record<string, unknown>;
     const id = typeof record.id === 'string' ? record.id.trim() : '';
-    const name =
-      typeof record.name === 'string' ? record.name.trim().slice(0, MAX_NAME_LENGTH) : '';
+    const name = typeof record.name === 'string' ? collectionName(record.name) : '';
 
     if (!id || seenIds.has(id) || (!name && !isDefaultCollectionId(id))) {
       continue;
@@ -597,7 +607,7 @@ export function createCollection(
     cards?: readonly FlashcardCard[];
   }
 ): FlashcardCollection[] {
-  const trimmed = name.trim().slice(0, MAX_NAME_LENGTH);
+  const trimmed = collectionName(name);
   const id = options.id.trim();
 
   if (!trimmed || !id || collections.some((collection) => collection.id === id)) {
@@ -622,7 +632,7 @@ export function renameCollection(
   collectionId: string,
   name: string
 ): FlashcardCollection[] {
-  const trimmed = name.trim().slice(0, MAX_NAME_LENGTH);
+  const trimmed = collectionName(name);
 
   if (!trimmed || isDefaultCollectionId(collectionId)) {
     return collections;

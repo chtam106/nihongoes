@@ -95,8 +95,9 @@ screen"; a future improvement is to make the boundary rely on
 | `/kanji/radicals`                      | `.../kanji/radicals/_components/kanji-radicals.tsx`                  |
 
 Page-specific quiz logic is colocated in the same `_components/` folder (e.g.
-`vocabulary/_components/vocab-quiz.ts`, `grammar/_components/grammar-quiz.ts`), imported via `./`. Course views
-read `[jlptLevel]`/`[lessonId]` via `useParams`.
+`vocabulary/_components/vocab-quiz.ts`, `grammar/_components/grammar-quiz.ts`), imported via `./`. Lesson views
+get their lesson as a prop from the server page (`course-pages.md`); the vocabulary exercise reads
+`[lessonId]` via `useParams`.
 
 ## Navigation & params (Next, not react-router)
 

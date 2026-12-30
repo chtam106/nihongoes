@@ -27,7 +27,7 @@ import type { ListeningExercise } from '@/types/listening.ts';
 import { useDialoguePlayer, usePreloadLines } from '@/utils/dialogue-player.ts';
 import type { MoraTime } from '@/utils/kana-timing.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
-import { useUserPreferences } from '@/utils/user-preferences.ts';
+import { useTranslationShown, useUserPreferences } from '@/utils/user-preferences.ts';
 import { ListeningDrillQuestions } from './listening-drill-questions.tsx';
 import { ListeningQuestions } from './listening-questions.tsx';
 import { TranscriptLine, TranscriptTicker } from './transcript-line.tsx';
@@ -146,14 +146,7 @@ export function ListeningExerciseFallback({
  * One listening exercise: the scene, the questions, then the transcript, which marks each character
  * as the voice reaches it. The player sits in a bar fixed to the bottom of the screen.
  */
-export function ListeningExercisePage(props: ListeningExercisePageProps) {
-  const [preferences] = useUserPreferences();
-
-  // The translation default applies afresh when the setting changes.
-  return <ExercisePage key={String(preferences.showTranslationsByDefault)} {...props} />;
-}
-
-function ExercisePage({
+export function ListeningExercisePage({
   exercise,
   level,
   number,
@@ -165,7 +158,7 @@ function ExercisePage({
   const { t } = useTranslation();
   const [preferences] = useUserPreferences();
   const canSpeak = useSpeechEnabled();
-  const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
+  const [showTranslation, setShowTranslation] = useTranslationShown();
   const [speed, setSpeed] = useState<ListeningSpeed>(DEFAULT_LISTENING_SPEED);
   const player = useDialoguePlayer(
     spoken.map((line, index) => ({

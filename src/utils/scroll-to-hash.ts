@@ -1,3 +1,14 @@
+/** The id in a hash, or the raw text when its `%` codes are broken (`#100%`), which would throw. */
+function hashId(rawHash: string) {
+  const id = rawHash.slice(1);
+
+  try {
+    return decodeURIComponent(id);
+  } catch {
+    return id;
+  }
+}
+
 /** Scroll to a hash target, retrying until layout stabilizes (fonts, lazy content). */
 export function scrollToHashTarget(rawHash: string) {
   if (!rawHash) {
@@ -5,7 +16,7 @@ export function scrollToHashTarget(rawHash: string) {
     return () => {};
   }
 
-  const id = decodeURIComponent(rawHash.slice(1));
+  const id = hashId(rawHash);
   let raf = 0;
   let frames = 0;
   let lastTop = Number.NaN;

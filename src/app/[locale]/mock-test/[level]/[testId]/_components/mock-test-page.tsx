@@ -15,6 +15,7 @@ import { saveMockResult } from '@/features/mock-test/last-results.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { usePreloadListening } from './listening-player.tsx';
 import { MockResult } from './mock-result.tsx';
+import { useLeaveWarning } from './use-leave-warning.ts';
 import { MockSectionView } from './mock-section.tsx';
 
 type Phase = { kind: 'section'; index: number; deadline: number } | { kind: 'result' };
@@ -46,18 +47,7 @@ export function MockTestPage({ test, path, rule }: MockTestPageProps) {
 
   usePreloadListening(test);
 
-  // Leaving the page mid-test would lose the answers: let the browser ask first.
-  useEffect(() => {
-    if (!inTest) {
-      return undefined;
-    }
-
-    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
-
-    window.addEventListener('beforeunload', warn);
-
-    return () => window.removeEventListener('beforeunload', warn);
-  }, [inTest]);
+  useLeaveWarning(inTest, t('mockTest.leaveWarning'));
 
   // The hub shows the last finished attempt. Answers no longer change once the test is over.
   useEffect(() => {

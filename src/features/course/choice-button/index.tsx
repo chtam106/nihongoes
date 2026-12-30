@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { Box, Button } from '@mui/material';
 import { pink } from '@mui/material/colors';
 import { alpha } from '@mui/material/styles';
@@ -46,6 +46,20 @@ export function ChoiceButton({
     wasDimmed.current = dimmed;
   }, [dimmed]);
 
+  // A double click highlights the answer: without this the highlight moves on to the next question,
+  // or over the whole result screen, when this button goes away.
+  useLayoutEffect(() => {
+    const button = buttonRef.current;
+
+    return () => {
+      const selection = window.getSelection();
+
+      if (button && selection?.rangeCount && selection.containsNode(button, true)) {
+        selection.removeAllRanges();
+      }
+    };
+  }, []);
+
   return (
     <Button
       component="div"
@@ -59,7 +73,7 @@ export function ChoiceButton({
       }}
       onClick={(event) => {
         // A drag that highlights the answer text should not also submit it.
-        if (hasTextSelection()) {
+        if (hasTextSelection(event.currentTarget)) {
           event.preventDefault();
           return;
         }

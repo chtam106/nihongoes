@@ -14,7 +14,7 @@ import {
 } from 'react';
 import { Box } from '@mui/material';
 import type { SxProps, Theme } from '@mui/material/styles';
-import type { ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
+import type { ResolvableFlashcard } from '@/constants/flashcards/card-item.ts';
 import type { DefaultCollection, FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
 import { SaveToCollectionDialog } from '@/features/flashcards/save-to-collection-dialog.tsx';

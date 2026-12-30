@@ -1021,7 +1021,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion<Bilingual>[] = [
     '１週[しゅう]間[かん]',
     'に',
     ' ２回[かい] プールへ 行[い]きます。',
-    ['で', 'を', 'が'],
+    ['と', 'を', 'が'],
     'niPer',
     {
       vi: 'Một tuần tôi đi bơi 2 lần.',

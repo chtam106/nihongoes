@@ -1,10 +1,8 @@
 'use client';
 
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
-import { vocabFlashcardItem } from '@/constants/flashcards/catalog.ts';
+import { vocabFlashcardItem } from '@/constants/flashcards/card-item.ts';
 import { rubyPlain, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
-import { useParams } from 'next/navigation';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import ChatOutlinedIcon from '@mui/icons-material/ChatOutlined';
@@ -22,20 +20,21 @@ import {
   vocabularyPath,
   coursePath,
   flashcardCollectionPath,
-  getCourse,
-  getLesson,
   lessonGrammarPath,
-  lessonHasReading,
   grammarPointAnchor,
   lessonPath,
   lessonReadingPath,
   lessonSentencesPath,
   lessonVocabularyPath,
-  type CourseLevel,
-  type Lesson,
-  type ConversationScene,
-  type ConversationSpeaker
-} from '@/constants/courses/index.ts';
+  courseCode
+} from '@/constants/courses/levels.ts';
+import { lessonHasReading } from '@/constants/courses/lesson-helpers.ts';
+import type {
+  CourseLevel,
+  Lesson,
+  ConversationScene,
+  ConversationSpeaker
+} from '@/types/course.ts';
 import { kanjiN4UnitPath, kanjiN4Units } from '@/constants/kanji-n4/index.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { ConversationTurnGroup, groupConversationTurns } from '@/components/conversation-line-card';
@@ -71,7 +70,6 @@ import {
 import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { elevatedSurfaceSx, tonalSurfaceSx } from '@/theme/surfaces.ts';
-import { LessonNotFound } from '@/features/course/shared';
 import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
 
@@ -572,30 +570,29 @@ function PracticePanel({ level, lesson }: PracticePanelProps) {
   );
 }
 
+/** A lesson next to this one, for the links at the bottom. */
+type LessonLink = Pick<Lesson, 'id' | 'number'>;
+
 type LessonPageProps = {
   level: CourseLevel;
+  lesson: Lesson;
+  previousLesson?: LessonLink;
+  nextLesson?: LessonLink;
   /** Built-in flashcard collections. */
   defaults: readonly DefaultCollection[];
   /** Hán-Việt and meaning of the kanji in this lesson's vocabulary (server-built). */
   kanjiGlosses: KanjiGlossMap;
 };
 
-function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
-  const { lessonId } = useParams<{ lessonId: string }>();
-  const locale = usePageLocale();
+function LessonPage({
+  level,
+  lesson,
+  previousLesson,
+  nextLesson,
+  defaults,
+  kanjiGlosses
+}: LessonPageProps) {
   const { t } = useTranslation();
-
-  const lesson = lessonId ? getLesson(level, lessonId, locale) : undefined;
-
-  if (!lesson) {
-    return <LessonNotFound level={level} />;
-  }
-
-  const course = getCourse(level, locale);
-  const lessons = course.lessons;
-  const index = lessons.findIndex((item) => item.id === lesson.id);
-  const previousLesson = lessons[index - 1];
-  const nextLesson = lessons[index + 1];
   // From Unit 26 on, a unit of Kanji N4 has the number of the N4 lesson it follows.
   const kanjiUnit =
     level === 'n4' && kanjiN4Units.find((unit) => unit.afterLesson === lesson.number);
@@ -605,7 +602,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
       <KanjiGlossProvider glosses={kanjiGlosses}>
         <TrackCurrentLesson
           trackKey={level}
-          course={`JLPT ${course.code}`}
+          course={`JLPT ${courseCode(level)}`}
           lessonId={lesson.id}
           number={lesson.number}
           title={lesson.title}
@@ -619,7 +616,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
                 pageName={`${t('course.lessonLabel', { number: lesson.number })}: ${lesson.title}`}
                 items={[
                   {
-                    label: `JLPT ${course.code}`,
+                    label: `JLPT ${courseCode(level)}`,
                     to: coursePath(level)
                   },
                   { label: t('course.lessonLabel', { number: lesson.number }) }
