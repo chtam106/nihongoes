@@ -4,7 +4,6 @@ import { Box } from '@mui/material';
 import type { PictureLine } from './picture-lines.ts';
 import { UnitImage } from './unit-image.tsx';
 import { miniDialogueVoices } from '@/constants/voicevox.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { FuriganaText } from '@/components/furigana-text';
 import { rubyPlain, rubyTextParts } from '@/utils/ruby-text.ts';
@@ -47,7 +46,7 @@ export function SpeakingPerson({ line }: SpeakingPersonProps) {
         <UnitImage unit="people" name={PORTRAITS[line.speaker.name]} size={[72, 72]} />
       </Box>
       <SpeakableSurface
-        text={formatJapaneseDisplay(text)}
+        text={line.ja}
         voice={miniDialogueVoices([line])[0]}
         label={`${line.speaker.name}: ${text}`}
         sx={{

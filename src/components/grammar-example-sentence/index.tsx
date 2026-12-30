@@ -1,6 +1,6 @@
 'use client';
 
-import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
+import { rubyParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
 import { Stack, Typography } from '@mui/material';
 import type { GrammarExample } from '@/types/course.ts';
@@ -10,7 +10,6 @@ import { ExampleBlock } from '@/components/example-block';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { SENTENCE_VOICE } from '@/constants/voicevox.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 
 const SPEAKABLE_EXAMPLE_SX = {
@@ -38,10 +37,9 @@ export function GrammarExampleSentence({ example }: GrammarExampleSentenceProps)
 function ExampleSentence({ example }: GrammarExampleSentenceProps) {
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
-  const spoken = rubyPlain(example.ja);
   const player = useDialoguePlayer([
     {
-      text: formatJapaneseDisplay(spoken),
+      text: example.ja,
       voice: SENTENCE_VOICE,
       speaker: 'example'
     }
@@ -58,7 +56,7 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
       action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
     >
       <SpeakableSurface
-        text={spoken}
+        text={example.ja}
         voice={SENTENCE_VOICE}
         onSpeak={player.toggle}
         sx={SPEAKABLE_EXAMPLE_SX}

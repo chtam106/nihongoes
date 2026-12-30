@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { flashcardSpeech } from '@/constants/flashcards/catalog.ts';
 import { getKanjiFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { standaloneKanjiReading } from '@/constants/kanji/index.ts';
+import { rubyReading } from '@/utils/ruby-text.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 
 const kanjiCard = (id: string) => {
@@ -25,16 +26,30 @@ describe('flashcardSpeech', () => {
   });
 
   it('reads a kanji that is a word as that word', () => {
-    expect(flashcardSpeech(kanjiCard('kanji:word:山:やま'))).toBe('やま');
-    expect(flashcardSpeech(kanjiCard('kanji:word:本:ほん'))).toBe('ほん');
+    expect(flashcardSpeech(kanjiCard('kanji:word:山:やま'))).toBe('{山|やま}');
+    expect(flashcardSpeech(kanjiCard('kanji:word:本:ほん'))).toBe('{本|ほん}');
   });
 
   it('still reads example words and kana', () => {
     const { wordCards } = getKanjiFlashcards('vi');
     const kana = getLightFlashcardDefaults('vi').cards.find((card) => card.type === 'kana')!;
 
-    expect(wordCards.every((card) => flashcardSpeech(card) === card.item.kana)).toBe(true);
+    expect(wordCards.every((card) => rubyReading(flashcardSpeech(card)!) === card.item.kana)).toBe(
+      true
+    );
     expect(flashcardSpeech(kana)).toBe(kana.item.kana);
+  });
+
+  it('reads a saved phrase that holds a brace or a bar', () => {
+    expect(
+      flashcardSpeech({
+        type: 'phrase',
+        item: {
+          kana: 'これ{は|本',
+          meaning: ''
+        }
+      })
+    ).toBe('これは本');
   });
 });
 

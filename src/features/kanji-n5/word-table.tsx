@@ -2,7 +2,7 @@ import { Box, Typography } from '@mui/material';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
-import { wordSpeech } from './picture-readings.ts';
+import { wordClip } from './picture-readings.ts';
 import { WordText, type BookWord } from './word-card.tsx';
 
 type WordTableProps = {
@@ -57,7 +57,7 @@ export function WordTable({ heads, columns }: WordTableProps) {
               return (
                 <td key={column}>
                   <SpeakableTableText
-                    text={wordSpeech(word)}
+                    text={wordClip(word)}
                     voice={WORD_VOICE}
                     label={`${rubyPlain(word)}, ${meaning}`}
                   >

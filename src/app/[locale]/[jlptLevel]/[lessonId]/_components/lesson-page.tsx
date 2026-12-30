@@ -2,7 +2,7 @@
 
 import { RubyProse } from '@/components/ruby-prose';
 import { vocabFlashcardItem } from '@/constants/flashcards/card-item.ts';
-import { rubyPlain, vocabHeadwordParts } from '@/utils/ruby-text.ts';
+import { vocabHeadwordParts, spokenWord } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
@@ -49,7 +49,6 @@ import {
   usePreloadLines
 } from '@/utils/dialogue-player.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { Heading } from '@/components/heading';
 import { LinkRow } from '@/components/link-row';
@@ -172,7 +171,10 @@ function PhrasesSection({ level, lesson }: PhrasesSectionProps) {
               askContext={{ meaning: phrase.meaning }}
             >
               <SpeakableSurface
-                text={phrase.speech ?? headword.kana}
+                text={spokenWord({
+                  ...headword,
+                  speech: phrase.speech
+                })}
                 voice={WORD_VOICE}
                 sx={{
                   p: 1.5,
@@ -247,7 +249,7 @@ function ConversationSceneBlock({
     }))
   );
   const spoken = playLines.map(({ line, voice, speaker }) => ({
-    text: formatJapaneseDisplay(rubyPlain(line.ja)),
+    text: line.ja,
     voice,
     speaker
   }));

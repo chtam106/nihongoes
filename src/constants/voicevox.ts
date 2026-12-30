@@ -8,6 +8,7 @@ import type {
 } from '@/types/course.ts';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
+import { rubyPlain, rubyReading, type RubyText } from '@/utils/ruby-text.ts';
 
 /**
  * Pre-generated VOICEVOX audio (`scripts/voicevox-audio.ts`), served from Cloudflare R2.
@@ -209,13 +210,24 @@ function cyrb53(text: string): number {
 }
 
 /**
+ * What a clip is named after: the text as written and, when it has furigana, how it is read
+ * (`{降|お}ります` -> `降ります|おります`), so two words that share only one of the two never share a clip.
+ */
+function clipName(text: RubyText): string {
+  const written = spokenJapanese(rubyPlain(text));
+  const reading = spokenJapanese(rubyReading(text));
+
+  return written === reading ? written : `${written}|${reading}`;
+}
+
+/**
  * Path of a clip inside the audio bucket, from the text the site passes to `speakJapanese`
  * (normalized the same way it is spoken), so the generator and the player agree on it.
  */
-export function voicevoxAudioPath(text: string, voice: SpeechVoice = READING_VOICE): string {
+export function voicevoxAudioPath(text: RubyText, voice: SpeechVoice = READING_VOICE): string {
   const folder = typeof voice === 'number' ? `v${voice}` : voice;
 
-  const path = `${folder}/${cyrb53(spokenJapanese(text)).toString(36)}.m4a`;
+  const path = `${folder}/${cyrb53(clipName(text)).toString(36)}.m4a`;
 
   return OLD_NAMES[path] ?? path;
 }

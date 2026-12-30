@@ -10,6 +10,7 @@ import {
 import { clipVoices, READING_VOICE, type SpeechVoice } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
+import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
 import {
   isVoicevoxAudioAvailable,
@@ -123,11 +124,15 @@ export function resumeSpeech(): boolean {
 }
 
 /**
- * Speaks `text`: the clip in `voice` (a dialogue speaker's voice, WORD_VOICE; else the reading
+ * Speaks `text`, with its furigana when it has some (`{降|お}ります`): the clip in `voice` (a dialogue speaker's voice, WORD_VOICE; else the reading
  * voice) when clips are served, else the browser's Japanese voice. A clip missing in one voice falls
  * back to the next of `clipVoices` first.
  */
-export function speakJapanese(text: string, voice?: SpeechVoice, options: SpeakOptions = {}): void {
+export function speakJapanese(
+  text: RubyText,
+  voice?: SpeechVoice,
+  options: SpeakOptions = {}
+): void {
   if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
     return;
   }
@@ -157,7 +162,7 @@ export function speakJapanese(text: string, voice?: SpeechVoice, options: SpeakO
   speakWithBrowser(text, onEnd, rate);
 }
 
-function speakWithBrowser(text: string, onEnd?: () => void, rate = 1): void {
+function speakWithBrowser(text: RubyText, onEnd?: () => void, rate = 1): void {
   if (!isSpeechSupported()) {
     onEnd?.();
 
@@ -170,7 +175,7 @@ function speakWithBrowser(text: string, onEnd?: () => void, rate = 1): void {
       onEnd?.();
     }
   };
-  const utterance = new SpeechSynthesisUtterance(spokenJapanese(text));
+  const utterance = new SpeechSynthesisUtterance(spokenJapanese(rubyPlain(text)));
 
   utterance.onend = finished;
   utterance.onerror = finished;
@@ -295,7 +300,7 @@ function getPreloadObserver(): IntersectionObserver | null {
  * Re-observes whenever `text`, `voice`, or `allowTts` changes (e.g. next flashcard).
  */
 export function usePreloadJapaneseAudio<T extends HTMLElement = HTMLElement>(
-  text: string,
+  text: RubyText,
   voice?: SpeechVoice
 ): RefObject<T | null> {
   const ref = useRef<T | null>(null);

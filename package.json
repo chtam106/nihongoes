@@ -32,6 +32,7 @@
     "lesson:taught": "tsx scripts/lesson-taught.ts",
     "seo:pages": "tsx scripts/seo-pages.ts",
     "radicals:list": "tsx scripts/radical-list.ts",
+    "audit:markup": "node scripts/audit-markup.mjs",
     "listening:sheet": "tsx scripts/listening-sheet.ts",
     "google:audio": "tsx scripts/google-audio.ts",
     "elevenlabs:audio": "tsx scripts/elevenlabs-audio.ts",

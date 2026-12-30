@@ -212,6 +212,9 @@ jobs:
       - name: Build
         run: pnpm build
 
+      - name: No furigana markup shown on a page
+        run: pnpm audit:markup
+
   # Stable gate for branch protection: always reports, so requiring it never
   # deadlocks when jobs are skipped on PRs that do not touch their files. It
   # fails when any static check, the unit tests or the build fails, so

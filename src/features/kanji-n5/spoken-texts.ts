@@ -2,7 +2,7 @@ import { miniDialogueVoices, type GoogleVoice } from '@/constants/voicevox.ts';
 import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 import { KANJI_N5_CONTENTS } from './contents.ts';
 import { PICTURE_LINES, type PictureLine } from './picture-lines.ts';
-import { wordSpeech } from './picture-readings.ts';
+import { wordClip } from './picture-readings.ts';
 import { splitTargets, withoutTargets } from './target-text.ts';
 import type { UsageLine } from './usage-section.tsx';
 
@@ -15,7 +15,7 @@ type KanjiWord = {
   id: string;
   ja: RubyText;
   /** What the page passes to `speakJapanese`: names the clip. */
-  siteText: string;
+  siteText: RubyText;
 };
 
 type KanjiSentence = {
@@ -54,7 +54,7 @@ export function collectKanjiSpeech(
       words.push({
         id: `${number}:${rubyPlain(word)}`,
         ja: word,
-        siteText: wordSpeech(word)
+        siteText: wordClip(word)
       });
     const addLine = (line: Pick<UsageLine, 'ja' | 'speaker'> & { meaning?: string }) => {
       const ja = withoutTargets(line.ja);

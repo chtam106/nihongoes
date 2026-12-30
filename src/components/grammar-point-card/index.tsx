@@ -1,4 +1,4 @@
-import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
+import { rubyParts } from '@/utils/ruby-text.ts';
 import type { ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { AppLink } from '@/components/app-link';
@@ -19,7 +19,6 @@ import { ExampleBlock } from '@/components/example-block';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { DialoguePlayButton } from '@/components/dialogue-play-button';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslationShown, useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
@@ -77,7 +76,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const voices = miniDialogueVoices(examples);
   const player = useDialoguePlayer(
     examples.map((example, lineIndex) => ({
-      text: formatJapaneseDisplay(rubyPlain(example.ja)),
+      text: example.ja,
       voice: voices[lineIndex],
       speaker: names[lineIndex]
     }))
@@ -109,7 +108,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
               }
               japanese={
                 <SpeakableSurface
-                  text={sentence.jp}
+                  text={example.ja}
                   voice={voices[lineIndex]}
                   onSpeak={player.toggle}
                   sx={{
