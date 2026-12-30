@@ -31,9 +31,7 @@ export type Unit29Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  counterCaption: T;
   counterNote: T;
-  scenesCaption: T;
   scenes: Unit29Scene<T>[];
 };
 
@@ -958,14 +956,9 @@ const unit29Content: Unit29Content<Bilingual> = {
         meaning: b('nhân viên nhà ga', 'station employee')
       }
     ],
-    counterCaption: b('Quầy đồ bỏ quên ở nhà ga', 'The lost and found counter at a station'),
     counterNote: b(
       'Tấm biển ghi 忘れ物: đồ khách bỏ quên trên tàu được giữ ở đây. Mỗi món có một số (番号). Trên kệ có ô, mũ và một cái túi giấy (袋). Người mặc đồng phục là nhân viên nhà ga (駅員).',
       'The sign says 忘れ物: things left on the train are kept here. Each one has a number (番号). On the shelves there are an umbrella, a hat and a paper bag (袋). The person in uniform is a station employee (駅員).'
-    ),
-    scenesCaption: b(
-      'Đánh rơi, bị bẩn, rửa và học thuộc',
-      'Dropping, getting dirty, washing and memorizing'
     ),
     scenes: [
       {

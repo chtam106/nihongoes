@@ -24,7 +24,6 @@ export type Unit21Picture<T = string> = {
   sidesCaption: T;
   left: T;
   right: T;
-  scenesCaption: T;
   scenes: Unit21Scene<T>[];
   note: T;
 };
@@ -1299,7 +1298,6 @@ const unit21Content: Unit21Content<Bilingual> = {
     sidesCaption: b('Nhiều chữ kanji ghép từ hai nửa', 'Many kanji are made of two halves'),
     left: b('Phần bên trái', 'Left part'),
     right: b('Phần bên phải', 'Right part'),
-    scenesCaption: b('Ghép hai nửa lại thành chữ', 'Put the two halves together'),
     scenes: [
       {
         id: 'rest',

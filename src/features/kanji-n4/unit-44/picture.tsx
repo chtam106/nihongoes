@@ -3,7 +3,6 @@
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
-  Caption,
   DrawingCard,
   FIGURE_SX,
   WordRow,
@@ -52,7 +51,6 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
           <UnitImage unit={44} name="patient" size={[400, 225]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.patientCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.patientNote]} />
 
@@ -92,7 +90,6 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
             </Box>
           ))}
         </Box>
-        <Caption>{picture.pairsCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>
@@ -111,7 +108,6 @@ export function Unit44Picture({ picture }: Unit44PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

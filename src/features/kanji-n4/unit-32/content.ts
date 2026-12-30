@@ -31,9 +31,7 @@ export type Unit32Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  skyCaption: T;
   skyNote: T;
-  scenesCaption: T;
   scenes: Unit32Scene<T>[];
 };
 
@@ -948,14 +946,9 @@ const unit32Content: Unit32Content<Bilingual> = {
         meaning: b('tuyết', 'snow')
       }
     ],
-    skyCaption: b('Một đêm mùa đông', 'A winter night'),
     skyNote: b(
       'Trên bầu trời (空) có trăng (月) và sao (星). Trên núi và mái nhà có tuyết (雪).',
       'In the sky (空) you can see the moon (月) and the stars (星). There is snow (雪) on the mountains and on the roofs.'
-    ),
-    scenesCaption: b(
-      'Chơi, luyện tập, chiến thắng và ướp lạnh',
-      'Playing, practicing, winning and chilling'
     ),
     scenes: [
       {

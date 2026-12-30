@@ -19,14 +19,12 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit49Picture<T = string> = {
-  innCaption: T;
   innNote: T;
   /** The words of the drawing, listed under it. */
   words: {
     word: string;
     meaning: T;
   }[];
-  scenesCaption: T;
   scenes: Unit49Scene<T>[];
 };
 
@@ -904,10 +902,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit49Content: Unit49Content<Bilingual> = {
   picture: {
-    innCaption: b(
-      'Một người đến nhà khách kiểu Nhật (旅館)',
-      'A guest arrives at a Japanese inn (旅館)'
-    ),
     innNote: b(
       'Nhân viên gọi khách bằng 様. Khách nói về mình nên chỉ dùng 泊まります.',
       'The inn staff call the guest 様. The guest is talking about himself, so he just says 泊まります.'
@@ -926,7 +920,6 @@ const unit49Content: Unit49Content<Bilingual> = {
         meaning: b('trọ lại', 'to stay (overnight)')
       }
     ],
-    scenesCaption: b('Mệt, chuyển nhà và thi đỗ', 'Being tired, moving and passing an exam'),
     scenes: [
       {
         id: 'tired',

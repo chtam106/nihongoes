@@ -43,11 +43,10 @@ type SceneProps = {
   places: PictureWord[];
   /** Widths of the word columns, so that each word stands under its part of the drawing. */
   columns: string;
-  caption: string;
 };
 
 /** A drawing with position words under it. */
-function Scene({ name, size, places, columns, caption }: SceneProps) {
+function Scene({ name, size, places, columns }: SceneProps) {
   return (
     <Box component="figure" sx={COLUMN_FIGURE_SX}>
       <Box
@@ -75,7 +74,6 @@ function Scene({ name, size, places, columns, caption }: SceneProps) {
           ))}
         </Box>
       </Box>
-      <Caption>{caption}</Caption>
     </Box>
   );
 }
@@ -98,20 +96,8 @@ export function Unit8Picture({ picture }: Unit8PictureProps) {
         mt: 3
       }}
     >
-      <Scene
-        name="park"
-        size={[256, 144]}
-        columns="repeat(3, 1fr)"
-        places={picture.places}
-        caption={picture.parkCaption}
-      />
-      <Scene
-        name="house"
-        size={[256, 144]}
-        columns="2fr 1fr"
-        places={picture.house}
-        caption={picture.houseCaption}
-      />
+      <Scene name="park" size={[256, 144]} columns="repeat(3, 1fr)" places={picture.places} />
+      <Scene name="house" size={[256, 144]} columns="2fr 1fr" places={picture.house} />
 
       <Box
         component="figure"

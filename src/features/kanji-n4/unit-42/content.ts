@@ -25,9 +25,7 @@ export type Unit42Picture<T = string> = {
   paperCaption: T;
   paperNote: T;
   sections: { id: Unit42Section; word: string; meaning: T }[];
-  peopleCaption: T;
   people: { id: 'parents' | 'musician' | 'green'; word: string; meaning: T }[];
-  actionsCaption: T;
   actions: { id: 'boil' | 'wrap' | 'pay' | 'queue'; word: string; meaning: T }[];
 };
 
@@ -947,7 +945,6 @@ const unit42Content: Unit42Content<Bilingual> = {
         meaning: b('văn hóa', 'culture')
       }
     ],
-    peopleCaption: b('Bố mẹ, nhạc sĩ và cây xanh', 'Parents, a musician and greenery'),
     people: [
       {
         id: 'parents',
@@ -965,10 +962,6 @@ const unit42Content: Unit42Content<Bilingual> = {
         meaning: b('cây xanh', 'greenery')
       }
     ],
-    actionsCaption: b(
-      'Đun nước, gói quà, trả tiền và xếp hàng',
-      'Boiling water, wrapping, paying and lining up'
-    ),
     actions: [
       {
         id: 'boil',

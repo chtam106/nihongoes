@@ -31,9 +31,7 @@ export type Unit33Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  streetCaption: T;
   streetNote: T;
-  scenesCaption: T;
   scenes: Unit33Scene<T>[];
 };
 
@@ -968,12 +966,10 @@ const unit33Content: Unit33Content<Bilingual> = {
         meaning: b('hành lý', 'luggage')
       }
     ],
-    streetCaption: b('Các biển báo trên đường', 'Signs on the street'),
     streetNote: b(
       'Bãi đỗ xe có 入口 (lối vào) và 出口 (lối ra). Bên cạnh là công trường: biển 危険 báo nguy hiểm, biển 立入禁止 không cho người ngoài vào. Người xách 荷物 (hành lý) phải đi vòng.',
       'The parking lot has an 入口 (entrance) and an 出口 (exit). Next to it is a building site: 危険 warns of danger and 立入禁止 keeps people out. The person with the 荷物 (luggage) has to walk around it.'
     ),
-    scenesCaption: b('Ném, sờ và rẽ', 'Throwing, touching and turning'),
     scenes: [
       {
         id: 'throw',

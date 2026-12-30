@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit29Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit29Picture({ picture }: Unit29PictureProps) {
           <UnitImage unit={29} name="counter" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.counterCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.counterNote]} />
 
@@ -68,7 +61,6 @@ export function Unit29Picture({ picture }: Unit29PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

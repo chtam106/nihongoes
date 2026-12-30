@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit37Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit37Picture({ picture }: Unit37PictureProps) {
           <UnitImage unit={37} name="temple" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.templeCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.templeNote]} />
 
@@ -65,7 +58,6 @@ export function Unit37Picture({ picture }: Unit37PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

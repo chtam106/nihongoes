@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit45Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit45Picture({ picture }: Unit45PictureProps) {
           <UnitImage unit={45} name="windy" size={[640, 360]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.windyCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.windyNote]} />
 
@@ -62,7 +55,6 @@ export function Unit45Picture({ picture }: Unit45PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

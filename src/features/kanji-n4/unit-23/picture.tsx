@@ -1,7 +1,7 @@
 'use client';
 
 import { Box } from '@mui/material';
-import { Caption, DrawingCard, FIGURE_SX } from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX } from '@/features/kanji-n5/drawing.tsx';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit23Content } from './content.ts';
@@ -43,7 +43,6 @@ export function Unit23Picture({ picture }: Unit23PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.note]} />
     </>

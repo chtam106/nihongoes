@@ -20,8 +20,6 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit6Picture<T = string> = {
-  pairsCaption: T;
-  shirtsCaption: T;
   menuCaption: T;
   menuNote: T;
   /** Two opposite words under each pair of pictures. */
@@ -816,7 +814,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit6Content: Unit6Content<Bilingual> = {
   picture: {
-    pairsCaption: b('Ba cặp từ trái nghĩa', 'Three pairs of opposites'),
     pairs: [
       {
         id: 'price',
@@ -852,7 +849,6 @@ const unit6Content: Unit6Content<Bilingual> = {
         }
       }
     ],
-    shirtsCaption: b('Áo sơ mi bốn màu', 'Shirts in four colors'),
     shirts: [
       {
         word: '{青|あお}い',

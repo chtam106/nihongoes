@@ -77,7 +77,6 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.peopleCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>
@@ -96,7 +95,6 @@ export function Unit42Picture({ picture }: Unit42PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.actionsCaption}</Caption>
       </Box>
     </Box>
   );

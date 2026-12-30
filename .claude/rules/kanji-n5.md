@@ -65,6 +65,10 @@ paths:
 - The gap to fill in a sentence is `（　　）` in every unit, never `……` (per the user's choice): `TargetLine` draws it with one width and keeps the particle after it on its line.
 - In the reference part on a computer the ON and KUN readings stand close to their labels (per the user's choice): the label column is as wide as the longer label of the language (`ReadingRow`).
 - A word taught in an earlier unit that comes again is headed `Ôn lại từ của Bài N`, not "mới". In English a kanji already learned is a "known kanji", never an "old kanji".
+- A caption under a picture (`Caption`) is written only when it says something the learner needs and cannot get from the picture, its word labels or the note (per the user's choice, 30/12/2026, after 88 of 100 captions were removed). Before writing one, ask what is lost without it; when nothing is, write no caption. No picture needs one just because others have it.
+  - Never: the picture described again (`Người phụ nữ ở bên trái, người đàn ông ở bên phải, con chó ở giữa` above 左, 間, 右), the meanings of the cards listed again (`Mở cửa sổ, hát và suy nghĩ`), the number of things (`Bốn động từ của bài`), a scene anyone can see (`Một ngày ở bờ biển`), the order of the pictures (`Một ngày, từ lúc thức dậy đến tối`).
+  - Worth it: what an all-Japanese sign or board is (`Thông báo lịch thi`), a place that cannot be guessed (`Rèm ở lối vào nhà tắm công cộng`), the point of the drawing (`Trời mưa và người xuống xe buýt: cùng viết bằng chữ 降`).
+  - The alt text is separate: every picture keeps one (`images.md`).
 - A short dialogue drawn in an opening picture (`SpeakingPerson`) has no translation under it (per the user's choice). The translation toggle of `使い方` stays.
 - The name of the book is only in the meta tags, never on the page: see the Kanji N5 rule in `seo.md`.
 - The heading tag of a part holds both its Japanese label and its name in the language of the page (`SheetHeader`, `SheetSection`), and the translation of a `使い方` sentence is always in the page, hidden with CSS while closed.

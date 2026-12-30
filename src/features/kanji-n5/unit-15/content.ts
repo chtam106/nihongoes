@@ -22,7 +22,6 @@ export type BodyPart = '目' | '口' | '手' | '足';
 
 /** What the opening picture says. */
 export type Unit15Picture<T = string> = {
-  stationCaption: T;
   stationNote: T;
   /** What each exit sign says, by its first kanji. */
   exits: {
@@ -30,7 +29,6 @@ export type Unit15Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  bodyCaption: T;
   body: {
     kanji: BodyPart;
     word: string;
@@ -41,7 +39,6 @@ export type Unit15Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  nightCaption: T;
 };
 
 export type Unit15Content<T = string> = UnitContent<T> & { picture: Unit15Picture<T> };
@@ -801,7 +798,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit15Content: Unit15Content<Bilingual> = {
   picture: {
-    stationCaption: b('Một nhà ga có bốn cửa', 'A station with four exits'),
     stationNote: b(
       'Biển cửa ga ở Nhật ghi hướng rồi đến chữ 口. Ở đây 口 không phải là cái miệng mà là chỗ ra vào.',
       'Signs at a Japanese station give the direction and then 口. Here 口 is not a mouth but a way in and out.'
@@ -828,7 +824,6 @@ const unit15Content: Unit15Content<Bilingual> = {
         meaning: b('cửa tây', 'west exit')
       }
     ],
-    bodyCaption: b('Các bộ phận cơ thể', 'Parts of the body'),
     body: [
       {
         kanji: '目',
@@ -860,11 +855,7 @@ const unit15Content: Unit15Content<Bilingual> = {
         word: '{中|ちゅう}{国|ごく}{料|りょう}{理|り}',
         meaning: b('món ăn Trung Quốc', 'Chinese food')
       }
-    ],
-    nightCaption: b(
-      'Buổi tối (夜) trước một quán ăn Trung Quốc (中国料理)',
-      'Night (夜) in front of a Chinese restaurant (中国料理)'
-    )
+    ]
   },
   partA: {
     kanji: '東西南北京夜',

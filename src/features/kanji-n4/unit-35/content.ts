@@ -31,9 +31,7 @@ export type Unit35Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  harborCaption: T;
   harborNote: T;
-  scenesCaption: T;
   scenes: Unit35Scene<T>[];
 };
 
@@ -1006,14 +1004,9 @@ const unit35Content: Unit35Content<Bilingual> = {
         meaning: b('lá cây', 'leaf')
       }
     ],
-    harborCaption: b('Bến cảng, cây cầu và hòn đảo', 'A harbor, a bridge and an island'),
     harborNote: b(
       'Tàu đậu ở bến cảng (港). Qua cầu (橋) là đến hòn đảo (島) ở phía bên kia (向こう). Cái cây bên phải có nhiều lá (葉).',
       'A ship is in the harbor (港). Across the bridge (橋) is an island (島) on the other side (向こう). The tree on the right is full of leaves (葉).'
-    ),
-    scenesCaption: b(
-      'Kết hôn, đổi màu và bấm nút',
-      'Getting married, changing color and pressing a button'
     ),
     scenes: [
       {

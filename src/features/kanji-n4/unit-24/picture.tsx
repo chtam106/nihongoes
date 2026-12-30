@@ -1,13 +1,7 @@
 'use client';
 
 import { Box } from '@mui/material';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit24Content } from './content.ts';
@@ -39,7 +33,6 @@ export function Unit24Picture({ picture }: Unit24PictureProps) {
             <UnitImage unit={24} name="exam-sheet" size={[360, 240]} />
           </Box>
           <WordRow words={picture.words} />
-          <Caption>{picture.examCaption}</Caption>
         </Box>
         <SheetNote lines={[picture.examNote]} />
       </Box>
@@ -66,7 +59,6 @@ export function Unit24Picture({ picture }: Unit24PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

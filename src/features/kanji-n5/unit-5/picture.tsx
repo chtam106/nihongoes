@@ -5,7 +5,6 @@ import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import { PICTURE_LINES } from '@/features/kanji-n5/picture-lines.ts';
 import { SpeakingPerson } from '@/features/kanji-n5/speaking-person.tsx';
 import {
-  Caption,
   DRAWING_CARD_SX,
   DrawingCard,
   FIGURE_SX,
@@ -129,7 +128,6 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
             ))}
           </Box>
         </Box>
-        <Caption>{picture.sceneCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.openingNote]} />
 
@@ -163,7 +161,6 @@ export function Unit5Picture({ picture }: Unit5PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.yearsCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>

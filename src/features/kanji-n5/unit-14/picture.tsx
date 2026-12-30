@@ -1,7 +1,7 @@
 'use client';
 
 import { Box } from '@mui/material';
-import { Caption, DrawingCard, FIGURE_SX, INK, WordRow } from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, INK, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit14Content } from './content.ts';
 
@@ -34,7 +34,6 @@ export function Unit14Picture({ picture }: Unit14PictureProps) {
           <UnitImage unit={14} name="subway" size={[640, 360]} />
         </Box>
         <WordRow words={picture.street} />
-        <Caption>{picture.subwayCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>
@@ -57,7 +56,6 @@ export function Unit14Picture({ picture }: Unit14PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

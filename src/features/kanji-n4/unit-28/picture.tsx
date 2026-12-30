@@ -1,13 +1,7 @@
 'use client';
 
 import { Box } from '@mui/material';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow
-} from '@/features/kanji-n5/drawing.tsx';
+import { DRAWING_CARD_SX, DrawingCard, FIGURE_SX, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit28Content } from './content.ts';
@@ -38,7 +32,6 @@ export function Unit28Picture({ picture }: Unit28PictureProps) {
           <UnitImage unit={28} name="kitchen" size={[640, 360]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.mainCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.mainNote]} />
 
@@ -65,7 +58,6 @@ export function Unit28Picture({ picture }: Unit28PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.cardsCaption}</Caption>
       </Box>
     </Box>
   );

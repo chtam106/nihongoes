@@ -3,7 +3,6 @@
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
 import {
-  Caption,
   DrawingCard,
   FIGURE_SX,
   INK,
@@ -163,7 +162,6 @@ export function Unit19Picture({ picture }: Unit19PictureProps) {
     >
       <Box component="figure" sx={FIGURE_SX}>
         <FamilyTree parents={picture.parents} siblings={picture.children} />
-        <Caption>{picture.familyCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.familyNote]} />
 
@@ -190,7 +188,6 @@ export function Unit19Picture({ picture }: Unit19PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

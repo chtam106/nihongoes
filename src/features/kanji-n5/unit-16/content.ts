@@ -25,7 +25,6 @@ export type Unit16Picture<T = string> = {
   busCaption: T;
   rainMeaning: T;
   getOffMeaning: T;
-  scenesCaption: T;
   scenes: {
     scene: Unit16Scene;
     word: string;
@@ -794,7 +793,6 @@ const unit16Content: Unit16Content<Bilingual> = {
     ),
     rainMeaning: b('trời mưa', 'it rains'),
     getOffMeaning: b('xuống xe buýt', 'get off the bus'),
-    scenesCaption: b('Bốn động từ của bài', 'Four verbs of the unit'),
     scenes: [
       {
         scene: 'think',
