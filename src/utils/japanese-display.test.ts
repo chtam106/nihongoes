@@ -9,7 +9,7 @@ describe('formatJapaneseDisplay', () => {
     expect(formatJapaneseDisplay('これは ほんです。')).toBe('これはほんです。');
   });
 
-  it('removes spaces next to digits, 々, brackets and ～ too', () => {
+  it('removes spaces next to digits, 々, brackets and 〜 too', () => {
     expect(formatJapaneseDisplay('毎朝 6時に 起きます。')).toBe('毎朝6時に起きます。');
     expect(formatJapaneseDisplay('わたしは 1999年に 生まれました。')).toBe(
       'わたしは1999年に生まれました。'
@@ -62,7 +62,7 @@ describe('spokenJapanese', () => {
   it('drops every other square-bracket note too', () => {
     expect(spokenJapanese('カレー[ライス]')).toBe('カレー');
     expect(spokenJapanese('[どうも] すみません。')).toBe('すみません。');
-    expect(spokenJapanese('おおい [ひとが～]')).toBe('おおい');
+    expect(spokenJapanese('おおい [ひとが〜]')).toBe('おおい');
     expect(spokenJapanese('めざまし[どけい]')).toBe('めざまし');
   });
 });

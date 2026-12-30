@@ -23,7 +23,7 @@ export const n4Lesson41SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～て いただきます / ～て くださいます / ～て やります',
+      pattern: '〜て いただきます / 〜て くださいます / 〜て やります',
       items: [
         {
           prompt: {
@@ -42,7 +42,7 @@ export const n4Lesson41SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～て くださいませんか',
+      pattern: '〜て くださいませんか',
       items: [
         {
           prompt: {

@@ -55,7 +55,7 @@ const words = {
   ),
   yearEndParty: w('{忘|ぼう}{年|ねん}{会|かい}', 'tiệc cuối năm, tiệc tất niên', 'year-end party'),
   afterParty: w('{二|に}{次|じ}{会|かい}', 'tăng hai (đi tiếp sau bữa tiệc)', 'after-party'),
-  flight: w('～{便|びん}', 'chuyến (bay) số ~', 'flight (number)'),
+  flight: w('〜{便|びん}', 'chuyến (bay) số ~', 'flight (number)'),
   check: w('{確|たし}かめます', 'kiểm tra lại cho chắc', 'to check, to make sure'),
   remain: w('{残|のこ}ります', 'còn lại, thừa lại', 'to be left, to remain'),
   count: w('{数|かぞ}えます', 'đếm', 'to count'),
@@ -66,7 +66,7 @@ const words = {
   ),
   young: w('{若|わか}い', 'trẻ', 'young'),
   worried: w('{心|しん}{配|ぱい} [な]', 'lo lắng, đáng lo', 'worried, worrying'),
-  orLess: w('～{以|い}{下|か}', 'từ ~ trở xuống', '~ or less, ~ and under'),
+  orLess: w('〜{以|い}{下|か}', 'từ ~ trở xuống', '~ or less, ~ and under'),
   fit: w('{合|あ}います', 'vừa, hợp', 'to fit, to go well with')
 };
 
@@ -126,8 +126,8 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.check],
     notes: [
       b(
-        '確かめます đi với を: 時間を確かめます. Muốn nói "kiểm tra xem có ... hay không" thì dùng ～かどうか: 閉めたかどうか、確かめます.',
-        '確かめます takes を: 時間を確かめます. To say "check whether or not", use ～かどうか: 閉めたかどうか、確かめます.'
+        '確かめます đi với を: 時間を確かめます. Muốn nói "kiểm tra xem có ... hay không" thì dùng 〜かどうか: 閉めたかどうか、確かめます.',
+        '確かめます takes を: 時間を確かめます. To say "check whether or not", use 〜かどうか: 閉めたかどうか、確かめます.'
       )
     ]
   }
@@ -921,7 +921,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['い'],
     words: [words.orLess],
-    extraWords: [w('～{以|い}{上|じょう}', 'từ ~ trở lên', '~ or more')]
+    extraWords: [w('〜{以|い}{上|じょう}', 'từ ~ trở lên', '~ or more')]
   }
 ];
 

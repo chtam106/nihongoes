@@ -270,8 +270,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
 
       meaning: {
-        vi: 'quầy bán hàng (ワイン～: quầy bán rượu vang)',
-        en: 'sales counter, department in a store (ワイン～: wine department)'
+        vi: 'quầy bán hàng (ワイン〜: quầy bán rượu vang)',
+        en: 'sales counter, department in a store (ワイン〜: wine department)'
       }
     },
     {
@@ -708,8 +708,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら còn dùng để giới thiệu người: こちらは ～さんです (Đây là anh/chị ~).\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.',
-        en: 'These words point to places. ここ is near the speaker, そこ is near the listener, and あそこ is far from both. When two people are in the same spot, ここ is where they both are, そこ is a little way off, and あそこ is clearly far away. こちら/そちら/あちら are the polite forms and also point out directions. こちら is also used to introduce a person: こちらは ～さんです (This is Mr. / Ms. ~).\nAll of these words follow the same pattern:\n- Things: これ, それ, あれ, どれ.\n- Before a noun: この, その, あの, どの.\n- Places: ここ, そこ, あそこ, どこ. When you are in a room and say "This is a classroom", use ここ, not これ.\n- Directions, and places in polite speech: こちら, そちら, あちら, どちら.'
+        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら còn dùng để giới thiệu người: こちらは 〜さんです (Đây là anh/chị ~).\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.',
+        en: 'These words point to places. ここ is near the speaker, そこ is near the listener, and あそこ is far from both. When two people are in the same spot, ここ is where they both are, そこ is a little way off, and あそこ is clearly far away. こちら/そちら/あちら are the polite forms and also point out directions. こちら is also used to introduce a person: こちらは 〜さんです (This is Mr. / Ms. ~).\nAll of these words follow the same pattern:\n- Things: これ, それ, あれ, どれ.\n- Before a noun: この, その, あの, どの.\n- Places: ここ, そこ, あそこ, どこ. When you are in a room and say "This is a classroom", use ここ, not これ.\n- Directions, and places in polite speech: こちら, そちら, あちら, どちら.'
       },
       examples: [
         {

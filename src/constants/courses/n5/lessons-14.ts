@@ -83,8 +83,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{手|て}{伝|つだ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'giúp, phụ giúp (仕事を～: phụ giúp công việc)',
-        en: 'to help, to give a hand (仕事を～: help with work)'
+        vi: 'giúp, phụ giúp (仕事を〜: phụ giúp công việc)',
+        en: 'to help, to give a hand (仕事を〜: help with work)'
       }
     },
     {
@@ -99,8 +99,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{話|はな}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nói, nói chuyện (日本語を～: nói tiếng Nhật, 友達と～: nói chuyện với bạn bè)',
-        en: 'to speak, to talk (日本語を～: to speak Japanese, 友達と～: to talk with a friend)'
+        vi: 'nói, nói chuyện (日本語を〜: nói tiếng Nhật, 友達と〜: nói chuyện với bạn bè)',
+        en: 'to speak, to talk (日本語を〜: to speak Japanese, 友達と〜: to talk with a friend)'
       }
     },
     {
@@ -115,32 +115,32 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{止|と}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dừng, đỗ (車を～: đỗ xe)',
-        en: 'to stop, to park (車を～: park a car)'
+        vi: 'dừng, đỗ (車を〜: đỗ xe)',
+        en: 'to stop, to park (車を〜: park a car)'
       }
     },
     {
       word: '{見|み}せます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cho xem, đưa ra cho xem (友達に 写真を～: cho bạn bè xem ảnh)',
-        en: 'to show (友達に 写真を～: show a friend a photo)'
+        vi: 'cho xem, đưa ra cho xem (友達に 写真を〜: cho bạn bè xem ảnh)',
+        en: 'to show (友達に 写真を〜: show a friend a photo)'
       }
     },
     {
       word: '{教|おし}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cho biết, chỉ cho (住所を～: cho biết địa chỉ)',
-        en: 'to tell, to show how (住所を～: tell someone an address)'
+        vi: 'cho biết, chỉ cho (住所を〜: cho biết địa chỉ)',
+        en: 'to tell, to show how (住所を〜: tell someone an address)'
       }
     },
     {
       word: '{座|すわ}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ngồi (椅子に～: ngồi ghế)',
-        en: 'to sit down (椅子に～: sit on a chair)'
+        vi: 'ngồi (椅子に〜: ngồi ghế)',
+        en: 'to sit down (椅子に〜: sit on a chair)'
       }
     },
     {
@@ -155,24 +155,24 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{入|はい}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'vào (喫茶店に～: vào quán cà phê)',
-        en: 'to enter, to go into (喫茶店に～: go into a cafe)'
+        vi: 'vào (喫茶店に〜: vào quán cà phê)',
+        en: 'to enter, to go into (喫茶店に〜: go into a cafe)'
       }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ra, ra khỏi (喫茶店を～: ra khỏi quán cà phê)',
-        en: 'to leave, to go out of (喫茶店を～: leave a cafe)'
+        vi: 'ra, ra khỏi (喫茶店を〜: ra khỏi quán cà phê)',
+        en: 'to leave, to go out of (喫茶店を〜: leave a cafe)'
       }
     },
     {
       word: '{降|ふ}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'rơi (mưa, tuyết) (雨が～: mưa)',
-        en: 'to fall (rain, snow) (雨が～: it rains)'
+        vi: 'rơi (mưa, tuyết) (雨が〜: mưa)',
+        en: 'to fall (rain, snow) (雨が〜: it rains)'
       }
     },
     {
@@ -272,7 +272,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{方|かた}',
+      word: '〜{方|かた}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'cách ~ (bỏ ます, thêm 方: 使います → 使い方)',
@@ -328,7 +328,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'もう～',
+      word: 'もう〜',
       partOfSpeech: 'adverb',
       meaning: {
         vi: 'thêm ~ nữa (もう一つ: thêm một cái nữa. Khác もう nghĩa là "đã, rồi")',

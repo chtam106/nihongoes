@@ -118,8 +118,8 @@ const groupsA: WordGroup<Bilingual>[] = [
         '予報 is 予 (ahead, as in 予定 and 予約) + 報 (to report). To quote it, use によると and そうです: 天気予報によると、雪が降るそうです.'
       ),
       b(
-        'Trong 台風, chữ 台 đọc là たい, không phải だい như trong ～台, và 風 đọc là ふう.',
-        'In 台風, 台 is read たい, not だい as in ～台, and 風 is read ふう.'
+        'Trong 台風, chữ 台 đọc là たい, không phải だい như trong 〜台, và 風 đọc là ふう.',
+        'In 台風, 台 is read たい, not だい as in 〜台, and 風 is read ふう.'
       )
     ]
   }

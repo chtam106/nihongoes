@@ -76,24 +76,24 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{料|りょう}{理|り}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'món ăn, việc nấu ăn (～を します: nấu ăn)',
-        en: 'dish, cuisine, cooking (～を します: to cook)'
+        vi: 'món ăn, việc nấu ăn (〜を します: nấu ăn)',
+        en: 'dish, cuisine, cooking (〜を します: to cook)'
       }
     },
     {
       word: 'スポーツ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'sports - thể thao (～を します: chơi thể thao)',
-        en: 'sports (～を します: to play sports)'
+        vi: 'sports - thể thao (〜を します: chơi thể thao)',
+        en: 'sports (〜を します: to play sports)'
       }
     },
     {
       word: '{野|や}{球|きゅう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bóng chày (～を します: chơi bóng chày)',
-        en: 'baseball (～を します: to play baseball)'
+        vi: 'bóng chày (〜を します: chơi bóng chày)',
+        en: 'baseball (〜を します: to play baseball)'
       }
     },
     {
@@ -101,16 +101,16 @@ export const n5Lesson9: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'dance - nhảy, khiêu vũ (～を します: nhảy, khiêu vũ)',
-        en: 'dance, dancing (～を します: to dance)'
+        vi: 'dance - nhảy, khiêu vũ (〜を します: nhảy, khiêu vũ)',
+        en: 'dance, dancing (〜を します: to dance)'
       }
     },
     {
       word: '{旅|りょ}{行|こう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'du lịch, chuyến du lịch (～[を] します: đi du lịch)',
-        en: 'travel, trip (～[を] します: to travel, to take a trip)'
+        vi: 'du lịch, chuyến du lịch (〜[を] します: đi du lịch)',
+        en: 'travel, trip (〜[を] します: to travel, to take a trip)'
       }
     },
     {
@@ -253,16 +253,16 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{約|やく}{束|そく}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cuộc hẹn, lời hứa (～[を] します: hứa, hẹn)',
-        en: 'appointment, plans with someone, promise (～[を] します: to promise, to make plans)'
+        vi: 'cuộc hẹn, lời hứa (〜[を] します: hứa, hẹn)',
+        en: 'appointment, plans with someone, promise (〜[を] します: to promise, to make plans)'
       }
     },
     {
       word: 'アルバイト',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc làm thêm (～を します: làm thêm)',
-        en: 'part-time job (～を します: to work part-time)'
+        vi: 'việc làm thêm (〜を します: làm thêm)',
+        en: 'part-time job (〜を します: to work part-time)'
       }
     },
     {
@@ -356,7 +356,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～から',
+      word: '〜から',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
       meaning: {
@@ -1012,7 +1012,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: '～から、～',
+      pattern: '〜から、〜',
       flashcardSentences: [
         {
           ja: '{用|よう}{事|じ}がありますから、{早|はや}く{帰|かえ}ります。',
@@ -1159,8 +1159,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Asking why'
       },
       explanation: {
-        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì ～ませんか chỉ để hỏi "tại sao không ...?", không phải lời mời.',
-        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, ～ませんか only asks for the reason someone does not do something. It is not an invitation.'
+        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì 〜ませんか chỉ để hỏi "tại sao không ...?", không phải lời mời.',
+        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, 〜ませんか only asks for the reason someone does not do something. It is not an invitation.'
       },
       examples: [],
       answers: {

@@ -644,7 +644,7 @@ export const N5_LISTENING_SHORT: ListeningExercise<Bilingual>[] = [
     },
     intro: {
       vi: 'Sau giờ học, Han và Kaneko ngồi ở sân trường bàn chuyện nghỉ hè.',
-      en: 'After class, Han and Kaneko sit in the schoolyard and talk about the summer break.'
+      en: 'After class, Han and Kaneko sit in the schoolyard and talk about summer vacation.'
     },
     speakers: [
       {
@@ -682,7 +682,7 @@ export const N5_LISTENING_SHORT: ListeningExercise<Bilingual>[] = [
         ja: 'そうですか。あしたから {夏|なつ}{休|やす}みですね。{金|かね}{子|こ}さんは どこかへ {行|い}きたいですか。',
         translation: {
           vi: 'Vậy à. Mai là nghỉ hè rồi nhỉ. Bạn có muốn đi đâu không?',
-          en: 'I see. Summer break starts tomorrow. Do you want to go anywhere?'
+          en: 'I see. Summer vacation starts tomorrow. Do you want to go anywhere?'
         }
       },
       {

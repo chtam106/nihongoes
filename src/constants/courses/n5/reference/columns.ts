@@ -178,8 +178,8 @@ export const n5ReferenceColumns: ReferenceArticle<Bilingual>[] = [
     },
     paragraphs: [
       {
-        vi: 'Mệnh đề là hình thức của một câu khi trở thành một phần nằm trong câu khác. Phần nhúng gọi là mệnh đề phụ, phần còn lại là mệnh đề chính. Mệnh đề phụ thường đứng trước và làm rõ mệnh đề chính (ví dụ điều kiện). Chủ ngữ của mệnh đề phụ thường được biểu thị bằng が, không phải は (trừ mệnh đề ～が / ～けど).',
-        en: 'A clause is a sentence form used as part of another sentence. The embedded part is a subordinate clause; the remainder is the main clause. Subordinate clauses usually come first and clarify the main clause (e.g. a condition). The subject of a subordinate clause is usually marked by が, not は (except in ～が / ～けど clauses).'
+        vi: 'Mệnh đề là hình thức của một câu khi trở thành một phần nằm trong câu khác. Phần nhúng gọi là mệnh đề phụ, phần còn lại là mệnh đề chính. Mệnh đề phụ thường đứng trước và làm rõ mệnh đề chính (ví dụ điều kiện). Chủ ngữ của mệnh đề phụ thường được biểu thị bằng が, không phải は (trừ mệnh đề 〜が / 〜けど).',
+        en: 'A clause is a sentence form used as part of another sentence. The embedded part is a subordinate clause; the remainder is the main clause. Subordinate clauses usually come first and clarify the main clause (e.g. a condition). The subject of a subordinate clause is usually marked by が, not は (except in 〜が / 〜けど clauses).'
       }
     ],
     examples: [

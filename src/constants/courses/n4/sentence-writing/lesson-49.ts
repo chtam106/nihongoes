@@ -8,15 +8,15 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Trưởng phòng làm ở công ty này bao nhiêu năm rồi ạ? (kính ngữ, dùng ～られます)',
-            en: 'How many years have you worked at this company? (to the department manager, respectful, use ～られます)'
+            vi: 'Trưởng phòng làm ở công ty này bao nhiêu năm rồi ạ? (kính ngữ, dùng 〜られます)',
+            en: 'How many years have you worked at this company? (to the department manager, respectful, use 〜られます)'
           },
           ja: '{部|ぶ}{長|ちょう}は{何|なん}{年|ねん}この{会|かい}{社|しゃ}に{勤|つと}められていますか？'
         },
         {
           prompt: {
-            vi: 'Thầy đã về rồi ạ. (kính ngữ, dùng ～られます)',
-            en: 'The teacher has already gone home. (respectful, use ～られます)'
+            vi: 'Thầy đã về rồi ạ. (kính ngữ, dùng 〜られます)',
+            en: 'The teacher has already gone home. (respectful, use 〜られます)'
           },
           ja: '{先|せん}{生|せい}はもう{帰|かえ}られました。'
         }
@@ -27,15 +27,15 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Giám đốc đã về nhà rồi. (kính ngữ, dùng お～になります)',
-            en: 'The company president has already gone home. (respectful, use お～になります)'
+            vi: 'Giám đốc đã về nhà rồi. (kính ngữ, dùng お〜になります)',
+            en: 'The company president has already gone home. (respectful, use お〜になります)'
           },
           ja: '{社|しゃ}{長|ちょう}はもうお{帰|かえ}りになりました。'
         },
         {
           prompt: {
-            vi: 'Khoảng mấy giờ trưởng phòng quay lại ạ? (kính ngữ, dùng お～になります)',
-            en: 'Around what time will the department manager be back? (respectful, use お～になります)'
+            vi: 'Khoảng mấy giờ trưởng phòng quay lại ạ? (kính ngữ, dùng お〜になります)',
+            en: 'Around what time will the department manager be back? (respectful, use お〜になります)'
           },
           ja: '{部|ぶ}{長|ちょう}は{何|なん}{時|じ}ごろお{戻|もど}りになりますか？'
         }
@@ -61,7 +61,7 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'お／ご ～ ください',
+      pattern: 'お／ご 〜 ください',
       items: [
         {
           prompt: {
@@ -91,8 +91,8 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh/Chị làm nghề gì ạ? (kính ngữ, dùng なさいます ở thể ～ています)',
-            en: 'What do you do for a living? (respectful, use なさいます in the ～ています form)'
+            vi: 'Anh/Chị làm nghề gì ạ? (kính ngữ, dùng なさいます ở thể 〜ています)',
+            en: 'What do you do for a living? (respectful, use なさいます in the 〜ています form)'
           },
           ja: 'お{仕|し}{事|ごと}は{何|なに}をなさっていますか？'
         }
@@ -103,8 +103,8 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Trưởng phòng về rồi à? (kính ngữ, nói với bạn thân, dùng お～になる)',
-            en: 'Has the department manager gone home already? (respectful, to a close friend, use お～になる)'
+            vi: 'Trưởng phòng về rồi à? (kính ngữ, nói với bạn thân, dùng お〜になる)',
+            en: 'Has the department manager gone home already? (respectful, to a close friend, use お〜になる)'
           },
           ja: '{部|ぶ}{長|ちょう}はもうお{帰|かえ}りになった？'
         },
@@ -118,38 +118,38 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-まして、～',
+      pattern: 'V-まして、〜',
       items: [
         {
           prompt: {
-            vi: 'Có tai nạn nên tàu bị trễ ạ. (rất lịch sự, dùng ～まして)',
-            en: 'There was an accident, so the train was late. (very polite, use ～まして)'
+            vi: 'Có tai nạn nên tàu bị trễ ạ. (rất lịch sự, dùng 〜まして)',
+            en: 'There was an accident, so the train was late. (very polite, use 〜まして)'
           },
           ja: '{事|じ}{故|こ}がありまして、{電|でん}{車|しゃ}が{遅|おく}れました。'
         },
         {
           prompt: {
-            vi: 'Tôi bị cảm nên đã nghỉ làm ạ. (rất lịch sự, dùng ～まして)',
-            en: 'I caught a cold, so I took time off work. (very polite, use ～まして)'
+            vi: 'Tôi bị cảm nên đã nghỉ làm ạ. (rất lịch sự, dùng 〜まして)',
+            en: 'I caught a cold, so I took time off work. (very polite, use 〜まして)'
           },
           ja: '{風邪|かぜ}をひきまして、{会|かい}{社|しゃ}を{休|やす}みました。'
         }
       ]
     },
     {
-      pattern: 'V-ますので、～',
+      pattern: 'V-ますので、〜',
       items: [
         {
           prompt: {
-            vi: 'Lát nữa tôi sẽ gọi điện, nên xin anh/chị đợi ở nhà ạ. (rất lịch sự, dùng ～ますので)',
-            en: "I'll call you later, so please wait at home. (very polite, use ～ますので)"
+            vi: 'Lát nữa tôi sẽ gọi điện, nên xin anh/chị đợi ở nhà ạ. (rất lịch sự, dùng 〜ますので)',
+            en: "I'll call you later, so please wait at home. (very polite, use 〜ますので)"
           },
           ja: 'あとで{電|でん}{話|わ}しますので、うちでお{待|ま}ちください。'
         },
         {
           prompt: {
-            vi: 'Tôi có việc bận nên xin phép về ạ. (rất lịch sự, dùng ～ますので)',
-            en: "I have something to do, so I'll be leaving now. (very polite, use ～ますので)"
+            vi: 'Tôi có việc bận nên xin phép về ạ. (rất lịch sự, dùng 〜ますので)',
+            en: "I have something to do, so I'll be leaving now. (very polite, use 〜ますので)"
           },
           ja: '{用|よう}{事|じ}がありますので、{失|しつ}{礼|れい}します。'
         }

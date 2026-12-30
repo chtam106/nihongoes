@@ -26,28 +26,28 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{走|はし}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chạy [道を～: trên đường]',
-        en: 'to run [道を～: along the road]'
+        vi: 'chạy [道を〜: trên đường]',
+        en: 'to run [道を〜: along the road]'
       }
     },
     {
       word: '{見|み}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhìn thấy (tự lọt vào mắt) [山が～: núi]',
-        en: 'to be visible, can be seen (comes into view by itself) [山が～: mountains]'
+        vi: 'nhìn thấy (tự lọt vào mắt) [山が〜: núi]',
+        en: 'to be visible, can be seen (comes into view by itself) [山が〜: mountains]'
       }
     },
     {
       word: '{聞|き}こえます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nghe thấy (tự lọt vào tai) [音が～: âm thanh]',
-        en: 'to be audible, can be heard (reaches your ears by itself) [音が～: a sound]'
+        vi: 'nghe thấy (tự lọt vào tai) [音が〜: âm thanh]',
+        en: 'to be audible, can be heard (reaches your ears by itself) [音が〜: a sound]'
       }
     },
     {
-      word: 'できます [{道|みち}が～]',
+      word: 'できます [{道|みち}が〜]',
       partOfSpeech: 'verb',
       meaning: {
         vi: 'được xây xong, làm xong; mới có',
@@ -58,8 +58,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{開|ひら}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mở, tổ chức [教室を～: lớp học]',
-        en: 'to open, to hold [教室を～: a class]'
+        vi: 'mở, tổ chức [教室を〜: lớp học]',
+        en: 'to open, to hold [教室を〜: a class]'
       }
     },
     {
@@ -67,8 +67,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'lo, thấy lo (tính từ, 将来が～です: lo về tương lai)',
-        en: 'worried, anxious (adjective, 将来が～です: worried about the future)'
+        vi: 'lo, thấy lo (tính từ, 将来が〜です: lo về tương lai)',
+        en: 'worried, anxious (adjective, 将来が〜です: worried about the future)'
       }
     },
     {
@@ -145,7 +145,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{教|きょう}{室|しつ}',
+      word: '〜{教|きょう}{室|しつ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'lớp dạy ~ (料理教室: lớp dạy nấu ăn)',
@@ -169,7 +169,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{後|ご}',
+      word: '〜{後|ご}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: '~ sau (１週間後: 1 tuần sau)',
@@ -177,7 +177,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～しか',
+      word: '〜しか',
       partOfSpeech: 'particle',
       meaning: {
         vi: 'chỉ ~ (đi với phủ định)',
@@ -303,8 +303,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{付|つ}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gắn, đính [ポケットを～: túi]',
-        en: 'to attach [ポケットを～: a pocket]'
+        vi: 'gắn, đính [ポケットを〜: túi]',
+        en: 'to attach [ポケットを〜: a pocket]'
       }
     },
     {
@@ -1089,7 +1089,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'N1 は ～ N2 は ～',
+      pattern: 'N1 は 〜 N2 は 〜',
       flashcardSentences: [
         {
           ja: 'ひらがなは{読|よ}めますが、{漢|かん}{字|じ}は{読|よ}めません。',

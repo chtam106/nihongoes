@@ -42,8 +42,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       word: '{送|おく}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đưa, tiễn (人を～: đưa ai ra ga, về nhà, ...)',
-        en: 'to see off, to take home (人を～: take someone to the station, home, ...)'
+        vi: 'đưa, tiễn (人を〜: đưa ai ra ga, về nhà, ...)',
+        en: 'to see off, to take home (人を〜: take someone to the station, home, ...)'
       }
     },
     {

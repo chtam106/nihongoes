@@ -340,7 +340,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       ja: '{夏|なつ}{休|やす}みに__{妹|いもうと}__を__{海|うみ}__へ{連|つ}れて{行|い}きました。',
       meaning: b(
         'Kỳ nghỉ hè tôi đã dẫn em gái đi biển.',
-        'During summer break I took my younger sister to the sea.'
+        'During summer vacation I took my younger sister to the sea.'
       )
     }
   ],

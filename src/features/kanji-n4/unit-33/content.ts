@@ -360,7 +360,7 @@ const groupsB: WordGroup<Bilingual>[] = [
 
 const prohibitTable: SummaryTable<Bilingual> = {
   title: b('Tóm tắt: ra lệnh cấm (〜な)', 'Summary: saying "do not" (〜な)'),
-  columns: [{ ja: '～ます' }, { ja: '～な' }, b('Nghĩa', 'Meaning')],
+  columns: [{ ja: '〜ます' }, { ja: '〜な' }, b('Nghĩa', 'Meaning')],
   rows: [
     [{ ja: '{触|さわ}ります' }, { ja: '{触|さわ}るな' }, b('đừng sờ', 'do not touch')],
     [{ ja: '{投|な}げます' }, { ja: '{投|な}げるな' }, b('đừng ném', 'do not throw')],

@@ -8,8 +8,8 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tanaka là người làm công ăn lương. (nói thân mật, gọi là ～君)',
-            en: 'Tanaka is a salaried worker. (casual, call him ～君)'
+            vi: 'Tanaka là người làm công ăn lương. (nói thân mật, gọi là 〜君)',
+            en: 'Tanaka is a salaried worker. (casual, call him 〜君)'
           },
           ja: '{田|た}{中|なか}{君|くん}はサラリーマンだ。'
         },
@@ -46,10 +46,10 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tokyo thì giá cả cao nhưng tiện. (nói thân mật)',
-            en: "Prices are high in Tokyo, but it's convenient. (casual, topic: Tokyo)"
+            vi: 'Tokyo thì đông người nhưng tiện. (nói thân mật)',
+            en: "Tokyo has a lot of people, but it's convenient. (casual, topic: Tokyo)"
           },
-          ja: '{東|とう}{京|きょう}は{物|ぶっ}{価|か}が{高|たか}いけど、{便|べん}{利|り}だ。'
+          ja: '{東|とう}{京|きょう}は{人|ひと}が{多|おお}いけど、{便|べん}{利|り}だ。'
         },
         {
           prompt: {

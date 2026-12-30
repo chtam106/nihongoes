@@ -66,16 +66,16 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: 'まとめます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gom lại, thu xếp [荷物を～: thu xếp hành lý]',
-        en: 'to gather together, to pack up [荷物を～: to pack your bags]'
+        vi: 'gom lại, thu xếp [荷物を〜: thu xếp hành lý]',
+        en: 'to gather together, to pack up [荷物を〜: to pack your bags]'
       }
     },
     {
       word: 'しまいます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cất vào (tủ, ngăn kéo, ...) [引き出しに～: cất vào ngăn kéo]',
-        en: 'to put away (in a closet, a drawer, ...) [引き出しに～: to put in a drawer]'
+        vi: 'cất vào (tủ, ngăn kéo, ...) [引き出しに〜: cất vào ngăn kéo]',
+        en: 'to put away (in a closet, a drawer, ...) [引き出しに〜: to put in a drawer]'
       }
     },
     {
@@ -320,7 +320,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～とか',
+      word: '〜とか',
       partOfSpeech: 'particle',
       meaning: {
         vi: 'như là ~ (kể vài ví dụ khi nói chuyện)',
@@ -336,7 +336,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'ある～',
+      word: 'ある〜',
       partOfSpeech: 'determiner',
       meaning: {
         vi: '~ nọ, một ~ nào đó',

@@ -24,7 +24,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '「～」／Plain form ＋ と{言|い}います',
+      pattern: '「〜」／Plain form ＋ と{言|い}います',
 
       items: [
         {
@@ -105,7 +105,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Mình uống cà phê hay gì đó nhé? (dùng ～ませんか)',
+            vi: 'Mình uống cà phê hay gì đó nhé? (dùng 〜ませんか)',
             en: 'Would you like to drink some coffee or something? (inviting)'
           },
           ja: 'コーヒーでも{飲|の}みませんか？'
@@ -125,14 +125,14 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Tôi phải đi ngủ sớm... (cách nói tắt)',
-            en: 'I have to go to bed early... (use ～ないと)'
+            en: 'I have to go to bed early... (use 〜ないと)'
           },
           ja: '{早|はや}く{寝|ね}ないと……。'
         },
         {
           prompt: {
             vi: 'Tôi phải đi rồi... (cách nói tắt)',
-            en: 'I have to go now... (use ～ないと)'
+            en: 'I have to go now... (use 〜ないと)'
           },
           ja: 'もう{行|い}かないと……。'
         }
@@ -163,7 +163,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Mình uống trà hay gì đó nhé? (dùng ～ませんか)',
+        vi: 'Mình uống trà hay gì đó nhé? (dùng 〜ませんか)',
         en: 'Would you like to drink some tea or something? (inviting)'
       },
       ja: 'お{茶|ちゃ}でも{飲|の}みませんか？'
@@ -171,14 +171,14 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting<Bilingual> = {
     {
       prompt: {
         vi: 'Tôi phải xem mới được. (cách nói tắt)',
-        en: 'I have to watch it. (use ～ないと)'
+        en: 'I have to watch it. (use 〜ないと)'
       },
       ja: '{見|み}ないと。'
     },
     {
       prompt: {
         vi: 'Tôi phải về rồi... (cách nói tắt)',
-        en: 'I have to go home now... (use ～ないと)'
+        en: 'I have to go home now... (use 〜ないと)'
       },
       ja: 'もう{帰|かえ}らないと……。'
     }

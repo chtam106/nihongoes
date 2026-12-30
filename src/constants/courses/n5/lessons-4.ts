@@ -1232,7 +1232,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: '～ ね',
+      pattern: '〜 ね',
       flashcardSentences: [
         {
           ja: '{今日|きょう}は{休|やす}みですね。',

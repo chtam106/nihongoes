@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 36 (ように, ようになります, ようにします, ～く / ～に + verb). */
+/** Minna no Nihongo Shokyu II - Lesson 36 (ように, ようになります, ようにします, 〜く / 〜に + verb). */
 export const n4Lesson36: Lesson<Bilingual> = {
   id: 'lesson-36',
   number: 36,
@@ -10,16 +10,16 @@ export const n4Lesson36: Lesson<Bilingual> = {
     en: 'I can read kanji now'
   },
   focus: {
-    vi: 'Nói mục đích với ように, nói sự thay đổi với ようになります, nói việc mình cố gắng giữ và nhờ nhẹ nhàng với ようにします, và dùng tính từ bổ nghĩa cho động từ (～く / ～に).',
-    en: 'State a purpose with ように, describe a change with ようになります, say what you try to keep doing and make gentle requests with ようにします, and use adjectives to describe verbs (～く / ～に).'
+    vi: 'Nói mục đích với ように, nói sự thay đổi với ようになります, nói việc mình cố gắng giữ và nhờ nhẹ nhàng với ようにします, và dùng tính từ bổ nghĩa cho động từ (〜く / 〜に).',
+    en: 'State a purpose with ように, describe a change with ようになります, say what you try to keep doing and make gentle requests with ようにします, and use adjectives to describe verbs (〜く / 〜に).'
   },
   vocab: [
     {
       word: 'あいます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gặp (tai nạn, ...) [事故に～: gặp tai nạn]',
-        en: 'to meet with, to have (an accident, ...) [事故に～: to have an accident]'
+        vi: 'gặp (tai nạn, ...) [事故に〜: gặp tai nạn]',
+        en: 'to meet with, to have (an accident, ...) [事故に〜: to have an accident]'
       }
     },
     {
@@ -34,24 +34,24 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: '{過|す}ぎます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'quá (giờ, ...) [７時を～: quá 7 giờ]',
-        en: "to pass, to be past (a time, ...) [７時を～: to be past 7 o'clock]"
+        vi: 'quá (giờ, ...) [７時を〜: quá 7 giờ]',
+        en: "to pass, to be past (a time, ...) [７時を〜: to be past 7 o'clock]"
       }
     },
     {
       word: '{慣|な}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'quen với [仕事に～: quen với công việc]',
-        en: 'to get used to [仕事に～: to get used to work]'
+        vi: 'quen với [仕事に〜: quen với công việc]',
+        en: 'to get used to [仕事に〜: to get used to work]'
       }
     },
     {
       word: '{腐|くさ}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bị hỏng, bị thiu [食べ物が～: thức ăn bị thiu]',
-        en: 'to go bad, to rot [食べ物が～: food goes bad]'
+        vi: 'bị hỏng, bị thiu [食べ物が〜: thức ăn bị thiu]',
+        en: 'to go bad, to rot [食べ物が〜: food goes bad]'
       }
     },
     {
@@ -217,7 +217,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{世|せい}{紀|き}',
+      word: '〜{世|せい}{紀|き}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'thế kỷ ~',
@@ -539,8 +539,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Coming to be able to'
       },
       explanation: {
-        vi: 'Thể nguyên dạng + ように なります nói về sự thay đổi:\n- Với động từ khả năng, わかります, {見|み}えます, ...: trước đây không làm được, nay làm được.\n- Với động từ khác: có một thói quen mới mà trước đây không có.\nMuốn nói "không còn ~ nữa" thì dùng ～なく なりました ({食|た}べない → {食|た}べなく なりました).\nTính từ và danh từ thì dùng ～く / ～に なります (bài 19).',
-        en: 'Dictionary form + ように なります talks about a change:\n- With potential verbs, わかります, {見|み}えます, ...: you could not do it before, and now you can.\n- With other verbs: there is a new habit that was not there before.\nTo say "not ~ any more", use ～なく なりました ({食|た}べない → {食|た}べなく なりました).\nAdjectives and nouns take ～く / ～に なります (Lesson 19).'
+        vi: 'Thể nguyên dạng + ように なります nói về sự thay đổi:\n- Với động từ khả năng, わかります, {見|み}えます, ...: trước đây không làm được, nay làm được.\n- Với động từ khác: có một thói quen mới mà trước đây không có.\nMuốn nói "không còn ~ nữa" thì dùng 〜なく なりました ({食|た}べない → {食|た}べなく なりました).\nTính từ và danh từ thì dùng 〜く / 〜に なります (bài 19).',
+        en: 'Dictionary form + ように なります talks about a change:\n- With potential verbs, わかります, {見|み}えます, ...: you could not do it before, and now you can.\n- With other verbs: there is a new habit that was not there before.\nTo say "not ~ any more", use 〜なく なりました ({食|た}べない → {食|た}べなく なりました).\nAdjectives and nouns take 〜く / 〜に なります (Lesson 19).'
       },
       examples: [
         {
@@ -567,8 +567,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Đã làm được thì đáp はい、～ように なりました. Chưa làm được thì đáp いいえ、まだ + thể khả năng phủ định (まだ {弾|ひ}けません), không lặp lại ように なりました.',
-          en: 'If you can now, answer はい、～ように なりました. If not yet, answer いいえ、まだ + the negative potential form (まだ {弾|ひ}けません), without repeating ように なりました.'
+          vi: 'Đã làm được thì đáp はい、〜ように なりました. Chưa làm được thì đáp いいえ、まだ + thể khả năng phủ định (まだ {弾|ひ}けません), không lặp lại ように なりました.',
+          en: 'If you can now, answer はい、〜ように なりました. If not yet, answer いいえ、まだ + the negative potential form (まだ {弾|ひ}けません), without repeating ように なりました.'
         },
         examples: [
           {
@@ -662,8 +662,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Trying to do, trying not to do'
       },
       explanation: {
-        vi: 'Thể nguyên dạng hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- ～ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- ～ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn ～て ください / ～ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với ように なります ở điểm trên: します là mình cố gắng, なります là kết quả đã thay đổi.',
-        en: 'Dictionary form or ない form + ように します: make an effort to do (or not to do) something.\n- ～ように して います: something you are trying to keep doing regularly, like a habit.\n- ～ように して ください: ask the listener to try to do (or avoid doing) something. It is softer and more polite than ～て ください / ～ないで ください. Do not use it for something you want done on the spot, like passing the salt.\nDo not mix it up with ように なります in the point above: します is your effort, なります is the change that results.'
+        vi: 'Thể nguyên dạng hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- 〜ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- 〜ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn 〜て ください / 〜ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với ように なります ở điểm trên: します là mình cố gắng, なります là kết quả đã thay đổi.',
+        en: 'Dictionary form or ない form + ように します: make an effort to do (or not to do) something.\n- 〜ように して います: something you are trying to keep doing regularly, like a habit.\n- 〜ように して ください: ask the listener to try to do (or avoid doing) something. It is softer and more polite than 〜て ください / 〜ないで ください. Do not use it for something you want done on the spot, like passing the salt.\nDo not mix it up with ように なります in the point above: します is your effort, なります is the change that results.'
       },
       examples: [
         {
@@ -751,8 +751,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Adjectives describing verbs'
       },
       explanation: {
-        vi: 'Khi tính từ đứng trước động từ (hoặc một tính từ khác) để nói làm việc đó như thế nào, tính từ đổi đuôi:\n- Tính từ い: đổi い cuối thành く ({早|はや}い → {早|はや}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({上手|じょうず}に).\nCách đổi đuôi giống ～く / ～に なります (bài 19), nhưng ở đây động từ nào cũng đi sau được.',
-        en: 'When an adjective comes before a verb (or another adjective) to tell how something is done, like "quickly" or "well" in English, its ending changes:\n- い-adjective: change the final い to く ({早|はや}い → {早|はや}く). The exception is いい, which becomes よく.\n- な-adjective: add に ({上手|じょうず}に).\nThe endings change as in ～く / ～に なります (Lesson 19), but here any verb can follow.'
+        vi: 'Khi tính từ đứng trước động từ (hoặc một tính từ khác) để nói làm việc đó như thế nào, tính từ đổi đuôi:\n- Tính từ い: đổi い cuối thành く ({早|はや}い → {早|はや}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({上手|じょうず}に).\nCách đổi đuôi giống 〜く / 〜に なります (bài 19), nhưng ở đây động từ nào cũng đi sau được.',
+        en: 'When an adjective comes before a verb (or another adjective) to tell how something is done, like "quickly" or "well" in English, its ending changes:\n- い-adjective: change the final い to く ({早|はや}い → {早|はや}く). The exception is いい, which becomes よく.\n- な-adjective: add に ({上手|じょうず}に).\nThe endings change as in 〜く / 〜に なります (Lesson 19), but here any verb can follow.'
       },
       examples: [
         {

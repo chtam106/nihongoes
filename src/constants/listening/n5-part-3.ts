@@ -1223,7 +1223,7 @@ export const N5_LISTENING_PART_3: ListeningExercise<Bilingual>[] = [
         ja: '{子|こ}どもの とき、なおとさんは {夏|なつ}{休|やす}みに いつも おじいさんの いなかへ {行|い}きました。',
         translation: {
           vi: 'Hồi nhỏ, cứ nghỉ hè là Naoto lại về quê với ông.',
-          en: "As a child, Naoto always went to his grandfather's place in the country in the summer holidays."
+          en: "As a child, Naoto always went to his grandfather's place in the country during summer vacation."
         }
       },
       {

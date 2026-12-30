@@ -733,8 +733,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'This / that / that over there'
       },
       explanation: {
-        vi: 'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは ～さんです.',
-        en: 'これ = near the speaker, それ = near the listener, あれ = far from both. English has only "this" and "that", so "that" can be それ or あれ. These words stand on their own, with no noun after them.\nThey are for things. To introduce a person who is next to you, say こちらは ～さんです.'
+        vi: 'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは 〜さんです.',
+        en: 'これ = near the speaker, それ = near the listener, あれ = far from both. English has only "this" and "that", so "that" can be それ or あれ. These words stand on their own, with no noun after them.\nThey are for things. To introduce a person who is next to you, say こちらは 〜さんです.'
       },
       examples: [
         {
@@ -1032,8 +1032,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng tên của vật đó: ～です. Chọn từ theo vị trí của chính mình nên thường phải đổi: hỏi これ thì đáp それ, hỏi それ thì đáp これ, hỏi あれ thì vẫn đáp あれ. Nếu vật ở gần cả hai người thì cả hai cùng dùng これ. この, その, あの cũng đổi như vậy.',
-          en: 'Answer with the name of the thing: ～です. Choose the word by where you yourself are, so it often changes: asked with これ, answer with それ; asked with それ, answer with これ; asked with あれ, still answer with あれ. If the thing is near both of you, both of you say これ. この, その and あの change in the same way.'
+          vi: 'Trả lời bằng tên của vật đó: 〜です. Chọn từ theo vị trí của chính mình nên thường phải đổi: hỏi これ thì đáp それ, hỏi それ thì đáp これ, hỏi あれ thì vẫn đáp あれ. Nếu vật ở gần cả hai người thì cả hai cùng dùng これ. この, その, あの cũng đổi như vậy.',
+          en: 'Answer with the name of the thing: 〜です. Choose the word by where you yourself are, so it often changes: asked with これ, answer with それ; asked with それ, answer with これ; asked with あれ, still answer with あれ. If the thing is near both of you, both of you say これ. この, その and あの change in the same way.'
         },
         examples: [
           {
@@ -1215,7 +1215,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～か、～か',
+      pattern: '〜か、〜か',
       flashcardSentences: [
         {
           ja: 'それはボールペンですか、シャープペンシルですか？',
@@ -1309,7 +1309,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'お～',
+      pattern: 'お〜',
       flashcardSentences: [
         {
           ja: 'このチョコレートはお{土産|みやげ}です。',

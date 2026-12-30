@@ -4,7 +4,7 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson50SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'お／ご ～ します (kenjougo I)',
+      pattern: 'お／ご 〜 します (kenjougo I)',
       items: [
         {
           prompt: {
