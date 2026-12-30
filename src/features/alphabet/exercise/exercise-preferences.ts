@@ -1,4 +1,8 @@
-import type { ExerciseOverviewScope, ExerciseRowScope } from '@/constants/alphabet-charts.ts';
+import {
+  hiraganaChartRows,
+  type ExerciseOverviewScope,
+  type ExerciseRowScope
+} from '@/constants/alphabet-charts.ts';
 import { storageKey } from '@/constants/site.ts';
 import type {
   ExerciseScript,
@@ -160,7 +164,13 @@ export function sanitizeScriptPairPreferences(value: unknown): ScriptPairPrefere
 }
 
 function isWritingRow(value: unknown): value is WritingRow {
-  return value === 'all' || (typeof value === 'number' && Number.isInteger(value) && value >= 0);
+  return (
+    value === 'all' ||
+    (typeof value === 'number' &&
+      Number.isInteger(value) &&
+      value >= 0 &&
+      value < hiraganaChartRows.length)
+  );
 }
 
 export function sanitizeWritingPreferences(value: unknown): WritingPreferences {

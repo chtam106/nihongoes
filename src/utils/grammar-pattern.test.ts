@@ -44,9 +44,40 @@ describe('isGrammarTitleRedundant', () => {
 
 describe('localizeGrammarPattern', () => {
   it('shows Vietnamese terms for the English ones in the data', () => {
-    expect(localizeGrammarPattern('Plain form ＋ と思います')).toBe('Thể thường ＋と思います');
+    expect(localizeGrammarPattern('Plain form ＋ と思います')).toBe('Thể thường ＋ と思います');
     expect(localizeGrammarPattern('Particle omission')).toBe('Lược trợ từ');
     expect(localizeGrammarPattern('V (dictionary form)')).toBe('V (thể nguyên dạng)');
     expect(localizeGrammarPattern('V-stem + たい')).toBe('V-gốc ます たい');
+  });
+
+  it('names a term the same way in every pattern', () => {
+    expect(localizeGrammarPattern('疑問詞 ＋ V-ば いいですか', 'en')).toBe(
+      'Question word ＋ V-ばいいですか'
+    );
+    expect(localizeGrammarPattern('疑問詞 ＋ V-ば いいですか', 'vi')).toBe(
+      'Từ để hỏi ＋ V-ばいいですか'
+    );
+    expect(localizeGrammarPattern('V-dict ＋ ように なります', 'en')).toBe(
+      'V-dictionary ＋ ようになります'
+    );
+    expect(localizeGrammarPattern('V-dictionary ＋ のは Adj です', 'en')).toContain(
+      'V-dictionary ＋ のは'
+    );
+    expect(localizeGrammarPattern('i-adj さ / na-adj さ', 'en')).toBe('い-adj さ/な-adj さ');
+    expect(localizeGrammarPattern('お V-ます-stem になります', 'en')).toBe('お V-stem になります');
+    expect(localizeGrammarPattern('plain し、plain し、～', 'en')).toBe(
+      'Plain form し、Plain form し、～'
+    );
+    expect(localizeGrammarPattern('Relative clause (plain form ＋ N)', 'en')).toBe(
+      'Relative clause (plain form ＋ N)'
+    );
+  });
+
+  it('spaces the ＋ alike on both sides', () => {
+    expect(localizeGrammarPattern('まだ ＋ affirmative', 'en')).toBe('まだ ＋ affirmative');
+    expect(localizeGrammarPattern('Particle ＋ も', 'en')).toBe('Particle ＋ も');
+    expect(localizeGrammarPattern('この / その / あの ＋ N (position)', 'en')).toBe(
+      'この/その/あの ＋ N (position)'
+    );
   });
 });

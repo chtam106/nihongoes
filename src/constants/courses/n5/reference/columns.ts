@@ -186,8 +186,8 @@ export const n5ReferenceColumns: ReferenceArticle<Bilingual>[] = [
       {
         ja: '{田|た}{中|なか}さんが ここへ {来|き}た とき、{山|やま}{田|だ}さんは いませんでした。',
         meaning: {
-          vi: 'Khi anh Tanaka đến đây thì chị Yamada không có mặt.',
-          en: 'When Mr. Tanaka came here, Ms. Yamada was not here.'
+          vi: 'Khi anh Tanaka đến đây thì anh Yamada không có mặt.',
+          en: 'When Mr. Tanaka came here, Mr. Yamada was not here.'
         }
       },
       {

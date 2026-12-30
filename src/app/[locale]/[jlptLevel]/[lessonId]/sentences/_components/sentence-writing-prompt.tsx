@@ -1,5 +1,6 @@
 'use client';
 
+import { RubyProse } from '@/components/ruby-prose';
 import { rubyTextParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
 import VisibilityOffOutlined from '@mui/icons-material/VisibilityOffOutlined';
@@ -75,7 +76,9 @@ export function SentenceWritingPrompt({ item, number }: SentenceWritingPromptPro
         }}
       >
         {/* Regular weight for the prompt and the answer alike (per the user's choice). */}
-        <Typography variant="body1">{item.prompt}</Typography>
+        <Typography variant="body1">
+          <RubyProse text={item.prompt} />
+        </Typography>
         {revealed && (
           <Typography
             lang="ja"

@@ -18,6 +18,32 @@ Mẫu một mục:
 
 ---
 
+## 2026-12-30 - Thẻ nhớ, trang ôn và luyện từ vựng chỉ tải phần dữ liệu của thẻ
+
+### Nguyên nhân
+
+Ba loại trang này cần từ vựng hoặc câu ngữ pháp của mọi bài, nên nhập `courses/index.ts`: cả khóa bằng cả hai ngôn ngữ (363 KB khi nén), gồm cả hội thoại, bài đọc và phần tham khảo mà thẻ không dùng.
+
+### Cách sửa
+
+- Bản build viết sẵn bốn file `/course-cards/{en,vi}-{words,grammar}.json` (`src/app/course-cards/[file]/route.ts`). Trình duyệt chỉ lấy file nó cần qua `use-course-cards.ts`, và quay về dữ liệu cả khóa nếu file không tới.
+- Hàm tạo thẻ chuyển sang `flashcards/lesson-cards.ts`, không nhập bài nào. `catalog.ts` chỉ còn cho máy chủ và test.
+- `/flashcards` chỉ đếm thẻ theo mã có sẵn trong các collection, không cần dữ liệu bài. Trang ôn kana, kanji và bộ thủ cũng không tải gì thêm.
+- Trang luyện từ vựng nhận bài qua prop, và chỉ lấy file từ khi chọn Trắc nghiệm.
+- `GrammarCardSync` lấy file ngữ pháp thay cho cả khóa.
+
+### Vì sao hiệu quả
+
+Mỗi lần chỉ tải một ngôn ngữ và một phần của bài, dưới dạng dữ liệu, không phải mã. File đã lấy dùng lại được cho mọi trang.
+
+### Số liệu (trước -> sau)
+
+JavaScript đã nén, bản build production chạy trên máy: luyện từ vựng 886 KB -> 525 KB, `/flashcards` 888 KB -> 526 KB, `/review/vocabulary` 878 KB -> 516 KB.
+
+Cộng thêm file dữ liệu khi trang cần. Tự nén gzip trên máy: từ vựng khoảng 57 KB, ngữ pháp khoảng 137 KB (cỡ thật khi tải từ Vercel chưa đo). `/vocabulary` vẫn nhập cả khóa vì hiện mọi từ và tìm theo cả hai ngôn ngữ.
+
+---
+
 ## 2026-12-30 - Trang bài học không còn tải dữ liệu của cả khóa
 
 ### Nguyên nhân
@@ -38,7 +64,7 @@ Dữ liệu của các bài khác ở lại máy chủ. Trình duyệt chỉ nh�
 
 JavaScript đã nén của `/n5/lesson-4`, bản build production chạy trên máy: 889 KB -> 504 KB. Luyện ngữ pháp 518 KB, bài đọc 504 KB, câu viết 515 KB (trước đó các trang cùng loại là 850-908 KB). HTML của `/n5/lesson-4` là 78 KB khi nén, không có số trước khi sửa để so.
 
-Chưa giảm: luyện từ vựng (886 KB), `/flashcards` (888 KB) và trang ôn (878 KB) vẫn cần dữ liệu của mọi bài. Trang có link tới các trang này, như trang chủ, vẫn có thể tải trước phần dữ liệu đó ở chế độ nền.
+Chưa giảm ở lần này: luyện từ vựng (886 KB), `/flashcards` (888 KB) và trang ôn (878 KB) vẫn cần dữ liệu của mọi bài (xem mục trên). Trang có link tới các trang này, như trang chủ, vẫn có thể tải trước phần dữ liệu đó ở chế độ nền.
 
 ---
 

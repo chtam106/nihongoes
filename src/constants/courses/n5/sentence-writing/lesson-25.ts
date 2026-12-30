@@ -121,6 +121,13 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
+        vi: 'A lô, anh Tanaka phải không ạ? (gọi điện thoại)',
+        en: 'Hello, is this Mr. Tanaka? (on the phone)'
+      },
+      ja: 'もしもし、{田|た}{中|なか}さんですか？'
+    },
+    {
+      prompt: {
         vi: 'Uống một ly nhé.',
         en: "Let's have a drink."
       },

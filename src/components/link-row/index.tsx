@@ -3,6 +3,7 @@
 import type { ReactNode } from 'react';
 import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
 import { Box, Card, CardActionArea, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import { AppLink as RouterLink } from '@/components/app-link';
 import {
   HIGHLIGHT_ICON_COLOR,
@@ -94,7 +95,7 @@ export function LinkRow({
                   color: titleColor
                 }}
               >
-                {title}
+                {typeof title === 'string' ? <RubyProse text={title} /> : title}
               </Typography>
               {subtitle && (
                 <Typography variant="body1" sx={{ color: subtitleColor }}>
@@ -122,7 +123,7 @@ export function LinkRow({
                   minWidth: 0
                 }}
               >
-                {title}
+                {typeof title === 'string' ? <RubyProse text={title} /> : title}
                 {subtitle && <>: {subtitle}</>}
               </Box>
               {ending && (

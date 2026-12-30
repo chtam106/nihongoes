@@ -27,12 +27,13 @@ function StrokeCell({ strokes }: StrokeCellProps) {
       aria-hidden
       viewBox={`0 0 ${KANJI_N5_STROKE_VIEWBOX} ${KANJI_N5_STROKE_VIEWBOX}`}
       sx={{
+        // On a phone as wide as its cell: a bit less than 36px on the narrowest phones.
         width: {
-          xs: 36,
+          xs: '100%',
           sm: 48
         },
         height: {
-          xs: 36,
+          xs: 'auto',
           sm: 48
         },
         display: 'block'
@@ -181,7 +182,7 @@ export function StrokeTable({ kanji, strokes: source = kanjiN5Strokes }: StrokeT
                   // More strokes than fit in one row (eight on a phone, ten on a wide screen): even
                   // rows, not a few cells left over.
                   gridTemplateColumns: {
-                    xs: `repeat(${strokes.length > 8 ? phoneRow : 8}, 36px)`,
+                    xs: `repeat(${strokes.length > 8 ? phoneRow : 8}, minmax(0, 36px))`,
                     sm: `repeat(${half}, 48px)`
                   },
                   flexWrap: 'wrap',

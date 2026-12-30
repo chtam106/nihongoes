@@ -835,7 +835,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
           ja: 'この{喫|きっ}{茶|さ}{店|てん}は{暗|くら}くて、{狭|せま}いです。',
           meaning: {
             vi: 'Quán cà phê này tối và chật.',
-            en: 'This café is dark and cramped.'
+            en: 'This cafe is dark and cramped.'
           }
         }
       ]

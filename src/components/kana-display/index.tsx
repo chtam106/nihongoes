@@ -25,6 +25,7 @@ export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
       <Typography
         variant="h2"
         component="span"
+        lang="ja"
         sx={{
           ...kanaFontSx,
           lineHeight: 1.1
@@ -40,6 +41,7 @@ export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
     return (
       <Typography
         component="span"
+        lang="ja"
         sx={{
           ...kanaFontSx,
           fontSize: {
@@ -57,6 +59,7 @@ export function KanaDisplay({ cell, variant = 'option' }: KanaDisplayProps) {
   return (
     <Typography
       component="span"
+      lang="ja"
       sx={{
         ...kanaFontSx,
         fontSize: '1.5rem',

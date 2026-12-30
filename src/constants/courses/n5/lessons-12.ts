@@ -838,8 +838,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Past tense (い-adjectives)'
       },
       explanation: {
-        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い -> {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです. {少|すく}ない cũng là tính từ い, không phải dạng phủ định: {少|すく}なかったです (lúc đó ít), {少|すく}なくなかったです (lúc đó không ít).\n{多|おお}い và {少|すく}ない không đứng một mình ngay trước danh từ: "có nhiều người" là {人|ひと}が {多|おお}いです, không nói {多|おお}い {人|ひと}.',
-        en: 'Drop the final い, then add かったです for the past affirmative ({暑|あつ}い -> {暑|あつ}かったです) or くなかったです for the past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです. {少|すく}ない is an い-adjective too, not a negative form: {少|すく}なかったです (there were few), {少|すく}なくなかったです (there were quite a few).\n{多|おお}い and {少|すく}ない are not used on their own right before a noun: "there are many people" is {人|ひと}が {多|おお}いです, not {多|おお}い {人|ひと}.'
+        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い → {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです. {少|すく}ない cũng là tính từ い, không phải dạng phủ định: {少|すく}なかったです (lúc đó ít), {少|すく}なくなかったです (lúc đó không ít).\n{多|おお}い và {少|すく}ない không đứng một mình ngay trước danh từ: "có nhiều người" là {人|ひと}が {多|おお}いです, không nói {多|おお}い {人|ひと}.',
+        en: 'Drop the final い, then add かったです for the past affirmative ({暑|あつ}い → {暑|あつ}かったです) or くなかったです for the past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです. {少|すく}ない is an い-adjective too, not a negative form: {少|すく}なかったです (there were few), {少|すく}なくなかったです (there were quite a few).\n{多|おお}い and {少|すく}ない are not used on their own right before a noun: "there are many people" is {人|ひと}が {多|おお}いです, not {多|おお}い {人|ひと}.'
       },
 
       examples: [
@@ -1178,7 +1178,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'The most, the best (いちばん)'
       },
       explanation: {
-        vi: 'Dùng khi chọn trong ba thứ trở lên. Đánh dấu phạm vi bằng で hoặc の {中|なか}で (trong số, vốn là {中|なか} "bên trong" ở bài 10). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Trong mẫu này, sau từ nghi vấn dùng が, không dùng は (như bài 10). Khi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.',
+        vi: 'Dùng khi chọn trong ba thứ trở lên. Đánh dấu phạm vi bằng で hoặc の {中|なか}で (trong số, vốn là {中|なか} "bên trong" ở bài 10). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Trong mẫu này, sau từ để hỏi dùng が, không dùng は (như bài 10). Khi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.',
         en: 'Use this to pick one out of three or more. Mark the group with で or の {中|なか}で (among; the {中|なか} that means "inside" in lesson 10). To ask: {何|なに}/どこ/だれ/いつ + が + いちばん + adjective. In this pattern the question word takes が, not は (as in lesson 10). When you have listed each choice, ask with どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.'
       },
 

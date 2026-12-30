@@ -31,6 +31,10 @@ export const common = {
     vi: 'Lên đầu trang',
     en: 'Back to top'
   },
+  loading: {
+    vi: 'Đang tải...',
+    en: 'Loading...'
+  },
   scrollBottom: {
     vi: 'Xuống cuối trang',
     en: 'Jump to bottom'

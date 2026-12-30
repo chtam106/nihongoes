@@ -1,8 +1,9 @@
 'use client';
 
 import type { ReactNode } from 'react';
-import { Box } from '@mui/material';
+import { Box, Stack } from '@mui/material';
 import type { MockItem, MockPicture, MockScene } from '@/types/mock-test.ts';
+import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 
 /**
  * The pictures of the listening booklet, drawn like the real one: black line art on white, no
@@ -1324,6 +1325,51 @@ export function MockPictureView({ picture, label }: MockPictureViewProps) {
         {picture.kind === 'cake' && <CakePicture size={picture.size} top={picture.top} />}
       </g>
     </Box>
+  );
+}
+
+/**
+ * For the grid of picture choices: a result button starts at its top, so the numbers and pictures of
+ * one row line up whatever the length of the words under them.
+ */
+export const PICTURE_CHOICES_SX = {
+  '& > [role=button]': { alignItems: 'flex-start' },
+  '& > [role=button] > span': { width: '100%' }
+} as const;
+
+type MockPictureChoiceProps = {
+  picture: MockPicture;
+  /** The choice's words, read out as the picture's label. */
+  choice: RubyText;
+  /** The words printed under the picture, with the results only. */
+  children?: ReactNode;
+};
+
+/** A picture choice, its words under it with the results: a line breaks between words only. */
+export function MockPictureChoice({ picture, choice, children }: MockPictureChoiceProps) {
+  return (
+    <Stack
+      spacing={0.5}
+      sx={{
+        alignItems: 'center',
+        width: '100%'
+      }}
+    >
+      <MockPictureView picture={picture} label={rubyPlain(choice)} />
+      {/* One box: each ruby piece would else be its own row of the stack. */}
+      {children && (
+        <Box
+          sx={{
+            maxWidth: '100%',
+            textAlign: 'center',
+            wordBreak: 'keep-all',
+            overflowWrap: 'anywhere'
+          }}
+        >
+          {children}
+        </Box>
+      )}
+    </Stack>
   );
 }
 

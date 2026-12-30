@@ -17,6 +17,7 @@ import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import SwapHorizOutlinedIcon from '@mui/icons-material/SwapHorizOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import type { SvgIconProps } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import { Heading } from '@/components/heading';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
@@ -115,7 +116,7 @@ export function NavCardGrid({ items, titleComponent = 'h2' }: NavCardGridProps) 
                   </Heading>
                 </Stack>
                 <Typography variant="body2" color="text.secondary">
-                  {item.description}
+                  <RubyProse text={item.description} />
                 </Typography>
               </CardContent>
             </CardActionArea>

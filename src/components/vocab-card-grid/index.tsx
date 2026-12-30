@@ -1,6 +1,7 @@
 'use client';
 
 import { Box, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { VocabHeadword } from '@/components/vocab-headword';
@@ -56,7 +57,7 @@ export function VocabCardGrid({ cards }: VocabCardGridProps) {
             >
               <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
               <Typography variant="body2" sx={{ mt: 0.5 }}>
-                {card.item.meaning}
+                <RubyProse text={card.item.meaning} />
               </Typography>
               <WordKanjiGlossList word={headword.kanji} cardPadding={WORD_CARD_PADDING} />
             </SpeakableSurface>

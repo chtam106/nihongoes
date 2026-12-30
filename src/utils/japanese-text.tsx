@@ -9,6 +9,10 @@ import { parseRubyText, type RubyText } from '@/utils/ruby-text.ts';
 /** Kana, kanji or a Japanese mark: a title or note without any is read in the page's language. */
 const JAPANESE = /[\u3001-\u30ff\u3400-\u9fff\uff01-\uff9f]/;
 
+export function hasJapanese(text: string): boolean {
+  return JAPANESE.test(text);
+}
+
 const kanjiChar = /[\u4e00-\u9fff]/;
 
 /** Blue + orange alternate on consecutive kanji; singles use blue. */

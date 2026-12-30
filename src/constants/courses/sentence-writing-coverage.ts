@@ -1,27 +1,42 @@
-import type {
-  Lesson,
-  LessonSentenceWriting,
-  SentenceWritingItem,
-  VocabItem
-} from '@/types/course.ts';
+import type { Lesson, LessonSentenceWriting, VocabItem } from '@/types/course.ts';
+import { withoutBracketNotes } from '@/utils/japanese-display.ts';
 import { rubyPlain, rubyReading, vocabKana } from '@/utils/ruby-text.ts';
 
 /** Every grammar pattern has exactly this many sentences (per the user's choice). */
 const ITEMS_PER_GRAMMAR = 2;
 
-function stripNeedle(value: string): string {
-  return value.replace(/[〜～。、\s\u3000]/g, '').replace(/\[な\]/g, '');
-}
+const PUNCTUATION = /[。、\s\u3000]/g;
 
-function spelledItems(items: SentenceWritingItem[]): string {
-  return items.map((item) => rubyReading(item.ja).replace(/[。、\s\u3000]/g, '')).join('\n');
+/**
+ * The parts of a phrase a sentence must hold, in order: without its `[ ]` notes, cut at the slot
+ * `～` (`もう～ですね。`), and a verb only up to its ます, which the sentence may conjugate (`すきました`).
+ */
+function phraseParts(item: VocabItem): string[] {
+  return withoutBracketNotes(vocabKana(item))
+    .replace(/ます。?$/, '')
+    .split(/[〜～]/)
+    .map((part) => part.replace(PUNCTUATION, ''))
+    .filter(Boolean);
 }
 
 /** A useful phrase counts as covered when its kana appears in some phrase prompt answer. */
-export function isPhraseCovered(item: VocabItem, spelled: string): boolean {
-  const needle = stripNeedle(vocabKana(item));
+function isPhraseCovered(item: VocabItem, answers: string[]): boolean {
+  const parts = phraseParts(item);
 
-  return needle.length > 0 && spelled.includes(needle);
+  return (
+    parts.length > 0 &&
+    answers.some((answer) => {
+      let from = 0;
+
+      return parts.every((part) => {
+        const at = answer.indexOf(part, from);
+
+        from = at + part.length;
+
+        return at >= 0;
+      });
+    })
+  );
 }
 
 export type SentenceWritingCoverageIssue = {
@@ -69,10 +84,10 @@ export function auditSentenceWriting(
     }
   }
 
-  const spelledPhrases = spelledItems(phrases);
+  const answers = phrases.map(({ ja }) => rubyReading(ja).replace(PUNCTUATION, ''));
 
   for (const item of lesson.phrases ?? []) {
-    if (!isPhraseCovered(item, spelledPhrases)) {
+    if (!isPhraseCovered(item, answers)) {
       issues.push({
         kind: 'uncovered-phrase',
         detail: vocabKana(item)

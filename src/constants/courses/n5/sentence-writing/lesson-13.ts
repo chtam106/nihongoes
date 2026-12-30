@@ -126,6 +126,13 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
+        vi: 'Ừm... Cho tôi một bát cơm thịt bò. (ngập ngừng nghĩ rồi mới gọi món)',
+        en: 'Um... A beef bowl, please. (hesitating before you order)'
+      },
+      ja: 'ええと……。{牛|ぎゅう}どんをお{願|ねが}いします。'
+    },
+    {
+      prompt: {
         vi: 'Anh/Chị dùng món gì ạ? (nhân viên hỏi khách, nói ngắn gọn)',
         en: 'What would you like to order? (said by staff)'
       },

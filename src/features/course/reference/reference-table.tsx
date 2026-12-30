@@ -5,6 +5,7 @@ import type {
   ReferenceTableCell,
   ReferenceTableSection
 } from '@/constants/courses/n5/reference/types.ts';
+import { RubyProse } from '@/components/ruby-prose';
 import { Heading } from '@/components/heading';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import { WORD_VOICE } from '@/constants/voicevox.ts';
@@ -41,7 +42,7 @@ function ReferenceTableCellView({ cell }: ReferenceTableCellViewProps) {
       )}
       {cell.meaning && (
         <Typography variant="body2" color="text.secondary" sx={{ mt: cell.ja ? 0.25 : 0 }}>
-          {cell.meaning}
+          <RubyProse text={cell.meaning} />
         </Typography>
       )}
     </>
@@ -64,7 +65,7 @@ function ReferenceTableCellView({ cell }: ReferenceTableCellViewProps) {
           fontVariantNumeric: 'tabular-nums'
         }}
       >
-        {cell.label}
+        <RubyProse text={cell.label} />
       </Typography>
     );
   }
@@ -87,7 +88,7 @@ export function ReferenceTableSectionView({ section }: ReferenceTableSectionView
 
       {section.intro && (
         <Typography variant="body1" color="text.secondary" sx={{ mb: 1.5 }}>
-          {section.intro}
+          <RubyProse text={section.intro} />
         </Typography>
       )}
 
@@ -122,7 +123,7 @@ export function ReferenceTableSectionView({ section }: ReferenceTableSectionView
                   }}
                 >
                   <Typography variant="body1" component="span">
-                    {label}
+                    <RubyProse text={label} />
                   </Typography>
                 </Box>
               ))}

@@ -30,6 +30,7 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
     <Box
       sx={{
         display: 'grid',
+        gridTemplateColumns: 'minmax(0, 1fr)',
         gap: 4,
         mt: 3
       }}
@@ -82,7 +83,13 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
               xs: 1.5,
               sm: 3
             },
-            py: 2
+            py: 2,
+            // The days and the hours stay side by side on the narrowest phones.
+            '@media (max-width: 359px)': {
+              columnGap: 1,
+              px: 1,
+              '& [lang=ja]': { fontSize: '1rem' }
+            }
           }}
         >
           {board.map(({ days, hours, meaning }, index) => (

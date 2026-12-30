@@ -113,6 +113,11 @@ function needsSpaceBetweenPatternTokens(prev: string, token: string) {
     return false;
   }
 
+  // The ＋ joins two parts, so it stands as far from one as from the other.
+  if (prev === '＋' || token === '＋') {
+    return true;
+  }
+
   // Words keep their spaces ("V (dictionary form)", "Lược trợ từ").
   if (isLetterWord(prev) || isLetterWord(token)) {
     return true;
@@ -219,6 +224,7 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['Quantifier', 'Lượng từ'],
   ['Quantity', 'Số lượng'],
   ['Question word', 'Từ để hỏi'],
+  ['疑問詞', 'Từ để hỏi'],
   ['Question', 'Câu hỏi'],
   ['Sentence', 'Câu'],
   ['Counter', 'Đơn vị đếm'],
@@ -230,8 +236,23 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['affirmative', 'khẳng định'],
   ['negative', 'phủ định'],
   ['particle', 'trợ từ'],
+  ['plain し', 'Thể thường し'],
   ['plain', 'thể thường'],
   ['time', 'thời gian'],
+  ['i-adj', 'い-adj'],
+  ['na-adj', 'な-adj'],
+  ['adj', 'Adj']
+];
+
+/**
+ * The one English name of each term on an English page, longest first. The patterns name some of
+ * them in two ways and are keys (sentence writing), so they are made alike here, not in the data.
+ */
+const EN_PATTERN_TERMS: [string, string][] = [
+  ['V-ます-stem', 'V-stem'],
+  ['V-dict', 'V-dictionary'],
+  ['疑問詞', 'Question word'],
+  ['plain し', 'Plain form し'],
   ['i-adj', 'い-adj'],
   ['na-adj', 'な-adj'],
   ['adj', 'Adj']
@@ -247,11 +268,12 @@ function termReplacer(terms: [string, string][]) {
 }
 
 const toViPattern = termReplacer(VI_PATTERN_TERMS);
+const toEnPattern = termReplacer(EN_PATTERN_TERMS);
 
-/** The pattern as the page shows it: Japanese spacing, plus Vietnamese terms on a Vietnamese page. */
+/** The pattern as the page shows it: Japanese spacing, its terms in the language of the page. */
 export function localizeGrammarPattern(pattern: string, locale: Locale = 'vi'): string {
   if (locale === 'en') {
-    return formatGrammarPatternDisplay(pattern);
+    return formatGrammarPatternDisplay(toEnPattern(pattern));
   }
 
   // "_" keeps a multi-word term in one token while formatting ("V-gốc_ます").

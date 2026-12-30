@@ -180,8 +180,8 @@ export const flashcards = {
     en: 'Next collection'
   },
   studyEmpty: {
-    vi: 'Collection này chưa có card. Hãy lưu từ từ flashcard từ vựng.',
-    en: 'This collection has no cards yet. Save words from the vocabulary flashcards.'
+    vi: 'Collection này chưa có card. Để lưu, nhấn giữ hoặc bấm chuột phải vào một card trong bài học.',
+    en: 'This collection has no cards yet. To save one, long-press or right-click a card in a lesson.'
   },
   missing: {
     vi: 'Collection này không có trên thiết bị này.',

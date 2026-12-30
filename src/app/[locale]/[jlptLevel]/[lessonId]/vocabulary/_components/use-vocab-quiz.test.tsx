@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { act, renderHook as renderHookBare } from '@testing-library/react';
 import { NextIntlClientProvider } from 'next-intl';
 import { afterEach, describe, expect, it } from 'vitest';
-import { getCourse } from '@/constants/courses/index.ts';
+import { getAllCourseLessons, getCourse } from '@/constants/courses/index.ts';
 import { dayNumber, FLASHCARD_REVIEWS_KEY } from '@/constants/flashcards/srs.ts';
 import { useVocabMatch, useVocabQuiz } from './use-vocab-quiz.ts';
 
@@ -48,6 +48,7 @@ describe.each([false, true])('quiz misses with existing review card: %s', (exist
     const { result } = renderHook(() =>
       useVocabQuiz({
         lesson,
+        lessons: getAllCourseLessons('vi'),
         level: 'n5',
         mode: 'word-meaning',
         includeReference: false

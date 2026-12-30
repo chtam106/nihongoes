@@ -702,7 +702,8 @@ function isBuiltinName(name: string, builtin: DefaultCollection) {
   return name === builtin.name;
 }
 
-function isEphemeralUntitled(collection: FlashcardCollection) {
+/** The empty `Untitled` shown while the learner has no collection: never saved. */
+export function isEphemeralUntitled(collection: FlashcardCollection) {
   return (
     collection.id === UNTITLED_FLASHCARD_COLLECTION_ID &&
     collection.cards.length === 0 &&

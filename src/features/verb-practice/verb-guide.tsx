@@ -4,8 +4,18 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined';
 import { Box, Collapse, Paper, Stack, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
+import { RubyProse } from '@/components/ruby-prose';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { renderRubyText } from '@/utils/japanese-text.tsx';
+import {
+  GROUP1_TE_EXCEPTION,
+  GROUP2_EXAMPLES,
+  GROUP3_EXAMPLES,
+  GROUP3_IDENTIFY_TEXTS,
+  GROUP3_RULES
+} from './guide-texts.ts';
 import type { VerbMode } from './verbs.ts';
 
 /** Group 1 て-form endings: [ending before ます, replacement, example]. */
@@ -54,18 +64,6 @@ const GROUP1_EXAMPLES: Record<GuideMode, string[]> = {
   dictionary: ['かきます → かく', 'のみます → のむ', 'あいます → あう', 'まちます → まつ']
 };
 
-const GROUP2_EXAMPLES: Record<VerbMode, string[]> = {
-  te: ['食べます → 食べて', '見ます → 見て'],
-  nai: ['食べます → 食べない', '見ます → 見ない'],
-  dictionary: ['食べます → 食べる', '見ます → 見る']
-};
-
-const GROUP3_EXAMPLES: Record<VerbMode, string[]> = {
-  te: ['します → して', '来ます（きます） → 来て（きて）', '勉強します → 勉強して'],
-  nai: ['します → しない', '来ます（きます） → 来ない（こない）', '勉強します → 勉強しない'],
-  dictionary: ['します → する', '来ます（きます） → 来る（くる）', '勉強します → 勉強する']
-};
-
 /** Capitalized mode used in i18n keys (guideGroup2TeRule, guideGroup2DictionaryRule, ...). */
 const KEY_SUFFIX: Record<VerbMode, string> = {
   te: 'Te',
@@ -80,18 +78,23 @@ const rowSx = {
   bgcolor: 'action.hover'
 } as const;
 
-function JaLine({ children }: { children: ReactNode }) {
+type GuideTextProps = {
+  /** May hold ruby markup. */
+  text: string;
+};
+
+function JaLine({ text }: GuideTextProps) {
   return (
     <Typography lang="ja" variant="body2" sx={{ fontWeight: 600 }}>
-      {children}
+      {renderRubyText(text, { keepSpaces: true })}
     </Typography>
   );
 }
 
-function Note({ children }: { children: ReactNode }) {
+function Note({ text }: GuideTextProps) {
   return (
     <Typography variant="body2" color="text.secondary">
-      {children}
+      <RubyProse text={text} />
     </Typography>
   );
 }
@@ -123,11 +126,11 @@ function GroupSection({
   const { t } = useTranslation();
   return (
     <Stack spacing={1}>
-      <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
+      <Typography variant="subtitle2" component="h3" sx={{ fontWeight: 700 }}>
         {title}
       </Typography>
       <Label>{t('verbPractice.guideIdentifyLabel')}</Label>
-      <Note>{identify}</Note>
+      <Note text={identify} />
       <Label>{t('verbPractice.guideChangeLabel')}</Label>
       {children}
     </Stack>
@@ -140,6 +143,7 @@ export const VERB_GUIDE_HASH = 'guide';
 /** Collapsible "how to conjugate" guide shown above the verb quiz. */
 export function VerbGuide({ mode }: { mode: VerbMode }) {
   const { t } = useTranslation();
+  const locale = usePageLocale();
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -209,7 +213,7 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
           >
             {mode === 'te' && (
               <Stack spacing={0.75}>
-                <Note>{t('verbPractice.guideGroup1TeRule')}</Note>
+                <Note text={t('verbPractice.guideGroup1TeRule')} />
                 {GROUP1_TE_ROWS.map(([ending, result, example]) => (
                   <Box
                     key={ending}
@@ -227,7 +231,7 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
                       }
                     }}
                   >
-                    <JaLine>{ending}</JaLine>
+                    <JaLine text={ending} />
                     <Typography
                       lang="ja"
                       variant="body2"
@@ -253,12 +257,12 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
                     </Typography>
                   </Box>
                 ))}
-                <Note>{t('verbPractice.guideGroup1TeException')}</Note>
+                <Note text={GROUP1_TE_EXCEPTION[locale]} />
               </Stack>
             )}
             {mode !== 'te' && (
               <Stack spacing={0.75}>
-                <Note>{t(`verbPractice.guideGroup1${suffix}Rule`)}</Note>
+                <Note text={t(`verbPractice.guideGroup1${suffix}Rule`)} />
                 <Box
                   sx={{
                     ...rowSx,
@@ -287,17 +291,17 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
                 </Box>
                 <Box sx={rowSx}>
                   {GROUP1_EXAMPLES[mode].map((line) => (
-                    <JaLine key={line}>{line}</JaLine>
+                    <JaLine key={line} text={line} />
                   ))}
                 </Box>
                 {mode === 'nai' && (
                   <>
-                    <Note>{t('verbPractice.guideGroup1NaiNote')}</Note>
-                    <Note>{t('verbPractice.guideGroup1NaiException')}</Note>
+                    <Note text={t('verbPractice.guideGroup1NaiNote')} />
+                    <Note text={t('verbPractice.guideGroup1NaiException')} />
                   </>
                 )}
                 {mode === 'dictionary' && (
-                  <Note>{t('verbPractice.guideGroup1DictionaryException')}</Note>
+                  <Note text={t('verbPractice.guideGroup1DictionaryException')} />
                 )}
               </Stack>
             )}
@@ -307,26 +311,22 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
             title={t('verbPractice.guideGroup2Title')}
             identify={t('verbPractice.guideGroup2Identify')}
           >
-            <Note>{t(`verbPractice.guideGroup2${suffix}Rule`)}</Note>
+            <Note text={t(`verbPractice.guideGroup2${suffix}Rule`)} />
             <Box sx={rowSx}>
               {GROUP2_EXAMPLES[mode].map((line) => (
-                <JaLine key={line}>{line}</JaLine>
+                <JaLine key={line} text={line} />
               ))}
             </Box>
           </GroupSection>
 
           <GroupSection
             title={t('verbPractice.guideGroup3Title')}
-            identify={t(
-              mode === 'te'
-                ? 'verbPractice.guideGroup3TeIdentify'
-                : 'verbPractice.guideGroup3Identify'
-            )}
+            identify={GROUP3_IDENTIFY_TEXTS[mode][locale]}
           >
-            <Note>{t(`verbPractice.guideGroup3${suffix}Rule`)}</Note>
+            <Note text={GROUP3_RULES[mode][locale]} />
             <Box sx={rowSx}>
               {GROUP3_EXAMPLES[mode].map((line) => (
-                <JaLine key={line}>{line}</JaLine>
+                <JaLine key={line} text={line} />
               ))}
             </Box>
           </GroupSection>

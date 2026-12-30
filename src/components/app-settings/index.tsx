@@ -40,6 +40,8 @@ export function AppSettings() {
       <IconButton
         onClick={(event) => setAnchorEl(event.currentTarget)}
         aria-label={t('settings.title')}
+        aria-haspopup="dialog"
+        aria-expanded={Boolean(anchorEl)}
         color="primary"
         sx={hoverFillNoneSx}
       >
@@ -50,6 +52,12 @@ export function AppSettings() {
         open={Boolean(anchorEl)}
         anchorEl={anchorEl}
         onClose={handleClose}
+        slotProps={{
+          paper: {
+            role: 'dialog',
+            'aria-label': t('settings.title')
+          }
+        }}
         anchorOrigin={{
           vertical: 'bottom',
           horizontal: 'right'

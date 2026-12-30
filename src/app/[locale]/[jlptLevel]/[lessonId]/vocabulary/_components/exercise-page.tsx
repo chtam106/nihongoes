@@ -1,20 +1,15 @@
 'use client';
 
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { type ChangeEvent, type MouseEvent } from 'react';
-import { useParams } from 'next/navigation';
 import { Checkbox, FormControlLabel, Stack, ToggleButton, ToggleButtonGroup } from '@mui/material';
-import {
-  getLesson,
-  lessonHasReferenceQuizVocab,
-  type CourseLevel,
-  type Lesson
-} from '@/constants/courses/index.ts';
+import { lessonHasReferenceQuizVocab } from '@/constants/courses/lesson-helpers.ts';
+import type { CourseLevel, Lesson } from '@/constants/courses/types.ts';
 import { PageContainer } from '@/components/page-container';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
+import { useCourseCards } from '@/features/flashcards/use-course-cards.ts';
 import { SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { LessonNotFound, LessonQuizHeader } from '@/features/course/shared';
+import { LessonQuizHeader } from '@/features/course/shared';
 import { SEGMENT_BUTTON_STACK_SPACING } from '@/features/alphabet/exercise/control-styles.ts';
 import { useVocabExercisePreferences } from './use-vocab-exercise-preferences.ts';
 import VocabMatchPanel from './vocab-match-panel.tsx';
@@ -24,12 +19,14 @@ import type { VocabExerciseFormat, VocabMode } from './vocab-quiz.ts';
 type VocabExerciseProps = {
   lesson: Lesson;
   level: CourseLevel;
+  /** Built-in flashcard collections. */
   defaults?: readonly DefaultCollection[];
 };
 
 function VocabExercise({ lesson, level, defaults }: VocabExerciseProps) {
   const { t } = useTranslation();
   const { prefs, setExerciseFormat, setMode, setIncludeReference } = useVocabExercisePreferences();
+  const lessons = useCourseCards(prefs.exerciseFormat === 'mcq' ? 'words' : 'none');
   const showReferenceToggle = lessonHasReferenceQuizVocab(lesson);
 
   const handleFormatChange = (
@@ -117,10 +114,12 @@ function VocabExercise({ lesson, level, defaults }: VocabExerciseProps) {
             />
           )}
 
-          {prefs.exerciseFormat === 'mcq' && (
+          {/* The wrong choices are words of the lessons around this one. */}
+          {prefs.exerciseFormat === 'mcq' && lessons && (
             <VocabMcqPanel
               key={panelKey}
               lesson={lesson}
+              lessons={lessons}
               level={level}
               mode={prefs.mode}
               includeReference={prefs.includeReference}
@@ -132,29 +131,4 @@ function VocabExercise({ lesson, level, defaults }: VocabExerciseProps) {
   );
 }
 
-type ExercisePageProps = {
-  level: CourseLevel;
-  /** Built-in flashcard collections. */
-  defaults: readonly DefaultCollection[];
-};
-
-function ExercisePage({ level, defaults }: ExercisePageProps) {
-  const { lessonId } = useParams<{ lessonId: string }>();
-  const locale = usePageLocale();
-  const lesson = lessonId ? getLesson(level, lessonId, locale) : undefined;
-
-  if (!lesson) {
-    return <LessonNotFound level={level} />;
-  }
-
-  return (
-    <VocabExercise
-      key={`${level}:${lesson.id}`}
-      lesson={lesson}
-      level={level}
-      defaults={defaults}
-    />
-  );
-}
-
-export default ExercisePage;
+export default VocabExercise;

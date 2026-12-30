@@ -56,18 +56,15 @@ function getKanaEntries(scope: ExerciseScope): KanaEntry[] {
   }));
 }
 
-/** Keep one cell per reading, so romaji-choice options never repeat a romaji. */
-function dedupeByRomaji(items: AlphabetCell[]): AlphabetCell[] {
-  const seen = new Set<string>();
+const KANA_GROUPS: ExerciseScope[] = ['seion', 'dakuten', 'handakuten', 'yoon'];
 
-  return items.filter((item) => {
-    if (seen.has(item.romaji)) {
-      return false;
-    }
-
-    seen.add(item.romaji);
-    return true;
-  });
+/** Every kana of the same group (seion, tenten, maru or yoon), whatever rows were picked. */
+function getGroupEntries(entry: KanaEntry): KanaEntry[] {
+  return (
+    KANA_GROUPS.map(getKanaEntries).find((group) =>
+      group.some((item) => item.hiragana.char === entry.hiragana.char)
+    ) ?? []
+  );
 }
 
 function shuffle<T>(items: T[]): T[] {
@@ -81,13 +78,32 @@ function shuffle<T>(items: T[]): T[] {
   return copy;
 }
 
-function pickOptionItems(pool: AlphabetCell[], correctItem: AlphabetCell): AlphabetCell[] {
-  // Exclude same-reading cells so a question never has two correct-looking options
-  // (e.g. か/カ, or homophones じ/ぢ): exactly one option matches the prompt.
-  const otherItems = pool.filter((item) => item.romaji !== correctItem.romaji);
-  const distractorCount = Math.min(3, otherItems.length);
+const DISTRACTOR_COUNT = 3;
 
-  return shuffle([correctItem, ...shuffle(otherItems).slice(0, distractorCount)]);
+/**
+ * The answer with three others, taken from the picked rows first; a short row (ん, わ, や) is
+ * filled up from the other rows of its group. No two options share a reading (か/カ, じ/ぢ), so
+ * exactly one matches the prompt.
+ */
+function pickOptionItems(
+  entry: KanaEntry,
+  entries: KanaEntry[],
+  correctItem: AlphabetCell,
+  scripts: Script[]
+): AlphabetCell[] {
+  const readings = new Set([correctItem.romaji]);
+  const distractors: AlphabetCell[] = [];
+
+  for (const pool of [entries, getGroupEntries(entry)]) {
+    for (const item of shuffle(pool.flatMap((other) => scripts.map((script) => other[script])))) {
+      if (distractors.length < DISTRACTOR_COUNT && !readings.has(item.romaji)) {
+        readings.add(item.romaji);
+        distractors.push(item);
+      }
+    }
+  }
+
+  return shuffle([correctItem, ...distractors]);
 }
 
 function resolvePairDirection(direction: ScriptPairDirection): ResolvedScriptPairDirection {
@@ -152,17 +168,14 @@ function buildQuestion(
 ): QuizQuestion {
   const { entry, script: itemScript } = deckItem;
   const correctItem = entry[itemScript];
-  const isAllScript = script === 'all';
-  const isRomajiChoice = mode === 'kana-romaji';
+  const optionItems = pickOptionItems(
+    entry,
+    entries,
+    correctItem,
+    script === 'all' ? ['hiragana', 'katakana'] : [itemScript]
+  );
 
-  const basePool = isAllScript
-    ? entries.flatMap((item) => [item.hiragana, item.katakana])
-    : entries.map((item) => item[itemScript]);
-  const pool = isRomajiChoice ? dedupeByRomaji(basePool) : basePool;
-
-  const optionItems = pickOptionItems(pool, correctItem);
-
-  if (mode === 'romaji' || isRomajiChoice) {
+  if (mode === 'romaji' || mode === 'kana-romaji') {
     return {
       mode,
       correctItem,
@@ -189,14 +202,13 @@ function buildScriptPairQuestion(
   const answerScript = getAnswerScript(resolvedDirection);
   const promptItem = entry[promptScript];
   const correctItem = entry[answerScript];
-  const pool = entries.map((item) => item[answerScript]);
 
   return {
     mode: 'script-pair',
     promptItem,
     correctItem,
     pairDirection: resolvedDirection,
-    optionItems: pickOptionItems(pool, correctItem),
+    optionItems: pickOptionItems(entry, entries, correctItem, [answerScript]),
     correctAnswers: [correctItem.char]
   };
 }

@@ -51,9 +51,10 @@ describe('grammar flashcards', () => {
   it('resolves each grammar card with its pattern and its own sentence', () => {
     const point = firstLesson.grammar[0]!;
     const sentences = point.flashcardSentences!;
-    const cards = createFlashcardResolver([])(
-      sentences.map(({ ja }) => grammarCardId('n5', firstLesson.number, ja))
-    );
+    const cards = createFlashcardResolver(
+      [],
+      getAllCourseLessons('vi')
+    )(sentences.map(({ ja }) => grammarCardId('n5', firstLesson.number, ja)));
 
     expect(cards.map((card) => card.item.kana)).toEqual(
       sentences.map((sentence) => rubyPlain(sentence.ja))

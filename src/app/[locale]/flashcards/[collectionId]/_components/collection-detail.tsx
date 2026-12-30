@@ -20,11 +20,14 @@ import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcard
 import {
   DEFAULT_COLLECTION_FRONT,
   FLASHCARD_COLLECTIONS_FRONT_KEY,
+  isClipCard,
   isDefaultCollectionId,
   sanitizeCollectionFront,
-  type DefaultCollection
+  type DefaultCollection,
+  type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
+import type { CourseCardNeed } from '@/features/flashcards/use-course-cards.ts';
 import { useFlashcardResolver } from '@/features/flashcards/use-flashcard-resolver.ts';
 import { ReviewSession } from '@/features/flashcards/review-session.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
@@ -61,6 +64,19 @@ export function CollectionDetail({ collectionId, defaults, extraCards }: Collect
   );
 }
 
+/** The part of the course the cards of a collection come from. */
+function courseCardsOf(collection: FlashcardCollection | null): CourseCardNeed {
+  const cards = collection?.cards.filter((card) => !isClipCard(card)) ?? [];
+  const words = cards.some(({ type }) => type === 'vocab' || type === 'phrase');
+  const grammar = cards.some(({ type }) => type === 'grammar');
+
+  if (words && grammar) {
+    return 'all';
+  }
+
+  return (words && 'words') || (grammar && 'grammar') || 'none';
+}
+
 type CollectionStudyProps = {
   collectionId: string;
 };
@@ -73,16 +89,16 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
     parseFlashcardsListTabParam(searchParams.get(FLASHCARDS_RETURN_TAB_QUERY)) ??
     (isDefaultCollectionId(collectionId) ? 'default' : 'mine');
   const { collections } = useFlashcardCollections();
-  const resolveCards = useFlashcardResolver();
   const [front, setFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     DEFAULT_COLLECTION_FRONT,
     sanitizeCollectionFront
   );
   const collection = collections.find((item) => item.id === collectionId) ?? null;
+  const { resolveCards, cardsReady } = useFlashcardResolver(courseCardsOf(collection));
   // Cards under old ids show once `CardIdMigration` has moved them.
   const moving = collection?.cards.some((card) => isOldCardId(card.id)) ?? false;
-  const ready = useClientReady() && !moving;
+  const ready = useClientReady() && !moving && cardsReady;
   const cards = useMemo(
     () => (collection ? studyFlashcards(collection.cards, resolveCards) : []),
     [collection, resolveCards]
@@ -99,7 +115,7 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
     <PageContainer bottomGutter>
       <Stack spacing={2}>
         <PageBreadcrumb
-          title={collection?.name ?? ''}
+          title={collection?.name ?? (ready ? t('flashcards.title') : '')}
           items={[
             {
               label: t('flashcards.title'),
@@ -107,7 +123,7 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
             }
           ]}
         />
-        {collection && cards.length === 0 && !moving && (
+        {collection && cards.length === 0 && ready && (
           <Typography variant="body1" color="text.secondary">
             {t('flashcards.studyEmpty')}
           </Typography>

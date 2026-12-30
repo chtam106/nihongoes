@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { storageKey } from '@/constants/site.ts';
+import { USER_PREFERENCES_KEY } from '@/constants/site.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export type UserPreferences = {
@@ -27,8 +27,6 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showTranslationsByDefault: false,
   showReviewReminder: true
 };
-
-const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
 
 function sanitizeUserPreferences(value: unknown): UserPreferences {
   if (!value || typeof value !== 'object') {

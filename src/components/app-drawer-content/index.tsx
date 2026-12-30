@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { RubyProse } from '@/components/ruby-prose';
 import { AppLink as NavLink } from '@/components/app-link';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
@@ -16,7 +17,6 @@ import { alpha, type Theme } from '@mui/material/styles';
 import { useBarePathname, usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { VOCABULARY_PATH } from '@/constants/courses/levels.ts';
-import { routes } from '@/constants/routes.ts';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
@@ -152,6 +152,19 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
     )
   );
 
+  // The menu stays mounted from page to page: open the group of the page reached by a link too.
+  const [openedFor, setOpenedFor] = useState(logicalPathname);
+
+  if (openedFor !== logicalPathname) {
+    const active = navGroups.filter((group) => isNavGroupActive(group, logicalPathname));
+
+    setOpenedFor(logicalPathname);
+    setExpandedGroups((previous) => ({
+      ...previous,
+      ...Object.fromEntries(active.map((group) => [group.path, true]))
+    }));
+  }
+
   const ensureCourseChildren = useCallback(
     async (level: CourseLevel) => {
       if (courseChildrenByLevel[level] || loadingLevels[level]) {
@@ -257,8 +270,8 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
           const isAlphabetGroup = group.labelKey === 'nav.alphabet';
           const isGroupHighlighted =
             logicalPathname === group.path ||
-            (group.path === routes.flashcards &&
-              logicalPathname.startsWith(`${routes.flashcards}/`)) ||
+            // A page under a row with no rows of its own (an exercise, a test, a quiz).
+            (!hasChildren && logicalPathname.startsWith(`${group.path}/`)) ||
             // One vocabulary page a course, one row in the menu for them all.
             (group.path.startsWith(`${VOCABULARY_PATH}/`) &&
               logicalPathname.startsWith(`${VOCABULARY_PATH}/`));
@@ -403,7 +416,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                         }}
                       >
                         <Typography variant="body2" color="text.secondary">
-                          Loading...
+                          {t('common.loading')}
                         </Typography>
                       </Box>
                     )}
@@ -420,7 +433,8 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                           onClick={onNavigate}
                           sx={{
                             pl: isAlphabetGroup ? 7 : 2,
-                            py: NAV_ROW_PY,
+                            // Room for two lines of a long title in the same 56px as one line.
+                            py: 0.5,
                             borderRadius: 0,
                             minHeight: 56,
                             ...NAV_ITEM_HOVER_SX
@@ -434,7 +448,8 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                             <NavItemIcon item={child} />
                           </ListItemIcon>
                           <ListItemText
-                            primary={child.label ?? t(child.labelKey ?? '')}
+                            sx={{ my: 0 }}
+                            primary={<RubyProse text={child.label ?? t(child.labelKey ?? '')} />}
                             slotProps={{
                               primary: {
                                 variant: 'body2',

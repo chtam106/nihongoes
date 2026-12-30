@@ -26,6 +26,9 @@ export function storageKey(name: string): string {
   return `${STORAGE_PREFIX.toUpperCase()}_${name}`;
 }
 
+/** The settings menu. Also read by the script in the head (`root-document/early-script.ts`). */
+export const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
+
 /** Remembers the language picked with the header button: `en` or `vi`. */
 export const LOCALE_COOKIE = 'nihongoes-locale';
 

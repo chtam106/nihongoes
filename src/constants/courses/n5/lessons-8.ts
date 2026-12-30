@@ -1360,10 +1360,10 @@ export const n5Lesson8: Lesson<Bilingual> = {
           }
         },
         {
-          word: 'シャンハイ',
+          word: '{上|シャン}{海|ハイ}',
           partOfSpeech: 'noun',
           meaning: {
-            vi: 'Shanghai - Thượng Hải',
+            vi: 'Thượng Hải',
             en: 'Shanghai'
           }
         },

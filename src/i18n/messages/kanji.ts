@@ -27,6 +27,14 @@ export const kanji = {
     vi: 'Mỗi kanji chỉ được xếp vào một trong 214 bộ thủ (bushu), thường là phần gợi nghĩa của chữ: 氵 (nước) có trong 海 (biển) và 泳 (bơi). Bạn không cần học hết 214 bộ: khoảng 60 bộ thông dụng nhất đã là bộ thủ chính của chừng 80% số kanji thường dùng.',
     en: 'Every kanji is filed under one of 214 radicals (bushu), usually the part that hints at its meaning: 氵 (water) is in 海 (sea) and 泳 (swim). You do not need to learn all 214: the 60 or so most common ones are the main radical of about 80% of the kanji in everyday use.'
   },
+  radicalsDescription: {
+    vi: '214 bộ thủ kanji xếp theo số nét hoặc độ thông dụng, có nghĩa, âm Hán-Việt và các chữ thuộc mỗi bộ. Học trước khoảng 60 bộ hay gặp nhất.',
+    en: 'All 214 kanji radicals by stroke count or frequency, each with its meaning and the kanji filed under it. Start with the 60 or so most common ones.'
+  },
+  radicalsQuizDescription: {
+    vi: 'Trắc nghiệm bộ thủ kanji: nhìn bộ thủ chọn nghĩa hoặc nhìn nghĩa chọn bộ thủ, rồi làm lại riêng các câu chưa đúng.',
+    en: 'Kanji radical quiz: match each radical to its meaning, or each meaning to its radical, then retry only the ones you missed.'
+  },
   radicalsStrokesGroup: {
     vi: '{count} nét',
     en: '{count, plural, one {# stroke} other {# strokes}}'

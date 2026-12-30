@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import SearchOutlined from '@mui/icons-material/SearchOutlined';
 import {
   Box,
@@ -24,7 +24,7 @@ import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
 import { allFlashcards } from '@/constants/flashcards/catalog.ts';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
 import { AppLink } from '@/components/app-link';
-import { getCourse, type Lesson } from '@/constants/courses/index.ts';
+import { getAllCourseLessons, getCourse, type Lesson } from '@/constants/courses/index.ts';
 import { COURSE_LEVELS, coursePath, vocabularyPath } from '@/constants/courses/levels.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
@@ -44,7 +44,6 @@ type VocabIndexPageProps = {
   kanjiGlosses: KanjiGlossMap;
 };
 
-/** Lowercase, without Vietnamese tone marks, so "truong" finds "trường". */
 /** Each word's romaji spellings, worked out once per kana. */
 const romajiKeysByKana = new Map<string, string[]>();
 
@@ -74,15 +73,29 @@ export function VocabIndexPage({ level, defaults, kanjiGlosses }: VocabIndexPage
   const [query, setQuery] = useState('');
   const needle = searchKey(query.trim());
   const romajiNeedle = romajiQuery(query);
+  // The meanings in the other language: `cat` finds 猫 on the Vietnamese page too.
+  const otherMeanings = useMemo(
+    () =>
+      new Map(
+        allFlashcards(getAllCourseLessons(locale === 'vi' ? 'en' : 'vi')).map((card) => [
+          card.id,
+          card.item.meaning
+        ])
+      ),
+    [locale]
+  );
   // Search kana, kanji, romaji (spelled from the kana) and both meanings, inside the From/To range.
   const visibleCards = allFlashcards(courseLessons).filter(
     (card) =>
       card.lessonNumber >= prefs.from &&
       card.lessonNumber <= prefs.to &&
       (!needle ||
-        [card.item.kana, card.item.kanji ?? '', card.item.meaning].some((text) =>
-          searchKey(text).includes(needle)
-        ) ||
+        [
+          card.item.kana,
+          card.item.kanji ?? '',
+          card.item.meaning,
+          otherMeanings.get(card.id) ?? ''
+        ].some((text) => searchKey(text).includes(needle)) ||
         matchesRomaji(cachedRomajiKeys(card.item.kana), romajiNeedle))
   );
   const visibleItems = visibleCards.map((card) => card.item);

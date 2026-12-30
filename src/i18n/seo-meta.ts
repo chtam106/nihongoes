@@ -271,14 +271,14 @@ async function getRadicalsPageSeo(
   if (logicalPath === '/kanji/radicals') {
     return {
       title: `${SITE_NAME} | ${t('overviewTitle')} | ${t('radicalsTitle')}`,
-      description: t('radicalsIntro')
+      description: t('radicalsDescription')
     };
   }
 
   if (logicalPath === '/kanji/radicals/quiz') {
     return {
       title: `${SITE_NAME} | ${t('overviewTitle')} | ${t('radicalsQuizTitle')}`,
-      description: t('radicalsIntro')
+      description: t('radicalsQuizDescription')
     };
   }
 

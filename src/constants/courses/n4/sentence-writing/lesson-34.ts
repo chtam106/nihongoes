@@ -66,7 +66,7 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Tôi lỡ ra ngoài mà không mang ô. (dùng ～てしまう)',
-            en: 'I accidentally went out without taking an umbrella. (use 〜てしまう)'
+            en: 'I accidentally went out without taking an umbrella. (use ～てしまう)'
           },
           ja: '{傘|かさ}を{持|も}たないで{出|で}かけてしまいました。'
         },

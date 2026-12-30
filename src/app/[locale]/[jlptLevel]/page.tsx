@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
 import { PageContainer } from '@/components/page-container';
@@ -61,7 +62,7 @@ export default async function Page({ params }: PageProps<{ jlptLevel: string }>)
               <CurrentLessonBadge trackKey={level} lessonId={lesson.id} />
             </Box>
             <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
-              {lesson.focus}
+              <RubyProse text={lesson.focus} />
             </Typography>
             <Typography
               variant="caption"

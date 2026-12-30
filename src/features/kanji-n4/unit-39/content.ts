@@ -279,7 +279,7 @@ const groupsB: WordGroup<Bilingual>[] = [
         '大勢 is only for people, never for things. Here 大 is read おお and 勢 is read ぜい. It often comes right before the verb: 人が大勢います.'
       ),
       b(
-        '途中で đứng sau động từ thể từ điển hoặc danh từ + の: 行く途中で, 旅行の途中で.',
+        '途中で đứng sau động từ thể nguyên dạng hoặc danh từ + の: 行く途中で, 旅行の途中で.',
         '途中で follows a verb in the dictionary form or a noun + の: 行く途中で, 旅行の途中で.'
       )
     ]

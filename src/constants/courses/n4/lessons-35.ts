@@ -10,7 +10,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
     en: 'The more you practice, the better you get'
   },
   focus: {
-    vi: 'Diễn tả điều kiện với thể ば, tiếp lời về một chủ đề với N なら, hỏi lịch sự "có ... không ạ?" với ～は ありませんか, hỏi nên làm gì với từ nghi vấn + V-ば いいですか, và nói "càng... càng..." với ～ば ～ほど.',
+    vi: 'Diễn tả điều kiện với thể ば, tiếp lời về một chủ đề với N なら, hỏi lịch sự "có ... không ạ?" với ～は ありませんか, hỏi nên làm gì với từ để hỏi + V-ば いいですか, và nói "càng... càng..." với ～ば ～ほど.',
     en: 'State conditions with the ば form, pick up a topic with N なら, ask politely whether there is something with ～は ありませんか, ask what to do with question word + V-ば いいですか, and say "the more..., the more..." with ～ば ～ほど.'
   },
   vocab: [
@@ -1098,7 +1098,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Asking for advice'
       },
       explanation: {
-        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn: từ nghi vấn (どこ, いつ, だれ, {何|なに}, どう, ...) + thể ば + いいですか.\nNghĩa giống ～たら いいですか ở bài 26.',
+        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn: từ để hỏi (どこ, いつ, だれ, {何|なに}, どう, ...) + thể ば + いいですか.\nNghĩa giống ～たら いいですか ở bài 26.',
         en: "Use this when you don't know what to do and ask the listener for advice or instructions: question word (どこ, いつ, だれ, {何|なに}, どう, ...) + ば form + いいですか.\nIt means the same as ～たら いいですか in Lesson 26."
       },
       examples: [],

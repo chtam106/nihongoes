@@ -173,7 +173,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'kỳ nghỉ đông',
-        en: 'winter break'
+        en: 'winter vacation'
       }
     },
     {
@@ -181,7 +181,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'kỳ nghỉ hè',
-        en: 'summer break'
+        en: 'summer vacation'
       }
     },
     {
@@ -626,7 +626,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           ja: 'じゃ、{喫|きっ}{茶|さ}{店|てん}へ{行|い}きましょう。',
           meaning: {
             vi: 'Vậy mình ra quán cà phê đi.',
-            en: "Then let's go to a café."
+            en: "Then let's go to a cafe."
           }
         }
       ]
@@ -966,7 +966,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           ja: '{冬|ふゆ}{休|やす}みに{北|ほっ}{海|かい}{道|どう}へスキーに{行|い}きました。',
           meaning: {
             vi: 'Nghỉ đông tôi đã đi Hokkaido trượt tuyết.',
-            en: 'During winter break I went to Hokkaido to ski.'
+            en: 'During winter vacation I went to Hokkaido to ski.'
           }
         }
       ],
@@ -1043,7 +1043,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           distractors: ['どこ', 'どこも', '{何|なに}か'],
           meaning: {
             vi: 'Nghỉ đông anh/chị có đi đâu không?',
-            en: 'Did you go anywhere during winter break?'
+            en: 'Did you go anywhere during winter vacation?'
           }
         },
         {
@@ -1081,7 +1081,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
             ja: '{冬|ふゆ}{休|やす}みはどこか{行|い}きましたか？',
             meaning: {
               vi: 'Nghỉ đông anh có đi đâu không?',
-              en: 'Did you go anywhere during winter break?'
+              en: 'Did you go anywhere during winter vacation?'
             },
 
             dialogueGroup: 'qa-13-4-1',

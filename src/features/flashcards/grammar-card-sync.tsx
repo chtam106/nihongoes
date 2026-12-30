@@ -8,7 +8,9 @@ import {
   GRAMMAR_CARDS_KNOWN_KEY,
   newGrammarSiblings
 } from '@/constants/flashcards/srs.ts';
+import { loadCourseCards } from '@/features/flashcards/use-course-cards.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { readStorageItem, writeStorageItem } from '@/utils/use-persistent-state.ts';
 
 function readKnown(): Set<string> {
@@ -45,6 +47,7 @@ async function readKnownToday(): Promise<Set<string>> {
  */
 export function GrammarCardSync() {
   const { store, addScheduled, removeAll } = useFlashcardReviews();
+  const locale = usePageLocale();
   // Old ids first move to their new ones (`CardIdMigration`); before that they would look stale.
   const moving = hasOldReviewIds(store);
   const cardIds = useMemo(
@@ -63,13 +66,18 @@ export function GrammarCardSync() {
 
     let cancelled = false;
 
-    void Promise.all([import('@/constants/flashcards/catalog.ts'), readKnownToday()]).then(
-      ([{ grammarCardIdsByPoint }, knownToday]) => {
+    void Promise.all([
+      import('@/constants/flashcards/lesson-cards.ts'),
+      // The ids are the same in both languages.
+      loadCourseCards(locale, 'grammar'),
+      readKnownToday()
+    ]).then(
+      ([{ grammarCardIdsByPoint }, lessons, knownToday]) => {
         if (cancelled) {
           return;
         }
 
-        const idsByPoint = grammarCardIdsByPoint();
+        const idsByPoint = grammarCardIdsByPoint(lessons);
         const existing = new Set(idsByPoint.flat());
         const stale = Object.keys(store.cards).filter(
           (id) => reviewKindOf(id) === 'grammar' && !existing.has(id)
@@ -86,7 +94,9 @@ export function GrammarCardSync() {
         if (add.length > 0) {
           addScheduled(add);
         }
-      }
+      },
+      // Offline: checked on the next visit.
+      () => {}
     );
 
     return () => {
