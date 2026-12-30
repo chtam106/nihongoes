@@ -24,8 +24,9 @@ const CELL_SX = {
   },
   verticalAlign: 'top',
   overflowWrap: 'break-word',
-  '&:first-of-type': { pl: 0 },
-  '&:last-of-type': { pr: 0 }
+  // `first-child`, not `first-of-type`: the first `td` of a row stands after its `th`.
+  '&:first-child': { pl: 0 },
+  '&:last-child': { pr: 0 }
 } as const;
 
 function FormCell({ cell }: FormCellProps) {

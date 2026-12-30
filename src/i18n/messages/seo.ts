@@ -203,6 +203,18 @@ export const seo = {
       }
     }
   },
+  guides: {
+    verbForms: {
+      title: {
+        vi: 'Các thể động từ tiếng Nhật: bảng và cách chia',
+        en: 'Japanese Verb Forms: Chart and Conjugation Rules'
+      },
+      description: {
+        vi: 'Bảng 12 thể của động từ tiếng Nhật ở N5 và N4: ます, て, ない, nguyên dạng, た, khả năng, ý định, mệnh lệnh, cấm chỉ, điều kiện, bị động, sai khiến, kèm cách chia.',
+        en: 'A chart of the 12 Japanese verb forms taught at N5 and N4, from ます, て and ない to the potential, passive and causative, with the rule for each verb group.'
+      }
+    }
+  },
   listening: {
     title: {
       vi: 'Luyện nghe tiếng Nhật',

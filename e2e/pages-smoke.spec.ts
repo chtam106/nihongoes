@@ -135,6 +135,10 @@ const VIETNAMESE_PAGES: { name: string; path: string }[] = [
     path: '/vi/practice/particles'
   },
   {
+    name: 'verb forms guide',
+    path: '/vi/guides/verb-forms'
+  },
+  {
     name: 'course reference',
     path: '/vi/n5/reference'
   },

@@ -23,6 +23,7 @@ import { verbPractice } from './verb-practice.ts';
 import { particlePractice } from './particle-practice.ts';
 import { mockTest } from './mock-test.ts';
 import { listening } from './listening.ts';
+import { guides } from './guides.ts';
 
 /** The UI texts in both languages, composed from one file per namespace (page/feature). */
 const messages = {
@@ -47,7 +48,8 @@ const messages = {
   verbPractice,
   particlePractice,
   mockTest,
-  listening
+  listening,
+  guides
 } satisfies TranslationTree<Bilingual>;
 
 /** The UI texts of one language, as next-intl reads them. */

@@ -147,6 +147,17 @@ function alphabetLabels(segments: string[], t: TranslateFn): string[] {
   return labels;
 }
 
+/** `/guides/verb-forms` -> `Cẩm nang / Các thể của động từ`, like the breadcrumb of that page. */
+function guideLabels(segments: string[], t: TranslateFn): string[] {
+  const labels = [t('guides.title')];
+
+  if (segments[1] === 'verb-forms') {
+    labels.push(t('guides.verbForms.title'));
+  }
+
+  return labels;
+}
+
 function practiceLabels(segments: string[], t: TranslateFn): string[] {
   const [, kind, form] = segments;
 
@@ -232,6 +243,8 @@ export function pageTitleFromPath(path: string, t: TranslateFn): string {
     labels = alphabetLabels(segments, t);
   } else if (first === 'practice') {
     labels = practiceLabels(segments, t);
+  } else if (first === 'guides') {
+    labels = guideLabels(segments, t);
   } else if (first === 'listening') {
     labels = listeningLabels(segments, t);
   } else if (first === 'mock-test') {
