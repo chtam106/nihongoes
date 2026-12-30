@@ -38,7 +38,7 @@ export function N5IntroPage({ content }: N5IntroPageProps) {
 
         <Stack spacing={4}>
           {content.articles.map((article) => (
-            <ReferenceArticleView key={article.id} article={article} />
+            <ReferenceArticleView key={article.id} article={article} titleComponent="h2" />
           ))}
         </Stack>
 

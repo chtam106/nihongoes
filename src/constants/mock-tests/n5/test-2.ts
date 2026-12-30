@@ -298,7 +298,7 @@ export const n5MockTest2: MockTest<Bilingual> = {
     {
       id: 'grammar-reading',
       title: {
-        vi: 'Kiến thức ngôn ngữ (ngữ pháp) - đọc hiểu',
+        vi: 'Kiến thức ngôn ngữ (ngữ pháp) - Đọc hiểu',
         en: 'Language knowledge (grammar) and reading'
       },
       titleJa: 'げんごちしき（ぶんぽう）・どっかい',
@@ -494,7 +494,7 @@ export const n5MockTest2: MockTest<Bilingual> = {
               answer: 1,
               explanation: {
                 vi: 'その chỉ lại quán cà phê vừa nhắc đến.',
-                en: 'その points back to the café just mentioned.'
+                en: 'その points back to the cafe just mentioned.'
               }
             },
             {

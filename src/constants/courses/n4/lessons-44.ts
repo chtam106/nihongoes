@@ -507,7 +507,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       },
       explanation: {
         vi: '〜すぎます nói một việc hay một trạng thái quá mức cần thiết, nên thường mang ý không tốt.\n- Động từ: bỏ ます ({飲|の}みます → {飲|の}みすぎます).\n- Tính từ い: bỏ い ({大|おお}きい → {大|おお}きすぎます). Riêng いい thành よすぎます.\n- Tính từ な: bỏ な ({簡|かん}{単|たん}な → {簡|かん}{単|たん}すぎます).\nすぎます chia như động từ nhóm II: {飲|の}みすぎる, {飲|の}みすぎない, {飲|の}みすぎた, {飲|の}みすぎて.\nKhen "ngon quá" thì nói とても おいしいです, không dùng すぎます.',
-        en: '〜すぎます says that an action or a state goes beyond what is right, so it usually means something bad.\n- Verbs: drop ます ({飲|の}みます → {飲|の}みすぎます).\n- い-adjectives: drop い ({大|おお}きい → {大|おお}きすぎます). The exception is いい, which becomes よすぎます.\n- な-adjectives: drop な ({簡|かん}{単|たん}な → {簡|かん}{単|たん}すぎます).\nすぎます conjugates like a Group II verb: {飲|の}みすぎる, {飲|の}みすぎない, {飲|の}みすぎた, {飲|の}みすぎて.\nTo praise food as "so good", say とても おいしいです, not すぎます.'
+        en: '〜すぎます says that an action or a state goes beyond what is right, so it usually means something bad.\n- Verbs: drop ます ({飲|の}みます → {飲|の}みすぎます).\n- い-adjectives: drop い ({大|おお}きい → {大|おお}きすぎます). The exception is いい, which becomes よすぎます.\n- な-adjectives: drop な ({簡|かん}{単|たん}な → {簡|かん}{単|たん}すぎます).\nすぎます conjugates like a Group 2 verb: {飲|の}みすぎる, {飲|の}みすぎない, {飲|の}みすぎた, {飲|の}みすぎて.\nTo praise food as "so good", say とても おいしいです, not すぎます.'
       },
 
       examples: [

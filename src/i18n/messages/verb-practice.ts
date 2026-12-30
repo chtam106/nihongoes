@@ -39,10 +39,6 @@ export const verbPractice = {
     vi: 'Dễ nhất: bỏ ます, thêm る.',
     en: 'The easy one: drop ます and add る.'
   },
-  guideGroup3DictionaryRule: {
-    vi: 'します → する. Riêng 来ます phải đổi cách đọc: きます → くる (持って来ます → もってくる).',
-    en: 'します → する. 来ます changes its reading: きます → くる (持って来ます → もってくる).'
-  },
   chooseDictionary: {
     vi: 'Thể nguyên dạng của động từ này là gì?',
     en: 'What is the dictionary form of this verb?'
@@ -66,10 +62,6 @@ export const verbPractice = {
   guideGroup1TeRule: {
     vi: 'Chỉ nhìn đúng một âm ngay trước ます (い, ち, り, み...) rồi thay theo bảng:',
     en: 'Look at just the one sound right before ます (い, ち, り, み...) and replace it using this chart:'
-  },
-  guideGroup1TeException: {
-    vi: 'Ngoại lệ duy nhất: 行きます → 行って (không phải 行いて).',
-    en: 'The only exception: 行きます → 行って (not 行いて).'
   },
   guideGroup1NaiRule: {
     vi: 'Đổi âm trước ます từ hàng い sang hàng あ (cùng cột), bỏ ます rồi thêm ない:',
@@ -106,26 +98,6 @@ export const verbPractice = {
   guideGroup3Title: {
     vi: 'Nhóm 3 · Bất quy tắc',
     en: 'Group 3 · Irregular'
-  },
-  guideGroup3TeIdentify: {
-    vi: 'Chỉ có します, 来ます（きます）, các từ có đuôi 来ます như 持って来ます, 連れて来ます và các từ dạng “danh từ + します” như 勉強します, 電話します.',
-    en: 'Only します, 来ます（きます）, words ending in 来ます such as 持って来ます and 連れて来ます, and “noun + します” verbs such as 勉強します and 電話します.'
-  },
-  guideGroup3Identify: {
-    vi: 'Chỉ có します, 来ます（きます）, các từ có đuôi 来ます như 持って来ます, 連れて来ます và các từ dạng “danh từ + します” như 勉強します, 電話します. Cẩn thận: 12 động từ sau có đuôi します nhưng là nhóm 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Các động từ đuôi します khác từ bài 1 đến bài 28 đều là nhóm 3.',
-    en: 'Only します, 来ます（きます）, words ending in 来ます such as 持って来ます and 連れて来ます, and “noun + します” verbs such as 勉強します and 電話します. Careful: these 12 verbs end in します but are Group 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Every other します verb in lessons 1 to 28 is Group 3.'
-  },
-  guideGroup3TeRule: {
-    vi: 'Giống nhóm 2: bỏ ます, thêm て.',
-    en: 'Same as Group 2: drop ます and add て.'
-  },
-  guideGroup3NaiRule: {
-    vi: 'します: bỏ ます, thêm ない. Riêng 来ます phải đổi cách đọc: きます → こない (持って来ます → もってこない).',
-    en: 'します: drop ます and add ない. 来ます is the odd one: the reading changes, きます → こない (持って来ます → もってこない).'
-  },
-  questionProgress: {
-    vi: 'Câu {current} / {total}',
-    en: 'Question {current} / {total}'
   },
   chooseTe: {
     vi: 'Thể て của động từ này là gì?',

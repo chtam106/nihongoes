@@ -140,3 +140,40 @@ describe('every choice-mode question is answerable', () => {
     }
   }
 });
+
+describe('answer options', () => {
+  const modes: ExerciseMode[] = ['character', 'kana-romaji', 'script-pair'];
+  const scripts: ExerciseScript[] = ['hiragana', 'katakana', 'all'];
+  const scopes = [
+    'row-10',
+    'row-9',
+    'row-7',
+    'yoon-row-0',
+    'handakuten',
+    'dakuten',
+    'all'
+  ] as const;
+
+  it.each(modes)('has four options with four readings in every scope (%s)', (mode) => {
+    for (const script of scripts) {
+      for (const scope of scopes) {
+        for (const question of drawAll(script, mode, scope)) {
+          expect(new Set(question.optionItems.map((item) => item.romaji)).size).toBe(4);
+          expect(question.optionItems).toHaveLength(4);
+        }
+      }
+    }
+  });
+
+  it('fills a short row from its own group but only asks the picked row', () => {
+    const seion = drawAll('hiragana', 'character', 'seion').map((q) => q.correctItem.char);
+    const questions = drawAll('hiragana', 'character', 'row-9');
+
+    expect(questions.map((question) => question.correctItem.char).sort()).toEqual(['わ', 'を']);
+    for (const question of questions) {
+      const chars = question.optionItems.map((item) => item.char);
+      expect(chars).toEqual(expect.arrayContaining(['わ', 'を']));
+      expect(chars.every((char) => seion.includes(char))).toBe(true);
+    }
+  });
+});

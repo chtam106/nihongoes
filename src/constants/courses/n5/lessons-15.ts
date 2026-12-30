@@ -960,7 +960,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
           distractors: ['を', 'で', 'が'],
           meaning: {
             vi: 'Tôi vào quán cà phê.',
-            en: 'I go into the café.'
+            en: 'I go into the cafe.'
           }
         },
         {
@@ -997,7 +997,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
           ja: '{喫|きっ}{茶|さ}{店|てん}に{入|はい}ります。',
           meaning: {
             vi: 'Tôi vào quán cà phê.',
-            en: 'I go into the café.'
+            en: 'I go into the cafe.'
           }
         },
         {

@@ -4,6 +4,7 @@ import {
   addToReview,
   applyGrade,
   dayNumber,
+  sanitizeReviewCard,
   dueCardIds,
   EMPTY_REVIEW_STORE,
   gradeCard,
@@ -1348,5 +1349,21 @@ describe('addToReview on a later day', () => {
     });
     expect(dueCardIds(saved, TODAY)).toEqual([]);
     expect(missedCardIdsDueOn(saved, TODAY + 5)).toEqual([]);
+  });
+});
+
+describe('sanitizeReviewCard', () => {
+  it('brings back a damaged day far ahead, which would hide the card or freeze the pools', () => {
+    const today = dayNumber();
+    const card = sanitizeReviewCard({
+      due: 300_000_000,
+      interval: 8,
+      ease: 2.5,
+      reps: 2,
+      lapses: 0,
+      last: today
+    });
+
+    expect(card?.due).toBe(today + 3650);
   });
 });

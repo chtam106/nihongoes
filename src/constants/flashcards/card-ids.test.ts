@@ -1,3 +1,4 @@
+import { getAllCourseLessons } from '@/constants/courses/index.ts';
 import { describe, expect, it } from 'vitest';
 import {
   isOldCardId,
@@ -16,8 +17,8 @@ import legacyGrammarSentences from '@/constants/flashcards/legacy-grammar-senten
 import legacyVocabWords from '@/constants/flashcards/legacy-vocab-words.json';
 import { sanitizeReviewStore, type ReviewCard } from '@/constants/flashcards/srs.ts';
 
-const wordIds = allFlashcards().map((card) => card.id);
-const grammarIds = grammarCardIdsByPoint().flat();
+const wordIds = allFlashcards(getAllCourseLessons('vi')).map((card) => card.id);
+const grammarIds = grammarCardIdsByPoint(getAllCourseLessons('vi')).flat();
 const ids = new Set([...wordIds, ...grammarIds]);
 
 const card = (last: number): ReviewCard => ({

@@ -769,8 +769,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vẫn còn (まだ)',
-        en: 'Still (まだ)'
+        vi: 'Vẫn còn',
+        en: 'Still'
       },
       explanation: {
         vi: 'まだ + câu khẳng định (thường là V-て います, V-て あります) nghĩa là "vẫn", "vẫn còn": việc hay trạng thái đó vẫn đang tiếp diễn. Cách dùng này khác với いいえ、まだです (bài 7), nghĩa là "chưa". {起|お}きて います nghĩa là "đang thức".',
@@ -865,8 +865,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Kể vài ví dụ (とか)',
-        en: 'Giving a few examples (とか)'
+        vi: 'Kể vài ví dụ',
+        en: 'Giving a few examples'
       },
       explanation: {
         vi: 'とか kể vài ví dụ trong số nhiều thứ, giống や (bài 10). とか hay dùng khi nói chuyện hơn, và đứng được cả sau danh từ cuối cùng, còn や thì không: テニスや サッカー, nhưng テニスとか サッカーとか. Trợ từ が, を đứng sau とか cuối cùng, を hay được bỏ khi nói chuyện.',

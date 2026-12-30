@@ -28,22 +28,35 @@ type CounterReadings = readonly [
   string
 ];
 
+/** `questionLabel`: what the question word asks when it is not a plain "how many". */
 function counterRows(
   readings: CounterReadings,
   question: string,
-  example?: ReferenceTableCell<Bilingual>
+  example?: ReferenceTableCell<Bilingual>,
+  questionLabel?: Bilingual
 ): ReferenceTableCell<Bilingual>[][] {
   const rows: ReferenceTableCell<Bilingual>[][] = [];
 
   if (example) {
-    rows.push([{ label: 'ex.' }, example]);
+    rows.push([
+      {
+        label: {
+          vi: 'Ví dụ',
+          en: 'Example'
+        }
+      },
+      example
+    ]);
   }
 
   for (let i = 0; i < 10; i++) {
     rows.push([{ label: String(i + 1) }, { ja: readings[i] }]);
   }
 
-  rows.push([{ labelKey: 'referenceTableHowMany' }, { ja: question }]);
+  rows.push([
+    questionLabel ? { label: questionLabel } : { labelKey: 'referenceTableHowMany' },
+    { ja: question }
+  ]);
 
   return rows;
 }
@@ -53,14 +66,15 @@ function counterSection(
   title: ReferenceTableSection<Bilingual>['title'],
   readings: CounterReadings,
   question: string,
-  example?: ReferenceTableCell<Bilingual>
+  example?: ReferenceTableCell<Bilingual>,
+  questionLabel?: Bilingual
 ): ReferenceTableSection<Bilingual> {
   return {
     id,
     title,
     columns: COUNTER_COLS,
     rowLabelColumn: true,
-    rows: counterRows(readings, question, example)
+    rows: counterRows(readings, question, example, questionLabel)
   };
 }
 
@@ -659,12 +673,12 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
         en: 'Number'
       },
       {
-        vi: 'Giờ (~時間)',
-        en: 'Hours (~時間)'
+        vi: 'Giờ (〜時間)',
+        en: 'Hours (〜時間)'
       },
       {
-        vi: 'Phút (~分)',
-        en: 'Minutes (~分)'
+        vi: 'Phút (〜分)',
+        en: 'Minutes (〜分)'
       }
     ],
     rowLabelColumn: true,
@@ -694,20 +708,20 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
         en: 'Number'
       },
       {
-        vi: 'Ngày (~日)',
-        en: 'Days (~日)'
+        vi: 'Ngày (〜日)',
+        en: 'Days (〜日)'
       },
       {
-        vi: 'Tuần (~週間)',
-        en: 'Weeks (~週間)'
+        vi: 'Tuần (〜週間)',
+        en: 'Weeks (〜週間)'
       },
       {
-        vi: 'Tháng (~か月)',
-        en: 'Months (~か月)'
+        vi: 'Tháng (〜か月)',
+        en: 'Months (〜か月)'
       },
       {
-        vi: 'Năm (~年)',
-        en: 'Years (~年)'
+        vi: 'Năm (〜年)',
+        en: 'Years (〜年)'
       }
     ],
     rowLabelColumn: true,
@@ -868,6 +882,10 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
     {
       ja: '一{番|ばん}',
       speech: 'いちばん'
+    },
+    {
+      vi: 'Số mấy?',
+      en: 'What number?'
     }
   ),
   counterSection(
@@ -940,6 +958,10 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
     {
       ja: '一{歳|さい}',
       speech: 'いっさい'
+    },
+    {
+      vi: 'Mấy tuổi?',
+      en: 'How old?'
     }
   ),
   counterSection(
@@ -1108,6 +1130,10 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
     {
       ja: '一{階|かい}',
       speech: 'いっかい'
+    },
+    {
+      vi: 'Tầng mấy?',
+      en: 'Which floor?'
     }
   ),
   counterSection(
@@ -1154,7 +1180,7 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
     ],
     'なんばい',
     {
-      ja: '一{杯|はい}',
+      ja: '一{杯|ぱい}',
       speech: 'いっぱい'
     }
   ),
@@ -1178,7 +1204,7 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
     ],
     'なんびき',
     {
-      ja: '一{匹|ひき}',
+      ja: '一{匹|ぴき}',
       speech: 'いっぴき'
     }
   )

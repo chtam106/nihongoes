@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { createVerbPracticeGroups, displayVerbChoice, displayVerbForm } from './verbs.ts';
+import {
+  createVerbPracticeGroups,
+  createVerbQuestion,
+  displayVerbChoice,
+  displayVerbForm
+} from './verbs.ts';
 
 const verbs = createVerbPracticeGroups('vi').flatMap((group) => group.verbs);
 
@@ -8,6 +13,22 @@ function shown(dictionary: string, form: string) {
   if (!verb) throw new Error(`no verb ${dictionary}`);
   return displayVerbForm(verb, form);
 }
+
+describe('createVerbQuestion', () => {
+  it('never offers a lone kana as a dictionary form', () => {
+    for (const group of createVerbPracticeGroups('vi')) {
+      for (const verb of group.verbs) {
+        // The choices are drawn at random: enough draws to meet every trap.
+        for (let draw = 0; draw < 30; draw += 1) {
+          const { options } = createVerbQuestion(verb, 'dictionary', group.id);
+
+          expect(options).toHaveLength(4);
+          expect(options.filter(({ label }) => label.length < 2)).toEqual([]);
+        }
+      }
+    }
+  });
+});
 
 describe('displayVerbForm', () => {
   it('gives each kanji its own furigana', () => {

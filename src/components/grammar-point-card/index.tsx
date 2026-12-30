@@ -13,6 +13,7 @@ import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
 import { GrammarFormTables } from '@/components/grammar-form-table';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
+import { hasJapanese } from '@/utils/japanese-text.tsx';
 import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-pattern.ts';
 import { ExampleBlock } from '@/components/example-block';
 import { SpeakableSurface } from '@/components/speakable-surface';
@@ -249,7 +250,8 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
                 keepSpaces
                 component="span"
                 variant="inherit"
-                lang="ja"
+                // A few patterns are only a name in the language of the page: `Particle omission`.
+                lang={hasJapanese(patternText) ? 'ja' : undefined}
                 sx={{
                   font: 'inherit',
                   letterSpacing: 'inherit',

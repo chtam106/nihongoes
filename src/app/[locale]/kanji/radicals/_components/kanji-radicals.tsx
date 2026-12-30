@@ -1,5 +1,6 @@
 'use client';
 
+import { RubyProse } from '@/components/ruby-prose';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import {
   memo,
@@ -199,11 +200,12 @@ function radicalMatches(
   kanji: readonly string[],
   query: string
 ): boolean {
-  if (/^\d+$/.test(query)) {
-    return position === Number(query);
-  }
-
+  // Folded first: a Japanese keyboard types the number in full-width digits (`０８５`).
   const needle = searchKey(query);
+
+  if (/^\d+$/.test(needle)) {
+    return position === Number(needle);
+  }
 
   return (
     kanji.includes(query) ||
@@ -362,7 +364,7 @@ function KanjiRadicalsPage({ kanji, kanjiGlosses, defaults }: KanjiRadicalsPageP
             <Box>
               <Heading component="h1">{t('kanji.radicalsTitle')}</Heading>
               <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-                {t('kanji.radicalsIntro')}
+                <RubyProse text={t('kanji.radicalsIntro')} />
               </Typography>
             </Box>
 

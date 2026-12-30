@@ -186,8 +186,9 @@ function speakWithBrowser(text: string, onEnd?: () => void, rate = 1): void {
   window.speechSynthesis.speak(utterance);
 }
 
-export function cancelSpeech(): void {
-  takeOverSpeech(null);
+/** Silences everything; `onInterrupt` keeps the turn to speak (a dialogue in a pause it jumped to). */
+export function cancelSpeech(onInterrupt: (() => void) | null = null): void {
+  takeOverSpeech(onInterrupt);
   stopAllAudio();
 }
 

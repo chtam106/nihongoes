@@ -156,7 +156,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'vào (喫茶店に～: vào quán cà phê)',
-        en: 'to enter, to go into (喫茶店に～: go into a café)'
+        en: 'to enter, to go into (喫茶店に～: go into a cafe)'
       }
     },
     {
@@ -164,7 +164,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ra, ra khỏi (喫茶店を～: ra khỏi quán cà phê)',
-        en: 'to leave, to go out of (喫茶店を～: leave a café)'
+        en: 'to leave, to go out of (喫茶店を～: leave a cafe)'
       }
     },
     {

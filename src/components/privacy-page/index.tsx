@@ -37,7 +37,10 @@ export async function PrivacyPage({ locale }: PrivacyPageProps) {
         {SECTIONS.map((id) => (
           <Stack key={id} spacing={1} component="section">
             <Heading component="h2">{t(`${id}.title`)}</Heading>
-            <Typography variant="body1">{t(`${id}.body`)}</Typography>
+            {/* The address in it has no space to break at on a narrow phone. */}
+            <Typography variant="body1" sx={{ overflowWrap: 'anywhere' }}>
+              {t(`${id}.body`)}
+            </Typography>
           </Stack>
         ))}
       </Stack>

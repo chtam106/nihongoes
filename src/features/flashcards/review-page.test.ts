@@ -1,9 +1,10 @@
+import { getAllCourseLessons } from '@/constants/courses/index.ts';
 import { describe, expect, it } from 'vitest';
 import { createFlashcardResolver } from '@/constants/flashcards/catalog.ts';
 import type { FlashcardCollection } from '@/constants/flashcards/collections.ts';
 import { unresolvedCardIds } from '@/features/flashcards/review-page.tsx';
 
-const resolveCards = createFlashcardResolver([]);
+const resolveCards = createFlashcardResolver([], getAllCourseLessons('vi'));
 
 describe('unresolvedCardIds', () => {
   it('keeps course words and phrases saved in a collection', () => {

@@ -359,7 +359,7 @@ const usageB: UsageLine<Bilingual>[][] = [
       ja: '{疲|つか}れましたね。あの{喫|きっ}{茶|さ}{店|てん}に__{入|はい}りません__か？',
       meaning: b(
         'Mệt quá nhỉ. Mình vào quán cà phê kia nhé?',
-        "I'm tired, aren't you? Shall we go into that café?"
+        "I'm tired, aren't you? Shall we go into that cafe?"
       )
     },
     {
@@ -460,7 +460,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     choices: ['止めました', '歩きました', '立ちました'],
     answer: '止めました',
     word: w('{止|と}めました', 'đã dừng, đã đỗ', 'stopped, parked'),
-    why: b('Tôi đỗ xe gần quán cà phê.', 'I parked the car near a café.')
+    why: b('Tôi đỗ xe gần quán cà phê.', 'I parked the car near a cafe.')
   },
   {
     ja: '{椅|い}{子|す}がありませんから、みんな（　　）。',

@@ -1,6 +1,7 @@
 'use client';
 
 import { Box, Typography } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import type { ChouonExample } from '@/constants/alphabet-charts.ts';
 import { AlphabetPageLinks } from '@/components/alphabet-page-links';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
@@ -122,7 +123,7 @@ export function AlphabetChartPage({
           }
         }}
       >
-        {description}
+        <RubyProse text={description} />
       </Typography>
 
       <Box
@@ -137,28 +138,30 @@ export function AlphabetChartPage({
       >
         <ChartBlock heading={sectionLabels.seion}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {t('chart.seionIntro', { n: script === 'hiragana' ? 'ん' : 'ン' })}
+            <RubyProse text={t('chart.seionIntro', { n: script === 'hiragana' ? 'ん' : 'ン' })} />
           </Typography>
           <GojuonGrid rows={seionRows} headers={VOWEL_HEADERS} renderCell={renderKanaCell} />
         </ChartBlock>
 
         <ChartBlock heading={sectionLabels.voiced}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {getVoicedDescription(t, chartRows)}
+            <RubyProse text={getVoicedDescription(t, chartRows)} />
           </Typography>
           <GojuonGrid rows={voicedRows} headers={VOWEL_HEADERS} renderCell={renderKanaCell} />
         </ChartBlock>
 
         <ChartBlock heading={sectionLabels.yoon}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {getYoonDescription(t, yoonChartRows)}
+            <RubyProse text={getYoonDescription(t, yoonChartRows)} />
           </Typography>
           <GojuonGrid rows={yoonRows} headers={YOON_HEADERS} renderCell={renderKanaCell} />
         </ChartBlock>
 
         <ChartBlock heading={t('chart.chouon')}>
           <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
-            {t(script === 'hiragana' ? 'chart.chouonHiragana' : 'chart.chouonKatakana')}
+            <RubyProse
+              text={t(script === 'hiragana' ? 'chart.chouonHiragana' : 'chart.chouonKatakana')}
+            />
           </Typography>
           <Box
             sx={{

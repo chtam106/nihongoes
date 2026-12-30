@@ -46,7 +46,7 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Anh để dành tới một nửa luôn sao?',
+            vi: 'Anh/Chị để dành tới một nửa cơ ạ?',
             en: "You're saving as much as half?"
           },
           ja: '{半|はん}{分|ぶん}も{貯|ちょ}{金|きん}するんですか？'

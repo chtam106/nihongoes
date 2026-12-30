@@ -72,6 +72,12 @@ export const n5VerbGroup1Masu: VerbMasuRow[] = [
     context: 'ビザが〜'
   },
   {
+    surface: 'いらっしゃいます',
+    reading: 'いらっしゃい',
+    te: 'いらっしゃって',
+    dict: 'いらっしゃる'
+  },
+  {
     surface: '動きます',
     reading: 'うごき',
     te: 'うごいて',
@@ -225,6 +231,12 @@ export const n5VerbGroup1Masu: VerbMasuRow[] = [
     dict: 'けす'
   },
   {
+    surface: '探します',
+    reading: 'さがし',
+    te: 'さがして',
+    dict: 'さがす'
+  },
+  {
     surface: '触ります',
     reading: 'さわり',
     te: 'さわって',
@@ -267,6 +279,12 @@ export const n5VerbGroup1Masu: VerbMasuRow[] = [
     reading: 'たち',
     te: 'たって',
     dict: 'たつ'
+  },
+  {
+    surface: '違います',
+    reading: 'ちがい',
+    te: 'ちがって',
+    dict: 'ちがう'
   },
   {
     surface: '使います',
@@ -646,6 +664,16 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     lesson: 20
   },
   {
+    naiStem: 'いらっしゃら',
+    nai: 'ない',
+    ta: 'いらっしゃった',
+    meaning: {
+      vi: 'có, ở, đi, đến (kính ngữ của います / 行きます / 来ます)',
+      en: 'be, go, come (respectful form of います / 行きます / 来ます)'
+    },
+    lesson: 15
+  },
+  {
     naiStem: 'うごか',
     nai: 'ない',
     ta: 'うごいた',
@@ -896,6 +924,16 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     lesson: 14
   },
   {
+    naiStem: 'さがさ',
+    nai: 'ない',
+    ta: 'さがした',
+    meaning: {
+      vi: 'tìm (đồ, người, nhà, ...)',
+      en: 'look for (a thing, a person, a home, ...)'
+    },
+    lesson: 22
+  },
+  {
     naiStem: 'さわら',
     nai: 'ない',
     ta: 'さわった',
@@ -964,6 +1002,16 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
       en: 'stand'
     },
     lesson: 14
+  },
+  {
+    naiStem: 'ちがわ',
+    nai: 'ない',
+    ta: 'ちがった',
+    meaning: {
+      vi: 'không phải, sai rồi',
+      en: 'not be right, be wrong'
+    },
+    lesson: 2
   },
   {
     naiStem: 'つかわ',
@@ -1440,6 +1488,13 @@ export const n5VerbGroup2Masu: VerbMasuRow[] = [
     dict: 'いれる'
   },
   {
+    surface: 'いれます',
+    reading: 'いれ',
+    te: 'いれて',
+    dict: 'いれる',
+    context: 'コーヒーを〜'
+  },
+  {
     surface: '生まれます',
     reading: 'うまれ',
     te: 'うまれて',
@@ -1753,6 +1808,16 @@ export const n5VerbGroup2Nai: VerbNaiRow<Bilingual>[] = [
     lesson: 16
   },
   {
+    naiStem: 'いれ',
+    nai: 'ない',
+    ta: 'いれた',
+    meaning: {
+      vi: 'pha [cà phê]',
+      en: 'make [coffee]'
+    },
+    lesson: 24
+  },
+  {
     naiStem: 'うまれ',
     nai: 'ない',
     ta: 'うまれた',
@@ -1950,7 +2015,7 @@ export const n5VerbGroup2Nai: VerbNaiRow<Bilingual>[] = [
       vi: 'đủ',
       en: 'be enough'
     },
-    lesson: 25
+    lesson: 21
   },
   {
     naiStem: 'つかれ',
@@ -2144,6 +2209,12 @@ export const n5VerbGroup3Masu: VerbMasuRow[] = [
     dict: 'かいものする'
   },
   {
+    surface: '確認します',
+    reading: 'かくにんし',
+    te: 'かくにんして',
+    dict: 'かくにんする'
+  },
+  {
     surface: '来ます',
     reading: 'き',
     te: 'きて',
@@ -2166,6 +2237,12 @@ export const n5VerbGroup3Masu: VerbMasuRow[] = [
     reading: 'けんきゅうし',
     te: 'けんきゅうして',
     dict: 'けんきゅうする'
+  },
+  {
+    surface: '故障します',
+    reading: 'こしょうし',
+    te: 'こしょうして',
+    dict: 'こしょうする'
   },
   {
     surface: 'コピーします',
@@ -2212,6 +2289,12 @@ export const n5VerbGroup3Masu: VerbMasuRow[] = [
     dict: 'しゅっちょうする'
   },
   {
+    surface: '準備します',
+    reading: 'じゅんびし',
+    te: 'じゅんびして',
+    dict: 'じゅんびする'
+  },
+  {
     surface: '紹介します',
     reading: 'しょうかいし',
     te: 'しょうかいして',
@@ -2254,10 +2337,22 @@ export const n5VerbGroup3Masu: VerbMasuRow[] = [
     dict: 'つれてくる'
   },
   {
+    surface: '転勤します',
+    reading: 'てんきんし',
+    te: 'てんきんして',
+    dict: 'てんきんする'
+  },
+  {
     surface: '電話します',
     reading: 'でんわし',
     te: 'でんわして',
     dict: 'でんわする'
+  },
+  {
+    surface: '引っ越しします',
+    reading: 'ひっこしし',
+    te: 'ひっこしして',
+    dict: 'ひっこしする'
   },
   {
     surface: '勉強します',
@@ -2317,6 +2412,16 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
     lesson: 13
   },
   {
+    naiStem: 'かくにんし',
+    nai: 'ない',
+    ta: 'かくにんした',
+    meaning: {
+      vi: 'xác nhận, kiểm tra lại',
+      en: 'confirm, double-check'
+    },
+    lesson: 16
+  },
+  {
     naiStem: 'こ',
     nai: 'ない',
     ta: 'きた',
@@ -2355,6 +2460,16 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
       en: 'do research'
     },
     lesson: 15
+  },
+  {
+    naiStem: 'こしょうし',
+    nai: 'ない',
+    ta: 'こしょうした',
+    meaning: {
+      vi: 'bị hỏng, trục trặc (máy móc)',
+      en: 'break down, malfunction (of a machine)'
+    },
+    lesson: 23
   },
   {
     naiStem: 'コピーし',
@@ -2427,6 +2542,16 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
     lesson: 17
   },
   {
+    naiStem: 'じゅんびし',
+    nai: 'ない',
+    ta: 'じゅんびした',
+    meaning: {
+      vi: 'chuẩn bị',
+      en: 'prepare, get ready'
+    },
+    lesson: 24
+  },
+  {
     naiStem: 'しょうかいし',
     nai: 'ない',
     ta: 'しょうかいした',
@@ -2497,6 +2622,16 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
     lesson: 24
   },
   {
+    naiStem: 'てんきんし',
+    nai: 'ない',
+    ta: 'てんきんした',
+    meaning: {
+      vi: 'chuyển công tác (theo lệnh công ty)',
+      en: 'be transferred (to another office, by the company)'
+    },
+    lesson: 25
+  },
+  {
     naiStem: 'でんわし',
     nai: 'ない',
     ta: 'でんわした',
@@ -2505,6 +2640,16 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
       en: 'call, phone [someone]'
     },
     lesson: 16
+  },
+  {
+    naiStem: 'ひっこしし',
+    nai: 'ない',
+    ta: 'ひっこしした',
+    meaning: {
+      vi: 'chuyển nhà',
+      en: 'move (to a new home)'
+    },
+    lesson: 23
   },
   {
     naiStem: 'べんきょうし',

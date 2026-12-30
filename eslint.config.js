@@ -17,7 +17,9 @@ export default defineConfig([
     'next-env.d.ts',
     'tmp',
     'pdf',
-    'coverage'
+    'coverage',
+    // Working files of the learner agents, not in Git.
+    '.learners'
   ]),
   js.configs.recommended,
   ...tseslint.configs.recommended,

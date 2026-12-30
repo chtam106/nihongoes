@@ -54,6 +54,8 @@ export function useExerciseScope(
   );
 
   const showRowRangeControls = rowScopeOptions.length > 1;
+  // A scope of one row (Maru) locks both pickers on that row.
+  const onlyRowValue = showRowRangeControls ? '' : (rowScopeOptions[0]?.value ?? '');
 
   const effectiveRowFrom = useMemo((): ExerciseRowScope | '' => {
     if (!rowFrom || !isValidRowScope(rowFrom, rowScopeOptions)) {
@@ -71,7 +73,7 @@ export function useExerciseScope(
     return rowTo;
   }, [rowTo, rowScopeOptions]);
 
-  const rowFromSelectValue = effectiveRowFrom || (showRowRangeControls ? ALL_ROWS_VALUE : '');
+  const rowFromSelectValue = effectiveRowFrom || onlyRowValue || ALL_ROWS_VALUE;
   const rowFromIndex = rowScopeOptions.findIndex((option) => option.value === effectiveRowFrom);
 
   // From is freely selectable across every row; the To picker is what adapts to
@@ -104,7 +106,7 @@ export function useExerciseScope(
 
   const rowToSelectValue = (() => {
     if (!showRowRangeControls) {
-      return effectiveRowTo || '';
+      return onlyRowValue;
     }
 
     if (!effectiveRowFrom) {

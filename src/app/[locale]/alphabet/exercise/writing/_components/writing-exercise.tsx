@@ -46,17 +46,35 @@ import { useWritingExercisePreferences } from '@/features/alphabet/exercise/use-
 import { StrokeOrderDialog } from '@/components/stroke-order-dialog';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
-function drawCanvasGuides(ctx: CanvasRenderingContext2D, width: number, height: number) {
-  ctx.clearRect(0, 0, width, height);
-  ctx.fillStyle = '#ffffff';
-  ctx.fillRect(0, 0, width, height);
-}
+const PEN_WIDTH = 10;
+const PEN_COLOR = '#101828';
 
-function configurePen(ctx: CanvasRenderingContext2D) {
+/** A pen position as a fraction of the canvas width, so a stroke can be redrawn at any size. */
+type StrokePoint = { x: number; y: number };
+
+/** Draw a stroke, or the part of one given; a single point (a tap) is a dot. */
+function drawStroke(ctx: CanvasRenderingContext2D, points: StrokePoint[], width: number) {
+  const [first, ...rest] = points;
+  if (!first) {
+    return;
+  }
+
+  ctx.beginPath();
+
+  if (rest.length === 0) {
+    ctx.arc(first.x * width, first.y * width, PEN_WIDTH / 2, 0, Math.PI * 2);
+    ctx.fillStyle = PEN_COLOR;
+    ctx.fill();
+    return;
+  }
+
   ctx.lineCap = 'round';
   ctx.lineJoin = 'round';
-  ctx.lineWidth = 10;
-  ctx.strokeStyle = '#101828';
+  ctx.lineWidth = PEN_WIDTH;
+  ctx.strokeStyle = PEN_COLOR;
+  ctx.moveTo(first.x * width, first.y * width);
+  rest.forEach((point) => ctx.lineTo(point.x * width, point.y * width));
+  ctx.stroke();
 }
 
 /**
@@ -108,8 +126,9 @@ type WritingCanvasProps = {
 function WritingCanvas({ ariaLabel, clearLabel, undoLabel }: WritingCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const isDrawingRef = useRef(false);
-  const historyRef = useRef<ImageData[]>([]);
+  const strokesRef = useRef<StrokePoint[][]>([]);
 
+  /** Fit the canvas to its size on screen and draw every stroke again. */
   const redrawCanvas = useCallback(() => {
     const canvas = canvasRef.current;
     if (!canvas) {
@@ -129,21 +148,20 @@ function WritingCanvas({ ariaLabel, clearLabel, undoLabel }: WritingCanvasProps)
     }
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    drawCanvasGuides(ctx, width, height);
-    configurePen(ctx);
-
-    historyRef.current = [];
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, width, height);
+    strokesRef.current.forEach((stroke) => drawStroke(ctx, stroke, width));
   }, []);
 
   const undoStroke = useCallback(() => {
-    const ctx = canvasRef.current?.getContext('2d');
-    const snapshot = historyRef.current.pop();
-    if (!ctx || !snapshot) {
-      return;
-    }
+    strokesRef.current.pop();
+    redrawCanvas();
+  }, [redrawCanvas]);
 
-    ctx.putImageData(snapshot, 0, 0);
-  }, []);
+  const clearStrokes = useCallback(() => {
+    strokesRef.current = [];
+    redrawCanvas();
+  }, [redrawCanvas]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -163,47 +181,33 @@ function WritingCanvas({ ariaLabel, clearLabel, undoLabel }: WritingCanvasProps)
     };
   }, [redrawCanvas]);
 
-  const getContext = useCallback(() => {
+  /** Add the pen position to the stroke being written and draw only the new part. */
+  const addPoint = useCallback((event: PointerEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current;
-    return canvas?.getContext('2d');
-  }, []);
-
-  const getPoint = useCallback((event: PointerEvent<HTMLCanvasElement>) => {
-    const canvas = canvasRef.current;
-    if (!canvas) {
-      return null;
+    const ctx = canvas?.getContext('2d');
+    const stroke = strokesRef.current.at(-1);
+    if (!canvas || !ctx || !stroke) {
+      return;
     }
 
     const rect = canvas.getBoundingClientRect();
-    return {
-      x: event.clientX - rect.left,
-      y: event.clientY - rect.top
-    };
+    const width = Math.max(1, rect.width);
+    stroke.push({
+      x: (event.clientX - rect.left) / width,
+      y: (event.clientY - rect.top) / width
+    });
+    drawStroke(ctx, stroke.slice(-2), width);
   }, []);
 
   const handlePointerDown = useCallback(
     (event: PointerEvent<HTMLCanvasElement>) => {
-      const canvas = canvasRef.current;
-      const ctx = getContext();
-      const point = getPoint(event);
-
-      if (!canvas || !ctx || !point) {
-        return;
-      }
-
       event.preventDefault();
-
-      historyRef.current.push(ctx.getImageData(0, 0, canvas.width, canvas.height));
-      if (historyRef.current.length > 50) {
-        historyRef.current.shift();
-      }
-
-      canvas.setPointerCapture(event.pointerId);
+      event.currentTarget.setPointerCapture(event.pointerId);
       isDrawingRef.current = true;
-      ctx.beginPath();
-      ctx.moveTo(point.x, point.y);
+      strokesRef.current.push([]);
+      addPoint(event);
     },
-    [getContext, getPoint]
+    [addPoint]
   );
 
   const handlePointerMove = useCallback(
@@ -212,36 +216,18 @@ function WritingCanvas({ ariaLabel, clearLabel, undoLabel }: WritingCanvasProps)
         return;
       }
 
-      const ctx = getContext();
-      const point = getPoint(event);
-
-      if (!ctx || !point) {
-        return;
-      }
-
       event.preventDefault();
-      ctx.lineTo(point.x, point.y);
-      ctx.stroke();
+      addPoint(event);
     },
-    [getContext, getPoint]
+    [addPoint]
   );
 
   const handlePointerUp = useCallback(() => {
-    if (!isDrawingRef.current) {
-      return;
-    }
-
-    const ctx = getContext();
-    if (!ctx) {
-      return;
-    }
-
     isDrawingRef.current = false;
-    ctx.closePath();
-  }, [getContext]);
+  }, []);
 
   const undoTap = useTapAction(undoStroke);
-  const clearTap = useTapAction(redrawCanvas);
+  const clearTap = useTapAction(clearStrokes);
 
   return (
     <Box
@@ -332,7 +318,7 @@ function KanaSample({ cell, onSelect }: KanaSampleProps) {
       <Box
         role="button"
         tabIndex={0}
-        aria-label={t('exercise.strokeOrderTitle')}
+        aria-label={t('exercise.strokeOrderOf', { char: cell.char })}
         onClick={() => onSelect(cell)}
         onKeyDown={(event) => {
           if (event.key === 'Enter' || event.key === ' ') {
@@ -445,7 +431,7 @@ function RomajiPromptPractice({ script, rowIndex }: RomajiPromptPracticeProps) {
             component="p"
             role="button"
             tabIndex={0}
-            aria-label={t('exercise.strokeOrderTitle')}
+            aria-label={t('exercise.strokeOrderOf', { char: cell.romaji })}
             onClick={() => setStrokeOpen(true)}
             onKeyDown={(event) => {
               if (event.key === 'Enter' || event.key === ' ') {
@@ -473,7 +459,7 @@ function RomajiPromptPractice({ script, rowIndex }: RomajiPromptPracticeProps) {
             role="button"
             tabIndex={revealed ? 0 : -1}
             aria-hidden={!revealed}
-            aria-label={t('exercise.strokeOrderTitle')}
+            aria-label={t('exercise.strokeOrderOf', { char: cell.char })}
             onClick={() => {
               if (revealed) {
                 setStrokeOpen(true);
@@ -704,6 +690,7 @@ function WritingExercisePage() {
               </Stack>
 
               <WritingCanvas
+                key={`${script}:${safeRowIndex}`}
                 ariaLabel={t('exercise.writingCanvasAria')}
                 clearLabel={t('exercise.writingClear')}
                 undoLabel={t('exercise.writingUndo')}

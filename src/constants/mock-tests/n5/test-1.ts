@@ -379,7 +379,7 @@ export const n5MockTest1: MockTest<Bilingual> = {
               choices: ['{後|あと}で', 'ながら', '{前|まえ}に', 'に'],
               answer: 2,
               explanation: {
-                vi: 'V (thể từ điển) + まえに: trước khi đi ngủ. あとで phải đi với thể た (ねた あとで).',
+                vi: 'V (thể nguyên dạng) + まえに: trước khi đi ngủ. あとで phải đi với thể た (ねた あとで).',
                 en: 'V (dictionary form) + まえに: before going to bed. あとで needs the た form (ねた あとで).'
               }
             },

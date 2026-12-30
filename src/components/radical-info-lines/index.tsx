@@ -2,6 +2,7 @@
 
 import { createContext, Fragment, useContext, useState, type ReactNode } from 'react';
 import { Box, Divider, Link, Typography, type SxProps, type Theme } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import { DetailsDialog, DetailsTrigger, KanjiGlossList } from '@/components/kanji-gloss';
 import {
   capitalizeHanViet,
@@ -35,7 +36,7 @@ function RadicalInfoLine({ label, children, mt = 0 }: RadicalInfoLineProps) {
       <Box component="span" sx={{ fontWeight: 600 }}>
         {label}:
       </Box>{' '}
-      {children}
+      {typeof children === 'string' ? <RubyProse text={children} /> : children}
     </Typography>
   );
 }
@@ -150,7 +151,7 @@ function RadicalConfusableLine({ confusables, mt }: RadicalConfusableLineProps) 
             )}
           </Fragment>
         ))}
-        . {confusables.note}
+        . <RubyProse text={confusables.note} />
       </RadicalInfoLine>
       {outer === null && (
         <DetailsDialog

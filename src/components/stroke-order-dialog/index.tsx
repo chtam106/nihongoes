@@ -1,3 +1,4 @@
+import { useId, useLayoutEffect, useRef } from 'react';
 import { Box, Dialog, DialogContent, IconButton, Stack, Typography } from '@mui/material';
 import CloseOutlinedIcon from '@mui/icons-material/CloseOutlined';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
@@ -33,10 +34,15 @@ export function StrokeOrderDialog({
   onSelectCell
 }: StrokeOrderDialogProps) {
   const { t } = useTranslation();
+  const titleId = useId();
+  const previousRef = useRef<HTMLButtonElement | null>(null);
+  const nextRef = useRef<HTMLButtonElement | null>(null);
   const hasStrokes = cell ? Boolean(kanaStrokes[cell.char]) : false;
 
   const currentIndex = cell && cells ? cells.findIndex((item) => item.char === cell.char) : -1;
   const canNavigate = Boolean(onSelectCell) && currentIndex !== -1 && (cells?.length ?? 0) > 1;
+  const isFirst = currentIndex <= 0;
+  const isLast = !cells || currentIndex >= cells.length - 1;
   const goToPrevious = () => {
     if (cells && currentIndex > 0) {
       onSelectCell?.(cells[currentIndex - 1]);
@@ -48,8 +54,17 @@ export function StrokeOrderDialog({
     }
   };
 
+  // The arrow just used is hidden at either end: hand its focus to the other one.
+  useLayoutEffect(() => {
+    if (isLast && document.activeElement === nextRef.current) {
+      previousRef.current?.focus();
+    } else if (isFirst && document.activeElement === previousRef.current) {
+      nextRef.current?.focus();
+    }
+  }, [isFirst, isLast]);
+
   return (
-    <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth>
+    <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth aria-labelledby={titleId}>
       <DialogContent>
         <Stack
           spacing={2}
@@ -72,7 +87,7 @@ export function StrokeOrderDialog({
           </IconButton>
 
           <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
-            <Typography variant="h6" sx={{ fontWeight: 600 }}>
+            <Typography id={titleId} variant="h6" component="h2" sx={{ fontWeight: 600 }}>
               {t('exercise.strokeOrderTitle')}
             </Typography>
           </Stack>
@@ -87,6 +102,7 @@ export function StrokeOrderDialog({
           >
             {canNavigate && (
               <IconButton
+                ref={previousRef}
                 aria-label={t('exercise.strokeOrderPrevious')}
                 onClick={goToPrevious}
                 sx={{
@@ -97,7 +113,7 @@ export function StrokeOrderDialog({
                   },
                   top: '50%',
                   transform: 'translateY(-50%)',
-                  visibility: currentIndex <= 0 ? 'hidden' : 'visible'
+                  visibility: isFirst ? 'hidden' : 'visible'
                 }}
               >
                 <ChevronLeftIcon sx={{ fontSize: 30 }} />
@@ -129,6 +145,7 @@ export function StrokeOrderDialog({
             )}
             {canNavigate && (
               <IconButton
+                ref={nextRef}
                 aria-label={t('exercise.strokeOrderNext')}
                 onClick={goToNext}
                 sx={{
@@ -139,7 +156,7 @@ export function StrokeOrderDialog({
                   },
                   top: '50%',
                   transform: 'translateY(-50%)',
-                  visibility: cells && currentIndex < cells.length - 1 ? 'visible' : 'hidden'
+                  visibility: isLast ? 'hidden' : 'visible'
                 }}
               >
                 <ChevronRightIcon sx={{ fontSize: 30 }} />

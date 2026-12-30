@@ -1,3 +1,4 @@
+import { getAllCourseLessons } from '@/constants/courses/index.ts';
 import { describe, expect, it } from 'vitest';
 import { allFlashcards, flashcardsByIds } from '@/constants/flashcards/catalog.ts';
 import {
@@ -682,7 +683,7 @@ describe('sanitizeCollectionFront', () => {
 
 describe('flashcard catalog', () => {
   it('gives every word a unique id: level, lesson and word', () => {
-    const cards = allFlashcards();
+    const cards = allFlashcards(getAllCourseLessons('vi'));
     const first = cards[0];
 
     expect(cards.length).toBeGreaterThan(0);

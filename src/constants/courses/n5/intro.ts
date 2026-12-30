@@ -100,21 +100,21 @@ const n5IntroArticles: ReferenceArticle<Bilingual>[] = [
       {
         ja: 'はじめましょう。',
         meaning: {
-          vi: 'Chúng ta (hay) bắt đầu.',
+          vi: 'Chúng ta bắt đầu nhé.',
           en: "Let's begin."
         }
       },
       {
         ja: '{終|お}わりましょう。',
         meaning: {
-          vi: 'Chúng ta (hay) dừng ở đây.',
+          vi: 'Chúng ta dừng ở đây nhé.',
           en: "Let's stop here."
         }
       },
       {
         ja: '{休|やす}みましょう。',
         meaning: {
-          vi: 'Chúng ta (hay) nghỉ.',
+          vi: 'Chúng ta nghỉ nhé.',
           en: "Let's take a break."
         }
       },

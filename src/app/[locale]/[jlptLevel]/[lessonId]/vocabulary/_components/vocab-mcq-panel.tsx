@@ -1,7 +1,7 @@
 'use client';
 
 import { Box, Paper, Stack, Typography } from '@mui/material';
-import type { CourseLevel, Lesson } from '@/constants/courses/index.ts';
+import type { CourseLessonRef, CourseLevel, Lesson } from '@/constants/courses/index.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FuriganaText } from '@/components/furigana-text';
@@ -57,13 +57,15 @@ function QuizPrompt({ question, displayPrompt }: QuizPromptProps) {
 
 type VocabMcqPanelProps = {
   lesson: Lesson;
+  /** The words of every lesson, for the wrong choices. */
+  lessons: readonly CourseLessonRef[];
   level: CourseLevel;
 
   mode: VocabMode;
   includeReference: boolean;
 };
 
-function VocabMcqPanel({ lesson, level, mode, includeReference }: VocabMcqPanelProps) {
+function VocabMcqPanel({ lesson, lessons, level, mode, includeReference }: VocabMcqPanelProps) {
   const { t } = useTranslation();
   const {
     question,
@@ -80,6 +82,7 @@ function VocabMcqPanel({ lesson, level, mode, includeReference }: VocabMcqPanelP
     handleRetryMisses
   } = useVocabQuiz({
     lesson,
+    lessons,
     level,
 
     mode,

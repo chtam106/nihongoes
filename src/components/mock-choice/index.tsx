@@ -1,11 +1,67 @@
 'use client';
 
-import type { ReactNode } from 'react';
-import { Box, Button } from '@mui/material';
+import type { KeyboardEvent, ReactNode } from 'react';
+import { Box, Button, type SxProps, type Theme } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { QUIZ_CHOICE_COLOR } from '@/constants/quiz.ts';
 import { quizChoiceSx } from '@/theme/quiz-choice.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
+
+/** How far each arrow key moves in a radio group. */
+const ARROW_STEP: Record<string, number> = {
+  ArrowRight: 1,
+  ArrowDown: 1,
+  ArrowLeft: -1,
+  ArrowUp: -1
+};
+
+type MockChoiceGroupProps = {
+  /** The question it answers, for screen readers. */
+  label: string;
+  /** Left out when nothing can be picked: the example, or the choices shown with the results. */
+  onSelect?: (index: number) => void;
+  sx?: SxProps<Theme>;
+  children: ReactNode;
+};
+
+/**
+ * The choices of one question. While they can be picked it is a radio group (WAI-ARIA): one Tab
+ * stop, and the arrow keys move to the next or previous choice, around the ends, and pick it.
+ */
+export function MockChoiceGroup({ label, onSelect, sx, children }: MockChoiceGroupProps) {
+  const moveByArrow = (event: KeyboardEvent<HTMLElement>) => {
+    const step = ARROW_STEP[event.key];
+
+    // Alt + an arrow is the browser's back / forward.
+    if (!step || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+      return;
+    }
+
+    const radios = [...event.currentTarget.querySelectorAll<HTMLElement>('[role=radio]')];
+    const from = radios.findIndex((radio) => radio.contains(event.target as Node));
+
+    if (from < 0) {
+      return;
+    }
+
+    const next = (from + step + radios.length) % radios.length;
+
+    event.preventDefault();
+    radios[next].focus();
+    onSelect?.(next);
+  };
+
+  return (
+    <Box
+      role={onSelect && 'radiogroup'}
+      aria-label={label}
+      onKeyDown={onSelect && moveByArrow}
+      sx={sx}
+    >
+      {children}
+    </Box>
+  );
+}
 
 type MockChoiceProps = {
   /** The number printed before the choice (1-4), as on the answer sheet. */
@@ -13,6 +69,8 @@ type MockChoiceProps = {
   selected: boolean;
   /** Not chosen by the learner: the example (れい), printed with its answer marked. */
   readOnly?: boolean;
+  /** The one choice of its group that Tab stops at: the picked one, else the first. */
+  tabStop?: boolean;
   onSelect?: () => void;
   children?: ReactNode;
 };
@@ -26,6 +84,7 @@ export function MockChoice({
   number,
   selected,
   readOnly = false,
+  tabStop = false,
   onSelect,
   children
 }: MockChoiceProps) {
@@ -34,7 +93,7 @@ export function MockChoice({
       component="div"
       role={readOnly ? undefined : 'radio'}
       aria-checked={readOnly ? undefined : selected}
-      tabIndex={readOnly ? -1 : 0}
+      tabIndex={tabStop && !readOnly ? 0 : -1}
       disableFocusRipple={readOnly}
       variant="outlined"
       fullWidth

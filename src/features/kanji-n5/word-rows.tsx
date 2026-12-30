@@ -21,14 +21,16 @@ export type WordGroup<T = string> = {
 
 type WordGroupTitleProps = {
   children: ReactNode;
+  /** `h3` right under the title of a sheet, with no numbered section above it. */
+  component?: 'h3' | 'h4';
   sx?: SxProps<Theme>;
 };
 
 /** A heading inside a numbered section (`Ⅰ. 読み方` is the `h3` above it). */
-export function WordGroupTitle({ children, sx }: WordGroupTitleProps) {
+export function WordGroupTitle({ children, component = 'h4', sx }: WordGroupTitleProps) {
   return (
     <Typography
-      component="h4"
+      component={component}
       sx={[
         {
           fontWeight: 700,

@@ -42,6 +42,7 @@ export function YoonGlyph({ base, suffix, size = 'md' }: YoonGlyphProps) {
   return (
     <Typography
       component="span"
+      lang="ja"
       sx={{
         ...kanaFontSx,
         whiteSpace: 'nowrap',

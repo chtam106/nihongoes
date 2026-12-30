@@ -12,6 +12,7 @@ import {
   TableRow,
   Typography
 } from '@mui/material';
+import { RubyProse } from '@/components/ruby-prose';
 import { CollapsibleSection } from '@/components/collapsible-section';
 import { HintText } from '@/components/hint-text';
 import { Heading } from '@/components/heading';
@@ -102,7 +103,7 @@ export default async function Page({ params }: PageProps) {
       <Stack spacing={3} data-no-study-menu>
         <Heading component="h1">{t('hubTitle')}</Heading>
         <Typography variant="body1" color="text.secondary">
-          {t('hubIntro')}
+          <RubyProse text={t('hubIntro')} />
         </Typography>
 
         <Stack spacing={0.5}>
@@ -164,7 +165,9 @@ export default async function Page({ params }: PageProps) {
 
           <CollapsibleSection title={t('scoringHeading')}>
             <Stack spacing={1}>
-              <Typography variant="body1">{t('scoringParts')}</Typography>
+              <Typography variant="body1">
+                <RubyProse text={t('scoringParts')} />
+              </Typography>
               <Typography variant="body1">{t('scoringPass')}</Typography>
               <HintText>{t('siteNote')}</HintText>
             </Stack>
@@ -218,10 +221,12 @@ export default async function Page({ params }: PageProps) {
                                 }}
                               >
                                 (
-                                {t('mondaiLine', {
-                                  number: index + 1,
-                                  count: mondai.questions.length
-                                })}
+                                <RubyProse
+                                  text={t('mondaiLine', {
+                                    number: index + 1,
+                                    count: mondai.questions.length
+                                  })}
+                                />
                                 )
                               </Box>
                             </Typography>

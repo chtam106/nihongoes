@@ -92,6 +92,8 @@ export function DetailsTrigger({ title, onOpen, wide = false, sx, children }: De
           GLYPH_TEXT_SX,
           (theme: Theme) => ({
             cursor: 'pointer',
+            // Big enough to tap in a line of small text.
+            minHeight: 24,
             '&:focus-visible': focusVisibleSx(theme)
           }),
           ...(Array.isArray(sx) ? sx : [sx])

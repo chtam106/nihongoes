@@ -6,6 +6,7 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { Menu } from '@/components/menu';
 import { ScrollManager } from '@/components/scroll-manager';
+import { MAIN_ID, SkipLink } from '@/components/skip-link';
 import { StorageWarning } from '@/components/storage-warning';
 import { AccountSyncRunner } from '@/features/account-sync/account-sync-runner.tsx';
 import { CardIdMigration } from '@/features/flashcards/card-id-migration.tsx';
@@ -41,6 +42,14 @@ function AppLayout({ children }: AppLayoutProps) {
     return () => desktop.removeEventListener('change', closeMobileMenu);
   }, [desktopQuery]);
 
+  // Back with the phone menu open changes the page under it: close it, as a link in it does.
+  useEffect(() => {
+    const closeMobileMenu = () => setMobileOpen(false);
+
+    window.addEventListener('popstate', closeMobileMenu);
+    return () => window.removeEventListener('popstate', closeMobileMenu);
+  }, []);
+
   // Load on every page, the home page included: its nav cards show kana/kanji
   // symbols (あ, ア, 漢, 部). Loading after hydration keeps it off the critical
   // path, and unicode-range means only the subsets actually used are fetched.
@@ -58,6 +67,7 @@ function AppLayout({ children }: AppLayoutProps) {
         '@media print': { minHeight: 'auto' }
       }}
     >
+      <SkipLink />
       <ScrollManager />
       <AccountSyncRunner />
       <CardIdMigration />
@@ -93,7 +103,10 @@ function AppLayout({ children }: AppLayoutProps) {
         {/* The footer is a sibling of `main`, not inside it: `main` holds only the page. */}
         <Box
           component="main"
+          id={MAIN_ID}
+          tabIndex={-1}
           sx={{
+            outline: 'none',
             flexGrow: 1,
             minWidth: 0,
             display: 'flex',

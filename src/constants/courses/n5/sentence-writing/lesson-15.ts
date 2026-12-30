@@ -85,7 +85,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Trời lạnh nên mình vào quán cà phê này đi.',
-            en: "It's cold, so let's go into this café."
+            en: "It's cold, so let's go into this cafe."
           },
           ja: '{寒|さむ}いですから、この{喫|きっ}{茶|さ}{店|てん}に{入|はい}りましょう。'
         },

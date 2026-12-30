@@ -298,7 +298,7 @@ export const n5MockTest3: MockTest<Bilingual> = {
     {
       id: 'grammar-reading',
       title: {
-        vi: 'Kiến thức ngôn ngữ (ngữ pháp) - đọc hiểu',
+        vi: 'Kiến thức ngôn ngữ (ngữ pháp) - Đọc hiểu',
         en: 'Language knowledge (grammar) and reading'
       },
       titleJa: 'げんごちしき（ぶんぽう）・どっかい',

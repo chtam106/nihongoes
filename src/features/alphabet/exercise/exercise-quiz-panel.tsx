@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type RefObject } from 'react';
 import { Box, Button, Link, Paper, Stack, TextField, Typography } from '@mui/material';
 import {
   getOptionValue,
@@ -18,11 +18,13 @@ import { Heading } from '@/components/heading';
 import { QuizMissList } from '@/components/quiz-miss-list';
 import { ResultRetryButtons } from '@/features/course/result-actions';
 import { QuizProgressBar } from '@/components/quiz-progress-bar';
+import { QuizStatus } from '@/components/quiz-status';
+import { useQuizFocus } from '@/features/course/use-quiz-focus.ts';
 import { quizChoiceSx } from '@/theme/quiz-choice.ts';
 import { KanaDisplay } from '@/components/kana-display';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
-import { hasTextSelection } from '@/utils/text-selection.ts';
+import { endsTextSelection } from '@/utils/text-selection.ts';
 
 // On touch devices auto-focusing the answer field on the first question would
 // pop the on-screen keyboard whenever filters change (the quiz remounts). We
@@ -40,6 +42,8 @@ type ExerciseQuizPanelProps = {
   questionNumber: number;
   wrongAnswers: string[];
   answeredCorrectly: boolean;
+  /** The box of the choices, where a keyboard learner goes on (`useQuizFocus`). */
+  choicesRef?: RefObject<HTMLDivElement | null>;
   onAnswer: (answer: string) => void;
 };
 
@@ -218,10 +222,12 @@ export function ExerciseQuizPanel({
   questionNumber,
   wrongAnswers,
   answeredCorrectly,
+  choicesRef,
   onAnswer
 }: ExerciseQuizPanelProps) {
   const { t } = useTranslation();
   const characterOptions = usesCharacterOptions(mode);
+  const questionLabel = getQuestionLabel(mode, scriptLabel, t, question.pairDirection);
 
   return (
     <Paper
@@ -235,7 +241,7 @@ export function ExerciseQuizPanel({
       ]}
     >
       <Typography variant="subtitle2" component="p" color="text.secondary" sx={{ mb: 2 }}>
-        {getQuestionLabel(mode, scriptLabel, t, question.pairDirection)}
+        {questionLabel}
       </Typography>
 
       <Box
@@ -277,6 +283,9 @@ export function ExerciseQuizPanel({
 
       {mode !== 'romaji' && (
         <Box
+          ref={choicesRef}
+          role="group"
+          aria-label={questionLabel}
           sx={{
             display: 'grid',
             gridTemplateColumns: 'repeat(2, 1fr)',
@@ -298,7 +307,7 @@ export function ExerciseQuizPanel({
                 variant="outlined"
                 disabled={answeredCorrectly || isWrongAnswer}
                 onClick={(event) => {
-                  if (hasTextSelection(event.currentTarget)) {
+                  if (endsTextSelection(event)) {
                     return;
                   }
 
@@ -364,6 +373,9 @@ export function ExerciseQuiz({
     scope,
     pairDirection
   });
+  const { ref: focusRef, followFocus } = useQuizFocus(
+    quiz.finished ? 'result' : quiz.questionNumber
+  );
 
   if (quiz.finished) {
     const ratio = quiz.total === 0 ? 0 : quiz.score / quiz.total;
@@ -376,6 +388,10 @@ export function ExerciseQuiz({
 
     return (
       <Paper
+        ref={focusRef}
+        tabIndex={-1}
+        role="group"
+        aria-label={t('course.resultTitle')}
         elevation={0}
         sx={[
           elevatedSurfaceSx,
@@ -384,7 +400,8 @@ export function ExerciseQuiz({
               xs: 3,
               md: 4
             },
-            textAlign: 'center'
+            textAlign: 'center',
+            outline: 'none'
           }
         ]}
       >
@@ -396,8 +413,14 @@ export function ExerciseQuiz({
           {resultMessage}
         </Typography>
         <ResultRetryButtons
-          onRetry={quiz.handleRetry}
-          onRetryMisses={quiz.handleRetryMisses}
+          onRetry={() => {
+            followFocus();
+            quiz.handleRetry();
+          }}
+          onRetryMisses={() => {
+            followFocus();
+            quiz.handleRetryMisses();
+          }}
           hasMisses={quiz.score < quiz.total}
         />
         {quiz.misses.length > 0 && <Box sx={{ mt: 3 }} />}
@@ -410,6 +433,14 @@ export function ExerciseQuiz({
     current: quiz.questionNumber + 1,
     total: quiz.total
   });
+  const lastWrong = quiz.wrongAnswers.at(-1);
+  const prompt = {
+    text:
+      mode === 'character'
+        ? quiz.question.correctItem.romaji
+        : (quiz.question.promptItem ?? quiz.question.correctItem).char,
+    japanese: mode !== 'character'
+  };
 
   return (
     <Stack spacing={3}>
@@ -429,7 +460,29 @@ export function ExerciseQuiz({
         questionNumber={quiz.questionNumber}
         wrongAnswers={quiz.wrongAnswers}
         answeredCorrectly={quiz.answeredCorrectly}
-        onAnswer={quiz.handleAnswer}
+        choicesRef={focusRef}
+        onAnswer={(answer) => {
+          if (isQuizAnswerCorrect(quiz.question, answer)) {
+            followFocus();
+          }
+
+          quiz.handleAnswer(answer);
+        }}
+      />
+
+      <QuizStatus
+        progress={progressLabel}
+        prompt={prompt}
+        solved={quiz.answeredCorrectly}
+        wrong={
+          lastWrong
+            ? {
+                text: lastWrong,
+                japanese: usesCharacterOptions(mode)
+              }
+            : undefined
+        }
+        first={quiz.questionNumber === 0}
       />
     </Stack>
   );

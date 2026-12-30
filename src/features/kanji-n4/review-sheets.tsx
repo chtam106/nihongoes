@@ -230,6 +230,7 @@ export function ReviewSheets({ unit, content, picture }: ReviewSheetsProps) {
           {pages.map(({ label, title, parts }) => (
             <Summary
               key={label}
+              titleComponent="h3"
               widths={PART_TABLE_WIDTHS}
               table={{
                 title,

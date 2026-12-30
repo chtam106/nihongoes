@@ -66,10 +66,10 @@ export const n4Lesson35SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Tôi nên nhập furigana ở đâu? - Anh/Chị nhập phía trên tên nhé.',
-            en: 'Where should I enter the furigana? - Please enter it above the name.'
+            vi: 'Tôi nên nhập furigana ở đâu? ...Anh/Chị nhập phía trên tên nhé.',
+            en: 'Where should I enter the furigana? ...Please enter it above the name.'
           },
-          ja: '「ふりがなはどこに{入|にゅう}{力|りょく}すればいいですか？」「{名|な}{前|まえ}の{上|うえ}に{入|にゅう}{力|りょく}してください。」'
+          ja: 'ふりがなはどこに{入|にゅう}{力|りょく}すればいいですか？……{名|な}{前|まえ}の{上|うえ}に{入|にゅう}{力|りょく}してください。'
         },
         {
           prompt: {

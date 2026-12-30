@@ -91,6 +91,10 @@ export const exercise = {
     vi: 'Thứ tự nét',
     en: 'Stroke order'
   },
+  strokeOrderOf: {
+    vi: 'Thứ tự nét của chữ {char}',
+    en: 'Stroke order of {char}'
+  },
   strokeOrderPrevious: {
     vi: 'Chữ trước',
     en: 'Previous character'
@@ -180,7 +184,7 @@ export const exercise = {
     en: 'Script'
   },
   scriptAll: {
-    vi: 'All',
+    vi: 'Tất cả',
     en: 'All'
   },
   scriptKana: {
@@ -260,7 +264,7 @@ export const exercise = {
     en: 'Which {script} character is this?'
   },
   scopeAll: {
-    vi: 'All',
+    vi: 'Tất cả',
     en: 'All'
   },
   scopeSeion: {
@@ -280,8 +284,8 @@ export const exercise = {
     en: 'Yoon'
   },
   scopeLegend: {
-    vi: 'Seion là 46 kana cơ bản. Tenten ({dakuten}) và Maru ({handakuten}) là dấu hữu thanh. Yoon là âm ghép với ゃ/ゅ/ょ nhỏ.',
-    en: 'Seion = the 46 basic kana; Tenten ({dakuten}) and Maru ({handakuten}) = voiced-sound marks; Yoon = small ゃ/ゅ/ょ blends.'
+    vi: 'Seion là 46 kana cơ bản. Tenten ({dakuten}) là dấu hữu thanh. Maru ({handakuten}) là dấu bán hữu thanh, tạo ra âm p. Yoon là âm ghép với ゃ/ゅ/ょ nhỏ.',
+    en: 'Seion = the 46 basic kana; Tenten ({dakuten}) = the voiced-sound mark; Maru ({handakuten}) = the semi-voiced mark, for p sounds; Yoon = small ゃ/ゅ/ょ blends.'
   },
   groupSeionRows: {
     vi: 'Hàng seion',

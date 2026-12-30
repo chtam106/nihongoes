@@ -65,6 +65,26 @@ describe('PARTICLE_QUESTIONS', () => {
     expect(new Set(question.distractors).size).toBe(3);
   });
 
+  // 母が花をあげました is correct Japanese: only the translation would rule it out.
+  it.each(
+    PARTICLE_QUESTIONS.filter(({ use }) =>
+      ['niTarget', 'niReceive', 'niPassive', 'niCausative', 'toWith'].includes(use)
+    )
+  )('$id: が, which makes another correct sentence, is not a choice', (question) => {
+    expect(question.distractors).not.toContain('が');
+  });
+
+  it.each(PARTICLE_QUESTIONS)(
+    '$id: a number with an irregular reading is read whole',
+    (question) => {
+      for (const { text, ruby } of [question.before, question.after]) {
+        for (const [irregular] of text.matchAll(/[４７９]時|１週/g)) {
+          expect(ruby.map(({ base }) => base)).toContain(irregular);
+        }
+      }
+    }
+  );
+
   it.each(PARTICLE_QUESTIONS)('$id: furigana on every kanji', (question) => {
     expect(rubyCoversKanji(question.before)).toBe(true);
     expect(rubyCoversKanji(question.after)).toBe(true);
@@ -72,6 +92,14 @@ describe('PARTICLE_QUESTIONS', () => {
 
   it.each(PARTICLE_QUESTIONS)('$id: its rule explains the answer', (question) => {
     expect(PARTICLE_USES[question.use].particle).toBe(question.answer);
+  });
+});
+
+describe('PARTICLE_USES', () => {
+  it.each(Object.entries(PARTICLE_USES))('%s: furigana on every kanji', (_use, { rule }) => {
+    for (const text of Object.values(rule)) {
+      expect(text.replace(/\{[^{}|]+\|[^{}|]+\}/g, '')).not.toMatch(KANJI);
+    }
   });
 });
 

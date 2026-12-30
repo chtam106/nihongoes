@@ -10,8 +10,9 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { translationToggleSx } from '@/theme/translation-toggle.ts';
 import { ListeningPlayer } from './listening-player.tsx';
-import { MockChoice } from '@/components/mock-choice';
-import { MockPictureView, MockSceneView } from '@/components/mock-picture';
+import { MockChoice, MockChoiceGroup } from '@/components/mock-choice';
+import { MockPictureChoice, MockSceneView, PICTURE_CHOICES_SX } from '@/components/mock-picture';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 import { mockQuestionAnchor } from './question-navigator.tsx';
 import { MockText } from './mock-text.tsx';
 
@@ -205,7 +206,10 @@ function MockQuestionView({
         >
           {/* The booklet draws the scene; its words show only in the review. */}
           {question.situationPicture && (
-            <MockSceneView scene={question.situationPicture} label={question.situation ?? ''} />
+            <MockSceneView
+              scene={question.situationPicture}
+              label={rubyPlain(question.situation ?? '')}
+            />
           )}
           {question.situation && (!question.situationPicture || mode === 'review') && (
             <Typography
@@ -238,9 +242,11 @@ function MockQuestionView({
         </Stack>
       </Box>
 
-      <Box
-        role={mode === 'answer' && !example ? 'radiogroup' : undefined}
-        aria-label={example ? 'れい' : String(number)}
+      <MockChoiceGroup
+        label={example ? 'れい' : String(number)}
+        onSelect={
+          mode === 'answer' && !example ? (index) => onAnswer?.(question.id, index) : undefined
+        }
         sx={{
           display: 'grid',
           gap: 1.5,
@@ -254,7 +260,8 @@ function MockQuestionView({
                   xs: 'minmax(0, 1fr)',
                   sm: 'repeat(2, minmax(0, 1fr))'
                 }
-              : 'repeat(3, minmax(0, 1fr))'
+              : 'repeat(3, minmax(0, 1fr))',
+          ...(pictures && PICTURE_CHOICES_SX)
         }}
       >
         {choices.map((choice, index) => {
@@ -262,16 +269,9 @@ function MockQuestionView({
           const words = showChoiceText ? <MockText text={choice} /> : undefined;
           // A picture choice shows only its picture while the test runs, its words under it in the review.
           const text = picture ? (
-            <Stack
-              spacing={0.5}
-              sx={{
-                alignItems: 'center',
-                width: '100%'
-              }}
-            >
-              <MockPictureView picture={picture} label={choice} />
+            <MockPictureChoice picture={picture} choice={choice}>
               {mode === 'review' && words}
-            </Stack>
+            </MockPictureChoice>
           ) : (
             words
           );
@@ -295,6 +295,7 @@ function MockQuestionView({
                 key={index}
                 number={index + 1}
                 selected={picked === index}
+                tabStop={index === (picked ?? 0)}
                 onSelect={() => onAnswer?.(question.id, index)}
               >
                 {text}
@@ -311,7 +312,7 @@ function MockQuestionView({
             </ChoiceButton>
           );
         })}
-      </Box>
+      </MockChoiceGroup>
 
       {mode === 'review' && !example && (
         <MockReviewNotes question={question} mondai={mondai} picked={picked} />

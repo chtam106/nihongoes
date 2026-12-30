@@ -157,6 +157,30 @@ describe('QuizMissList', () => {
     expect(save.compareDocumentPosition(kanji) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 
+  it('enlarges a kanji that was asked, not a word of one kanji', () => {
+    const size = (type: 'kanji' | 'vocab') => {
+      const { unmount } = renderWithI18n(
+        <QuizMissList
+          misses={[
+            {
+              ...missedWord,
+              card: {
+                id: '1:0',
+                type
+              }
+            }
+          ]}
+        />
+      );
+      const { fontSize } = getComputedStyle(screen.getByText('水').closest('p') as Element);
+      unmount();
+      return fontSize;
+    };
+
+    expect(size('kanji')).toBe('2rem');
+    expect(size('vocab')).toBe('1rem');
+  });
+
   it('renders nothing when every question was correct on the first try', () => {
     const { container } = renderWithI18n(<QuizMissList misses={[]} />);
 

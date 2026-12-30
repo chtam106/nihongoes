@@ -79,7 +79,7 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Xin lỗi đã bắt anh chị chờ lâu.',
+        vi: 'Xin lỗi đã bắt anh/chị chờ lâu.',
         en: 'Sorry to have kept you waiting.'
       },
       ja: 'お{待|ま}たせしました。'

@@ -73,7 +73,9 @@ export function Brand({ showTagline = false, showLogo = true }: BrandProps) {
             color: 'transparent',
             // The gradient only paints inside the box; pad it so descenders (g) aren't cut.
             pb: '0.15em',
-            mb: '-0.15em'
+            mb: '-0.15em',
+            // The narrowest phones have no room for the whole name at full size.
+            '@media (max-width: 359px)': { fontSize: '1rem' }
           }}
         >
           {SITE_NAME}

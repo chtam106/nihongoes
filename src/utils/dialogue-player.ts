@@ -52,6 +52,8 @@ export type DialoguePlayerState = {
   index: number | null;
   /** The last line read, kept once the reading ends (a tape's skip buttons go on from it). */
   last: number | null;
+  /** The reading got to its end by itself (not stopped by other speech or reading turned off). */
+  ended: boolean;
 };
 
 /** Where a reading is in time, in seconds at normal speed, the pauses between lines included. */
@@ -87,7 +89,8 @@ const guessSeconds = (text: string) => 0.5 + text.length * 0.16;
 const IDLE: DialoguePlayerState = {
   status: 'idle',
   index: null,
-  last: null
+  last: null,
+  ended: false
 };
 
 /**
@@ -100,11 +103,16 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   let status: DialoguePlayerStatus = 'idle';
   let index: number | null = null;
   let last: number | null = null;
+  let ended = false;
+  /** Where other speech stopped the reading, in seconds: the clock stays there. */
+  let stoppedAt = 0;
   /** Bumped per line started, so the end of a line skipped away from is ignored. */
   let generation = 0;
   let timer: ReturnType<typeof setTimeout> | null = null;
-  /** How resume goes on: play the paused clip on, read the line again, or start the next one. */
-  let resumeBy: 'clip' | 'line' | 'next' = 'line';
+  /** How resume goes on: play the paused clip on, read the line again, or wait out the pause. */
+  let resumeBy: 'clip' | 'line' | 'gap' = 'line';
+  /** How much of the pause after the line was over when paused in it, in seconds at normal speed. */
+  let pausedGap = 0;
   /** Playback speed: the clips play at it and the pauses between lines shrink or grow with it. */
   let rate = 1;
   /** When the pause after the current line began (performance.now), null while a line is read. */
@@ -175,7 +183,8 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     onChange({
       status,
       index,
-      last
+      last,
+      ended
     });
 
   const clearTimer = () => {
@@ -196,9 +205,16 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
 
   const interrupt = () => {
     if (status !== 'idle') {
+      stoppedAt = readTimes().elapsed;
       reset();
     }
   };
+
+  /** How much of the pause after the current line is over, in seconds at normal speed. */
+  const gapPassed = () =>
+    index === null || gapStartedAt === null
+      ? 0
+      : Math.min(((performance.now() - gapStartedAt) * rate) / 1000, gapAfter(index) / 1000);
 
   /** Waits out the pause after a line, `skip` seconds of it already over, then reads the next. */
   const startGap = (lineIndex: number, skip = 0) => {
@@ -228,6 +244,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     status = 'playing';
     index = lineIndex;
     last = lineIndex;
+    ended = false;
     lineStartedAt = performance.now();
     publish();
     // Fetch the next clip now, so it starts right after the pause instead of after a download.
@@ -257,6 +274,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     const next = lines[lineIndex + 1];
 
     if (!next) {
+      ended = true;
       reset();
 
       return;
@@ -271,7 +289,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
 
     if (index === null) {
       return {
-        elapsed: last === null ? 0 : total,
+        elapsed: ended ? total : last === null ? 0 : Math.min(stoppedAt, total),
         total,
         exact
       };
@@ -287,23 +305,12 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       };
     }
 
-    if (gapStartedAt !== null) {
-      const gap = Math.min(
-        ((performance.now() - gapStartedAt) * rate) / 1000,
-        gapAfter(index) / 1000
-      );
+    const inPausedGap = status === 'paused' && resumeBy === 'gap';
 
+    // In the pause after the line: the line itself is over.
+    if (gapStartedAt !== null || inPausedGap) {
       return {
-        elapsed: starts[index] + clips[index] + gap,
-        total,
-        exact
-      };
-    }
-
-    // Paused in the pause after the line: the line itself is over.
-    if (status === 'paused' && resumeBy === 'next') {
-      return {
-        elapsed: starts[index] + clips[index],
+        elapsed: starts[index] + clips[index] + (inPausedGap ? pausedGap : gapPassed()),
         total,
         exact
       };
@@ -343,9 +350,21 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       pauses = next;
     },
 
-    /** Changes the speed, also of the line being read now (a Web Speech line keeps its own). */
+    /**
+     * Changes the speed, also of the line being read now (a Web Speech line keeps its own). The time
+     * played stays; the rest of a pause between lines goes by at the new speed.
+     */
     setRate(next: number) {
+      const passed = gapPassed();
+      const now = performance.now();
+
+      lineStartedAt = now - ((now - lineStartedAt) * rate) / next;
       rate = next;
+
+      if (timer !== null && index !== null) {
+        clearTimer();
+        startGap(index, passed);
+      }
 
       if (status !== 'idle') {
         setVoicevoxPlaybackRate(next);
@@ -356,8 +375,9 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     toggle() {
       if (status === 'playing') {
         if (timer !== null) {
+          pausedGap = gapPassed();
           clearTimer();
-          resumeBy = 'next';
+          resumeBy = 'gap';
         } else {
           resumeBy = pauseSpeech() === 'paused' ? 'clip' : 'line';
         }
@@ -376,7 +396,15 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
           return;
         }
 
-        playLine(resumeBy === 'next' ? index + 1 : index);
+        if (resumeBy === 'gap') {
+          status = 'playing';
+          publish();
+          startGap(index, pausedGap);
+
+          return;
+        }
+
+        playLine(index);
 
         return;
       }
@@ -416,24 +444,36 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
 
       clearTimer();
       // Stops the line being read, whose end must not start another pause.
-      status = 'idle';
-      cancelSpeech();
+      cancelSpeech(interrupt);
       generation++;
       status = 'playing';
       index = lineIndex;
       last = lineIndex;
+      ended = false;
       publish();
       startGap(lineIndex, offset - clips[lineIndex]);
     },
 
     /**
      * Where the reading is in time, read live (React state can lag a frame behind a line change):
-     * 0 before the start, the total once it has ended. It runs on through the pauses and answer
-     * times; a Web Speech line has no position, so it goes by the clock and its guessed length.
+     * 0 before the start, the total once it has ended, else the place where other speech stopped it.
+     * It runs on through the pauses and answer times; a Web Speech line has no position, so it goes
+     * by the clock and its guessed length.
      */
     times: readTimes,
 
     lineProgress: readLineProgress,
+
+    /** Stops and goes back to the state before the first play (a drill taken again). */
+    rewind() {
+      if (status !== 'idle') {
+        cancelSpeech();
+      }
+
+      last = null;
+      ended = false;
+      reset();
+    },
 
     stop() {
       if (status === 'idle') {
@@ -510,6 +550,7 @@ export function useDialoguePlayer(
     toggle: player.toggle,
     playFrom: player.playFrom,
     seek: player.seek,
+    rewind: player.rewind,
     times: player.times,
     lineProgress: player.lineProgress
   };

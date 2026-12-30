@@ -2,6 +2,7 @@
 
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import { Box, Dialog, DialogContent, DialogTitle, IconButton, Typography } from '@mui/material';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 type ReviewScheduleDialogProps = {
@@ -18,9 +19,11 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 /** The review schedule of one page as a timeline: each day with its number of cards. */
 export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewScheduleDialogProps) {
   const { t } = useTranslation();
-  const dateFormat = new Intl.DateTimeFormat('vi', {
-    day: '2-digit',
-    month: '2-digit',
+  const locale = usePageLocale();
+  // In English the month is a word: 03/04 is read two ways.
+  const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi' : 'en-GB', {
+    day: locale === 'vi' ? '2-digit' : 'numeric',
+    month: locale === 'vi' ? '2-digit' : 'short',
     year: 'numeric',
     // A day number counts UTC midnights, so read it back in UTC.
     timeZone: 'UTC'
