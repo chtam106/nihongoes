@@ -131,7 +131,6 @@ async function main() {
     throw new Error(`Unknown kind "${unknown}": use words, sentences`);
   }
 
-  // N5 and N4 first: words with the same kana share the clip of the first one made.
   const levels = level === 'all' ? GOOGLE_LEVELS : [level];
   const collected = levels.flatMap((one) => [
     ...(kinds.includes('words') ? collectSiteWords(one, from, to) : []),
@@ -142,7 +141,7 @@ async function main() {
   const unreadable = words.filter((word) => !hasKanaReading(word));
   const cache = readJson<{ spoken: string }>(cachePath);
   const uploaded = readJson<string>(join(outDir, 'uploaded.json'));
-  /** Files made or kept in this run: two words with the same kana share one. */
+  /** Files made or kept in this run: a text used in several places has one. */
   const done = new Set<string>();
   let savedAt = Date.now();
   let made = 0;
@@ -163,7 +162,6 @@ async function main() {
     done.add(path);
 
     const outPath = join(outDir, 'audio', path);
-    // Without the kanji: words with the same kana share the clip of the first one made (N5 first).
     const cacheKey = `audio/${path}|${word.reading}|1|e${ENCODE_VERSION}`;
 
     if (cache[cacheKey] && (existsSync(outPath) || path in uploaded)) {

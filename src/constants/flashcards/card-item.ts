@@ -4,7 +4,7 @@ import {
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
 import type { CourseLevel, GrammarPoint, RubySegment, VocabItem } from '@/types/course.ts';
-import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
+import { spokenWord, vocabHeadwordParts, type RubyText } from '@/utils/ruby-text.ts';
 
 // One card and what it shows. The cards of every lesson are in `catalog.ts`, which carries the whole
 // course: a component that only shows cards imports this file.
@@ -16,7 +16,10 @@ import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
 export type FlashcardItem = {
   kana: string;
   kanji?: string;
-  /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
+  /**
+   * Read aloud in place of the kana: a particle as it sounds (は -> わ), a grammar sentence with
+   * its furigana markup.
+   */
   speech?: string;
   /** Per-kanji ruby for the kanji form (or the sentence), in surface order. */
   ruby?: RubySegment[];
@@ -51,12 +54,12 @@ export type ResolvableFlashcard = {
 export function flashcardSpeech({
   type,
   item
-}: Pick<ResolvableFlashcard, 'type' | 'item'>): string | null {
+}: Pick<ResolvableFlashcard, 'type' | 'item'>): RubyText | null {
   if (type === 'radical' || item.notAWord) {
     return null;
   }
 
-  return item.speech ?? item.kana;
+  return spokenWord(item);
 }
 
 /** A card's lesson: its course, number and page (`/n5/lesson-14`). */

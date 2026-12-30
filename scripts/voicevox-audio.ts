@@ -40,7 +40,7 @@ import { moraTimings, type MoraQuery, type MoraTime } from '@/utils/kana-timing'
 import { READING_VOICE, voicevoxAudioPath, voicevoxVoiceOf } from '@/constants/voicevox';
 import { spokenJapanese } from '@/utils/japanese-display';
 import type { GrammarExample, RubySegment } from '@/types/course';
-import { parseRubyText } from '@/utils/ruby-text';
+import { parseRubyText, rubyPlain, rubyReading } from '@/utils/ruby-text';
 import {
   fewestForced,
   isKanaText,
@@ -395,8 +395,11 @@ function oldLessonClipPaths(): Set<string> {
       ...collectSiteWords(level),
       ...collectSiteSentences(level)
     ]) {
-      paths.add(voicevoxAudioPath(siteText, READING_VOICE));
-      paths.add(voicevoxAudioPath(siteText, voicevoxVoiceOf(voice)));
+      // Those clips were named after the kana of a word or the plain text of a sentence.
+      for (const text of [rubyReading(siteText), rubyPlain(siteText)]) {
+        paths.add(voicevoxAudioPath(text, READING_VOICE));
+        paths.add(voicevoxAudioPath(text, voicevoxVoiceOf(voice)));
+      }
     }
   }
 

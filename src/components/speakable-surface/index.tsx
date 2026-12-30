@@ -5,6 +5,7 @@ import type { SxProps, Theme } from '@mui/material';
 import { Box, Paper } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 import {
   speakJapanese,
   usePreloadJapaneseAudio,
@@ -21,8 +22,11 @@ import { askDataAttributes, type AskContext } from '@/features/flashcards/study-
 const PLAY_CLASS = 'speakable-play';
 
 type SpeakableSurfaceProps = {
-  /** Japanese text spoken when the whole surface is activated; null leaves a plain, silent surface. */
-  text: string | null;
+  /**
+   * Japanese text spoken when the whole surface is activated, with its furigana (`{降|お}ります`: the
+   * clip is named after both); null leaves a plain, silent surface.
+   */
+  text: RubyText | null;
   sx?: SxProps<Theme>;
   /** Text the study menu (ChatGPT, Google Translate) asks about when opened on this surface. */
   askText?: string;
@@ -59,11 +63,12 @@ export function SpeakableSurface({
   const { t } = useTranslation();
   const speechEnabled = useSpeechEnabled();
   const canSpeak = speechEnabled && text !== null;
-  const spokenText = formatJapaneseDisplay(text ?? '');
+  const spoken = text ?? '';
+  const shownText = formatJapaneseDisplay(rubyPlain(spoken));
   const sxOverrides = Array.isArray(sx) ? sx : [sx];
-  const handleSpeak = useCallback(() => speakJapanese(spokenText, voice), [spokenText, voice]);
+  const handleSpeak = useCallback(() => speakJapanese(spoken, voice), [spoken, voice]);
   const speechClick = useSpeechClickHandler(onSpeak ?? handleSpeak);
-  const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(spokenText, voice);
+  const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(spoken, voice);
 
   return (
     <Paper
@@ -88,7 +93,7 @@ export function SpeakableSurface({
           component="button"
           type="button"
           className={PLAY_CLASS}
-          aria-label={label ?? `${t('common.playAudio')}: ${spokenText}`}
+          aria-label={label ?? `${t('common.playAudio')}: ${shownText}`}
           onClick={(event) => {
             event.stopPropagation();
             handleSpeak();

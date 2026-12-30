@@ -3,6 +3,7 @@
 import { Box, Paper, Stack, Typography } from '@mui/material';
 import { RubyProse } from '@/components/ruby-prose';
 import type { VerbMasuRow, VerbNaiRow } from '@/constants/courses/n5/reference/types.ts';
+import { verbSpeech } from '@/constants/courses/n5/reference/verb-speech.ts';
 import { Heading } from '@/components/heading';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import { WORD_VOICE } from '@/constants/voicevox.ts';
@@ -82,7 +83,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.speech ?? row.surface} voice={WORD_VOICE}>
+                  <SpeakableTableText text={verbSpeech(row)} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
                       {row.surface}
                       {row.context && (
@@ -118,7 +119,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.te} voice={WORD_VOICE}>
+                  <SpeakableTableText text={verbSpeech(row, row.te)} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja">
                       {row.te}
                     </Typography>
@@ -132,7 +133,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.dict} voice={WORD_VOICE}>
+                  <SpeakableTableText text={verbSpeech(row, row.dict)} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja">
                       {row.dict}
                     </Typography>
@@ -150,9 +151,11 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
 type VerbNaiTableProps = {
   id: string;
   rows: VerbNaiRow[];
+  /** The same verbs in the ます table, in the same order: their kanji. */
+  verbs: VerbMasuRow[];
 };
 
-export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
+export function VerbNaiTable({ id, rows, verbs }: VerbNaiTableProps) {
   const { t } = useTranslation();
   const columns = [
     'referenceVerbColNai',
@@ -235,7 +238,7 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
                       verticalAlign: 'top'
                     }}
                   >
-                    <SpeakableTableText text={row.ta} voice={WORD_VOICE}>
+                    <SpeakableTableText text={verbSpeech(verbs[index], row.ta)} voice={WORD_VOICE}>
                       <Typography variant="body1" lang="ja">
                         {row.ta}
                       </Typography>
@@ -291,7 +294,7 @@ export function VerbGroupSection({ groupId, group, masu, nai }: VerbGroupSection
         {t(`course.referenceVerbGroup${group}`)}
       </Heading>
       <VerbMasuTable id={`${groupId}-masu`} rows={masu} />
-      <VerbNaiTable id={`${groupId}-nai`} rows={nai} />
+      <VerbNaiTable id={`${groupId}-nai`} rows={nai} verbs={masu} />
     </Stack>
   );
 }

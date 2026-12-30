@@ -18,6 +18,7 @@ export type ReferenceArticleSubsection<T = string> = {
 export type ReferenceTableCell<T = string> = {
   ja?: RubyText;
   meaning?: T;
+  /** How `ja` is read, or, for a cell in kana, the same word with its kanji (`{二本|にほん}`). */
   speech?: string;
   text?: T;
   /** A row label; a plain string when it is only a number. */
@@ -41,8 +42,6 @@ export type VerbMasuRow = {
   reading: string;
   te: string;
   dict: string;
-  /** Read aloud in place of `surface`, whose clip another verb written the same already has. */
-  speech?: string;
   context?: string;
 };
 

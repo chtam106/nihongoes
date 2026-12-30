@@ -1,5 +1,6 @@
 'use client';
 
+import { spokenCell } from '@/utils/ruby-text.ts';
 import { Box, Paper, Typography } from '@mui/material';
 import type {
   ReferenceTableCell,
@@ -12,7 +13,6 @@ import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
-import { rubyPlain } from '@/utils/ruby-text.ts';
 
 type ReferenceTableCellViewProps = {
   cell: ReferenceTableCell;
@@ -50,7 +50,13 @@ function ReferenceTableCellView({ cell }: ReferenceTableCellViewProps) {
 
   if (cell.ja) {
     return (
-      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)} voice={WORD_VOICE}>
+      <SpeakableTableText
+        text={spokenCell({
+          ja: cell.ja,
+          speech: cell.speech
+        })}
+        voice={WORD_VOICE}
+      >
         {content}
       </SpeakableTableText>
     );

@@ -1,4 +1,4 @@
-import { rubyPlain, rubyReading, type RubyText } from '@/utils/ruby-text.ts';
+import { rubyPlain, rubyReading, spokenWord, type RubyText } from '@/utils/ruby-text.ts';
 
 /**
  * The reading of the picture words written without furigana (a name tag, a shop sign, a price board,
@@ -43,4 +43,12 @@ export function wordSpeech(word: RubyText): string {
   return /[\p{Script=Han}０-９]/u.test(reading)
     ? (PICTURE_READINGS[rubyPlain(word)] ?? reading)
     : reading;
+}
+
+/** What a click on a word reads aloud: the word as written with its reading. */
+export function wordClip(word: RubyText): RubyText {
+  return spokenWord({
+    kana: wordSpeech(word),
+    kanji: rubyPlain(word)
+  });
 }

@@ -186,3 +186,23 @@ describe('cardVoice', () => {
     expect(voicevoxAudioPath('ねこ', WORD_VOICE)).toMatch(/^ja-JP-Neural2-C\/\w+\.m4a$/);
   });
 });
+
+describe('clip names', () => {
+  const name = (text: string) => voicevoxAudioPath(text, WORD_VOICE);
+
+  it('tell apart words that share only the writing or only the reading', () => {
+    expect(name('{降|お}ります')).not.toBe(name('{降|ふ}ります'));
+    expect(name('{雨|あめ}')).not.toBe(name('{飴|あめ}'));
+  });
+
+  it('are the same however the furigana is split, and with learner spaces', () => {
+    expect(name('{降|お}ります')).toBe(name('{降ります|おります}'));
+    expect(name('{私|わたし}は {学|がく}{生|せい}です。')).toBe(
+      name('{私|わたし}は{学生|がくせい}です。')
+    );
+  });
+
+  it('do not change for a text with no furigana', () => {
+    expect(name('ねこ')).toBe(name('{ねこ|ねこ}'));
+  });
+});

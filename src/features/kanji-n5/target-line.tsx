@@ -10,7 +10,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 import { shownJapanese } from '@/utils/japanese-display.ts';
 import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
-import { wordSpeech } from './picture-readings.ts';
+import { wordClip } from './picture-readings.ts';
 import { splitTargets } from './target-text.ts';
 
 /** An empty `（ ）`: a gap to fill, drawn with a fixed width, since the text loses its wide spaces. */
@@ -173,7 +173,7 @@ function RevealableWord({ text }: Pick<TargetWordProps, 'text'>) {
           >
             <FuriganaText {...rubyTextParts(text)} always />
           </Box>
-          <SpeakButton text={wordSpeech(text)} size="medium" voice={WORD_VOICE} />
+          <SpeakButton text={wordClip(text)} size="medium" voice={WORD_VOICE} />
         </Box>
       </DetailsDialog>
     </>

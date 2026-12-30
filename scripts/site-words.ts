@@ -4,6 +4,7 @@
  */
 import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { getN5Reference } from '@/constants/courses/n5/reference';
+import { verbSpeech } from '@/constants/courses/n5/reference/verb-speech';
 import {
   conversationVoices,
   GOOGLE_GRAMMAR_LEVELS,
@@ -18,7 +19,15 @@ import { collectKanjiN5Speech } from '@/features/kanji-n5/spoken-texts';
 import { kanjiTracksIn } from '@/constants/kanji/tracks';
 import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
 import { spokenJapanese } from '@/utils/japanese-display';
-import { rubyPlain, vocabKana, type RubyText } from '@/utils/ruby-text';
+import {
+  rubyPlain,
+  rubyReading,
+  spokenCell,
+  spokenWord,
+  vocabKana,
+  vocabKanji,
+  type RubyText
+} from '@/utils/ruby-text';
 import { phraseSsml, wordYomigana, yomiganaSsml } from '@/utils/yomigana';
 import type { GrammarExample, ReferenceBlock, VocabItem } from '@/types/course';
 
@@ -26,9 +35,8 @@ import type { GrammarExample, ReferenceBlock, VocabItem } from '@/types/course';
 const N5_REFERENCE = 'n5-reference';
 
 /**
- * Every level `pnpm google:audio` makes, in the order to make them (words with the same kana share
- * the clip of the first one made): the courses, the N5 reference page, the Kanji N5 and N4 units
- * and the kanji tracks.
+ * Every level `pnpm google:audio` makes, in the order to make them: the courses, the N5
+ * reference page, the Kanji N5 and N4 units and the kanji tracks.
  */
 export const GOOGLE_LEVELS: readonly string[] = [
   ...COURSE_LEVELS,
@@ -44,8 +52,8 @@ export type SiteWord = {
   text: string;
   /** In kana, from its furigana. */
   reading: string;
-  /** What the site passes to `speakJapanese`: names the file. */
-  siteText: string;
+  /** What the site passes to `speakJapanese`, with its furigana: names the file. */
+  siteText: RubyText;
   /** What Google is sent. */
   ssml: string;
   voice: GoogleVoice;
@@ -57,7 +65,7 @@ function sentence(id: string, ja: RubyText, voice: GoogleVoice): SiteWord {
     id,
     text: spokenJapanese(rubyPlain(ja)),
     reading: sentenceReading(ja),
-    siteText: rubyPlain(ja),
+    siteText: ja,
     ssml: phraseSsml(ja),
     voice
   };
@@ -71,7 +79,11 @@ function courseWord(id: string, item: VocabItem): SiteWord {
     id,
     text,
     reading,
-    siteText: item.speech ?? vocabKana(item),
+    siteText: spokenWord({
+      speech: item.speech,
+      kana: vocabKana(item),
+      kanji: vocabKanji(item)
+    }),
     ssml: yomiganaSsml(text, wordYomigana(reading)),
     voice: WORD_VOICE
   };
@@ -81,30 +93,47 @@ const kanjiWord = (id: string, text: string, reading: string): SiteWord => ({
   id,
   text,
   reading,
-  siteText: reading,
+  siteText: spokenWord({
+    kana: reading,
+    kanji: text
+  }),
   ssml: yomiganaSsml(text, wordYomigana(reading)),
   voice: KANJI_VOICE
 });
 
-/** A word of a table the site speaks as written (`text`), such as a verb form. */
-const tableWord = (id: string, text: string, reading: string): SiteWord => ({
-  id,
-  text,
-  reading,
-  siteText: text,
-  ssml: yomiganaSsml(text, wordYomigana(reading)),
-  voice: WORD_VOICE
-});
+/** A form of a verb of the reference page's tables, sent whole, so its accent is right. */
+function verbWord(id: string, ja: RubyText): SiteWord {
+  const text = rubyPlain(ja);
+  const reading = rubyReading(ja);
+
+  return {
+    id,
+    text,
+    reading,
+    siteText: ja,
+    ssml: yomiganaSsml(text, wordYomigana(reading)),
+    voice: WORD_VOICE
+  };
+}
 
 /** A phrase or table cell with furigana, spoken as its `speech` when it has one. */
-const phraseWord = (id: string, ja: RubyText, speech?: string): SiteWord => ({
-  id,
-  text: spokenJapanese(rubyPlain(ja)),
-  reading: speech ?? spokenJapanese(sentenceReading(ja)),
-  siteText: speech ?? rubyPlain(ja),
-  ssml: speech ? yomiganaSsml(spokenJapanese(rubyPlain(ja)), wordYomigana(speech)) : phraseSsml(ja),
-  voice: WORD_VOICE
-});
+function phraseWord(id: string, ja: RubyText, speech?: string): SiteWord {
+  const siteText = spokenCell({
+    ja,
+    speech
+  });
+  const text = spokenJapanese(rubyPlain(siteText));
+  const reading = sentenceReading(siteText);
+
+  return {
+    id,
+    text,
+    reading,
+    siteText,
+    ssml: speech ? yomiganaSsml(text, wordYomigana(reading)) : phraseSsml(ja),
+    voice: WORD_VOICE
+  };
+}
 
 /** What a reference block reads aloud: its words, the phrases of a list, the cells of a table. */
 function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
@@ -133,8 +162,8 @@ function referenceWords(id: string, block: ReferenceBlock): SiteWord[] {
 }
 
 /**
- * The words of the N5 reference page: the verb tables (each ます form as written, its て and
- * dictionary forms, each た form) and the cells of the appendix charts.
+ * The words of the N5 reference page: the verb tables (the ます, て, dictionary and た forms) and the
+ * cells of the appendix charts.
  */
 function n5ReferenceWords(): SiteWord[] {
   const { verbs, appendix } = getN5Reference('vi');
@@ -142,11 +171,11 @@ function n5ReferenceWords(): SiteWord[] {
   return [
     ...Object.entries(verbs).flatMap(([group, { masu, nai }]) => [
       ...masu.flatMap((row, index) => [
-        tableWord(`${group}:masu${index}`, row.speech ?? row.surface, `${row.reading}ます`),
-        tableWord(`${group}:te${index}`, row.te, row.te),
-        tableWord(`${group}:dict${index}`, row.dict, row.dict)
+        verbWord(`${group}:masu${index}`, verbSpeech(row)),
+        verbWord(`${group}:te${index}`, verbSpeech(row, row.te)),
+        verbWord(`${group}:dict${index}`, verbSpeech(row, row.dict))
       ]),
-      ...nai.map((row, index) => tableWord(`${group}:ta${index}`, row.ta, row.ta))
+      ...nai.map((row, index) => verbWord(`${group}:ta${index}`, verbSpeech(masu[index], row.ta)))
     ]),
     ...appendix.flatMap((section) =>
       section.rows.flatMap((row, rowIndex) =>
@@ -224,11 +253,11 @@ export function collectSiteWords(
         id,
         text,
         // Without [な], which is not read.
-        reading: spokenJapanese(siteText),
+        reading: spokenJapanese(rubyReading(siteText)),
         siteText,
         // A particle は / へ stays as written; a word is sent whole, so its accent is right.
         ssml: !/[はへ]/.test(ja.replace(/\{[^}]*\}/g, ''))
-          ? yomiganaSsml(text, wordYomigana(siteText))
+          ? yomiganaSsml(text, wordYomigana(rubyReading(siteText)))
           : phraseSsml(ja),
         voice: WORD_VOICE
       };

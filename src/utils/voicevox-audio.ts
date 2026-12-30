@@ -4,6 +4,7 @@ import {
   voicevoxAudioPath,
   type SpeechVoice
 } from '@/constants/voicevox.ts';
+import type { RubyText } from '@/utils/ruby-text.ts';
 
 /**
  * Clips remade after they were first uploaded (`v30/abc.m4a` -> 2), written by pnpm voicevox:upload.
@@ -35,7 +36,7 @@ let pendingStart: number | null = null;
  * (playing, paused or just ended); `undefined` otherwise (another clip, a fallback voice, Web
  * Speech). The listening transcript marks the character being read with it.
  */
-export function voicevoxPlaybackMs(text: string, voice: SpeechVoice): number | undefined {
+export function voicevoxPlaybackMs(text: RubyText, voice: SpeechVoice): number | undefined {
   if (!audioElement) {
     return undefined;
   }
@@ -67,7 +68,7 @@ export function voicevoxClipLengthsVersion(): number {
 }
 
 /** The clip's length in seconds; null when there is no clip, undefined while it is not loaded. */
-export function voicevoxClipSeconds(text: string, voice: SpeechVoice): number | null | undefined {
+export function voicevoxClipSeconds(text: RubyText, voice: SpeechVoice): number | null | undefined {
   const path = voicevoxAudioPath(text, voice);
 
   return clipSeconds.get(path) ?? (missingPaths.has(path) ? null : undefined);
@@ -120,7 +121,7 @@ export function resumeVoicevoxAudio(): boolean {
  * Warms the browser cache for the VOICEVOX clip of `text` in `voice`. Deduped per session across
  * both preloads and plays, and uses an `<audio>` element so CORS headers are not required.
  */
-export function preloadVoicevoxAudio(text: string, voice: SpeechVoice): void {
+export function preloadVoicevoxAudio(text: RubyText, voice: SpeechVoice): void {
   if (typeof window === 'undefined' || !isVoicevoxAudioAvailable()) {
     return;
   }
@@ -160,7 +161,7 @@ export function preloadVoicevoxAudio(text: string, voice: SpeechVoice): void {
  * decode error), remembers it and calls `onMissing`, so the caller can speak with Web Speech instead.
  */
 export function playVoicevoxAudio(
-  text: string,
+  text: RubyText,
   voice: SpeechVoice,
   onMissing: () => void,
   onEnd?: () => void,

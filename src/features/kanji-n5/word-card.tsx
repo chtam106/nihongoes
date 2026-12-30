@@ -9,7 +9,7 @@ import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { shownHanViet } from './han-viet.ts';
-import { wordSpeech } from './picture-readings.ts';
+import { wordClip } from './picture-readings.ts';
 
 export type BookWord<T = string> = {
   word: RubyText;
@@ -52,7 +52,7 @@ export function WordText({ word, meaning, compact = false }: WordCardProps) {
 export function WordCard({ word, meaning, compact = false }: WordCardProps) {
   return (
     <SpeakableSurface
-      text={wordSpeech(word)}
+      text={wordClip(word)}
       voice={WORD_VOICE}
       label={`${rubyPlain(word)}, ${meaning}`}
       sx={

@@ -14,8 +14,6 @@ import { miniDialogueVoices } from '@/constants/voicevox.ts';
 import type { DialogueSpeaker } from '@/types/course.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
-import { rubyPlain } from '@/utils/ruby-text.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { SheetSection } from './sheet.tsx';
 import { TargetLine } from './target-line.tsx';
@@ -65,11 +63,11 @@ type UsageBlockProps = {
 function UsageBlock({ lines }: UsageBlockProps) {
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
-  const spoken = lines.map(({ ja }) => rubyPlain(withoutTargets(ja)));
+  const spoken = lines.map(({ ja }) => withoutTargets(ja));
   const voices = miniDialogueVoices(lines);
   const player = useDialoguePlayer(
     lines.map(({ speaker }, index) => ({
-      text: formatJapaneseDisplay(spoken[index]),
+      text: spoken[index],
       voice: voices[index],
       speaker: speaker?.name ?? 'example'
     }))

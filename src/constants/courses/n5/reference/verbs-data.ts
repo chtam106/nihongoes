@@ -1530,7 +1530,6 @@ export const n5VerbGroup2Masu: VerbMasuRow[] = [
     reading: 'おり',
     te: 'おりて',
     dict: 'おりる',
-    speech: 'おります',
     context: 'でんしゃを〜'
   },
   {

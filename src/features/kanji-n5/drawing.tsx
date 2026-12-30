@@ -9,7 +9,7 @@ import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 import { rubyPlain, rubyReading, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
-import { wordSpeech } from './picture-readings.ts';
+import { wordClip, wordSpeech } from './picture-readings.ts';
 
 /** What the pictures of the units are drawn with: one ink, one line, one kind of card. */
 export const INK = '#37474f';
@@ -116,7 +116,7 @@ export function SpeakingBox({ word, meaning, sx, children }: SpeakingBoxProps) {
 
   return (
     <SpeakableSurface
-      text={wordSpeech(word)}
+      text={wordClip(word)}
       voice={WORD_VOICE}
       label={meaning ? `${written}, ${meaning}` : written}
       sx={[
@@ -307,7 +307,7 @@ function FlipWord({ word, meaning, children, wordSx, sx }: FlipWordProps) {
               }
             }}
           >
-            <SpeakButton text={reading} voice={WORD_VOICE} size="medium" />
+            <SpeakButton text={wordClip(word)} voice={WORD_VOICE} size="medium" />
           </Box>
         </Box>
       </Box>
