@@ -97,10 +97,6 @@ export const kanjiN5 = {
     vi: 'Hiện cách đọc',
     en: 'Show readings'
   },
-  hideReading: {
-    vi: 'Ẩn cách đọc',
-    en: 'Hide readings'
-  },
   meaningHint: {
     vi: 'Bấm vào từng chữ kanji để xem nghĩa của chữ đó.',
     en: 'Click any kanji to see what it means.'

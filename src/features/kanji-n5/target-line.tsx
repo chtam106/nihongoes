@@ -3,10 +3,14 @@
 import { Fragment, useState, type KeyboardEvent, type MouseEvent } from 'react';
 import { Box } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
+import { DetailsDialog } from '@/components/kanji-gloss';
+import { SpeakButton } from '@/components/speak-button';
+import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 import { shownJapanese } from '@/utils/japanese-display.ts';
 import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+import { wordSpeech } from './picture-readings.ts';
 import { splitTargets } from './target-text.ts';
 
 /** An empty `（ ）`: a gap to fill, drawn with a fixed width, since the text loses its wide spaces. */
@@ -25,6 +29,13 @@ const TARGET_SX = {
   borderBottom: 1,
   borderColor: 'text.primary',
   pb: '1px'
+} as const;
+
+/** A word to click stands out: a thick pink underline, no fill (per the user's choice). */
+const CLICKABLE_TARGET_SX = {
+  borderBottom: 2,
+  borderColor: 'primary.main',
+  cursor: 'pointer'
 } as const;
 
 type PlainTextProps = {
@@ -91,53 +102,88 @@ function TargetWord({ text, showReading }: TargetWordProps) {
 }
 
 /**
- * A word whose reading the learner shows by clicking it, and hides again the same way (per the
- * user's choice: each word on its own, no button for the whole sentence). The click stays here, so
- * the sentence around it is not read aloud.
+ * A word whose reading opens in a small modal on a click (per the user's choice: each word on its
+ * own, never over the word in the sentence). The click stays here, so the sentence around it is
+ * not read aloud.
  */
 function RevealableWord({ text }: Pick<TargetWordProps, 'text'>) {
   const { t } = useTranslation();
-  const [showReading, setShowReading] = useState(false);
-  const label = showReading ? t('kanjiN5.hideReading') : t('kanjiN5.showReading');
-  const toggle = (event: MouseEvent | KeyboardEvent) => {
+  const [open, setOpen] = useState(false);
+  const word = rubyPlain(text);
+  const show = (event: MouseEvent | KeyboardEvent) => {
     event.stopPropagation();
-    setShowReading((value) => !value);
+    setOpen(true);
   };
 
   return (
-    <Box
-      component="span"
-      role="button"
-      tabIndex={0}
-      aria-label={label}
-      aria-pressed={showReading}
-      onPointerDown={(event) => event.stopPropagation()}
-      onClick={toggle}
-      onKeyDown={(event) => {
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault();
-          toggle(event);
-        }
-      }}
-      sx={[
-        TARGET_SX,
-        {
-          cursor: 'pointer',
-          borderRadius: 0.5
-        },
-        (theme) => ({ '&:focus-visible': focusVisibleSx(theme) })
-      ]}
-    >
-      {showReading && <FuriganaText {...rubyTextParts(text)} always />}
-      {!showReading && <FuriganaText text={rubyPlain(text)} />}
-    </Box>
+    <>
+      <Box
+        component="span"
+        role="button"
+        tabIndex={0}
+        aria-label={`${word}, ${t('kanjiN5.showReading')}`}
+        aria-haspopup="dialog"
+        onPointerDown={(event) => event.stopPropagation()}
+        onClick={show}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            show(event);
+          }
+        }}
+        sx={[
+          TARGET_SX,
+          CLICKABLE_TARGET_SX,
+          (theme) => ({
+            '&:focus-visible': focusVisibleSx(theme)
+          })
+        ]}
+      >
+        <FuriganaText text={word} />
+      </Box>
+      <DetailsDialog
+        open={open}
+        onClose={() => setOpen(false)}
+        label={`${t('kanjiN5.reading')}: ${word}`}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            // On a phone the button goes under a long word (電話をかけました), which stays whole.
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 1,
+            // As much room on the left as the close button takes on the right.
+            pl: { sm: 4 }
+          }}
+        >
+          <Box
+            lang="ja"
+            sx={{
+              // The furigana makes its own room: a taller line would only add space under the word.
+              lineHeight: 1,
+              whiteSpace: 'nowrap',
+              // The longest words (友達に会いました) fit a phone.
+              fontSize: {
+                xs: '1.5rem',
+                sm: '2rem'
+              }
+            }}
+          >
+            <FuriganaText {...rubyTextParts(text)} always />
+          </Box>
+          <SpeakButton text={wordSpeech(text)} size="medium" voice={WORD_VOICE} />
+        </Box>
+      </DetailsDialog>
+    </>
   );
 }
 
 type TargetLineProps = {
   ja: string;
   showReading?: boolean;
-  /** Each underlined word shows its reading on a click of that word (`使い方`). */
+  /** Each underlined word opens its reading in a modal on a click (`使い方`). */
   revealOnClick?: boolean;
   /** Take the text size and line height of the parent (a dialogue line). */
   inherit?: boolean;
