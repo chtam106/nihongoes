@@ -24,9 +24,7 @@ export type Unit40Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  partyCaption: T;
   partyNote: T;
-  scenesCaption: T;
   scenes: Unit40Scene<T>[];
 };
 
@@ -933,14 +931,9 @@ const unit40Content: Unit40Content<Bilingual> = {
         meaning: b('tiệc cuối năm, tiệc tất niên', 'year-end party')
       }
     ],
-    partyCaption: b('Tiệc cuối năm của công ty', "A company's year-end party"),
     partyNote: b(
       'Tấm biển ghi 忘年会 (tiệc cuối năm). Trên bàn có mấy chai bia, đếm bằng 本. Mọi người cởi giày (靴) trước khi lên sàn.',
       'The banner says 忘年会 (year-end party). The bottles of beer on the table are counted with 本. Everyone takes off their shoes (靴) before stepping up.'
-    ),
-    scenesCaption: b(
-      'Giày, thuyết trình, đếm và đồ ăn còn lại',
-      'Shoes, presenting, counting and leftovers'
     ),
     scenes: [
       {

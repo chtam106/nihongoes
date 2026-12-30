@@ -25,9 +25,7 @@ export type Unit26Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  mainCaption: T;
   mainNote: T;
-  cardsCaption: T;
   cards: Unit26Card<T>[];
 };
 
@@ -889,14 +887,9 @@ const unit26Content: Unit26Content<Bilingual> = {
         meaning: b('bên cạnh', 'beside')
       }
     ],
-    mainCaption: b('Bãi đỗ xe ở bên cạnh tòa thị chính', 'A parking lot beside the city hall'),
     mainNote: b(
       '駐車場 ở 横 của 市役所, tức là sát bên trái hoặc bên phải tòa nhà. Trên biển của bãi đỗ xe ở Nhật thường có chữ P.',
       'The 駐車場 is at the 横 of the 市役所, that is, right beside the building. In Japan the sign of a parking lot often has a P on it.'
-    ),
-    cardsCaption: b(
-      'Cái mũ, nhặt, vứt và đến muộn',
-      'A hat, picking up, throwing away and being late'
     ),
     cards: [
       {

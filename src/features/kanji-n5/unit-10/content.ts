@@ -26,7 +26,6 @@ export type Shop<T = string> = {
 };
 
 export type Unit10Picture<T = string> = {
-  caption: T;
   note: T;
   shops: Shop<T>[];
 };
@@ -768,7 +767,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit10Content: Unit10Content<Bilingual> = {
   picture: {
-    caption: b('Sáu biển hiệu trên một con phố', 'Six signs on a street'),
     note: b(
       'Ở Nhật, biển hiệu thường chỉ ghi thứ được bán hoặc dạy ở đó, bằng một, hai chữ kanji. Đọc được 酒 là biết đó là tiệm rượu, đọc được 写真 là biết đó là tiệm chụp ảnh.',
       'In Japan a sign often just says what is sold or taught there, in one or two kanji. If you can read 酒 you know it is a liquor store, and 写真 tells you it is a photo studio.'

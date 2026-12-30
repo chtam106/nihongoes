@@ -22,11 +22,9 @@ export type Unit45Scene = 'score' | 'papers' | 'pay' | 'rent' | 'price' | 'work'
 
 /** What the opening picture says. */
 export type Unit45Picture<T = string> = {
-  windyCaption: T;
   /** The words of the drawing, listed under it. */
   words: { word: string; meaning: T }[];
   windyNote: T;
-  scenesCaption: T;
   scenes: {
     id: Unit45Scene;
     word: string;
@@ -856,10 +854,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit45Content: Unit45Content<Bilingual> = {
   picture: {
-    windyCaption: b(
-      'Buổi bắn pháo hoa bị hủy vì gió mạnh',
-      'The fireworks are off because of the wind'
-    ),
     words: [
       {
         word: '{花|はな}{火|び}{大|たい}{会|かい}',
@@ -878,7 +872,6 @@ const unit45Content: Unit45Content<Bilingual> = {
       'Tấm biển ghi 花火大会 (hội bắn pháo hoa) và 中止: hôm nay không bắn nữa. Gió (風) thổi cong cả cây, còn hai người đến xem thì thấy thật đáng tiếc (残念).',
       'The board says 花火大会 (fireworks festival) and 中止: it is called off. The wind (風) is bending the tree, and the two people who came to watch think it is a pity (残念).'
     ),
-    scenesCaption: b('Điểm số, công việc và tiền bạc', 'Scores, work and money'),
     scenes: [
       {
         id: 'score',

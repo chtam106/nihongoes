@@ -19,14 +19,12 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit48Picture<T = string> = {
-  shopCaption: T;
   shopNote: T;
   /** The words on the two doors, from left to right. */
   words: {
     word: string;
     meaning: T;
   }[];
-  scenesCaption: T;
   scenes: Unit48Scene<T>[];
 };
 
@@ -893,10 +891,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit48Content: Unit48Content<Bilingual> = {
   picture: {
-    shopCaption: b(
-      'Cùng một quán, trước và sau giờ mở cửa',
-      'The same restaurant, before and after it opens'
-    ),
     shopNote: b(
       'Nhìn biển trên cửa: 準備中 là quán đang chuẩn bị, chưa vào được. 営業中 là quán đang mở cửa.',
       'Look at the sign on the door: 準備中 means they are getting ready and you cannot go in yet. 営業中 means they are open.'
@@ -911,7 +905,6 @@ const unit48Content: Unit48Content<Bilingual> = {
         meaning: b('đang mở cửa', 'open')
       }
     ],
-    scenesCaption: b('Sữa bò, judo và một ngày bận rộn', 'Milk, judo and a busy day'),
     scenes: [
       {
         id: 'milk',

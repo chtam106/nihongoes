@@ -19,9 +19,7 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit19Picture<T = string> = {
-  familyCaption: T;
   familyNote: T;
-  scenesCaption: T;
   /** The parents, then the children from the oldest to the youngest. */
   parents: Relative<T>[];
   children: Relative<T>[];
@@ -774,12 +772,10 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit19Content: Unit19Content<Bilingual> = {
   picture: {
-    familyCaption: b('Gia đình tôi', 'My family'),
     familyNote: b(
       'Tiếng Nhật phân biệt anh với em trai, chị với em gái bằng những chữ riêng. Các từ trong hình là cách nói về người nhà của mình.',
       'Japanese has separate words for older and younger brothers and sisters. The words in the picture are for your own family.'
     ),
-    scenesCaption: b('Ngôi nhà, biển và đồng hồ', 'A house, the sea and a clock'),
     parents: [
       {
         id: 'father',

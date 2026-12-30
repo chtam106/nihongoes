@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import { DRAWING_CARD_SX, Caption, DrawingCard, FIGURE_SX } from '@/features/kanji-n5/drawing.tsx';
+import { DRAWING_CARD_SX, DrawingCard, FIGURE_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { SeasonKanji, Unit18Content } from './content.ts';
 
@@ -102,7 +102,6 @@ export function Unit18Picture({ picture }: Unit18PictureProps) {
             </SceneCard>
           ))}
         </Box>
-        <Caption>{picture.seasonsCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>
@@ -121,7 +120,6 @@ export function Unit18Picture({ picture }: Unit18PictureProps) {
             </SceneCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.openingNote]} />
     </Box>

@@ -25,9 +25,7 @@ export type Unit28Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  mainCaption: T;
   mainNote: T;
-  cardsCaption: T;
   cards: Unit28Card<T>[];
 };
 
@@ -906,14 +904,9 @@ const unit28Content: Unit28Content<Bilingual> = {
         meaning: b('phong cảnh', 'scenery')
       }
     ],
-    mainCaption: b('Cảnh nhìn từ nhà bếp', 'The view from the kitchen'),
     mainNote: b(
       'Đứng trong 台所 (nhà bếp) nhìn ra cửa sổ thì thấy 景色 (phong cảnh). Lá cây mùa thu có 色 (màu) đỏ và vàng.',
       'From the 台所 (kitchen) you can see the 景色 (scenery) through the window. The autumn leaves have a red and a yellow 色 (color).'
-    ),
-    cardsCaption: b(
-      'Sức lực, cơn sốt, buồn ngủ và lựa chọn',
-      'Strength, a fever, being sleepy and choosing'
     ),
     cards: [
       {

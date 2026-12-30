@@ -22,14 +22,12 @@ export type Unit47Scene = 'experiment' | 'garden' | 'magazine' | 'typhoon' | 'po
 
 /** What the opening picture says. */
 export type Unit47Picture<T = string> = {
-  festivalCaption: T;
   festivalNote: T;
   /** What there is at the festival, listed under the drawing. */
   words: {
     word: string;
     meaning: T;
   }[];
-  scenesCaption: T;
   scenes: {
     id: Unit47Scene;
     word: string;
@@ -927,7 +925,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit47Content: Unit47Content<Bilingual> = {
   picture: {
-    festivalCaption: b('Lễ hội mùa hè của thị trấn', 'The summer festival of a town'),
     festivalNote: b(
       'Chữ 祭 (lễ hội) hay được viết trên đèn lồng và quạt. Buổi tối, mọi người tụ họp (集まります) quanh các quầy hàng, xem pháo hoa và làm quen với nhau (知り合います).',
       'The kanji 祭 (festival) is often written on paper lanterns and fans. In the evening people gather (集まります) around the stalls, watch the fireworks and get to know each other (知り合います).'
@@ -942,7 +939,6 @@ const unit47Content: Unit47Content<Bilingual> = {
         meaning: b('bánh bạch tuộc nướng', 'octopus balls')
       }
     ],
-    scenesCaption: b('Từ khoa học đến nỗi sợ', 'From science to fear'),
     scenes: [
       {
         id: 'experiment',

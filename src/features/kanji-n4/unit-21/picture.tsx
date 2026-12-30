@@ -108,7 +108,6 @@ export function Unit21Picture({ picture }: Unit21PictureProps) {
               );
             })}
           </Box>
-          <Caption>{picture.scenesCaption}</Caption>
         </Box>
       </Box>
       <SheetNote lines={[picture.note]} />

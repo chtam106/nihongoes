@@ -25,9 +25,7 @@ export type Unit25Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  mainCaption: T;
   mainNote: T;
-  cardsCaption: T;
   cards: Unit25Card<T>[];
 };
 
@@ -855,14 +853,9 @@ const unit25Content: Unit25Content<Bilingual> = {
         meaning: b('tàu tốc hành đặc biệt', 'limited express')
       }
     ],
-    mainCaption: b('Ga tàu dừng: 急行 và 特急', 'Where the trains stop: 急行 and 特急'),
     mainNote: b(
       'Mỗi vòng tròn là một ga, vòng tô màu là ga tàu dừng. 急行 bỏ qua một số ga, 特急 dừng ít ga hơn nữa nên đến nơi nhanh hơn.',
       'Each circle is a station, and a colored one is where the train stops. 急行 skips some stations. 特急 stops at even fewer, so it gets there sooner.'
-    ),
-    cardsCaption: b(
-      'Cơm, thế giới, Tết Dương lịch và ngọn núi thấp',
-      'Rice, the world, New Year and a low mountain'
     ),
     cards: [
       {

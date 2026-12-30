@@ -106,9 +106,6 @@ export function Unit3Picture({ labels, people }: Unit3PictureProps) {
             </Box>
           ))}
         </Box>
-        <Typography component="figcaption" color="text.secondary" sx={{ textAlign: 'center' }}>
-          {labels.peopleCaption}
-        </Typography>
       </Box>
       <SheetHint parts={labels.endingsNote} />
     </Box>

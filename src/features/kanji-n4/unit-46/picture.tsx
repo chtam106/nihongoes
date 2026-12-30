@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow
-} from '@/features/kanji-n5/drawing.tsx';
+import { DRAWING_CARD_SX, DrawingCard, FIGURE_SX, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit46Content } from './content.ts';
 
@@ -46,7 +40,6 @@ export function Unit46Picture({ picture }: Unit46PictureProps) {
           <UnitImage unit={46} name="garden" size={[640, 360]} />
           <WordRow words={picture.garden} />
         </Box>
-        <Caption>{picture.gardenCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.gardenNote]} />
 
@@ -74,7 +67,6 @@ export function Unit46Picture({ picture }: Unit46PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

@@ -25,9 +25,7 @@ export type Unit27Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  mainCaption: T;
   mainNote: T;
-  cardsCaption: T;
   cards: Unit27Card<T>[];
 };
 
@@ -920,12 +918,10 @@ const unit27Content: Unit27Content<Bilingual> = {
         meaning: b('sóng', 'wave')
       }
     ],
-    mainCaption: b('Buổi tối ở bờ biển', 'An evening by the sea'),
     mainNote: b(
       'Đứng ở bờ biển thì nhìn thấy pháo hoa và sóng: 花火が見えます, 波が見えます. Nghe thấy cả tiếng chim: 鳥の声が聞こえます.',
       'From the beach you can see the fireworks and the waves: 花火が見えます, 波が見えます. You can hear the birds too: 鳥の声が聞こえます.'
     ),
-    cardsCaption: b('Ngồi, chạy, leo núi và dụng cụ', 'Sitting, running, climbing and tools'),
     cards: [
       {
         id: 'sit',

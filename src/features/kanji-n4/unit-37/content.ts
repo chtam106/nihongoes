@@ -24,9 +24,7 @@ export type Unit37Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  templeCaption: T;
   templeNote: T;
-  scenesCaption: T;
   scenes: Unit37Scene<T>[];
 };
 
@@ -901,12 +899,10 @@ const unit37Content: Unit37Content<Bilingual> = {
         meaning: b('hòn đá', 'stone')
       }
     ],
-    templeCaption: b('Một ngôi chùa bên ao', 'A temple by a pond'),
     templeNote: b(
       'Tòa nhà màu vàng kim là chùa (お寺). Trước chùa có cái ao (池), trong ao có mấy hòn đá (石).',
       'The golden building is a temple (お寺). In front of it is a pond (池) with some stones (石) in it.'
     ),
-    scenesCaption: b('Xuất khẩu, gọi, mời và nhắc nhở', 'Exporting, calling, inviting and warning'),
     scenes: [
       {
         id: 'export',

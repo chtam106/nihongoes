@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DRAWING_CARD_SX,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow
-} from '@/features/kanji-n5/drawing.tsx';
+import { DRAWING_CARD_SX, DrawingCard, FIGURE_SX, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit47Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit47Picture({ picture }: Unit47PictureProps) {
           <UnitImage unit={47} name="festival" size={[640, 360]} />
           <WordRow words={picture.words} />
         </Box>
-        <Caption>{picture.festivalCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.festivalNote]} />
 
@@ -62,7 +55,6 @@ export function Unit47Picture({ picture }: Unit47PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

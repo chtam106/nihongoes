@@ -20,17 +20,14 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit44Picture<T = string> = {
-  patientCaption: T;
   /** The words of the drawing, listed under it. */
   words: { word: string; meaning: T }[];
   patientNote: T;
-  pairsCaption: T;
   pairs: {
     id: 'books' | 'ropes' | 'faces';
     left: { word: string; meaning: T };
     right: { word: string; meaning: T };
   }[];
-  scenesCaption: T;
   scenes: { id: 'break' | 'western' | 'quiet'; word: string; meaning: T }[];
 };
 
@@ -856,7 +853,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit44Content: Unit44Content<Bilingual> = {
   picture: {
-    patientCaption: b('Một người đang bị ốm', 'Someone who is ill'),
     words: [
       {
         word: '{頭|あたま}',
@@ -875,7 +871,6 @@ const unit44Content: Unit44Content<Bilingual> = {
       'Người này đau đầu: 頭が痛いです. Trên bàn có thuốc (薬).',
       'This person has a headache: 頭が痛いです. There is medicine (薬) on the table.'
     ),
-    pairsCaption: b('Các cặp trái nghĩa', 'Pairs of opposites'),
     pairs: [
       {
         id: 'books',
@@ -911,10 +906,6 @@ const unit44Content: Unit44Content<Bilingual> = {
         }
       }
     ],
-    scenesCaption: b(
-      'Cốc vỡ, món Tây và buổi tối yên tĩnh',
-      'A broken cup, Western food and a quiet night'
-    ),
     scenes: [
       {
         id: 'break',

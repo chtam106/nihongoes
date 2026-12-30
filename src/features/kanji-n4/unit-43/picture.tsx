@@ -2,7 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import { Caption, DrawingCard, FIGURE_SX, WordRow } from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit43Content } from './content.ts';
 
@@ -50,7 +50,6 @@ export function Unit43Picture({ picture }: Unit43PictureProps) {
           ))}
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.seasonsCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.seasonsNote]} />
 
@@ -70,7 +69,6 @@ export function Unit43Picture({ picture }: Unit43PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

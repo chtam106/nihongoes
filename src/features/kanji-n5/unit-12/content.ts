@@ -35,7 +35,6 @@ export type StreetSign<T = string> = {
 };
 
 export type Unit12Picture<T = string> = {
-  caption: T;
   note: T;
   signs: StreetSign<T>[];
 };
@@ -836,10 +835,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit12Content: Unit12Content<Bilingual> = {
   picture: {
-    caption: b(
-      'Biển báo và thông báo hay gặp ở Nhật, biển nào cũng có chữ của bài này',
-      'Common signs and notices in Japan, each with a kanji of this unit'
-    ),
     note: b(
       'Chưa cần đọc được cả biển. Hãy tìm chữ của bài trong từng biển và đoán nghĩa: 入 là vào, 出 là ra, 止 là dừng, 立 là đứng, 歩 là đi bộ, 待 là đợi, 売 là bán, 使 là dùng, 作 là làm.',
       'You do not need to read the whole sign yet. Find the kanji of this unit in each one and guess what it says: 入 is go in, 出 go out, 止 stop, 立 stand, 歩 walk, 待 wait, 売 sell, 使 use and 作 make.'

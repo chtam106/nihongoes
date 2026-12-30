@@ -104,7 +104,6 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
             </Box>
           ))}
         </Box>
-        <Caption>{picture.pairsCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>
@@ -136,7 +135,6 @@ export function Unit6Picture({ picture }: Unit6PictureProps) {
             </div>
           ))}
         </Box>
-        <Caption>{picture.shirtsCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>

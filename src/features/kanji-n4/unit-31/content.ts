@@ -31,9 +31,7 @@ export type Unit31Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  townCaption: T;
   townNote: T;
-  scenesCaption: T;
   scenes: Unit31Scene<T>[];
 };
 
@@ -881,14 +879,9 @@ const unit31Content: Unit31Content<Bilingual> = {
         meaning: b('sở thú', 'zoo')
       }
     ],
-    townCaption: b('Một thị trấn nhìn từ trên đồi', 'A town seen from a hill'),
     townNote: b(
       'Trên trời có máy bay (飛行機). Phía dưới, từ trái sang, là đền thờ Thần đạo (神社) với chiếc cổng đỏ, nhà thờ (教会) và sở thú (動物園).',
       'An airplane (飛行機) is flying in the sky. Below, from left to right, are a Shinto shrine (神社) with its red gate, a church (教会) and a zoo (動物園).'
-    ),
-    scenesCaption: b(
-      'Dẫn đi, dự thi, quyết định và tìm thấy',
-      'Taking along, taking an exam, deciding and finding'
     ),
     scenes: [
       {

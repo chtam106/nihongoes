@@ -58,7 +58,6 @@ export function Unit4Picture({ picture }: Unit4PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
 
       <Box component="figure" sx={FIGURE_SX}>

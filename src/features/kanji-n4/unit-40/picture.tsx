@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit40Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit40Picture({ picture }: Unit40PictureProps) {
           <UnitImage unit={40} name="party" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.partyCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.partyNote]} />
 
@@ -73,7 +66,6 @@ export function Unit40Picture({ picture }: Unit40PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

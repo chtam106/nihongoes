@@ -26,7 +26,6 @@ export type Unit50Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  scenesCaption: T;
   scenes: Unit50Scene<T>[];
 };
 
@@ -925,10 +924,6 @@ const unit50Content: Unit50Content<Bilingual> = {
         meaning: b('tên tôi là ~ (khiêm nhường)', 'my name is ~ (humble)')
       }
     ],
-    scenesCaption: b(
-      'Lễ cưới, dẫn khách đi thăm và vô địch',
-      'A wedding, showing visitors around, winning'
-    ),
     scenes: [
       {
         id: 'wedding',

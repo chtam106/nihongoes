@@ -31,9 +31,7 @@ export type Unit34Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  roomsCaption: T;
   roomsNote: T;
-  scenesCaption: T;
   scenes: Unit34Scene<T>[];
 };
 
@@ -878,14 +876,9 @@ const unit34Content: Unit34Content<Bilingual> = {
         meaning: b('bánh kẹo', 'sweets')
       }
     ],
-    roomsCaption: b('Lắp đồ nội thất và trà đạo', 'Assembling furniture and the tea ceremony'),
     roomsNote: b(
       'Bên trái, một người đang lắp đồ nội thất (家具) theo hình (図) trong sách hướng dẫn (説明書). Bên phải là trà đạo (茶道): ăn bánh ngọt (お菓子), xoay bát trà rồi uống.',
       'On the left someone puts furniture (家具) together, following the diagram (図) in the manual (説明書). On the right is a tea ceremony (茶道): you eat a sweet (お菓子), turn the bowl and drink.'
-    ),
-    scenesCaption: b(
-      'Đánh răng, tắm vòi sen và nhảy múa',
-      'Brushing teeth, taking a shower and dancing'
     ),
     scenes: [
       {

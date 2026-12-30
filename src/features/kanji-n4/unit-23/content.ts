@@ -20,7 +20,6 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit23Picture<T = string> = {
-  scenesCaption: T;
   scenes: Unit23Scene<T>[];
   note: T;
 };
@@ -931,7 +930,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit23Content: Unit23Content<Bilingual> = {
   picture: {
-    scenesCaption: b('Các từ ghép từ chữ đã biết', 'Words made of kanji you know'),
     scenes: [
       {
         id: 'opinion',

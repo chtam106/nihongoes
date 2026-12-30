@@ -24,10 +24,8 @@ export type PictureWord<T = string> = { word: string; meaning: T };
 export type Unit8Picture<T = string> = {
   /** 左, 間, 右 under the drawing of the park. */
   places: PictureWord<T>[];
-  parkCaption: T;
   /** 中 and 外 under the drawing of the house. */
   house: PictureWord<T>[];
-  houseCaption: T;
   /** The two curtains at the entrance of a public bath. */
   curtains: PictureWord<T>[];
   curtainCaption: T;
@@ -725,10 +723,6 @@ const unit8Content: Unit8Content<Bilingual> = {
         meaning: b('bên phải', 'right')
       }
     ],
-    parkCaption: b(
-      'Người phụ nữ ở bên trái, người đàn ông ở bên phải, con chó ở giữa',
-      'The woman is on the left, the man on the right and the dog between them'
-    ),
     house: [
       {
         word: '{中|なか}',
@@ -739,7 +733,6 @@ const unit8Content: Unit8Content<Bilingual> = {
         meaning: b('bên ngoài', 'outside')
       }
     ],
-    houseCaption: b('Mèo ở trong nhà, chó ở ngoài', 'The cat is in the house, the dog is outside'),
     curtains: [
       {
         word: '男',

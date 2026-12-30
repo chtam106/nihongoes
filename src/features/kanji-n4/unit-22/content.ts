@@ -23,7 +23,6 @@ import {
 export type Unit22Picture<T = string> = {
   placesCaption: T;
   places: Unit22Place<T>[];
-  scenesCaption: T;
   scenes: Unit22Scene<T>[];
   note: T;
 };
@@ -1618,7 +1617,6 @@ const unit22Content: Unit22Content<Bilingual> = {
         label: b('Bao quanh', 'All around')
       }
     ],
-    scenesCaption: b('Ghép hai phần lại thành chữ', 'Put the two parts together'),
     scenes: [
       {
         id: 'man',

@@ -2,13 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import {
-  Caption,
-  DrawingCard,
-  FIGURE_SX,
-  WordRow,
-  DRAWING_CARD_SX
-} from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX, WordRow, DRAWING_CARD_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit33Content } from './content.ts';
 
@@ -38,7 +32,6 @@ export function Unit33Picture({ picture }: Unit33PictureProps) {
           <UnitImage unit={33} name="street" size={[480, 270]} />
         </Box>
         <WordRow words={picture.words} />
-        <Caption>{picture.streetCaption}</Caption>
       </Box>
       <SheetNote lines={[picture.streetNote]} />
 
@@ -76,7 +69,6 @@ export function Unit33Picture({ picture }: Unit33PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.scenesCaption}</Caption>
       </Box>
     </Box>
   );

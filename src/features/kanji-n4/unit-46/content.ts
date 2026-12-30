@@ -22,11 +22,9 @@ export type Unit46Scene = 'couple' | 'graduate' | 'cause' | 'staff';
 
 /** What the opening picture says. */
 export type Unit46Picture<T = string> = {
-  gardenCaption: T;
   gardenNote: T;
   /** What happens in the garden, from left to right. */
   garden: Unit46Word<T>[];
-  scenesCaption: T;
   scenes: (Unit46Word<T> & { id: Unit46Scene })[];
 };
 
@@ -908,7 +906,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit46Content: Unit46Content<Bilingual> = {
   picture: {
-    gardenCaption: b('Một ngày nắng ngoài vườn', 'A sunny day in the garden'),
     gardenNote: b(
       'Nhìn tranh từ trái sang phải: áo và khăn đang khô dần dưới nắng, người đàn ông nướng cá, hai người bàn chuyện với nhau, còn ngoài cổng thì hàng vừa đến.',
       'From left to right: a shirt and a towel are drying in the sun, a man is grilling fish, two people are talking something over, and a parcel has just arrived at the gate.'
@@ -931,7 +928,6 @@ const unit46Content: Unit46Content<Bilingual> = {
         meaning: b('được giao tới', 'to be delivered')
       }
     ],
-    scenesCaption: b('Người và sự việc', 'People and events'),
     scenes: [
       {
         id: 'couple',

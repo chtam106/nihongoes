@@ -2,7 +2,7 @@
 
 import { Box } from '@mui/material';
 import { SheetNote } from '@/features/kanji-n5/sheet.tsx';
-import { Caption, DrawingCard, FIGURE_SX } from '@/features/kanji-n5/drawing.tsx';
+import { DrawingCard, FIGURE_SX } from '@/features/kanji-n5/drawing.tsx';
 import { UnitImage } from '@/features/kanji-n5/unit-image.tsx';
 import type { Unit9Content } from './content.ts';
 
@@ -43,7 +43,6 @@ export function Unit9Picture({ picture }: Unit9PictureProps) {
             </DrawingCard>
           ))}
         </Box>
-        <Caption>{picture.caption}</Caption>
       </Box>
       <SheetNote lines={[picture.note]} />
     </>

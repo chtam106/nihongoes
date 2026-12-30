@@ -20,7 +20,6 @@ import type { WordGroup } from '@/features/kanji-n5/word-rows.tsx';
 
 /** What the opening picture says. */
 export type Unit43Picture<T = string> = {
-  seasonsCaption: T;
   seasonsNote: T;
   seasons: {
     id: 'spring' | 'summer' | 'autumn' | 'winter';
@@ -29,7 +28,6 @@ export type Unit43Picture<T = string> = {
   }[];
   /** The words of the drawing, listed under it. */
   words: { word: string; meaning: T }[];
-  scenesCaption: T;
   scenes: { id: 'tickets' | 'candle' | 'meet'; word: string; meaning: T }[];
 };
 
@@ -870,7 +868,6 @@ const lookup: LookupKanji<Bilingual>[] = [
 
 const unit43Content: Unit43Content<Bilingual> = {
   picture: {
-    seasonsCaption: b('Bốn mùa ở cùng một chỗ', 'One place in the four seasons'),
     seasonsNote: b(
       'Mùa xuân hoa nở (咲きます), mùa thu lá rụng (落ちます).',
       'In spring the flowers bloom (咲きます), and in autumn the leaves fall (落ちます).'
@@ -915,10 +912,6 @@ const unit43Content: Unit43Content<Bilingual> = {
         meaning: b('mùa đông', 'winter')
       }
     ],
-    scenesCaption: b(
-      'Hai cái vé, ngọn nến vừa tắt và người ra đón',
-      'Two tickets, a candle that went out and someone at the station'
-    ),
     scenes: [
       {
         id: 'tickets',

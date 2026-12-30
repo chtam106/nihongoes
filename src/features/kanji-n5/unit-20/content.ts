@@ -24,9 +24,7 @@ export type Unit20Picture<T = string> = {
     word: string;
     meaning: T;
   }[];
-  streetCaption: T;
   streetNote: T;
-  scenesCaption: T;
   scenes: Unit20Scene<T>[];
 };
 
@@ -735,12 +733,10 @@ const unit20Content: Unit20Content<Bilingual> = {
         meaning: b('sông', 'river')
       }
     ],
-    streetCaption: b('Các cửa hàng trên một con phố', 'Shops on a street'),
     streetNote: b(
       'Trên biển hiệu, chữ 屋 đứng sau món hàng: 本屋 là hiệu sách, 花屋 là hiệu hoa, パン屋 là tiệm bánh mì. Phía sau các cửa hàng là núi (山) và sông (川).',
       'On the signs, 屋 follows what the shop sells: 本屋 is a bookstore, 花屋 a flower shop and パン屋 a bakery. Behind the shops you can see mountains (山) and a river (川).'
     ),
-    scenesCaption: b('Mở cửa sổ, hát và suy nghĩ', 'Opening a window, singing and thinking'),
     scenes: [
       {
         id: 'open',
