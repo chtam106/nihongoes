@@ -30,10 +30,8 @@ const yamadaJimushoRuby = [
 ] as const;
 
 describe('renderJapaneseText', () => {
-  it('wraps plain text in lang="ja" when there is no ruby data', () => {
-    expect(renderNode(<>{renderJapaneseText('hello world')}</>)).toBe(
-      '<span lang="ja">hello world</span>'
-    );
+  it('marks plain text lang="ja" only when it has Japanese in it', () => {
+    expect(renderNode(<>{renderJapaneseText('hello world')}</>)).toBe('<span>hello world</span>');
     expect(renderNode(<>{renderJapaneseText('山田さんは事務所です。')}</>)).toBe(
       '<span lang="ja">山田さんは事務所です。</span>'
     );

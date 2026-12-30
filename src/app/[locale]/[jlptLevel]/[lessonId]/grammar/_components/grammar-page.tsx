@@ -1,16 +1,16 @@
 'use client';
 
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
-import { useParams } from 'next/navigation';
 import { Box, Paper, Stack, Typography } from '@mui/material';
-import { getLesson, type CourseLevel, type Lesson } from '@/constants/courses/index.ts';
+import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
+import { SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
+import type { CourseLevel, Lesson } from '@/types/course.ts';
 import { PageContainer } from '@/components/page-container';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { QuizProgressBar } from '@/components/quiz-progress-bar';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { ChoiceButton } from '@/features/course/choice-button';
-import { LessonNotFound, LessonQuizHeader, ResultScreen } from '@/features/course/shared';
+import { LessonQuizHeader, ResultScreen } from '@/features/course/shared';
 import { useGrammarQuiz } from './use-grammar-quiz.ts';
 
 type GrammarQuizProps = {
@@ -168,18 +168,17 @@ function GrammarExercise({ lesson, level }: GrammarExerciseProps) {
 
 type GrammarPageProps = {
   level: CourseLevel;
+  lesson: Lesson;
+  /** Built-in flashcard collections, for the bookmarks on the missed questions. */
+  defaults: readonly DefaultCollection[];
 };
 
-function GrammarPage({ level }: GrammarPageProps) {
-  const { lessonId } = useParams<{ lessonId: string }>();
-  const locale = usePageLocale();
-  const lesson = lessonId ? getLesson(level, lessonId, locale) : undefined;
-
-  if (!lesson) {
-    return <LessonNotFound level={level} />;
-  }
-
-  return <GrammarExercise key={`${level}:${lesson.id}`} lesson={lesson} level={level} />;
+function GrammarPage({ level, lesson, defaults }: GrammarPageProps) {
+  return (
+    <SaveCardScope defaults={defaults}>
+      <GrammarExercise key={`${level}:${lesson.id}`} lesson={lesson} level={level} />
+    </SaveCardScope>
+  );
 }
 
 export default GrammarPage;

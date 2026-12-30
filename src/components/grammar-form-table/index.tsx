@@ -64,7 +64,7 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
           </Typography>
           {table.summary && (
             <Typography variant="body1" color="text.secondary" sx={{ mb: 0.5 }}>
-              {table.summary}
+              {renderRubyText(table.summary, { keepSpaces: true })}
             </Typography>
           )}
           <Box

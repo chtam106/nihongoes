@@ -26,8 +26,7 @@ import { kanjiN4UnitPath, kanjiN4UnitsIn } from '@/constants/kanji-n4/index.ts';
 import { kanjiN5UnitPath, kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
-import type { Lesson } from '@/types/course.ts';
-import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
+import { inLocale } from '@/i18n/bilingual.ts';
 import { perLocale, type Locale } from '@/i18n/locale.ts';
 import { LISTENING_PATH } from '@/constants/listening/paths.ts';
 
@@ -137,14 +136,6 @@ const courseGroups = (locale: Locale): NavGroup[] =>
     courseLevel: level,
     children: []
   }));
-
-const courseLessonLoaders: Record<
-  CourseLevel,
-  () => Promise<Array<Pick<Lesson<Bilingual>, 'id' | 'number' | 'title'>>>
-> = {
-  n5: () => import('@/constants/courses/n5/index.ts').then(({ n5Course }) => n5Course.lessons),
-  n4: () => import('@/constants/courses/n4/index.ts').then(({ n4Course }) => n4Course.lessons)
-};
 
 // Order: home, the daily review, learning (alphabet, courses, radicals, Kanji N5 and N4), tools, then sync.
 /** The menu of each language. */
@@ -290,7 +281,8 @@ export async function loadCourseLessonNavItems(
   level: CourseLevel,
   locale: Locale
 ): Promise<NavItem[]> {
-  const lessons = inLocale(await courseLessonLoaders[level](), locale);
+  const { lessonTitles } = await import('@/constants/courses/lesson-titles.ts');
+  const lessons = inLocale(lessonTitles[level], locale);
 
   const items = lessons.map((lesson) => ({
     label: formatLessonNavLabel(lesson.number, lesson.title),

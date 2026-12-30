@@ -9,13 +9,15 @@ import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 type FuriganaTextProps = {
   text: string;
   ruby?: RubySegment[];
+  /** Shows the readings with furigana turned off too: the learner asked for this one. */
+  always?: boolean;
 };
 
 /** Japanese surface with authored furigana when the user has furigana turned on. */
-export function FuriganaText({ text, ruby }: FuriganaTextProps): ReactNode {
+export function FuriganaText({ text, ruby, always = false }: FuriganaTextProps): ReactNode {
   const [preferences] = useUserPreferences();
 
-  if (preferences.showFurigana && ruby?.length) {
+  if ((always || preferences.showFurigana) && ruby?.length) {
     return renderJapaneseText(text, ruby);
   }
 

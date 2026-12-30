@@ -18,6 +18,30 @@ Mẫu một mục:
 
 ---
 
+## 2026-12-30 - Trang bài học không còn tải dữ liệu của cả khóa
+
+### Nguyên nhân
+
+`src/constants/courses/index.ts` chứa mọi bài N5 và N4 bằng cả hai ngôn ngữ (khoảng 1,4 MB, 363 KB khi nén). Trang bài học, luyện ngữ pháp, bài đọc và câu viết gọi `getLesson` ở phía trình duyệt nên tải hết, dù chỉ cần một bài. `SaveCardScope` và thẻ từ vựng cũng kéo theo dữ liệu này qua `flashcards/catalog.ts`, còn menu tải cả khóa chỉ để lấy tên bài.
+
+### Cách sửa
+
+- Server page lấy bài rồi truyền xuống qua prop `lesson`.
+- Hàm chỉ xét một bài chuyển sang `courses/lesson-helpers.ts`, kiểu và hàm của một card sang `flashcards/card-item.ts`, `useFlashcardResolver` có file riêng.
+- Menu đọc tên bài từ `courses/lesson-titles.ts` (9 KB), có test so với dữ liệu bài.
+
+### Vì sao hiệu quả
+
+Dữ liệu của các bài khác ở lại máy chủ. Trình duyệt chỉ nhận một bài, một ngôn ngữ, trong HTML.
+
+### Số liệu (trước -> sau)
+
+JavaScript đã nén của `/n5/lesson-4`, bản build production chạy trên máy: 889 KB -> 504 KB. Luyện ngữ pháp 518 KB, bài đọc 504 KB, câu viết 515 KB (trước đó các trang cùng loại là 850-908 KB). HTML của `/n5/lesson-4` là 78 KB khi nén, không có số trước khi sửa để so.
+
+Chưa giảm: luyện từ vựng (886 KB), `/flashcards` (888 KB) và trang ôn (878 KB) vẫn cần dữ liệu của mọi bài. Trang có link tới các trang này, như trang chủ, vẫn có thể tải trước phần dữ liệu đó ở chế độ nền.
+
+---
+
 ## 2026-12-28 - Ô tìm bộ thủ không còn khựng khi gõ (PR #933)
 
 ### Nguyên nhân

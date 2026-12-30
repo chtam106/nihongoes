@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { storageKey } from '@/constants/site.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
@@ -88,4 +89,21 @@ export function useUserPreferences() {
     DEFAULT_USER_PREFERENCES,
     sanitizeUserPreferences
   );
+}
+
+/**
+ * Whether the translations here show, for a toggle that starts from the learner's setting and
+ * follows it when it changes. Nothing else on the page starts over (audio, answers).
+ */
+export function useTranslationShown() {
+  const [{ showTranslationsByDefault }] = useUserPreferences();
+  const [followed, setFollowed] = useState(showTranslationsByDefault);
+  const [shown, setShown] = useState(showTranslationsByDefault);
+
+  if (followed !== showTranslationsByDefault) {
+    setFollowed(showTranslationsByDefault);
+    setShown(showTranslationsByDefault);
+  }
+
+  return [shown, setShown] as const;
 }

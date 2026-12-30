@@ -1,10 +1,8 @@
 'use client';
 
 import { createContext, useContext, useMemo, type ReactNode } from 'react';
-import { createFlashcardResolver } from '@/constants/flashcards/catalog.ts';
-import type { ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
+import type { ResolvableFlashcard } from '@/constants/flashcards/card-item.ts';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
-import { useCourseLessons } from '@/features/course/use-course-lessons.ts';
 
 type FlashcardDefaultsValue = {
   defaults: readonly DefaultCollection[];
@@ -47,12 +45,4 @@ export function useFlashcardDefaults() {
   }
 
   return value;
-}
-
-/** Turns stored card ids into cards in the language of the page (see `useCourseLessons`). */
-export function useFlashcardResolver() {
-  const { extraCards } = useFlashcardDefaults();
-  const lessons = useCourseLessons();
-
-  return useMemo(() => createFlashcardResolver(extraCards, lessons), [extraCards, lessons]);
 }

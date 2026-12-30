@@ -1,5 +1,6 @@
 import { Suspense, lazy } from 'react';
 import { Box, Drawer, type SxProps, type Theme } from '@mui/material';
+import { OptionalPart } from '@/components/optional-part';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 const AppDrawerContent = lazy(() => import('@/components/app-drawer-content'));
@@ -27,9 +28,11 @@ export function Menu({ drawerWidth, mobileOpen, onClose }: MenuProps) {
   };
 
   const drawerContent = (
-    <Suspense fallback={<Box sx={{ height: '100%' }} />}>
-      <AppDrawerContent onNavigate={onClose} />
-    </Suspense>
+    <OptionalPart>
+      <Suspense fallback={<Box sx={{ height: '100%' }} />}>
+        <AppDrawerContent onNavigate={onClose} />
+      </Suspense>
+    </OptionalPart>
   );
 
   return (

@@ -33,9 +33,9 @@ export function SentenceWritingPrompt({ item, number }: SentenceWritingPromptPro
   return (
     <Box
       component="li"
-      onClick={() => {
+      onClick={(event) => {
         // Dragging over the text to select it is not a click on the card.
-        if (!hasTextSelection()) {
+        if (!hasTextSelection(event.currentTarget)) {
           toggle();
         }
       }}

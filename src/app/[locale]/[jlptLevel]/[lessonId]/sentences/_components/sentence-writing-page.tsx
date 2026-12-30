@@ -1,12 +1,9 @@
 'use client';
 
-import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 import { useMemo } from 'react';
-import { useParams } from 'next/navigation';
 import { Box, Stack } from '@mui/material';
 import { PageContainer } from '@/components/page-container';
-import { getLesson } from '@/constants/courses/index.ts';
 import type { CourseLevel, Lesson, LessonSentenceWriting } from '@/types/course.ts';
 import { LessonNotFound, LessonQuizHeader } from '@/features/course/shared';
 import { SentenceWritingPrompt } from './sentence-writing-prompt.tsx';
@@ -57,15 +54,12 @@ function SentenceWritingExercise({ level, lesson, writing }: SentenceWritingExer
 
 type SentenceWritingPageProps = {
   level: CourseLevel;
+  lesson: Lesson;
   writing?: LessonSentenceWriting;
 };
 
-function SentenceWritingPage({ level, writing }: SentenceWritingPageProps) {
-  const { lessonId } = useParams<{ lessonId: string }>();
-  const locale = usePageLocale();
-  const lesson = lessonId ? getLesson(level, lessonId, locale) : undefined;
-
-  if (!lesson || !writing) {
+function SentenceWritingPage({ level, lesson, writing }: SentenceWritingPageProps) {
+  if (!writing) {
     return <LessonNotFound level={level} />;
   }
 

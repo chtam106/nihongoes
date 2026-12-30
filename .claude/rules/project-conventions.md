@@ -71,6 +71,7 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 ## localStorage
 
 - Keys are UPPER*SNAKE_CASE via `storageKey` in `src/constants/site.ts` (`NIHONGOES*`+ the name, e.g.`storageKey('VOCAB_INDEX')`). Do not use kebab-case (`nihongoes-vocab-index`). The one cookie is `nihongoes-locale` (`LOCALE_COOKIE`), the language picked in the header.
+- `writeStorageItem` tells the learner when the browser refuses to save (`StorageWarning`); do not swallow that error elsewhere.
 
 ## Documentation
 

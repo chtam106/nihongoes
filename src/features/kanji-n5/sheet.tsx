@@ -7,6 +7,7 @@ import { HintText } from '@/components/hint-text';
 import { DetailsDialog, DetailsTrigger } from '@/components/kanji-gloss';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+import { scrollToHashTarget } from '@/utils/scroll-to-hash.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 
 /** Textbook handwriting-style fonts where the device has one, else the site's font. */
@@ -47,7 +48,21 @@ type SheetLinkProps = {
 /** A link inside a note to another part of the unit; Back returns to where the learner was. */
 export function SheetLink({ to, children }: SheetLinkProps) {
   return (
-    <Link href={`#${to}`} sx={{ whiteSpace: 'nowrap' }}>
+    <Link
+      href={`#${to}`}
+      onClick={(event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) {
+          return;
+        }
+
+        // No `#` in the address: Back to an entry with one goes to that part, not to where the
+        // learner had scrolled since, so a second link lost their place in the exercise.
+        event.preventDefault();
+        window.history.pushState(null, '', window.location.pathname + window.location.search);
+        scrollToHashTarget(`#${to}`);
+      }}
+      sx={{ whiteSpace: 'nowrap' }}
+    >
       {children}
     </Link>
   );

@@ -16,6 +16,7 @@ function NotFoundPage() {
   return (
     <PageContainer>
       <Stack
+        data-not-found-page
         spacing={2.5}
         sx={{
           alignItems: 'center',

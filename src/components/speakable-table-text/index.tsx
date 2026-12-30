@@ -42,7 +42,7 @@ export function SpeakableTableText({ text, voice, label, children }: SpeakableTa
       ref={preloadRef}
       role={canSpeak ? 'button' : undefined}
       tabIndex={canSpeak ? 0 : undefined}
-      aria-label={canSpeak ? (label ?? t('common.playAudio')) : undefined}
+      aria-label={canSpeak ? (label ?? `${t('common.playAudio')}: ${spokenText}`) : undefined}
       onPointerDown={canSpeak ? speechClick.onPointerDown : undefined}
       onClick={canSpeak ? speechClick.onClick : undefined}
       onKeyDown={canSpeak ? handleKeyDown : undefined}
