@@ -1,11 +1,9 @@
 'use client';
 
 import type { ReactNode } from 'react';
-import AccountTreeOutlined from '@mui/icons-material/AccountTreeOutlined';
-import BrushOutlined from '@mui/icons-material/BrushOutlined';
-import MenuBookOutlined from '@mui/icons-material/MenuBookOutlined';
 import { Box } from '@mui/material';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
+import { REVIEW_KIND_MARKERS } from '@/constants/flashcards/review-kind-markers.ts';
 
 type KanaGlyphProps = {
   char: string;
@@ -35,23 +33,13 @@ function KanaGlyph({ char, size }: KanaGlyphProps) {
   );
 }
 
-/**
- * The icon of one review page: vocabulary a book, kanji a brush, grammar a
- * tree, and a glyph for radicals (亻), hiragana (あ) and katakana (ア).
- */
+/** The icon of one review page: a book, a tree, or a glyph (`REVIEW_KIND_MARKERS`). */
 export function ReviewKindIcon({ kind, glyphSize = 32 }: ReviewKindIconProps): ReactNode {
-  switch (kind) {
-    case 'vocab':
-      return <MenuBookOutlined />;
-    case 'kanji':
-      return <BrushOutlined />;
-    case 'grammar':
-      return <AccountTreeOutlined />;
-    case 'radical':
-      return <KanaGlyph char="亻" size={glyphSize} />;
-    case 'hiragana':
-      return <KanaGlyph char="あ" size={glyphSize} />;
-    case 'katakana':
-      return <KanaGlyph char="ア" size={glyphSize} />;
+  const { icon: Icon, symbol } = REVIEW_KIND_MARKERS[kind];
+
+  if (Icon) {
+    return <Icon />;
   }
+
+  return <KanaGlyph char={symbol ?? ''} size={glyphSize} />;
 }
