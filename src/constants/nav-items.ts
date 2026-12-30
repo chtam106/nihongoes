@@ -10,6 +10,7 @@ import EventRepeatOutlinedIcon from '@mui/icons-material/EventRepeatOutlined';
 import ReplayOutlinedIcon from '@mui/icons-material/ReplayOutlined';
 import AssignmentOutlinedIcon from '@mui/icons-material/AssignmentOutlined';
 import HeadphonesOutlinedIcon from '@mui/icons-material/HeadphonesOutlined';
+import LightbulbOutlinedIcon from '@mui/icons-material/LightbulbOutlined';
 import type { ComponentType } from 'react';
 import type { SvgIconProps } from '@mui/material';
 import {
@@ -42,6 +43,9 @@ export type NavItem = {
 /** The daily review drawer group: its row opens the review hub, its children the review pages. */
 export const REVIEW_NAV_GROUP_PATH = routes.review;
 
+/** The guides drawer group has no page of its own: this is only its key. */
+const GUIDES_NAV_GROUP_PATH = '/guides';
+
 export type NavGroup = {
   labelKey?: 'nav.home' | 'nav.alphabet';
   label?: string;
@@ -69,6 +73,8 @@ const LABELS = {
     grammar: 'Grammar',
     listening: 'Listening practice',
     mockTests: 'JLPT mock tests',
+    guides: 'Guides',
+    verbForms: 'Verb forms',
     practice: 'Practice',
     te: 'て form verbs',
     nai: 'ない form verbs',
@@ -85,6 +91,8 @@ const LABELS = {
     grammar: 'Ngữ pháp',
     listening: 'Luyện nghe',
     mockTests: 'Thi thử JLPT',
+    guides: 'Cẩm nang',
+    verbForms: 'Các thể của động từ',
     practice: 'Luyện tập',
     te: 'Chia thể て',
     nai: 'Chia thể ない',
@@ -138,7 +146,7 @@ const courseGroups = (locale: Locale): NavGroup[] =>
     children: []
   }));
 
-// Order: home, the daily review, learning (alphabet, courses, radicals, Kanji N5 and N4), tools, then sync.
+// Order: home, the daily review, learning (alphabet, courses, radicals, Kanji N5 and N4, guides), tools, then sync.
 /** The menu of each language. */
 export const navGroupsIn = perLocale((locale): NavGroup[] => [
   {
@@ -215,6 +223,19 @@ export const navGroupsIn = perLocale((locale): NavGroup[] => [
   radicalsGroup(locale),
   kanjiN5Group(locale),
   kanjiN4Group(locale),
+  {
+    label: LABELS[locale].guides,
+    path: GUIDES_NAV_GROUP_PATH,
+    toggleOnly: true,
+    icon: LightbulbOutlinedIcon,
+    children: [
+      {
+        label: LABELS[locale].verbForms,
+        path: routes.guides.verbForms,
+        symbol: '形'
+      }
+    ]
+  },
   {
     label: LABELS[locale].listening,
     path: LISTENING_PATH,

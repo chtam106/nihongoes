@@ -46,6 +46,7 @@ describe('pageTitleFromPath', () => {
     expect(title('/flashcards?tab=mine')).toBe('Flashcards');
     expect(title('/flashcards/clip-collection')).toBe('Flashcards');
     expect(title('/alphabet/exercise/romaji')).toBe('Bảng chữ cái / Luyện tập / Điền romaji');
+    expect(title('/guides/verb-forms')).toBe('Cẩm nang / Các thể của động từ');
     expect(title('/')).toBe('Trang chủ');
   });
 

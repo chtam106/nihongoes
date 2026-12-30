@@ -60,8 +60,8 @@ export const verbPractice = {
     en: 'The sound right before ます is in the い row (い, き, ぎ, し, ち, に, び, み, り). Examples: かきます, のみます, はなします.'
   },
   guideGroup1TeRule: {
-    vi: 'Chỉ nhìn đúng một âm ngay trước ます (い, ち, り, み...) rồi thay theo bảng:',
-    en: 'Look at just the one sound right before ます (い, ち, り, み...) and replace it using this chart:'
+    vi: 'Chỉ nhìn đúng một âm ngay trước ます (い, ち, り, み, ...) rồi thay theo bảng:',
+    en: 'Look at just the one sound right before ます (い, ち, り, み, ...) and replace it using this chart:'
   },
   guideGroup1NaiRule: {
     vi: 'Đổi âm trước ます từ hàng い sang hàng あ (cùng cột), bỏ ます rồi thêm ない:',
@@ -84,8 +84,12 @@ export const verbPractice = {
     en: 'Group 2'
   },
   guideGroup2Identify: {
-    vi: 'Âm trước ます thường thuộc hàng え: たべます, ねます, でます. Trong N5, có 9 từ mang âm hàng い nhưng vẫn là nhóm 2, phải học thuộc: います (có, ở), みます (xem, nhìn), おきます (thức dậy), かります (mượn, thuê), できます (có thể, làm được), あびます (tắm vòi sen), おります (xuống xe), きます (mặc), たります (đủ). Các động từ N5 khác có âm hàng い đều là nhóm 1, trừ します và きます (đến) của nhóm 3. Phải đúng cả từ, không phải chỉ giống phần đuôi: みます là nhóm 2, còn よみます, やすみます là nhóm 1. Một số từ đọc giống nhau nhưng là từ khác nhau: おきます (thức dậy) là nhóm 2, おきます (đặt, để) là nhóm 1; きます (mặc) là nhóm 2, きます (đến) là nhóm 3.',
-    en: 'The sound before ます is usually in the え row: たべます, ねます, でます. In N5, 9 verbs have an い-row sound but are still Group 2, so memorize them: います (to be, to exist), みます (to look, to watch), おきます (to get up), かります (to borrow, to rent), できます (can, to be able to), あびます (to take a shower), おります (to get off), きます (to wear), たります (to be enough). Every other N5 verb with an い-row sound is Group 1, except します and きます (to come) in Group 3. The whole word has to match, not just its ending: みます is Group 2, but よみます and やすみます are Group 1. Some verbs sound the same but are different words: おきます (to get up) is Group 2, おきます (to put) is Group 1; きます (to wear) is Group 2, きます (to come) is Group 3.'
+    vi: 'Âm trước ます thường thuộc hàng え (え, け, げ, せ, て, ね, べ, め, れ, ...): たべます, ねます, でます.',
+    en: 'The sound before ます is usually in the え row (え, け, げ, せ, て, ね, べ, め, れ, ...): たべます, ねます, でます.'
+  },
+  guideGroup2ExceptionsLead: {
+    vi: 'Trong N5, có 9 từ mang âm hàng い nhưng vẫn là nhóm 2, phải học thuộc',
+    en: 'In N5, 9 verbs have an い-row sound but are still Group 2, so memorize them'
   },
   guideGroup2TeRule: {
     vi: 'Dễ nhất: bỏ ます, thêm て.',
@@ -98,6 +102,10 @@ export const verbPractice = {
   guideGroup3Title: {
     vi: 'Nhóm 3 · Bất quy tắc',
     en: 'Group 3 · Irregular'
+  },
+  guideGroup3Short: {
+    vi: 'Nhóm 3',
+    en: 'Group 3'
   },
   chooseTe: {
     vi: 'Thể て của động từ này là gì?',
