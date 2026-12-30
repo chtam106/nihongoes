@@ -75,6 +75,15 @@ export default async function Page({ params }: PageProps) {
     }
   ];
 
+  const guideCards: NavCardItem[] = [
+    {
+      to: routes.guides.verbForms,
+      title: t('guides.verbForms.title'),
+      symbol: '形',
+      description: t('home.verbFormsDescription')
+    }
+  ];
+
   const practiceCards: NavCardItem[] = [
     {
       to: routes.listening,
@@ -202,6 +211,13 @@ export default async function Page({ params }: PageProps) {
             {t('home.kanjiSection')}
           </Typography>
           <NavCardGrid items={kanjiCards} titleComponent="h3" />
+        </Stack>
+
+        <Stack spacing={1.5}>
+          <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
+            {t('home.guidesSection')}
+          </Typography>
+          <NavCardGrid items={guideCards} titleComponent="h3" />
         </Stack>
 
         <Stack spacing={1.5}>
