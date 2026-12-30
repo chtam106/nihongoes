@@ -63,6 +63,7 @@ function sentenceItem(example: GrammarExample): FlashcardItem {
 
   return {
     kana: jp,
+    speech: example.ja,
     ruby,
     meaning: example.meaning
   };

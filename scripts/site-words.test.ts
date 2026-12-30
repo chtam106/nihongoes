@@ -12,8 +12,8 @@ function soundOf(reading: string): string {
 }
 
 /**
- * A clip is named after the text on the page, not its reading, so 降ります (ふります, to rain) and
- * 降ります (おります, to get off) would share one. The second needs its own `speech` in kana.
+ * A clip is named after the text as written and its reading, so 降ります (ふります, to rain) and 降ります
+ * (おります, to get off) have one each, and so do 雨 and 飴, which are both あめ.
  */
 describe('clips of the site', () => {
   it('never give one clip to two readings', () => {

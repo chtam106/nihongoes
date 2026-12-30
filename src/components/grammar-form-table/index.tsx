@@ -7,7 +7,6 @@ import { SpeakableTableText } from '@/components/speakable-table-text';
 import { SENTENCE_VOICE } from '@/constants/voicevox.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
-import { rubyPlain } from '@/utils/ruby-text.ts';
 
 type GrammarFormTablesProps = {
   tables: GrammarFormTable[];
@@ -31,7 +30,7 @@ const CELL_SX = {
 
 function FormCell({ cell }: FormCellProps) {
   return (
-    <SpeakableTableText text={rubyPlain(cell.ja)} voice={SENTENCE_VOICE}>
+    <SpeakableTableText text={cell.ja} voice={SENTENCE_VOICE}>
       <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
         {renderRubyText(cell.ja)}
       </Typography>

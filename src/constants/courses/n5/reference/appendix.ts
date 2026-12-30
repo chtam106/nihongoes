@@ -1,3 +1,4 @@
+import { rubySegments } from '@/utils/ruby-text.ts';
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type {
   ReferenceTableCell,
@@ -28,6 +29,25 @@ type CounterReadings = readonly [
   string
 ];
 
+const COUNTER_NUMBERS = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+
+/**
+ * A cell shows kana only (にほん), so it is read from the kanji of its number and counter, taken from
+ * the example (`一{本|ぽん}`): 二本, not 日本. One with two readings (じゅっさい、じっさい) stays as it is.
+ */
+function counterCell(
+  reading: string,
+  number: string,
+  example?: ReferenceTableCell<Bilingual>
+): ReferenceTableCell<Bilingual> {
+  const counter = example?.ja && rubySegments(example.ja)?.at(-1)?.base;
+
+  return {
+    ja: reading,
+    ...(counter && !reading.includes('、') && { speech: `{${number}${counter}|${reading}}` })
+  };
+}
+
 /** `questionLabel`: what the question word asks when it is not a plain "how many". */
 function counterRows(
   readings: CounterReadings,
@@ -50,12 +70,12 @@ function counterRows(
   }
 
   for (let i = 0; i < 10; i++) {
-    rows.push([{ label: String(i + 1) }, { ja: readings[i] }]);
+    rows.push([{ label: String(i + 1) }, counterCell(readings[i], COUNTER_NUMBERS[i], example)]);
   }
 
   rows.push([
     questionLabel ? { label: questionLabel } : { labelKey: 'referenceTableHowMany' },
-    { ja: question }
+    counterCell(question, '何', example)
   ]);
 
   return rows;
@@ -144,7 +164,10 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
             en: '1,000'
           }
         },
-        { ja: 'せん' }
+        {
+          ja: 'せん',
+          speech: '{千|せん}'
+        }
       ],
       [
         {
@@ -534,7 +557,13 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
       [{ label: '1' }, { ja: 'いっぷん' }],
       [{ label: '3' }, { ja: 'さんぷん' }],
       [{ label: '6' }, { ja: 'ろっぷん' }],
-      [{ label: '8' }, { ja: 'はっぷん' }],
+      [
+        { label: '8' },
+        {
+          ja: 'はっぷん',
+          speech: '{八|はっ}{分|ぷん}'
+        }
+      ],
       [{ label: '10' }, { ja: 'じゅっぷん' }],
       [{ label: '30' }, { ja: 'さんじゅっぷん、はん' }],
       [{ labelKey: 'referenceTableHowManyMinutes' }, { ja: 'なんぷん' }]
@@ -690,7 +719,14 @@ export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
       [{ label: '5' }, { ja: 'ごじかん' }, { ja: 'ごふん' }],
       [{ label: '6' }, { ja: 'ろくじかん' }, { ja: 'ろっぷん' }],
       [{ label: '7' }, { ja: 'ななじかん、しちじかん' }, { ja: 'ななふん' }],
-      [{ label: '8' }, { ja: 'はちじかん' }, { ja: 'はっぷん' }],
+      [
+        { label: '8' },
+        { ja: 'はちじかん' },
+        {
+          ja: 'はっぷん',
+          speech: '{八|はっ}{分|ぷん}'
+        }
+      ],
       [{ label: '9' }, { ja: 'くじかん' }, { ja: 'きゅうふん' }],
       [{ label: '10' }, { ja: 'じゅうじかん' }, { ja: 'じゅっぷん、じっぷん' }],
       [{ labelKey: 'referenceTableHowMany' }, { ja: 'なんじかん' }, { ja: 'なんぷん' }]

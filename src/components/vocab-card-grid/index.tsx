@@ -1,5 +1,6 @@
 'use client';
 
+import { spokenWord } from '@/utils/ruby-text.ts';
 import { Box, Typography } from '@mui/material';
 import { RubyProse } from '@/components/ruby-prose';
 import { WordKanjiGlossList } from '@/components/kanji-gloss';
@@ -46,7 +47,7 @@ export function VocabCardGrid({ cards }: VocabCardGridProps) {
             askContext={{ meaning: card.item.meaning }}
           >
             <SpeakableSurface
-              text={card.item.speech ?? headword.kana}
+              text={spokenWord(headword)}
               voice={cardVoice(card)}
               sx={{
                 p: WORD_CARD_PADDING,

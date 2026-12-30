@@ -4,12 +4,13 @@ import type { MouseEvent } from 'react';
 import GraphicEqIcon from '@mui/icons-material/GraphicEqRounded';
 import { IconButton } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import type { RubyText } from '@/utils/ruby-text.ts';
 import type { SpeechVoice } from '@/constants/voicevox.ts';
 import { speakJapanese, usePreloadJapaneseAudio, useSpeechEnabled } from '@/utils/speech.ts';
 
 type SpeakButtonProps = {
-  text: string;
+  /** Japanese with its furigana (`{降|お}ります`): the clip is named after both. */
+  text: RubyText;
   size?: 'small' | 'medium';
   /** Voice of the clip (WORD_VOICE for a word); defaults to READING_VOICE. */
   voice?: SpeechVoice;
@@ -20,8 +21,7 @@ type SpeakButtonProps = {
 export function SpeakButton({ text, size = 'small', voice, disabled = false }: SpeakButtonProps) {
   const { t } = useTranslation();
   const speechEnabled = useSpeechEnabled();
-  const spokenText = formatJapaneseDisplay(text);
-  const preloadRef = usePreloadJapaneseAudio<HTMLButtonElement>(spokenText, voice);
+  const preloadRef = usePreloadJapaneseAudio<HTMLButtonElement>(text, voice);
 
   if (!speechEnabled) {
     return null;
@@ -30,7 +30,7 @@ export function SpeakButton({ text, size = 'small', voice, disabled = false }: S
   const handleClick = (event: MouseEvent<HTMLButtonElement>) => {
     event.preventDefault();
     event.stopPropagation();
-    speakJapanese(spokenText, voice);
+    speakJapanese(text, voice);
   };
 
   return (

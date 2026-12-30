@@ -1,3 +1,4 @@
+import { rubyPlain } from '@/utils/ruby-text.ts';
 import { useEffect, useState } from 'react';
 import type { SpeechVoice } from '@/constants/voicevox.ts';
 import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/speech.ts';
@@ -156,7 +157,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
 
     lines.forEach((line, lineIndex) => {
       const known = line.voice === undefined ? null : voicevoxClipSeconds(line.text, line.voice);
-      const clip = known ?? guessSeconds(line.text);
+      const clip = known ?? guessSeconds(rubyPlain(line.text));
 
       if (known === undefined) {
         exact = false;

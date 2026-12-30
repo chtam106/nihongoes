@@ -55,6 +55,43 @@ export function rubyPlain(markup: RubyText): string {
   return parseRubyText(markup).text;
 }
 
+/**
+ * A word as ruby markup from its kana and its written form (`あめ`, `雨` -> `{雨|あめ}`), so what is
+ * read aloud carries both and its clip is named after both. A stray `{`, `}` or `|` (a phrase the
+ * learner saved) is dropped.
+ */
+export function spokenWord({ speech, kana, kanji }: SpokenWord): RubyText {
+  if (speech !== undefined) {
+    return speech;
+  }
+
+  const clean = (text: string) => text.replace(/[{}|]/g, '');
+  const reading = clean(kana);
+  const written = clean(kanji ?? '');
+
+  return written && written !== reading ? `{${written}|${reading}}` : reading;
+}
+
+/** A word to read aloud. `speech` (ruby markup allowed) replaces the other two. */
+type SpokenWord = { speech?: string; kana: string; kanji?: string };
+
+/**
+ * What a cell reads aloud: its text, with `speech` as the reading when it is not the furigana. A
+ * `speech` with markup of its own replaces the text.
+ */
+export function spokenCell({ ja, speech }: { ja: RubyText; speech?: string }): RubyText {
+  if (speech === undefined) {
+    return ja;
+  }
+
+  return speech.includes('{')
+    ? speech
+    : spokenWord({
+        kana: speech,
+        kanji: rubyPlain(ja)
+      });
+}
+
 /** The ruby segments, or `undefined` when the text has none (plain kana, Latin). */
 export function rubySegments(markup: RubyText): RubySegment[] | undefined {
   const { ruby } = parseRubyText(markup);

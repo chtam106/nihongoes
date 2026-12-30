@@ -5,6 +5,7 @@ import { Box } from '@mui/material';
 import type { SpeechVoice } from '@/constants/voicevox.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 import {
   speakJapanese,
   usePreloadJapaneseAudio,
@@ -13,7 +14,8 @@ import {
 } from '@/utils/speech.ts';
 
 type SpeakableTableTextProps = {
-  text: string;
+  /** Japanese with its furigana (`{降|お}ります`): the clip is named after both. */
+  text: RubyText;
   /** Voice of the clip (WORD_VOICE for a word); defaults to READING_VOICE. */
   voice?: SpeechVoice;
   /** What a screen reader calls the text; defaults to the general play label. */
@@ -25,15 +27,15 @@ type SpeakableTableTextProps = {
 export function SpeakableTableText({ text, voice, label, children }: SpeakableTableTextProps) {
   const { t } = useTranslation();
   const canSpeak = useSpeechEnabled();
-  const spokenText = formatJapaneseDisplay(text);
-  const handleSpeak = useCallback(() => speakJapanese(spokenText, voice), [spokenText, voice]);
+  const spokenText = formatJapaneseDisplay(rubyPlain(text));
+  const handleSpeak = useCallback(() => speakJapanese(text, voice), [text, voice]);
   const speechClick = useSpeechClickHandler(handleSpeak);
-  const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(spokenText, voice);
+  const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(text, voice);
 
   const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
-      speakJapanese(spokenText, voice);
+      speakJapanese(text, voice);
     }
   };
 
