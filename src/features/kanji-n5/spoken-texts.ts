@@ -3,7 +3,7 @@ import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 import { KANJI_N5_CONTENTS } from './contents.ts';
 import { PICTURE_LINES, type PictureLine } from './picture-lines.ts';
 import { wordSpeech } from './picture-readings.ts';
-import { withoutTargets } from './target-text.ts';
+import { splitTargets, withoutTargets } from './target-text.ts';
 import type { UsageLine } from './usage-section.tsx';
 
 /** The content of one unit in Vietnamese: only its Japanese is read here. */
@@ -28,7 +28,8 @@ type KanjiSentence = {
 export type KanjiSpeech = { words: KanjiWord[]; sentences: KanjiSentence[] };
 
 /**
- * Everything the units read aloud: the words of their cards and pictures, and their sentences and
+ * Everything the units read aloud: the words of their cards and pictures, the
+ * underlined words of `使い方`, and their sentences and
  * dialogues, as in the JLPT courses. `firstUnit` is the number of the first
  * content: Kanji N4 (`src/features/kanji-n4/spoken-texts.ts`) goes on from 21.
  */
@@ -87,6 +88,8 @@ export function collectKanjiSpeech(
       if (typeof meaning === 'string') {
         if (/\.usage/.test(path) && typeof ja === 'string') {
           addLine(value as UsageLine);
+          // The modal of an underlined word reads that word alone.
+          splitTargets(ja).forEach(({ text, target }) => target && addWord(text));
         } else {
           [word, /\.picture/.test(path) && ja, /\.card/.test(path) && label, size].forEach(
             (text) => typeof text === 'string' && addWord(text)

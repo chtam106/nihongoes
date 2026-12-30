@@ -57,7 +57,12 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
       }
       action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
     >
-      <SpeakableSurface text={spoken} voice={SENTENCE_VOICE} sx={SPEAKABLE_EXAMPLE_SX}>
+      <SpeakableSurface
+        text={spoken}
+        voice={SENTENCE_VOICE}
+        onSpeak={player.toggle}
+        sx={SPEAKABLE_EXAMPLE_SX}
+      >
         <GrammarHighlightedText text={shown.jp} ruby={shown.ruby} variant="body1" lang="ja" />
       </SpeakableSurface>
       {/* Always in the page, hidden until asked for: see `translationHidden` in DialogueLineLayout. */}

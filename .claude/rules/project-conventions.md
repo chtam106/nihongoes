@@ -84,6 +84,10 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 - When the same UI/logic is (or will be) used in 2+ places, extract it into a folder-based shared component under `src/components/<name>/index.tsx` (or a shared page-segment folder for page-only reuse) and import it via the `@/` alias - do NOT copy-paste. Keep a single source of truth.
 - React list keys on lesson vocab/phrases/reference must be unique even when suffix counters share the same `word` (e.g. two `〜かい` entries). Include the array index: `key={`vocab-${index}-${headword.kana}`}` (`vocab-card-grid`); do NOT key lists on the word alone.
 
+## Copying (IMPORTANT)
+
+- Whenever anything is copied from elsewhere (a style, a value, code, a prop, a text, a structure), check each part of it: is it really needed in the new place? Keep only what has a reason there, drop the rest, and never set a value out of habit (per the user's choice). Example: the `lineHeight: 2` of a sentence of many lines, copied into a modal with one word, only made its top and bottom space uneven.
+
 ## Type declarations
 
 - Shared/domain TYPES live in `src/types/`: `course.ts` (course/lesson data types + `CourseLevel`), `kanji.ts` (kanji data types), `i18n.ts` (`TranslationTree`, `TranslationParams`). Declare new domain/shared types here.

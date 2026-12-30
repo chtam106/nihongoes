@@ -151,6 +151,11 @@ html[data-color-furigana='false'] ruby rt {
   color: inherit !important;
 }
 
+/* A reading the learner asked for (`FuriganaText always`) shows with furigana off too. */
+html[data-show-furigana='false'] [data-furigana='always'] ruby rt {
+  display: ruby-text;
+}
+
 code,
 .counter {
   font-family: var(--mono);

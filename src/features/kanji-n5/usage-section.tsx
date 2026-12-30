@@ -58,8 +58,9 @@ type UsageBlockProps = {
 
 /**
  * One item in the look of the course's example sentence, or of its mini dialogue: the play button
- * and the translation toggle in a column at the right, every underlined word showing its reading
- * on a click of that word, and no tint on the line being read (per the user's choice).
+ * and the translation toggle in a column at the right, every underlined word opening its
+ * reading in a modal on a click, and no tint on the line being read. A click
+ * on any line does what the play button does: it reads the whole block (per the user's choice).
  */
 function UsageBlock({ lines }: UsageBlockProps) {
   const [preferences] = useUserPreferences();
@@ -86,7 +87,12 @@ function UsageBlock({ lines }: UsageBlockProps) {
       <Stack spacing={1.5}>
         {lines.map(({ speaker, ja, meaning }, index) => {
           const japanese = (
-            <SpeakableSurface text={spoken[index]} voice={voices[index]} sx={LINE_SURFACE_SX}>
+            <SpeakableSurface
+              text={spoken[index]}
+              voice={voices[index]}
+              onSpeak={player.toggle}
+              sx={LINE_SURFACE_SX}
+            >
               <Typography component="div" variant="body1" sx={SENTENCE_SX}>
                 <TargetLine ja={ja} revealOnClick inherit />
               </Typography>
