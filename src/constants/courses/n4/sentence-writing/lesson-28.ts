@@ -61,7 +61,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'plain し、plain し、～',
+      pattern: 'plain し、plain し、〜',
       items: [
         {
           prompt: {

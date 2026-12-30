@@ -10,8 +10,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
     en: 'Let me carry your bag'
   },
   focus: {
-    vi: 'Hạ thấp hành động của mình bằng お／ご ～ します, động từ khiêm nhường đặc biệt, và khiêm nhường ngữ II như 参ります, 申します.',
-    en: 'Speak humbly about your own actions with お／ご ～ します, special humble verbs, and humble language II such as 参ります and 申します.'
+    vi: 'Hạ thấp hành động của mình bằng お／ご 〜 します, động từ khiêm nhường đặc biệt, và khiêm nhường ngữ II như 参ります, 申します.',
+    en: 'Speak humbly about your own actions with お／ご 〜 します, special humble verbs, and humble language II such as 参ります and 申します.'
   },
   vocab: [
     {
@@ -195,8 +195,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{叶|かな}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thành hiện thực [夢が～: mơ ước thành hiện thực]',
-        en: 'to come true [夢が～: a dream comes true]'
+        vi: 'thành hiện thực [夢が〜: mơ ước thành hiện thực]',
+        en: 'to come true [夢が〜: a dream comes true]'
       }
     },
     {
@@ -383,7 +383,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'お／ご ～ します (kenjougo I)',
+      pattern: 'お／ご 〜 します (kenjougo I)',
       flashcardSentences: [
         {
           ja: '{荷|に}{物|もつ}をお{持|も}ちします。',
@@ -549,8 +549,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Một số động từ có dạng khiêm nhường riêng, dùng thay cho お／ご ～ します (không nói お{行|い}きします, お{食|た}べします). Riêng あいます, ききます dùng được cả hai cách: お{会|あ}いします, お{聞|き}きします.\nCác dạng riêng:\n- あいます → お{目|め}に かかります\n- みます (đồ của người mình kính trọng) → {拝|はい}{見|けん}します\n- ききます (hỏi hoặc nghe người mình kính trọng) → {伺|うかが}います\n- いきます, きます (đến chỗ người mình kính trọng) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nXem tivi, nghe nhạc thì vẫn dùng みます, ききます.\nKhi nơi đến không liên quan tới người mình kính trọng thì không dùng {伺|うかが}います mà dùng {参|まい}ります (điểm ngữ pháp tiếp theo).',
-        en: 'Some verbs have their own humble form, used instead of お／ご ～ します (do not say お{行|い}きします or お{食|た}べします). あいます and ききます can take either: お{会|あ}いします, お{聞|き}きします.\nTheir own forms:\n- あいます → お{目|め}に かかります\n- みます (something that belongs to someone you respect) → {拝|はい}{見|けん}します\n- ききます (asking someone you respect, or listening to them) → {伺|うかが}います\n- いきます, きます (to the place of someone you respect) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nFor watching TV or listening to music, keep using みます and ききます.\nWhen the place has nothing to do with someone you respect, use {参|まい}ります (the next grammar point), not {伺|うかが}います.'
+        vi: 'Một số động từ có dạng khiêm nhường riêng, dùng thay cho お／ご 〜 します (không nói お{行|い}きします, お{食|た}べします). Riêng あいます, ききます dùng được cả hai cách: お{会|あ}いします, お{聞|き}きします.\nCác dạng riêng:\n- あいます → お{目|め}に かかります\n- みます (đồ của người mình kính trọng) → {拝|はい}{見|けん}します\n- ききます (hỏi hoặc nghe người mình kính trọng) → {伺|うかが}います\n- いきます, きます (đến chỗ người mình kính trọng) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nXem tivi, nghe nhạc thì vẫn dùng みます, ききます.\nKhi nơi đến không liên quan tới người mình kính trọng thì không dùng {伺|うかが}います mà dùng {参|まい}ります (điểm ngữ pháp tiếp theo).',
+        en: 'Some verbs have their own humble form, used instead of お／ご 〜 します (do not say お{行|い}きします or お{食|た}べします). あいます and ききます can take either: お{会|あ}いします, お{聞|き}きします.\nTheir own forms:\n- あいます → お{目|め}に かかります\n- みます (something that belongs to someone you respect) → {拝|はい}{見|けん}します\n- ききます (asking someone you respect, or listening to them) → {伺|うかが}います\n- いきます, きます (to the place of someone you respect) → {伺|うかが}います\n- たべます, のみます, もらいます → いただきます\n- しって います → {存|ぞん}じて おります\n- しりません → {存|ぞん}じません\nFor watching TV or listening to music, keep using みます and ききます.\nWhen the place has nothing to do with someone you respect, use {参|まい}ります (the next grammar point), not {伺|うかが}います.'
       },
 
       examples: [

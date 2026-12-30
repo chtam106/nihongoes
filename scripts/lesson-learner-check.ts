@@ -324,7 +324,7 @@ function encoder(lessons: Lesson[]) {
 
   return (text: string) => {
     // As a suffix this kanji is read じん; the page shows it with no furigana.
-    const suffixed = text.replace(/〜人|\(人\)/g, (match) => match.replace('人', 'じん'));
+    const suffixed = text.replace(/[〜～]人|\(人\)/g, (match) => match.replace('人', 'じん'));
     const spaced = toKana(suffixed).replace(/([。、])(?=[^\s」）)])/g, '$1 ');
     let kana = '';
     for (let index = 0; index < spaced.length; ) {

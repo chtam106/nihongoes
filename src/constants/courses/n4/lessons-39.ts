@@ -18,16 +18,16 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{答|こた}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trả lời [質問に～: câu hỏi]',
-        en: 'to answer [質問に～: a question]'
+        vi: 'trả lời [質問に〜: câu hỏi]',
+        en: 'to answer [質問に〜: a question]'
       }
     },
     {
       word: '{通|とお}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đi qua [道を～: đường]',
-        en: 'to go through, to pass along [道を～: a road]'
+        vi: 'đi qua [道を〜: đường]',
+        en: 'to go through, to pass along [道を〜: a road]'
       }
     },
     {
@@ -199,8 +199,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{操|そう}{作|さ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'thao tác, việc điều khiển máy (～します: thao tác)',
-        en: 'operation of a machine (～します: to operate)'
+        vi: 'thao tác, việc điều khiển máy (〜します: thao tác)',
+        en: 'operation of a machine (〜します: to operate)'
       }
     },
     {
@@ -212,7 +212,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{代|だい}',
+      word: '〜{代|だい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'phí ~, tiền ~',
@@ -228,7 +228,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{号|ごう}{室|しつ}',
+      word: '〜{号|ごう}{室|しつ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'phòng số ~',
@@ -311,8 +311,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{合|あ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hợp, phù hợp [生活に～: với cuộc sống]',
-        en: 'to suit, to go well with [生活に～: a way of life]'
+        vi: 'hợp, phù hợp [生活に〜: với cuộc sống]',
+        en: 'to suit, to go well with [生活に〜: a way of life]'
       }
     },
     {

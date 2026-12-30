@@ -110,8 +110,8 @@ const scenes: DayScene<Bilingual>[] = [
 /** Agrees with the talk about the library in 4-B. */
 const board: BoardRow<Bilingual>[] = [
   {
-    days: '火～金',
-    hours: '午前９時～午後７時',
+    days: '火〜金',
+    hours: '午前９時〜午後７時',
     meaning: b(
       'Thứ ba đến thứ sáu: 9 giờ sáng đến 7 giờ tối',
       'Tuesday to Friday: 9 a.m. to 7 p.m.'
@@ -119,7 +119,7 @@ const board: BoardRow<Bilingual>[] = [
   },
   {
     days: '土・日',
-    hours: '午前１０時～午後５時半',
+    hours: '午前１０時〜午後５時半',
     meaning: b(
       'Thứ bảy, chủ nhật: 10 giờ sáng đến 5 giờ rưỡi chiều',
       'Saturday and Sunday: 10 a.m. to 5:30 p.m.'
@@ -368,7 +368,7 @@ const groupsB: WordGroup<Bilingual>[] = [
 
 const periodTable: SummaryTable<Bilingual> = {
   title: b('Tóm tắt: từ có 今 và từ có 毎', 'Summary: words with 今 and words with 毎'),
-  columns: [b('Nghĩa', 'Meaning'), { ja: '今～' }, { ja: '毎～' }],
+  columns: [b('Nghĩa', 'Meaning'), { ja: '今〜' }, { ja: '毎〜' }],
   rows: [
     [b('ngày', 'day'), { ja: '{今日|きょう}' }, { ja: '{毎|まい}{日|にち}' }],
     [b('buổi sáng', 'morning'), { ja: '{今朝|けさ}' }, { ja: '{毎|まい}{朝|あさ}' }],
@@ -953,8 +953,8 @@ const unit4Content: Unit4Content<Bilingual> = {
     scenesCaption: b('Ba buổi trong ngày', 'Three parts of the day'),
     boardCaption: b('Giờ mở cửa của một thư viện', 'The opening hours of a library'),
     openingNote: b(
-      'Trên bảng giờ, người Nhật viết số bằng chữ số, còn giờ, phút, sáng, chiều viết bằng kanji. Dấu ～ nghĩa là "đến": 午前９時～午後７時 là từ 9 giờ sáng đến 7 giờ tối. Tên các thứ trong tuần được viết tắt bằng chữ đầu: 火～金 là từ 火曜日 đến 金曜日, 土・日 là 土曜日 và 日曜日.',
-      'On a sign with hours, the numbers are digits, while the words for hours, minutes, a.m. and p.m. are kanji. The mark ～ means "to": 午前９時～午後７時 is from 9 a.m. to 7 p.m. The days of the week are shortened to their first kanji: 火～金 is 火曜日 to 金曜日, and 土・日 is 土曜日 and 日曜日.'
+      'Trên bảng giờ, người Nhật viết số bằng chữ số, còn giờ, phút, sáng, chiều viết bằng kanji. Dấu 〜 nghĩa là "đến": 午前９時〜午後７時 là từ 9 giờ sáng đến 7 giờ tối. Tên các thứ trong tuần được viết tắt bằng chữ đầu: 火〜金 là từ 火曜日 đến 金曜日, 土・日 là 土曜日 và 日曜日.',
+      'On a sign with hours, the numbers are digits, while the words for hours, minutes, a.m. and p.m. are kanji. The mark 〜 means "to": 午前９時〜午後７時 is from 9 a.m. to 7 p.m. The days of the week are shortened to their first kanji: 火〜金 is 火曜日 to 金曜日, and 土・日 is 土曜日 and 日曜日.'
     ),
     clockLabel: b('Đồng hồ chỉ', 'The clock shows'),
     scenes,

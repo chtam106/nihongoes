@@ -65,7 +65,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: '～から、～',
+      pattern: '〜から、〜',
       items: [
         {
           prompt: {

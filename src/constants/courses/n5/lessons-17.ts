@@ -11,56 +11,56 @@ export const n5Lesson17: Lesson<Bilingual> = {
     en: 'You have to take your medicine'
   },
   focus: {
-    vi: 'Nói về triệu chứng khi ốm, nói đừng làm, phải làm hay không cần làm gì bằng thể ない, và nêu hạn chót với ～までに.',
-    en: "Talk about symptoms when you are ill, use the ない form to say what not to do, what you have to do and what you don't have to do, and give deadlines with ～までに."
+    vi: 'Nói về triệu chứng khi ốm, nói đừng làm, phải làm hay không cần làm gì bằng thể ない, và nêu hạn chót với 〜までに.',
+    en: "Talk about symptoms when you are ill, use the ない form to say what not to do, what you have to do and what you don't have to do, and give deadlines with 〜までに."
   },
   vocab: [
     {
       word: '{覚|おぼ}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ghi nhớ, học thuộc (漢字を～: học thuộc chữ Hán)',
-        en: 'to memorize, to learn by heart (漢字を～: memorize kanji)'
+        vi: 'ghi nhớ, học thuộc (漢字を〜: học thuộc chữ Hán)',
+        en: 'to memorize, to learn by heart (漢字を〜: memorize kanji)'
       }
     },
     {
       word: '{忘|わす}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'quên (名前を～: quên tên)',
-        en: 'to forget (名前を～: forget a name)'
+        vi: 'quên (名前を〜: quên tên)',
+        en: 'to forget (名前を〜: forget a name)'
       }
     },
     {
       word: '{無|な}くします',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm mất (鍵を～: làm mất chìa khóa)',
-        en: 'to lose (something) (鍵を～: lose a key)'
+        vi: 'làm mất (鍵を〜: làm mất chìa khóa)',
+        en: 'to lose (something) (鍵を〜: lose a key)'
       }
     },
     {
       word: '{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nộp (レポートを～: nộp báo cáo); cùng một từ với "lấy ra, đưa ra"',
-        en: 'to hand in, to submit (レポートを～: submit a report); the same word as "to take out"'
+        vi: 'nộp (レポートを〜: nộp báo cáo); cùng một từ với "lấy ra, đưa ra"',
+        en: 'to hand in, to submit (レポートを〜: submit a report); the same word as "to take out"'
       }
     },
     {
       word: '{払|はら}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trả (tiền), thanh toán (お金を～: trả tiền)',
-        en: 'to pay (お金を～: pay money)'
+        vi: 'trả (tiền), thanh toán (お金を〜: trả tiền)',
+        en: 'to pay (お金を〜: pay money)'
       }
     },
     {
       word: '{返|かえ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trả lại (本を～: trả sách)',
-        en: 'to return, to give back (本を～: return a book)'
+        vi: 'trả lại (本を〜: trả sách)',
+        en: 'to return, to give back (本を〜: return a book)'
       }
     },
     {
@@ -75,8 +75,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: '{脱|ぬ}ぎます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cởi (quần áo, giày, ...) (靴を～: cởi giày)',
-        en: 'to take off (clothes, shoes, ...) (靴を～: take off shoes)'
+        vi: 'cởi (quần áo, giày, ...) (靴を〜: cởi giày)',
+        en: 'to take off (clothes, shoes, ...) (靴を〜: take off shoes)'
       }
     },
     {
@@ -99,8 +99,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: '{心|しん}{配|ぱい}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'lo lắng (động từ, 家族を～: lo cho gia đình)',
-        en: "to worry (verb, 家族を～: worry about one's family)"
+        vi: 'lo lắng (động từ, 家族を〜: lo cho gia đình)',
+        en: "to worry (verb, 家族を〜: worry about one's family)"
       }
     },
     {
@@ -123,16 +123,16 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: '{飲|の}みます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'uống (thuốc) (薬を～: uống thuốc)',
-        en: 'to take (medicine) (薬を～: take medicine; the same verb as "to drink")'
+        vi: 'uống (thuốc) (薬を〜: uống thuốc)',
+        en: 'to take (medicine) (薬を〜: take medicine; the same verb as "to drink")'
       }
     },
     {
       word: '{入|はい}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'vào (bồn tắm) (お風呂に～: tắm bồn)',
-        en: 'to get in (the bath) (お風呂に～: take a bath)'
+        vi: 'vào (bồn tắm) (お風呂に〜: tắm bồn)',
+        en: 'to get in (the bath) (お風呂に〜: take a bath)'
       }
     },
     {
@@ -265,7 +265,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{２|に}、{３|さん}～',
+      word: '{２|に}、{３|さん}〜',
       partOfSpeech: 'determiner',
       meaning: {
         vi: 'hai, ba ~',
@@ -273,7 +273,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～までに',
+      word: '〜までに',
       partOfSpeech: 'particle',
       meaning: {
         vi: 'chậm nhất là ~ (hạn chót)',
@@ -323,7 +323,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～が{痛|いた}いです。',
+      word: '〜が{痛|いた}いです。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Đau ~. (のどが 痛いです: đau họng, 痛い là tính từ い)',
@@ -630,8 +630,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Casual negative'
       },
       explanation: {
-        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ～ないで ください, ～なければ なりません, ～なくても いいです trong bài này.',
-        en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use ～ません. The ない form is also the base for the patterns ～ないで ください, ～なければ なりません and ～なくても いいです in this lesson.'
+        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng 〜ません. Thể ない còn là nền để ghép các mẫu 〜ないで ください, 〜なければ なりません, 〜なくても いいです trong bài này.',
+        en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use 〜ません. The ない form is also the base for the patterns 〜ないで ください, 〜なければ なりません and 〜なくても いいです in this lesson.'
       },
       link: {
         href: `${routes.practice.verbs.nai}#guide`,
@@ -816,8 +816,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Phải làm thì trả lời はい、～なければ なりません, hoặc nhờ thẳng bằng はい、V-て ください. Không cần làm thì xem điểm tiếp theo.',
-          en: "If it has to be done, answer はい、～なければ なりません, or simply ask the person to do it with はい、V-て ください. If it doesn't have to be done, see the next point."
+          vi: 'Phải làm thì trả lời はい、〜なければ なりません, hoặc nhờ thẳng bằng はい、V-て ください. Không cần làm thì xem điểm tiếp theo.',
+          en: "If it has to be done, answer はい、〜なければ なりません, or simply ask the person to do it with はい、V-て ください. If it doesn't have to be done, see the next point."
         },
         examples: [
           {
@@ -927,8 +927,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Được hỏi ～なければ なりませんか (có phải làm không?): phải làm thì はい、～なければ なりません, không cần thì いいえ、～なくても いいです.\nĐược hỏi ～なくても いいですか (không làm có được không?): được thì はい、～なくても いいです, không được thì いいえ、～なければ なりません.',
-          en: "When you are asked ～なければ なりませんか (do I have to?): say はい、～なければ なりません if it has to be done, or いいえ、～なくても いいです if it doesn't.\nWhen you are asked ～なくても いいですか (is it OK if I don't?): say はい、～なくても いいです if that is OK, or いいえ、～なければ なりません if it isn't."
+          vi: 'Được hỏi 〜なければ なりませんか (có phải làm không?): phải làm thì はい、〜なければ なりません, không cần thì いいえ、〜なくても いいです.\nĐược hỏi 〜なくても いいですか (không làm có được không?): được thì はい、〜なくても いいです, không được thì いいえ、〜なければ なりません.',
+          en: "When you are asked 〜なければ なりませんか (do I have to?): say はい、〜なければ なりません if it has to be done, or いいえ、〜なくても いいです if it doesn't.\nWhen you are asked 〜なくても いいですか (is it OK if I don't?): say はい、〜なくても いいです if that is OK, or いいえ、〜なければ なりません if it isn't."
         },
         examples: [
           {

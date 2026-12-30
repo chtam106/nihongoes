@@ -26,24 +26,24 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: '{見|み}つけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tìm thấy, tìm ra [仕事を～: việc làm]',
-        en: 'to find [仕事を～: a job]'
+        vi: 'tìm thấy, tìm ra [仕事を〜: việc làm]',
+        en: 'to find [仕事を〜: a job]'
       }
     },
     {
       word: '{取|と}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xin (nghỉ) [休みを～: xin nghỉ]',
-        en: 'to take (time off) [休みを～: to take time off]'
+        vi: 'xin (nghỉ) [休みを〜: xin nghỉ]',
+        en: 'to take (time off) [休みを〜: to take time off]'
       }
     },
     {
       word: '{受|う}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dự (thi) [試験を～: dự thi, đi thi]',
-        en: 'to take (an exam) [試験を～: to take an exam]'
+        vi: 'dự (thi) [試験を〜: dự thi, đi thi]',
+        en: 'to take (an exam) [試験を〜: to take an exam]'
       }
     },
     {
@@ -82,8 +82,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: '{発|はっ}{表|ぴょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bài thuyết trình, việc công bố [～します: thuyết trình, công bố]',
-        en: 'presentation, announcement [～します: to present, to announce]'
+        vi: 'bài thuyết trình, việc công bố [〜します: thuyết trình, công bố]',
+        en: 'presentation, announcement [〜します: to present, to announce]'
       }
     },
     {
@@ -183,7 +183,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{号|ごう}',
+      word: '〜{号|ごう}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'số ~ (số hiệu chuyến tàu; のぞみ １２号: tàu Nozomi số 12)',
@@ -191,7 +191,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～の{方|ほう}',
+      word: '〜の{方|ほう}',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'noun',
       meaning: {

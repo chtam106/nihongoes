@@ -17,7 +17,7 @@ paths:
 ## Writing
 
 - Base the English on the current Vietnamese and check it against the Japanese (per the user's choice). Where a Vietnamese sentence would confuse an English reader, write it again for that reader instead of translating it. Example: "Tiếng Nhật không đánh số các ngày trong tuần như tiếng Việt" means nothing in English; say that Sunday and Monday match the sun and the moon and what the other five are named after. The same goes for `vạn`, `ức`, `lẻ`, `linh`, `anh/chị`, thiên can and con giáp, and for a note that only keeps two Vietnamese words apart (水 "water", not "water (to drink or use)": Vietnamese needs it because `nước` is also a country).
-- The other way round, add what only an English reader needs: もう～ましたか is "yet" in a question, 薬を飲みます uses the verb "to drink".
+- The other way round, add what only an English reader needs: もう〜ましたか is "yet" in a question, 薬を飲みます uses the verb "to drink".
 - A word's English meaning must match its Vietnamese meaning: same senses, same scope, same usage note unless the note is only for Vietnamese (per the user's choice). Never change the Vietnamese to make them match; report a Vietnamese meaning that looks wrong for the Japanese.
 - Hide every Hán-Việt reading in English, since English has none (per the user's choice): a kanji shows its meanings, or the glyph alone with the meaning on click. Where the meaning is already under the kanji (the header of a Kanji N5 unit), no hover or click repeats it (per the user's choice). No field, label or explanation about Hán-Việt either, and no Chinese reading in its place.
 - The source word of a katakana loanword is not repeated: `engineer - kỹ sư` is just `engineer`. Two words of one lesson never share the same English meaning (the quiz needs one right answer).
@@ -38,3 +38,4 @@ paths:
 ## Review
 
 - `translation-checker` (`.claude/agents/translation-checker.md`) also reviews the English (per the user's choice: the separate `trilingual-checker` agent was merged into it and removed): once the Vietnamese of a text is settled, it compares Japanese, Vietnamese and English, and looks for passages written only for Vietnamese readers. Run it on every new or changed English text, several at once on different files when there is a lot (per the user's choice), always an agent other than the one that wrote the text. Never change the Vietnamese to make it match the English: a Vietnamese text that looks wrong goes to the user as a comment of its own.
+- 夏休み is `summer vacation` and 冬休み `winter vacation` everywhere, never `summer break` or `summer holidays`; 春休み stays `spring break` (per the user's choice, 30/12/2026).

@@ -243,8 +243,8 @@ const groupsB: WordGroup<Bilingual>[] = [
         'A strong wind is 風が強い, a light one 風が弱い. "A cold" is also かぜ, but it is written 風邪.'
       ),
       b(
-        'Sự kiện bị hủy thì nói ～は中止です hoặc ～が中止になりました.',
-        'When an event is called off, say ～は中止です or ～が中止になりました.'
+        'Sự kiện bị hủy thì nói 〜は中止です hoặc 〜が中止になりました.',
+        'When an event is called off, say 〜は中止です or 〜が中止になりました.'
       ),
       b(
         'Chữ 残 đọc là ざん trong 残念 và đọc là のこ trong 残ります (Bài 40).',

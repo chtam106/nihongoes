@@ -250,8 +250,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'được phát [ボーナスが～: được phát tiền thưởng]',
-        en: 'to be paid out [ボーナスが～: a bonus is paid out]'
+        vi: 'được phát [ボーナスが〜: được phát tiền thưởng]',
+        en: 'to be paid out [ボーナスが〜: a bonus is paid out]'
       }
     },
     {
@@ -288,7 +288,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～によって',
+      word: '〜によって',
       partOfSpeech: 'particle',
       meaning: {
         vi: 'bởi ~',
@@ -468,7 +468,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'V-dict / N の ＋ ために、～',
+      pattern: 'V-dict / N の ＋ ために、〜',
       flashcardSentences: [
         {
           ja: '{家|いえ}を{買|か}うために、{貯|ちょ}{金|きん}しています。',
@@ -565,8 +565,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi mục đích: {何|なん}の ために ～か. Trả lời bằng ために.',
-          en: 'To ask about a purpose, say {何|なん}の ために ～か. Answer with ために.'
+          vi: 'Hỏi mục đích: {何|なん}の ために 〜か. Trả lời bằng ために.',
+          en: 'To ask about a purpose, say {何|なん}の ために 〜か. Answer with ために.'
         },
         examples: [
           {
@@ -597,7 +597,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'V-dict の / N ＋ に ～',
+      pattern: 'V-dict の / N ＋ に 〜',
       flashcardSentences: [
         {
           ja: 'この{本|ほん}は{漢|かん}{字|じ}を{覚|おぼ}えるのに{便|べん}{利|り}です。',
@@ -687,8 +687,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi dùng để làm gì: {何|なに}に {使|つか}いますか. Hỏi tốn bao nhiêu thời gian, tiền bạc: ～のに どのくらい かかりますか.',
-          en: 'To ask what something is used for, say {何|なに}に {使|つか}いますか. To ask how much time or money something takes, say ～のに どのくらい かかりますか.'
+          vi: 'Hỏi dùng để làm gì: {何|なに}に {使|つか}いますか. Hỏi tốn bao nhiêu thời gian, tiền bạc: 〜のに どのくらい かかりますか.',
+          en: 'To ask what something is used for, say {何|なに}に {使|つか}いますか. To ask how much time or money something takes, say 〜のに どのくらい かかりますか.'
         },
         examples: [
           {

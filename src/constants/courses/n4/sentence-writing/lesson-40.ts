@@ -46,22 +46,22 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Cái bàn này dài bao nhiêu xăng ti mét? (dùng ～さ)',
-            en: 'How many centimeters long is this desk? (use ～さ)'
+            vi: 'Cái bàn này dài bao nhiêu xăng ti mét? (dùng 〜さ)',
+            en: 'How many centimeters long is this desk? (use 〜さ)'
           },
           ja: 'この{机|つくえ}の{長|なが}さは{何|なん}センチですか？'
         },
         {
           prompt: {
-            vi: 'Hãy cân xem hành lý nặng bao nhiêu. (dùng ～さ)',
-            en: 'Please weigh the luggage to see how heavy it is. (use ～さ)'
+            vi: 'Hãy cân xem hành lý nặng bao nhiêu. (dùng 〜さ)',
+            en: 'Please weigh the luggage to see how heavy it is. (use 〜さ)'
           },
           ja: '{荷|に}{物|もつ}の{重|おも}さを{量|はか}ってください。'
         }
       ]
     },
     {
-      pattern: '～でしょうか',
+      pattern: '〜でしょうか',
       items: [
         {
           prompt: {

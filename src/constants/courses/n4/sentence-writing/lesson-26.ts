@@ -110,7 +110,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Tôi phải làm thế nào? (xin lời khuyên, dùng ～たら)',
+        vi: 'Tôi phải làm thế nào? (xin lời khuyên, dùng 〜たら)',
         en: 'What should I do? (asking for advice)'
       },
       ja: 'どうしたらいいですか？'

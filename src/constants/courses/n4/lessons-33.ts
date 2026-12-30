@@ -42,8 +42,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
       word: '{投|な}げます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ném [ボールを～: ném bóng]',
-        en: 'to throw [ボールを～: a ball]'
+        vi: 'ném [ボールを〜: ném bóng]',
+        en: 'to throw [ボールを〜: a ball]'
       }
     },
     {
@@ -58,16 +58,16 @@ export const n4Lesson33: Lesson<Bilingual> = {
       word: '{始|はじ}まります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bắt đầu [式が～: buổi lễ bắt đầu]',
-        en: 'to begin, to start [式が～: a ceremony]'
+        vi: 'bắt đầu [式が〜: buổi lễ bắt đầu]',
+        en: 'to begin, to start [式が〜: a ceremony]'
       }
     },
     {
       word: '{出|しゅっ}{席|せき}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dự, tham dự [会議に～: dự họp]',
-        en: 'to attend [会議に～: a meeting]'
+        vi: 'dự, tham dự [会議に〜: dự họp]',
+        en: 'to attend [会議に〜: a meeting]'
       }
     },
     {
@@ -82,32 +82,32 @@ export const n4Lesson33: Lesson<Bilingual> = {
       word: '{注|ちゅう}{意|い}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chú ý (trang trọng hơn 気をつけます) [車に～: chú ý xe cộ]',
-        en: 'to watch out, to pay attention (more formal than 気をつけます) [車に～: for cars]'
+        vi: 'chú ý (trang trọng hơn 気をつけます) [車に〜: chú ý xe cộ]',
+        en: 'to watch out, to pay attention (more formal than 気をつけます) [車に〜: for cars]'
       }
     },
     {
       word: '{外|はず}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'rời khỏi (chỗ ngồi) [席を～: rời chỗ]',
-        en: 'to leave, to step away from (a seat) [席を～: your seat or desk]'
+        vi: 'rời khỏi (chỗ ngồi) [席を〜: rời chỗ]',
+        en: 'to leave, to step away from (a seat) [席を〜: your seat or desk]'
       }
     },
     {
       word: '{戻|もど}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trở lại, quay về [席に～: về chỗ ngồi]',
-        en: 'to return, to go back [席に～: to your seat]'
+        vi: 'trở lại, quay về [席に〜: về chỗ ngồi]',
+        en: 'to return, to go back [席に〜: to your seat]'
       }
     },
     {
       word: 'あります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có [電話が～: có điện thoại gọi đến]',
-        en: 'there is, to have [電話が～: there is a phone call]'
+        vi: 'có [電話が〜: có điện thoại gọi đến]',
+        en: 'there is, to have [電話が〜: there is a phone call]'
       }
     },
     {
@@ -271,7 +271,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{中|ちゅう}',
+      word: '〜{中|ちゅう}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đang ~ (使用中: đang sử dụng)',
@@ -279,7 +279,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'どういう～',
+      word: 'どういう〜',
       partOfSpeech: 'determiner',
       meaning: {
         vi: '~ gì, ~ như thế nào (どういう 意味: nghĩa là gì)',
@@ -295,7 +295,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'あと～',
+      word: 'あと〜',
       partOfSpeech: 'adverb',
       meaning: {
         vi: 'còn ~ nữa (あと １分: còn 1 phút nữa)',
@@ -303,7 +303,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～ほど',
+      word: '〜ほど',
       partOfSpeech: 'particle',
       meaning: {
         vi: 'khoảng ~ (đứng sau số lượng, trang trọng hơn ぐらい)',
@@ -331,8 +331,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
       word: '{起|お}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xảy ra [地震が～: xảy ra động đất]',
-        en: 'to happen, to occur [地震が～: an earthquake]'
+        vi: 'xảy ra [地震が〜: xảy ra động đất]',
+        en: 'to happen, to occur [地震が〜: an earthquake]'
       }
     },
     {
@@ -372,8 +372,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'lời chào, việc chào hỏi (～を します: chào)',
-        en: 'greeting (～を します: to greet)'
+        vi: 'lời chào, việc chào hỏi (〜を します: chào)',
+        en: 'greeting (〜を します: to greet)'
       }
     },
     {
@@ -901,7 +901,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: '～と {書|か}いて あります / ～と {読|よ}みます',
+      pattern: '〜と {書|か}いて あります / 〜と {読|よ}みます',
       flashcardSentences: [
         {
           ja: 'この{漢|かん}{字|じ}は「やま」と{読|よ}みます。',
@@ -955,8 +955,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'What it says, how it is read'
       },
       explanation: {
-        vi: 'Trợ từ と đứng sau nội dung được viết hoặc cách đọc, giống と trong ～と {言|い}います (bài 21).\n- Nơi chốn に ～と {書|か}いて あります: ở đâu có viết gì.\n- Chữ は ～と {読|よ}みます: chữ nào đọc là gì.\nỞ bài 30, N が {書|か}いて あります cho biết có N (tên, số, ...) được viết ở đó. Còn ～と {書|か}いて あります cho biết nguyên văn những gì được viết.',
-        en: 'The particle と comes after what is written or how it is read, like the と in ～と {言|い}います (Lesson 21).\n- Place に ～と {書|か}いて あります: it says ... at a place.\n- Word は ～と {読|よ}みます: a word is read ...\nIn Lesson 30, N が {書|か}いて あります told you that N (a name, a number, ...) is written there. ～と {書|か}いて あります gives the exact words that are written.'
+        vi: 'Trợ từ と đứng sau nội dung được viết hoặc cách đọc, giống と trong 〜と {言|い}います (bài 21).\n- Nơi chốn に 〜と {書|か}いて あります: ở đâu có viết gì.\n- Chữ は 〜と {読|よ}みます: chữ nào đọc là gì.\nỞ bài 30, N が {書|か}いて あります cho biết có N (tên, số, ...) được viết ở đó. Còn 〜と {書|か}いて あります cho biết nguyên văn những gì được viết.',
+        en: 'The particle と comes after what is written or how it is read, like the と in 〜と {言|い}います (Lesson 21).\n- Place に 〜と {書|か}いて あります: it says ... at a place.\n- Word は 〜と {読|よ}みます: a word is read ...\nIn Lesson 30, N が {書|か}いて あります told you that N (a name, a number, ...) is written there. 〜と {書|か}いて あります gives the exact words that are written.'
       },
       examples: [
         {
@@ -1101,7 +1101,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '「～」/ Plain form ＋ と {言|い}って いました',
+      pattern: '「〜」/ Plain form ＋ と {言|い}って いました',
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんはあした{来|こ}られないと{言|い}っていました。',
@@ -1148,8 +1148,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Passing on what someone said'
       },
       explanation: {
-        vi: 'Dùng để nhắn lại cho người nghe lời của người thứ ba. ～と {言|い}いました (bài 21) thì chỉ thuật lại ai đó đã nói gì. Trước と là:\n- Nguyên văn lời nói, đặt trong 「」.\n- Ý chính của lời nói, ở thể thường.',
-        en: "Used to pass on a third person's words to the listener. ～と {言|い}いました (Lesson 21) only reports what someone said. Before と comes one of these:\n- The exact words, in 「」.\n- The main point of what was said, in the plain form."
+        vi: 'Dùng để nhắn lại cho người nghe lời của người thứ ba. 〜と {言|い}いました (bài 21) thì chỉ thuật lại ai đó đã nói gì. Trước と là:\n- Nguyên văn lời nói, đặt trong 「」.\n- Ý chính của lời nói, ở thể thường.',
+        en: "Used to pass on a third person's words to the listener. 〜と {言|い}いました (Lesson 21) only reports what someone said. Before と comes one of these:\n- The exact words, in 「」.\n- The main point of what was said, in the plain form."
       },
       examples: [
         {
@@ -1225,7 +1225,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '「～」/ Plain form ＋ と {伝|つた}えて いただけませんか',
+      pattern: '「〜」/ Plain form ＋ と {伝|つた}えて いただけませんか',
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{３|さん}{時|じ}からだと{伝|つた}えていただけませんか？',
@@ -1272,8 +1272,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Asking someone to pass on a message'
       },
       explanation: {
-        vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và V-て いただけませんか (bài 26). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống ～と {言|い}って いました.',
-        en: 'A polite way to ask the listener to pass on a message, made from {伝|つた}えます and V-て いただけませんか (Lesson 26). The person who gets the message takes に. Before と comes either the exact words in 「」 or the main point in the plain form, as with ～と {言|い}って いました.'
+        vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và V-て いただけませんか (bài 26). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống 〜と {言|い}って いました.',
+        en: 'A polite way to ask the listener to pass on a message, made from {伝|つた}えます and V-て いただけませんか (Lesson 26). The person who gets the message takes に. Before と comes either the exact words in 「」 or the main point in the plain form, as with 〜と {言|い}って いました.'
       },
       examples: [],
       answers: {

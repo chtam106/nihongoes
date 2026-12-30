@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 35 (条件形 ば, N なら, ～は ありませんか, 疑問詞 + ばいいですか, ～ば～ほど). */
+/** Minna no Nihongo Shokyu II - Lesson 35 (条件形 ば, N なら, 〜は ありませんか, 疑問詞 + ばいいですか, 〜ば〜ほど). */
 export const n4Lesson35: Lesson<Bilingual> = {
   id: 'lesson-35',
   number: 35,
@@ -10,32 +10,32 @@ export const n4Lesson35: Lesson<Bilingual> = {
     en: 'The more you practice, the better you get'
   },
   focus: {
-    vi: 'Diễn tả điều kiện với thể ば, tiếp lời về một chủ đề với N なら, hỏi lịch sự "có ... không ạ?" với ～は ありませんか, hỏi nên làm gì với từ để hỏi + V-ば いいですか, và nói "càng... càng..." với ～ば ～ほど.',
-    en: 'State conditions with the ば form, pick up a topic with N なら, ask politely whether there is something with ～は ありませんか, ask what to do with question word + V-ば いいですか, and say "the more..., the more..." with ～ば ～ほど.'
+    vi: 'Diễn tả điều kiện với thể ば, tiếp lời về một chủ đề với N なら, hỏi lịch sự "có ... không ạ?" với 〜は ありませんか, hỏi nên làm gì với từ để hỏi + V-ば いいですか, và nói "càng... càng..." với 〜ば 〜ほど.',
+    en: 'State conditions with the ば form, pick up a topic with N なら, ask politely whether there is something with 〜は ありませんか, ask what to do with question word + V-ば いいですか, and say "the more..., the more..." with 〜ば 〜ほど.'
   },
   vocab: [
     {
       word: '{咲|さ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nở [花が～: hoa]',
-        en: 'to bloom [花が～: flowers]'
+        vi: 'nở [花が〜: hoa]',
+        en: 'to bloom [花が〜: flowers]'
       }
     },
     {
       word: '{変|か}わります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổi, thay đổi [色が～: màu]',
-        en: 'to change [色が～: a color]'
+        vi: 'đổi, thay đổi [色が〜: màu]',
+        en: 'to change [色が〜: a color]'
       }
     },
     {
       word: '{付|つ}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đánh [丸を～: dấu tròn]',
-        en: 'to mark with [丸を～: a circle]'
+        vi: 'đánh [丸を〜: dấu tròn]',
+        en: 'to mark with [丸を〜: a circle]'
       }
     },
     {
@@ -43,8 +43,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
       reading: 'なおります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'khỏi [病気が～: bệnh] / được sửa xong [故障が～: chỗ hỏng]',
-        en: 'to get better [病気が～: an illness] / to be fixed [故障が～: a breakdown]'
+        vi: 'khỏi [病気が〜: bệnh] / được sửa xong [故障が〜: chỗ hỏng]',
+        en: 'to get better [病気が〜: an illness] / to be fixed [故障が〜: a breakdown]'
       }
     },
     {
@@ -500,8 +500,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Conditional form'
       },
       explanation: {
-        vi: 'A ば、B: nếu A thì B. Cách chia xem các bảng bên dưới. Mẫu này có hai cách dùng:\n- A là điều kiện cần có để B xảy ra.\n- Nghe người kia nói hoặc nhìn tình huống rồi đưa ra ý kiến: nếu đã như vậy thì B.\nThường B không phải là ý định, mong muốn, mệnh lệnh hay lời nhờ (～たいです, ～て ください, ...). Những câu như vậy chỉ dùng ば được khi:\n- A và B khác chủ ngữ, hoặc\n- A chỉ trạng thái: あります, います, わかります, thể khả năng (bài 27), thể ない, tính từ, danh từ, ...\nSo với hai mẫu đã học:\n- ～と (bài 23): hễ A thì lần nào cũng B. B không thể là ý định hay lời nhờ.\n- ～たら (bài 25): dùng rộng nhất, B là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện hơn là khi viết.\nVí dụ, câu "nếu đến Tokyo thì hãy liên lạc với tôi" có người đến và người liên lạc là một:\nSai: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nĐúng: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。',
-        en: 'A ば、B: if A, then B. See the tables below for how to make it. It has two uses:\n- A is the condition that has to be met for B to happen.\n- You give an opinion on what the other person said or on the situation you see: if that is so, then B.\nB is usually not an intention, a wish, an order or a request (～たいです, ～て ください, ...). Such sentences can use ば only when:\n- A and B have different subjects, or\n- A describes a state: あります, います, わかります, the potential form (Lesson 27), the ない form, an adjective, a noun, ...\nCompared with two patterns you already know:\n- ～と (Lesson 23): whenever A happens, B always follows. B cannot be an intention or a request.\n- ～たら (Lesson 25): the widest use. B can be an intention or a request. It is more common in conversation than in writing.\nFor example, in "If you come to Tokyo, please contact me", the same person comes and makes contact:\nWrong: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nRight: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。'
+        vi: 'A ば、B: nếu A thì B. Cách chia xem các bảng bên dưới. Mẫu này có hai cách dùng:\n- A là điều kiện cần có để B xảy ra.\n- Nghe người kia nói hoặc nhìn tình huống rồi đưa ra ý kiến: nếu đã như vậy thì B.\nThường B không phải là ý định, mong muốn, mệnh lệnh hay lời nhờ (〜たいです, 〜て ください, ...). Những câu như vậy chỉ dùng ば được khi:\n- A và B khác chủ ngữ, hoặc\n- A chỉ trạng thái: あります, います, わかります, thể khả năng (bài 27), thể ない, tính từ, danh từ, ...\nSo với hai mẫu đã học:\n- 〜と (bài 23): hễ A thì lần nào cũng B. B không thể là ý định hay lời nhờ.\n- 〜たら (bài 25): dùng rộng nhất, B là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện hơn là khi viết.\nVí dụ, câu "nếu đến Tokyo thì hãy liên lạc với tôi" có người đến và người liên lạc là một:\nSai: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nĐúng: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。',
+        en: 'A ば、B: if A, then B. See the tables below for how to make it. It has two uses:\n- A is the condition that has to be met for B to happen.\n- You give an opinion on what the other person said or on the situation you see: if that is so, then B.\nB is usually not an intention, a wish, an order or a request (〜たいです, 〜て ください, ...). Such sentences can use ば only when:\n- A and B have different subjects, or\n- A describes a state: あります, います, わかります, the potential form (Lesson 27), the ない form, an adjective, a noun, ...\nCompared with two patterns you already know:\n- 〜と (Lesson 23): whenever A happens, B always follows. B cannot be an intention or a request.\n- 〜たら (Lesson 25): the widest use. B can be an intention or a request. It is more common in conversation than in writing.\nFor example, in "If you come to Tokyo, please contact me", the same person comes and makes contact:\nWrong: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nRight: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。'
       },
       formTables: [
         {
@@ -927,7 +927,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～は ありませんか',
+      pattern: '〜は ありませんか',
       flashcardSentences: [
         {
           ja: 'どこかいい{所|ところ}はありませんか？',
@@ -1098,8 +1098,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Asking for advice'
       },
       explanation: {
-        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn: từ để hỏi (どこ, いつ, だれ, {何|なに}, どう, ...) + thể ば + いいですか.\nNghĩa giống ～たら いいですか ở bài 26.',
-        en: "Use this when you don't know what to do and ask the listener for advice or instructions: question word (どこ, いつ, だれ, {何|なに}, どう, ...) + ば form + いいですか.\nIt means the same as ～たら いいですか in Lesson 26."
+        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn: từ để hỏi (どこ, いつ, だれ, {何|なに}, どう, ...) + thể ば + いいですか.\nNghĩa giống 〜たら いいですか ở bài 26.',
+        en: "Use this when you don't know what to do and ask the listener for advice or instructions: question word (どこ, いつ, だれ, {何|なに}, どう, ...) + ば form + いいですか.\nIt means the same as 〜たら いいですか in Lesson 26."
       },
       examples: [],
       answers: {
@@ -1164,7 +1164,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～ば ～ほど',
+      pattern: '〜ば 〜ほど',
       flashcardSentences: [
         {
           ja: '{練|れん}{習|しゅう}すればするほど{上手|じょうず}になります。',

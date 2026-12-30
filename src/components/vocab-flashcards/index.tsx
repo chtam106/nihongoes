@@ -280,7 +280,7 @@ function FlashcardFace({
   const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning) : null;
   // As the front face, a loanword's meaning hides its English source word, which would give the
   // katakana away; as the answer it shows in full.
-  // Likewise the word itself, when an example in its meaning uses it, shows as ～.
+  // Likewise the word itself, when an example in its meaning uses it, shows as 〜.
   // A kanji card's front meaning drops its Hán-Việt, which the Japanese face shows instead.
   const meaningText = isFront
     ? withoutHanViet(

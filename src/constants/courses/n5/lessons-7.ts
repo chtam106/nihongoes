@@ -492,8 +492,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
       word: 'かけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gọi điện (電話を～: gọi điện thoại)',
-        en: 'to make a call (電話を～: to make a phone call)'
+        vi: 'gọi điện (電話を〜: gọi điện thoại)',
+        en: 'to make a call (電話を〜: to make a phone call)'
       }
     },
     {

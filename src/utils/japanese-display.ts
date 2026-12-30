@@ -47,7 +47,7 @@ export function shownJapanese(text: string): string {
   return text.replace(/か？/g, 'か。');
 }
 
-/** A note in square brackets: the na-adjective `[な]`, an optional part (`カレー[ライス]`), a usage hint (`[人が～]`). */
+/** A note in square brackets: the na-adjective `[な]`, an optional part (`カレー[ライス]`), a usage hint (`[人が〜]`). */
 const BRACKET_NOTE = / ?\[[^\]]*\]/g;
 
 /** The text without its square-bracket notes (`きれい [な]` -> `きれい`): they are shown, never spoken. */

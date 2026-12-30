@@ -142,7 +142,7 @@ function n5ReferenceWords(): SiteWord[] {
   return [
     ...Object.entries(verbs).flatMap(([group, { masu, nai }]) => [
       ...masu.flatMap((row, index) => [
-        tableWord(`${group}:masu${index}`, row.surface, `${row.reading}ます`),
+        tableWord(`${group}:masu${index}`, row.speech ?? row.surface, `${row.reading}ます`),
         tableWord(`${group}:te${index}`, row.te, row.te),
         tableWord(`${group}:dict${index}`, row.dict, row.dict)
       ]),

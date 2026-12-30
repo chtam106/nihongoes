@@ -18,8 +18,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{磨|みが}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đánh, chải [歯を～: răng], đánh bóng (giày, ...)',
-        en: 'to brush [歯を～: teeth], to polish (shoes, ...)'
+        vi: 'đánh, chải [歯を〜: răng], đánh bóng (giày, ...)',
+        en: 'to brush [歯を〜: teeth], to polish (shoes, ...)'
       }
     },
     {
@@ -42,24 +42,24 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{気|き}がつきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhận ra, để ý thấy [忘れ物に～: có đồ để quên]',
-        en: 'to notice, to realize [忘れ物に～: something was left behind]'
+        vi: 'nhận ra, để ý thấy [忘れ物に〜: có đồ để quên]',
+        en: 'to notice, to realize [忘れ物に〜: something was left behind]'
       }
     },
     {
       word: 'つけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chấm [しょうゆを～: xì dầu]',
-        en: 'to dip in [しょうゆを～: soy sauce]'
+        vi: 'chấm [しょうゆを〜: xì dầu]',
+        en: 'to dip in [しょうゆを〜: soy sauce]'
       }
     },
     {
       word: '{見|み}つかります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'được tìm thấy [かぎが～: chìa khóa]',
-        en: 'to be found [かぎが～: a key]'
+        vi: 'được tìm thấy [かぎが〜: chìa khóa]',
+        en: 'to be found [かぎが〜: a key]'
       }
     },
     {
@@ -74,8 +74,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{差|さ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'che [かさを～: ô]',
-        en: 'to put up, to hold up [かさを～: an umbrella]'
+        vi: 'che [かさを〜: ô]',
+        en: 'to put up, to hold up [かさを〜: an umbrella]'
       }
     },
     {
@@ -210,12 +210,12 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: 'お{客|きゃく}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vị khách [～さん: kính ngữ]',
-        en: 'guest, customer [～さん: respectful]'
+        vi: 'vị khách [〜さん: kính ngữ]',
+        en: 'guest, customer [〜さん: respectful]'
       }
     },
     {
-      word: '～か～',
+      word: '〜か〜',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
       meaning: {
@@ -296,7 +296,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{分|ぶん}',
+      word: '〜{分|ぶん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'phần ~ (lượng)',
@@ -304,7 +304,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～グラム',
+      word: '〜グラム',
       partOfSpeech: 'suffix',
       meaning: {
         vi: '~ gam (đơn vị khối lượng)',
@@ -312,7 +312,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{個|こ}',
+      word: '〜{個|こ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm vật nhỏ (trứng, táo, ...)',
@@ -404,8 +404,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{経|た}ちます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trôi qua [時間が～: thời gian]',
-        en: 'to pass [時間が～: time]'
+        vi: 'trôi qua [時間が〜: thời gian]',
+        en: 'to pass [時間が〜: time]'
       }
     }
   ],

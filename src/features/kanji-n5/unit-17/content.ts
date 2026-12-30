@@ -280,8 +280,8 @@ const groupsB: WordGroup<Bilingual>[] = [
 ];
 
 const stateTable: SummaryTable<Bilingual> = {
-  title: b('Tóm tắt: ba từ ở dạng ～ています', 'Summary: three words with ～ています'),
-  columns: [{ ja: '～ています' }, b('Nghĩa', 'Meaning')],
+  title: b('Tóm tắt: ba từ ở dạng 〜ています', 'Summary: three words with 〜ています'),
+  columns: [{ ja: '〜ています' }, b('Nghĩa', 'Meaning')],
   rows: [
     [{ ja: '{住|す}んでいます' }, b('đang sống ở', 'to live in')],
     [{ ja: '{着|き}ています' }, b('đang mặc trên người', 'to be wearing')],

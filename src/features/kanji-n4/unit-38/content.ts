@@ -320,7 +320,7 @@ const groupsB: WordGroup<Bilingual>[] = [
 
 const pairsTable: SummaryTable<Bilingual> = {
   title: b('Tóm tắt: ai đó làm và tự nó xảy ra', 'Summary: someone does it, or it happens'),
-  columns: [{ ja: '～を' }, b('Nghĩa', 'Meaning'), { ja: '～が' }, b('Nghĩa', 'Meaning')],
+  columns: [{ ja: '〜を' }, b('Nghĩa', 'Meaning'), { ja: '〜が' }, b('Nghĩa', 'Meaning')],
   rows: [
     [
       { ja: '{続|つづ}けます' },

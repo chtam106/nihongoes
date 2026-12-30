@@ -26,8 +26,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
       word: '{着|つ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đến nơi, tới nơi (駅に～: đến ga)',
-        en: 'to arrive (駅に～: arrive at the station)'
+        vi: 'đến nơi, tới nơi (駅に〜: đến ga)',
+        en: 'to arrive (駅に〜: arrive at the station)'
       }
     },
     {
@@ -103,7 +103,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'もし～たら',
+      word: 'もし〜たら',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'conjunction',
       meaning: {
@@ -112,7 +112,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'いくら～ても',
+      word: 'いくら〜ても',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'dù bao nhiêu, dù thế nào',
@@ -384,7 +384,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
         {
           before: '',
           answer: '{暇|ひま}だったら',
-          after: '、{一|いっ}{緒|しょ}に{買|か}い{物|もの}に{行|い}きましょう。',
+          after: '、いっしょに{買|か}い{物|もの}に{行|い}きましょう。',
           distractors: ['{暇|ひま}かったら', '{暇|ひま}なたら', '{暇|ひま}でも'],
           meaning: {
             vi: 'Nếu rảnh thì mình cùng đi mua sắm nhé.',
@@ -431,7 +431,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
           }
         },
         {
-          ja: '{暇|ひま}だったら、{一|いっ}{緒|しょ}に{買|か}い{物|もの}に{行|い}きましょう。',
+          ja: '{暇|ひま}だったら、いっしょに{買|か}い{物|もの}に{行|い}きましょう。',
           meaning: {
             vi: 'Nếu rảnh thì mình cùng đi mua sắm nhé.',
             en: "If you're free, let's go shopping together."
@@ -572,8 +572,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Trả lời đồng ý thì lặp lại ～ても, trả lời không thì đổi sang ～たら.',
-          en: 'If your answer is yes, repeat ～ても. If it is no, change to ～たら.'
+          vi: 'Trả lời đồng ý thì lặp lại 〜ても, trả lời không thì đổi sang 〜たら.',
+          en: 'If your answer is yes, repeat 〜ても. If it is no, change to 〜たら.'
         },
         examples: [
           {
@@ -628,7 +628,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'もし ～ たら',
+      pattern: 'もし 〜 たら',
       flashcardSentences: [
         {
           ja: 'もしお{金|かね}があったら、{家|いえ}を{買|か}いたいです。',
@@ -697,7 +697,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'いくら ～ ても',
+      pattern: 'いくら 〜 ても',
       flashcardSentences: [
         {
           ja: 'いくら{考|かんが}えても、わかりません。',
@@ -775,7 +775,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       pattern: 'Subordinate clause ＋ が',
       flashcardSentences: [
         {
-          ja: '{友|とも}{達|だち}が{来|き}たら、{一|いっ}{緒|しょ}に{晩|ばん}ごはんを{食|た}べます。',
+          ja: '{友|とも}{達|だち}が{来|き}たら、いっしょに{晩|ばん}ごはんを{食|た}べます。',
           meaning: {
             vi: 'Khi bạn tôi đến, chúng tôi sẽ cùng ăn tối.',
             en: "When my friend comes, we'll have dinner together."
@@ -819,8 +819,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         en: 'Subject of a subordinate clause takes が'
       },
       explanation: {
-        vi: 'Khi vế ～たら, ～ても, ～とき có chủ ngữ riêng, khác với chủ ngữ của vế chính, thì chủ ngữ riêng đó dùng が, không dùng は. Vế ～てから (bài 16), ～{前|まえ}に (bài 18) và ～と (bài 23) cũng vậy. Vế chính vẫn dùng は như bình thường.\nCòn khi một người làm cả hai việc thì người đó là chủ đề của cả câu và vẫn dùng は. Ví dụ: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (tôi đến ga, và cũng chính tôi gọi điện).',
-        en: 'When the ～たら, ～ても or ～とき part has its own subject, different from the subject of the main part, that subject takes が, not は. The same is true of ～てから (Lesson 16), ～{前|まえ}に (Lesson 18) and ～と (Lesson 23). The main part uses は as usual.\nWhen one person does both actions, that person is the topic of the whole sentence and still takes は. For example: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (I get to the station, and I am also the one who calls).'
+        vi: 'Khi vế 〜たら, 〜ても, 〜とき có chủ ngữ riêng, khác với chủ ngữ của vế chính, thì chủ ngữ riêng đó dùng が, không dùng は. Vế 〜てから (bài 16), 〜{前|まえ}に (bài 18) và 〜と (bài 23) cũng vậy. Vế chính vẫn dùng は như bình thường.\nCòn khi một người làm cả hai việc thì người đó là chủ đề của cả câu và vẫn dùng は. Ví dụ: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (tôi đến ga, và cũng chính tôi gọi điện).',
+        en: 'When the 〜たら, 〜ても or 〜とき part has its own subject, different from the subject of the main part, that subject takes が, not は. The same is true of 〜てから (Lesson 16), 〜{前|まえ}に (Lesson 18) and 〜と (Lesson 23). The main part uses は as usual.\nWhen one person does both actions, that person is the topic of the whole sentence and still takes は. For example: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (I get to the station, and I am also the one who calls).'
       },
       examples: [
         {

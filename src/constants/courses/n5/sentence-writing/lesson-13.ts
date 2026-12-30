@@ -83,7 +83,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'ご～',
+      pattern: 'ご〜',
       items: [
         {
           prompt: {

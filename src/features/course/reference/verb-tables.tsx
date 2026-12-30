@@ -82,7 +82,7 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     verticalAlign: 'top'
                   }}
                 >
-                  <SpeakableTableText text={row.surface} voice={WORD_VOICE}>
+                  <SpeakableTableText text={row.speech ?? row.surface} voice={WORD_VOICE}>
                     <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
                       {row.surface}
                       {row.context && (

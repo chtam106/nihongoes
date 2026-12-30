@@ -41,6 +41,8 @@ export type VerbMasuRow = {
   reading: string;
   te: string;
   dict: string;
+  /** Read aloud in place of `surface`, whose clip another verb written the same already has. */
+  speech?: string;
   context?: string;
 };
 

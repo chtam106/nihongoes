@@ -7,13 +7,13 @@ function params(url: string) {
 
 describe('chatGptAsk', () => {
   it('names the word and gives the meaning on the card to compare', () => {
-    const prompt = chatGptAsk('できます [道が～]', {
+    const prompt = chatGptAsk('できます [道が〜]', {
       locale: 'vi',
       type: 'vocab',
       context: { meaning: 'được xây xong' }
     });
 
-    expect(prompt).toMatch(/^Từ tiếng Nhật: できます \[道が～\]\n/);
+    expect(prompt).toMatch(/^Từ tiếng Nhật: できます \[道が〜\]\n/);
     expect(prompt).toContain('- Nghĩa: được xây xong\n');
   });
 });

@@ -34,24 +34,24 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{失|しっ}{敗|ぱい}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thất bại, trượt [試験に～: kỳ thi]',
-        en: 'to fail [試験に～: an exam]'
+        vi: 'thất bại, trượt [試験に〜: kỳ thi]',
+        en: 'to fail [試験に〜: an exam]'
       }
     },
     {
       word: '{合|ごう}{格|かく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đỗ [試験に～: kỳ thi]',
-        en: 'to pass [試験に～: an exam]'
+        vi: 'đỗ [試験に〜: kỳ thi]',
+        en: 'to pass [試験に〜: an exam]'
       }
     },
     {
       word: 'やみます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tạnh [雨が～: mưa]',
-        en: 'to stop [雨が～: rain]'
+        vi: 'tạnh [雨が〜: mưa]',
+        en: 'to stop [雨が〜: rain]'
       }
     },
     {
@@ -75,16 +75,16 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{続|つづ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'kéo dài [熱が～: sốt]',
-        en: 'to continue, to last [熱が～: a fever]'
+        vi: 'kéo dài [熱が〜: sốt]',
+        en: 'to continue, to last [熱が〜: a fever]'
       }
     },
     {
       word: 'ひきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mắc (cảm) [風邪を～: bị cảm]',
-        en: 'to catch (a cold) [風邪を～: to catch a cold]'
+        vi: 'mắc (cảm) [風邪を〜: bị cảm]',
+        en: 'to catch (a cold) [風邪を〜: to catch a cold]'
       }
     },
     {
@@ -100,8 +100,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'đông [道が～: đường]',
-        en: 'to get crowded [道が～: a road]'
+        vi: 'đông [道が〜: đường]',
+        en: 'to get crowded [道が〜: a road]'
       }
     },
     {
@@ -109,16 +109,16 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'vắng [道が～: đường]',
-        en: 'to become empty, to be uncrowded [道が～: a road]'
+        vi: 'vắng [道が〜: đường]',
+        en: 'to become empty, to be uncrowded [道が〜: a road]'
       }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ra thi đấu, dự (tiệc) [試合に～: trận đấu, パーティーに～: tiệc]',
-        en: 'to take part in, to attend [試合に～: a match, パーティーに～: a party]'
+        vi: 'ra thi đấu, dự (tiệc) [試合に〜: trận đấu, パーティーに〜: tiệc]',
+        en: 'to take part in, to attend [試合に〜: a match, パーティーに〜: a party]'
       }
     },
     {
@@ -133,8 +133,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{十|じゅう}{分|ぶん} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đủ, đầy đủ [～な時間: đủ thời gian]',
-        en: 'enough, sufficient [～な時間: enough time]'
+        vi: 'đủ, đầy đủ [〜な時間: đủ thời gian]',
+        en: 'enough, sufficient [〜な時間: enough time]'
       }
     },
     {
@@ -166,16 +166,16 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'bỏng [～をします: bị bỏng]',
-        en: 'burn [～をします: to get burned]'
+        vi: 'bỏng [〜をします: bị bỏng]',
+        en: 'burn [〜をします: to get burned]'
       }
     },
     {
       word: 'けが',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'thương tích [～をします: bị thương]',
-        en: 'injury [～をします: to get injured]'
+        vi: 'thương tích [〜をします: bị thương]',
+        en: 'injury [〜をします: to get injured]'
       }
     },
     {
@@ -183,8 +183,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'ho [～をします, ～が出ます: ho]',
-        en: 'cough [～をします, ～が出ます: to cough]'
+        vi: 'ho [〜をします, 〜が出ます: ho]',
+        en: 'cough [〜をします, 〜が出ます: to cough]'
       }
     },
     {
@@ -260,7 +260,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{国|こく}{際|さい}～',
+      word: '{国|こく}{際|さい}〜',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'adjective',
       meaning: {
@@ -361,8 +361,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{元|げん}{気|き}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'sức sống, vẻ khỏe khoắn [～がない: trông mệt mỏi]',
-        en: 'energy, liveliness [～がない: to look tired, to be in low spirits]'
+        vi: 'sức sống, vẻ khỏe khoắn [〜がない: trông mệt mỏi]',
+        en: 'energy, liveliness [〜がない: to look tired, to be in low spirits]'
       }
     },
     {
@@ -429,8 +429,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{当|あ}たります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trúng [宝くじが～: xổ số]',
-        en: 'to win [宝くじが～: the lottery]'
+        vi: 'trúng [宝くじが〜: xổ số]',
+        en: 'to win [宝くじが〜: the lottery]'
       }
     },
     {
@@ -754,8 +754,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'でしょうか hỏi ý người nghe về điều mà có thể họ cũng không biết chắc, nên nghe nhẹ hơn ですか. Trả lời: ええ、～でしょう hoặc いいえ、～ないでしょう.',
-          en: 'でしょうか asks what the listener thinks about something they may not know for sure either, so it sounds softer than ですか. To answer: ええ、～でしょう or いいえ、～ないでしょう.'
+          vi: 'でしょうか hỏi ý người nghe về điều mà có thể họ cũng không biết chắc, nên nghe nhẹ hơn ですか. Trả lời: ええ、〜でしょう hoặc いいえ、〜ないでしょう.',
+          en: 'でしょうか asks what the listener thinks about something they may not know for sure either, so it sounds softer than ですか. To answer: ええ、〜でしょう or いいえ、〜ないでしょう.'
         },
         examples: [
           {
@@ -1093,8 +1093,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Something ~'
       },
       explanation: {
-        vi: 'Khi thêm tính từ cho {何|なに}か (bài 13), tính từ đứng sau {何|なに}か và phải có danh từ đi kèm:\n- {何|なに}か ～こと: chuyện gì đó ...\n- {何|なに}か ～もの: thứ gì đó ...\n- どこか ～ところ: chỗ nào đó ...\n- だれか ～{人|ひと}: ai đó ...\n- いつか ～とき: lúc nào đó ...\nTính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと). Không nói {心|しん}{配|ぱい}な {何|なに}か.',
-        en: 'To add an adjective to {何|なに}か (Lesson 13), put it after {何|なに}か, and follow it with a noun:\n- {何|なに}か ～こと: something ... (an event, a matter)\n- {何|なに}か ～もの: something ... (an object, food, ...)\n- どこか ～ところ: somewhere ...\n- だれか ～{人|ひと}: someone ...\n- いつか ～とき: sometime when ...\nな-adjectives keep な ({何|なに}か {心|しん}{配|ぱい}な こと). Do not say {心|しん}{配|ぱい}な {何|なに}か.'
+        vi: 'Khi thêm tính từ cho {何|なに}か (bài 13), tính từ đứng sau {何|なに}か và phải có danh từ đi kèm:\n- {何|なに}か 〜こと: chuyện gì đó ...\n- {何|なに}か 〜もの: thứ gì đó ...\n- どこか 〜ところ: chỗ nào đó ...\n- だれか 〜{人|ひと}: ai đó ...\n- いつか 〜とき: lúc nào đó ...\nTính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと). Không nói {心|しん}{配|ぱい}な {何|なに}か.',
+        en: 'To add an adjective to {何|なに}か (Lesson 13), put it after {何|なに}か, and follow it with a noun:\n- {何|なに}か 〜こと: something ... (an event, a matter)\n- {何|なに}か 〜もの: something ... (an object, food, ...)\n- どこか 〜ところ: somewhere ...\n- だれか 〜{人|ひと}: someone ...\n- いつか 〜とき: sometime when ...\nな-adjectives keep な ({何|なに}か {心|しん}{配|ぱい}な こと). Do not say {心|しん}{配|ぱい}な {何|なに}か.'
       },
       examples: [
         {

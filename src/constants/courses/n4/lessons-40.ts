@@ -1,7 +1,7 @@
 import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
-/** Minna no Nihongo Shokyu II - Lesson 40 (embedded questions, てみます, ～さ, ～でしょうか). */
+/** Minna no Nihongo Shokyu II - Lesson 40 (embedded questions, てみます, 〜さ, 〜でしょうか). */
 export const n4Lesson40: Lesson<Bilingual> = {
   id: 'lesson-40',
   number: 40,
@@ -10,8 +10,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
     en: "I'll try asking the staff"
   },
   focus: {
-    vi: 'Lồng câu hỏi với か/かどうか, thử làm với てみます, danh từ hóa tính từ với ～さ, và hỏi nhẹ nhàng với ～でしょうか.',
-    en: 'Put a question inside a sentence with か/かどうか, try things out with てみます, turn adjectives into nouns with ～さ, and ask gently with ～でしょうか.'
+    vi: 'Lồng câu hỏi với か/かどうか, thử làm với てみます, danh từ hóa tính từ với 〜さ, và hỏi nhẹ nhàng với 〜でしょうか.',
+    en: 'Put a question inside a sentence with か/かどうか, try things out with てみます, turn adjectives into nouns with 〜さ, and ask gently with 〜でしょうか.'
   },
   vocab: [
     {
@@ -44,8 +44,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'vừa vặn (サイズが～: vừa cỡ)',
-        en: 'to fit (サイズが～: to be the right size)'
+        vi: 'vừa vặn (サイズが〜: vừa cỡ)',
+        en: 'to fit (サイズが〜: to be the right size)'
       }
     },
     {
@@ -86,16 +86,16 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ra, có trong đề thi (問題が～: câu hỏi ra trong đề)',
-        en: 'to come up on a test (問題が～: a question comes up)'
+        vi: 'ra, có trong đề thi (問題が〜: câu hỏi ra trong đề)',
+        en: 'to come up on a test (問題が〜: a question comes up)'
       }
     },
     {
       word: '{相|そう}{談|だん}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bàn bạc, hỏi ý kiến (先生に～: hỏi ý kiến thầy cô)',
-        en: 'to talk over, to ask for advice (先生に～: to ask a teacher for advice)'
+        vi: 'bàn bạc, hỏi ý kiến (先生に〜: hỏi ý kiến thầy cô)',
+        en: 'to talk over, to ask for advice (先生に〜: to ask a teacher for advice)'
       }
     },
     {
@@ -243,7 +243,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{便|びん}',
+      word: '〜{便|びん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'chuyến ~ (máy bay, ...)',
@@ -251,7 +251,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{本|ほん}',
+      word: '〜{本|ほん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm vật dài (bút, ô, chai, ...; đọc ほん, ぽん hoặc ぼん tùy số)',
@@ -259,7 +259,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{杯|はい}',
+      word: '〜{杯|はい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm cốc, ly đồ uống (đọc はい, ぱい hoặc ばい tùy số)',
@@ -267,7 +267,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～センチ',
+      word: '〜センチ',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'xăng ti mét',
@@ -275,7 +275,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～ミリ',
+      word: '〜ミリ',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'mi li mét',
@@ -283,7 +283,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{以|い}{上|じょう}',
+      word: '〜{以|い}{上|じょう}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'từ ~ trở lên',
@@ -291,7 +291,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{以|い}{下|か}',
+      word: '〜{以|い}{下|か}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'từ ~ trở xuống',
@@ -358,8 +358,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{積|つ}みます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chất lên, xếp lên (車に 荷物を～: chất hành lý lên xe)',
-        en: 'to load, to pile up (車に 荷物を～: to load luggage into a car)'
+        vi: 'chất lên, xếp lên (車に 荷物を〜: chất hành lý lên xe)',
+        en: 'to load, to pile up (車に 荷物を〜: to load luggage into a car)'
       }
     },
     {
@@ -375,8 +375,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'cách một quãng, không ở gần (đứng trước danh từ, ～所: chỗ cách xa)',
-        en: 'some distance away (before a noun; ～所: a place some distance away)'
+        vi: 'cách một quãng, không ở gần (đứng trước danh từ, 〜所: chỗ cách xa)',
+        en: 'some distance away (before a noun; 〜所: a place some distance away)'
       }
     },
     {
@@ -391,8 +391,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{動|うご}かします',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm chuyển động, cho chạy (車を～: cho xe chạy)',
-        en: 'to move, to run (something) (車を～: to move a car)'
+        vi: 'làm chuyển động, cho chạy (車を〜: cho xe chạy)',
+        en: 'to move, to run (something) (車を〜: to move a car)'
       }
     },
     {
@@ -821,7 +821,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～でしょうか',
+      pattern: '〜でしょうか',
       flashcardSentences: [
         {
           ja: 'ハンスは{学|がっ}{校|こう}でどうでしょうか？',

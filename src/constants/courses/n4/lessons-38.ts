@@ -42,32 +42,32 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{入|い}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bật [電源を～: nguồn điện]',
-        en: 'to turn on [電源を～: the power]'
+        vi: 'bật [電源を〜: nguồn điện]',
+        en: 'to turn on [電源を〜: the power]'
       }
     },
     {
       word: '{切|き}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tắt [電源を～: nguồn điện]',
-        en: 'to turn off [電源を～: the power]'
+        vi: 'tắt [電源を〜: nguồn điện]',
+        en: 'to turn off [電源を〜: the power]'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'khóa [かぎを～: ổ khóa, cửa]',
-        en: 'to lock [かぎを～: a lock, a door]'
+        vi: 'khóa [かぎを〜: ổ khóa, cửa]',
+        en: 'to lock [かぎを〜: a lock, a door]'
       }
     },
     {
       word: 'つきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nói dối [うそを～]',
-        en: 'to tell a lie [うそを～]'
+        vi: 'nói dối [うそを〜]',
+        en: 'to tell a lie [うそを〜]'
       }
     },
     {
@@ -171,7 +171,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{製|せい}',
+      word: '〜{製|せい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'hàng ~, do ~ sản xuất (tên nước, hãng, ...)',
@@ -227,7 +227,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～という',
+      word: '〜という',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'verb',
       meaning: {
@@ -236,7 +236,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{冊|さつ}',
+      word: '〜{冊|さつ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm sách, vở, ...',
@@ -255,8 +255,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{押|お}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đóng [はんこを～: con dấu]',
-        en: 'to stamp [はんこを～: a seal]'
+        vi: 'đóng [はんこを〜: con dấu]',
+        en: 'to stamp [はんこを〜: a seal]'
       }
     },
     {
@@ -277,7 +277,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{年|ねん}{生|せい}',
+      word: '〜{年|ねん}{生|せい}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'học sinh lớp ~, sinh viên năm thứ ~',
@@ -325,7 +325,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{点|てん}',
+      word: '〜{点|てん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: '~ điểm (điểm thi, ...)',

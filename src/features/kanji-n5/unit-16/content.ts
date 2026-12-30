@@ -131,7 +131,7 @@ const groupsA: WordGroup<Bilingual>[] = [
 
 const plainTable: SummaryTable<Bilingual> = {
   title: b('Tóm tắt: dạng ます và dạng từ điển', 'Summary: the ます form and the dictionary form'),
-  columns: [b('Nghĩa', 'Meaning'), { ja: '～ます' }, b('Từ điển', 'Dictionary')],
+  columns: [b('Nghĩa', 'Meaning'), { ja: '〜ます' }, b('Từ điển', 'Dictionary')],
   rows: [
     [b('rơi (mưa, tuyết)', 'fall (rain, snow)'), { ja: '{降|ふ}ります' }, { ja: '{降|ふ}る' }],
     [b('xuống (tàu, xe)', 'get off'), { ja: '{降|お}ります' }, { ja: '{降|お}りる' }],
@@ -298,7 +298,7 @@ const groupsB: WordGroup<Bilingual>[] = [
 
 const howToTable: SummaryTable<Bilingual> = {
   title: b('Tóm tắt: cách làm một việc', 'Summary: how to do something'),
-  columns: [b('Động từ', 'Verb'), { ja: '～方' }, b('Nghĩa', 'Meaning')],
+  columns: [b('Động từ', 'Verb'), { ja: '〜方' }, b('Nghĩa', 'Meaning')],
   rows: [
     [{ ja: '{読|よ}みます' }, { ja: '{読|よ}み{方|かた}' }, b('cách đọc', 'how to read')],
     [{ ja: '{書|か}きます' }, { ja: '{書|か}き{方|かた}' }, b('cách viết', 'how to write')],

@@ -4,7 +4,7 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson42SentenceWriting: LessonSentenceWriting<Bilingual> = {
   grammar: [
     {
-      pattern: 'V-dict / N の ＋ ために、～',
+      pattern: 'V-dict / N の ＋ ために、〜',
       items: [
         {
           prompt: {
@@ -23,7 +23,7 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-dict の / N ＋ に ～',
+      pattern: 'V-dict の / N ＋ に 〜',
       items: [
         {
           prompt: {

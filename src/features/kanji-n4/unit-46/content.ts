@@ -96,8 +96,8 @@ const groupsA: WordGroup<Bilingual>[] = [
     words: [words.cause, words.staff, words.handOver],
     notes: [
       b(
-        '原因 là 原 (Bài 37) + 因. Hỏi nguyên nhân của việc gì thì nói ～の原因: 火事の原因.',
-        '原因 is 原 (Unit 37) + 因. The cause of something is ～の原因: 火事の原因.'
+        '原因 là 原 (Bài 37) + 因. Hỏi nguyên nhân của việc gì thì nói 〜の原因: 火事の原因.',
+        '原因 is 原 (Unit 37) + 因. The cause of something is 〜の原因: 火事の原因.'
       ),
       b(
         '係員 là 係 (phụ trách) + 員 (người của một nơi, Bài 3), đọc là かかりいん. Đây là người trông coi, giúp đỡ khách ở bãi đỗ xe, bảo tàng, nhà ga.',
@@ -283,7 +283,7 @@ const groupsB: WordGroup<Bilingual>[] = [
 
 const pairTable: SummaryTable<Bilingual> = {
   title: b('Tóm tắt: động từ đi với を và với が', 'Summary: verbs with を and with が'),
-  columns: [b('Nghĩa', 'Meaning'), { ja: '～を' }, { ja: '～が' }],
+  columns: [b('Nghĩa', 'Meaning'), { ja: '〜を' }, { ja: '〜が' }],
   rows: [
     [b('nướng / chín', 'grill / be done'), { ja: '{焼|や}きます' }, { ja: '{焼|や}けます' }],
     [b('dọn / gọn', 'tidy / get tidy'), { ja: '{片|かた}づけます' }, { ja: '{片|かた}づきます' }],

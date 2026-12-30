@@ -56,7 +56,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{多|おお}い [{人|ひと}が～]',
+      word: '{多|おお}い [{人|ひと}が〜]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'determiner',
       meaning: {
@@ -65,7 +65,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       }
     },
     {
-      word: '{少|すく}ない [{人|ひと}が～]',
+      word: '{少|すく}ない [{人|ひと}が〜]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'determiner',
       meaning: {
@@ -123,7 +123,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       }
     },
     {
-      word: 'いい [コーヒーが～]',
+      word: 'いい [コーヒーが〜]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: 'verb',
       meaning: {
@@ -240,8 +240,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       word: 'パーティー',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'party - tiệc (～を します: tổ chức tiệc)',
-        en: 'party (～を します: hold a party)'
+        vi: 'party - tiệc (〜を します: tổ chức tiệc)',
+        en: 'party (〜を します: hold a party)'
       }
     },
     {
@@ -320,8 +320,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       word: '{生|い}け{花|ばな}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nghệ thuật cắm hoa (～を します: cắm hoa)',
-        en: 'flower arranging, ikebana (～を します: do flower arranging)'
+        vi: 'nghệ thuật cắm hoa (〜を します: cắm hoa)',
+        en: 'flower arranging, ikebana (〜を します: do flower arranging)'
       }
     },
     {

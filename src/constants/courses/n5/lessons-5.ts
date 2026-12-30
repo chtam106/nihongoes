@@ -1403,7 +1403,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: '～ よ',
+      pattern: '〜 よ',
       flashcardSentences: [
         {
           ja: 'このバスは{駅|えき}へ{行|い}きますよ。',
@@ -1572,8 +1572,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'National holidays'
       },
       intro: {
-        vi: 'Các ngày nghỉ quốc gia của Nhật. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}２ là lần thứ 2. ～の{日|ひ} ở cuối tên nghĩa là "Ngày ...".',
-        en: 'The national holidays of Japan. In the dates, {第|だい} + a number means "first", "second", "third" and so on: {第|だい}２ is "the second". ～の{日|ひ} at the end of a name means "... Day".'
+        vi: 'Các ngày nghỉ quốc gia của Nhật. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}２ là lần thứ 2. 〜の{日|ひ} ở cuối tên nghĩa là "Ngày ...".',
+        en: 'The national holidays of Japan. In the dates, {第|だい} + a number means "first", "second", "third" and so on: {第|だい}２ is "the second". 〜の{日|ひ} at the end of a name means "... Day".'
       },
       introTerm: {
         ja: '{祝|しゅく}{祭|さい}{日|じつ}'

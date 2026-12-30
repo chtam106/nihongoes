@@ -209,7 +209,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{中|じゅう}',
+      word: '〜{中|じゅう}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'khắp ~, cả ~ (世界中: khắp thế giới)',
@@ -252,8 +252,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{焼|や}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cháy, bị cháy [うちが～: nhà bị cháy]',
-        en: 'to burn, to burn down [うちが～: a house burns down]'
+        vi: 'cháy, bị cháy [うちが〜: nhà bị cháy]',
+        en: 'to burn, to burn down [うちが〜: a house burns down]'
       }
     },
     {
@@ -274,7 +274,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～の{一|ひと}つ',
+      word: '〜の{一|ひと}つ',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'một trong những ~',
@@ -306,7 +306,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～キロ',
+      word: '〜キロ',
       partOfSpeech: 'suffix',
       meaning: {
         vi: '~ kilôgam, ~ kilômét',
@@ -830,8 +830,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Passive without naming the doer'
       },
       explanation: {
-        vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Sự vật hay sự việc đi với が (báo tin mới) hoặc は (khi đang nói về nó). Hay gặp khi nói về sự kiện, công trình, sản phẩm. Việc đang diễn ra rộng rãi hoặc lặp lại thường xuyên thì dùng ～て います ({読|よ}まれて います).',
-        en: 'Use the passive when only the event matters and there is no need to say who did it. The thing or event takes が (when it is news) or は (when you are already talking about it). It is common when talking about events, buildings and products. For something that many people are doing or that happens again and again, use ～て います ({読|よ}まれて います).'
+        vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Sự vật hay sự việc đi với が (báo tin mới) hoặc は (khi đang nói về nó). Hay gặp khi nói về sự kiện, công trình, sản phẩm. Việc đang diễn ra rộng rãi hoặc lặp lại thường xuyên thì dùng 〜て います ({読|よ}まれて います).',
+        en: 'Use the passive when only the event matters and there is no need to say who did it. The thing or event takes が (when it is news) or は (when you are already talking about it). It is common when talking about events, buildings and products. For something that many people are doing or that happens again and again, use 〜て います ({読|よ}まれて います).'
       },
       examples: [
         {

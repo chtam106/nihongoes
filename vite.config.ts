@@ -26,7 +26,7 @@ export default defineConfig({
     },
     // Unit/component tests live next to the code as *.test.ts(x); the Playwright
     // browser tests in e2e/ run with their own runner and must be excluded here.
-    include: ['src/**/*.test.{ts,tsx}'],
+    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
     exclude: ['node_modules', 'dist', 'out', '.next', 'e2e'],
     coverage: {
       provider: 'v8',

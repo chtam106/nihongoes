@@ -18,112 +18,112 @@ export const n5Lesson16: Lesson<Bilingual> = {
       word: '{乗|の}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'lên, đi (tàu, xe) (電車に～: lên tàu điện)',
-        en: 'to get on, to ride (電車に～: get on a train)'
+        vi: 'lên, đi (tàu, xe) (電車に〜: lên tàu điện)',
+        en: 'to get on, to ride (電車に〜: get on a train)'
       }
     },
     {
       word: '{降|お}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'xuống (tàu, xe) (電車を～: xuống tàu điện)',
-        en: 'to get off (電車を～: get off a train)'
+        vi: 'xuống (tàu, xe) (電車を〜: xuống tàu điện)',
+        en: 'to get off (電車を〜: get off a train)'
       }
     },
     {
       word: '{乗|の}り{換|か}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổi tàu, đổi xe (バスに～: đổi sang xe buýt)',
-        en: 'to change, to transfer (trains, buses) (バスに～: change to a bus)'
+        vi: 'đổi tàu, đổi xe (バスに〜: đổi sang xe buýt)',
+        en: 'to change, to transfer (trains, buses) (バスに〜: change to a bus)'
       }
     },
     {
       word: '{浴|あ}びます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tắm (シャワーを～: tắm vòi sen)',
-        en: 'to take (a shower) (シャワーを～: take a shower)'
+        vi: 'tắm (シャワーを〜: tắm vòi sen)',
+        en: 'to take (a shower) (シャワーを〜: take a shower)'
       }
     },
     {
       word: '{入|い}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cho vào, bỏ vào (カードを～: cho thẻ vào)',
-        en: 'to put in, to insert (カードを～: insert a card)'
+        vi: 'cho vào, bỏ vào (カードを〜: cho thẻ vào)',
+        en: 'to put in, to insert (カードを〜: insert a card)'
       }
     },
     {
       word: '{出|だ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'lấy ra, đưa ra (カードを～: lấy thẻ ra); gửi (手紙を～: gửi thư)',
-        en: 'to take out (カードを～: take out a card); to send (手紙を～: send a letter)'
+        vi: 'lấy ra, đưa ra (カードを〜: lấy thẻ ra); gửi (手紙を〜: gửi thư)',
+        en: 'to take out (カードを〜: take out a card); to send (手紙を〜: send a letter)'
       }
     },
     {
       word: '{下|お}ろします',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'rút (お金を～: rút tiền)',
-        en: 'to withdraw (money) (お金を～: withdraw money)'
+        vi: 'rút (お金を〜: rút tiền)',
+        en: 'to withdraw (money) (お金を〜: withdraw money)'
       }
     },
     {
       word: '{入|はい}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'vào học (大学に～: vào đại học)',
-        en: 'to enter (a school) (大学に～: enter a university)'
+        vi: 'vào học (大学に〜: vào đại học)',
+        en: 'to enter (a school) (大学に〜: enter a university)'
       }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tốt nghiệp, ra trường (大学を～: tốt nghiệp đại học)',
-        en: 'to graduate (大学を～: graduate from a university)'
+        vi: 'tốt nghiệp, ra trường (大学を〜: tốt nghiệp đại học)',
+        en: 'to graduate (大学を〜: graduate from a university)'
       }
     },
     {
       word: '{押|お}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ấn, bấm (ボタンを～: bấm nút)',
-        en: 'to push, to press (ボタンを～: press a button)'
+        vi: 'ấn, bấm (ボタンを〜: bấm nút)',
+        en: 'to push, to press (ボタンを〜: press a button)'
       }
     },
     {
       word: '{飲|の}みます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'uống (rượu bia) (お酒を～: uống rượu)',
-        en: 'to drink (alcohol) (お酒を～: drink alcohol)'
+        vi: 'uống (rượu bia) (お酒を〜: uống rượu)',
+        en: 'to drink (alcohol) (お酒を〜: drink alcohol)'
       }
     },
     {
       word: '{始|はじ}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bắt đầu (仕事を～: bắt đầu làm việc)',
-        en: 'to begin, to start (仕事を～: start work)'
+        vi: 'bắt đầu (仕事を〜: bắt đầu làm việc)',
+        en: 'to begin, to start (仕事を〜: start work)'
       }
     },
     {
       word: '{見|けん}{学|がく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tham quan, đi xem để tìm hiểu (工場を～: tham quan nhà máy)',
-        en: 'to tour, to visit in order to learn about it (工場を～: tour a factory)'
+        vi: 'tham quan, đi xem để tìm hiểu (工場を〜: tham quan nhà máy)',
+        en: 'to tour, to visit in order to learn about it (工場を〜: tour a factory)'
       }
     },
     {
       word: '{電|でん}{話|わ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gọi điện thoại (友達に～: gọi cho bạn bè)',
-        en: 'to call (on the phone) (友達に～: call a friend)'
+        vi: 'gọi điện thoại (友達に〜: gọi cho bạn bè)',
+        en: 'to call (on the phone) (友達に〜: call a friend)'
       }
     },
     {
@@ -275,8 +275,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'jogging - chạy bộ (～を します: đi chạy bộ)',
-        en: 'jogging (～を します: go jogging)'
+        vi: 'jogging - chạy bộ (〜を します: đi chạy bộ)',
+        en: 'jogging (〜を します: go jogging)'
       }
     },
     {
@@ -312,7 +312,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{番|ばん}',
+      word: '〜{番|ばん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'số ~ (xe buýt, ...)',
@@ -841,7 +841,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'な-adj / N で、～',
+      pattern: 'な-adj / N で、〜',
       flashcardSentences: [
         {
           ja: '{奈|な}{良|ら}は{静|しず}かで、きれいな{町|まち}です。',

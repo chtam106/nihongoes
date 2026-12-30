@@ -18,56 +18,56 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{開|あ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mở ra [ドアが～: cửa mở ra]',
-        en: 'to open [ドアが～: a door opens]'
+        vi: 'mở ra [ドアが〜: cửa mở ra]',
+        en: 'to open [ドアが〜: a door opens]'
       }
     },
     {
       word: '{閉|し}まります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đóng lại [ドアが～: cửa đóng lại]',
-        en: 'to close, to shut [ドアが～: a door closes]'
+        vi: 'đóng lại [ドアが〜: cửa đóng lại]',
+        en: 'to close, to shut [ドアが〜: a door closes]'
       }
     },
     {
       word: 'つきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'sáng lên [電気が～: đèn sáng lên]',
-        en: 'to come on [電気が～: a light comes on]'
+        vi: 'sáng lên [電気が〜: đèn sáng lên]',
+        en: 'to come on [電気が〜: a light comes on]'
       }
     },
     {
       word: '{消|き}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tắt đi [電気が～: đèn tắt]',
-        en: 'to go off, to go out [電気が～: a light goes off]'
+        vi: 'tắt đi [電気が〜: đèn tắt]',
+        en: 'to go off, to go out [電気が〜: a light goes off]'
       }
     },
     {
       word: '{壊|こわ}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hỏng (đồ vật nói chung) [いすが～: ghế hỏng]',
-        en: 'to break, to stop working (things in general) [いすが～: a chair breaks]'
+        vi: 'hỏng (đồ vật nói chung) [いすが〜: ghế hỏng]',
+        en: 'to break, to stop working (things in general) [いすが〜: a chair breaks]'
       }
     },
     {
       word: '{割|わ}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'vỡ [コップが～: cốc vỡ]',
-        en: 'to break into pieces, to crack [コップが～: a glass breaks]'
+        vi: 'vỡ [コップが〜: cốc vỡ]',
+        en: 'to break into pieces, to crack [コップが〜: a glass breaks]'
       }
     },
     {
       word: '{折|お}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gãy [木が～: cây gãy]',
-        en: 'to snap, to break in two [木が～: a tree snaps]'
+        vi: 'gãy [木が〜: cây gãy]',
+        en: 'to snap, to break in two [木が〜: a tree snaps]'
       }
     },
     {
@@ -75,8 +75,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'rách [紙が～: giấy rách]',
-        en: 'to tear, to rip [紙が～: paper tears]'
+        vi: 'rách [紙が〜: giấy rách]',
+        en: 'to tear, to rip [紙が〜: paper tears]'
       }
     },
     {
@@ -84,40 +84,40 @@ export const n4Lesson29: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'bẩn [服が～: quần áo bẩn]',
-        en: 'to get dirty [服が～: clothes get dirty]'
+        vi: 'bẩn [服が〜: quần áo bẩn]',
+        en: 'to get dirty [服が〜: clothes get dirty]'
       }
     },
     {
       word: '{付|つ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có gắn, dính [ポケットが～: có túi]',
-        en: 'to be attached, to stick [ポケットが～: to have a pocket]'
+        vi: 'có gắn, dính [ポケットが〜: có túi]',
+        en: 'to be attached, to stick [ポケットが〜: to have a pocket]'
       }
     },
     {
       word: '{外|はず}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bung, tuột ra [ボタンが～: cúc áo bung ra]',
-        en: 'to come off, to come undone [ボタンが～: a button comes off]'
+        vi: 'bung, tuột ra [ボタンが〜: cúc áo bung ra]',
+        en: 'to come off, to come undone [ボタンが〜: a button comes off]'
       }
     },
     {
       word: '{止|と}まります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dừng lại, đỗ [車が～: xe dừng lại]',
-        en: 'to stop, to park [車が～: a car stops]'
+        vi: 'dừng lại, đỗ [車が〜: xe dừng lại]',
+        en: 'to stop, to park [車が〜: a car stops]'
       }
     },
     {
       word: 'まちがえます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhầm, làm sai [道を～: nhầm đường]',
-        en: 'to make a mistake, to get wrong [道を～: to take the wrong road]'
+        vi: 'nhầm, làm sai [道を〜: nhầm đường]',
+        en: 'to make a mistake, to get wrong [道を〜: to take the wrong road]'
       }
     },
     {
@@ -132,8 +132,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{掛|か}かります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'được khóa [鍵が～: cửa đã khóa]',
-        en: 'to be locked [鍵が～: a door is locked]'
+        vi: 'được khóa [鍵が〜: cửa đã khóa]',
+        en: 'to be locked [鍵が〜: a door is locked]'
       }
     },
     {
@@ -148,16 +148,16 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{取|と}り{替|か}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thay (bỏ cái cũ, lắp cái mới) [電池を～: thay pin]',
-        en: 'to replace (take out the old one, put in a new one) [電池を～: to change the batteries]'
+        vi: 'thay (bỏ cái cũ, lắp cái mới) [電池を〜: thay pin]',
+        en: 'to replace (take out the old one, put in a new one) [電池を〜: to change the batteries]'
       }
     },
     {
       word: '{片|かた}づけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dọn gọn, cất gọn (đồ đạc) [部屋を～: dọn phòng]',
-        en: 'to tidy up, to put away (things) [部屋を～: to tidy a room]'
+        vi: 'dọn gọn, cất gọn (đồ đạc) [部屋を〜: dọn phòng]',
+        en: 'to tidy up, to put away (things) [部屋を〜: to tidy a room]'
       }
     },
     {
@@ -244,8 +244,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{返|へん}{事|じ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lời hồi đáp, trả lời (thư, lời mời, ...) (～を します: trả lời)',
-        en: 'reply, answer (to a letter, an invitation, ...) (～を します: to reply)'
+        vi: 'lời hồi đáp, trả lời (thư, lời mời, ...) (〜を します: trả lời)',
+        en: 'reply, answer (to a letter, an invitation, ...) (〜を します: to reply)'
       }
     },
     {
@@ -273,7 +273,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{側|がわ}',
+      word: '〜{側|がわ}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'phía ~, mặt ~ (một bên của vật: 右側 bên phải)',
@@ -281,7 +281,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～{辺|へん}',
+      word: '〜{辺|へん}',
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'quanh ~, khu vực ~ (この辺: quanh đây)',
@@ -362,7 +362,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       }
     },
     {
-      word: '～の{方|ほう}',
+      word: '〜の{方|ほう}',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'noun',
       meaning: {
