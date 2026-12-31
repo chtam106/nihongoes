@@ -1128,8 +1128,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Tool or method (で)'
       },
       explanation: {
-        vi: 'で sau công cụ hoặc ngôn ngữ cho biết bạn dùng gì để thực hiện hành động. Bài 6 dùng で cho địa điểm, ở đây で chỉ công cụ, cách thức.',
-        en: 'で after a tool or a language tells you what someone uses to do the action. In lesson 6, で marked the place of an action. Here it marks the means or method, like "with", "by" or "in".'
+        vi: 'で sau công cụ hoặc ngôn ngữ cho biết bạn dùng gì để thực hiện hành động. Đã học [で](n5-6: N で V) chỉ địa điểm, còn ở đây で chỉ công cụ, cách thức.',
+        en: 'で after a tool or a language tells you what someone uses to do the action. You have learned [で](n5-6: N で V) for a place. Here で marks the tool or method, like "with", "by" or "in".'
       },
       examples: [
         {
@@ -1351,8 +1351,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Giving to someone (に)'
       },
       explanation: {
-        vi: 'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に. {送|おく}ります, {書|か}きます, かけます cũng vậy: {母|はは}に {電|でん}{話|わ}を かけます (gọi điện cho mẹ). Khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.',
-        en: 'Verbs such as あげます, {貸|か}します and {教|おし}えます pass something (an object, information, a skill) to another person. Mark the person who receives it with に. {送|おく}ります, {書|か}きます and かけます work the same way: {母|はは}に {電|でん}{話|わ}を かけます (I call my mother). When someone gives something to you, use もらいます (next point), not あげます.'
+        vi: 'Dùng để nói cho, tặng, cho mượn, dạy, gửi ... một thứ gì đó cho người khác. Người nhận đi với に.\nCác động từ dùng theo mẫu này: あげます (cho, tặng), {貸|か}します (cho mượn), {教|おし}えます (dạy), {送|おく}ります (gửi), {書|か}きます (viết thư), かけます (gọi điện). Thứ được chuyển tới người nhận có thể là đồ vật, thông tin hoặc kỹ năng.\nLưu ý: khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.',
+        en: 'Use this to say you give, lend, teach, send ... something to another person. The person who receives it takes に.\nVerbs that follow this pattern: あげます (give), {貸|か}します (lend), {教|おし}えます (teach), {送|おく}ります (send), {書|か}きます (write a letter), かけます (make a phone call). What passes to the receiver can be an object, information or a skill.\nNote: when someone gives something to you, use もらいます (next point), not あげます.'
       },
 
       examples: [
@@ -1434,8 +1434,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Receiving from someone'
       },
       explanation: {
-        vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu người cho bằng に hoặc から. Khi bên cho là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Người nhận là chủ đề, đi với は: {私|わたし}は {友|とも}{達|だち}に {花|はな}を もらいました (tôi được một người bạn tặng hoa). Khi người nhận là tôi thì thường lược {私|わたし}は. Người cho không thể là "tôi": khi mình cho người khác thì dùng あげます.',
-        en: 'With verbs such as もらいます, {借|か}ります and {習|なら}います, you receive something from another person. Mark the giver with に or から. When the giver is an organization (a company, a school, a bank), use から, not に. The receiver is the topic and takes は: {私|わたし}は {友|とも}{達|だち}に {花|はな}を もらいました (I got flowers from a friend). When the receiver is "me", {私|わたし}は is usually left out. The giver cannot be "me": when you give something to someone, use あげます.'
+        vi: 'Dùng để nói mình nhận, mượn, học ... một thứ gì đó từ người khác. Người cho đi với に hoặc から. Người nhận là chủ đề, đi với は, và khi người nhận là tôi thì thường lược {私|わたし}は.\nCác động từ dùng theo mẫu này: もらいます (nhận, được cho), {借|か}ります (mượn, vay), {習|なら}います (học).\nLưu ý:\n- Khi bên cho là một tổ chức (công ty, trường học, ngân hàng) thì dùng から, không dùng に.\n- Khi mình cho người khác thì dùng あげます, không dùng もらいます.',
+        en: 'Use this to say you receive, borrow, learn ... something from another person. The giver takes に or から. The receiver is the topic and takes は, and when the receiver is "I", {私|わたし}は is usually left out.\nVerbs that follow this pattern: もらいます (receive, be given), {借|か}ります (borrow), {習|なら}います (learn).\nNote:\n- When the giver is an organization (a company, a school, a bank), use から, not に.\n- When you give something to someone, use あげます, not もらいます.'
       },
 
       examples: [
@@ -1664,8 +1664,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Dropping particles in speech'
       },
       explanation: {
-        vi: 'Khi nói chuyện, は và を thường được lược nếu nghĩa vẫn rõ.',
-        en: 'In conversation, は and を are often left out when the meaning is still clear.'
+        vi: 'Khi nói chuyện, người Nhật thường bỏ は và を nếu bỏ đi mà nghĩa vẫn rõ. Nghĩa câu không đổi, câu chỉ gọn và tự nhiên hơn.\nVí dụ: この スプーンは すてきですね → この スプーン、すてきですね.\nVí dụ: {年|ねん}{賀|が}{状|じょう}を {書|か}きますか → {年|ねん}{賀|が}{状|じょう}、{書|か}きますか.',
+        en: 'In conversation, Japanese speakers often leave out は and を when the meaning is still clear. The meaning does not change. The sentence just sounds shorter and more natural.\nExample: この スプーンは すてきですね → この スプーン、すてきですね.\nExample: {年|ねん}{賀|が}{状|じょう}を {書|か}きますか → {年|ねん}{賀|が}{状|じょう}、{書|か}きますか.'
       },
       examples: [
         {

@@ -500,12 +500,12 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể nguyên dạng là dạng dùng để tra từ điển. Khi nói thân mật với bạn bè, người nhà thì dùng thể này thay cho ます. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は 〜ことです và {前|まえ}に.',
-        en: 'The dictionary form is the form you look up in a dictionary. In casual speech with friends and family, it takes the place of ます. In this lesson it is used in the patterns ことが できます, {趣|しゅ}{味|み}は 〜ことです and {前|まえ}に.'
+        vi: 'Thể nguyên dạng là dạng gốc của động từ, không có ます, cũng là dạng dùng để tra từ điển: {読|よ}みます → {読|よ}む. Bài này dùng nó vào hai việc.\n- Nói thân mật với bạn bè, người nhà: dùng thể này thay cho ます. Nghĩa của câu không đổi, chỉ bớt trang trọng.\n- Ghép vào các mẫu của bài này: ことが できます, {趣|しゅ}{味|み}は 〜ことです và {前|まえ}に.',
+        en: 'The dictionary form is the basic form of a verb, without ます, and also the form you look up in a dictionary: {読|よ}みます → {読|よ}む. This lesson uses it in two ways.\n- Casual speech with friends and family: use this form instead of ます. The meaning stays the same. It just sounds less formal.\n- Building the patterns of this lesson: ことが できます, {趣|しゅ}{味|み}は 〜ことです and {前|まえ}に.'
       },
 
       link: {
-        href: `${routes.practice.verbs.dictionary}#guide`,
+        href: `${routes.guides.verbForms}#dictionary`,
         label: {
           vi: 'Xem cách đổi từ thể ます sang thể nguyên dạng',
           en: 'See how to change the ます form to the dictionary form'
@@ -833,8 +833,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         en: 'Before (〜{前|まえ}に)'
       },
       explanation: {
-        vi: 'A {前|まえ}に、B: việc B làm trước, việc A làm sau. Muốn biết là chuyện đã qua hay chưa thì nhìn động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (１{時|じ}{間|かん} {前|まえ}に: cách đây 1 tiếng).',
-        en: 'A {前|まえ}に、B: B happens first, and A happens after it. To tell whether it has already happened, look at the verb at the end of the sentence.\n- Verb: dictionary form, even when you talk about the past ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Noun for an activity or event: add の ({食|しょく}{事|じ}の {前|まえ}に: before a meal).\n- Length of time: no の, and it means "ago" (１{時|じ}{間|かん} {前|まえ}に: an hour ago).'
+        vi: 'Dùng khi nói làm việc này trước một việc khác, giống "trước khi". A {前|まえ}に、B: B làm trước, A làm sau. Chuyện đã qua hay chưa thì nhìn động từ cuối câu.\nPhần đứng trước {前|まえ}に:\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua.\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" ({１|いち}{時|じ}{間|かん} {前|まえ}に).',
+        en: 'Use this to say that you do one thing before another, like "before". A {前|まえ}に、B: B happens first, and A happens after it. To tell whether it has already happened, look at the verb at the end of the sentence.\nWhat comes before {前|まえ}に:\n- Verb: the dictionary form, even when you talk about the past.\n- Noun for an activity or event: add の ({食|しょく}{事|じ}の {前|まえ}に).\n- Length of time: no の, and it means "ago" ({１|いち}{時|じ}{間|かん} {前|まえ}に).'
       },
 
       examples: [
@@ -916,8 +916,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         en: "Just can't ~"
       },
       explanation: {
-        vi: 'なかなか đi với động từ phủ định: việc khó làm được, hoặc chờ mãi mà không xảy ra.\n{日|に}{本|ほん}では: thêm は sau で để đưa nơi chốn lên làm chủ đề, nghĩa là "ở Nhật thì".',
-        en: 'なかなか goes with a negative verb: something is hard to do, or you wait and wait and it does not happen.\n{日|に}{本|ほん}では: adding は after で makes the place the topic, like "in Japan, ..." at the start of an English sentence.'
+        vi: 'Dùng khi một việc khó làm được, hoặc chờ mãi mà không xảy ra. Ở cả hai nghĩa này, なかなか đi với động từ phủ định. Đi với câu khẳng định thì なかなか lại nghĩa là "khá" (なかなか おいしいです).\nLưu ý: {日|に}{本|ほん}では trong câu ví dụ không thuộc mẫu なかなか. Đó là {日|に}{本|ほん}で thêm は để lấy nơi chốn làm chủ đề của câu.',
+        en: 'Use this when something is hard to do, or when you wait and wait and it does not happen. In both meanings, なかなか goes with a negative verb. In an affirmative sentence, なかなか means "quite" instead (なかなか おいしいです).\nNote: {日|に}{本|ほん}では in the example is not part of the なかなか pattern. It is {日|に}{本|ほん}で plus は, which makes the place the topic of the sentence.'
       },
       examples: [
         {

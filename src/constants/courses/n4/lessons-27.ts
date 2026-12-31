@@ -548,143 +548,9 @@ export const n4Lesson27: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể khả năng nghĩa là "làm được, có thể làm", cùng nghĩa với thể nguyên dạng + ことが できます (bài 18) nhưng gọn hơn và hay dùng hơn khi nói chuyện. Dùng khi một người có năng lực làm việc đó, hoặc khi hoàn cảnh cho phép.\nCách chia xem bảng bên dưới. Chia xong, động từ này đổi dạng như nhóm II ({書|か}ける, {書|か}けない, {書|か}けて).\n- を đổi thành が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます).\n- Các trợ từ khác giữ nguyên ({友|とも}{達|だち}に {会|あ}えます). を chỉ nơi đi qua (bài 23) cũng giữ nguyên ({空|そら}を {飛|と}べます).\n- わかります tự nó đã nghĩa là "hiểu được" nên không nói わかれます.\nいただけませんか ở bài 26 chính là thể khả năng của いただきます.',
-        en: 'The potential form means "can do, to be able to do". It means the same as the dictionary form + ことが できます (Lesson 18), but it is shorter and more common in conversation. Use it when someone has the ability to do something, or when the situation allows it.\nSee the table below for how to make it. The new verb then conjugates like a Group 2 verb ({書|か}ける, {書|か}けない, {書|か}けて).\n- を becomes が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます).\n- Other particles stay the same ({友|とも}{達|だち}に {会|あ}えます). The を that marks a place you pass through (Lesson 23) also stays ({空|そら}を {飛|と}べます).\n- わかります already includes the idea of "can understand", so わかれます is not used.\nいただけませんか in Lesson 26 is in fact the potential form of いただきます.'
+        vi: 'Thể khả năng nghĩa là "làm được", cùng nghĩa với [thể nguyên dạng + ことが できます](n5-18: N が できます / V-ことが できます) nhưng gọn và hay dùng hơn khi nói chuyện. Dùng khi một người có năng lực làm việc đó, hoặc khi hoàn cảnh cho phép.\n[Xem cách chia thể khả năng ở đây](/guides/verb-forms#potential).\nLưu ý:\n- を đổi thành が: {日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます.\n- Các trợ từ khác giữ nguyên, kể cả [を chỉ nơi đi qua](n5-23: N を V (movement)): {空|そら}を {飛|と}べます.\n- わかります tự nó đã nghĩa là "hiểu được" nên không nói わかれます.\n- [いただけませんか](n4-26: V-て いただけませんか) chính là thể khả năng của いただきます.',
+        en: 'The potential form means "can do". It means the same as [the dictionary form + ことが できます](n5-18: N が できます / V-ことが できます), but it is shorter and more common in conversation. Use it when someone has the ability to do something, or when the situation allows it.\n[See how to make the potential form here](/guides/verb-forms#potential).\nNote:\n- を becomes が: {日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます.\n- Other particles stay the same, including the [を that marks a place you pass through](n5-23: N を V (movement)): {空|そら}を {飛|と}べます.\n- わかります already means "can understand", so わかれます is not used.\n- [いただけませんか](n4-26: V-て いただけませんか) is in fact the potential form of いただきます.'
       },
-      formTables: [
-        {
-          title: {
-            vi: 'Nhóm I',
-            en: 'Group 1'
-          },
-          summary: {
-            vi: 'Đổi âm trước ます từ hàng い sang hàng え.',
-            en: 'Change the sound before ます from the い row to the え row.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'かいます (mua)',
-                en: 'かいます (buy)'
-              },
-              polite: { ja: '{買|か}えます' },
-              plain: { ja: '{買|か}える' }
-            },
-            {
-              label: {
-                vi: 'かきます',
-                en: 'かきます'
-              },
-              polite: { ja: '{書|か}けます' },
-              plain: { ja: '{書|か}ける' }
-            },
-            {
-              label: {
-                vi: 'およぎます',
-                en: 'およぎます'
-              },
-              polite: { ja: '{泳|およ}げます' },
-              plain: { ja: '{泳|およ}げる' }
-            },
-            {
-              label: {
-                vi: 'はなします',
-                en: 'はなします'
-              },
-              polite: { ja: '{話|はな}せます' },
-              plain: { ja: '{話|はな}せる' }
-            },
-            {
-              label: {
-                vi: 'まちます',
-                en: 'まちます'
-              },
-              polite: { ja: '{待|ま}てます' },
-              plain: { ja: '{待|ま}てる' }
-            },
-            {
-              label: {
-                vi: 'あそびます',
-                en: 'あそびます'
-              },
-              polite: { ja: '{遊|あそ}べます' },
-              plain: { ja: '{遊|あそ}べる' }
-            },
-            {
-              label: {
-                vi: 'よみます',
-                en: 'よみます'
-              },
-              polite: { ja: '{読|よ}めます' },
-              plain: { ja: '{読|よ}める' }
-            },
-            {
-              label: {
-                vi: 'かえります',
-                en: 'かえります'
-              },
-              polite: { ja: '{帰|かえ}れます' },
-              plain: { ja: '{帰|かえ}れる' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm II',
-            en: 'Group 2'
-          },
-          summary: {
-            vi: 'Bỏ ます, thêm られます.',
-            en: 'Drop ます and add られます.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'たべます',
-                en: 'たべます'
-              },
-              polite: { ja: '{食|た}べられます' },
-              plain: { ja: '{食|た}べられる' }
-            },
-            {
-              label: {
-                vi: 'かります',
-                en: 'かります'
-              },
-              polite: { ja: '{借|か}りられます' },
-              plain: { ja: '{借|か}りられる' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm III',
-            en: 'Group 3'
-          },
-          summary: {
-            vi: 'Học thuộc. Danh từ + します thì đổi します thành できます.',
-            en: 'Learn these by heart. For noun + します, change します to できます.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'きます',
-                en: 'きます'
-              },
-              polite: { ja: '{来|こ}られます' },
-              plain: { ja: '{来|こ}られる' }
-            },
-            {
-              label: {
-                vi: 'します',
-                en: 'します'
-              },
-              polite: { ja: 'できます' },
-              plain: { ja: 'できる' }
-            }
-          ]
-        }
-      ],
 
       examples: [
         {
@@ -1033,8 +899,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         en: 'Only ~ (and that is little)'
       },
       explanation: {
-        vi: 'しか đi với động từ phủ định nhưng cả câu nghĩa là "chỉ ~", kèm cảm giác là ít, không đủ. だけ (bài 11) thì động từ vẫn khẳng định và chỉ nêu giới hạn, không có ý chê ít. Ví dụ: ローマ{字|じ}だけ {書|か}けます.\nしか thay chỗ が và を, còn với các trợ từ khác thì đứng sau (にしか, でしか).',
-        en: 'しか goes with a negative verb, but the whole sentence means "only ~", with the feeling that it is little or not enough. With だけ (Lesson 11), the verb stays affirmative and the sentence just states the limit, without saying it is too little. Example: ローマ{字|じ}だけ {書|か}けます.\nしか replaces が and を, and it comes after other particles (にしか, でしか).'
+        vi: 'Dùng để nói "chỉ ... thôi" với ý ít, không đủ, ít hơn mình mong. Sau しか, động từ ở dạng phủ định ({１人|ひとり}しか {来|き}ません), nhưng câu vẫn nghĩa là "chỉ", không phải "không".\nCách ghép:\n- しか thay chỗ が và を: ローマ{字|じ}が {書|か}けます → ローマ{字|じ}しか {書|か}けません.\n- Với các trợ từ khác thì しか đứng sau trợ từ đó (にしか, でしか).\nLưu ý: [だけ](n5-11: N / Quantity だけ) cũng là "chỉ", nhưng động từ vẫn khẳng định và không có ý chê ít: ローマ{字|じ}だけ {書|か}けます.',
+        en: 'Use this to say "only ..." with the feeling that it is little, not enough, or less than you hoped for. After しか, the verb is negative ({１人|ひとり}しか {来|き}ません), but the sentence still means "only", not "not".\nHow to attach it:\n- しか takes the place of が and を: ローマ{字|じ}が {書|か}けます → ローマ{字|じ}しか {書|か}けません.\n- With other particles, しか comes after the particle (にしか, でしか).\nNote: [だけ](n5-11: N / Quantity だけ) also means "only", but the verb stays affirmative and there is no feeling that it is too little: ローマ{字|じ}だけ {書|か}けます.'
       },
       examples: [
         {
@@ -1136,8 +1002,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         en: 'Contrast with は'
       },
       explanation: {
-        vi: 'Khi đặt hai thứ cạnh nhau để so sánh trái ngược (cái này thì ..., còn cái kia thì ...), đánh dấu cả hai bằng は. は này thay chỗ が và を (ワインを {飲|の}みます → ワインは {飲|の}みます). Hai vế thường nối bằng が ("nhưng").\nBài 17 và bài 26 đã đổi を, が thành は. Ở bài 26, bạn cũng đã so hai thứ với {好|す}きです, {嫌|きら}いです. Cách so này còn dùng được với các động từ khác, và với từ chỉ thời gian như {平|へい}{日|じつ}, {週|しゅう}{末|まつ}.',
-        en: 'When you put two things side by side to contrast them (this one does ..., but that one doesn\'t), mark both with は. This は replaces が and を (ワインを {飲|の}みます → ワインは {飲|の}みます). The two parts are usually joined with が ("but").\nIn Lessons 17 and 26, を and が were already changed to は. In Lesson 26 you also compared two things with {好|す}きです and {嫌|きら}いです. You can make the same contrast with other verbs, and with time words such as {平|へい}{日|じつ} and {週|しゅう}{末|まつ}.'
+        vi: 'Khi đặt hai thứ cạnh nhau để so sánh trái ngược (cái này thì ..., còn cái kia thì ...), đánh dấu cả hai bằng は. は này thay chỗ が và を (ワインを {飲|の}みます → ワインは {飲|の}みます). Hai vế thường nối bằng が ("nhưng").\nBạn đã học cách đổi [を thành は](n5-17: Topic は (を→は)) và [が thành は](n4-26: N は), và đã so hai thứ với {好|す}きです, {嫌|きら}いです. Cách so này còn dùng được với các động từ khác, và với từ chỉ thời gian như {平|へい}{日|じつ}, {週|しゅう}{末|まつ}.',
+        en: 'When you put two things side by side to contrast them (this one ..., but that one ...), mark both with は. This は replaces が and を (ワインを {飲|の}みます → ワインは {飲|の}みます). The two parts are usually joined with が ("but").\nYou have learned to change [を to は](n5-17: Topic は (を→は)) and [が to は](n4-26: N は), and you have compared two things with {好|す}きです and {嫌|きら}いです. You can make the same contrast with other verbs, and with time words such as {平|へい}{日|じつ} and {週|しゅう}{末|まつ}.'
       },
       examples: [
         {
@@ -1204,8 +1070,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         en: 'Adding は after a particle for emphasis'
       },
       explanation: {
-        vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは. Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Bạn đã gặp cách này ở {日|に}{本|ほん}では (bài 18). Riêng が và を thì は thay luôn.',
-        en: 'To make a noun that already has a particle the topic, or to stress it in contrast with other places or times, put は after the particle: に → には, で → では, から → からは. The particle keeps its meaning, and は only adds the idea of "as for this one". You have already seen this in {日|に}{本|ほん}では (Lesson 18). With が and を, は simply replaces them.'
+        vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは. Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Bạn đã gặp cách này ở {日|に}{本|ほん}では. Riêng が và を thì は thay luôn.',
+        en: 'To make a noun that already has a particle the topic, or to stress it in contrast with other places or times, put は after the particle: に → には, で → では, から → からは. The particle keeps its meaning, and は only adds the idea of "as for this one". You have already seen this in {日|に}{本|ほん}では. With が and を, は simply replaces them.'
       },
 
       examples: [

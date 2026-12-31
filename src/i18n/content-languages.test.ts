@@ -3,6 +3,7 @@ import { getCourse } from '@/constants/courses/index.ts';
 import { getN5Intro } from '@/constants/courses/n5/intro.ts';
 import { getN5Reference } from '@/constants/courses/n5/reference/index.ts';
 import { COURSE_LEVELS } from '@/constants/courses/levels.ts';
+import { getVerbFormsGuide } from '@/constants/guides/verb-forms.ts';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing.ts';
 import { courseSummariesIn } from '@/constants/courses/summaries.ts';
 import { radicalsIn } from '@/constants/kanji/index.ts';
@@ -70,6 +71,7 @@ const content = (locale: Locale): [string, unknown][] => [
   ['summaries', courseSummariesIn(locale)],
   ['intro', getN5Intro(locale)],
   ['reference', getN5Reference(locale)],
+  ['verb forms guide', getVerbFormsGuide(locale)],
   ...kanjiTracksIn(locale).map((track): [string, unknown] => [track.slug, track]),
   ['radicals', radicalsIn(locale)],
   ...LISTENING_LEVELS.map((level): [string, unknown] => [

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { isCourseLevel } from '@/constants/courses/levels.ts';
+import { grammarPointCount, isCourseLevel } from '@/constants/courses/levels.ts';
 import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/constants/courses/seo.ts';
 import {
   getKanjiN4Unit,
@@ -240,7 +240,7 @@ async function getCourseLessonSeo(
   // in the meta tags, and not in the page (per the user's choice).
   const values = {
     words: lesson.vocab.length,
-    points: lesson.grammar.length,
+    points: grammarPointCount(lesson.grammar),
     number: lesson.number,
     textbook
   };

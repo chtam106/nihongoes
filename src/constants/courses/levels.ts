@@ -41,9 +41,46 @@ export function lessonPath(level: CourseLevel, id: string): string {
   return `/${level}/${id}`;
 }
 
-/** The anchor of a grammar point on its lesson page, by its 0-based index: `grammar-1`, ... */
-export function grammarPointAnchor(pointIndex: number): string {
-  return `grammar-${pointIndex + 1}`;
+type NumberedPoint = {
+  subpoint?: boolean;
+};
+
+/**
+ * The number each grammar point of a lesson shows: `1`, `2`, ..., and `3.1`, `3.2` for the parts
+ * of one point split up (a point with `subpoint` continues the one before it).
+ */
+export function grammarPointNumbers(points: readonly NumberedPoint[]): string[] {
+  let main = 0;
+  let part = 0;
+
+  return points.map((point, index) => {
+    if (point.subpoint && index > 0) {
+      part += 1;
+
+      return `${main}.${part}`;
+    }
+
+    main += 1;
+    part = points[index + 1]?.subpoint ? 1 : 0;
+
+    return part > 0 ? `${main}.1` : `${main}`;
+  });
+}
+
+/** How many grammar points a lesson has, the parts of a split point counted once. */
+export function grammarPointCount(points: readonly NumberedPoint[]): number {
+  return points.filter((point, index) => !point.subpoint || index === 0).length;
+}
+
+/**
+ * The anchor of a grammar point on its lesson page: `grammar-3`, and `grammar-3-2` for a later
+ * part of a split point. The first part keeps `grammar-3`, so links made before the split still
+ * land on it.
+ */
+export function grammarPointAnchor(points: readonly NumberedPoint[], pointIndex: number): string {
+  const number = grammarPointNumbers(points)[pointIndex] ?? `${pointIndex + 1}`;
+
+  return `grammar-${number.replace(/\.1$/, '').replace('.', '-')}`;
 }
 
 export function lessonVocabularyPath(level: CourseLevel, id: string): string {

@@ -7,6 +7,7 @@ import { n4Course } from './n4/index.ts';
 import { n5Course } from './n5/index.ts';
 import type { Course, CourseLevel, Lesson } from './types.ts';
 import { lessonHasGrammar, lessonHasReading } from './lesson-helpers.ts';
+import { withGrammarLinks } from './grammar-links.ts';
 import {
   COURSE_LEVELS,
   courseIntroPath,
@@ -25,10 +26,11 @@ export * from './lesson-helpers.ts';
 export * from './summaries.ts';
 export * from './seo.ts';
 
-const courses: Record<CourseLevel, Course<Bilingual>> = {
+// Explanations name other grammar points as `[label](n5-9: pattern)`: turned into page links here.
+const courses: Record<CourseLevel, Course<Bilingual>> = withGrammarLinks({
   n5: n5Course,
   n4: n4Course
-};
+});
 
 /** A course in one language, with every lesson. */
 export function getCourse(level: CourseLevel, locale: Locale): Course {

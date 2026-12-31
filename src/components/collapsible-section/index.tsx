@@ -10,6 +10,8 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 type CollapsibleSectionProps = {
   title: ReactNode;
   children: ReactNode;
+  /** The level of the title of a card (`h2` by default), when it sits under an `h2` already. */
+  headingComponent?: 'h2' | 'h3';
   /** Start open (default closed, so a page of reference info stays short). */
   defaultOpen?: boolean;
   /** Set both to open it from outside (the listening player's transcript button). */
@@ -44,6 +46,7 @@ const ACTION_GAP = 24;
 export function CollapsibleSection({
   title,
   children,
+  headingComponent = 'h2',
   defaultOpen = false,
   open: controlledOpen,
   onOpenChange,
@@ -99,7 +102,7 @@ export function CollapsibleSection({
         </Typography>
       )}
       {!plain && (
-        <Heading component="h2" scale="collapse">
+        <Heading component={headingComponent} scale="collapse">
           {title}
         </Heading>
       )}

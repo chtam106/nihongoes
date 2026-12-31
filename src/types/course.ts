@@ -170,6 +170,25 @@ export type GrammarPoint<T = string> = {
   clozes?: GrammarCloze<T>[];
   /** Optional companion block rendered separately (e.g. sample answers to this question). */
   answers?: GrammarAnswerBlock<T>;
+  /**
+   * The point is only to look up or to recognize when heard (how dates are read, forms to
+   * understand), not a pattern the learner must use: it has no `clozes` and no sentence-writing
+   * group (per the user's choice).
+   */
+  reference?: boolean;
+  /**
+   * The later parts of this point, when one grammar point is split into parts (per the user's
+   * choice): written inside it in the data, so a part cannot end up under the wrong point. This
+   * point is part 1. Each part is a whole point of its own (pattern, examples, cards, practice) and
+   * has no `parts` itself. The course lists them right after this point (`withSequentialNumbers`),
+   * and the lesson page numbers them 3.1, 3.2, ... under one number (`grammarPointNumbers`).
+   */
+  parts?: GrammarPoint<T>[];
+  /**
+   * Set by `withSequentialNumbers` on a point that came from `parts`, never written in the data:
+   * it continues the point before it in `lesson.grammar`.
+   */
+  subpoint?: boolean;
 };
 
 export type ReadingLine<T = string> = {

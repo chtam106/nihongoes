@@ -1557,8 +1557,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'N1 is N2'
       },
       explanation: {
-        vi: 'は (đọc là "wa") đánh dấu chủ đề. です kết thúc câu lịch sự, tương đương "là".',
-        en: 'は (read "wa") marks the topic. です ends a polite sentence and works like "am / is / are".'
+        vi: 'Dùng để nói một người hay một vật là gì, như khi giới thiệu tên, nghề, quốc tịch: "N1 là N2".\n- は (đọc là "wa") đứng sau N1 để báo N1 là chủ đề của câu. は không dịch thành chữ nào.\n- です đứng cuối câu, tương đương "là", và làm cho câu lịch sự.',
+        en: 'Use this to say what a person or thing is, as when you give your name, job or nationality: "N1 is N2".\n- は (read "wa") comes after N1 to show that N1 is the topic of the sentence. は has no English word of its own.\n- です ends the sentence. It works like "am / is / are" and makes the sentence polite.'
       },
       examples: [
         {
@@ -1707,8 +1707,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'Questions with か'
       },
       explanation: {
-        vi: 'Thêm か vào cuối câu để tạo câu hỏi, trật tự từ giữ nguyên như câu kể. Câu hỏi có từ để hỏi (だれ, {何|なん}{歳|さい}) cũng vậy: đặt từ để hỏi vào chỗ cần hỏi, rồi thêm か ở cuối. Đọc lên giọng ở cuối câu. Câu có か thường kết thúc bằng 。, không cần dấu chấm hỏi. Câu hỏi ngắn có thể dừng ở は, khi đó cần dấu ？: お{名|な}{前|まえ}は？ (tên bạn là...?).',
-        en: 'Add か to the end of a sentence to make it a question. The word order stays the same as in a statement. This is also true with question words (だれ, {何|なん}{歳|さい}): put the question word where the answer would go, and end with か. Your voice goes up at the end. A sentence with か usually ends with 。 instead of a question mark. A short question can stop at は, and then it does need ？: お{名|な}{前|まえ}は？ (Your name is...?).'
+        vi: 'Thêm か vào cuối câu để hỏi, giống "... phải không?". Trật tự từ giữ nguyên như câu kể. Câu hỏi có từ để hỏi như だれ (ai), {何|なん}{歳|さい} (mấy tuổi) cũng vậy: đặt từ để hỏi vào chỗ cần hỏi, cuối câu vẫn có か.\nLưu ý:\n- Đọc lên giọng ở cuối câu.\n- Câu có か thường kết thúc bằng 。, không cần dấu chấm hỏi.\n- Câu hỏi ngắn có thể dừng ở は, khi đó cần dấu ？: お{名|な}{前|まえ}は？ (tên bạn là...?).',
+        en: 'Add か to the end of a sentence to make it a question. The word order stays the same as in a statement. This also works with question words such as だれ (who) and {何|なん}{歳|さい} (how old): put the question word where the answer would go, and the sentence still ends with か.\nNote:\n- Your voice goes up at the end.\n- A sentence with か usually ends with 。, without a question mark.\n- A short question can stop at は, and then it needs ？: お{名|な}{前|まえ}は？ (Your name is...?).'
       },
       examples: [],
       answers: {
@@ -1820,8 +1820,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'も (also, too)'
       },
       explanation: {
-        vi: 'も thay cho は để nói điều đó cũng đúng với một chủ đề khác ("... cũng ..."). Khi trả lời "không" cho câu hỏi có も thì quay về は: いいえ、マリアさんは {学|がく}{生|せい}じゃありません.',
-        en: 'Use も in place of は to say that the same thing is also true of another topic. When you answer no to a question with も, go back to は: いいえ、マリアさんは {学|がく}{生|せい}じゃありません.'
+        vi: 'Dùng khi điều vừa nói về một người hay vật cũng đúng với một người khác. も đứng ở chỗ của は và nghĩa là "cũng".\nLưu ý: khi trả lời "không" cho câu hỏi có も thì đổi も lại thành は, vì điều được hỏi không đúng với người đứng trước も (マリアさん trong ví dụ sau).\nVí dụ: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.',
+        en: 'Use this when what you just said about one person or thing is also true of another. も takes the place of は and means "also" or "too".\nNote: when you answer "no" to a question with も, change も back to は, because what was asked is not true of the person before も (マリアさん in the example below).\nExample: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.'
       },
       examples: [
         {
@@ -1888,8 +1888,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'Belonging to a company or school'
       },
       explanation: {
-        vi: 'の nối hai danh từ, danh từ chính đứng sau. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết người ở danh từ sau thuộc nơi nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Khi có nêu tên công ty thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.',
-        en: 'の joins two nouns, and the main noun comes last. Here the first noun (a company, a school, a country) tells you where the person belongs. It can also be the subject someone teaches: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (a teacher of Japanese). When you name the company, use {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} only says what kind of job someone has, without naming the company.'
+        vi: 'Dùng để nói một người thuộc công ty, trường hay nước nào. Thứ tự ngược với tiếng Việt: nơi người đó thuộc về (N1) đứng trước, の ở giữa, người đó (N2) đứng sau. N1 cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}.\nLưu ý: {会|かい}{社|しゃ}{員|いん} (nhân viên công ty) chỉ nói về nghề. Khi nêu tên công ty thì dùng {社|しゃ}{員|いん}: {IMC|アイエムシー}の {社|しゃ}{員|いん} (nhân viên công ty IMC).',
+        en: 'Use this to say which company, school or country a person belongs to. The place the person belongs to (N1) comes first, then の, then the person (N2). N1 can also be the subject someone teaches: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (a teacher of Japanese).\nNote: {会|かい}{社|しゃ}{員|いん} (company employee) only says what kind of job someone has. When you name the company, use {社|しゃ}{員|いん}: {IMC|アイエムシー}の {社|しゃ}{員|いん} (an IMC employee).'
       },
       examples: [
         {
@@ -1970,8 +1970,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'Asking who'
       },
       explanation: {
-        vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの{方|かた}.',
-        en: 'Use だれ to ask who someone is. どなた is the polite way to say it, and goes with あの{方|かた}.'
+        vi: 'Dùng だれ (ai) để hỏi một người là ai. どなた lịch sự hơn, thường đi với あの{方|かた} (vị kia), cách nói lịch sự của あの{人|ひと} (người kia).',
+        en: 'Use だれ (who) to ask who someone is. どなた is more polite and often goes with あの{方|かた}, the polite way to say あの{人|ひと} (that person).'
       },
 
       examples: [],
@@ -2220,8 +2220,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'さん after a name'
       },
       explanation: {
-        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん, với bé trai cũng hay dùng くん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là sinh viên à?).',
-        en: 'Add さん after another person\'s name. Do not add it to your own name. It also goes with first names: アレックスさん is translated simply as "Alex", because English has no word for さん there, but in Japanese you still need it. For small children use ちゃん, and for boys くん is also common.\nOnce you know someone\'s name, call them by name + さん, not あなた. あなた is mainly used between husband and wife or partners, and can sound rude to anyone else. If you do not know the name, simply leave out "you". For example: {学|がく}{生|せい}ですか (Are you a student?).'
+        vi: 'Khi gọi hoặc nhắc đến người khác, thêm さん sau tên của họ cho lịch sự. Tùy người mà dịch là anh, chị, ông, bà, ... さん dùng cho cả nam lẫn nữ, người hơn tuổi hay kém tuổi mình. Không thêm さん vào tên của chính mình.\nLưu ý:\n- Với trẻ nhỏ thì dùng ちゃん thay cho さん: ゆきちゃん. Với bé trai cũng hay dùng くん.\n- Đã biết tên người nghe thì gọi tên + さん, không dùng あなた (bạn). あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt.\n- Chưa biết tên thì thường bỏ luôn từ chỉ người nghe: {学|がく}{生|せい}ですか.',
+        en: 'When you address or talk about another person, add さん after their name to be polite. With a family name it is close to "Mr." or "Ms.", but with a first name English has no word for it: アレックスさん is simply "Alex", but in Japanese you still need さん. It is used for men and women, and for people older or younger than you. Do not add さん to your own name.\nNote:\n- For small children use ちゃん instead of さん: ゆきちゃん. For boys くん is also common.\n- Once you know the listener\'s name, call them by name + さん, not あなた (you). あなた is mainly used between husband and wife or partners, and can make a bad impression on anyone else.\n- If you do not know the name, you usually leave out "you" altogether: {学|がく}{生|せい}ですか.'
       },
       examples: [
         {

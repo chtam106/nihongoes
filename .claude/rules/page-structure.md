@@ -93,6 +93,7 @@ screen"; a future improvement is to make the boundary rely on
 | `/:level/:lessonId/{grammar,reading}`  | `.../[lessonId]/<kind>/_components/<kind>-page.tsx`                  |
 | `/:level/:lessonId/sentences`          | `.../[lessonId]/sentences/_components/sentence-writing-page.tsx`     |
 | `/kanji/radicals`                      | `.../kanji/radicals/_components/kanji-radicals.tsx`                  |
+| `/guides/verb-forms`                   | `.../guides/verb-forms/_components/verb-forms-guide.tsx`             |
 
 Page-specific quiz logic is colocated in the same `_components/` folder (e.g.
 `vocabulary/_components/vocab-quiz.ts`, `grammar/_components/grammar-quiz.ts`), imported via `./`. Lesson views

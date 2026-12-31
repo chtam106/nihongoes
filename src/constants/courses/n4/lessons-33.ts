@@ -627,173 +627,9 @@ export const n4Lesson33: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể mệnh lệnh bắt người nghe làm gì đó, thể cấm chỉ thì không cho người nghe làm ("đừng ...", "cấm ..."). Hai thể này nghe rất gắt, gắt hơn cả V-ないで ください (bài 17) và V-ては いけません (bài 15). Phần lớn là nam giới dùng. Khi đứng ở cuối câu, chúng chỉ dùng trong những trường hợp sau:\n- Nam giới nói với người ít tuổi hơn, cấp dưới, hoặc bố nói với con.\n- Bạn bè nam thân thiết nói với nhau, thường thêm よ cho nhẹ bớt.\n- Lúc gấp, không kịp nói lịch sự: khi có động đất, hỏa hoạn, khi chỉ đạo công việc ở xưởng.\n- Khi hô khẩu lệnh trong giờ tập thể thao.\n- Cổ vũ thi đấu. Lúc này nữ giới cũng dùng.\n- Biển báo, khẩu hiệu.\nĐộng từ chỉ trạng thái như ある, できる, わかる không có thể mệnh lệnh.',
-        en: 'The imperative form orders the listener to do something, and the prohibitive form forbids it ("don\'t ...", "no ..."). Both sound very harsh, harsher than V-ないで ください (Lesson 17) and V-ては いけません (Lesson 15). They are mostly used by men. At the end of a sentence, they are used only in these cases:\n- A man speaking to someone younger or lower in rank, or a father to his child.\n- Close male friends, often with よ added to soften it.\n- Emergencies, when there is no time to be polite: an earthquake, a fire, or directing work in a factory.\n- Calling out commands during sports training.\n- Cheering at a game. Women use them here too.\n- Signs and slogans.\nVerbs that show a state, such as ある, できる and わかる, have no imperative form.'
+        vi: 'Thể mệnh lệnh bắt người nghe làm gì đó, thể cấm chỉ không cho người nghe làm. Hai thể này nghe rất gắt, gắt hơn [V-ないで ください](n5-17: V-ないで ください) và [V-ては いけません](n5-15: V-ては いけません), phần lớn do nam giới dùng.\nỞ cuối câu, chúng chỉ dùng khi:\n- Nam giới nói với người ít tuổi hơn, cấp dưới, hoặc bố nói với con.\n- Bạn bè nam thân thiết nói với nhau, thường thêm よ cho nhẹ bớt.\n- Lúc gấp, không kịp nói lịch sự: động đất, hỏa hoạn, chỉ đạo công việc ở xưởng.\n- Hô khẩu lệnh trong giờ tập thể thao.\n- Cổ vũ thi đấu. Lúc này nữ giới cũng dùng.\n- Biển báo, khẩu hiệu.\n[Xem cách chia thể mệnh lệnh ở đây](/guides/verb-forms#imperative). [Xem cách chia thể cấm chỉ ở đây](/guides/verb-forms#prohibitive).\nLưu ý: động từ chỉ trạng thái như ある, できる, わかる không có thể mệnh lệnh.',
+        en: 'The imperative form orders the listener to do something, and the prohibitive form tells the listener not to do it. Both sound very harsh, harsher than [V-ないで ください](n5-17: V-ないで ください) and [V-ては いけません](n5-15: V-ては いけません), and they are mostly used by men.\nAt the end of a sentence, they are used only in these cases:\n- A man speaking to someone younger or lower in rank, or a father to his child.\n- Close male friends talking to each other, often adding よ to soften it.\n- Emergencies, when there is no time to be polite: an earthquake, a fire, directing work in a factory.\n- Calling out commands during sports training.\n- Cheering at a game. Women use them here too.\n- Signs and slogans.\n[See how to make the imperative form here](/guides/verb-forms#imperative). [See how to make the prohibitive form here](/guides/verb-forms#prohibitive).\nNote: verbs that show a state, such as ある, できる and わかる, have no imperative form.'
       },
-      formTables: [
-        {
-          title: {
-            vi: 'Nhóm I',
-            en: 'Group 1'
-          },
-          summary: {
-            vi: 'Mệnh lệnh: đổi âm trước ます từ hàng い sang hàng え. Cấm chỉ: thể nguyên dạng + な.',
-            en: 'Imperative: change the sound before ます from the い row to the え row. Prohibitive: dictionary form + な.'
-          },
-          columns: [
-            {
-              vi: 'Mệnh lệnh',
-              en: 'Imperative'
-            },
-            {
-              vi: 'Cấm chỉ',
-              en: 'Prohibitive'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'いいます',
-                en: 'いいます'
-              },
-              polite: { ja: '{言|い}え' },
-              plain: { ja: '{言|い}うな' }
-            },
-            {
-              label: {
-                vi: 'かきます',
-                en: 'かきます'
-              },
-              polite: { ja: '{書|か}け' },
-              plain: { ja: '{書|か}くな' }
-            },
-            {
-              label: {
-                vi: 'いそぎます',
-                en: 'いそぎます'
-              },
-              polite: { ja: '{急|いそ}げ' },
-              plain: { ja: '{急|いそ}ぐな' }
-            },
-            {
-              label: {
-                vi: 'だします',
-                en: 'だします'
-              },
-              polite: { ja: '{出|だ}せ' },
-              plain: { ja: '{出|だ}すな' }
-            },
-            {
-              label: {
-                vi: 'まちます',
-                en: 'まちます'
-              },
-              polite: { ja: '{待|ま}て' },
-              plain: { ja: '{待|ま}つな' }
-            },
-            {
-              label: {
-                vi: 'あそびます',
-                en: 'あそびます'
-              },
-              polite: { ja: '{遊|あそ}べ' },
-              plain: { ja: '{遊|あそ}ぶな' }
-            },
-            {
-              label: {
-                vi: 'のみます',
-                en: 'のみます'
-              },
-              polite: { ja: '{飲|の}め' },
-              plain: { ja: '{飲|の}むな' }
-            },
-            {
-              label: {
-                vi: 'すわります',
-                en: 'すわります'
-              },
-              polite: { ja: '{座|すわ}れ' },
-              plain: { ja: '{座|すわ}るな' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm II',
-            en: 'Group 2'
-          },
-          summary: {
-            vi: 'Mệnh lệnh: bỏ ます, thêm ろ. Cấm chỉ: thể nguyên dạng + な. Riêng くれます thành くれ.',
-            en: 'Imperative: drop ます and add ろ. Prohibitive: dictionary form + な. One exception: くれます becomes くれ.'
-          },
-          columns: [
-            {
-              vi: 'Mệnh lệnh',
-              en: 'Imperative'
-            },
-            {
-              vi: 'Cấm chỉ',
-              en: 'Prohibitive'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'にげます',
-                en: 'にげます'
-              },
-              polite: { ja: '{逃|に}げろ' },
-              plain: { ja: '{逃|に}げるな' }
-            },
-            {
-              label: {
-                vi: 'みます',
-                en: 'みます'
-              },
-              polite: { ja: '{見|み}ろ' },
-              plain: { ja: '{見|み}るな' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm III',
-            en: 'Group 3'
-          },
-          summary: {
-            vi: 'Mệnh lệnh: học thuộc. Cấm chỉ: thể nguyên dạng + な.',
-            en: 'Imperative: learn these by heart. Prohibitive: dictionary form + な.'
-          },
-          columns: [
-            {
-              vi: 'Mệnh lệnh',
-              en: 'Imperative'
-            },
-            {
-              vi: 'Cấm chỉ',
-              en: 'Prohibitive'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'します',
-                en: 'します'
-              },
-              polite: { ja: 'しろ' },
-              plain: { ja: 'するな' }
-            },
-            {
-              label: {
-                vi: 'きます',
-                en: 'きます'
-              },
-              polite: { ja: '{来|こ}い' },
-              plain: { ja: '{来|く}るな' }
-            }
-          ]
-        }
-      ],
       examples: [
         {
           ja: '{逃|に}げろ！',
@@ -955,8 +791,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'What it says, how it is read'
       },
       explanation: {
-        vi: 'Trợ từ と đứng sau nội dung được viết hoặc cách đọc, giống と trong 〜と {言|い}います (bài 21).\n- Nơi chốn に 〜と {書|か}いて あります: ở đâu có viết gì.\n- Chữ は 〜と {読|よ}みます: chữ nào đọc là gì.\nỞ bài 30, N が {書|か}いて あります cho biết có N (tên, số, ...) được viết ở đó. Còn 〜と {書|か}いて あります cho biết nguyên văn những gì được viết.',
-        en: 'The particle と comes after what is written or how it is read, like the と in 〜と {言|い}います (Lesson 21).\n- Place に 〜と {書|か}いて あります: it says ... at a place.\n- Word は 〜と {読|よ}みます: a word is read ...\nIn Lesson 30, N が {書|か}いて あります told you that N (a name, a number, ...) is written there. 〜と {書|か}いて あります gives the exact words that are written.'
+        vi: 'Trợ từ と đứng sau nội dung được viết hoặc cách đọc, giống と trong [〜と {言|い}います](n5-21: 「〜」／Plain form ＋ と{言|い}います).\n- Nơi chốn に 〜と {書|か}いて あります: ở đâu có viết gì.\n- Chữ は 〜と {読|よ}みます: chữ nào đọc là gì.\n[N が {書|か}いて あります](n4-30: N1 に N2 が V-て あります) cho biết có N (tên, số, ...) được viết ở đó. Còn 〜と {書|か}いて あります cho biết nguyên văn những gì được viết.',
+        en: 'The particle と comes after what is written or how something is read, like the と in [〜と {言|い}います](n5-21: 「〜」／Plain form ＋ と{言|い}います).\n- Place に 〜と {書|か}いて あります: it says ... at a place.\n- Character は 〜と {読|よ}みます: a character is read as ...\n[N が {書|か}いて あります](n4-30: N1 に N2 が V-て あります) tells you that N (a name, a number, ...) is written there. 〜と {書|か}いて あります gives the exact words that are written.'
       },
       examples: [
         {
@@ -1148,8 +984,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Passing on what someone said'
       },
       explanation: {
-        vi: 'Dùng để nhắn lại cho người nghe lời của người thứ ba. 〜と {言|い}いました (bài 21) thì chỉ thuật lại ai đó đã nói gì. Trước と là:\n- Nguyên văn lời nói, đặt trong 「」.\n- Ý chính của lời nói, ở thể thường.',
-        en: "Used to pass on a third person's words to the listener. 〜と {言|い}いました (Lesson 21) only reports what someone said. Before と comes one of these:\n- The exact words, in 「」.\n- The main point of what was said, in the plain form."
+        vi: 'Dùng để chuyển lại cho người nghe điều một người khác đã nói, như khi nhắn giúp, giống "anh ấy bảo là ...".\nTrước と là:\n- Nguyên văn lời nói, đặt trong 「」.\n- Ý chính của lời nói, ở thể thường.\nLưu ý: [〜と {言|い}いました](n5-21: 「〜」／Plain form ＋ と{言|い}います) chỉ kể lại rằng ai đó đã nói gì, không có ý nhắn cho người nghe.',
+        en: 'Use this to pass on to the listener what someone else said, as when you deliver a message for them, like "he said that ...".\nBefore と comes:\n- The exact words, in 「」.\n- The main point of what was said, in the plain form.\nNote: [〜と {言|い}いました](n5-21: 「〜」／Plain form ＋ と{言|い}います) only reports that someone said something, with no idea of passing a message to the listener.'
       },
       examples: [
         {
@@ -1272,8 +1108,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Asking someone to pass on a message'
       },
       explanation: {
-        vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và V-て いただけませんか (bài 26). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống 〜と {言|い}って いました.',
-        en: 'A polite way to ask the listener to pass on a message, made from {伝|つた}えます and V-て いただけませんか (Lesson 26). The person who gets the message takes に. Before と comes either the exact words in 「」 or the main point in the plain form, as with 〜と {言|い}って いました.'
+        vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và [V-て いただけませんか](n4-26: V-て いただけませんか). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống 〜と {言|い}って いました.',
+        en: 'A polite way to ask the listener to pass on a message, made from {伝|つた}えます and [V-て いただけませんか](n4-26: V-て いただけませんか). The person who gets the message takes に. Before と comes either the exact words in 「」 or the main point in the plain form, as with 〜と {言|い}って いました.'
       },
       examples: [],
       answers: {

@@ -763,8 +763,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
         en: 'Making something change'
       },
       explanation: {
-        vi: '〜く / 〜に なります (bài 19) nói N1 tự thay đổi. 〜く / 〜に します nói có người làm cho N1 thay đổi.\n- Tính từ い: đổi い thành く ({大|おお}きい → {大|おお}きく します).\n- Tính từ な: thay な bằng に (きれいな → きれいに します).\n- Danh từ: thêm に để nói đổi N1 thành N2, hay gặp với số lượng ({半|はん}{分|ぶん}に します).',
-        en: '〜く / 〜に なります (Lesson 19) says that N1 changes by itself. 〜く / 〜に します says that someone makes N1 change.\n- い-adjectives: change い to く ({大|おお}きい → {大|おお}きく します).\n- な-adjectives: replace な with に (きれいな → きれいに します).\n- Nouns: add に to say that N1 is changed into N2, often an amount ({半|はん}{分|ぶん}に します).'
+        vi: 'Dùng khi có người chủ động làm cho một thứ (N1) thay đổi. Câu là N1 を 〜く / 〜に します:\n- Tính từ い: đổi い thành く ({大|おお}きく します).\n- Tính từ な: thay な bằng に (きれいに します).\n- Danh từ: thêm に để nói đổi N1 thành N2, hay gặp với số lượng ({半|はん}{分|ぶん}に します).\nLưu ý: [〜く / 〜に なります](n5-19: い-adj-く / な-adj に / N に なります) nói N1 tự thay đổi, còn 〜く / 〜に します nói có người làm cho N1 thay đổi: {音|おと}が {大|おお}きく なります (âm thanh to lên), {音|おと}を {大|おお}きく します (chỉnh âm thanh to hơn).',
+        en: 'Use it when someone makes a thing (N1) change. The sentence is N1 を 〜く / 〜に します:\n- い-adjectives: change い to く ({大|おお}きく します).\n- な-adjectives: replace な with に (きれいに します).\n- Nouns: add に to say that N1 is changed into N2, often an amount ({半|はん}{分|ぶん}に します).\nNote: [〜く / 〜に なります](n5-19: い-adj-く / な-adj に / N に なります) says that N1 changes by itself, while 〜く / 〜に します says that someone makes N1 change: {音|おと}が {大|おお}きく なります (the sound gets louder), {音|おと}を {大|おお}きく します (turn the sound up).'
       },
 
       examples: [

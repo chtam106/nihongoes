@@ -777,8 +777,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có), {結|けっ}{婚|こん}しています (tôi đã có gia đình).\n- Hỏi "có biết không" là {知|し}っていますか. Phủ định là {知|し}りません, không phải {知|し}っていません. Các từ khác vẫn theo quy tắc: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています là thể て います của {持|も}ちます, có hai nghĩa: đang cầm trên tay (bài 14), và có một đồ vật thuộc về mình. Ví dụ: {車|くるま}を {持|も}っています. Nói {車|くるま}が あります (bài 9) cũng được. Nhưng với {時|じ}{間|かん} và {約|やく}{束|そく} thì dùng あります, không dùng {持|も}っています.\n- {行|い}っています, {来|き}ています cũng thường chỉ trạng thái. Ví dụ: ミラーさんは {東|とう}{京|きょう}へ {行|い}っています (anh Miller đã đi Tokyo và đang ở đó), không phải đang trên đường đi.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.',
-        en: 'V-ています can describe a state that continues because of an earlier action. For example: {知|し}っています (I know), {住|す}んでいます (I live), {持|も}っています (I have), {結|けっ}{婚|こん}しています (I am married).\n- To ask "do you know?", say {知|し}っていますか. The negative is {知|し}りません, not {知|し}っていません. The other verbs follow the rule: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています is the て います form of {持|も}ちます and has two meanings: holding something in your hand (lesson 14), and owning a thing. For example: {車|くるま}を {持|も}っています. {車|くるま}が あります (lesson 9) is fine too. But with {時|じ}{間|かん} and {約|やく}{束|そく}, use あります, not {持|も}っています.\n- {行|い}っています and {来|き}ています usually describe a state too. For example: ミラーさんは {東|とう}{京|きょう}へ {行|い}っています (Mr. Miller has gone to Tokyo and is there now), not that he is on his way.\n- The place where you live takes に, not で: {大|おお}{阪|さか}に {住|す}んでいます. The place where you work takes で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
+        vi: '[V-ています](n5-14: V-て います) thường là đang làm. Với một số động từ, V-ています lại nói một việc đã xảy ra từ trước và kết quả vẫn còn đến bây giờ: đã biết nên giờ vẫn biết, đã cưới nên giờ có gia đình. Khi dịch không thêm "đang".\nBốn từ cần nhớ: {知|し}っています (biết), {住|す}んでいます (sống ở), {持|も}っています (có), {結|けっ}{婚|こん}しています (đã có gia đình).\nLưu ý:\n- Phủ định của {知|し}っています là {知|し}りません, không nói {知|し}っていません. Các từ khác phủ định như thường: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています còn có nghĩa đang cầm trên tay. Nói có một đồ vật thì dùng [あります](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) cũng được. Riêng {時|じ}{間|かん} và {約|やく}{束|そく} (cuộc hẹn) thì chỉ dùng あります.\n- {行|い}っています (đã đi và đang ở đó), {来|き}ています (đã đến và đang ở đây) cũng chỉ trạng thái, không phải đang trên đường đi.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.',
+        en: '[V-ています](n5-14: V-て います) usually means doing something right now. With some verbs, though, V-ています says that something happened earlier and its result still holds now: you learned it, so you still know it; you got married, so you are married now. Do not translate these with "-ing".\nFour to remember: {知|し}っています (to know), {住|す}んでいます (to live in), {持|も}っています (to have), {結|けっ}{婚|こん}しています (to be married).\nNotes:\n- The negative of {知|し}っています is {知|し}りません, not {知|し}っていません. The others make the negative as usual: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています can also mean holding something in your hand. To say you have a thing, [あります](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) works too. But for {時|じ}{間|かん} and {約|やく}{束|そく} (an appointment), use only あります.\n- {行|い}っています (has gone and is there now) and {来|き}ています (has come and is here now) also describe a state, not being on the way.\n- The place where you live takes に, not で: {大|おお}{阪|さか}に {住|す}んでいます. The place where you work takes で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
       },
 
       examples: [
@@ -907,8 +907,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'V-ています cũng dùng để nói nghề nghiệp, thường kèm nơi làm việc. Cũng dùng cho việc lặp lại đều đặn trong thời gian dài: cửa hàng bán gì, công ty làm ra gì, ai đang học ở đâu.',
-        en: 'V-ています is also used to say what someone does for a living, often with the place where they work. It also covers things that happen regularly over a long time: what a shop sells, what a company makes, where someone is studying.'
+        vi: 'V-ています cũng dùng để nói nghề nghiệp, tức việc mình làm hằng ngày chứ không phải việc đang làm lúc nói, thường kèm nơi làm việc. Cũng dùng cho việc lặp lại đều đặn trong thời gian dài: cửa hàng bán gì, công ty làm ra gì, ai đang học ở đâu.',
+        en: 'V-ています is also used to say what someone does for a living, meaning their everyday work, not what they are doing at the moment, often with the place where they work. It also covers things that happen regularly over a long time: what a shop sells, what a company makes, where someone is studying.'
       },
       examples: [
         {
@@ -989,8 +989,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         en: 'Where you enter or sit'
       },
       explanation: {
-        vi: 'Với {入|はい}ります (vào) và {座|すわ}ります (ngồi), に chỉ nơi mình có mặt sau khi vào hoặc ngồi xuống.',
-        en: 'With {入|はい}ります (to enter) and {座|すわ}ります (to sit), に marks the place where you are after you go in or sit down.'
+        vi: 'Dùng cho việc đi vào một nơi hoặc ngồi xuống một chỗ. Với {入|はい}ります (vào) và {座|すわ}ります (ngồi), nơi mình vào và chỗ mình ngồi đi với に, vì đó là nơi mình có mặt sau khi làm xong.\nMời ai vào hoặc ngồi thì dùng [〜て ください](n5-14: V-て ください).',
+        en: 'Use this for going into a place or sitting down somewhere. With {入|はい}ります (to enter) and {座|すわ}ります (to sit), the place you go into and the seat you sit on take に, because that is where you are once you have done it.\nTo invite someone to come in or sit down, use [〜て ください](n5-14: V-て ください).'
       },
       examples: [
         {
@@ -1064,8 +1064,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         en: 'Where you put something'
       },
       explanation: {
-        vi: 'N1 に N2 を V: đặt, đỗ hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ đỗ, chỗ viết. Đỗ xe rồi để xe ở đó thì dùng に: ここに {車|くるま}を {止|と}めます. Còn chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nNơi làm một việc cũng dùng で như bài 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. So sánh: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (viết tên lên giấy, tên nằm trên giấy) và {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở trong phòng họp). Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.',
-        en: 'N1 に N2 を V: put, park or write N2 in or on N1. に marks the place where it is put, parked or written. When you park a car and leave it somewhere, use に: ここに {車|くるま}を {止|と}めます. When you only stop somewhere, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nThe place where you do something also takes で, as in lesson 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. Compare {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (write a name on paper; the name ends up on the paper) and {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room). Entering, sitting and living somewhere still take に, as in the points above.'
+        vi: 'Dùng khi nói đặt, đỗ, viết một thứ vào đâu. Chỗ thứ đó nằm lại đi với に, thứ được đặt, đỗ, viết đi với を.\nLưu ý:\n- に là chỗ thứ đó nằm lại sau khi làm xong, で là chỗ mình ở khi làm việc đó: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (tên nằm trên giấy), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở phòng họp).\n- Đỗ xe rồi để xe ở đó thì dùng に. Chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (dừng ở trước ngân hàng giúp tôi).\n- Nơi làm một việc vẫn dùng [で](n5-6: N で V).\n- Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.',
+        en: 'Use this to say that you put, park or write something somewhere. The place where it stays takes に, and the thing you put, park or write takes を.\nNotes:\n- に is where the thing stays after you finish, and で is where you are while you do it: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (the name ends up on the paper), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room).\n- When you park a car and leave it there, use に. When you only stop for a moment, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (please stop in front of the bank).\n- The place where you do something still takes [で](n5-6: N で V).\n- Entering, sitting and living somewhere still take に, as in the points above.'
       },
       examples: [
         {

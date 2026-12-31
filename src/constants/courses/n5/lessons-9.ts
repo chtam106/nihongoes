@@ -720,8 +720,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Objects that take が'
       },
       explanation: {
-        vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ. Còn が nghĩa là "nhưng" ở bài 8 thì đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上手|じょうず}です, vì nghe như khoe (phủ định thì được).',
-        en: 'Verbs such as あります (possession) and わかります, and な-adjectives such as {好|す}き, {嫌|きら}い, {上手|じょうず} and {下手|へた}, mark their object with が, not を. This が comes right after a noun, unlike the が meaning "but" in lesson 8, which comes after a whole sentence. In negative sentences, or when you compare two things, は often replaces が: カラオケは {好|す}きじゃ ありません. Do not say {上手|じょうず}です about yourself, because it sounds like boasting (the negative is fine).'
+        vi: 'Dùng để nói mình có gì, hiểu gì, thích hay ghét gì, giỏi hay kém việc gì. Thứ đó đứng trước và có が ngay sau, không dùng [を](n5-6: N を V).\nCác từ đi với が: động từ あります (có, nói về thứ mình sở hữu), わかります (hiểu), và tính từ な {好|す}き (thích), {嫌|きら}い (ghét), {上手|じょうず} (giỏi), {下手|へた} (kém).\nLưu ý:\n- Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません (karaoke thì tôi không thích).\n- Không tự nói mình {上手|じょうず}です vì nghe như khoe. Nói phủ định thì được.\n- が này đứng ngay sau danh từ. Còn [が](n5-8: A が、 B) nghĩa là "nhưng" thì đứng sau cả một câu.',
+        en: 'Use this to say what you have, understand, like or dislike, or are good or bad at. That thing comes first, with が right after it, not [を](n5-6: N を V).\nWords that take が: the verbs あります (have, for things you own) and わかります (understand), and the な-adjectives {好|す}き (like), {嫌|きら}い (dislike), {上手|じょうず} (good at), {下手|へた} (bad at).\nNote:\n- In negative sentences, or when you compare two things, は often replaces が: カラオケは {好|す}きじゃ ありません (as for karaoke, I don\'t like it).\n- Do not say {上手|じょうず}です about yourself, because it sounds like boasting. The negative is fine.\n- This が comes right after a noun. The [が](n5-8: A が、 B) meaning "but" comes after a whole sentence.'
       },
 
       examples: [
@@ -838,15 +838,15 @@ export const n5Lesson9: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Hỏi bằng どんな + danh từ + が {好|す}きですか.',
-        en: 'Ask with どんな + noun + が {好|す}きですか.'
+        vi: 'Dùng để hỏi người khác thích loại nào, kiểu nào. どんな + danh từ là "... nào".\nCách ghép: どんな + danh từ + が {好|す}きですか.',
+        en: 'Use this to ask what kind of thing someone likes. どんな + noun means "what kind of ...".\nPattern: どんな + noun + が {好|す}きですか.'
       },
 
       examples: [],
       answers: {
         explanation: {
-          vi: 'Có thể trả lời bằng tính từ như bài 8, hoặc nêu tên một thứ cụ thể (một môn thể thao, một loại nhạc, ...).',
-          en: 'You can answer with an adjective as in lesson 8, or name a specific thing (a sport, a kind of music, ...).'
+          vi: 'Trả lời bằng tên một thứ cụ thể: サッカーが {好|す}きです. Hoặc tả loại mình thích bằng [tính từ + danh từ](n5-8: い-adj N / な-adj[な] N): {静|しず}かな {音|おん}{楽|がく}が {好|す}きです (tôi thích nhạc êm dịu).',
+          en: 'Answer with the name of a specific thing: サッカーが {好|す}きです. Or describe the kind you like with [an adjective + a noun](n5-8: い-adj N / な-adj[な] N): {静|しず}かな {音|おん}{楽|がく}が {好|す}きです (I like quiet music).'
         },
         examples: [
           {
@@ -941,8 +941,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Adverbs of degree and quantity'
       },
       explanation: {
-        vi: 'Đặt các phó từ này trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ. Ba từ này chỉ cả mức độ ({少|すこ}し わかります: hiểu một chút) lẫn số lượng ({少|すこ}し あります: có một ít). だいたい, {少|すこ}し dùng trong câu khẳng định, còn あまり, {全|ぜん}{然|ぜん} đi với thể phủ định của động từ và tính từ. よく dùng được cả hai: よく わかりません là "không hiểu rõ". よく わかります là "hiểu rõ", còn よく します, よく {行|い}きます là "hay làm", "hay đi". Muốn nói "không hay đi" thì dùng あまり {行|い}きません, không dùng よく {行|い}きません. たくさん chỉ số lượng nhiều, đi với あります và nhiều động từ khác (たくさん {食|た}べます).',
-        en: 'Put these adverbs before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also go before an adjective. These three show both degree ({少|すこ}し わかります: understand a little) and quantity ({少|すこ}し あります: have a little). だいたい and {少|すこ}し are used in affirmative sentences, while あまり and {全|ぜん}{然|ぜん} go with the negative form of a verb or an adjective. よく can go with both: よく わかりません is "do not understand well". よく わかります is "understand well", but よく します and よく {行|い}きます are "often do" and "often go". To say "do not go often", use あまり {行|い}きません, not よく {行|い}きません. たくさん means a large amount and goes with あります and many other verbs (たくさん {食|た}べます).'
+        vi: 'Sáu từ này cho biết mức độ hoặc số lượng. Chúng đứng trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ.\n- よく: "rõ" (よく わかります) hoặc "hay, thường" (よく {行|い}きます). Dùng được cả trong câu phủ định: よく わかりません (không hiểu rõ).\n- だいたい: "đại khái". Dùng trong câu khẳng định.\n- たくさん: "nhiều", chỉ số lượng.\n- {少|すこ}し: "một chút, một ít, hơi". Dùng trong câu khẳng định.\n- あまり: "không ... lắm". Chỉ đi với dạng phủ định của động từ và tính từ.\n- {全|ぜん}{然|ぜん}: "không ... chút nào". Chỉ đi với dạng phủ định của động từ và tính từ.\nLưu ý:\n- {少|すこ}し, あまり, {全|ぜん}{然|ぜん} nói được cả mức độ ({少|すこ}し わかります) và số lượng ({少|すこ}し あります).\n- Trong câu phủ định, よく mang nghĩa "rõ, kỹ", không mang nghĩa "hay, thường". Muốn nói không hay làm gì thì dùng あまり: あまり {行|い}きません.',
+        en: 'These six words show degree or amount. They come before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also come before an adjective.\n- よく: "well" (よく わかります) or "often" (よく {行|い}きます). It also works in negative sentences: よく わかりません (do not understand well).\n- だいたい: "mostly, roughly". Used in affirmative sentences.\n- たくさん: "a lot", for amounts.\n- {少|すこ}し: "a little, a bit". Used in affirmative sentences.\n- あまり: "not very, not much". Only with the negative form of verbs and adjectives.\n- {全|ぜん}{然|ぜん}: "not at all". Only with the negative form of verbs and adjectives.\nNote:\n- {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can show both degree ({少|すこ}し わかります) and amount ({少|すこ}し あります).\n- In a negative sentence, よく means "well, carefully", not "often". To say you do not do something often, use あまり: あまり {行|い}きません.'
       },
 
       examples: [
@@ -1060,8 +1060,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Giving a reason with から'
       },
       explanation: {
-        vi: 'Mệnh đề trước から là lý do cho phần sau. Danh từ và tính từ な phải có です trước から: {誕|たん}{生|じょう}{日|び}ですから. Cũng có thể đặt から ở cuối câu để chỉ nêu lý do, khi dịch thường không cần chữ "vì". から sau cả câu nghĩa là "vì", còn sau nơi chốn, giờ giấc nghĩa là "từ".',
-        en: 'The part before から is the reason for the part after it, so the order is "reason から result". Nouns and な-adjectives need です before から: {誕|たん}{生|じょう}{日|び}ですから. You can also put から at the end of a sentence to give only the reason. The English then often does not need "because". After a whole sentence から means "because" or "so", but after a place or a time it means "from".'
+        vi: 'Dùng để nói lý do, giống "vì ... nên ...". Lý do đứng trước, から đứng ngay sau lý do, rồi mới đến kết quả.\nCũng có thể nói kết quả trước, rồi nêu lý do thành một câu riêng kết thúc bằng から. Cách này hay dùng khi trả lời câu hỏi.\nCách ghép: danh từ và tính từ な phải có です trước から: {誕|たん}{生|じょう}{日|び}ですから.\nLưu ý: から đứng sau cả một câu thì nghĩa là "vì". [から](n5-4: N1 から N2 まで) đứng ngay sau nơi chốn, giờ giấc thì nghĩa là "từ".',
+        en: 'Use this to give a reason, like "..., so ..." or "because ...". The reason comes first, から comes right after it, and then the result.\nYou can also give the result first, then the reason as a separate sentence ending in から. This is common when answering a question.\nPattern: nouns and な-adjectives need です before から: {誕|たん}{生|じょう}{日|び}ですから.\nNote: after a whole sentence, から means "because". The [から](n5-4: N1 から N2 まで) right after a place or a time means "from".'
       },
       examples: [
         {

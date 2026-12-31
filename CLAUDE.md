@@ -34,6 +34,7 @@ Pages and code:
 - `course-pages.md`: course views and their wiring
 - `page-structure.md`: route folder layout
 - `quiz.md`: answer colors, progress, result screens
+- `guides.md`: the guide pages (`/guides`), written one at a time after the user agrees to a summary
 - `flashcards.md`: collections, daily review, `/vocabulary`
 - `account-sync.md`: sign-in and sync
 - `audio.md`, `voicevox-tts-pipeline.md`: speech, VOICEVOX clips

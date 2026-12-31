@@ -711,8 +711,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Past tense (nouns and な-adjectives)'
       },
       explanation: {
-        vi: 'Danh từ và tính từ な: đổi です thành でした (khẳng định quá khứ), đổi じゃありません thành じゃありませんでした (phủ định quá khứ). Văn viết, trang trọng: ではありませんでした. きれい và {有|ゆう}{名|めい} cũng là tính từ な: きれいでした, không nói きれいかったです. Hỏi cảm nhận về việc đã qua thì どうですか (bài 8) đổi thành どうでしたか.',
-        en: 'For nouns and な-adjectives, change です to でした (past affirmative) and じゃありません to じゃありませんでした (past negative). In writing and formal speech: ではありませんでした. きれい and {有|ゆう}{名|めい} are な-adjectives too: きれいでした, not きれいかったです. To ask how something was, どうですか (lesson 8) becomes どうでしたか.'
+        vi: 'Dùng khi nói về chuyện đã qua mà cuối câu là danh từ hoặc tính từ な. Dù câu đã có từ chỉ thời gian như きのう, đuôi câu vẫn phải đổi.\n- Khẳng định: です → でした.\n- Phủ định: じゃありません → じゃありませんでした.\nLưu ý:\n- Văn viết, trang trọng: ではありませんでした.\n- きれい, {有|ゆう}{名|めい} tận cùng là い nhưng là tính từ な: きれいでした, không nói きれいかったです.\n- Hỏi cảm nhận về việc đã qua: [どうですか](n5-8: N は どう ですか) → どうでしたか.',
+        en: 'Use this to talk about the past when the sentence ends in a noun or a な-adjective.\n- Affirmative: です → でした.\n- Negative: じゃありません → じゃありませんでした.\nNotes:\n- In writing and formal speech: ではありませんでした.\n- きれい and {有|ゆう}{名|めい} end in い but are な-adjectives: きれいでした, not きれいかったです.\n- To ask how something was: [どうですか](n5-8: N は どう ですか) → どうでしたか.'
       },
       examples: [
         {
@@ -838,8 +838,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Past tense (い-adjectives)'
       },
       explanation: {
-        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い → {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです. {少|すく}ない cũng là tính từ い, không phải dạng phủ định: {少|すく}なかったです (lúc đó ít), {少|すく}なくなかったです (lúc đó không ít).\n{多|おお}い và {少|すく}ない không đứng một mình ngay trước danh từ: "có nhiều người" là {人|ひと}が {多|おお}いです, không nói {多|おお}い {人|ひと}.',
-        en: 'Drop the final い, then add かったです for the past affirmative ({暑|あつ}い → {暑|あつ}かったです) or くなかったです for the past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです. {少|すく}ない is an い-adjective too, not a negative form: {少|すく}なかったです (there were few), {少|すく}なくなかったです (there were quite a few).\n{多|おお}い and {少|すく}ない are not used on their own right before a noun: "there are many people" is {人|ひと}が {多|おお}いです, not {多|おお}い {人|ひと}.'
+        vi: 'Dùng khi nói về chuyện đã qua mà cuối câu là tính từ い. Bỏ い cuối rồi thêm:\n- Khẳng định: かったです.\n- Phủ định: くなかったです.\nLưu ý:\n- Không dùng でした với tính từ い: không nói {暑|あつ}いでした.\n- Riêng いい thì chữ い đầu đổi thành よ: よかったです, よくなかったです.\n- {少|すく}ない (ít) tận cùng là ない nhưng là tính từ い, không phải dạng phủ định. Nó chia như trên: {少|すく}なかったです, {少|すく}なくなかったです.\n- {多|おお}い (nhiều) và {少|すく}ない thường không đứng một mình ngay trước danh từ: không nói {多|おお}い {人|ひと}, mà nói {人|ひと}が {多|おお}いです.',
+        en: 'Use this to talk about the past when the sentence ends in an い-adjective. Drop the final い, then add:\n- Affirmative: かったです.\n- Negative: くなかったです.\nNotes:\n- Do not use でした with an い-adjective: not {暑|あつ}いでした.\n- With いい, the first い changes to よ: よかったです, よくなかったです.\n- {少|すく}ない (few) ends in ない but is an い-adjective, not a negative form. It changes as above: {少|すく}なかったです, {少|すく}なくなかったです.\n- {多|おお}い (many) and {少|すく}ない are not usually used on their own right before a noun: not {多|おお}い {人|ひと}, but {人|ひと}が {多|おお}いです.'
       },
 
       examples: [
@@ -1057,8 +1057,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Asking which one is more... (どちら)'
       },
       explanation: {
-        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. So sánh gì cũng dùng どちら: người, vật, nơi chốn hay thời gian ({春|はる}と {秋|あき}と どちらが {好|す}きですか). どちら ở bài 3 là cách hỏi lịch sự "ở đâu, phía nào", còn ở đây là "cái nào trong hai". Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.',
-        en: 'To ask which of two is more...: N1 と N2 と どちらが adjective ですか. どちら works for any comparison: people, things, places or times ({春|はる}と {秋|あき}と どちらが {好|す}きですか). In lesson 3, どちら was a polite way to ask "where, which way". Here it means "which of the two". When it is clear which two things you are comparing, just ask どちらが.'
+        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. So sánh gì cũng dùng どちら: người, vật, nơi chốn hay thời gian ({春|はる}と {秋|あき}と どちらが {好|す}きですか). [どちら](n5-3: N は どこ / どちら ですか) khi hỏi nơi chốn là cách hỏi lịch sự "ở đâu, phía nào", còn ở đây là "cái nào trong hai". Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.',
+        en: 'To ask which of two is more ...: N1 と N2 と どちらが adjective ですか. どちら works for any comparison: people, things, places or times ({春|はる}と {秋|あき}と どちらが {好|す}きですか). When you ask about places, [どちら](n5-3: N は どこ / どちら ですか) is a polite way to say "where, which way", but here it means "which of the two". When it is clear which two things you are comparing, just ask どちらが.'
       },
       examples: [],
       answers: {
@@ -1178,8 +1178,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'The most, the best (いちばん)'
       },
       explanation: {
-        vi: 'Dùng khi chọn trong ba thứ trở lên. Đánh dấu phạm vi bằng で hoặc の {中|なか}で (trong số, vốn là {中|なか} "bên trong" ở bài 10). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Trong mẫu này, sau từ để hỏi dùng が, không dùng は (như bài 10). Khi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.',
-        en: 'Use this to pick one out of three or more. Mark the group with で or の {中|なか}で (among; the {中|なか} that means "inside" in lesson 10). To ask: {何|なに}/どこ/だれ/いつ + が + いちばん + adjective. In this pattern the question word takes が, not は (as in lesson 10). When you have listed each choice, ask with どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.'
+        vi: 'Dùng khi chọn ra một thứ đứng đầu trong ba thứ trở lên. いちばん nghĩa là "nhất", đứng ngay trước tính từ.\nNhóm để chọn được nêu trước, rồi thêm で hoặc の {中|なか}で (trong số, {中|なか} là "bên trong").\nHỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Sau từ để hỏi dùng が, không dùng は, như [{何|なに}が ありますか](n5-10: Place に N が あります / います).\nKhi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか (trong sushi, tempura và sukiyaki, bạn thích món nào nhất?).',
+        en: 'Use this to pick out the top one among three or more. いちばん means "most" and goes right before the adjective.\nName the group first, then add で or の {中|なか}で (among, {中|なか} means "inside").\nTo ask: {何|なに}/どこ/だれ/いつ + が + いちばん + adjective. The question word takes が, not は, as in [{何|なに}が ありますか](n5-10: Place に N が あります / います).\nWhen you have listed each choice, ask with どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか (of sushi, tempura and sukiyaki, which do you like best?).'
       },
 
       examples: [],
@@ -1292,8 +1292,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'の in place of a noun'
       },
       explanation: {
-        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Giống の trong {私|わたし}のです (cái của tôi) ở bài 2. Với tính từ な thì giữ な: きれいなの (cái đẹp).',
-        en: 'After an い-adjective, の stands in for a noun that was just mentioned: {大|おお}きいの means "the big one". It is like the の in {私|わたし}のです (it\'s mine) in lesson 2. With a な-adjective, keep な: きれいなの (the pretty one).'
+        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Giống [の](n5-2: N1 の N2) trong {私|わたし}のです (cái của tôi). Với tính từ な thì giữ な: きれいなの (cái đẹp).',
+        en: 'After an い-adjective, の stands in for a noun that was just mentioned: {大|おお}きいの means "the big one". It is like the [の](n5-2: N1 の N2) in {私|わたし}のです (it\'s mine). With a な-adjective, keep な: きれいなの (the pretty one).'
       },
 
       examples: [],

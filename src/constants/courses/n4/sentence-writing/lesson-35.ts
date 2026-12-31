@@ -8,6 +8,44 @@ export const n4Lesson35SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
+            vi: 'Nếu kéo cần gạt này thì máy sẽ dừng. (dùng thể ば)',
+            en: 'If you pull this lever, the machine stops. (use the ば form)'
+          },
+          ja: 'このレバーを{引|ひ}けば、{機|き}{械|かい}が{止|と}まります。'
+        },
+        {
+          prompt: {
+            vi: 'Nếu không luyện tập thêm thì sẽ không giỏi lên được. (dùng thể ば)',
+            en: "If you don't practice more, you won't get better. (use the ば form)"
+          },
+          ja: 'もっと{練|れん}{習|しゅう}しなければ、{上手|じょうず}になりません。'
+        }
+      ]
+    },
+    {
+      pattern: '〜ば / 〜なら (reply)',
+      items: [
+        {
+          prompt: {
+            vi: 'Tôi không biết cách đọc chữ Hán này. ...Nếu không biết thì hãy tra từ điển nhé. (dùng thể ば)',
+            en: "I don't know how to read this kanji. ...If you don't know it, look it up in the dictionary. (use the ば form)"
+          },
+          ja: 'この{漢|かん}{字|じ}の{読|よ}み{方|かた}がわかりません。……わからなければ、{辞|じ}{書|しょ}で{調|しら}べてください。'
+        },
+        {
+          prompt: {
+            vi: 'Hơi lạnh nhỉ. ...Nếu lạnh thì để tôi đóng cửa sổ nhé? (dùng thể ば)',
+            en: "It's a bit cold, isn't it? ...If you're cold, shall I close the window? (use the ば form)"
+          },
+          ja: 'ちょっと{寒|さむ}いですね。……{寒|さむ}ければ、{窓|まど}を{閉|し}めましょうか？'
+        }
+      ]
+    },
+    {
+      pattern: '〜ば / 〜と / 〜たら',
+      items: [
+        {
+          prompt: {
             vi: 'Nếu cần thì hãy dùng thiết bị này.',
             en: 'If necessary, please use this equipment.'
           },
@@ -15,10 +53,10 @@ export const n4Lesson35SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Nếu kéo cần gạt này thì máy sẽ dừng.',
-            en: 'If you pull this lever, the machine stops.'
+            vi: 'Nếu đi Hokkaido thì hãy ăn cá ngon nhé.',
+            en: 'If you go to Hokkaido, please eat some good fish.'
           },
-          ja: 'このレバーを{引|ひ}けば、{機|き}{械|かい}が{止|と}まります。'
+          ja: '{北|ほっ}{海|かい}{道|どう}へ{行|い}ったら、おいしい{魚|さかな}を{食|た}べてください。'
         }
       ]
     },

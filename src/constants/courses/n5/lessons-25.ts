@@ -397,8 +397,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         en: 'If, when'
       },
       explanation: {
-        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" ({１０|じゅう}{時|じ}に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら). Riêng いい đổi thành よかったら (đã gặp ở bài 20).\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).\n- Phủ định (động từ, tính từ, danh từ): đổi ない ở cuối thành なかったら ({来|こ}ない → {来|こ}なかったら, {高|たか}くない → {高|たか}くなかったら, {暇|ひま}じゃない → {暇|ひま}じゃなかったら).',
-        en: 'A たら、B: if (or when) A happens, B. A always happens before B. When A might not happen, たら means "if". When A is sure to happen, it means "when, after A" ({１０|じゅう}{時|じ}に なったら). Unlike と in Lesson 23, the part after たら can be a plan, a wish, an invitation or a request.\n- Verbs: た form + ら ({着|つ}いた → {着|つ}いたら).\n- い-adjectives: drop い, add かったら ({高|たか}い → {高|たか}かったら). But いい becomes よかったら (you saw it in Lesson 20).\n- な-adjectives and nouns: add だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).\n- Negative (verbs, adjectives, nouns): change the final ない to なかったら ({来|こ}ない → {来|こ}なかったら, {高|たか}くない → {高|たか}くなかったら, {暇|ひま}じゃない → {暇|ひま}じゃなかったら).'
+        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" ({１０|じゅう}{時|じ}に なったら). Khác với [と](n5-23: V (dictionary form) ＋ と), vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら). Riêng いい đổi thành よかったら.\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).\n- Phủ định (động từ, tính từ, danh từ): đổi ない ở cuối thành なかったら ({来|こ}ない → {来|こ}なかったら, {高|たか}くない → {高|たか}くなかったら, {暇|ひま}じゃない → {暇|ひま}じゃなかったら).',
+        en: 'A たら、B: if (or when) A happens, B. A always happens before B. When A might not happen, たら means "if". When A is sure to happen, it means "when" or "after" ({１０|じゅう}{時|じ}に なったら). Unlike [と](n5-23: V (dictionary form) ＋ と), the part after たら can be a plan, a wish, an invitation or a request.\n- Verbs: た form + ら ({着|つ}いた → {着|つ}いたら).\n- い-adjectives: drop い, add かったら ({高|たか}い → {高|たか}かったら). But いい becomes よかったら.\n- な-adjectives and nouns: add だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).\n- Negative (verbs, adjectives, nouns): change the final ない to なかったら ({来|こ}ない → {来|こ}なかったら, {高|たか}くない → {高|たか}くなかったら, {暇|ひま}じゃない → {暇|ひま}じゃなかったら).'
       },
 
       examples: [
@@ -522,8 +522,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         en: 'Even if'
       },
       explanation: {
-        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も ({考|かんが}えて → {考|かんが}えても).\n- Tính từ い: bỏ い, thêm くても ({高|たか}い → {高|たか}くても). Riêng いい đổi thành よくても.\n- Tính từ な và danh từ: thêm でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).\n- Phủ định (động từ, tính từ, danh từ): đổi ない ở cuối thành なくても ({行|い}かない → {行|い}かなくても, {高|たか}くない → {高|たか}くなくても, {日|にち}{曜|よう}{日|び}じゃない → {日|にち}{曜|よう}{日|び}じゃなくても).',
-        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. It is the opposite of たら: たら says that A leads to B, while ても says that B happens anyway.\n- Verbs: て form + も ({考|かんが}えて → {考|かんが}えても).\n- い-adjectives: drop い, add くても ({高|たか}い → {高|たか}くても). But いい becomes よくても.\n- な-adjectives and nouns: add でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).\n- Negative (verbs, adjectives, nouns): change the final ない to なくても ({行|い}かない → {行|い}かなくても, {高|たか}くない → {高|たか}くなくても, {日|にち}{曜|よう}{日|び}じゃない → {日|にち}{曜|よう}{日|び}じゃなくても).'
+        vi: 'Dùng khi có A mà B vẫn xảy ra, giống "dù ... vẫn ...". A ても、B: B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi.\nNgược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\nVí dụ: {高|たか}かったら、{買|か}いません (nếu đắt thì không mua). {高|たか}くても、{買|か}います (dù đắt vẫn mua).\n- Động từ: thể て + も ({考|かんが}えて → {考|かんが}えても).\n- Tính từ い: bỏ い, thêm くても ({高|たか}い → {高|たか}くても). Riêng いい đổi thành よくても.\n- Tính từ な và danh từ: thêm でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).\n- Phủ định: đổi ない ở cuối thành なくても ({行|い}かない → {行|い}かなくても, {高|たか}くない → {高|たか}くなくても, {日|にち}{曜|よう}{日|び}じゃない → {日|にち}{曜|よう}{日|び}じゃなくても).',
+        en: 'Use this when B happens even though there is A, like "even if ..." or "even though ...". A ても、B: B is not what you would expect from A, or A does not change B.\nIt is the opposite of たら: たら says that A leads to B, while ても says that B happens anyway, even with A.\nFor example: {高|たか}かったら、{買|か}いません (if it\'s expensive, I won\'t buy it). {高|たか}くても、{買|か}います (I\'ll buy it even if it\'s expensive).\n- Verbs: て form + も ({考|かんが}えて → {考|かんが}えても).\n- い-adjectives: drop い, add くても ({高|たか}い → {高|たか}くても). But いい becomes よくても.\n- な-adjectives and nouns: add でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).\n- Negative: change the final ない to なくても ({行|い}かない → {行|い}かなくても, {高|たか}くない → {高|たか}くなくても, {日|にち}{曜|よう}{日|び}じゃない → {日|にち}{曜|よう}{日|び}じゃなくても).'
       },
 
       examples: [
@@ -572,8 +572,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Trả lời đồng ý thì lặp lại 〜ても, trả lời không thì đổi sang 〜たら.',
-          en: 'If your answer is yes, repeat 〜ても. If it is no, change to 〜たら.'
+          vi: 'Hỏi bằng 〜ても、〜か.\n- Có: はい, rồi lặp lại 〜ても.\n- Không: いいえ, rồi dùng 〜たら (nếu ... thì): {高|たか}かったら、{買|か}いません (nếu đắt thì không mua).',
+          en: "Questions use 〜ても、〜か.\n- Yes: はい, then repeat 〜ても.\n- No: いいえ, then use 〜たら (if ...): {高|たか}かったら、{買|か}いません (if it's expensive, I won't buy it)."
         },
         examples: [
           {
@@ -819,8 +819,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         en: 'Subject of a subordinate clause takes が'
       },
       explanation: {
-        vi: 'Khi vế 〜たら, 〜ても, 〜とき có chủ ngữ riêng, khác với chủ ngữ của vế chính, thì chủ ngữ riêng đó dùng が, không dùng は. Vế 〜てから (bài 16), 〜{前|まえ}に (bài 18) và 〜と (bài 23) cũng vậy. Vế chính vẫn dùng は như bình thường.\nCòn khi một người làm cả hai việc thì người đó là chủ đề của cả câu và vẫn dùng は. Ví dụ: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (tôi đến ga, và cũng chính tôi gọi điện).',
-        en: 'When the 〜たら, 〜ても or 〜とき part has its own subject, different from the subject of the main part, that subject takes が, not は. The same is true of 〜てから (Lesson 16), 〜{前|まえ}に (Lesson 18) and 〜と (Lesson 23). The main part uses は as usual.\nWhen one person does both actions, that person is the topic of the whole sentence and still takes は. For example: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (I get to the station, and I am also the one who calls).'
+        vi: 'Khi câu có hai vế do hai người (hay vật) khác nhau làm, chủ ngữ của vế đứng trước, tức vế 〜たら, 〜ても, 〜とき, dùng が, không dùng は. Vế đứng sau là vế chính, vẫn dùng は như bình thường: {母|はは}が {忙|いそが}しい とき、{私|わたし}は {料|りょう}{理|り}を {作|つく}ります.\nKhi một người làm cả hai việc thì người đó là chủ đề của cả câu và vẫn dùng は: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (đến ga thì tôi sẽ gọi điện).\nLưu ý: vế [〜てから](n5-16: V1-てから、V2), [〜{前|まえ}に](n5-18: V / N の / time {前|まえ}に) và [〜と](n5-23: V (dictionary form) ＋ と) cũng theo cách này.',
+        en: "When a sentence has two parts done by two different people (or things), the subject of the first part, that is, the 〜たら, 〜ても or 〜とき part, takes が, not は. The second part is the main part and uses は as usual: {母|はは}が {忙|いそが}しい とき、{私|わたし}は {料|りょう}{理|り}を {作|つく}ります.\nWhen one person does both actions, that person is the topic of the whole sentence and still takes は: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (when I get to the station, I'll call).\nNote: [〜てから](n5-16: V1-てから、V2), [〜{前|まえ}に](n5-18: V / N の / time {前|まえ}に) and [〜と](n5-23: V (dictionary form) ＋ と) parts work the same way."
       },
       examples: [
         {
@@ -894,8 +894,8 @@ export const n5Lesson25: Lesson<Bilingual> = {
         en: 'Turning a verb into a noun'
       },
       explanation: {
-        vi: 'Thể thường + こと biến một cụm động từ thành danh từ, giống "việc ..." trong tiếng Việt, nên có thể gắn trợ từ và đứng ở chỗ của danh từ. Bạn đã gặp cách này ở 〜ことが できます và {趣|しゅ}{味|み}は 〜ことです (bài 18).',
-        en: 'Plain form + こと turns a verb phrase into a noun, like "-ing" in English ("practicing every day"), so it can take particles and go where a noun goes. You have already seen this in 〜ことが できます and {趣|しゅ}{味|み}は 〜ことです (Lesson 18).'
+        vi: 'Bạn đã gặp thể nguyên dạng + こと trong hai mẫu cố định: [〜ことが できます](n5-18: N が できます / V-ことが できます) và [{趣|しゅ}{味|み}は 〜ことです](n5-18: {私|わたし}の {趣|しゅ}{味|み}は N / V-こと です). Bài này đặt cụm "V + こと" (việc ...) lên đầu câu với は, rồi nói nhận xét về việc đó: khó, vất vả, quan trọng, tốt cho sức khỏe. Ví dụ khi kể chuyện học tiếng: {日|に}{本|ほん}{語|ご}で {話|はな}すことは {難|むずか}しいです (nói bằng tiếng Nhật thì khó).\nTrước こと là thể thường, nên ngoài thể nguyên dạng còn dùng được thể ない khi nhận xét việc không làm: {朝|あさ}ごはんを {食|た}べないことは {体|からだ}に よくないです (không ăn sáng thì không tốt cho sức khỏe).\nThể た + こと thì ở trình độ này chỉ gặp trong mẫu riêng [〜たことが あります](n5-19: V-た ことが あります). Khi nhận xét một việc bằng 〜ことは, dùng thể nguyên dạng hoặc thể ない.',
+        en: 'You have seen the dictionary form + こと in two set patterns: [〜ことが できます](n5-18: N が できます / V-ことが できます) and [{趣|しゅ}{味|み}は 〜ことです](n5-18: {私|わたし}の {趣|しゅ}{味|み}は N / V-こと です). This lesson puts the phrase "V + こと" (doing ...) at the start of the sentence with は, and then comments on it: hard, tiring, important, good for your health. For example, when talking about learning a language: {日|に}{本|ほん}{語|ご}で {話|はな}すことは {難|むずか}しいです (speaking in Japanese is hard).\nThe part before こと is in the plain form, so besides the dictionary form you can also use the ない form, to comment on not doing something: {朝|あさ}ごはんを {食|た}べないことは {体|からだ}に よくないです (not eating breakfast is bad for your health).\nAt this level, the た form + こと only appears in the separate pattern [〜たことが あります](n5-19: V-た ことが あります). To comment on an action with 〜ことは, use the dictionary form or the ない form.'
       },
 
       examples: [

@@ -58,6 +58,17 @@ export function auditSentenceWriting(
     const pattern = rubyPlain(point.pattern);
     const group = groupsByPattern.get(pattern);
 
+    // A reference point is only to look up or to recognize, so it has nothing to write.
+    if (point.reference) {
+      if (group) {
+        issues.push({
+          kind: 'extra-group',
+          detail: `${pattern} (reference)`
+        });
+      }
+      continue;
+    }
+
     if (!group) {
       issues.push({
         kind: 'missing-group',

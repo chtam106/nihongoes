@@ -38,6 +38,9 @@ export const routes = {
     },
     particles: '/practice/particles'
   },
+  guides: {
+    verbForms: '/guides/verb-forms'
+  },
   mockTest: MOCK_TEST_PATH,
   listening: LISTENING_PATH,
   n5: {

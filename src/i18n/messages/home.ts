@@ -63,6 +63,14 @@ export const home = {
     vi: 'Luyện tập',
     en: 'Practice'
   },
+  guidesSection: {
+    vi: 'Cẩm nang',
+    en: 'Guides'
+  },
+  verbFormsDescription: {
+    vi: 'Mười hai thể của động từ ở N5 và N4 trong một bảng, kèm cách chia.',
+    en: 'The twelve verb forms of N5 and N4 in one chart, and how to make each one.'
+  },
   verbTeDescription: {
     vi: 'Đổi động từ từ thể ます sang thể て.',
     en: 'Turn verbs from the ます form into the て form.'

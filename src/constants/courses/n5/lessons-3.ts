@@ -708,8 +708,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら còn dùng để giới thiệu người: こちらは 〜さんです (Đây là anh/chị ~).\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.',
-        en: 'These words point to places. ここ is near the speaker, そこ is near the listener, and あそこ is far from both. When two people are in the same spot, ここ is where they both are, そこ is a little way off, and あそこ is clearly far away. こちら/そちら/あちら are the polite forms and also point out directions. こちら is also used to introduce a person: こちらは 〜さんです (This is Mr. / Ms. ~).\nAll of these words follow the same pattern:\n- Things: これ, それ, あれ, どれ.\n- Before a noun: この, その, あの, どの.\n- Places: ここ, そこ, あそこ, どこ. When you are in a room and say "This is a classroom", use ここ, not これ.\n- Directions, and places in polite speech: こちら, そちら, あちら, どちら.'
+        vi: 'Các từ này chỉ nơi chốn: ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn.\nこちら, そちら, あちら chỉ phương hướng (phía này, phía đó, phía kia). Chúng cũng được dùng thay cho ここ, そこ, あそこ cho lịch sự, như khi nhân viên chỉ chỗ cho khách. こちら còn dùng để giới thiệu người: こちらは 〜さんです.\nCác nhóm từ này cùng một kiểu: こ gần người nói, そ gần người nghe, あ xa cả hai, ど để hỏi.\n- Đồ vật: これ, それ, あれ, どれ (cái nào).\n- Đứng trước danh từ: この, その, あの, どの (... nào).\n- Nơi chốn: ここ, そこ, あそこ, どこ (ở đâu). Nói về một chỗ thì dùng ここ, không dùng これ: ここは {教|きょう}{室|しつ}です.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら (phía nào, ở đâu).',
+        en: 'These words point to places: ここ is near the speaker, そこ is near the listener, and あそこ is far from both. When two people are in the same spot, ここ is where they both are, そこ is a little way off, and あそこ is clearly far away.\nこちら, そちら and あちら point out directions (this way, that way, that way over there). They are also used in place of ここ, そこ and あそこ to be polite, as when staff show a customer the way. こちら is also used to introduce a person: こちらは 〜さんです.\nThese groups of words all follow the same pattern: こ is near the speaker, そ is near the listener, あ is far from both, and ど asks.\n- Things: これ, それ, あれ, どれ (which one).\n- Before a noun: この, その, あの, どの (which ...).\n- Places: ここ, そこ, あそこ, どこ (where). To talk about a place, use ここ, not これ: ここは {教|きょう}{室|しつ}です.\n- Directions, and places in polite speech: こちら, そちら, あちら, どちら (which way, where).'
       },
       examples: [
         {
@@ -790,8 +790,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         en: 'Saying where N is'
       },
       explanation: {
-        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng đầu câu, theo sau là は. Nơi chốn đứng ngay trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{１階|いっかい} (tầng hầm 1).',
-        en: 'N は (place) です: N is at (place). The thing or person comes first, followed by は. The place comes right before です. This is how you answer the question どこですか. For floors, put a number before {階|かい}. Some floors change sound: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) and 10 (じゅっかい). See the Reference section of lesson 1 for how to read numbers. For basement floors, add {地|ち}{下|か} in front: {地|ち}{下|か}{１階|いっかい} (first basement floor).'
+        vi: 'Dùng để nói một vật, một người hay một nơi đang ở đâu: vật hoặc người đứng đầu câu, theo sau là は, nơi chốn đứng ngay trước です. Đây là cách trả lời câu hỏi どこですか.\nLưu ý: trong tòa nhà, nơi chốn thường là một tầng, nói bằng số + {階|かい} (tầng), như {２|に}{階|かい}. Đọc biến âm ở 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい), 10 (じゅっかい). Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{１階|いっかい} (tầng hầm 1).',
+        en: 'Use this to say where a thing, a person or a place is: the thing or person comes first, followed by は, and the place comes right before です. This is how you answer the question どこですか.\nNote: in a building, the place is often a floor, said with a number + {階|かい} (floor), as in {２|に}{階|かい}. The sound changes for 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) and 10 (じゅっかい). For basement floors, add {地|ち}{下|か} in front: {地|ち}{下|か}{１階|いっかい} (first basement floor).'
       },
       examples: [
         {
@@ -886,8 +886,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         en: 'Asking where'
       },
       explanation: {
-        vi: 'どこ hỏi vật, người hoặc địa điểm ở đâu. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên nước, trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん ({会|かい}{社|しゃ}は どちらですか). Câu ví dụ này thường dùng để hỏi tên công ty, không phải hỏi địa chỉ.',
-        en: "どこ asks where a thing, a person or a place is. どちら is more polite, and can ask about a direction or a location. To ask the name of a country, a school, a company or a similar organization, use どこ or どちら, not なん ({会|かい}{社|しゃ}は どちらですか). This example is usually a way to ask the name of someone's company, not its address."
+        vi: 'Dùng どこ (ở đâu) để hỏi một vật, một người hay một nơi ở đâu. どちら lịch sự hơn, hỏi được vị trí hoặc phương hướng.\nどこ và どちら còn dùng để hỏi nước, trường, công ty của một người, không dùng なん (gì). Vì vậy {会|かい}{社|しゃ}は どちらですか thường là hỏi tên công ty, không phải hỏi địa chỉ.',
+        en: "Use どこ (where) to ask where a thing, a person or a place is. どちら is more polite and can ask about a location or a direction.\nどこ and どちら are also used to ask about someone's country, school or company, not なん (what). So {会|かい}{社|しゃ}は どちらですか usually asks the name of the company, not its address."
       },
       examples: [],
       answers: {
@@ -999,8 +999,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         en: 'Where something is from (どこの)'
       },
       explanation: {
-        vi: 'Trong N1 の N2, khi N1 là nước hoặc công ty và N2 là sản phẩm, の cho biết đồ vật đó là hàng của nước nào hoặc hãng nào. どこの dùng để hỏi điều đó. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật). Khi danh từ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか.',
-        en: "In N1 の N2, when N1 is a country or a company and N2 is a product, の tells you which country or company the product comes from. Use どこの to ask about this. In the answer you can leave out N2: {日|に}{本|ほん}のです (it's a Japanese one). When the noun has already come at the start of the sentence, the question leaves out N2 too: この ワインは どこのですか."
+        vi: 'Dùng どこの trước tên món đồ để hỏi đó là hàng của nước nào hay hãng nào. Câu trả lời theo kiểu N1 の N2: N1 là tên nước hoặc tên công ty, N2 là món đồ.\nLưu ý:\n- Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです.\n- Khi món đồ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか (rượu vang này là của nước nào?).',
+        en: 'Put どこの before an item to ask which country or company it comes from. The answer follows the pattern N1 の N2: N1 is the country or the company, and N2 is the item.\nNote:\n- In the answer you can leave out N2: {日|に}{本|ほん}のです.\n- When the item has already come at the start of the sentence, the question leaves out N2 too: この ワインは どこのですか (where is this wine from?).'
       },
       examples: [],
       answers: {
@@ -1107,8 +1107,8 @@ export const n5Lesson3: Lesson<Bilingual> = {
         en: 'Polite prefix お'
       },
       explanation: {
-        vi: 'Thêm お trước từ liên quan đến người nghe hoặc người thứ ba để bày tỏ sự kính trọng, không dùng cho mình. Không phải danh từ nào cũng thêm được (không nói おかいしゃ), nên hãy học theo từng từ. Vài từ luôn có sẵn お dù nói về ai, như お{手|て}{洗|あら}い, お{土産|みやげ}.',
-        en: 'Add お before a word connected with the listener or a third person to show respect. Do not use it about yourself. You cannot add it to every noun (おかいしゃ is not said), so learn it word by word. A few words always have お, no matter who they are about, like お{手|て}{洗|あら}い and お{土産|みやげ}.'
+        vi: 'Đã học: [お](n5-2: お〜) đặt trước thứ của người nghe (お{名|な}{前|まえ}). Ở đây thêm: お cũng đặt trước thứ thuộc về một người mình cần kính trọng, như thầy cô hay khách, dù người đó không phải người nghe. お không dịch thành chữ nào, có khi ứng với chữ "quý" (お{名|な}{前|まえ} là "quý danh").\nLưu ý:\n- Không thêm お khi nói về thứ của mình.\n- Không phải danh từ nào cũng thêm được, nên học theo từng từ: không nói おかいしゃ.\n- Vài từ gần như lúc nào cũng có お, kể cả khi là thứ của mình: お{土産|みやげ} (quà), お{手|て}{洗|あら}い (nhà vệ sinh). Bỏ お đi thì nghe cộc.',
+        en: 'Earlier: [お](n5-2: お〜) goes before something that belongs to the listener (お{名|な}{前|まえ}). One more use: お also goes before something that belongs to a person you should respect, such as a teacher or a customer, even when that person is not the listener. お has no English word of its own.\nNote:\n- Do not add お when talking about your own things.\n- You cannot add it to every noun, so learn it word by word: おかいしゃ is not said.\n- A few words almost always have お, even for your own things: お{土産|みやげ} (souvenir), お{手|て}{洗|あら}い (restroom). Without お they sound blunt.'
       },
       examples: [],
       answers: {
