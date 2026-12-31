@@ -749,8 +749,8 @@ export const n5Lesson4: Lesson<Bilingual> = {
         en: 'Telling the time'
       },
       explanation: {
-        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({１分|いっぷん} いっぷん, {６分|ろっぷん} ろっぷん, {８分|はっぷん} はっぷん, {１０分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Số phút lớn hơn 10 đọc theo chữ số cuối: {１５|じゅうご}{分|ふん} じゅうごふん (như 5 phút). Số tròn chục đọc như 10 phút: {２０分|にじゅっぷん} にじゅっぷん, {３０分|さんじゅっぷん} さんじゅっぷん. Có ba mốc giờ đọc đặc biệt: {４時|よじ} よじ, {７時|しちじ} しちじ, {９時|くじ} くじ. Với phút thì 4, 7, 9 đọc khác với giờ: {４分|よんぷん} よんぷん, {７分|ななふん} ななふん, {９分|きゅうふん} きゅうふん. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {３|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {８|はち}{時|じ}.',
-        en: "Add {時|じ} (o'clock) and {分|ふん} (minutes) after the numbers. {分|ふん} is read ふん after 2, 5, 7, 9 and ぷん after 1, 3, 4, 6, 8, 10 ({１分|いっぷん} いっぷん, {６分|ろっぷん} ろっぷん, {８分|はっぷん} はっぷん, {１０分|じゅっぷん} じゅっぷん, also read じっぷん). Above 10 minutes, the last digit decides the reading: {１５|じゅうご}{分|ふん} じゅうごふん (like 5 minutes). Round tens are read like 10 minutes: {２０分|にじゅっぷん} にじゅっぷん, {３０分|さんじゅっぷん} さんじゅっぷん. Three hours have special readings: {４時|よじ} よじ, {７時|しちじ} しちじ, {９時|くじ} くじ. With minutes, 4, 7 and 9 are read differently from the hours: {４分|よんぷん} よんぷん, {７分|ななふん} ななふん, {９分|きゅうふん} きゅうふん. {午|ご}{前|ぜん} (a.m.) and {午|ご}{後|ご} (p.m.) come before the hour, not after it: {午|ご}{後|ご} {３|さん}{時|じ} (3 p.m.). {午|ご}{後|ご} runs from noon to midnight, so it covers the evening ({晩|ばん}) too: 8 in the evening is {午|ご}{後|ご} {８|はち}{時|じ}."
+        vi: 'Dùng để nói giờ: đọc số giờ rồi thêm {時|じ}, đọc số phút rồi thêm {分|ふん}. Muốn nói rõ sáng hay chiều thì đặt {午|ご}{前|ぜん} (sáng) hoặc {午|ご}{後|ご} (chiều, tối) trước giờ: {午|ご}{後|ご} {３|さん}{時|じ}.\nCách đọc:\n- Giờ: đọc số như thường, trừ ４ よじ, ７ しちじ, ９ くじ.\n- Phút từ 1 đến 10: １ いっぷん, ２ にふん, ３ さんぷん, ４ よんぷん, ５ ごふん, ６ ろっぷん, ７ ななふん, ８ はっぷん, ９ きゅうふん, １０ じゅっぷん (cũng đọc じっぷん).\n- Phút lớn hơn 10 đọc theo chữ số cuối: {１５|じゅうご}{分|ふん} じゅうごふん. Số tròn chục đọc như 10: {２０分|にじゅっぷん} にじゅっぷん, {３０分|さんじゅっぷん} さんじゅっぷん.\nLưu ý: {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối: 8 giờ tối là {午|ご}{後|ご} {８|はち}{時|じ}.',
+        en: 'Use this to tell the time: say the number of hours + {時|じ}, then the number of minutes + {分|ふん}. To make clear whether it is morning or afternoon, put {午|ご}{前|ぜん} (a.m.) or {午|ご}{後|ご} (p.m.) before the hour: {午|ご}{後|ご} {３|さん}{時|じ}.\nReadings:\n- Hours: read the number as usual, except ４ よじ, ７ しちじ, ９ くじ.\n- Minutes 1 to 10: １ いっぷん, ２ にふん, ３ さんぷん, ４ よんぷん, ５ ごふん, ６ ろっぷん, ７ ななふん, ８ はっぷん, ９ きゅうふん, １０ じゅっぷん (also read じっぷん).\n- Above 10 minutes, the last digit decides the reading: {１５|じゅうご}{分|ふん} じゅうごふん. Round tens are read like 10: {２０分|にじゅっぷん} にじゅっぷん, {３０分|さんじゅっぷん} さんじゅっぷん.\nNote: {午|ご}{後|ご} runs from noon to midnight, so it covers the evening too: 8 in the evening is {午|ご}{後|ご} {８|はち}{時|じ}.'
       },
 
       examples: [],
@@ -855,8 +855,8 @@ export const n5Lesson4: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). ます và ません dùng cho thói quen, sự thật chung hoặc việc sẽ làm. ました và ませんでした dùng cho việc đã qua, kể cả khi tiếng Việt không nói "đã". に sau giờ ({６|ろく}{時|じ}に) được giải thích ở mục bên dưới.',
-        en: 'The ます form is the polite form of a verb: ます (present/future), ません (negative), ました (past), ませんでした (past negative). ます and ません are used for habits, general facts and future actions, so the same form can mean "I study" or "I will study". ました and ませんでした are used for what is already past. The verb does not change with the person: "I", "you" and "she" all take the same form. The に after a time ({６|ろく}{時|じ}に) is explained in a point below.'
+        vi: 'Thể ます là dạng lịch sự của động từ. Đổi đuôi ます để nói việc đó có làm hay không, đã qua hay chưa:\n- ます: làm, sẽ làm.\n- ません: không làm.\n- ました: đã làm.\n- ませんでした: đã không làm.\nます và ません dùng cho thói quen, sự thật chung hoặc việc sẽ làm. ました và ませんでした dùng cho việc đã qua, kể cả khi tiếng Việt không nói "đã".',
+        en: 'The ます form is the polite form of a verb. Change the ending ます to say whether the action happens or not, and whether it is past:\n- ます: do, will do.\n- ません: do not do.\n- ました: did.\n- ませんでした: did not do.\nます and ません are used for habits, general facts and things you will do, so the same form can mean "I study" or "I will study". ました and ませんでした are used for what is already past.'
       },
       examples: [
         {
@@ -958,14 +958,14 @@ export const n5Lesson4: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi.',
-        en: 'Add か to make a yes/no question. The word order stays the same. Put a question word where the answer would go.'
+        vi: 'Dùng để hỏi ai đó có làm một việc hay không, hoặc làm việc đó lúc nào.\n- Hỏi có hay không: thêm か vào cuối câu, trật tự từ giữ nguyên, giống "có ... không?".\n- Hỏi bằng từ để hỏi: đặt từ để hỏi vào đúng chỗ của phần cần hỏi, cuối câu vẫn có か.\nVí dụ: {１２|じゅうに}{時|じ}に {寝|ね}ます → {何|なん}{時|じ}に {寝|ね}ますか.',
+        en: 'Use this to ask whether someone does something, or when they do it.\n- To ask yes or no: add か to the end of the sentence and keep the word order, like "Do you ...?".\n- To ask with a question word: put the question word right where the part you ask about would go, and still end with か.\nExample: {１２|じゅうに}{時|じ}に {寝|ね}ます → {何|なん}{時|じ}に {寝|ね}ますか.'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Câu hỏi có/không thì trả lời はい hoặc いいえ rồi nhắc lại động từ. Câu hỏi mấy giờ thì trả lời bằng giờ + に + động từ. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.',
-          en: 'Answer a yes/no question with はい or いいえ, then repeat the verb. Answer a "what time" question with the time + に + the verb. Do not answer a question that has a verb with そうです or ちがいます.'
+          vi: '- Câu hỏi có hay không: trả lời はい hoặc いいえ, rồi nhắc lại động từ: はい、{勉|べん}{強|きょう}しました hoặc いいえ、{勉|べん}{強|きょう}しませんでした.\n- Câu hỏi mấy giờ: trả lời bằng giờ + に + động từ.\nLưu ý: câu hỏi có động từ thì không trả lời bằng [そうです hay {違|ちが}います](n5-2: はい、そうです / いいえ、{違|ちが}います). Hai câu này chỉ dùng cho câu hỏi về danh từ.',
+          en: '- A yes/no question: answer はい or いいえ, then repeat the verb: はい、{勉|べん}{強|きょう}しました or いいえ、{勉|べん}{強|きょう}しませんでした.\n- A "what time" question: answer with the time + に + the verb.\nNote: do not answer a question that has a verb with [そうです or {違|ちが}います](n5-2: はい、そうです / いいえ、{違|ちが}います). These two are only for questions about a noun.'
         },
         examples: [
           {
@@ -1067,8 +1067,8 @@ export const n5Lesson4: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thêm に sau danh từ chỉ thời điểm ({６|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.',
-        en: 'Add に after a noun that names a point in time ({６|ろく}{時|じ}{半|はん}に {起|お}きます). Do NOT use に after {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. With days of the week and with {朝|あさ}, {昼|ひる}, {晩|ばん}, よる, you can use に or leave it out.'
+        vi: 'Muốn nói làm việc gì vào lúc nào thì thêm に ngay sau từ chỉ thời điểm, giống "lúc" trong tiếng Việt.\nLưu ý:\n- Không dùng に sau các từ chỉ thời gian tính so với hôm nay, bây giờ: {今日|きょう} (hôm nay), あした (ngày mai), あさって (ngày kia), きのう (hôm qua), おととい (hôm kia), けさ (sáng nay), {今|こん}{晩|ばん} (tối nay), {今|いま} (bây giờ). Ví dụ: けさ {６|ろく}{時|じ}に {起|お}きました: けさ không có に, còn {６|ろく}{時|じ} thì có.\n- Cũng không dùng に sau các từ có chữ "mỗi": {毎|まい}{朝|あさ} (mỗi sáng), {毎|まい}{晩|ばん} (mỗi tối), {毎|まい}{日|にち} (mỗi ngày).\n- Với thứ trong tuần và {朝|あさ} (buổi sáng), {昼|ひる} (buổi trưa), {晩|ばん} (buổi tối), よる (đêm) thì thêm hay bỏ に đều được.',
+        en: 'To say when you do something, add に right after the word for the point in time, like "at", "on" or "in" in English.\nNote:\n- Do not use に after time words that count from today or now: {今日|きょう} (today), あした (tomorrow), あさって (the day after tomorrow), きのう (yesterday), おととい (the day before yesterday), けさ (this morning), {今|こん}{晩|ばん} (tonight), {今|いま} (now). For example, in けさ {６|ろく}{時|じ}に {起|お}きました, けさ has no に but {６|ろく}{時|じ} does.\n- Do not use に after words with "every" either: {毎|まい}{朝|あさ} (every morning), {毎|まい}{晩|ばん} (every evening), {毎|まい}{日|にち} (every day).\n- With days of the week and with {朝|あさ} (morning), {昼|ひる} (noon), {晩|ばん} (evening), よる (night), you can use に or leave it out.'
       },
 
       examples: [
@@ -1136,8 +1136,8 @@ export const n5Lesson4: Lesson<Bilingual> = {
         en: 'From ~ to ~'
       },
       explanation: {
-        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました (bài 1) cũng là から này: "từ Mỹ".',
-        en: 'から marks the starting point and まで the end point, in time or place. They come after the noun, not before it. You can use one of them alone or both together. They can also come right before です to give opening hours or a period of time. The から in アメリカから {来|き}ました (lesson 1) is the same から: "from the US".'
+        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました cũng là から này: "từ Mỹ".',
+        en: 'から marks the starting point and まで the end point, in time or place. You can use one of them alone or both together. They can also come right before です to give opening hours or a period of time. The から in アメリカから {来|き}ました is the same から: "from the US".'
       },
       examples: [
         {

@@ -1,13 +1,14 @@
 'use client';
 
-import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { Box, Button, ButtonBase, Collapse, Link, Stack, Typography } from '@mui/material';
+import { Fragment, useEffect, useMemo, useState } from 'react';
+import { Box, Button, Collapse, Link, Stack, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { AppLink } from '@/components/app-link';
+import { useNewTabOnDesktop } from '@/components/app-link/use-new-tab.ts';
+import { dottedUnderlineSx } from '@/theme/dotted-underline.ts';
 import { CollapsibleSection } from '@/components/collapsible-section';
 import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
 import { GrammarFormTables } from '@/components/grammar-form-table';
-import { HintText } from '@/components/hint-text';
 import { RubyProse } from '@/components/ruby-prose';
 import type { VerbForm, VerbFormId, VerbFormsGuide } from '@/constants/guides/verb-forms.ts';
 import { routes } from '@/constants/routes.ts';
@@ -21,7 +22,7 @@ import {
   VerbGroupsIdentify
 } from '@/features/verb-practice/verb-guide.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import type { GrammarExample, GrammarFormTable, RubySegment } from '@/types/course.ts';
+import type { GrammarExample, RubySegment } from '@/types/course.ts';
 import { renderJapaneseText, renderRubyText } from '@/utils/japanese-text.tsx';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 
@@ -42,9 +43,6 @@ type VerbFormsGuideViewProps = {
   examples: Record<string, GrammarExample>;
   /** The grammar points that use each form, linked to their lessons. */
   patternLinks: Record<string, PatternLink[]>;
-  /** The verb table of the plain forms, from its lesson. */
-  plainTable: GrammarFormTable;
-  plainHref: string;
 };
 
 /** How many patterns a card shows before `Xem thêm`. */
@@ -71,14 +69,6 @@ const CELL_SX = {
 const ROW_SX = {
   borderBottom: 1,
   borderColor: 'divider'
-} as const;
-
-/** Shown from `md` only: a phone has room for the forms alone. */
-const WIDE_CELL_SX = {
-  display: {
-    xs: 'none',
-    md: 'table-cell'
-  }
 } as const;
 
 const JA_FORM_SX = {
@@ -130,111 +120,46 @@ type LessonLinkProps = {
 
 function LessonLink({ href, lesson }: LessonLinkProps) {
   const { t } = useTranslation();
+  const newTab = useNewTabOnDesktop();
 
   return (
     <Link
       component={AppLink}
       to={href}
+      {...newTab(href)}
       color="primary"
-      underline="hover"
-      sx={{ whiteSpace: 'nowrap' }}
+      underline="none"
+      sx={[dottedUnderlineSx, { whiteSpace: 'nowrap' }]}
     >
       {t('course.lessonLabel', { number: lesson })}
     </Link>
   );
 }
 
-/** The cover of a chart cell: one size for every cell, whatever form is under it. */
-const COVER_WIDTH = 56;
-const COVER_HEIGHT = 36;
-
-type AnswerCellProps = {
-  /** Drawn as `?` until it is clicked. */
-  hidden: boolean;
-  /** Shows a covered form, covers a shown one. */
-  onToggle: () => void;
-  children: ReactNode;
-};
-
 /**
- * A cell of the chart, covered until it is clicked so a learner can test oneself; a click on the
- * shown form covers it again (per the user's choice). The form under the cover still takes its
- * place, so nothing moves when it shows, but the cover itself is the same box in every cell (per
- * the user's choice): its size must not give the length of the form away. It sits on the line of
- * the text, so the covers of a row line up with or without furigana.
+ * The column of form names takes only the width of its content (per the user's choice): one line
+ * per name and gloss on a computer, the gloss breaking between words on a phone.
  */
-function AnswerCell({ hidden, onToggle, children }: AnswerCellProps) {
-  const { t } = useTranslation();
+const NAME_CELL_SX = {
+  width: '1%',
+  whiteSpace: {
+    xs: 'normal',
+    md: 'nowrap'
+  }
+} as const;
 
-  return (
-    <Box
-      sx={{
-        position: 'relative',
-        display: 'inline-block',
-        minWidth: COVER_WIDTH
-      }}
-    >
-      <ButtonBase
-        component="span"
-        onClick={onToggle}
-        title={t('exercise.hideAnswer')}
-        sx={{
-          // Not `inline-flex`, which would lift the form off the line of its row.
-          display: 'inline-block',
-          verticalAlign: 'baseline',
-          visibility: hidden ? 'hidden' : 'visible',
-          borderRadius: 1,
-          textAlign: 'left',
-          '@media (hover: hover)': {
-            '&:hover': { bgcolor: 'action.hover' }
-          }
-        }}
-      >
-        {children}
-      </ButtonBase>
-      {hidden && (
-        <ButtonBase
-          onClick={onToggle}
-          aria-label={t('exercise.showAnswer')}
-          sx={{
-            position: 'absolute',
-            left: 0,
-            bottom: -6,
-            width: COVER_WIDTH,
-            height: COVER_HEIGHT,
-            borderRadius: 1,
-            bgcolor: 'action.hover',
-            color: 'text.secondary',
-            fontSize: '1rem',
-            fontWeight: 600,
-            // A finger gets more room than the box shows.
-            '&::after': {
-              content: '""',
-              position: 'absolute',
-              inset: '-6px -4px'
-            }
-          }}
-        >
-          ?
-        </ButtonBase>
-      )}
-    </Box>
-  );
-}
-
-type FormsChartProps = Pick<VerbFormsGuideViewProps, 'guide' | 'lessonHrefs'> & {
+type FormsChartProps = Pick<VerbFormsGuideViewProps, 'guide'> & {
   /** Opens the card of a form before its link jumps there. */
   onOpenForm: (id: VerbFormId) => void;
 };
 
 /**
- * Every form of the three sample verbs, one row a form, with the changed endings marked. The
- * forms start covered and show one by one on a click (per the user's choice); the ます row, which
- * the others are made from, is always shown.
+ * Every form of the three sample verbs, one row a form, with the changed endings marked, all
+ * shown at once (per the user's choice, 31/12/2026: the covers that showed one form a click and
+ * the column of lessons were removed).
  */
-function FormsChart({ guide, lessonHrefs, onOpenForm }: FormsChartProps) {
+function FormsChart({ guide, onOpenForm }: FormsChartProps) {
   const { t } = useTranslation();
-  const [revealed, setRevealed] = useState<string[]>([]);
   const [masu] = guide.forms;
   const groupTitles = [
     t('verbPractice.guideGroup1Title'),
@@ -255,7 +180,7 @@ function FormsChart({ guide, lessonHrefs, onOpenForm }: FormsChartProps) {
         >
           <Box component="thead">
             <Box component="tr" sx={ROW_SX}>
-              <Box component="th" scope="col" sx={CELL_SX}>
+              <Box component="th" scope="col" sx={[CELL_SX, NAME_CELL_SX]}>
                 <Typography variant="body1" component="span" sx={SECONDARY_SX}>
                   {t('guides.verbForms.formColumn')}
                 </Typography>
@@ -291,21 +216,12 @@ function FormsChart({ guide, lessonHrefs, onOpenForm }: FormsChartProps) {
                   </Typography>
                 </Box>
               ))}
-              <Box component="th" scope="col" sx={[CELL_SX, WIDE_CELL_SX]}>
-                <Typography
-                  variant="body1"
-                  component="span"
-                  sx={[SECONDARY_SX, { whiteSpace: 'nowrap' }]}
-                >
-                  {t('guides.verbForms.lessonColumn')}
-                </Typography>
-              </Box>
             </Box>
           </Box>
           <Box component="tbody">
             {guide.forms.map((form) => (
               <Box component="tr" key={form.id} sx={ROW_SX}>
-                <Box component="th" scope="row" sx={[CELL_SX, { p: 0 }]}>
+                <Box component="th" scope="row" sx={[CELL_SX, NAME_CELL_SX, { p: 0 }]}>
                   <Link
                     href={`#${form.id}`}
                     onClick={() => onOpenForm(form.id)}
@@ -320,44 +236,21 @@ function FormsChart({ guide, lessonHrefs, onOpenForm }: FormsChartProps) {
                       color: 'text.primary'
                     }}
                   >
-                    <Box
-                      component="span"
-                      sx={{
-                        display: 'block',
-                        textDecoration: 'underline',
-                        textUnderlineOffset: '3px'
-                      }}
-                    >
-                      <RubyProse text={form.short} />
+                    <Box component="span" sx={{ display: 'block' }}>
+                      <Box component="span" sx={dottedUnderlineSx}>
+                        <RubyProse text={form.short} />
+                      </Box>
                     </Box>
                     <Box component="span" sx={[SECONDARY_SX, { display: 'block' }]}>
                       {form.gloss}
                     </Box>
                   </Link>
                 </Box>
-                {columns.map((column) => {
-                  const key = `${form.id}-${column}`;
-
-                  return (
-                    <Box component="td" key={column} sx={CELL_SX}>
-                      <AnswerCell
-                        hidden={form.id !== masu.id && !revealed.includes(key)}
-                        onToggle={() =>
-                          setRevealed((previous) =>
-                            previous.includes(key)
-                              ? previous.filter((item) => item !== key)
-                              : [...previous, key]
-                          )
-                        }
-                      >
-                        <ChangedForm form={form.forms[column]} base={masu.forms[column]} />
-                      </AnswerCell>
-                    </Box>
-                  );
-                })}
-                <Box component="td" sx={[CELL_SX, WIDE_CELL_SX]}>
-                  <LessonLink href={lessonHrefs[form.id]} lesson={form.lesson} />
-                </Box>
+                {columns.map((column) => (
+                  <Box component="td" key={column} sx={CELL_SX}>
+                    <ChangedForm form={form.forms[column]} base={masu.forms[column]} />
+                  </Box>
+                ))}
               </Box>
             ))}
           </Box>
@@ -827,7 +720,8 @@ function PracticeFormRules({ form, masu, mode }: PracticeFormRulesProps) {
           component={AppLink}
           to={routes.practice.verbs[mode]}
           color="primary"
-          underline="hover"
+          underline="none"
+          sx={dottedUnderlineSx}
         >
           <RubyProse text={t(PRACTICE_TITLE_KEY[mode])} /> →
         </Link>
@@ -844,6 +738,7 @@ type PatternListProps = {
 function PatternList({ patterns }: PatternListProps) {
   const { t } = useTranslation();
   const [showAll, setShowAll] = useState(false);
+  const newTab = useNewTabOnDesktop();
   // One pattern more is shown with the others: a button for a single line saves nothing.
   const shown = patterns.length - PATTERNS_SHOWN > 1 ? PATTERNS_SHOWN : patterns.length;
   const more = patterns.length - shown;
@@ -852,29 +747,23 @@ function PatternList({ patterns }: PatternListProps) {
       <Box
         component="li"
         key={pattern.href}
-        sx={{
-          display: 'flex',
-          flexWrap: 'wrap',
-          alignItems: 'baseline',
-          columnGap: 1.5,
-          pb: 0.75
-        }}
+        // One run of text: a long meaning goes on after the pattern and wraps under it, instead
+        // of the whole meaning dropping to a line of its own (per the user's choice).
+        sx={{ pb: 0.75 }}
       >
         <Link
           component={AppLink}
           to={pattern.href}
+          {...newTab(pattern.href)}
           color="primary"
-          underline="hover"
+          underline="none"
           lang="ja"
-          sx={{ fontWeight: 600 }}
+          sx={dottedUnderlineSx}
         >
           {renderJapaneseText(pattern.label, pattern.ruby, { keepSpaces: true })}
-        </Link>
+        </Link>{' '}
         <Typography component="span" variant="body1" sx={SECONDARY_SX}>
-          <RubyProse text={pattern.meaning} />{' '}
-          <Box component="span" sx={{ whiteSpace: 'nowrap' }}>
-            ({t('course.lessonLabel', { number: pattern.lesson })})
-          </Box>
+          <RubyProse text={pattern.meaning} />
         </Typography>
       </Box>
     ));
@@ -1016,6 +905,7 @@ function FormCard({
               {!form.practice && !isBase && (
                 <GroupRows form={form} masu={base} formulas={form.formulas ?? {}} />
               )}
+              {form.tables && <GrammarFormTables tables={form.tables} />}
             </Stack>
           </Box>
 
@@ -1042,9 +932,7 @@ export function VerbFormsGuideView({
   guide: written,
   lessonHrefs,
   examples,
-  patternLinks,
-  plainTable,
-  plainHref
+  patternLinks
 }: VerbFormsGuideViewProps) {
   const { t } = useTranslation();
   const [openForms, setOpenForms] = useState<VerbFormId[]>([]);
@@ -1112,12 +1000,7 @@ export function VerbFormsGuideView({
         <Typography variant="body1" sx={[SECONDARY_SX, { mb: 1 }]}>
           {guide.chart.legend}
         </Typography>
-        <HintText sx={{ mb: 1 }}>{t('guides.verbForms.chartHint')}</HintText>
-        <FormsChart
-          guide={guide}
-          lessonHrefs={lessonHrefs}
-          onOpenForm={(id) => setFormOpen(id, true)}
-        />
+        <FormsChart guide={guide} onOpenForm={(id) => setFormOpen(id, true)} />
         <Box sx={{ mt: 2 }}>
           <TextList items={guide.chart.notes} />
         </Box>
@@ -1156,12 +1039,7 @@ export function VerbFormsGuideView({
       </GuideSection>
 
       <GuideSection id="plain" title={guide.plain.title} intro={guide.plain.intro}>
-        <GrammarFormTables tables={[plainTable]} />
-        <Typography variant="body1" sx={{ mt: 2 }}>
-          <Link component={AppLink} to={plainHref} color="primary" underline="hover">
-            {guide.plain.more} ({t('course.lessonLabel', { number: guide.plain.lesson })}) →
-          </Link>
-        </Typography>
+        <GrammarFormTables tables={guide.plain.tables} />
       </GuideSection>
     </GuidePage>
   );

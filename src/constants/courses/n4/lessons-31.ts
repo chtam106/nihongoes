@@ -426,143 +426,9 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể ý định là dạng thân mật của V-ましょう (bài 6), dùng để rủ bạn bè, người nhà cùng làm việc gì. Cách chia xem bảng bên dưới.\nThêm か ở cuối thì thành dạng thân mật của V-ましょうか, dùng để đề nghị làm giúp người nghe (bài 14) hoặc rủ cùng làm (bài 22). Câu hỏi thân mật thường không có か (bài 20), nhưng ở đây phải giữ か, vì bỏ か thì không còn là câu hỏi.',
-        en: 'The volitional form is the casual form of V-ましょう (Lesson 6). Use it to suggest doing something together to friends or family. See the table below for how to make it.\nAdd か at the end and it becomes the casual form of V-ましょうか, used to offer to do something for the listener (Lesson 14) or to suggest doing something together (Lesson 22). Casual questions usually have no か (Lesson 20), but here you must keep it, because without か it is no longer a question.'
+        vi: 'Thể ý định là dạng thân mật của [V-ましょう](n5-6: V ましょう), dùng để rủ bạn bè, người nhà cùng làm, giống "... thôi". [Xem cách chia thể ý định ở đây](/guides/verb-forms#volitional).\nThêm か ở cuối thì thành dạng thân mật của V-ましょうか: [đề nghị làm giúp người nghe](n5-14: V-ましょうか) hoặc [rủ cùng làm](n5-22: V-ましょうか (together)).\nLưu ý: [câu hỏi thân mật](n5-20: Plain form ＋ ？ (casual question)) thường bỏ か, nhưng ở đây phải giữ か, vì bỏ か thì không còn là câu hỏi.',
+        en: 'The volitional form is the casual form of [V-ましょう](n5-6: V ましょう). Use it with friends or family to suggest doing something together, like "let\'s ...". [See how to make the volitional form here](/guides/verb-forms#volitional).\nAdd か at the end and it becomes the casual form of V-ましょうか: [offering to do something for the listener](n5-14: V-ましょうか) or [suggesting doing something together](n5-22: V-ましょうか (together)).\nNote: [casual questions](n5-20: Plain form ＋ ？ (casual question)) usually drop か, but here you must keep it, because without か it is no longer a question.'
       },
-      formTables: [
-        {
-          title: {
-            vi: 'Nhóm I',
-            en: 'Group 1'
-          },
-          summary: {
-            vi: 'Đổi âm trước ます từ hàng い sang hàng お, bỏ ます rồi thêm う.',
-            en: 'Change the sound before ます from the い row to the お row, drop ます and add う.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'かいます (mua)',
-                en: 'かいます (buy)'
-              },
-              polite: { ja: '{買|か}いましょう' },
-              plain: { ja: '{買|か}おう' }
-            },
-            {
-              label: {
-                vi: 'かきます',
-                en: 'かきます'
-              },
-              polite: { ja: '{書|か}きましょう' },
-              plain: { ja: '{書|か}こう' }
-            },
-            {
-              label: {
-                vi: 'およぎます',
-                en: 'およぎます'
-              },
-              polite: { ja: '{泳|およ}ぎましょう' },
-              plain: { ja: '{泳|およ}ごう' }
-            },
-            {
-              label: {
-                vi: 'はなします',
-                en: 'はなします'
-              },
-              polite: { ja: '{話|はな}しましょう' },
-              plain: { ja: '{話|はな}そう' }
-            },
-            {
-              label: {
-                vi: 'まちます',
-                en: 'まちます'
-              },
-              polite: { ja: '{待|ま}ちましょう' },
-              plain: { ja: '{待|ま}とう' }
-            },
-            {
-              label: {
-                vi: 'あそびます',
-                en: 'あそびます'
-              },
-              polite: { ja: '{遊|あそ}びましょう' },
-              plain: { ja: '{遊|あそ}ぼう' }
-            },
-            {
-              label: {
-                vi: 'よみます',
-                en: 'よみます'
-              },
-              polite: { ja: '{読|よ}みましょう' },
-              plain: { ja: '{読|よ}もう' }
-            },
-            {
-              label: {
-                vi: 'かえります',
-                en: 'かえります'
-              },
-              polite: { ja: '{帰|かえ}りましょう' },
-              plain: { ja: '{帰|かえ}ろう' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm II',
-            en: 'Group 2'
-          },
-          summary: {
-            vi: 'Bỏ ます, thêm よう.',
-            en: 'Drop ます and add よう.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'たべます',
-                en: 'たべます'
-              },
-              polite: { ja: '{食|た}べましょう' },
-              plain: { ja: '{食|た}べよう' }
-            },
-            {
-              label: {
-                vi: 'みます',
-                en: 'みます'
-              },
-              polite: { ja: '{見|み}ましょう' },
-              plain: { ja: '{見|み}よう' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm III',
-            en: 'Group 3'
-          },
-          summary: {
-            vi: 'Học thuộc.',
-            en: 'Learn these by heart.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'きます',
-                en: 'きます'
-              },
-              polite: { ja: '{来|き}ましょう' },
-              plain: { ja: '{来|こ}よう' }
-            },
-            {
-              label: {
-                vi: 'します',
-                en: 'します'
-              },
-              polite: { ja: 'しましょう' },
-              plain: { ja: 'しよう' }
-            }
-          ]
-        }
-      ],
       examples: [
         {
           ja: 'もう{遅|おそ}いから、{帰|かえ}ろう。',
@@ -917,8 +783,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'Not yet done'
       },
       explanation: {
-        vi: 'まだ + V-て いません: đến bây giờ việc đó vẫn chưa xảy ra hoặc chưa làm xong. まだ đi với câu khẳng định thì nghĩa là "vẫn còn" (bài 30), đi với phủ định thì nghĩa là "vẫn chưa".',
-        en: 'まだ + V-て いません: something has not happened or has not been done up to now. With an affirmative sentence まだ means "still" (Lesson 30), and with a negative it means "not yet".'
+        vi: 'まだ + V-て いません: đến bây giờ việc đó vẫn chưa xảy ra hoặc chưa làm xong. まだ đi với câu khẳng định thì nghĩa là ["vẫn còn"](n4-30: まだ ＋ affirmative), đi với phủ định thì nghĩa là "vẫn chưa".',
+        en: 'まだ + V-て いません: something has not happened or has not been done up to now. With an affirmative sentence まだ means ["still"](n4-30: まだ ＋ affirmative), and with a negative it means "not yet".'
       },
       examples: [
         {
@@ -931,8 +797,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Trả lời "chưa" cho câu hỏi もう V-ましたか (bài 7) bằng まだ V-て いません, hoặc nói ngắn là いいえ、まだです. Không trả lời bằng {書|か}きませんでした: câu đó nghĩa là "đã không viết", không có ý "chưa".',
-          en: 'To answer "not yet" to もう V-ましたか (Lesson 7), use まだ V-て いません, or just say いいえ、まだです. Do not answer with {書|か}きませんでした: it means "I didn\'t write it", without the idea of "yet".'
+          vi: 'Trả lời "chưa" cho câu hỏi [もう V-ましたか](n5-7: もう V ました) bằng まだ V-て いません, hoặc nói ngắn là いいえ、まだです. Không trả lời bằng {書|か}きませんでした: câu đó nghĩa là "đã không viết", không có ý "chưa".',
+          en: 'To answer "not yet" to [もう V-ましたか](n5-7: もう V ました), use まだ V-て いません, or just say いいえ、まだです. Do not answer with {書|か}きませんでした: it means "I didn\'t write it", without the idea of "yet".'
         },
         examples: [
           {
@@ -1006,8 +872,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Một số động từ bỏ ます thì thành danh từ: {行|い}きます → {行|い}き (lượt đi), {帰|かえ}ります → {帰|かえ}り (lượt về), {休|やす}みます → {休|やす}み (ngày nghỉ), {終|お}わります → {終|お}わり (phần cuối), {答|こた}えます → {答|こた}え (câu trả lời), {申|もう}し{込|こ}みます → {申|もう}し{込|こ}み (việc đăng ký), {遊|あそ}びます → {遊|あそ}び (trò chơi, việc đi chơi), {楽|たの}しみます (tận hưởng) → {楽|たの}しみ (niềm vui, điều mong chờ).\nDùng như danh từ thường, đứng trước danh từ khác thì thêm の. Không phải động từ nào cũng làm được vậy, nên hãy học từng từ.',
-        en: 'Some verbs become nouns when you drop ます: {行|い}きます → {行|い}き (the way there), {帰|かえ}ります → {帰|かえ}り (the way back), {休|やす}みます → {休|やす}み (day off), {終|お}わります → {終|お}わり (end), {答|こた}えます → {答|こた}え (answer), {申|もう}し{込|こ}みます → {申|もう}し{込|こ}み (application, sign-up), {遊|あそ}びます → {遊|あそ}び (play, game), {楽|たの}しみます (to enjoy) → {楽|たの}しみ (pleasure, something to look forward to).\nUse them like ordinary nouns, and add の before another noun. Not every verb can do this, so learn them one by one.'
+        vi: 'Một số động từ bỏ ます thì thành danh từ ({行|い}きます → {行|い}き), dùng để gọi tên chính việc đó: {行|い}き (lượt đi), {帰|かえ}り (lượt về), {休|やす}み (ngày nghỉ), {終|お}わり (phần cuối), {答|こた}え (câu trả lời), {申|もう}し{込|こ}み (việc đăng ký), {遊|あそ}び (trò chơi, việc đi chơi), {楽|たの}しみ (niềm vui, điều mong chờ).\nDùng như mọi danh từ: đi với は, が, を, ... và thêm の khi đứng trước danh từ khác ({帰|かえ}りの {新|しん}{幹|かん}{線|せん}).\nLưu ý: không phải động từ nào cũng làm được vậy, nên hãy học từng từ.',
+        en: 'Some verbs become nouns when you drop ます ({行|い}きます → {行|い}き), and the noun names the action itself: {行|い}き (the way there), {帰|かえ}り (the way back), {休|やす}み (day off), {終|お}わり (end), {答|こた}え (answer), {申|もう}し{込|こ}み (application, sign-up), {遊|あそ}び (game, going out for fun), {楽|たの}しみ (pleasure, something to look forward to).\nUse them like any noun: with は, が, を, ..., and add の before another noun ({帰|かえ}りの {新|しん}{幹|かん}{線|せん}).\nNote: not every verb can do this, so learn them one by one.'
       },
       examples: [
         {

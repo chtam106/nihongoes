@@ -655,8 +655,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: "Should, shouldn't"
       },
       explanation: {
-        vi: 'Dùng để khuyên hoặc nhắc người nghe:\n- Nên làm: thể た + ほうが いいです. Động từ ở thể た nhưng không nói chuyện quá khứ.\n- Không nên làm: thể ない + ほうが いいです.\nMẫu này nghe khá mạnh, có ý "không làm vậy thì sẽ không tốt". Muốn gợi ý nhẹ nhàng hơn thì dùng 〜たら いいです (bài 26).',
-        en: 'Used to advise or warn the listener:\n- Should do: た form + ほうが いいです. The verb is in the た form, but it does not talk about the past.\n- Should not do: ない form + ほうが いいです.\nThis pattern sounds fairly strong, like "you had better": it hints that something bad may happen otherwise. For a softer suggestion, use 〜たら いいです (Lesson 26).'
+        vi: 'Dùng để khuyên hoặc nhắc người nghe:\n- Nên làm: thể た + ほうが いいです. Động từ ở thể た nhưng không nói chuyện quá khứ.\n- Không nên làm: thể ない + ほうが いいです.\nMẫu này nghe khá mạnh, có ý "không làm vậy thì sẽ không tốt". Muốn gợi ý nhẹ nhàng hơn thì dùng [〜たら いいです](n4-26: Question word ＋ V-たら いいですか).',
+        en: 'Used to advise or warn the listener:\n- Should do: た form + ほうが いいです. The verb is in the た form, but it does not talk about the past.\n- Should not do: ない form + ほうが いいです.\nThis pattern sounds fairly strong, like "you had better": it hints that things will not be good otherwise. For a softer suggestion, use [〜たら いいです](n4-26: Question word ＋ V-たら いいですか).'
       },
       examples: [
         {
@@ -740,8 +740,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Guessing: probably ~'
       },
       explanation: {
-        vi: 'Ở bài 21, でしょう lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này. Không dùng でしょう cho việc do chính mình quyết định. Muốn nói "Chắc tối nay tôi ở nhà" thì dùng と {思|おも}います (bài 21): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
-        en: 'In Lesson 21, でしょう had a rising tone to ask for confirmation and a falling tone to make a guess. This lesson looks at the second use more closely: the speaker thinks something is probably true or will probably happen, but does not state it as a fact. Weather forecasts often use this pattern. Do not use でしょう for something you decide yourself. To say "I will probably be at home tonight", use と {思|おも}います (Lesson 21): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Verbs, い-adjectives: plain form ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nIt often goes with たぶん (probably) or きっと (surely).'
+        vi: 'Bạn đã học [でしょう](n5-21: Plain form ＋ でしょう): lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này. Không dùng でしょう cho việc do chính mình quyết định. Muốn nói "Chắc tối nay tôi ở nhà" thì dùng [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
+        en: 'You have learned [でしょう](n5-21: Plain form ＋ でしょう): with a rising tone it asks for confirmation, and with a falling tone it makes a guess. Here we look at the second use more closely: the speaker thinks something is probably true or will probably happen, but does not state it as a fact. Weather forecasts often use this pattern. Do not use でしょう for something you decide yourself. To say "I will probably be at home tonight", use [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Verbs, い-adjectives: plain form ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nIt often goes with たぶん (probably) or きっと (surely).'
       },
       examples: [
         {
@@ -875,7 +875,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-ます ＋ ましょう',
+      pattern: 'V-ましょう',
       flashcardSentences: [
         {
           ja: 'じゃ、{私|わたし}が{調|しら}べましょう。',
@@ -922,8 +922,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: "I'll do it for you"
       },
       explanation: {
-        vi: 'Ở bài 6, V-ましょう dùng để rủ hoặc nhận lời cùng làm. Ở đây người nói tự nhận làm việc gì đó giúp người nghe: "để tôi ... cho". Khác với V-ましょうか (bài 14), mẫu này không hỏi ý người nghe nên nghe dứt khoát hơn. Muốn nói rõ người làm là mình thì thêm {私|わたし}が.',
-        en: 'In Lesson 6, V-ましょう was used to suggest doing something together or to accept such a suggestion. Here the speaker offers to do something for the listener: "I\'ll ... for you". Unlike V-ましょうか (Lesson 14), it does not ask whether the listener wants it, so it sounds more decided. To make it clear that you are the one who will do it, add {私|わたし}が.'
+        vi: 'Dùng khi tự nhận làm một việc giúp người nghe, giống "để tôi ... cho". Bạn đã học [V-ましょう](n5-6: V ましょう) để rủ hoặc nhận lời cùng làm, còn ở đây chỉ một mình người nói làm. Muốn nói rõ người làm là mình thì thêm {私|わたし}が.\nLưu ý: khác với [V-ましょうか](n5-14: V-ましょうか), mẫu này không hỏi ý người nghe nên nghe dứt khoát hơn.',
+        en: 'Use this to offer to do something for the listener: "I\'ll ... for you". You have learned [V-ましょう](n5-6: V ましょう) for suggesting doing something together or accepting such a suggestion, but here only the speaker does it. To make it clear that you are the one doing it, add {私|わたし}が.\nNote: unlike [V-ましょうか](n5-14: V-ましょうか), this pattern does not ask what the listener wants, so it sounds more decided.'
       },
       examples: [
         {
@@ -1093,8 +1093,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Something ~'
       },
       explanation: {
-        vi: 'Khi thêm tính từ cho {何|なに}か (bài 13), tính từ đứng sau {何|なに}か và phải có danh từ đi kèm:\n- {何|なに}か 〜こと: chuyện gì đó ...\n- {何|なに}か 〜もの: thứ gì đó ...\n- どこか 〜ところ: chỗ nào đó ...\n- だれか 〜{人|ひと}: ai đó ...\n- いつか 〜とき: lúc nào đó ...\nTính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと). Không nói {心|しん}{配|ぱい}な {何|なに}か.',
-        en: 'To add an adjective to {何|なに}か (Lesson 13), put it after {何|なに}か, and follow it with a noun:\n- {何|なに}か 〜こと: something ... (an event, a matter)\n- {何|なに}か 〜もの: something ... (an object, food, ...)\n- どこか 〜ところ: somewhere ...\n- だれか 〜{人|ひと}: someone ...\n- いつか 〜とき: sometime when ...\nな-adjectives keep な ({何|なに}か {心|しん}{配|ぱい}な こと). Do not say {心|しん}{配|ぱい}な {何|なに}か.'
+        vi: 'Dùng khi chưa biết rõ đó là gì, ở đâu, là ai, nhưng muốn nói nó như thế nào. Tính từ đứng sau [{何|なに}か](n5-13: どこか / {何|なに}か) và phải có danh từ đi kèm:\n- {何|なに}か 〜こと: chuyện gì đó ...\n- {何|なに}か 〜もの: thứ gì đó ...\n- どこか 〜ところ: chỗ nào đó ...\n- だれか 〜{人|ひと}: ai đó ...\n- いつか 〜とき: lúc nào đó ...\nLưu ý: tính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと), không nói {心|しん}{配|ぱい}な {何|なに}か.',
+        en: "Use this when you don't know exactly what, where or who something is, but want to say what it is like. The adjective goes after [{何|なに}か](n5-13: どこか / {何|なに}か), and a noun must follow it:\n- {何|なに}か 〜こと: something ... (a matter, an event)\n- {何|なに}か 〜もの: something ... (an object)\n- どこか 〜ところ: somewhere ...\n- だれか 〜{人|ひと}: someone ...\n- いつか 〜とき: sometime ...\nNote: な-adjectives keep な ({何|なに}か {心|しん}{配|ぱい}な こと). Do not say {心|しん}{配|ぱい}な {何|なに}か."
       },
       examples: [
         {

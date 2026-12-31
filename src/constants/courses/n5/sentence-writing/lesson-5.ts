@@ -102,6 +102,25 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
+      pattern: 'Time words',
+      items: [
+        {
+          prompt: {
+            vi: 'Thứ sáu tuần sau tôi về nước.',
+            en: 'I am going back to my country on Friday next week.'
+          },
+          ja: '{来|らい}{週|しゅう}の{金|きん}{曜|よう}{日|び}に{国|くに}へ{帰|かえ}ります。'
+        },
+        {
+          prompt: {
+            vi: 'Tháng trước tôi đi Tokyo.',
+            en: 'I went to Tokyo last month.'
+          },
+          ja: '{先|せん}{月|げつ}{東|とう}{京|きょう}へ{行|い}きました。'
+        }
+      ]
+    },
+    {
       pattern: '〜 よ',
       items: [
         {

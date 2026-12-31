@@ -877,8 +877,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Destination (へ)'
       },
       explanation: {
-        vi: 'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về). Đi tới một nơi khác thì dùng {行|い}きます, đến nơi mình đang ở thì dùng {来|き}ます. {日|に}{本|ほん}へ {来|き}ました là câu của người đang ở Nhật. きました trong アメリカから きました (bài 1) là quá khứ của {来|き}ます.',
-        en: 'With verbs of movement, へ shows where someone is heading. It is read "e", not "he". Common verbs: {行|い}きます (to go), {来|き}ます (to come), {帰|かえ}ります (to go back). Use {行|い}きます for going to another place and {来|き}ます for coming to the place where you are now. {日|に}{本|ほん}へ {来|き}ました is said by someone who is in Japan. The きました in アメリカから きました (lesson 1) is the past of {来|き}ます.'
+        vi: 'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về). Đi tới một nơi khác thì dùng {行|い}きます, đến nơi mình đang ở thì dùng {来|き}ます. {日|に}{本|ほん}へ {来|き}ました là câu của người đang ở Nhật. きました trong アメリカから きました là quá khứ của {来|き}ます.',
+        en: 'With verbs of movement, へ shows where someone is heading. It is read "e", not "he". Common verbs: {行|い}きます (to go), {来|き}ます (to come), {帰|かえ}ります (to go back). Use {行|い}きます for going to another place and {来|き}ます for coming to the place where you are now. {日|に}{本|ほん}へ {来|き}ました is said by someone who is in Japan. The きました in アメリカから きました is the past of {来|き}ます.'
       },
 
       examples: [
@@ -986,8 +986,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Not anywhere, not anything (どこも)'
       },
       explanation: {
-        vi: 'Muốn phủ định hoàn toàn thì thêm も sau từ để hỏi (どこも không nơi nào cả, なにも không gì cả, だれも không ai cả) và dùng động từ phủ định. Có thể bỏ へ sau どこ: どこへも / どこも. いつ không theo cách này: いつも nghĩa là "luôn luôn" (bài 6), không phải "không bao giờ".',
-        en: 'To say "none at all", add も after a question word (どこも nowhere, なにも nothing, だれも no one) and use a negative verb. You can leave out へ after どこ: どこへも / どこも. いつ does not work this way: いつも means "always" (lesson 6), not "never".'
+        vi: 'Thêm も sau từ để hỏi và dùng động từ ở dạng phủ định (〜ません, 〜ませんでした) để nói "không ... cả":\n- どこも: không nơi nào cả.\n- {何|なに}も: không gì cả.\n- だれも: không ai cả.\nCó thể giữ hoặc bỏ へ sau どこ: どこへも / どこも.\nLưu ý: cách thêm も này không dùng cho いつ (khi nào). いつも nghĩa là "luôn luôn", không phải "không bao giờ".',
+        en: 'To say "not ... at all", add も after a question word and use the verb in the negative (〜ません, 〜ませんでした):\n- どこも: nowhere.\n- {何|なに}も: nothing.\n- だれも: no one.\nYou can keep or drop へ after どこ: どこへも / どこも.\nNote: this does not work with いつ (when). いつも means "always", not "never".'
       },
       examples: [
         {
@@ -1220,8 +1220,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Who you go with (と)'
       },
       explanation: {
-        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Ở bài 4, と nối hai danh từ, nghĩa là "và", còn ở đây nghĩa là "với". Nếu làm một mình, dùng {一人|ひとり}で - không dùng と.',
-        en: 'と after a person (or an animal) shows who you do something with. In lesson 4, と joined two nouns and meant "and"; here it means "with". If you do it alone, use {一人|ひとり}で, not と.'
+        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. と trong [N1 と N2](n5-4: N1 と N2) nối hai danh từ, nghĩa là "và", còn ở đây nghĩa là "với". Nếu làm một mình, dùng {一人|ひとり}で - không dùng と.',
+        en: 'と after a person (or an animal) shows who you do something with. The と in [N1 と N2](n5-4: N1 と N2) joins two nouns and means "and", but here it means "with". If you do it alone, use {一人|ひとり}で, not と.'
       },
 
       examples: [
@@ -1300,16 +1300,6 @@ export const n5Lesson5: Lesson<Bilingual> = {
       ],
       clozes: [
         {
-          before: '{去|きょ}{年|ねん}',
-          answer: 'の',
-          after: '{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
-          distractors: ['に', 'へ', 'と'],
-          meaning: {
-            vi: 'Tôi đến Nhật hồi tháng 4 năm ngoái.',
-            en: 'I came to Japan in April last year.'
-          }
-        },
-        {
           before: '{誕|たん}{生|じょう}{日|び}は',
           answer: 'いつ',
           after: 'ですか？',
@@ -1318,16 +1308,6 @@ export const n5Lesson5: Lesson<Bilingual> = {
             vi: 'Sinh nhật anh/chị là khi nào?',
             en: 'When is your birthday?'
           }
-        },
-        {
-          before: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}',
-          answer: 'に',
-          after: '{日|に}{本|ほん}へ{来|き}ました。',
-          distractors: ['の', 'へ', 'と'],
-          meaning: {
-            vi: 'Tôi đến Nhật ngày 25 tháng 3.',
-            en: 'I came to Japan on March 25th.'
-          }
         }
       ],
       title: {
@@ -1335,15 +1315,15 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Asking when'
       },
       explanation: {
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今年|ことし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau). Riêng năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. Giờ đứng sau các từ như あした, {毎|まい}{朝|あさ} cũng không cần の: あした {６|ろく}{時|じ}に {起|お}きます.\n- Cách đọc đặc biệt: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
-        en: 'いつ asks "when" in general. To ask for something more exact, use {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び} or {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Do not add に after いつ or after words that depend on when you are speaking: {先|せん}{週|しゅう} (last week), {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今年|ことし} (this year)...\n- To put two time words together, say the larger one first and join them with の: {去|きょ}{年|ねん}の {４月|しがつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (Friday next week). Years, months and days written as numbers simply follow each other, with no の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}. A clock time after a word such as あした or {毎|まい}{朝|あさ} needs no の either: あした {６|ろく}{時|じ}に {起|お}きます.\n- Special readings: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- The 1st to the 10th, the 14th, the 20th and the 24th are read as in the vocabulary list. The other days are number + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.'
+        vi: 'Dùng いつ để hỏi một việc xảy ra khi nào. Đặt いつ vào chỗ của từ chỉ thời gian trong câu, và không thêm に sau nó.\n- Hỏi khi nào làm một việc: いつ + động từ.\n- Hỏi ngày của một sự kiện: N は いつですか.\nLưu ý: いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể hơn thì dùng {何|なん}{時|じ} (mấy giờ), {何|なん}{曜|よう}{日|び} (thứ mấy), {何|なん}{月|がつ}{何|なん}{日|にち} (ngày mấy tháng mấy).',
+        en: 'Use いつ to ask when something happens. Put いつ where the time word would go in the sentence, and do not add に after it.\n- To ask when someone does something: いつ + verb.\n- To ask the date of an event: N は いつですか.\nNote: いつ asks "when" in general. To ask for something more exact, use {何|なん}{時|じ} (what time), {何|なん}{曜|よう}{日|び} (what day of the week) or {何|なん}{月|がつ}{何|なん}{日|にち} (what date).'
       },
 
       examples: [],
       answers: {
         explanation: {
-          vi: 'Ngày cụ thể đứng trước động từ thì thêm に ({３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に {来|き}ました). Trước です thì không thêm に.',
-          en: 'Add に to an exact date that comes before a verb ({３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に {来|き}ました). Do not add に before です.'
+          vi: 'Trả lời bằng từ chỉ thời gian, đặt đúng vào chỗ của いつ. Khi nào thêm に sau từ đó: xem mẫu Cách nói ngày tháng bên dưới.',
+          en: 'Answer with a time word, put right where いつ was. For when to add に after it, see "Saying dates and times" below.'
         },
 
         examples: [
@@ -1400,7 +1380,82 @@ export const n5Lesson5: Lesson<Bilingual> = {
             }
           }
         ]
-      }
+      },
+      parts: [
+        {
+          pattern: 'Time words',
+          flashcardSentences: [
+            {
+              ja: '{去|きょ}{年|ねん}の{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+              meaning: {
+                vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
+                en: 'I came to Japan in April last year.'
+              }
+            },
+            {
+              ja: '{先|せん}{週|しゅう}{京|きょう}{都|と}へ{行|い}きました。',
+              meaning: {
+                vi: 'Tuần trước tôi đi Kyoto.',
+                en: 'I went to Kyoto last week.'
+              }
+            }
+          ],
+          clozes: [
+            {
+              before: '{去|きょ}{年|ねん}',
+              answer: 'の',
+              after: '{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+              distractors: ['に', 'へ', 'と'],
+              meaning: {
+                vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
+                en: 'I came to Japan in April last year.'
+              }
+            },
+            {
+              before: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}',
+              answer: 'に',
+              after: '{日|に}{本|ほん}へ{来|き}ました。',
+              distractors: ['の', 'へ', 'と'],
+              meaning: {
+                vi: 'Tôi đến Nhật ngày 25 tháng 3.',
+                en: 'I came to Japan on March 25th.'
+              }
+            }
+          ],
+          title: {
+            vi: 'Cách nói ngày tháng',
+            en: 'Saying dates and times'
+          },
+          explanation: {
+            vi: 'Dùng để nói một việc xảy ra lúc nào. Đó cũng là cách trả lời câu hỏi いつ (khi nào).\nCó thêm に trước động từ hay không:\n- Ngày, tháng, năm, giờ nói bằng số: thêm [に](n5-4: N (time) に V).\n- Thứ trong tuần ({金|きん}{曜|よう}{日|び}, ...): thêm hay bỏ [に](n5-4: N (time) に V) đều được.\n- Từ chỉ thời gian so với bây giờ, như きのう, あした: không thêm に. Gồm {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今年|ことし} (năm nay), ...\nGhép hai mốc thời gian: mốc lớn đứng trước, mốc nhỏ đứng sau, ngược với tiếng Việt.\n- Thường nối hai mốc bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}.\n- Năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}.\n- あした hay {毎|まい}{朝|あさ} (mỗi sáng) đứng trước giờ thì cũng đi liền, không có の: あした {６|ろく}{時|じ}に.\nLưu ý về cách đọc:\n- Tháng 4, 7, 9 đọc là {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ. 4 năm đọc là {４年|よねん} よねん.\n- Ngày 1 đến 10, 14, 20, 24 có cách đọc riêng, như trong phần từ vựng. Các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
+            en: 'Use this to say when something happens. It is also how you answer a question with いつ (when).\nWith or without に before the verb:\n- A date, month, year or clock time given in numbers: add [に](n5-4: N (time) に V).\n- Days of the week ({金|きん}{曜|よう}{日|び}, ...): you can add [に](n5-4: N (time) に V) or leave it out.\n- Time words that count from now, like きのう and あした: no に. These include {先|せん}{週|しゅう} (last week), {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今年|ことし} (this year), ...\nPutting two time words together: the larger unit comes first, then the smaller one.\n- Usually join the two with の: {去|きょ}{年|ねん}の {４月|しがつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}.\n- Years, months and days written in numbers simply follow each other, with no の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}.\n- A clock time after あした or {毎|まい}{朝|あさ} (every morning) also follows directly, with no の: あした {６|ろく}{時|じ}に.\nNote on readings:\n- April, July and September are {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ. Four years is {４年|よねん} よねん.\n- The 1st to the 10th, the 14th, the 20th and the 24th have their own readings, as in the vocabulary list. The other days are number + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.'
+          },
+
+          examples: [
+            {
+              ja: '{去|きょ}{年|ねん}の{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+              meaning: {
+                vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
+                en: 'I came to Japan in April last year.'
+              }
+            },
+            {
+              ja: '{先|せん}{週|しゅう}{京|きょう}{都|と}へ{行|い}きました。',
+              meaning: {
+                vi: 'Tuần trước tôi đi Kyoto.',
+                en: 'I went to Kyoto last week.'
+              }
+            },
+            {
+              ja: 'あした{６|ろく}{時|じ}に{起|お}きます。',
+              meaning: {
+                vi: 'Ngày mai tôi dậy lúc 6 giờ.',
+                en: "I'll get up at 6 tomorrow."
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       pattern: '〜 よ',
@@ -1450,8 +1505,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'よ (stressing new information)'
       },
       explanation: {
-        vi: 'よ ở cuối câu nhấn mạnh điều người nghe có thể chưa biết, hoặc nêu ý kiến của người nói.',
-        en: 'よ at the end of a sentence stresses something the listener may not know, or gives the speaker\'s opinion. English often has no word for it; sometimes "you know" comes close.'
+        vi: 'Thêm よ vào cuối câu khi báo cho người nghe một điều họ chưa biết, hoặc khi nêu ý kiến riêng và muốn người nghe để ý đến nó, giống "... đấy".\nよ đi được với câu lịch sự 〜です, 〜ます.',
+        en: 'Add よ to the end of a sentence when you tell the listener something they do not know yet, or when you give your own opinion and want them to take note of it. English often has no word for it. Sometimes "you know" comes close.\nよ goes with polite sentences ending in 〜です and 〜ます.'
       },
       examples: [],
       answers: {
@@ -1533,8 +1588,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         en: 'Agreeing, sympathizing'
       },
       explanation: {
-        vi: 'そうですね thể hiện đồng ý hoặc đồng cảm với điều đối phương nói. Còn そうですか (bài 2) dùng khi vừa nghe điều mình chưa biết.',
-        en: 'そうですね shows that you agree with what the other person said or feel the same way. そうですか (lesson 2) is different: use it when you have just heard something you did not know.'
+        vi: 'Dùng để đáp lại khi mình đồng ý với điều người kia vừa nói, hoặc cũng cảm thấy như họ, giống "ừ nhỉ".\nLưu ý: đừng nhầm với [そうですか](n5-2: そうですか) (vậy à). そうですか dùng khi vừa nghe điều mình chưa biết. そうですね dùng khi điều đó mình cũng biết, cũng nghĩ như vậy.',
+        en: 'Use this to respond when you agree with what the other person just said, or feel the same way, like "That\'s right" or "It sure is."\nNote: do not confuse it with [そうですか](n5-2: そうですか) (I see). Use そうですか when you have just heard something you did not know. Use そうですね when you already know it too, or think the same.'
       },
       examples: [
         {

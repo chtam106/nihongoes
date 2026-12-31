@@ -44,10 +44,13 @@ describe('verb forms guide', () => {
     }
   });
 
-  it('takes the plain form table from its lesson', () => {
-    const { point } = grammarPointLink(guide.plain.lesson, guide.plain.pattern, 'vi');
-
-    expect(point.formTables?.[0]?.rows.length).toBeGreaterThan(0);
+  it('holds the tables of the plain forms of every word class', () => {
+    expect(guide.plain.tables.map((table) => table.title)).toEqual([
+      'Động từ',
+      'Tính từ い',
+      'Tính từ な',
+      'Danh từ'
+    ]);
   });
 
   it('shows in the sound rows the same Group 1 forms as in the chart', () => {

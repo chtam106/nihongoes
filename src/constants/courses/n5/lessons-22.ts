@@ -605,8 +605,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
         en: 'A whole sentence before a noun'
       },
       explanation: {
-        vi: 'Cả một câu ở thể thường cũng có thể đứng trước danh từ để nói rõ đó là người nào, vật nào, nơi nào. Ví dụ: {私|わたし}が {生|う}まれた {町|まち} (thị trấn nơi tôi sinh ra). Cả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước が, を, に, へ, で.\nChủ ngữ của câu đứng trước danh từ dùng が, không dùng は. Khi が đứng ngay trước động từ hay tính từ thì có thể đổi thành の mà nghĩa không đổi. Ví dụ: {和|わ}{室|しつ}の ある アパート = {和|わ}{室|しつ}が ある アパート. Nếu giữa が và động từ còn có N を thì giữ が: {私|わたし}が ケーキを {買|か}った {店|みせ} (tiệm tôi mua bánh), vì {私|わたし}の ケーキ nghĩa là "bánh của tôi".',
-        en: 'A whole sentence in the plain form can also come before a noun to say which person, thing or place you mean. For example: {私|わたし}が {生|う}まれた {町|まち} (the town where I was born). Japanese has no word like "who", "that" or "where" in between. The whole group works like an ordinary noun: it can be the topic, or come before が, を, に, へ, で.\nThe subject inside the sentence before the noun takes が, not は. When が comes right before the verb or adjective, you can replace it with の with no change in meaning. For example: {和|わ}{室|しつ}の ある アパート = {和|わ}{室|しつ}が ある アパート. If there is an N を between が and the verb, keep が: {私|わたし}が ケーキを {買|か}った {店|みせ} (the shop where I bought the cake), because {私|わたし}の ケーキ means "my cake".'
+        vi: 'Dùng một câu để nói rõ đó là người nào, vật nào, nơi nào. Tiếng Việt đặt phần tả sau danh từ, tiếng Nhật đặt cả câu tả, ở thể thường, ngay trước danh từ.\nVí dụ: ミラーさんが {写|しゃ}{真|しん}を {撮|と}りました → ミラーさんが {撮|と}った {写|しゃ}{真|しん} (bức ảnh anh Miller chụp).\nCả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước が, を, に, へ, で.\nLưu ý:\n- Chủ ngữ của câu tả dùng が, không dùng は: {私|わたし}が {生|う}まれた {町|まち}.\n- Khi が đứng ngay trước động từ hay tính từ thì có thể đổi thành の, nghĩa không đổi: {和|わ}{室|しつ}が ある アパート = {和|わ}{室|しつ}の ある アパート.\n- Nếu giữa が và động từ còn có N を thì phải giữ が: {私|わたし}が ケーキを {買|か}った {店|みせ} (tiệm tôi mua bánh). Đổi thành の sẽ ra {私|わたし}の ケーキ (bánh của tôi).',
+        en: 'Use a sentence to say clearly which person, thing or place you mean. English puts the description after the noun, but Japanese puts the whole describing sentence, in the plain form, right before the noun.\nFor example: ミラーさんが {写|しゃ}{真|しん}を {撮|と}りました → ミラーさんが {撮|と}った {写|しゃ}{真|しん} (the photo Mr. Miller took).\nThe whole phrase works like an ordinary noun: it can be the topic, or come before が, を, に, へ, で.\nNote:\n- The subject of the describing sentence takes が, not は: {私|わたし}が {生|う}まれた {町|まち}.\n- When が comes right before the verb or adjective, you can change it to の with no change in meaning: {和|わ}{室|しつ}が ある アパート = {和|わ}{室|しつ}の ある アパート.\n- If there is an N を between が and the verb, you must keep が: {私|わたし}が ケーキを {買|か}った {店|みせ} (the shop where I bought the cake). With の, it would read {私|わたし}の ケーキ (my cake).'
       },
 
       examples: [
@@ -641,8 +641,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi người nào đó là ai thì đặt câu tả người trước {人|ひと}, rồi thêm は だれですか. Trả lời bằng tên.',
-          en: "To ask who someone is, put the description before {人|ひと}, then add は だれですか. Answer with the person's name."
+          vi: 'Hỏi một người không biết tên là ai: tả người đó bằng một câu đặt trước {人|ひと}, rồi thêm は だれですか. Trả lời bằng tên.',
+          en: 'To ask who someone is when you do not know their name, describe the person with a sentence before {人|ひと}, then add は だれですか. Answer with the name.'
         },
         examples: [
           {
@@ -896,8 +896,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?". Khác với V-ませんか (bài 6): V-ませんか hỏi xem người nghe có muốn không, còn V-ましょうか dùng khi gần như chắc người nghe cũng muốn.',
-        en: 'In Lesson 14, V-ましょうか was an offer to do something for the listener. The same pattern is also used to suggest doing something together, like "Shall we ...?". It differs from V-ませんか (Lesson 6): V-ませんか asks whether the listener wants to, while V-ましょうか is used when you are fairly sure they do.'
+        vi: 'Bạn đã học [V-ましょうか](n5-14: V-ましょうか) là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?".\nPhân biệt: chỉ người nói làm là làm giúp, cả hai cùng làm (hay câu có いっしょに) là rủ. Ví dụ: {荷|に}{物|もつ}を {持|も}ちましょうか (để tôi cầm hành lý cho) là làm giúp, いっしょに {行|い}きましょうか (mình cùng đi nhé) là rủ.\nBa cách rủ khác nhau ở chỗ người nói đoán người nghe có muốn hay không:\n- [V-ませんか](n5-6: V ませんか): không đoán trước người nghe muốn hay không, nên hỏi để người nghe tự quyết.\n- V-ましょうか: nghĩ người nghe cũng muốn, hỏi để cùng chốt, như khi đang cùng bàn nên đi đâu, làm gì.\n- [V-ましょう](n5-6: V ましょう): chốt luôn "mình ... đi", không hỏi, hay dùng để nhận lời.',
+        en: 'You have learned [V-ましょうか](n5-14: V-ましょうか) as an offer to do something for the listener. The same pattern is also used to invite the listener to do something together, like "Shall we ...?".\nTo tell them apart: if only the speaker does it, it is an offer. If both do it (or the sentence has いっしょに), it is an invitation. For example: {荷|に}{物|もつ}を {持|も}ちましょうか (shall I carry your bags?) is an offer, and いっしょに {行|い}きましょうか (shall we go together?) is an invitation.\nThe three ways to invite differ in what the speaker guesses about whether the listener wants to:\n- [V-ませんか](n5-6: V ませんか): you make no guess about what the listener wants, so you ask and let them decide.\n- V-ましょうか: you think the listener wants to as well, and you ask to settle it together, as when you are discussing where to go or what to do.\n- [V-ましょう](n5-6: V ましょう): settles it right away, "Let\'s ...", without asking. It is often used to accept an invitation.'
       },
       examples: [],
       answers: {

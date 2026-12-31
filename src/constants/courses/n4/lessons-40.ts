@@ -569,8 +569,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'A question inside a sentence'
       },
       explanation: {
-        vi: 'Đặt một câu hỏi vào trong câu khác. Phần sau hay là わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- Câu hỏi có từ để hỏi (どこ, いつ, {何|なん}{時|じ}, ...): thể thường + か.\n- Câu hỏi có hay không: thể thường + かどうか. Phải có どうか.\nCách ghép trước か và かどうか giống nhau:\n- Động từ, tính từ い: thể thường ({来|く}るかどうか, {安|やす}いかどうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nTừ để hỏi đứng cuối câu hỏi thì thêm か ngay sau nó: {会|あ}ったのは いつか.\nKhi muốn chắc là không có sai sót thì nói まちがいが ないかどうか, không nói あるかどうか, vì điều cần xác nhận là "không có".',
-        en: 'To put a question inside another sentence. The second part is often わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- A question with a question word (どこ, いつ, {何|なん}{時|じ}, ...): plain form + か.\n- A yes/no question: plain form + かどうか ("whether or not"). You need どうか.\nThe words before か and かどうか take the same forms:\n- Verbs, い-adjectives: plain form ({来|く}るかどうか, {安|やす}いかどうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nWhen the question word comes at the end of the question, put か right after it: {会|あ}ったのは いつか.\nTo make sure there are no mistakes, say まちがいが ないかどうか, not あるかどうか, because what you want to confirm is that there are none.'
+        vi: 'Dùng khi đặt một câu hỏi vào trong câu khác, để nói mình không biết, không nhớ điều đó, hoặc nhờ ai kiểm tra. Câu hỏi đổi sang thể thường, rồi mới đến わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- Câu hỏi có từ để hỏi: thể thường + か.\nVí dụ: {何|なん}{時|じ}に {着|つ}きますか → {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください.\n- Câu hỏi có hay không: thể thường + かどうか ("có ... hay không"). Nên dùng đủ かどうか, không bỏ どうか.\nVí dụ: {来|き}ますか → {来|く}るかどうか、わかりません.\nCách ghép trước か và かどうか giống nhau:\n- Động từ, tính từ い: thể thường ({来|く}るかどうか, {安|やす}いかどうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nLưu ý:\n- Câu hỏi là từ để hỏi + ですか thì bỏ です, thêm か ngay sau từ để hỏi: {会|あ}ったのは いつですか → {会|あ}ったのは いつか、{覚|おぼ}えて いません.\n- Nhờ kiểm tra có sai sót không thì nói まちがいが ないかどうか (dùng ない, không dùng ある), vì điều mình mong là không có sai sót.',
+        en: 'Use this to put a question inside another sentence, to say you don\'t know or don\'t remember something, or to ask someone to check it. The question changes to the plain form, then comes わかりません, {調|しら}べて ください, {覚|おぼ}えて いません, ...\n- A question with a question word: plain form + か.\nExample: {何|なん}{時|じ}に {着|つ}きますか → {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください.\n- A yes/no question: plain form + かどうか ("whether or not"). Use the full かどうか, without dropping どうか.\nExample: {来|き}ますか → {来|く}るかどうか、わかりません.\nThe words before か and かどうか take the same forms:\n- Verbs, い-adjectives: plain form ({来|く}るかどうか, {安|やす}いかどうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}かどうか, {本|ほん}{当|とう}かどうか).\nNote:\n- When the question is a question word + ですか, drop です and put か right after the question word: {会|あ}ったのは いつですか → {会|あ}ったのは いつか、{覚|おぼ}えて いません.\n- To ask someone to check for mistakes, say まちがいが ないかどうか (with ない, not ある), because what you hope is that there are none.'
       },
       examples: [
         {
@@ -779,8 +779,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Adjectives as nouns'
       },
       explanation: {
-        vi: 'Bỏ い của tính từ い (hoặc lấy thân tính từ な) rồi thêm さ để tạo danh từ chỉ mức độ: {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい thành よさ.',
-        en: 'Drop the い of an い-adjective (or take the stem of a な-adjective) and add さ to make a noun of degree, like "high" → "height": {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい becomes よさ.'
+        vi: 'Thêm さ vào tính từ để thành danh từ chỉ kích thước, mức độ, giống thêm "độ" trong tiếng Việt. Dùng để đo, hỏi hoặc so sánh.\n- Tính từ い: bỏ い, thêm さ ({高|たか}い → {高|たか}さ, {大|おお}きい → {大|おお}きさ).\n- Tính từ な: bỏ な, thêm さ ({便|べん}{利|り} → {便|べん}{利|り}さ).\nLưu ý: いい thành よさ.',
+        en: 'Add さ to an adjective to make a noun of size or degree, like "high" → "height" in English. Use it to measure, ask about or compare things.\n- い-adjective: drop い and add さ ({高|たか}い → {高|たか}さ, {大|おお}きい → {大|おお}きさ).\n- な-adjective: drop な and add さ ({便|べん}{利|り} → {便|べん}{利|り}さ).\nNote: いい becomes よさ.'
       },
       examples: [
         {
@@ -868,8 +868,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Asking gently, politely'
       },
       explanation: {
-        vi: 'Dùng でしょう (bài 32) trong câu hỏi. Cách hỏi này không đòi người nghe trả lời chắc chắn, nên nghe nhẹ nhàng, lịch sự hơn ですか và ますか.\n- Động từ, tính từ い: thể thường ({来|く}るでしょうか, {安|やす}いでしょうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}でしょうか, いつでしょうか).\nどうでしょうか là cách nói lịch sự của どうですか.',
-        en: 'This is でしょう (Lesson 32) in a question. It does not press the listener for a definite answer, so it sounds softer and more polite than ですか and ますか.\n- Verbs, い-adjectives: plain form ({来|く}るでしょうか, {安|やす}いでしょうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}でしょうか, いつでしょうか).\nどうでしょうか is the polite way to say どうですか.'
+        vi: 'Dùng để hỏi nhẹ nhàng, lịch sự hơn ですか, ますか: đặt [でしょう](n4-32: Plain form ＋ でしょう) vào câu hỏi, thành 〜でしょうか. Cách hỏi này không đòi người nghe trả lời chắc chắn.\n- Động từ, tính từ い: thể thường ({来|く}るでしょうか, {安|やす}いでしょうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}でしょうか, いつでしょうか).',
+        en: 'Use this to ask softly, more politely than with ですか or ますか: put [でしょう](n4-32: Plain form ＋ でしょう) in a question, making 〜でしょうか. This way of asking does not press the listener for a definite answer.\n- Verbs, い-adjectives: plain form ({来|く}るでしょうか, {安|やす}いでしょうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}でしょうか, いつでしょうか).'
       },
       examples: [],
       answers: {

@@ -5,6 +5,30 @@ import { createGrammarSession } from './grammar-quiz.ts';
 const course = getCourse('n5', 'vi');
 const lesson = course.lessons[0]!;
 
+type QuizPoint = {
+  subpoint?: boolean;
+  clozes?: unknown[];
+};
+
+/**
+ * The parts of one split grammar point (`parts` in the data, `subpoint` once built), as runs of
+ * the lesson's points. They sit together on one page, so they share the old point's three
+ * questions and get no new ones (per the user's choice): each part may have fewer than three.
+ */
+function splitGroups<T extends QuizPoint>(points: T[]): T[][] {
+  const groups: T[][] = [];
+
+  points.forEach((point, index) => {
+    if (point.subpoint) {
+      groups[groups.length - 1].push(point);
+    } else if (points[index + 1]?.subpoint) {
+      groups.push([point]);
+    }
+  });
+
+  return groups;
+}
+
 describe('createGrammarSession', () => {
   it('builds well-formed questions with the answer among the options', () => {
     const session = createGrammarSession(lesson);
@@ -185,7 +209,28 @@ describe('written grammar quiz questions (clozes)', () => {
     expect(lessonsWithClozes.length).toBeGreaterThan(0);
     for (const { item } of lessonsWithClozes) {
       for (const point of item.grammar) {
-        expect(point.clozes?.length, `${item.id} ${point.pattern}`).toBe(3);
+        const label = `${item.id} ${point.pattern}`;
+        const count = point.clozes?.length ?? 0;
+
+        if (point.reference) {
+          expect(count, `${label}: a reference point has no questions`).toBe(0);
+        } else if (splitGroups(item.grammar).some((group) => group.includes(point))) {
+          expect(count, `${label}: shares the old point's three`).toBeLessThanOrEqual(3);
+        } else {
+          expect(count, label).toBe(3);
+        }
+      }
+    }
+  });
+
+  it('keeps the three questions of each split point', () => {
+    for (const { item } of lessonsWithClozes) {
+      for (const group of splitGroups(item.grammar)) {
+        const total = group.reduce((sum, point) => sum + (point.clozes?.length ?? 0), 0);
+        const label = `${item.id} ${group[0].pattern} and its parts`;
+
+        expect(total, label).toBeGreaterThan(0);
+        expect(total, label).toBeLessThanOrEqual(3);
       }
     }
   });

@@ -428,59 +428,10 @@ export const n5Lesson20: Lesson<Bilingual> = {
       pattern: 'Plain forms (V / Adj / N だ)',
       flashcardSentences: [
         {
-          ja: 'あした{暇|ひま}？',
+          ja: 'あした{友|とも}{達|だち}に{会|あ}う。',
           meaning: {
-            vi: 'Mai rảnh không? (nói thân mật)',
-            en: 'Are you free tomorrow? (casual)'
-          }
-        },
-        {
-          ja: 'あした{来|く}る？',
-          meaning: {
-            vi: 'Mai cậu có đến không? (nói thân mật)',
-            en: 'Are you coming tomorrow? (casual)'
-          }
-        },
-        {
-          ja: 'その{本|ほん}、おもしろい？',
-          meaning: {
-            vi: 'Quyển sách đó có hay không? (nói thân mật)',
-            en: 'Is that book interesting? (casual)'
-          }
-        },
-        {
-          ja: 'うん、{暇|ひま}だよ。',
-          meaning: {
-            vi: 'Ừ, rảnh. (trả lời câu "Mai rảnh không?", nói thân mật)',
-            en: 'Yeah, I\'m free. (answer to "Are you free tomorrow?", casual)'
-          }
-        },
-        {
-          ja: 'うん、{行|い}く。',
-          meaning: {
-            vi: 'Ừ, tớ sẽ đi. (trả lời câu "Mai cậu có đến không?", nói thân mật)',
-            en: 'Yeah, I\'ll be there. (answer to "Are you coming tomorrow?", casual)'
-          }
-        },
-        {
-          ja: 'ううん、あまりおもしろくない。',
-          meaning: {
-            vi: 'Không, không hay lắm. (trả lời câu "Quyển sách đó có hay không?", nói thân mật)',
-            en: 'No, it\'s not very interesting. (answer to "Is that book interesting?", casual)'
-          }
-        },
-        {
-          ja: 'きのうどこか{行|い}った？',
-          meaning: {
-            vi: 'Hôm qua cậu có đi đâu không? (nói thân mật)',
-            en: 'Did you go anywhere yesterday? (casual)'
-          }
-        },
-        {
-          ja: 'ううん、どこも{行|い}かなかった。',
-          meaning: {
-            vi: 'Không, tớ không đi đâu cả. (trả lời câu "Hôm qua cậu có đi đâu không?", nói thân mật)',
-            en: 'No, I didn\'t go anywhere. (answer to "Did you go anywhere yesterday?", casual)'
+            vi: 'Ngày mai tớ gặp một người bạn. (nói thân mật)',
+            en: "I'm meeting a friend tomorrow. (casual)"
           }
         }
       ],
@@ -496,16 +447,6 @@ export const n5Lesson20: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「{今|こん}{晩|ばん}、{暇|ひま}？」「うん、',
-          answer: '{暇|ひま}だ',
-          after: 'よ。」',
-          distractors: ['{暇|ひま}い', '{暇|ひま}な', '{暇|ひま}だった'],
-          meaning: {
-            vi: 'Tối nay rảnh không? - Ừ, rảnh. (nói thân mật)',
-            en: "Are you free tonight? - Yeah, I'm free. (casual)"
-          }
-        },
-        {
           before: '「その{本|ほん}、おもしろい？」「ううん、あまり',
           answer: 'おもしろくない',
           after: '。」',
@@ -517,207 +458,12 @@ export const n5Lesson20: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nói thân mật',
-        en: 'Casual speech'
+        vi: 'Thể thường: khi nào dùng, cách đổi',
+        en: 'The plain form: when to use it, how to make it'
       },
-
-      formTables: [
-        {
-          title: {
-            vi: 'Động từ',
-            en: 'Verbs'
-          },
-          summary: {
-            vi: 'Khẳng định dùng thể nguyên dạng, phủ định dùng thể ない, quá khứ dùng thể た. Quá khứ phủ định thì đổi ない thành なかった. Riêng あります có phủ định là ない, không nói あらない.',
-            en: 'Affirmative: the dictionary form. Negative: the ない form. Past: the た form. Past negative: change ない to なかった. One exception: the negative of あります is ない, not あらない.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'Khẳng định',
-                en: 'Affirmative'
-              },
-              polite: { ja: '{書|か}きます' },
-              plain: { ja: '{書|か}く' }
-            },
-            {
-              label: {
-                vi: 'Phủ định',
-                en: 'Negative'
-              },
-              polite: { ja: '{書|か}きません' },
-              plain: { ja: '{書|か}かない' }
-            },
-            {
-              label: {
-                vi: 'Quá khứ',
-                en: 'Past'
-              },
-              polite: { ja: '{書|か}きました' },
-              plain: { ja: '{書|か}いた' }
-            },
-            {
-              label: {
-                vi: 'Quá khứ phủ định',
-                en: 'Past negative'
-              },
-              polite: { ja: '{書|か}きませんでした' },
-              plain: { ja: '{書|か}かなかった' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Tính từ い',
-            en: 'い-adjectives'
-          },
-          summary: {
-            vi: 'Bỏ です. Phủ định thì đổi い cuối thành くない, quá khứ thành かった, quá khứ phủ định thành くなかった. Riêng いい đổi thành よくない, よかった, よくなかった. 〜たい và {欲|ほ}しい cũng đổi như vậy.',
-            en: 'Drop です. Change the final い to くない for the negative, to かった for the past, and to くなかった for the past negative. The exception is いい, which becomes よくない, よかった, よくなかった. 〜たい and {欲|ほ}しい change like other い-adjectives.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'Khẳng định',
-                en: 'Affirmative'
-              },
-              polite: { ja: '{高|たか}いです' },
-              plain: { ja: '{高|たか}い' }
-            },
-            {
-              label: {
-                vi: 'Phủ định',
-                en: 'Negative'
-              },
-              polite: { ja: '{高|たか}くないです' },
-              plain: { ja: '{高|たか}くない' }
-            },
-            {
-              label: {
-                vi: 'Quá khứ',
-                en: 'Past'
-              },
-              polite: { ja: '{高|たか}かったです' },
-              plain: { ja: '{高|たか}かった' }
-            },
-            {
-              label: {
-                vi: 'Quá khứ phủ định',
-                en: 'Past negative'
-              },
-              polite: { ja: '{高|たか}くなかったです' },
-              plain: { ja: '{高|たか}くなかった' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Tính từ な',
-            en: 'な-adjectives'
-          },
-          summary: {
-            vi: 'Đổi です thành だ, じゃありません thành じゃない, でした thành だった, じゃありませんでした thành じゃなかった.',
-            en: 'Change です to だ, じゃありません to じゃない, でした to だった, and じゃありませんでした to じゃなかった.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'Khẳng định',
-                en: 'Affirmative'
-              },
-              polite: { ja: '{暇|ひま}です' },
-              plain: { ja: '{暇|ひま}だ' }
-            },
-            {
-              label: {
-                vi: 'Phủ định',
-                en: 'Negative'
-              },
-              polite: { ja: '{暇|ひま}じゃありません' },
-              plain: { ja: '{暇|ひま}じゃない' }
-            },
-            {
-              label: {
-                vi: 'Quá khứ',
-                en: 'Past'
-              },
-              polite: { ja: '{暇|ひま}でした' },
-              plain: { ja: '{暇|ひま}だった' }
-            },
-            {
-              label: {
-                vi: 'Quá khứ phủ định',
-                en: 'Past negative'
-              },
-              polite: { ja: '{暇|ひま}じゃありませんでした' },
-              plain: { ja: '{暇|ひま}じゃなかった' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Danh từ',
-            en: 'Nouns'
-          },
-          summary: {
-            vi: 'Đổi giống tính từ な.',
-            en: 'They change the same way as な-adjectives.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'Khẳng định',
-                en: 'Affirmative'
-              },
-              polite: {
-                ja: '{学|がく}{生|せい}です'
-              },
-              plain: {
-                ja: '{学|がく}{生|せい}だ'
-              }
-            },
-            {
-              label: {
-                vi: 'Phủ định',
-                en: 'Negative'
-              },
-              polite: {
-                ja: '{学|がく}{生|せい}じゃありません'
-              },
-              plain: {
-                ja: '{学|がく}{生|せい}じゃない'
-              }
-            },
-            {
-              label: {
-                vi: 'Quá khứ',
-                en: 'Past'
-              },
-              polite: {
-                ja: '{学|がく}{生|せい}でした'
-              },
-              plain: {
-                ja: '{学|がく}{生|せい}だった'
-              }
-            },
-            {
-              label: {
-                vi: 'Quá khứ phủ định',
-                en: 'Past negative'
-              },
-              polite: {
-                ja: '{学|がく}{生|せい}じゃありませんでした'
-              },
-              plain: {
-                ja: '{学|がく}{生|せい}じゃなかった'
-              }
-            }
-          ]
-        }
-      ],
       explanation: {
-        vi: 'Thể thường là dạng không có です, ます. Nói thân mật là kết thúc câu bằng thể thường. Dùng với gia đình, bạn thân, đồng nghiệp thân. Với người mới gặp, người lớn tuổi hơn hay người chưa thân thì dùng thể lịch sự (です, ます), vì nói thân mật với họ là thất lễ. Khi viết, thư từ thường dùng thể lịch sự, còn bài luận, báo cáo, nhật ký dùng thể thường.\nCác mẫu đã học cũng vậy, chỉ đổi phần cuối: 〜ても いいです → 〜ても いい, 〜ては いけません → 〜ては いけない, 〜なければ なりません → 〜なければ ならない, 〜ことが できます → 〜ことが できる, 〜ことが ありません → 〜ことが ない.',
-        en: "The plain form is the form without です or ます. Casual speech means ending your sentences in the plain form. Use it with family, close friends and coworkers you are close to. With people you have just met, people older than you or people you don't know well, use the polite form (です, ます), because casual speech would be rude. In writing, letters usually use the polite form, while essays, reports and diaries use the plain form.\nThe patterns you have learned work the same way. Only the ending changes: 〜ても いいです → 〜ても いい, 〜ては いけません → 〜ては いけない, 〜なければ なりません → 〜なければ ならない, 〜ことが できます → 〜ことが できる, 〜ことが ありません → 〜ことが ない."
+        vi: 'Dùng khi nói chuyện thân mật với gia đình, bạn thân, đồng nghiệp thân. Với người mới gặp, người lớn tuổi hơn hay người chưa thân thì vẫn dùng thể lịch sự (です, ます), vì nói thân mật với họ là thất lễ.\nNói thân mật là kết thúc câu bằng thể thường, tức dạng không có です, ます. Nghĩa của câu không đổi. [Xem cách chia từng loại từ sang thể thường ở đây](/guides/verb-forms#plain).\nCác mẫu đã học thì chỉ đổi phần cuối câu:\n- 〜ても いいです → 〜ても いい\n- 〜ては いけません → 〜ては いけない\n- 〜なければ なりません → 〜なければ ならない\n- 〜ことが できます → 〜ことが できる\n- 〜たことが ありません → 〜たことが ない\nLưu ý: khi viết, thư từ thường dùng thể lịch sự, còn bài luận, báo cáo, nhật ký dùng thể thường.',
+        en: "Use this for casual talk with family, close friends and coworkers you are close to. With people you have just met, people older than you or people you don't know well, keep using the polite form (です, ます), because casual speech would be rude to them.\nCasual speech means ending your sentences in the plain form, the form without です or ます. The meaning stays the same. [See how each word class changes to the plain form here](/guides/verb-forms#plain).\nPatterns you have already learned only change the end of the sentence:\n- 〜ても いいです → 〜ても いい\n- 〜ては いけません → 〜ては いけない\n- 〜なければ なりません → 〜なければ ならない\n- 〜ことが できます → 〜ことが できる\n- 〜たことが ありません → 〜たことが ない\nNote: in writing, letters usually use the polite form, while essays, reports and diaries use the plain form."
       },
       examples: [
         {
@@ -742,66 +488,219 @@ export const n5Lesson20: Lesson<Bilingual> = {
           }
         }
       ],
-      answers: {
-        explanation: {
-          vi: 'Hỏi thân mật thì không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？).\nTrả lời bằng うん (ừ) hoặc ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe cứng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).\nĐộng từ thể ない lên giọng ở cuối câu thường là lời rủ cùng làm ({食|た}べない？: ăn không?). Khi nói lịch sự thì dùng 〜ませんか. Câu chỉ thành lời rủ khi nói về việc hai người có thể làm cùng nhau. Còn わからない？ (không hiểu à?), いない？ (không có ở đó à?) hay tính từ như {寒|さむ}くない？ (không lạnh à?) thì chỉ là câu hỏi.\nKhi hỏi về điều mình vừa thấy hay vừa nghe, hoặc muốn người kia giải thích, thêm の sau thể thường và lên giọng ở cuối câu ({国|くに}へ {帰|かえ}るの？, どうするの？). Với danh từ và tính từ な thì thêm な trước の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). Đây là cách nói thân mật của 〜んですか, bài 26 sẽ học kỹ.\nNhờ thân mật thì bỏ ください, chỉ dùng thể て: ちょっと {手|て}{伝|つだ}って (giúp tớ một chút).',
-          en: "In a casual question, do not add か. Just raise your voice at the end. With nouns and な-adjectives, drop だ as well ({暇|ひま}？).\nAnswer with うん (yeah) or ううん (no) and the plain form. With nouns and な-adjectives, a bare だ sounds stiff, so people usually drop it or add よ (うん、{暇|ひま}だよ).\nA verb in the ない form with a rising voice is usually an invitation to do something together ({食|た}べない？: want to eat?). In polite speech, use 〜ませんか. The question is only an invitation when it is about something the two of you can do together. わからない？ (don't you understand?), いない？ (isn't he there?) and adjectives such as {寒|さむ}くない？ (isn't it cold?) are just questions.\nTo ask about something you have just seen or heard, or to ask for an explanation, add の after the plain form and raise your voice at the end ({国|くに}へ {帰|かえ}るの？, どうするの？). With nouns and な-adjectives, add な before の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). This is the casual version of 〜んですか, which Lesson 26 covers in detail.\nTo ask a favor casually, drop ください and use just the て form: ちょっと {手|て}{伝|つだ}って (give me a hand)."
-        },
-
-        examples: [
-          {
-            ja: '{今|こん}{晩|ばん}、{暇|ひま}？',
-            meaning: {
-              vi: 'Tối nay rảnh không?',
-              en: 'Are you free tonight?'
+      parts: [
+        {
+          pattern: 'Plain form ＋ ？ (casual question)',
+          flashcardSentences: [
+            {
+              ja: 'あした{暇|ひま}？',
+              meaning: {
+                vi: 'Mai rảnh không? (nói thân mật)',
+                en: 'Are you free tomorrow? (casual)'
+              }
             },
-
-            dialogueGroup: 'qa-20-1-1',
-            speaker: {
-              name: 'ケン',
-              gender: 'male'
+            {
+              ja: 'あした{来|く}る？',
+              meaning: {
+                vi: 'Mai cậu có đến không? (nói thân mật)',
+                en: 'Are you coming tomorrow? (casual)'
+              }
+            },
+            {
+              ja: 'その{本|ほん}、おもしろい？',
+              meaning: {
+                vi: 'Quyển sách đó có hay không? (nói thân mật)',
+                en: 'Is that book interesting? (casual)'
+              }
+            },
+            {
+              ja: 'うん、{暇|ひま}だよ。',
+              meaning: {
+                vi: 'Ừ, rảnh. (trả lời câu "Mai rảnh không?", nói thân mật)',
+                en: 'Yeah, I\'m free. (answer to "Are you free tomorrow?", casual)'
+              }
+            },
+            {
+              ja: 'うん、{行|い}く。',
+              meaning: {
+                vi: 'Ừ, tớ sẽ đến. (trả lời câu "Mai cậu có đến không?", nói thân mật)',
+                en: 'Yeah, I\'ll be there. (answer to "Are you coming tomorrow?", casual)'
+              }
+            },
+            {
+              ja: 'ううん、あまりおもしろくない。',
+              meaning: {
+                vi: 'Không, không hay lắm. (trả lời câu "Quyển sách đó có hay không?", nói thân mật)',
+                en: 'No, it\'s not very interesting. (answer to "Is that book interesting?", casual)'
+              }
+            },
+            {
+              ja: 'きのうどこか{行|い}った？',
+              meaning: {
+                vi: 'Hôm qua cậu có đi đâu không? (nói thân mật)',
+                en: 'Did you go anywhere yesterday? (casual)'
+              }
+            },
+            {
+              ja: 'ううん、どこも{行|い}かなかった。',
+              meaning: {
+                vi: 'Không, tớ không đi đâu cả. (trả lời câu "Hôm qua cậu có đi đâu không?", nói thân mật)',
+                en: 'No, I didn\'t go anywhere. (answer to "Did you go anywhere yesterday?", casual)'
+              }
             }
+          ],
+          clozes: [
+            {
+              before: '「{今|こん}{晩|ばん}、{暇|ひま}？」「うん、',
+              answer: '{暇|ひま}だ',
+              after: 'よ。」',
+              distractors: ['{暇|ひま}い', '{暇|ひま}な', '{暇|ひま}だった'],
+              meaning: {
+                vi: 'Tối nay rảnh không? - Ừ, rảnh. (nói thân mật)',
+                en: "Are you free tonight? - Yeah, I'm free. (casual)"
+              }
+            }
+          ],
+          title: {
+            vi: 'Hỏi và trả lời',
+            en: 'Asking and answering'
           },
-          {
-            ja: 'うん、{暇|ひま}だよ。',
-            meaning: {
-              vi: 'Ừ, rảnh.',
-              en: "Yeah, I'm free."
-            },
-
-            dialogueGroup: 'qa-20-1-1',
-            speaker: {
-              name: 'ユキ',
-              gender: 'female'
-            }
+          explanation: {
+            vi: 'Cách hỏi và trả lời khi nói thân mật.\n- Hỏi: nói bằng thể thường, không thêm か, chỉ lên giọng ở cuối câu.\n- Trả lời: うん (ừ) hoặc ううん (không), rồi nói bằng thể thường.\nVới danh từ và tính từ な, だ ở cuối câu giữ hay bỏ tùy loại câu:\n- Câu hỏi: bỏ だ. Nói {暇|ひま}？, không nói {暇|ひま}だ？\n- Câu kể, không phải để đáp câu hỏi: giữ だ, như サラリーマンだ.\n- Câu đáp ngắn: không dừng ở だ, vì nghe cứng. Thêm よ sau だ (うん、{暇|ひま}だよ) hoặc bỏ だ (うん、{暇|ひま}).',
+            en: 'How to ask and answer in casual speech.\n- Asking: use the plain form with no か, and just let your voice rise at the end.\n- Answering: うん (yeah) or ううん (no), then the plain form.\nWith nouns and な-adjectives, whether the だ at the end stays or goes depends on the kind of sentence:\n- A question: drop だ. Say {暇|ひま}？, not {暇|ひま}だ？\n- A statement that is not answering a question: keep だ, as in サラリーマンだ.\n- A short answer: do not stop at だ, which sounds stiff. Add よ after だ (うん、{暇|ひま}だよ) or drop だ (うん、{暇|ひま}).'
           },
-          {
-            ja: 'その{本|ほん}、おもしろい？',
-            meaning: {
-              vi: 'Quyển sách đó có hay không?',
-              en: 'Is that book interesting?'
-            },
+          examples: [],
+          answers: {
+            examples: [
+              {
+                ja: '{今|こん}{晩|ばん}、{暇|ひま}？',
+                meaning: {
+                  vi: 'Tối nay rảnh không?',
+                  en: 'Are you free tonight?'
+                },
 
-            dialogueGroup: 'qa-20-1-2',
-            speaker: {
-              name: 'マイ',
-              gender: 'female'
-            }
-          },
-          {
-            ja: 'ううん、あまりおもしろくない。',
-            meaning: {
-              vi: 'Không, không hay lắm.',
-              en: "No, it's not very interesting."
-            },
-            dialogueGroup: 'qa-20-1-2',
-            speaker: {
-              name: 'ケン',
-              gender: 'male'
-            }
+                dialogueGroup: 'qa-20-1-1',
+                speaker: {
+                  name: 'ケン',
+                  gender: 'male'
+                }
+              },
+              {
+                ja: 'うん、{暇|ひま}だよ。',
+                meaning: {
+                  vi: 'Ừ, rảnh.',
+                  en: "Yeah, I'm free."
+                },
+
+                dialogueGroup: 'qa-20-1-1',
+                speaker: {
+                  name: 'ユキ',
+                  gender: 'female'
+                }
+              },
+              {
+                ja: 'その{本|ほん}、おもしろい？',
+                meaning: {
+                  vi: 'Quyển sách đó có hay không?',
+                  en: 'Is that book interesting?'
+                },
+
+                dialogueGroup: 'qa-20-1-2',
+                speaker: {
+                  name: 'マイ',
+                  gender: 'female'
+                }
+              },
+              {
+                ja: 'ううん、あまりおもしろくない。',
+                meaning: {
+                  vi: 'Không, không hay lắm.',
+                  en: "No, it's not very interesting."
+                },
+                dialogueGroup: 'qa-20-1-2',
+                speaker: {
+                  name: 'ケン',
+                  gender: 'male'
+                }
+              }
+            ]
           }
-        ]
-      }
+        },
+        {
+          pattern: 'V-ない？ / Plain form ＋ の？ / V-て (casual)',
+          reference: true,
+          flashcardSentences: [
+            {
+              ja: 'いっしょに{帰|かえ}らない？',
+              meaning: {
+                vi: 'Mình cùng về không? (rủ, nói thân mật)',
+                en: 'Want to go home together? (casual invitation)'
+              }
+            }
+          ],
+          title: {
+            vi: 'Rủ, hỏi có の, nhờ',
+            en: 'Inviting, の questions, asking a favor'
+          },
+          explanation: {
+            vi: 'Ba cách nói hay dùng khi nói thân mật.\n- Rủ cùng làm: động từ thể ない, lên giọng ở cuối câu. Đây là [〜ませんか](n5-6: V ませんか) nói thân mật: {食|た}べませんか → {食|た}べない？\nChỉ khi là việc người nói và người nghe có thể làm cùng nhau, như いっしょに {帰|かえ}らない？ (mình cùng về không?), câu mới là lời rủ. Nói về việc của riêng người nghe, hay một cảm giác, thì chỉ là câu hỏi: この {漢|かん}{字|じ}、わからない？ (chữ Hán này cậu không hiểu à?), {寒|さむ}くない？ (không lạnh à?).\n- Hỏi kết thúc bằng の: thêm の sau thể thường và lên giọng, giống "... à?". Dùng khi vừa thấy hay vừa nghe điều gì đó và muốn người kia nói rõ. Câu không có の chỉ là hỏi bình thường để biết câu trả lời.\nVí dụ: muốn biết kế hoạch của bạn mình thì hỏi {国|くに}へ {帰|かえ}る？ (cậu có về nước không?). Thấy bạn mình đang xếp hành lý thì hỏi {国|くに}へ {帰|かえ}るの？\nVới danh từ và tính từ な thì thêm な trước の: {暇|ひま}なの？, {学|がく}{生|せい}なの？\n- Nhờ: lấy [〜て ください](n5-14: V-て ください) rồi bỏ ください, chỉ còn thể て: ちょっと {手|て}{伝|つだ}って (giúp tớ một chút).\nLưu ý: dạng lịch sự của câu hỏi có の là [〜んですか](n4-26: Plain form ＋ んです), sẽ học sau.',
+            en: "Three things often said in casual speech.\n- Inviting: a verb in the ない form, with a rising intonation at the end. It is the casual version of [〜ませんか](n5-6: V ませんか): {食|た}べませんか → {食|た}べない？\nIt is only an invitation when it is something the speaker and the listener can do together, as in いっしょに {帰|かえ}らない？ (want to go home together?). When it is about something only the listener does, or about a feeling, it is just a question: この {漢|かん}{字|じ}、わからない？ (don't you understand this kanji?), {寒|さむ}くない？ (aren't you cold?).\n- Questions ending in の: add の after the plain form and let your voice rise at the end, like \"So you're ...?\". Use it when you have just seen or heard something and want the other person to explain. Without の, it is an ordinary question that only asks for the answer.\nExample: to find out a friend's plans, ask {国|くに}へ {帰|かえ}る？ (are you going back to your country?). When you see your friend packing, ask {国|くに}へ {帰|かえ}るの？\nWith nouns and な-adjectives, add な before の: {暇|ひま}なの？, {学|がく}{生|せい}なの？\n- Asking a favor: take [〜て ください](n5-14: V-て ください), drop ください and keep just the て form: ちょっと {手|て}{伝|つだ}って (give me a hand).\nNote: the polite version of the question with の is [〜んですか](n4-26: Plain form ＋ んです), which comes later."
+          },
+          examples: [],
+          answers: {
+            examples: [
+              {
+                ja: 'いっしょに{帰|かえ}らない？',
+                meaning: {
+                  vi: 'Mình cùng về không?',
+                  en: 'Want to go home together?'
+                },
+                dialogueGroup: 'qa-20-1-3',
+                speaker: {
+                  name: 'ケン',
+                  gender: 'male'
+                }
+              },
+              {
+                ja: 'うん、いいよ。',
+                meaning: {
+                  vi: 'Ừ, được.',
+                  en: 'Sure.'
+                },
+                dialogueGroup: 'qa-20-1-3',
+                speaker: {
+                  name: 'ユキ',
+                  gender: 'female'
+                }
+              },
+              {
+                ja: '{国|くに}へ{帰|かえ}るの？',
+                meaning: {
+                  vi: 'Cậu về nước à? (hỏi khi thấy bạn mình đang xếp hành lý)',
+                  en: "So you're going back to your country? (seeing a friend packing)"
+                },
+                dialogueGroup: 'qa-20-1-4',
+                speaker: {
+                  name: 'トム',
+                  gender: 'male'
+                }
+              },
+              {
+                ja: 'うん、あした{帰|かえ}る。',
+                meaning: {
+                  vi: 'Ừ, mai tớ về.',
+                  en: "Yeah, I'm going tomorrow."
+                },
+                dialogueGroup: 'qa-20-1-4',
+                speaker: {
+                  name: 'リン',
+                  gender: 'female'
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       pattern: 'Particle omission',
@@ -854,8 +753,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Khi nói thân mật, các trợ từ は、が、を、へ thường được bỏ nếu nghĩa vẫn rõ. Các trợ từ で、に、から、まで、と thì giữ lại, vì bỏ đi câu sẽ không rõ nghĩa. Trong các câu ví dụ, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.',
-        en: 'In casual speech, the particles は、が、を and へ are often dropped when the meaning is still clear. Keep で、に、から、まで and と, because the sentence is unclear without them. In the examples, a particle crossed out in red is dropped, and a green particle must stay.'
+        vi: 'Khi nói thân mật với bạn bè, người nhà, người Nhật hay bỏ bớt trợ từ cho câu gọn.\n- Thường bỏ khi nghĩa vẫn rõ: は, が, を, へ.\n- Phải giữ, vì bỏ đi câu sẽ không rõ nghĩa: で, に, から, まで, と.\nLưu ý: trong các câu ví dụ bên dưới, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.',
+        en: 'In casual speech with friends and family, Japanese speakers often drop some particles to keep sentences short.\n- Often dropped when the meaning is still clear: は, が, を, へ.\n- Must stay, because the sentence is unclear without them: で, に, から, まで, と.\nNote: in the examples below, a particle crossed out in red is dropped, and a green particle must stay.'
       },
       examples: [
         {
@@ -956,8 +855,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         en: 'But (casual)'
       },
       explanation: {
-        vi: 'けど nối hai ý trái nhau, giống が trong 〜ですが khi nói lịch sự (bài 8). Đặt sau thể thường.\n- Động từ, tính từ い: thêm けど ({高|たか}いけど).\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).\nけど còn dùng để nói trước một điều rồi mới rủ, hỏi hay nhờ. Lúc đó không dịch là "nhưng", giống が trong すみませんが (bài 14).\nから (vì, bài 9) khi nói thân mật cũng đặt sau thể thường như vậy: {忙|いそが}しいから, {暇|ひま}だから.',
-        en: 'けど joins two contrasting ideas, like が in 〜ですが in polite speech (Lesson 8). It goes after the plain form.\n- Verbs and い-adjectives: add けど ({高|たか}いけど).\n- な-adjectives and nouns: keep だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).\nけど is also used to say something first before you invite, ask a question or ask a favor. In that case it does not mean "but", just like が in すみませんが (Lesson 14).\nIn casual speech, から (because, Lesson 9) also goes after the plain form in the same way: {忙|いそが}しいから, {暇|ひま}だから.'
+        vi: 'けど nối hai ý trái nhau, giống [が](n5-8: A が、 B) trong 〜ですが khi nói lịch sự. Đặt sau thể thường.\n- Động từ, tính từ い: thêm けど ({高|たか}いけど).\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).\nけど còn dùng để nói trước một điều rồi mới rủ, hỏi hay nhờ. Lúc đó không dịch là "nhưng", giống が trong [すみませんが](n5-14: すみませんが).\n[から](n5-9: 〜から、〜) (vì) khi nói thân mật cũng đặt sau thể thường như vậy: {忙|いそが}しいから, {暇|ひま}だから.',
+        en: 'けど joins two contrasting ideas, like [が](n5-8: A が、 B) in 〜ですが in polite speech. It goes after the plain form.\n- Verbs and い-adjectives: add けど ({高|たか}いけど).\n- な-adjectives and nouns: keep だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).\nけど is also used to say something first before you invite, ask a question or ask a favor. In that case it does not mean "but", just like が in [すみませんが](n5-14: すみませんが).\nIn casual speech, [から](n5-9: 〜から、〜) (because) also goes after the plain form in the same way: {忙|いそが}しいから, {暇|ひま}だから.'
       },
 
       examples: [
@@ -1117,8 +1016,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         en: 'Dropping い in V-ている'
       },
       explanation: {
-        vi: 'V-ている là thể thường của V-て います. Khi nói thân mật, い thường được bỏ: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.',
-        en: 'V-ている is the plain form of V-て います. In casual speech, い is usually dropped: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.'
+        vi: 'V-ている là thể thường của V-て います (đang làm gì, hoặc đang ở trạng thái nào). Khi nói thân mật, い thường được bỏ, nghĩa không đổi: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.',
+        en: 'V-ている is the plain form of V-て います (doing something now, or being in some state). In casual speech, い is usually dropped, and the meaning stays the same: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.'
       },
 
       examples: [

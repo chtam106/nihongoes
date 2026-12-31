@@ -13,13 +13,6 @@ export const generateMetadata = createMetadata('/guides/verb-forms');
 export default async function Page({ params }: PageProps) {
   const { locale } = await pageParams(params);
   const guide = getVerbFormsGuide(locale);
-  const plain = grammarPointLink(guide.plain.lesson, guide.plain.pattern, locale);
-  const plainTable = plain.point.formTables?.[0];
-
-  if (!plainTable) {
-    throw new Error(`Lesson ${guide.plain.lesson} has no table of plain forms`);
-  }
-
   return (
     <VerbFormsGuideView
       guide={guide}
@@ -48,8 +41,6 @@ export default async function Page({ params }: PageProps) {
           })
         ])
       )}
-      plainTable={plainTable}
-      plainHref={plain.href}
     />
   );
 }

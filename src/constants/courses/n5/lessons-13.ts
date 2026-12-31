@@ -811,8 +811,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Wanting to do something (〜たい)'
       },
       explanation: {
-        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng để nói mong muốn của mình hoặc hỏi người nghe.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói 〜ませんか (bài 6) hoặc いかがですか (bài 8): コーヒーを {飲|の}みませんか.',
-        en: 'Drop ます and add たい to say that you want to do something. The object can take を or が. It conjugates like an い-adjective: {食|た}べたいです (want to eat) → {食|た}べたくないです (do not want to eat). Use it about yourself or to ask the listener.\nWhen you invite someone or offer something, do not ask 〜たいですか or {欲|ほ}しいですか. Say 〜ませんか (lesson 6) or いかがですか (lesson 8): コーヒーを {飲|の}みませんか.'
+        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng để nói mong muốn của mình hoặc hỏi người nghe.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói [〜ませんか](n5-6: V ませんか) hoặc [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.',
+        en: 'Drop ます and add たい to say that you want to do something. The object can take を or が. It conjugates like an い-adjective: {食|た}べたいです (want to eat) → {食|た}べたくないです (do not want to eat). Use it about yourself or to ask the listener.\nWhen you invite someone or offer something, do not ask 〜たいですか or {欲|ほ}しいですか. Say [〜ませんか](n5-6: V ませんか) or [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.'
       },
 
       examples: [
@@ -1062,8 +1062,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Somewhere, something'
       },
       explanation: {
-        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", nên phải trả lời bằng tên một nơi.\nCó thể thêm は sau từ chỉ thời gian để lấy lúc đó làm chủ đề: {冬|ふゆ}{休|やす}みは (nghỉ đông thì), きのうは (hôm qua thì).',
-        en: 'どこか means "somewhere" and {何|なに}か means "something", when you do not say exactly where or what. The particles へ and を are usually left out after them. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nどこか {行|い}きましたか asks "did you go anywhere?", so the answer is はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (yes) or いいえ、どこへも {行|い}きませんでした (no, I didn\'t go anywhere). どこへ {行|い}きましたか asks "where did you go?", so you must answer with the name of a place.\nYou can add は after a time word to make that time the topic: {冬|ふゆ}{休|やす}みは (as for the winter vacation), きのうは (as for yesterday).'
+        vi: 'Dùng khi không biết hoặc không cần nói rõ là nơi nào, thứ gì: どこか là "đâu đó", {何|なに}か là "gì đó". Trợ từ へ và を sau chúng thường được lược bỏ.\nCâu hỏi có どこか khác câu hỏi có どこ:\n- どこか {行|い}きましたか hỏi có đi đâu không, nên trả lời có hoặc không: はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました hoặc いいえ、どこへも {行|い}きませんでした (không đi đâu cả).\n- どこへ {行|い}きましたか hỏi đã đi đâu, phải trả lời bằng tên một nơi.\nLưu ý: trong {冬|ふゆ}{休|やす}みは どこか {行|い}きましたか (nghỉ đông có đi đâu không?), は không thuộc mẫu どこか. Nó đi sau từ chỉ thời gian để lấy lúc đó làm chủ đề của câu.',
+        en: 'Use these when you don\'t know or don\'t need to say exactly where or what: どこか means "somewhere", {何|なに}か means "something". The particles へ and を after them are usually left out. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nA question with どこか is different from one with どこ:\n- どこか {行|い}きましたか asks whether you went anywhere, so the answer is yes or no: はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました or いいえ、どこへも {行|い}きませんでした (I didn\'t go anywhere).\n- どこへ {行|い}きましたか asks where you went, so you must answer with the name of a place.\nNote: in {冬|ふゆ}{休|やす}みは どこか {行|い}きましたか (did you go anywhere over the winter vacation?), the は is not part of the どこか pattern. It comes after the time word to make that time the topic of the sentence.'
       },
 
       examples: [

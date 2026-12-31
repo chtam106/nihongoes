@@ -83,7 +83,7 @@ function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
         point,
         level,
         lessonNumber: lesson.number,
-        path: `${lessonPath(level, lesson.id)}#${grammarPointAnchor(index)}`
+        path: `${lessonPath(level, lesson.id)}#${grammarPointAnchor(lesson.grammar, index)}`
       }
     }))
   );

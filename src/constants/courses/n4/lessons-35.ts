@@ -454,13 +454,6 @@ export const n4Lesson35: Lesson<Bilingual> = {
             vi: 'Không nhanh lên thì sẽ không kịp. (nêu điều kiện)',
             en: "If you don't hurry, you won't make it. (stating a condition)"
           }
-        },
-        {
-          ja: '{暇|ひま}なら、{手|て}{伝|つだ}ってください。',
-          meaning: {
-            vi: 'Nếu rảnh thì giúp tôi nhé. (nêu điều kiện)',
-            en: "If you're free, please help me. (stating a condition)"
-          }
         }
       ],
       clozes: [
@@ -496,275 +489,13 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thể điều kiện',
-        en: 'Conditional form'
+        vi: 'Nói điều kiện và cách chia',
+        en: 'Stating a condition, and the forms'
       },
       explanation: {
-        vi: 'A ば、B: nếu A thì B. Cách chia xem các bảng bên dưới. Mẫu này có hai cách dùng:\n- A là điều kiện cần có để B xảy ra.\n- Nghe người kia nói hoặc nhìn tình huống rồi đưa ra ý kiến: nếu đã như vậy thì B.\nThường B không phải là ý định, mong muốn, mệnh lệnh hay lời nhờ (〜たいです, 〜て ください, ...). Những câu như vậy chỉ dùng ば được khi:\n- A và B khác chủ ngữ, hoặc\n- A chỉ trạng thái: あります, います, わかります, thể khả năng (bài 27), thể ない, tính từ, danh từ, ...\nSo với hai mẫu đã học:\n- 〜と (bài 23): hễ A thì lần nào cũng B. B không thể là ý định hay lời nhờ.\n- 〜たら (bài 25): dùng rộng nhất, B là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện hơn là khi viết.\nVí dụ, câu "nếu đến Tokyo thì hãy liên lạc với tôi" có người đến và người liên lạc là một:\nSai: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nĐúng: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。',
-        en: 'A ば、B: if A, then B. See the tables below for how to make it. It has two uses:\n- A is the condition that has to be met for B to happen.\n- You give an opinion on what the other person said or on the situation you see: if that is so, then B.\nB is usually not an intention, a wish, an order or a request (〜たいです, 〜て ください, ...). Such sentences can use ば only when:\n- A and B have different subjects, or\n- A describes a state: あります, います, わかります, the potential form (Lesson 27), the ない form, an adjective, a noun, ...\nCompared with two patterns you already know:\n- 〜と (Lesson 23): whenever A happens, B always follows. B cannot be an intention or a request.\n- 〜たら (Lesson 25): the widest use. B can be an intention or a request. It is more common in conversation than in writing.\nFor example, in "If you come to Tokyo, please contact me", the same person comes and makes contact:\nWrong: {東|とう}{京|きょう}へ {来|く}れば、{連|れん}{絡|らく}して ください。\nRight: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください。'
+        vi: 'Dùng để nói điều kiện: phải có A thì mới có B, giống "nếu A thì B". Hay dùng khi chỉ cách làm một việc, hoặc nhắc ai phải làm gì thì mới được việc.\nCâu là A ば、B, A đổi sang thể ば (thể điều kiện). Tính từ な và danh từ thì thêm なら.\n[Xem cách chia thể ば ở đây](/guides/verb-forms#conditional).\nLưu ý: khi B là lời nhờ hay ý định (〜て ください, 〜たいです, ...) thì có lúc không dùng ば được, xem mẫu 〜ば / 〜と / 〜たら phía dưới.',
+        en: 'Use this to state a condition: B happens only if A is met, like "if A, then B". It is common when you explain how to do something, or tell someone what they must do for things to work.\nThe sentence is A ば、B, with A in the ば form (the conditional form). な-adjectives and nouns add なら instead.\n[See how to make the ば form here](/guides/verb-forms#conditional).\nNote: when B is a request or an intention (〜て ください, 〜たいです, ...), ば sometimes cannot be used. See the pattern 〜ば / 〜と / 〜たら below.'
       },
-      formTables: [
-        {
-          title: {
-            vi: 'Nhóm I',
-            en: 'Group 1'
-          },
-          summary: {
-            vi: 'Đổi âm trước ます từ hàng い sang hàng え, bỏ ます rồi thêm ば. Phủ định: lấy thể ない, bỏ い, thêm ければ.',
-            en: 'Change the sound before ます from the い row to the え row, drop ます and add ば. Negative: take the ない form, drop い and add ければ.'
-          },
-          columns: [
-            {
-              vi: 'Khẳng định',
-              en: 'Affirmative'
-            },
-            {
-              vi: 'Phủ định',
-              en: 'Negative'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'あいます',
-                en: 'あいます'
-              },
-              polite: { ja: '{会|あ}えば' },
-              plain: { ja: '{会|あ}わなければ' }
-            },
-            {
-              label: {
-                vi: 'ききます',
-                en: 'ききます'
-              },
-              polite: { ja: '{聞|き}けば' },
-              plain: { ja: '{聞|き}かなければ' }
-            },
-            {
-              label: {
-                vi: 'いそぎます',
-                en: 'いそぎます'
-              },
-              polite: { ja: '{急|いそ}げば' },
-              plain: { ja: '{急|いそ}がなければ' }
-            },
-            {
-              label: {
-                vi: 'だします',
-                en: 'だします'
-              },
-              polite: { ja: '{出|だ}せば' },
-              plain: { ja: '{出|だ}さなければ' }
-            },
-            {
-              label: {
-                vi: 'まちます',
-                en: 'まちます'
-              },
-              polite: { ja: '{待|ま}てば' },
-              plain: { ja: '{待|ま}たなければ' }
-            },
-            {
-              label: {
-                vi: 'よびます',
-                en: 'よびます'
-              },
-              polite: { ja: '{呼|よ}べば' },
-              plain: { ja: '{呼|よ}ばなければ' }
-            },
-            {
-              label: {
-                vi: 'のみます',
-                en: 'のみます'
-              },
-              polite: { ja: '{飲|の}めば' },
-              plain: { ja: '{飲|の}まなければ' }
-            },
-            {
-              label: {
-                vi: 'ふります',
-                en: 'ふります'
-              },
-              polite: { ja: '{降|ふ}れば' },
-              plain: { ja: '{降|ふ}らなければ' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm II',
-            en: 'Group 2'
-          },
-          summary: {
-            vi: 'Bỏ ます, thêm れば. Phủ định giống nhóm I.',
-            en: 'Drop ます and add れば. The negative is made as in Group 1.'
-          },
-          columns: [
-            {
-              vi: 'Khẳng định',
-              en: 'Affirmative'
-            },
-            {
-              vi: 'Phủ định',
-              en: 'Negative'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'たべます',
-                en: 'たべます'
-              },
-              polite: { ja: '{食|た}べれば' },
-              plain: { ja: '{食|た}べなければ' }
-            },
-            {
-              label: {
-                vi: 'みます',
-                en: 'みます'
-              },
-              polite: { ja: '{見|み}れば' },
-              plain: { ja: '{見|み}なければ' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm III',
-            en: 'Group 3'
-          },
-          summary: {
-            vi: 'Học thuộc hai động từ này.',
-            en: 'Learn these two verbs by heart.'
-          },
-          columns: [
-            {
-              vi: 'Khẳng định',
-              en: 'Affirmative'
-            },
-            {
-              vi: 'Phủ định',
-              en: 'Negative'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'します',
-                en: 'します'
-              },
-              polite: { ja: 'すれば' },
-              plain: { ja: 'しなければ' }
-            },
-            {
-              label: {
-                vi: 'きます',
-                en: 'きます'
-              },
-              polite: { ja: '{来|く}れば' },
-              plain: { ja: '{来|こ}なければ' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Tính từ い',
-            en: 'い-adjectives'
-          },
-          summary: {
-            vi: 'Bỏ い, thêm ければ. Phủ định: đổi い thành くなければ. Riêng いい thành よければ, よくなければ.',
-            en: 'Drop い and add ければ. Negative: change い to くなければ. Only いい becomes よければ, よくなければ.'
-          },
-          columns: [
-            {
-              vi: 'Khẳng định',
-              en: 'Affirmative'
-            },
-            {
-              vi: 'Phủ định',
-              en: 'Negative'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'たかい',
-                en: 'たかい'
-              },
-              polite: { ja: '{高|たか}ければ' },
-              plain: { ja: '{高|たか}くなければ' }
-            },
-            {
-              label: {
-                vi: 'いい',
-                en: 'いい'
-              },
-              polite: { ja: 'よければ' },
-              plain: { ja: 'よくなければ' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Tính từ な',
-            en: 'な-adjectives'
-          },
-          summary: {
-            vi: 'Bỏ な, thêm なら. Phủ định: thêm じゃなければ.',
-            en: 'Drop な and add なら. Negative: add じゃなければ.'
-          },
-          columns: [
-            {
-              vi: 'Khẳng định',
-              en: 'Affirmative'
-            },
-            {
-              vi: 'Phủ định',
-              en: 'Negative'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'ひま [な]',
-                en: 'ひま [な]'
-              },
-              polite: { ja: '{暇|ひま}なら' },
-              plain: { ja: '{暇|ひま}じゃなければ' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Danh từ',
-            en: 'Nouns'
-          },
-          summary: {
-            vi: 'Thêm なら. Phủ định: thêm じゃなければ.',
-            en: 'Add なら. Negative: add じゃなければ.'
-          },
-          columns: [
-            {
-              vi: 'Khẳng định',
-              en: 'Affirmative'
-            },
-            {
-              vi: 'Phủ định',
-              en: 'Negative'
-            }
-          ],
-          rows: [
-            {
-              label: {
-                vi: 'あめ',
-                en: 'あめ'
-              },
-              polite: { ja: '{雨|あめ}なら' },
-              plain: { ja: '{雨|あめ}じゃなければ' }
-            }
-          ]
-        }
-      ],
       examples: [
         {
           ja: 'いい{天|てん}{気|き}なら、{向|む}こうに{島|しま}が{見|み}えます。',
@@ -786,54 +517,138 @@ export const n4Lesson35: Lesson<Bilingual> = {
             vi: 'Nếu không nhanh lên thì sẽ không kịp đâu.',
             en: "If you don't hurry, you won't make it."
           }
-        },
-        {
-          ja: '{彼|かれ}が{行|い}けば、{私|わたし}も{行|い}きます。',
-          meaning: {
-            vi: 'Nếu anh ấy đi thì tôi cũng đi.',
-            en: "If he goes, I'll go too."
-          }
-        },
-        {
-          ja: 'あした{都|つ}{合|ごう}がよければ、{来|き}てください。',
-          meaning: {
-            vi: 'Ngày mai nếu tiện thì anh/chị đến nhé.',
-            en: "Please come tomorrow if it's convenient for you."
-          }
         }
       ],
-      answers: {
-        explanation: {
-          vi: 'Cách dùng thứ hai: nghe người kia nói rồi đưa ra ý kiến.',
-          en: 'The second use: giving an opinion on what the other person said.'
-        },
-        examples: [
-          {
-            ja: 'あしたまでにレポートを{出|だ}さなければなりませんか？',
-            meaning: {
-              vi: 'Muộn nhất là ngày mai em phải nộp báo cáo ạ?',
-              en: 'Do I have to hand in the report by tomorrow?'
-            },
-            dialogueGroup: 'qa-35-1-1',
-            speaker: {
-              name: 'トム',
-              gender: 'male'
+      parts: [
+        {
+          pattern: '〜ば / 〜なら (reply)',
+          flashcardSentences: [
+            {
+              ja: '{無|む}{理|り}なら、{金|きん}{曜|よう}{日|び}までに{出|だ}してください。',
+              meaning: {
+                vi: 'Nếu không kịp thì muộn nhất là thứ sáu em nộp nhé. (đáp lại lời người kia)',
+                en: "If you can't manage that, please hand it in by Friday. (replying to what was said)"
+              }
             }
+          ],
+          title: {
+            vi: 'Đáp lời: "nếu vậy thì ..."',
+            en: 'Replying: "in that case, ..."'
           },
-          {
-            ja: '{無|む}{理|り}なら、{金|きん}{曜|よう}{日|び}までに{出|だ}してください。',
-            meaning: {
-              vi: 'Nếu không kịp thì muộn nhất là thứ sáu em nộp nhé.',
-              en: "If you can't manage that, please hand it in by Friday."
+          explanation: {
+            vi: 'Dùng khi đáp lại điều người kia vừa nói hoặc tình huống trước mắt: lấy điều đó làm điều kiện rồi nêu ý kiến hay lời khuyên của mình, giống "nếu vậy thì ...".\nVí dụ: học trò hỏi あしたまでに レポートを {出|だ}さなければ なりませんか. Thầy cô đoán học trò lo không nộp kịp, rồi lấy điều đó làm điều kiện: {無|む}{理|り}なら (nếu không kịp), {金|きん}{曜|よう}{日|び}までに {出|だ}して ください.\nCách ghép giống mẫu V-ば phía trên:\n- Động từ và tính từ い: dùng thể ば, như ボールペンが なければ.\n- Tính từ な và danh từ: dùng なら, như {無|む}{理|り}なら ({無|む}{理|り}: quá sức, là tính từ な).\nLưu ý: khi B là lời nhờ, A thường là một tình trạng (ない, わかりません, {無|む}{理|り}, ...). Khi nào được dùng ば thì xem mẫu 〜ば / 〜と / 〜たら phía dưới.',
+            en: 'Use this to reply to what the other person just said, or to the situation in front of you: you take that as the condition and give your opinion or advice, like "in that case, ...".\nExample: a student asks あしたまでに レポートを {出|だ}さなければ なりませんか. The teacher guesses the student is worried about not finishing in time, and takes that as the condition: {無|む}{理|り}なら (if you can\'t manage that), {金|きん}{曜|よう}{日|び}までに {出|だ}して ください.\nIt is formed as in the V-ば pattern above:\n- Verbs and い-adjectives: the ば form, like ボールペンが なければ.\n- な-adjectives and nouns: なら, like {無|む}{理|り}なら ({無|む}{理|り}: too much, impossible, a な-adjective).\nNote: when B is a request, A is usually a state (ない, わかりません, {無|む}{理|り}, ...). For when ば can be used, see the pattern 〜ば / 〜と / 〜たら below.'
+          },
+          examples: [
+            {
+              ja: 'ボールペンがないんですが……。',
+              meaning: {
+                vi: 'Em không có bút bi ạ...',
+                en: "I don't have a ballpoint pen..."
+              },
+              dialogueGroup: 'qa-35-1-2',
+              speaker: {
+                name: 'トム',
+                gender: 'male'
+              }
             },
-            dialogueGroup: 'qa-35-1-1',
-            speaker: {
-              name: '先生',
-              gender: 'male'
+            {
+              ja: 'ボールペンがなければ、{鉛|えん}{筆|ぴつ}で{書|か}いてください。',
+              meaning: {
+                vi: 'Nếu không có bút bi thì em viết bằng bút chì nhé.',
+                en: "If you don't have a ballpoint pen, write in pencil."
+              },
+              dialogueGroup: 'qa-35-1-2',
+              speaker: {
+                name: '先生',
+                gender: 'male'
+              }
             }
+          ],
+          answers: {
+            explanation: {
+              vi: 'Thầy cô không đáp có hay không, mà lấy điều học trò đang lo làm điều kiện ({無|む}{理|り}なら) rồi khuyên.',
+              en: 'The teacher does not answer yes or no, but takes what the student is worried about as the condition ({無|む}{理|り}なら) and gives advice.'
+            },
+            examples: [
+              {
+                ja: 'あしたまでにレポートを{出|だ}さなければなりませんか？',
+                meaning: {
+                  vi: 'Em phải nộp báo cáo muộn nhất là ngày mai ạ?',
+                  en: 'Do I have to hand in the report by tomorrow?'
+                },
+                dialogueGroup: 'qa-35-1-1',
+                speaker: {
+                  name: 'トム',
+                  gender: 'male'
+                }
+              },
+              {
+                ja: '{無|む}{理|り}なら、{金|きん}{曜|よう}{日|び}までに{出|だ}してください。',
+                meaning: {
+                  vi: 'Nếu không kịp thì muộn nhất là thứ sáu em nộp nhé.',
+                  en: "If you can't manage that, please hand it in by Friday."
+                },
+                dialogueGroup: 'qa-35-1-1',
+                speaker: {
+                  name: '先生',
+                  gender: 'male'
+                }
+              }
+            ]
           }
-        ]
-      }
+        },
+        {
+          pattern: '〜ば / 〜と / 〜たら',
+          flashcardSentences: [
+            {
+              ja: '{暇|ひま}なら、{手|て}{伝|つだ}ってください。',
+              meaning: {
+                vi: 'Nếu rảnh thì giúp tôi nhé. (nêu điều kiện)',
+                en: "If you're free, please help me. (stating a condition)"
+              }
+            }
+          ],
+          title: {
+            vi: 'Chọn 〜ば, 〜と hay 〜たら',
+            en: 'Choosing 〜ば, 〜と or 〜たら'
+          },
+          explanation: {
+            vi: 'Tiếng Nhật có ba mẫu cho "nếu A thì B": 〜ば, [〜と](n5-23: V (dictionary form) ＋ と) và [〜たら](n5-25: V-たら). Nhiều câu dùng mẫu nào cũng được.\nKhông dùng ば khi có đủ hai điều: vế sau là lời nhờ, mệnh lệnh, ý định hay mong muốn (〜て ください, 〜たいです, ...), và cả hai vế do cùng một người làm.\nVế sau ở dạng 〜ます là ý định khi đó là việc người nói định làm ({私|わたし}も {行|い}きます). Việc tự xảy ra ({窓|まど}が {開|あ}きます, {雨|あめ}が {降|ふ}ります) hay việc của người khác ({田|た}{中|なか}さんが {来|き}ます) thì chỉ là kể việc.\nKhi có đủ hai điều thì dùng たら:\n- Lời nhờ: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください (nếu đến Tokyo thì hãy liên lạc với tôi). Người đến Tokyo và người liên lạc đều là người nghe, nên không nói {東|とう}{京|きょう}へ {来|く}れば.\n- Ý định, mong muốn: {日|に}{本|ほん}へ {行|い}ったら、{富|ふ}{士|じ}{山|さん}に {登|のぼ}りたいです (nếu đi Nhật thì tôi muốn leo núi Phú Sĩ). Người đi Nhật và người muốn leo núi đều là tôi, nên không nói {日|に}{本|ほん}へ {行|い}けば.\nCác trường hợp sau thì dùng ば được:\n- Vế sau chỉ kể một việc sẽ xảy ra, không phải lời nhờ hay ý định: ボタンを {押|お}せば、{窓|まど}が {開|あ}きます (nhấn nút thì cửa sổ mở).\n- Hai vế do hai người khác nhau làm: {彼|かれ}が {行|い}けば、{私|わたし}も {行|い}きます (anh ấy đi thì tôi cũng đi). Anh ấy đi, còn tôi là người có ý định.\n- Vế trước là một tình trạng, không phải việc ai làm: あります, います, わかります, [thể khả năng](n4-27: V-potential), tính từ い (〜ければ), tính từ な và danh từ (〜なら, dạng điều kiện ば của hai loại từ này): あした {都|つ}{合|ごう}が よければ、{来|き}て ください (ngày mai nếu tiện thì anh/chị đến nhé).\n- Vế trước ở thể ない: "không dùng", "không đi" là không làm gì cả, nên cũng tính như một tình trạng: {使|つか}わなければ、{返|かえ}して ください (nếu không dùng thì hãy trả lại).\nBa mẫu khác nhau như sau:\n- 〜と: hễ A thì lần nào cũng B, như máy móc, đường đi, việc tự nhiên. Vế sau không thể là ý định hay lời nhờ.\n- 〜ば: nhấn vào điều kiện, cần có A thì mới có B. Hay dùng khi hỏi hay chỉ cách làm: どうすれば いいですか (tôi nên làm thế nào?). Câu ボタンを {押|お}せば ở trên dùng と cũng được.\n- 〜たら: dùng rộng nhất, vế sau là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện hơn là khi viết.\nKhông chắc thì cứ dùng たら.',
+            en: 'Japanese has three patterns for "if A, then B": 〜ば, [〜と](n5-23: V (dictionary form) ＋ と) and [〜たら](n5-25: V-たら). Many sentences can use any of them.\nDo not use ば when both of these are true: the second part is a request, an order, an intention or a wish (〜て ください, 〜たいです, ...), and the same person does both parts.\nA second part in the 〜ます form is an intention when it is something the speaker plans to do ({私|わたし}も {行|い}きます). Something that happens by itself ({窓|まど}が {開|あ}きます, {雨|あめ}が {降|ふ}ります) or something another person does ({田|た}{中|なか}さんが {来|き}ます) is just a statement.\nWhen both are true, use たら:\n- A request: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください (if you come to Tokyo, please contact me). The person who comes to Tokyo and the person who makes contact are both the listener, so do not say {東|とう}{京|きょう}へ {来|く}れば.\n- An intention or a wish: {日|に}{本|ほん}へ {行|い}ったら、{富|ふ}{士|じ}{山|さん}に {登|のぼ}りたいです (if I go to Japan, I want to climb Mt. Fuji). The person who goes to Japan and the person who wants to climb are both me, so do not say {日|に}{本|ほん}へ {行|い}けば.\nIn these cases ば is fine:\n- The second part only tells what will happen, not a request or an intention: ボタンを {押|お}せば、{窓|まど}が {開|あ}きます (if you press the button, the window opens).\n- Two different people do the two parts: {彼|かれ}が {行|い}けば、{私|わたし}も {行|い}きます (if he goes, I\'ll go too). He is the one who goes, and I am the one with the intention.\n- The first part is a state, not something someone does: あります, います, わかります, [the potential form](n4-27: V-potential), い-adjectives (〜ければ), な-adjectives and nouns (〜なら, the ば conditional of these two): あした {都|つ}{合|ごう}が よければ、{来|き}て ください (please come tomorrow if it\'s convenient for you).\n- The first part is in the ない form: "not using" or "not going" means doing nothing, so it also counts as a state: {使|つか}わなければ、{返|かえ}して ください (if you\'re not using it, please give it back).\nHow the three differ:\n- 〜と: whenever A happens, B always follows, as with machines, directions or nature. The second part cannot be an intention or a request.\n- 〜ば: stresses the condition: B needs A. Common when asking or explaining how to do something: どうすれば いいですか (what should I do?). The ボタンを {押|お}せば sentence above also works with と.\n- 〜たら: the widest use. The second part can be an intention or a request. It is more common in conversation than in writing.\nIf you are not sure, use たら.'
+          },
+          examples: [
+            {
+              ja: '{彼|かれ}が{行|い}けば、{私|わたし}も{行|い}きます。',
+              meaning: {
+                vi: 'Nếu anh ấy đi thì tôi cũng đi.',
+                en: "If he goes, I'll go too."
+              }
+            },
+            {
+              ja: 'あした{都|つ}{合|ごう}がよければ、{来|き}てください。',
+              meaning: {
+                vi: 'Ngày mai nếu tiện thì anh/chị đến nhé.',
+                en: "Please come tomorrow if it's convenient for you."
+              }
+            },
+            {
+              ja: '{使|つか}わなければ、{返|かえ}してください。',
+              meaning: {
+                vi: 'Nếu không dùng thì hãy trả lại.',
+                en: "If you're not using it, please give it back."
+              }
+            },
+            {
+              ja: '{東|とう}{京|きょう}へ{来|き}たら、{連|れん}{絡|らく}してください。',
+              meaning: {
+                vi: 'Nếu đến Tokyo thì hãy liên lạc với tôi.',
+                en: 'If you come to Tokyo, please contact me.'
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       pattern: 'N なら',
@@ -883,8 +698,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Speaking of N, ~'
       },
       explanation: {
-        vi: 'Người kia vừa nhắc tới N, mình tiếp lời bằng N なら rồi đưa ra lời khuyên hay thông tin về N.\nKhác N なら ở điểm 1:\n- Điểm 1: N là điều kiện, "nếu là N thì ..." ({雨|あめ}なら: nếu trời mưa).\n- Ở đây: N là chủ đề, "nói về N thì ..." ({温|おん}{泉|せん}なら: nói về suối nước nóng thì).',
-        en: 'The other person has just mentioned N. Pick it up with N なら, then give advice or information about it.\nHow it differs from N なら in point 1:\n- Point 1: N is a condition, "if it is N, ..." ({雨|あめ}なら: if it rains).\n- Here: N is the topic, "as for N, ..." ({温|おん}{泉|せん}なら: as for hot springs).'
+        vi: 'Người kia vừa nhắc tới N, mình tiếp lời bằng N なら rồi đưa ra lời khuyên hay thông tin về N.\nKhác N なら ở mẫu V-ば phía trên:\n- Ở mẫu V-ば: N là điều kiện, "nếu là N thì ..." ({雨|あめ}なら: nếu trời mưa).\n- Ở đây: N là chủ đề, "nói về N thì ..." ({温|おん}{泉|せん}なら: nói về suối nước nóng thì).',
+        en: 'The other person has just mentioned N. Pick it up with N なら, then give advice or information about it.\nHow it differs from N なら in the V-ば pattern above:\n- In V-ば: N is a condition, "if it is N, ..." ({雨|あめ}なら: if it rains).\n- Here: N is the topic, "as for N, ..." ({温|おん}{泉|せん}なら: as for hot springs).'
       },
       examples: [
         {
@@ -981,8 +796,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Polite negative question'
       },
       explanation: {
-        vi: 'N は ありませんか: hỏi có N hay không, cùng nghĩa với N は ありますか.\nHỏi bằng dạng phủ định thì người nghe dễ trả lời là "không có" hơn, nên nghe lịch sự hơn. Dịch ra tiếng Việt vẫn là "có ... không ạ?".\nKhác V-ませんか ở bài 6 là lời rủ ({行|い}きませんか: đi cùng tôi không?).',
-        en: 'N は ありませんか asks whether there is N. It means the same as N は ありますか.\nThe negative question makes it easier for the listener to answer "no, there isn\'t", so it sounds more polite.\nDo not mix it up with V-ませんか in Lesson 6, which is an invitation ({行|い}きませんか: would you like to go with me?).'
+        vi: 'N は ありませんか: hỏi có N hay không, cùng nghĩa với N は ありますか.\nHỏi bằng dạng phủ định thì người nghe dễ trả lời là "không có" hơn, nên nghe lịch sự hơn. Dịch ra tiếng Việt vẫn là "có ... không ạ?".\nKhác [V-ませんか](n5-6: V ませんか) là lời rủ ({行|い}きませんか: đi cùng tôi không?).',
+        en: 'N は ありませんか asks whether there is N. It means the same as N は ありますか.\nThe negative question makes it easier for the listener to answer "no, there isn\'t", so it sounds more polite. In English it is still just "Is there ...?" or "Do you have ...?".\nDo not mix it up with [V-ませんか](n5-6: V ませんか), which is an invitation ({行|い}きませんか: would you like to go with me?).'
       },
       examples: [],
       answers: {
@@ -1098,8 +913,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Asking for advice'
       },
       explanation: {
-        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn: từ để hỏi (どこ, いつ, だれ, {何|なに}, どう, ...) + thể ば + いいですか.\nNghĩa giống 〜たら いいですか ở bài 26.',
-        en: "Use this when you don't know what to do and ask the listener for advice or instructions: question word (どこ, いつ, だれ, {何|なに}, どう, ...) + ば form + いいですか.\nIt means the same as 〜たら いいですか in Lesson 26."
+        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn, giống "tôi nên ...?".\nCách ghép: từ để hỏi + thể ば + いいですか. Từ để hỏi (trên dòng mẫu ghi là {疑|ぎ}{問|もん}{詞|し}) là どこ, いつ, だれ, {何|なに}, どう, ...\nLưu ý: nghĩa giống [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか).',
+        en: 'Use this when you don\'t know what to do and ask the listener for advice or instructions, like "what should I ...?".\nHow to form it: question word + ば form + いいですか. The question word ({疑|ぎ}{問|もん}{詞|し} in the pattern line) is どこ, いつ, だれ, {何|なに}, どう, ...\nNote: it means the same as [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか).'
       },
       examples: [],
       answers: {
@@ -1211,8 +1026,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'The more ~, the more ~'
       },
       explanation: {
-        vi: 'Lặp lại cùng một từ để nói "càng ... càng ...": lần đầu ở thể ば, lần sau thêm ほど.\n- Động từ: lần sau ở thể nguyên dạng ({練|れん}{習|しゅう}すれば {練|れん}{習|しゅう}するほど, hay nói gọn là {練|れん}{習|しゅう}すれば するほど).\n- Tính từ い: lần sau giữ nguyên ({安|やす}ければ {安|やす}いほど).\n- Tính từ な: lần đầu dùng なら, lần sau giữ な ({便|べん}{利|り}なら {便|べん}{利|り}なほど).',
-        en: 'Repeat the same word to say "the more ..., the more ...": first in the ば form, then with ほど.\n- Verb: the second time in the dictionary form ({練|れん}{習|しゅう}すれば {練|れん}{習|しゅう}するほど, usually shortened to {練|れん}{習|しゅう}すれば するほど).\n- い-adjective: unchanged the second time ({安|やす}ければ {安|やす}いほど).\n- な-adjective: なら the first time, keep な the second time ({便|べん}{利|り}なら {便|べん}{利|り}なほど).'
+        vi: 'Dùng để nói "càng ... càng ...": một thứ càng tăng thì thứ kia càng đổi theo. Câu là A-ば A-ほど B: A là điều tăng lên, nói hai lần, lần đầu ở thể ば, lần sau thêm ほど. B là điều đổi theo, đứng sau ほど.\nVí dụ: パソコンは {軽|かる}ければ {軽|かる}いほど {便|べん}{利|り}です (máy tính càng nhẹ càng tiện).\n- Động từ: lần sau ở thể nguyên dạng: {練|れん}{習|しゅう}すれば {練|れん}{習|しゅう}するほど, hay nói gọn là {練|れん}{習|しゅう}すれば するほど.\n- Tính từ い: lần sau giữ nguyên: {安|やす}ければ {安|やす}いほど.\n- Tính từ な: lần đầu dùng なら, lần sau giữ な: {便|べん}{利|り}なら {便|べん}{利|り}なほど.',
+        en: 'Use this to say "the more ..., the more ...": as one thing increases, the other changes with it. The sentence is A-ば A-ほど B: A is what increases, said twice, first in the ば form, then with ほど. B is what changes, and it comes after ほど.\nExample: パソコンは {軽|かる}ければ {軽|かる}いほど {便|べん}{利|り}です (the lighter a computer is, the handier it is).\n- Verb: the second time in the dictionary form: {練|れん}{習|しゅう}すれば {練|れん}{習|しゅう}するほど, or for short {練|れん}{習|しゅう}すれば するほど.\n- い-adjective: unchanged the second time: {安|やす}ければ {安|やす}いほど.\n- な-adjective: なら the first time, keep な the second time: {便|べん}{利|り}なら {便|べん}{利|り}なほど.'
       },
 
       examples: [

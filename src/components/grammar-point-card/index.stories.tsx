@@ -8,7 +8,7 @@ const meta = {
     layout: 'padded'
   },
   args: {
-    index: 1,
+    number: '1',
     point: {
       pattern: 'N は N です',
       title: 'A là B (câu khẳng định)',
@@ -35,7 +35,7 @@ export const Default: Story = {};
 
 export const RedundantTitleHidden: Story = {
   args: {
-    index: 4,
+    number: '4',
     point: {
       pattern: 'どこ / どちら',
       title: 'どこ / どちら',
@@ -53,7 +53,7 @@ export const RedundantTitleHidden: Story = {
 
 export const MiniDialogue: Story = {
   args: {
-    index: 12,
+    number: '12',
     point: {
       pattern: '〜 ね',
       title: 'ね (nhỉ / đúng không ạ)',

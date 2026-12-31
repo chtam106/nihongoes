@@ -14,6 +14,7 @@ import {
   type CourseLevel,
   type Lesson
 } from '@/constants/courses/index.ts';
+import { grammarPointCount } from '@/constants/courses/levels.ts';
 import { MOCK_TEST_PATH, mockLevelAnchor, mockLevelName } from '@/constants/mock-tests/paths.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { courseLevelParams, pageParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -74,7 +75,7 @@ export default async function Page({ params }: PageProps<{ jlptLevel: string }>)
             >
               {t('course.counts', {
                 vocab: lesson.vocab.length + (lesson.phrases?.length ?? 0),
-                grammar: lesson.grammar.length
+                grammar: grammarPointCount(lesson.grammar)
               })}
             </Typography>
           </Box>
