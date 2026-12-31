@@ -619,7 +619,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
           before: 'このコップは{割|わ}れ',
           answer: 'にくくて',
           after: '、{安|あん}{全|ぜん}ですよ。',
-          distractors: ['にくいて', 'にくいで', 'にくいくて'],
+          distractors: ['やすくて', 'にくいて', 'にくいくて'],
           meaning: {
             vi: 'Cái cốc này khó vỡ nên an toàn đấy.',
             en: "This glass doesn't break easily, so it's safe."
@@ -867,8 +867,8 @@ export const n4Lesson44: Lesson<Bilingual> = {
         en: 'Choosing, deciding'
       },
       explanation: {
-        vi: 'N に します: chọn hoặc quyết định N, hay dùng khi gọi món, chọn phòng, chọn ngày, ...\nThứ được đem ra chọn thường đi với は: {飲|の}み{物|もの}は コーヒーに します.\nKhác với N1 を N2 に します ở điểm trên: ở đây không làm cho gì thay đổi, chỉ chọn N.',
-        en: 'N に します: choose or decide on N, often used when you order food, pick a room, set a day, ...\nWhat you are choosing for usually takes は: {飲|の}み{物|もの}は コーヒーに します.\nThis is different from N1 を N2 に します in the point above: here nothing is changed, you only choose N.'
+        vi: 'N に します: chọn hoặc quyết định N, hay dùng khi gọi món, chọn phòng, chọn ngày, ...\nThứ được đem ra chọn thường đi với は: {飲|の}み{物|もの}は コーヒーに します.\nKhác với [N1 を N2 に します](n4-44: N1 を い-adj-く / な-adj に / N2 に します): ở đây không làm thay đổi thứ gì, chỉ chọn N.',
+        en: 'N に します: choose or decide on N, often used when you order food, pick a room, set a day, ...\nWhat you are choosing for usually takes は: {飲|の}み{物|もの}は コーヒーに します.\nThis is different from [N1 を N2 に します](n4-44: N1 を い-adj-く / な-adj に / N2 に します): here nothing is changed, you only choose N.'
       },
 
       examples: [

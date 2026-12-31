@@ -630,8 +630,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Casual negative'
       },
       explanation: {
-        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng 〜ません. Thể ない còn là nền để ghép các mẫu 〜ないで ください, 〜なければ なりません, 〜なくても いいです trong bài này.',
-        en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use 〜ません. The ない form is also the base for the patterns 〜ないで ください, 〜なければ なりません and 〜なくても いいです in this lesson.'
+        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng 〜ません. Thể ない còn là nền để ghép các mẫu [〜ないで ください](n5-17: V-ないで ください), [〜なければ なりません](n5-17: V-なければ なりません), [〜なくても いいです](n5-17: V-なくても いいです) trong bài này.',
+        en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use 〜ません. The ない form is also the base for the patterns [〜ないで ください](n5-17: V-ないで ください), [〜なければ なりません](n5-17: V-なければ なりません) and [〜なくても いいです](n5-17: V-なくても いいです) in this lesson.'
       },
       link: {
         href: `${routes.guides.verbForms}#nai`,
@@ -712,8 +712,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: "Please don't ~"
       },
       explanation: {
-        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください. Mẫu này còn dùng để trấn an người nghe, chẳng hạn khi bảo ai đó đừng lo. Còn muốn nói một việc không bắt buộc phải làm thì dùng V-なくても いいです (điểm 4).',
-        en: 'Take the ない form and add で ください to politely ask someone not to do something. It is the negative of V-て ください. You can also use it to reassure the listener, for example when you tell someone not to worry. To say that something does not have to be done, use V-なくても いいです (point 4).'
+        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của [V-て ください](n5-14: V-て ください). Mẫu này còn dùng để trấn an người nghe, chẳng hạn khi bảo ai đó đừng lo. Còn muốn nói một việc không bắt buộc phải làm thì dùng [V-なくても いいです](n5-17: V-なくても いいです).',
+        en: 'Take the ない form and add で ください to politely ask someone not to do something. It is the negative of [V-て ください](n5-14: V-て ください). You can also use it to reassure the listener, for example when you tell someone not to worry. To say that something does not have to be done, use [V-なくても いいです](n5-17: V-なくても いいです).'
       },
       examples: [
         {
@@ -816,8 +816,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Phải làm thì trả lời はい、〜なければ なりません, hoặc nhờ thẳng bằng はい、V-て ください. Không cần làm thì xem điểm tiếp theo.',
-          en: "If it has to be done, answer はい、〜なければ なりません, or simply ask the person to do it with はい、V-て ください. If it doesn't have to be done, see the next point."
+          vi: 'Phải làm thì trả lời はい、〜なければ なりません, hoặc nhờ thẳng bằng はい、V-て ください. Không cần làm thì trả lời いいえ、[〜なくても いいです](n5-17: V-なくても いいです).',
+          en: "If it has to be done, answer はい、〜なければ なりません, or simply ask the person to do it with はい、V-て ください. If it doesn't have to be done, answer いいえ、[〜なくても いいです](n5-17: V-なくても いいです)."
         },
         examples: [
           {
@@ -905,8 +905,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: "Don't have to ~"
       },
       explanation: {
-        vi: 'V-なくても いいです nghĩa là không cần làm. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: {書|か}かない → {書|か}かなくても いいです (không cần viết). Đừng nhầm với V-ないで ください (đừng làm).',
-        en: "V-なくても いいです means that you don't have to do something. Take the ない form, drop the final い and add くても いいです. For example: {書|か}かない → {書|か}かなくても いいです (don't have to write). Do not confuse it with V-ないで ください (please don't do it)."
+        vi: 'V-なくても いいです nghĩa là không cần làm. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: {書|か}かない → {書|か}かなくても いいです (không cần viết). Đừng nhầm với [V-ないで ください](n5-17: V-ないで ください) (đừng làm).',
+        en: "V-なくても いいです means that you don't have to do something. Take the ない form, drop the final い and add くても いいです. For example: {書|か}かない → {書|か}かなくても いいです (don't have to write). Do not confuse it with [V-ないで ください](n5-17: V-ないで ください) (please don't do it)."
       },
 
       examples: [
@@ -1086,8 +1086,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'By ~'
       },
       explanation: {
-        vi: 'N までに V: việc phải xong chậm nhất vào lúc N, đúng lúc N vẫn được. {金|きん}{曜|よう}{日|び}までに {出|だ}します là nộp chậm nhất vào thứ sáu. Còn まで một mình là việc kéo dài suốt đến lúc đó. {金|きん}{曜|よう}{日|び}まで {休|やす}みます là nghỉ đến hết thứ sáu.',
-        en: 'N までに V: the action must be done no later than N, and N itself is still in time. {金|きん}{曜|よう}{日|び}までに {出|だ}します means handing something in by Friday. まで on its own is for something that continues the whole time up to that point. {金|きん}{曜|よう}{日|び}まで {休|やす}みます means being off through Friday.'
+        vi: 'N までに V: việc phải xong chậm nhất vào lúc N, đúng lúc N vẫn được. {金|きん}{曜|よう}{日|び}までに {出|だ}します là nộp chậm nhất vào thứ sáu. Còn [まで](n5-4: N1 から N2 まで) một mình là việc kéo dài suốt đến lúc đó. {金|きん}{曜|よう}{日|び}まで {休|やす}みます là nghỉ đến hết thứ sáu.',
+        en: 'N までに V: the action must be done no later than N, and N itself is still in time. {金|きん}{曜|よう}{日|び}までに {出|だ}します means handing something in by Friday. [まで](n5-4: N1 から N2 まで) on its own is for something that continues the whole time up to that point. {金|きん}{曜|よう}{日|び}まで {休|やす}みます means being off through Friday.'
       },
 
       examples: [

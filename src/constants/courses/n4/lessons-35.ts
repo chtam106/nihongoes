@@ -493,8 +493,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Stating a condition, and the forms'
       },
       explanation: {
-        vi: 'Dùng để nói điều kiện: phải có A thì mới có B, giống "nếu A thì B". Hay dùng khi chỉ cách làm một việc, hoặc nhắc ai phải làm gì thì mới được việc.\nCâu là A ば、B, A đổi sang thể ば (thể điều kiện). Tính từ な và danh từ thì thêm なら.\n[Xem cách chia thể ば ở đây](/guides/verb-forms#conditional).\nLưu ý: khi B là lời nhờ hay ý định (〜て ください, 〜たいです, ...) thì có lúc không dùng ば được, xem mẫu 〜ば / 〜と / 〜たら phía dưới.',
-        en: 'Use this to state a condition: B happens only if A is met, like "if A, then B". It is common when you explain how to do something, or tell someone what they must do for things to work.\nThe sentence is A ば、B, with A in the ば form (the conditional form). な-adjectives and nouns add なら instead.\n[See how to make the ば form here](/guides/verb-forms#conditional).\nNote: when B is a request or an intention (〜て ください, 〜たいです, ...), ば sometimes cannot be used. See the pattern 〜ば / 〜と / 〜たら below.'
+        vi: 'Dùng để nói điều kiện: phải có A thì mới có B, giống "nếu A thì B". Hay dùng khi chỉ cách làm một việc, hoặc nhắc ai phải làm gì thì mới được việc.\nCâu là A ば、B, A đổi sang thể ば (thể điều kiện). Tính từ な và danh từ thì thêm なら.\n[Xem cách chia thể ば ở đây](/guides/verb-forms#conditional).\nLưu ý: khi B là lời nhờ hay ý định (〜て ください, 〜たいです, ...) thì có lúc không dùng ば được, xem [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).',
+        en: 'Use this to state a condition: B happens only if A is met, like "if A, then B". It is common when you explain how to do something, or tell someone what they must do for things to work.\nThe sentence is A ば、B, with A in the ば form (the conditional form). な-adjectives and nouns add なら instead.\n[See how to make the ば form here](/guides/verb-forms#conditional).\nNote: when B is a request or an intention (〜て ください, 〜たいです, ...), ば sometimes cannot be used. See [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).'
       },
       examples: [
         {
@@ -536,8 +536,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
             en: 'Replying: "in that case, ..."'
           },
           explanation: {
-            vi: 'Dùng khi đáp lại điều người kia vừa nói hoặc tình huống trước mắt: lấy điều đó làm điều kiện rồi nêu ý kiến hay lời khuyên của mình, giống "nếu vậy thì ...".\nVí dụ: học trò hỏi あしたまでに レポートを {出|だ}さなければ なりませんか. Thầy cô đoán học trò lo không nộp kịp, rồi lấy điều đó làm điều kiện: {無|む}{理|り}なら (nếu không kịp), {金|きん}{曜|よう}{日|び}までに {出|だ}して ください.\nCách ghép giống mẫu V-ば phía trên:\n- Động từ và tính từ い: dùng thể ば, như ボールペンが なければ.\n- Tính từ な và danh từ: dùng なら, như {無|む}{理|り}なら ({無|む}{理|り}: quá sức, là tính từ な).\nLưu ý: khi B là lời nhờ, A thường là một tình trạng (ない, わかりません, {無|む}{理|り}, ...). Khi nào được dùng ば thì xem mẫu 〜ば / 〜と / 〜たら phía dưới.',
-            en: 'Use this to reply to what the other person just said, or to the situation in front of you: you take that as the condition and give your opinion or advice, like "in that case, ...".\nExample: a student asks あしたまでに レポートを {出|だ}さなければ なりませんか. The teacher guesses the student is worried about not finishing in time, and takes that as the condition: {無|む}{理|り}なら (if you can\'t manage that), {金|きん}{曜|よう}{日|び}までに {出|だ}して ください.\nIt is formed as in the V-ば pattern above:\n- Verbs and い-adjectives: the ば form, like ボールペンが なければ.\n- な-adjectives and nouns: なら, like {無|む}{理|り}なら ({無|む}{理|り}: too much, impossible, a な-adjective).\nNote: when B is a request, A is usually a state (ない, わかりません, {無|む}{理|り}, ...). For when ば can be used, see the pattern 〜ば / 〜と / 〜たら below.'
+            vi: 'Dùng khi đáp lại điều người kia vừa nói hoặc tình huống trước mắt: lấy điều đó làm điều kiện rồi nêu ý kiến hay lời khuyên của mình, giống "nếu vậy thì ...".\nCách ghép giống [V-ば](n4-35: V-ば):\n- Động từ và tính từ い: dùng thể ば, như ボールペンが なければ.\n- Tính từ な và danh từ: dùng なら, như {無|む}{理|り}なら ({無|む}{理|り}: quá sức, là tính từ な).\nLưu ý: khi B là lời nhờ, A thường là một tình trạng (ない, わかりません, {無|む}{理|り}, ...). Khi nào được dùng ば thì xem [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).',
+            en: 'Use this to reply to what the other person just said, or to the situation in front of you: you take that as the condition and give your opinion or advice, like "in that case, ...".\nIt is formed as in [V-ば](n4-35: V-ば):\n- Verbs and い-adjectives: the ば form, like ボールペンが なければ.\n- な-adjectives and nouns: なら, like {無|む}{理|り}なら ({無|む}{理|り}: too much, impossible, a な-adjective).\nNote: when B is a request, A is usually a state (ない, わかりません, {無|む}{理|り}, ...). For when ば can be used, see [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).'
           },
           examples: [
             {
@@ -567,8 +567,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
           ],
           answers: {
             explanation: {
-              vi: 'Thầy cô không đáp có hay không, mà lấy điều học trò đang lo làm điều kiện ({無|む}{理|り}なら) rồi khuyên.',
-              en: 'The teacher does not answer yes or no, but takes what the student is worried about as the condition ({無|む}{理|り}なら) and gives advice.'
+              vi: 'Thầy cô không đáp có hay không, mà đoán học trò lo không nộp kịp, lấy điều đó làm điều kiện ({無|む}{理|り}なら: nếu không kịp) rồi khuyên.',
+              en: 'The teacher does not answer yes or no, but guesses the student is worried about not finishing in time, takes that as the condition ({無|む}{理|り}なら: if you cannot manage that) and gives advice.'
             },
             examples: [
               {
@@ -683,10 +683,10 @@ export const n4Lesson35: Lesson<Bilingual> = {
           }
         },
         {
-          before: '「パソコンを{買|か}いたいんですが。」「パソコンなら、あの{店|みせ}',
-          answer: 'が',
-          after: '{安|やす}いですよ。」',
-          distractors: ['を', 'に', 'へ'],
+          before: '「パソコンを{買|か}いたいんですが。」「パソコン',
+          answer: 'なら',
+          after: '、あの{店|みせ}が{安|やす}いですよ。」',
+          distractors: ['が', 'を', 'で'],
           meaning: {
             vi: 'Tôi muốn mua máy tính. - Mua máy tính thì cửa hàng kia rẻ đấy.',
             en: "I want to buy a computer. - If it's a computer you want, that store over there is cheap."
@@ -698,8 +698,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Speaking of N, ~'
       },
       explanation: {
-        vi: 'Người kia vừa nhắc tới N, mình tiếp lời bằng N なら rồi đưa ra lời khuyên hay thông tin về N.\nKhác N なら ở mẫu V-ば phía trên:\n- Ở mẫu V-ば: N là điều kiện, "nếu là N thì ..." ({雨|あめ}なら: nếu trời mưa).\n- Ở đây: N là chủ đề, "nói về N thì ..." ({温|おん}{泉|せん}なら: nói về suối nước nóng thì).',
-        en: 'The other person has just mentioned N. Pick it up with N なら, then give advice or information about it.\nHow it differs from N なら in the V-ば pattern above:\n- In V-ば: N is a condition, "if it is N, ..." ({雨|あめ}なら: if it rains).\n- Here: N is the topic, "as for N, ..." ({温|おん}{泉|せん}なら: as for hot springs).'
+        vi: 'Người kia vừa nhắc tới N, mình tiếp lời bằng N なら rồi đưa ra lời khuyên hay thông tin về N.\nKhác N なら ở mẫu [V-ば](n4-35: V-ば):\n- Ở mẫu V-ば: N là điều kiện, "nếu là N thì ..." ({雨|あめ}なら: nếu trời mưa).\n- Ở đây: N là chủ đề, "nói về N thì ..." ({温|おん}{泉|せん}なら: nói về suối nước nóng thì).',
+        en: 'The other person has just mentioned N. Pick it up with N なら, then give advice or information about it.\nHow it differs from N なら in [V-ば](n4-35: V-ば):\n- In V-ば: N is a condition, "if it is N, ..." ({雨|あめ}なら: if it rains).\n- Here: N is the topic, "as for N, ..." ({温|おん}{泉|せん}なら: as for hot springs).'
       },
       examples: [
         {
@@ -913,8 +913,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
         en: 'Asking for advice'
       },
       explanation: {
-        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn, giống "tôi nên ...?".\nCách ghép: từ để hỏi + thể ば + いいですか. Từ để hỏi (trên dòng mẫu ghi là {疑|ぎ}{問|もん}{詞|し}) là どこ, いつ, だれ, {何|なに}, どう, ...\nLưu ý: nghĩa giống [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか).',
-        en: 'Use this when you don\'t know what to do and ask the listener for advice or instructions, like "what should I ...?".\nHow to form it: question word + ば form + いいですか. The question word ({疑|ぎ}{問|もん}{詞|し} in the pattern line) is どこ, いつ, だれ, {何|なに}, どう, ...\nNote: it means the same as [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか).'
+        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn, giống "tôi nên ...?".\nCách ghép: từ để hỏi + thể ば + いいですか. Từ để hỏi (trên dòng mẫu ghi là {疑|ぎ}{問|もん}{詞|し}) là どこ, いつ, だれ, {何|なに}, どう, ...\nLưu ý: nghĩa giống [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか), nhưng nghe hơi trang trọng hơn.',
+        en: 'Use this when you don\'t know what to do and ask the listener for advice or instructions, like "what should I ...?".\nHow to form it: question word + ば form + いいですか. The question word ({疑|ぎ}{問|もん}{詞|し} in the pattern line) is どこ, いつ, だれ, {何|なに}, どう, ...\nNote: it means the same as [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか), but it sounds a little more formal.'
       },
       examples: [],
       answers: {

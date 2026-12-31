@@ -471,7 +471,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
         {
           ja: '{友|とも}{達|だち}がいなくて、{寂|さび}しいです。',
           meaning: {
-            vi: 'Tôi không có bạn nên thấy buồn. (chỉ nói cảm xúc, không nhấn mạnh lý do)',
+            vi: 'Tôi không có bạn bè nên thấy buồn. (chỉ nói cảm xúc, không nhấn mạnh lý do)',
             en: "I'm lonely, having no friends. (just telling a feeling, not stressing the reason)"
           }
         },
@@ -505,7 +505,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
           before: '{家|か}{族|ぞく}に',
           answer: '{会|あ}えなくて',
           after: '、{寂|さび}しいです。',
-          distractors: ['{会|あ}えないて', '{会|あ}えなかって', '{会|あ}えなく'],
+          distractors: ['{会|あ}えないて', '{会|あ}えなかって', '{会|あ}えないで'],
           meaning: {
             vi: 'Không được gặp gia đình nên tôi buồn.',
             en: "I can't see my family, so I'm lonely."
@@ -581,8 +581,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
         {
           ja: 'あしたは{休|やす}みなので、{友|とも}{達|だち}と{海|うみ}へ{行|い}きます。',
           meaning: {
-            vi: 'Mai là ngày nghỉ nên tôi sẽ đi biển với bạn. (nêu lý do nhẹ nhàng, lịch sự)',
-            en: "Tomorrow is my day off, so I'm going to the beach with a friend. (a soft, polite reason)"
+            vi: 'Mai là ngày nghỉ nên tôi sẽ đi biển với bạn bè. (nêu lý do nhẹ nhàng, lịch sự)',
+            en: "Tomorrow is my day off, so I'm going to the beach with friends. (a soft, polite reason)"
           }
         }
       ],

@@ -788,7 +788,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
           after: '{時計|とけい}は{日|に}{本|ほん}のです。',
           distractors: ['この', 'あの', 'それ'],
           meaning: {
-            vi: 'Cái đồng hồ đó là hàng Nhật.',
+            vi: 'Cái đồng hồ đó là hàng Nhật. (vật ở gần người nghe)',
             en: 'That watch is a Japanese one. (near the listener)'
           }
         },
@@ -804,8 +804,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Khác với これ/それ/あれ, nhóm này không đứng một mình mà phải có danh từ theo sau: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
-        en: 'Unlike これ/それ/あれ, these words cannot stand alone. A noun has to follow: この{本|ほん} = "this book". You cannot say これ{本|ほん}.\nThe distances are the same as for これ, それ, あれ: この is near the speaker, その is near the listener, あの is far from both. You can use these words for people too: あの{人|ひと} (that person over there).\nTo ask "which" out of three or more, use どれ (on its own, like これ) or どの + noun (like この). For example: リンさんの {傘|かさ}は どれですか (Which one is Ms. Lin\'s umbrella?).'
+        vi: 'Khác với [これ/それ/あれ](n5-2: これ / それ / あれ は N です), nhóm này không đứng một mình mà phải có danh từ theo sau: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
+        en: 'Unlike [これ/それ/あれ](n5-2: これ / それ / あれ は N です), these words cannot stand alone. A noun has to follow: この{本|ほん} = "this book". You cannot say これ{本|ほん}.\nThe distances are the same as for これ, それ, あれ: この is near the speaker, その is near the listener, あの is far from both. You can use these words for people too: あの{人|ひと} (that person over there).\nTo ask "which" out of three or more, use どれ (on its own, like これ) or どの + noun (like この). For example: リンさんの {傘|かさ}は どれですか (Which one is Ms. Lin\'s umbrella?).'
       },
 
       examples: [
@@ -880,8 +880,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'の (owner / content / origin)'
       },
       explanation: {
-        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時計|とけい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).',
-        en: 'の joins two nouns. The noun that describes comes first, and the main noun comes last.\n- Owner: {私|わたし}の {本|ほん} (my book).\n- Content, type: {日|に}{本|ほん}{語|ご}の {本|ほん} (a Japanese language book).\n- Origin: {日|に}{本|ほん}の {時計|とけい} (a Japanese watch).\nWhen it is clear what thing you are talking about, you can leave out the noun after の: {山|やま}{田|だ}さんのです = "It\'s Mr. Yamada\'s". This works only when what belongs to someone is a thing, not a person: do not say ミラーさんは IMCのです to mean that he is an IMC employee. In that case, say the whole phrase: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nNegative: {私|わたし}のじゃありません (it is not mine).'
+        vi: 'の nối hai danh từ. Ngoài cách nói [một người thuộc nơi nào](n5-1: N1 の N2), の còn có các nghĩa dưới đây. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時計|とけい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).',
+        en: 'の joins two nouns. Besides saying [where a person belongs](n5-1: N1 の N2), の has the uses below. The noun that describes comes first, and the main noun comes last.\n- Owner: {私|わたし}の {本|ほん} (my book).\n- Content, type: {日|に}{本|ほん}{語|ご}の {本|ほん} (a Japanese language book).\n- Origin: {日|に}{本|ほん}の {時計|とけい} (a Japanese watch).\nWhen it is clear what thing you are talking about, you can leave out the noun after の: {山|やま}{田|だ}さんのです = "It\'s Mr. Yamada\'s". This works only when what belongs to someone is a thing, not a person: do not say ミラーさんは IMCのです to mean that he is an IMC employee. In that case, say the whole phrase: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nNegative: {私|わたし}のじゃありません (it is not mine).'
       },
 
       examples: [
@@ -1154,8 +1154,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'Answering yes / no'
       },
       explanation: {
-        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói {違|ちが}います hoặc nói luôn câu trả lời đúng. そうではありません cùng nghĩa nhưng ít dùng, nghe hiểu là đủ.',
-        en: 'When a yes/no question is about a noun, answer はい、そうです if it is right. If it is wrong, say {違|ちが}います or simply give the right answer. そうではありません means the same but is not common, so it is enough to understand it when you hear it.'
+        vi: 'Với [câu hỏi có/không](n5-1: N1 は N2 ですか) về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói いいえ、{違|ちが}います hoặc nói luôn câu trả lời đúng. いいえ、そうではありません cùng nghĩa nhưng ít dùng hơn.',
+        en: 'When a [yes/no question](n5-1: N1 は N2 ですか) is about a noun, answer はい、そうです if it is right. If it is wrong, say いいえ、{違|ちが}います or simply give the right answer. いいえ、そうではありません means the same but is less common.'
       },
 
       examples: [],
@@ -1356,8 +1356,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'Polite prefix お'
       },
       explanation: {
-        vi: 'お thêm vào trước một số danh từ để nói cho lịch sự khi nói về thứ của người nghe. Thứ của chính mình thì không thêm お: tên mình chỉ nói {名|な}{前|まえ}. Vì vậy nghe お{名|な}{前|まえ} là hiểu đó là tên của người nghe, dù bản thân お không có nghĩa "của bạn".\nLưu ý:\n- Không phải danh từ nào cũng thêm được, nên học theo từng từ: không nói おかばん, おテレビ.\n- Một số từ gần như lúc nào cũng có お, kể cả khi là đồ của mình, như お{土産|みやげ} (quà).',
-        en: 'Put お before some nouns to speak politely about something that belongs to the listener. Do not add お to your own things: your own name is just {名|な}{前|まえ}. So when you hear お{名|な}{前|まえ}, you know it is the listener\'s name, even though お itself does not mean "your".\nNote:\n- You cannot add it to every noun, so learn it word by word: おかばん and おテレビ are not said.\n- Some words almost always have お, even for your own things, like お{土産|みやげ} (souvenir).'
+        vi: 'お thêm vào trước một số danh từ để nói cho lịch sự khi nói về thứ của người nghe. Thứ của chính mình thì không thêm お: tên mình chỉ nói {名|な}{前|まえ}. Vì vậy nghe お{名|な}{前|まえ} là hiểu đó là tên của người nghe, dù bản thân お không có nghĩa "của bạn".\nLưu ý:\n- Không phải danh từ nào cũng thêm được, nên học theo từng từ: không nói おノート, おテレビ.\n- Một số từ gần như lúc nào cũng có お, kể cả khi là đồ của mình, như お{土産|みやげ} (quà).',
+        en: 'Put お before some nouns to speak politely about something that belongs to the listener. Do not add お to your own things: your own name is just {名|な}{前|まえ}. So when you hear お{名|な}{前|まえ}, you know it is the listener\'s name, even though お itself does not mean "your".\nNote:\n- You cannot add it to every noun, so learn it word by word: おノート and おテレビ are not said.\n- Some words almost always have お, even for your own things, like お{土産|みやげ} (souvenir).'
       },
 
       examples: [

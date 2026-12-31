@@ -1159,8 +1159,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Asking why'
       },
       explanation: {
-        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì 〜ませんか chỉ để hỏi "tại sao không ...?", không phải lời mời.',
-        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, 〜ませんか only asks for the reason someone does not do something. It is not an invitation.'
+        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì 〜ませんか chỉ để hỏi "tại sao không ...?", không phải [lời mời](n5-6: V ませんか).',
+        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, 〜ませんか only asks for the reason someone does not do something. It is not an [invitation](n5-6: V ませんか).'
       },
       examples: [],
       answers: {

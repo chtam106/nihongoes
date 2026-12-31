@@ -919,8 +919,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'Where something is'
       },
       explanation: {
-        vi: 'Khi đã biết đang nói về vật nào, người nào thì đặt は sau vật hoặc người đó, rồi nói nơi chốn kèm に. So với điểm 2: "nơi chốn に N が" cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.',
-        en: 'When it is already clear which thing or person you mean, mark it with は and give the place with に. Compare this with point 2: "place に N が" tells you what is there, while "N は place に" tells you where N is.'
+        vi: 'Khi đã biết đang nói về vật nào, người nào thì đặt は sau vật hoặc người đó, rồi nói nơi chốn kèm に. [Nơi chốn に N が](n5-10: Place に N が あります / います) cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.',
+        en: 'When it is already clear which thing or person you mean, mark it with は and give the place with に. [Place に N が](n5-10: Place に N が あります / います) tells you what is there, while "N は place に" tells you where N is.'
       },
       examples: [
         {
@@ -1066,7 +1066,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
           before: '{箱|はこ}の{中|なか}に{手|て}{紙|がみ}',
           answer: 'や',
           after: '{写|しゃ}{真|しん}があります。',
-          distractors: ['の', 'も', 'を'],
+          distractors: ['と', 'も', 'を'],
           meaning: {
             vi: 'Trong hộp có thư, ảnh và vài thứ khác.',
             en: 'There are letters, photos and a few other things in the box.'
@@ -1098,8 +1098,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'Listing some examples'
       },
       explanation: {
-        vi: 'や liệt kê vài ví dụ, không phải tất cả (khác と). Thêm など sau từ cuối cùng, nghĩa là "v.v.". Có など hay không thì nghĩa cũng gần như nhau.',
-        en: 'や lists a few examples, not everything (unlike と). Add など after the last item to mean "and so on". The meaning is almost the same with or without など.'
+        vi: 'や liệt kê vài ví dụ, không phải tất cả (còn [と](n5-4: N1 と N2) thì kể đủ hết). Thêm など sau từ cuối cùng, nghĩa là "v.v.". Có など hay không thì nghĩa cũng gần như nhau.',
+        en: 'や lists a few examples, not everything (while [と](n5-4: N1 と N2) lists them all). Add など after the last item to mean "and so on". The meaning is almost the same with or without など.'
       },
       examples: [
         {

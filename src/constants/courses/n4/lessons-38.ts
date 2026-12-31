@@ -532,8 +532,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         en: 'Commenting on an activity'
       },
       explanation: {
-        vi: 'の biến một cụm động từ thành danh từ ("việc ..."), nên cụm đó gắn được trợ từ và đứng ở chỗ của danh từ. Trước の không dùng thể ます.\nThể nguyên dạng + のは + tính từ dùng để nhận xét về một việc. Tính từ hay gặp: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです chỉ nói chung là quần vợt thú vị. テニスを {見|み}るのは おもしろいです nói rõ là việc xem quần vợt thú vị.\nの ở đây gần nghĩa với [〜こと](n5-25: Plain form ＋ こと), khi trò chuyện hay dùng の hơn. Riêng 〜ことが できます, 〜ことが あります và {趣|しゅ}{味|み}は 〜ことです thì phải dùng こと.',
-        en: 'の turns a verb phrase into a noun ("doing ..."), so it can take a particle and go where a noun goes. Do not use the ます form before の.\nDictionary form + のは + adjective comments on an activity. Common adjectives: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです only says that tennis in general is interesting. テニスを {見|み}るのは おもしろいです makes it clear that watching tennis is interesting.\nHere の is close in meaning to [〜こと](n5-25: Plain form ＋ こと), and の is more common in conversation. But 〜ことが できます, 〜ことが あります and {趣|しゅ}{味|み}は 〜ことです always need こと.'
+        vi: 'の biến một cụm động từ thành danh từ ("việc ..."), nên cụm đó gắn được trợ từ và đứng ở chỗ của danh từ. Trước の không dùng thể ます.\nThể nguyên dạng + のは + tính từ dùng để nhận xét về một việc. Tính từ hay gặp: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです chỉ nói chung là quần vợt thú vị. テニスを {見|み}るのは おもしろいです nói rõ là việc xem quần vợt thú vị.\nの ở đây gần nghĩa với [〜こと](n5-25: Plain form ＋ こと), khi trò chuyện hay dùng の hơn. Riêng [〜ことが できます](n5-18: N が できます / V-ことが できます), [〜たことが あります](n5-19: V-た ことが あります) và [{趣|しゅ}{味|み}は 〜ことです](n5-18: {私|わたし}の {趣|しゅ}{味|み}は N / V-こと です) thì phải dùng こと.',
+        en: 'の turns a verb phrase into a noun ("doing ..."), so it can take a particle and go where a noun goes. Do not use the ます form before の.\nDictionary form + のは + adjective comments on an activity. Common adjectives: {難|むずか}しい, {易|やさ}しい, おもしろい, {楽|たの}しい, {危|あぶ}ない, {大|たい}{変|へん} [な].\nテニスは おもしろいです only says that tennis in general is interesting. テニスを {見|み}るのは おもしろいです makes it clear that watching tennis is interesting.\nHere の is close in meaning to [〜こと](n5-25: Plain form ＋ こと), and の is more common in conversation. But [〜ことが できます](n5-18: N が できます / V-ことが できます), [〜たことが あります](n5-19: V-た ことが あります) and [{趣|しゅ}{味|み}は 〜ことです](n5-18: {私|わたし}の {趣|しゅ}{味|み}は N / V-こと です) always need こと.'
       },
       examples: [
         {
@@ -610,8 +610,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thích, giỏi, nhanh ở việc gì',
-        en: 'Liking, being good at or being fast at something'
+        vi: 'Thích làm gì, giỏi làm gì',
+        en: 'Liking or being good at doing something'
       },
       explanation: {
         vi: 'Thể nguyên dạng + のが + tính từ: nói thích, ghét, giỏi, kém hoặc nhanh, chậm ở việc gì. Tính từ hay gặp: {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた}, {速|はや}い, {遅|おそ}い.\nỞ mẫu [N が {好|す}きです](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です), trước が là danh từ ({花|はな}が {好|す}きです). Muốn nói thích làm việc gì thì thêm の sau động từ ({花|はな}を {育|そだ}てるのが {好|す}きです). Khi nói giỏi, kém, nhanh, chậm thì dùng の, không thay bằng こと ({歩|ある}くのが {速|はや}いです).',
@@ -736,8 +736,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         {
           ja: 'いいえ、{知|し}りませんでした。',
           meaning: {
-            vi: 'Không, tôi không biết. (trả lời câu "Anh/Chị có biết anh Tanaka đã nghỉ việc ở công ty không?", nghe hỏi mới biết chuyện đó)',
-            en: 'No, I didn\'t. (the answer to "Do you know that Mr. Tanaka quit his job at the company?", learning it from the question)'
+            vi: 'Không, giờ tôi mới biết đấy. (trả lời câu "Anh/Chị có biết anh Tanaka đã nghỉ việc ở công ty không?")',
+            en: 'No, I didn\'t know that. (the answer to "Do you know that Mr. Tanaka quit his job at the company?")'
           }
         },
         {
@@ -776,8 +776,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['{知|し}っていませんでした', '{知|し}っています', '{知|し}っていました'],
           meaning: {
-            vi: 'Anh/Chị có biết anh Tanaka sắp kết hôn không? - Không, tôi không biết. (nghe hỏi mới biết)',
-            en: "Do you know that Mr. Tanaka is getting married? - No, I didn't. (learning it from the question)"
+            vi: 'Anh/Chị có biết anh Tanaka sắp kết hôn không? - Không, giờ tôi mới biết đấy.',
+            en: "Do you know that Mr. Tanaka is getting married? - No, I didn't know that."
           }
         }
       ],
@@ -786,8 +786,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
         en: 'Asking whether someone knows'
       },
       explanation: {
-        vi: 'Thể thường + のを {知|し}っていますか hỏi người nghe có biết một sự việc không. Trước の dùng được cả việc đã xảy ra ({生|う}まれたの) và việc sắp xảy ra ({結|けっ}{婚|こん}するの). Tính từ な thì giữ な, danh từ thì thêm な (あした {休|やす}みなのを {知|し}って いますか). Chủ ngữ của sự việc đó dùng が, không dùng は: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.',
-        en: 'Plain form + のを {知|し}っていますか asks whether the listener knows about something. The part before の can be something that already happened ({生|う}まれたの) or something that is going to happen ({結|けっ}{婚|こん}するの). な-adjectives keep な, and nouns add な (あした {休|やす}みなのを {知|し}って いますか). The subject of the part before の takes が, not は: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.'
+        vi: 'Thể thường + のを {知|し}っていますか hỏi người nghe có biết một sự việc không. Trước の dùng được cả việc đã xảy ra ({生|う}まれたの) và việc sắp xảy ra ({結|けっ}{婚|こん}するの). Tính từ な thì giữ な, danh từ thì thêm な (あした {休|やす}みなのを {知|し}って いますか). Chủ ngữ của sự việc đó dùng が, không dùng は. Ví dụ: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.',
+        en: 'Plain form + のを {知|し}っていますか asks whether the listener knows about something. The part before の can be something that already happened ({生|う}まれたの) or something that is going to happen ({結|けっ}{婚|こん}するの). な-adjectives keep な, and nouns add な (あした {休|やす}みなのを {知|し}って いますか). The subject of the part before の takes が, not は. For example: {鈴|すず}{木|き}さんが {来|らい}{月|げつ} {結|けっ}{婚|こん}するのを {知|し}って いますか.'
       },
       examples: [],
       answers: {
@@ -811,8 +811,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
           {
             ja: 'いいえ、{知|し}りませんでした。いつですか？',
             meaning: {
-              vi: 'Không, tôi không biết. Bao giờ thế chị?',
-              en: "No, I didn't. When was it?"
+              vi: 'Không, giờ tôi mới biết đấy. Bao giờ thế chị?',
+              en: "No, I didn't know that. When was it?"
             },
             dialogueGroup: 'qa-38-4-1',
             speaker: {

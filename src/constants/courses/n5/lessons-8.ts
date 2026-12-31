@@ -1280,8 +1280,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'What kind of (どんな)'
       },
       explanation: {
-        vi: 'Dùng khi muốn người kia tả một người, một nơi hay một vật (N1) mà mình chưa biết rõ. N2 là loại của N1, và どんな luôn đứng ngay trước N2: {奈|な}{良|ら}は どんな {町|まち}ですか (Nara là thành phố như thế nào?).\nTrả lời bằng tính từ + N2: {古|ふる}い {町|まち}です.\nLưu ý: どうですか ở điểm ngay trước không có danh từ theo sau, và câu trả lời chỉ cần tính từ. Còn どんな thì phải có danh từ theo sau, và câu trả lời nhắc lại danh từ đó.',
-        en: 'Use this when you want the other person to describe a person, a place or a thing (N1) that you do not know well. N2 is the kind of thing N1 is, and どんな always comes right before N2: {奈|な}{良|ら}は どんな {町|まち}ですか (what kind of town is Nara?).\nAnswer with an adjective + N2: {古|ふる}い {町|まち}です.\nNote: どうですか in the point just before has no noun after it, and the answer needs only an adjective. どんな must have a noun after it, and the answer repeats that noun.'
+        vi: 'Dùng khi muốn người kia tả một người, một nơi hay một vật (N1) mà mình chưa biết rõ. N2 là loại của N1, và どんな luôn đứng ngay trước N2: {奈|な}{良|ら}は どんな {町|まち}ですか (Nara là thành phố như thế nào?).\nTrả lời bằng tính từ + N2: {古|ふる}い {町|まち}です.\nLưu ý: [どうですか](n5-8: N は どう ですか) không có danh từ theo sau, và câu trả lời chỉ cần tính từ. Còn どんな thì phải có danh từ theo sau, và câu trả lời nhắc lại danh từ đó.',
+        en: 'Use this when you want the other person to describe a person, a place or a thing (N1) that you do not know well. N2 is the kind of thing N1 is, and どんな always comes right before N2: {奈|な}{良|ら}は どんな {町|まち}ですか (what kind of town is Nara?).\nAnswer with an adjective + N2: {古|ふる}い {町|まち}です.\nNote: [どうですか](n5-8: N は どう ですか) has no noun after it, and the answer needs only an adjective. どんな must have a noun after it, and the answer repeats that noun.'
       },
       examples: [],
       answers: {

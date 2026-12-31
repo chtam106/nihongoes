@@ -99,7 +99,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'なにか ＋ Adj ＋ こと',
+      pattern: '{何|なに}か ＋ Adj ＋ こと',
       items: [
         {
           prompt: {

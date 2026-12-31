@@ -1707,8 +1707,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'Questions with か'
       },
       explanation: {
-        vi: 'Thêm か vào cuối câu để hỏi, giống "... phải không?". Trật tự từ giữ nguyên như câu kể. Câu hỏi có từ để hỏi như だれ (ai), {何|なん}{歳|さい} (mấy tuổi) cũng vậy: đặt từ để hỏi vào chỗ cần hỏi, cuối câu vẫn có か.\nLưu ý:\n- Đọc lên giọng ở cuối câu.\n- Câu có か thường kết thúc bằng 。, không cần dấu chấm hỏi.\n- Câu hỏi ngắn có thể dừng ở は, khi đó cần dấu ？: お{名|な}{前|まえ}は？ (tên bạn là...?).',
-        en: 'Add か to the end of a sentence to make it a question. The word order stays the same as in a statement. This also works with question words such as だれ (who) and {何|なん}{歳|さい} (how old): put the question word where the answer would go, and the sentence still ends with か.\nNote:\n- Your voice goes up at the end.\n- A sentence with か usually ends with 。, without a question mark.\n- A short question can stop at は, and then it needs ？: お{名|な}{前|まえ}は？ (Your name is...?).'
+        vi: 'Thêm か vào cuối câu để hỏi, giống "... phải không?". Trật tự từ giữ nguyên như câu kể. Câu hỏi có từ để hỏi như [だれ](n5-1: N は だれ ですか) (ai), [{何|なん}{歳|さい}](n5-1: N は {何|なん}{歳|さい} ですか) (mấy tuổi) cũng vậy: đặt từ để hỏi vào chỗ cần hỏi, cuối câu vẫn có か.\nLưu ý:\n- Đọc lên giọng ở cuối câu.\n- Câu có か thường kết thúc bằng 。, không cần dấu chấm hỏi.\n- Câu hỏi ngắn có thể dừng ở は, khi đó cần dấu ？: お{名|な}{前|まえ}は？ (tên bạn là...?).',
+        en: 'Add か to the end of a sentence to make it a question. The word order stays the same as in a statement. This also works with question words such as [だれ](n5-1: N は だれ ですか) (who) and [{何|なん}{歳|さい}](n5-1: N は {何|なん}{歳|さい} ですか) (how old): put the question word where the answer would go, and the sentence still ends with か.\nNote:\n- Your voice goes up at the end.\n- A sentence with か usually ends with 。, without a question mark.\n- A short question can stop at は, and then it needs ？: お{名|な}{前|まえ}は？ (Your name is...?).'
       },
       examples: [],
       answers: {
@@ -1820,8 +1820,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'も (also, too)'
       },
       explanation: {
-        vi: 'Dùng khi điều vừa nói về một người hay vật cũng đúng với một người khác. も đứng ở chỗ của は và nghĩa là "cũng".\nLưu ý: khi trả lời "không" cho câu hỏi có も thì đổi も lại thành は, vì điều được hỏi không đúng với người đứng trước も (マリアさん trong ví dụ sau).\nVí dụ: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.',
-        en: 'Use this when what you just said about one person or thing is also true of another. も takes the place of は and means "also" or "too".\nNote: when you answer "no" to a question with も, change も back to は, because what was asked is not true of the person before も (マリアさん in the example below).\nExample: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.'
+        vi: 'Dùng khi điều vừa nói về một người hay vật cũng đúng với một người khác. も đứng ở chỗ của は và nghĩa là "cũng".\nLưu ý: khi trả lời "không" cho câu hỏi có も thì đổi も lại thành は, vì "cũng" không còn đúng nữa.\nVí dụ: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.',
+        en: 'Use this when what you just said about one person or thing is also true of another. も takes the place of は and means "also" or "too".\nNote: when you answer "no" to a question with も, change も back to は, because "also" is no longer true.\nExample: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.'
       },
       examples: [
         {

@@ -753,8 +753,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Khi nói thân mật với bạn bè, người nhà, người Nhật hay bỏ bớt trợ từ cho câu gọn.\n- Thường bỏ khi nghĩa vẫn rõ: は, が, を, へ.\n- Phải giữ, vì bỏ đi câu sẽ không rõ nghĩa: で, に, から, まで, と.\nLưu ý: trong các câu ví dụ bên dưới, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.',
-        en: 'In casual speech with friends and family, Japanese speakers often drop some particles to keep sentences short.\n- Often dropped when the meaning is still clear: は, が, を, へ.\n- Must stay, because the sentence is unclear without them: で, に, から, まで, と.\nNote: in the examples below, a particle crossed out in red is dropped, and a green particle must stay.'
+        vi: 'Khi nói thân mật với bạn bè, người nhà, người Nhật hay bỏ bớt trợ từ cho câu gọn.\n- Thường bỏ khi nghĩa vẫn rõ: は, が, を, へ.\n- Phải giữ, vì bỏ đi câu sẽ không rõ nghĩa: で, に (trừ に chỉ nơi đến, bỏ được như へ), から, まで, と.\nLưu ý: trong các câu ví dụ bên dưới, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.',
+        en: 'In casual speech with friends and family, Japanese speakers often drop some particles to keep sentences short.\n- Often dropped when the meaning is still clear: は, が, を, へ.\n- Must stay, because the sentence is unclear without them: で, に (except に for a destination, which can be dropped like へ), から, まで, と.\nNote: in the examples below, a particle crossed out in red is dropped, and a green particle must stay.'
       },
       examples: [
         {
@@ -1016,8 +1016,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
         en: 'Dropping い in V-ている'
       },
       explanation: {
-        vi: 'V-ている là thể thường của V-て います (đang làm gì, hoặc đang ở trạng thái nào). Khi nói thân mật, い thường được bỏ, nghĩa không đổi: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.',
-        en: 'V-ている is the plain form of V-て います (doing something now, or being in some state). In casual speech, い is usually dropped, and the meaning stays the same: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.'
+        vi: 'V-ている là thể thường của [V-て います](n5-14: V-て います) (đang làm gì, hoặc đang ở trạng thái nào). Khi nói thân mật, い thường được bỏ, nghĩa không đổi ({持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた).',
+        en: 'V-ている is the plain form of [V-て います](n5-14: V-て います) (doing something now, or being in some state). In casual speech, い is usually dropped, and the meaning stays the same ({持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた).'
       },
 
       examples: [

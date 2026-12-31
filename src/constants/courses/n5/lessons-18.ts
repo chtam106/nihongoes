@@ -500,8 +500,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể nguyên dạng là dạng gốc của động từ, không có ます, cũng là dạng dùng để tra từ điển: {読|よ}みます → {読|よ}む. Bài này dùng nó vào hai việc.\n- Nói thân mật với bạn bè, người nhà: dùng thể này thay cho ます. Nghĩa của câu không đổi, chỉ bớt trang trọng.\n- Ghép vào các mẫu của bài này: ことが できます, {趣|しゅ}{味|み}は 〜ことです và {前|まえ}に.',
-        en: 'The dictionary form is the basic form of a verb, without ます, and also the form you look up in a dictionary: {読|よ}みます → {読|よ}む. This lesson uses it in two ways.\n- Casual speech with friends and family: use this form instead of ます. The meaning stays the same. It just sounds less formal.\n- Building the patterns of this lesson: ことが できます, {趣|しゅ}{味|み}は 〜ことです and {前|まえ}に.'
+        vi: 'Thể nguyên dạng là dạng gốc của động từ, không có ます, cũng là dạng dùng để tra từ điển ({読|よ}みます → {読|よ}む). Bài này dùng nó vào hai việc.\n- Nói thân mật với bạn bè, người nhà: dùng thể này thay cho ます. Nghĩa của câu không đổi, chỉ bớt trang trọng.\n- Ghép vào các mẫu của bài này: [ことが できます](n5-18: N が できます / V-ことが できます), [{趣|しゅ}{味|み}は 〜ことです](n5-18: {私|わたし}の {趣|しゅ}{味|み}は N / V-こと です) và [{前|まえ}に](n5-18: V / N の / time {前|まえ}に).',
+        en: 'The dictionary form is the basic form of a verb, without ます, and also the form you look up in a dictionary ({読|よ}みます → {読|よ}む). This lesson uses it in two ways.\n- Casual speech with friends and family: use this form instead of ます. The meaning stays the same. It just sounds less formal.\n- Building the patterns of this lesson: [ことが できます](n5-18: N が できます / V-ことが できます), [{趣|しゅ}{味|み}は 〜ことです](n5-18: {私|わたし}の {趣|しゅ}{味|み}は N / V-こと です) and [{前|まえ}に](n5-18: V / N の / time {前|まえ}に).'
       },
 
       link: {
@@ -829,8 +829,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Trước khi (〜{前|まえ}に)',
-        en: 'Before (〜{前|まえ}に)'
+        vi: 'Trước khi, cách đây',
+        en: 'Before, ago'
       },
       explanation: {
         vi: 'Dùng khi nói làm việc này trước một việc khác, giống "trước khi". A {前|まえ}に、B: B làm trước, A làm sau. Chuyện đã qua hay chưa thì nhìn động từ cuối câu.\nPhần đứng trước {前|まえ}に:\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua.\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" ({１|いち}{時|じ}{間|かん} {前|まえ}に).',
@@ -980,8 +980,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Nhất định (ぜひ)',
-        en: 'By all means (ぜひ)'
+        vi: 'Nhấn mạnh mong muốn, lời nhờ, lời mời',
+        en: 'Stressing a wish, request or invitation'
       },
       explanation: {
         vi: 'ぜひ làm mạnh thêm điều mình muốn (〜たいです), lời nhờ hoặc lời mời (〜て ください). Không dùng ぜひ trong câu phủ định.',
