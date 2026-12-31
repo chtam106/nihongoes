@@ -678,12 +678,12 @@ export const n5Lesson13: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Muốn có gì ({欲|ほ}しい)',
-        en: 'Wanting something ({欲|ほ}しい)'
+        vi: 'Muốn có gì',
+        en: 'Wanting something'
       },
       explanation: {
-        vi: 'Muốn có vật gì hay có ai (bạn bè, con cái, ...) thì dùng N が {欲|ほ}しい. Trợ từ là が, không dùng を. Còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng để nói mong muốn của mình hoặc hỏi người nghe, không dùng để nói mong muốn của người thứ ba.',
-        en: 'To say that you want a thing or a person (friends, children, ...), use N が {欲|ほ}しい. The particle is が, not を. To say that you want to do something, use V-たい (point 2). {欲|ほ}しい conjugates like an い-adjective: "do not want" is {欲|ほ}しくないです. It is normally used about yourself or to ask the listener, not to say what a third person wants.'
+        vi: 'Muốn có vật gì hay có ai (bạn bè, con cái, ...) thì dùng N が {欲|ほ}しい. Trợ từ là が, không dùng を. Còn muốn làm gì thì dùng [V-たい](n5-13: V-stem + たい). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng để nói mong muốn của mình hoặc hỏi người nghe, không dùng để nói mong muốn của người thứ ba.',
+        en: 'To say that you want a thing or a person (friends, children, ...), use N が {欲|ほ}しい. The particle is が, not を. To say that you want to do something, use [V-たい](n5-13: V-stem + たい). {欲|ほ}しい conjugates like an い-adjective: "do not want" is {欲|ほ}しくないです. It is normally used about yourself or to ask the listener, not to say what a third person wants.'
       },
 
       examples: [
@@ -807,8 +807,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Muốn làm gì (〜たい)',
-        en: 'Wanting to do something (〜たい)'
+        vi: 'Muốn làm gì',
+        en: 'Wanting to do something'
       },
       explanation: {
         vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng để nói mong muốn của mình hoặc hỏi người nghe.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói [〜ませんか](n5-6: V ませんか) hoặc [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.',
@@ -925,12 +925,12 @@ export const n5Lesson13: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Đi để làm gì (〜に)',
-        en: 'Going somewhere to do something (〜に)'
+        vi: 'Đi để làm gì',
+        en: 'Going somewhere to do something'
       },
       explanation: {
-        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します. Nếu trước đó có を thì đổi を thành の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
-        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With 〜します words ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します. If there is an を before it, change を to の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
+        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với động từ có dạng danh từ + します như {買|か}い{物|もの}します, {食|しょく}{事|じ}します, {散|さん}{歩|ぽ}します, bỏ します, giữ danh từ ({買|か}い{物|もの}に). Nếu trước đó có を thì đổi を thành の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
+        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With verbs made of a noun + します, such as {買|か}い{物|もの}します, {食|しょく}{事|じ}します and {散|さん}{歩|ぽ}します, drop します and keep the noun ({買|か}い{物|もの}に). If there is an を before it, change を to の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
       },
 
       examples: [

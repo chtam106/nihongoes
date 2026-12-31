@@ -816,8 +816,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
         en: 'Wearing clothes'
       },
       explanation: {
-        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng 〜て います. Ví dụ: {眼鏡|めがね}を かけて います (đang đeo kính).',
-        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use 〜て います. For example: {眼鏡|めがね}を かけて います (is wearing glasses).'
+        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng [〜て います](n5-15: V-ています (state)). Ví dụ: {眼鏡|めがね}を かけて います (đang đeo kính).',
+        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use [〜て います](n5-15: V-ています (state)). For example: {眼鏡|めがね}を かけて います (is wearing glasses).'
       },
 
       examples: [
@@ -902,8 +902,8 @@ export const n5Lesson22: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Đồng ý thì nói ええ、そうしましょう (vâng, vậy đi) hoặc nhắc lại động từ với ましょう. Muốn làm cách khác thì nói lý do với から rồi đề nghị lại bằng ましょう.',
-          en: "To agree, say ええ、そうしましょう (yes, let's) or repeat the verb with ましょう. To do it another way, give your reason with から, then make your own suggestion with ましょう."
+          vi: 'Đồng ý thì nói ええ、そうしましょう (vâng, vậy đi) hoặc nhắc lại động từ với ましょう. Muốn làm cách khác thì nói lý do với [から](n5-9: 〜から、〜) rồi đề nghị lại bằng ましょう.',
+          en: "To agree, say ええ、そうしましょう (yes, let's) or repeat the verb with ましょう. To do it another way, give your reason with [から](n5-9: 〜から、〜), then make your own suggestion with ましょう."
         },
         examples: [
           {

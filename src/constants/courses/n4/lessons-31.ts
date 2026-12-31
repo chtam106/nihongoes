@@ -540,8 +540,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'An intention you already have'
       },
       explanation: {
-        vi: 'Thể ý định + と {思|おも}っています nói ý định đã có từ trước và bây giờ vẫn giữ. と {思|おも}います cũng nói ý định, nhưng là điều vừa quyết định lúc nói.\nNói ý định của người khác thì chỉ dùng と {思|おも}っています.',
-        en: "The volitional form + と {思|おも}っています is for an intention you have had for some time and still have now. と {思|おも}います also expresses an intention, but one you have just decided on as you speak.\nTo talk about someone else's intention, use only と {思|おも}っています."
+        vi: 'Thể ý định + と {思|おも}っています nói ý định đã có từ trước và bây giờ vẫn giữ. と {思|おも}います cũng nói ý định của người nói, thường là điều vừa quyết định lúc nói.\nNói ý định của người khác thì chỉ dùng と {思|おも}っています.',
+        en: "The volitional form + と {思|おも}っています is for an intention you have had for some time and still have now. と {思|おも}います also expresses your intention, usually one you have just decided on as you speak.\nTo talk about someone else's intention, use only と {思|おも}っています."
       },
       examples: [
         {
@@ -622,8 +622,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'A firm intention'
       },
       explanation: {
-        vi: '- Định làm: thể nguyên dạng + つもりです.\n- Định không làm: thể ない + つもりです.\nNghĩa gần giống V-ý định + と {思|おも}っています và nhiều khi dùng thay nhau được. Khác ở mức chắc chắn: と {思|おも}っています nghe như đang dự tính, còn つもりです nghe như đã quyết chắc. Không dùng つもりですか để hỏi người trên, vì nghe thiếu lịch sự.',
-        en: '- To intend to do something: dictionary form + つもりです.\n- To intend not to do something: ない form + つもりです.\nThe meaning is close to the volitional form + と {思|おも}っています, and often either one works. The difference is how sure you are: と {思|おも}っています sounds like a plan you have in mind, while つもりです sounds like you have made up your mind. Do not use つもりですか to ask someone above you, because it sounds impolite.'
+        vi: '- Định làm: thể nguyên dạng + つもりです.\n- Định không làm: thể ない + つもりです.\nNghĩa gần giống [V-ý định + と {思|おも}っています](n4-31: V-volitional と {思|おも}っています) và nhiều khi dùng thay nhau được. Khác ở mức chắc chắn: と {思|おも}っています nghe như đang dự tính, còn つもりです nghe như đã quyết chắc. Không dùng つもりですか để hỏi người trên, vì nghe thiếu lịch sự.',
+        en: '- To intend to do something: dictionary form + つもりです.\n- To intend not to do something: ない form + つもりです.\nThe meaning is close to [the volitional form + と {思|おも}っています](n4-31: V-volitional と {思|おも}っています), and often either one works. The difference is how sure you are: と {思|おも}っています sounds like a plan you have in mind, while つもりです sounds like you have made up your mind. Do not use つもりですか to ask someone above you, because it sounds impolite.'
       },
       examples: [
         {
@@ -701,8 +701,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'A fixed plan'
       },
       explanation: {
-        vi: '{予|よ}{定|てい}です nói việc đã lên lịch.\n- Động từ: thể nguyên dạng.\n- Danh từ: thêm の.\nつもりです chỉ nói ý định của người, còn {予|よ}{定|てい}です dùng được cả cho việc không phải ý định của riêng ai, như giờ họp kết thúc hay giờ tàu đến.',
-        en: "{予|よ}{定|てい}です is for things that have been scheduled.\n- Verbs: dictionary form.\n- Nouns: add の.\nつもりです only expresses a person's intention, while {予|よ}{定|てい}です can also be used for things that are not anyone's own intention, such as when a meeting ends or a train arrives."
+        vi: '{予|よ}{定|てい}です nói việc đã lên lịch.\n- Động từ: thể nguyên dạng.\n- Danh từ: thêm の.\n[つもりです](n4-31: V-dictionary / V-ない ＋ つもりです) chỉ nói ý định của người, còn {予|よ}{定|てい}です dùng được cả cho việc không phải ý định của riêng ai, như giờ họp kết thúc hay giờ tàu đến.',
+        en: "{予|よ}{定|てい}です is for things that have been scheduled.\n- Verbs: dictionary form.\n- Nouns: add の.\n[つもりです](n4-31: V-dictionary / V-ない ＋ つもりです) only expresses a person's intention, while {予|よ}{定|てい}です can also be used for things that are not anyone's own intention, such as when a meeting ends or a train arrives."
       },
       examples: [
         {

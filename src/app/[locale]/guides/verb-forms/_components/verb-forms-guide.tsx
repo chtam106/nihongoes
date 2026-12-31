@@ -4,6 +4,7 @@ import { Fragment, useEffect, useMemo, useState } from 'react';
 import { Box, Button, Collapse, Link, Stack, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { AppLink } from '@/components/app-link';
+import { GrammarPointLink } from '@/components/grammar-point-link';
 import { useNewTabOnDesktop } from '@/components/app-link/use-new-tab.ts';
 import { dottedUnderlineSx } from '@/theme/dotted-underline.ts';
 import { CollapsibleSection } from '@/components/collapsible-section';
@@ -738,7 +739,6 @@ type PatternListProps = {
 function PatternList({ patterns }: PatternListProps) {
   const { t } = useTranslation();
   const [showAll, setShowAll] = useState(false);
-  const newTab = useNewTabOnDesktop();
   // One pattern more is shown with the others: a button for a single line saves nothing.
   const shown = patterns.length - PATTERNS_SHOWN > 1 ? PATTERNS_SHOWN : patterns.length;
   const more = patterns.length - shown;
@@ -751,17 +751,16 @@ function PatternList({ patterns }: PatternListProps) {
         // of the whole meaning dropping to a line of its own (per the user's choice).
         sx={{ pb: 0.75 }}
       >
-        <Link
-          component={AppLink}
-          to={pattern.href}
-          {...newTab(pattern.href)}
+        {/* Opens the point in a modal, so the learner keeps the guide (per the user's choice). */}
+        <GrammarPointLink
+          href={pattern.href}
           color="primary"
           underline="none"
           lang="ja"
           sx={dottedUnderlineSx}
         >
           {renderJapaneseText(pattern.label, pattern.ruby, { keepSpaces: true })}
-        </Link>{' '}
+        </GrammarPointLink>{' '}
         <Typography component="span" variant="body1" sx={SECONDARY_SX}>
           <RubyProse text={pattern.meaning} />
         </Typography>

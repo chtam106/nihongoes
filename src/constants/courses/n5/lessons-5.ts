@@ -906,8 +906,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi điểm đến bằng どこへ. Trả lời bằng địa điểm + へ + động từ di chuyển, hoặc phủ định hoàn toàn (xem mục sau).',
-          en: 'Ask about the destination with どこへ. Answer with a place + へ + a verb of movement, or say "not anywhere" (see the next point).'
+          vi: 'Hỏi điểm đến bằng どこへ. Trả lời bằng địa điểm + へ + động từ di chuyển, hoặc nói không đi đâu cả bằng [どこも {行|い}きません](n5-5: どこ [へ] も {行|い}きません).',
+          en: 'Ask about the destination with どこへ. Answer with a place + へ + a verb of movement, or use [どこも {行|い}きません](n5-5: どこ [へ] も {行|い}きません) to say you are not going anywhere.'
         },
         examples: [
           {
@@ -982,8 +982,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Phủ định toàn bộ (どこも)',
-        en: 'Not anywhere, not anything (どこも)'
+        vi: 'Không nơi nào, không gì, không ai',
+        en: 'Nowhere, nothing, no one'
       },
       explanation: {
         vi: 'Thêm も sau từ để hỏi và dùng động từ ở dạng phủ định (〜ません, 〜ませんでした) để nói "không ... cả":\n- どこも: không nơi nào cả.\n- {何|なに}も: không gì cả.\n- だれも: không ai cả.\nCó thể giữ hoặc bỏ へ sau どこ: どこへも / どこも.\nLưu ý: cách thêm も này không dùng cho いつ (khi nào). いつも nghĩa là "luôn luôn", không phải "không bao giờ".',
@@ -1322,8 +1322,8 @@ export const n5Lesson5: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng từ chỉ thời gian, đặt đúng vào chỗ của いつ. Khi nào thêm に sau từ đó: xem mẫu Cách nói ngày tháng bên dưới.',
-          en: 'Answer with a time word, put right where いつ was. For when to add に after it, see "Saying dates and times" below.'
+          vi: 'Trả lời bằng từ chỉ thời gian, đặt đúng vào chỗ của いつ. Có thêm に sau từ đó hay không thì xem [cách nói ngày tháng](n5-5: Time words).',
+          en: 'Answer with a time word, put right where いつ was. To know whether to add に after it, see [how to say dates and times](n5-5: Time words).'
         },
 
         examples: [

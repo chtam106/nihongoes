@@ -523,7 +523,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
           after: '。',
           distractors: ['{頼|たの}みました', '{頼|たの}められました', '{頼|たの}ませました'],
           meaning: {
-            vi: 'Tôi bị mẹ nhờ đi mua đồ.',
+            vi: 'Tôi được mẹ nhờ đi mua đồ.',
             en: 'I was asked by my mother to do the shopping.'
           }
         },
@@ -560,8 +560,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         {
           ja: '{母|はは}に{買|か}い{物|もの}を{頼|たの}まれました。',
           meaning: {
-            vi: 'Mẹ nhờ tôi mua đồ.',
-            en: 'My mother asked me to do the shopping.'
+            vi: 'Tôi được mẹ nhờ đi mua đồ.',
+            en: 'I was asked by my mother to do the shopping.'
           }
         },
         {
@@ -587,7 +587,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
           ja: '{電|でん}{車|しゃ}の{中|なか}で{足|あし}を{踏|ふ}まれました。',
           meaning: {
             vi: 'Tôi bị giẫm vào chân trên tàu điện.',
-            en: 'I had my foot stepped on in the train.'
+            en: 'On the train, I had my foot stepped on.'
           }
         }
       ],
@@ -635,8 +635,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         {
           ja: '{弟|おとうと}にパソコンを{壊|こわ}されました。',
           meaning: {
-            vi: 'Em trai làm hỏng máy vi tính của tôi.',
-            en: 'My younger brother broke my computer.'
+            vi: 'Tôi bị em trai làm hỏng máy tính.',
+            en: 'I had my computer broken by my younger brother.'
           }
         },
         {

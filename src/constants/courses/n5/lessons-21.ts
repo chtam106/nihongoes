@@ -812,8 +812,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Reporting what someone said'
       },
       explanation: {
-        vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います.\nPhần trước と giữ đúng dạng lúc người đó nói, không đổi sang dạng quá khứ theo {言|い}いました: anh ấy bảo "sẽ đi" thì viết {行|い}くと {言|い}いました, không đổi thành {行|い}った.\nNgười được nghe lời nói đó đi với に: {母|はは}に 〜と {言|い}いました (nói với mẹ là ...).',
-        en: 'To quote someone\'s exact words, use 「...」と{言|い}います. To report the main idea, use the plain form + と{言|い}います.\nThe part before と keeps the form used at the time of speaking. It does not change to the past to match {言|い}いました: if he said "I\'ll go", write {行|い}くと {言|い}いました, not {行|い}った.\nThe person who hears the words takes に: {母|はは}に 〜と {言|い}いました (told my mother that ...).'
+        vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います.\nPhần trước と giữ đúng dạng lúc người đó nói, không đổi sang dạng quá khứ theo {言|い}いました. Ví dụ: anh ấy bảo "sẽ đi" thì viết {行|い}くと {言|い}いました, không đổi thành {行|い}った.\nNgười được nghe lời nói đó đi với に: {母|はは}に 〜と {言|い}いました (nói với mẹ là ...).',
+        en: 'To quote someone\'s exact words, use 「...」と{言|い}います. To report the main idea, use the plain form + と{言|い}います.\nThe part before と keeps the form used at the time of speaking. It does not change to the past to match {言|い}いました. For example, if he said "I\'ll go", write {行|い}くと {言|い}いました, not {行|い}った.\nThe person who hears the words takes に: {母|はは}に 〜と {言|い}いました (told my mother that ...).'
       },
 
       examples: [
@@ -927,8 +927,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Checking and guessing'
       },
       explanation: {
-        vi: 'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng 〜ですか, 〜ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.',
-        en: 'Plain form + でしょう has two uses.\n- With a rising voice (でしょう？): you check something you think the listener also knows or agrees with, like "..., right?". It is better not to use it with your superiors. Ask them with 〜ですか or 〜ますか.\n- With a falling voice (でしょう。): you make a guess, like "probably". It often goes with たぶん or きっと, and you often hear it in weather forecasts.\nWith nouns and な-adjectives, drop だ: say {暇|ひま}でしょう, not {暇|ひま}だでしょう.'
+        vi: 'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng 〜ですか, 〜ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết. Cùng là phỏng đoán, nhưng [と{思|おも}います](n5-21: Plain form ＋ と{思|おも}います) nói rõ đó là ý của mình, còn でしょう nghe khách quan hơn.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.',
+        en: 'Plain form + でしょう has two uses.\n- With a rising voice (でしょう？): you check something you think the listener also knows or agrees with, like "..., right?". It is better not to use it with your superiors. Ask them with 〜ですか or 〜ますか.\n- With a falling voice (でしょう。): you make a guess, like "probably". It often goes with たぶん or きっと, and you often hear it in weather forecasts. Both are guesses, but [と{思|おも}います](n5-21: Plain form ＋ と{思|おも}います) makes it clear that it is your own view, while でしょう sounds more objective.\nWith nouns and な-adjectives, drop だ: say {暇|ひま}でしょう, not {暇|ひま}だでしょう.'
       },
 
       examples: [
@@ -1045,8 +1045,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Where an event takes place'
       },
       explanation: {
-        vi: 'Sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).',
-        en: "The event N2 takes place at N1. Use で to say where an event (a party, a meeting, a festival, a match) takes place, and に to say where a person, an animal or a thing is. For example: {家|うち}で パーティーが あります (there's a party at my house), {家|うち}に {犬|いぬ}が います (we have a dog at home)."
+        vi: 'Sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng [に](n5-10: Place に N が あります / います). Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).',
+        en: "The event N2 takes place at N1. Use で to say where an event (a party, a meeting, a festival, a match) takes place, and [に](n5-10: Place に N が あります / います) to say where a person, an animal or a thing is. For example: {家|うち}で パーティーが あります (there's a party at my house), {家|うち}に {犬|いぬ}が います (we have a dog at home)."
       },
 
       examples: [

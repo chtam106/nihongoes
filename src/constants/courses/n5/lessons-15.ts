@@ -594,14 +594,14 @@ export const n5Lesson15: Lesson<Bilingual> = {
         en: 'Asking and giving permission'
       },
       explanation: {
-        vi: 'Thể て + も いいですか ({吸|す}って → {吸|す}っても いいですか) hỏi có được làm gì không. V-ても いいです (không có か) cho phép.',
-        en: 'The て form + も いいですか ({吸|す}って → {吸|す}っても いいですか) asks whether you may do something. V-ても いいです (without か) gives permission.'
+        vi: 'Thể て + も いいですか ({吸|す}って → {吸|す}っても いいですか) hỏi có được làm gì không. V-ても いいです (không có か) cho phép. [Xem cách chia thể て ở đây](/guides/verb-forms#te).',
+        en: 'The て form + も いいですか ({吸|す}って → {吸|す}っても いいですか) asks whether you may do something. V-ても いいです (without か) gives permission. [See how to make the て form here](/guides/verb-forms#te).'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay người quản lý nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.',
-          en: 'To say yes: はい、いいです or ええ、いいですよ. To say no: すみません、ちょっと…… is the soft refusal, and the most common one. You can also say sorry and then give a reason or another way. いいえ、V-ては いけません is strong: it states a rule and is said by a teacher or a person in charge. To a customer or someone above you it sounds like an order. Do not answer いいえ、よくないです.'
+          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、[V-ては いけません](n5-15: V-ては いけません) thì mạnh, nêu quy định, do giáo viên hay người quản lý nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.',
+          en: 'To say yes: はい、いいです or ええ、いいですよ. To say no: すみません、ちょっと…… is the soft refusal, and the most common one. You can also say sorry and then give a reason or another way. いいえ、[V-ては いけません](n5-15: V-ては いけません) is strong: it states a rule and is said by a teacher or a person in charge. To a customer or someone above you it sounds like an order. Do not answer いいえ、よくないです.'
         },
         examples: [
           {
@@ -1064,8 +1064,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         en: 'Where you put something'
       },
       explanation: {
-        vi: 'Dùng khi nói đặt, đỗ, viết một thứ vào đâu. Chỗ thứ đó nằm lại đi với に, thứ được đặt, đỗ, viết đi với を.\nLưu ý:\n- に là chỗ thứ đó nằm lại sau khi làm xong, で là chỗ mình ở khi làm việc đó: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (tên nằm trên giấy), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở phòng họp).\n- Đỗ xe rồi để xe ở đó thì dùng に. Chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (dừng ở trước ngân hàng giúp tôi).\n- Nơi làm một việc vẫn dùng [で](n5-6: N で V).\n- Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.',
-        en: 'Use this to say that you put, park or write something somewhere. The place where it stays takes に, and the thing you put, park or write takes を.\nNotes:\n- に is where the thing stays after you finish, and で is where you are while you do it: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (the name ends up on the paper), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room).\n- When you park a car and leave it there, use に. When you only stop for a moment, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (please stop in front of the bank).\n- The place where you do something still takes [で](n5-6: N で V).\n- Entering, sitting and living somewhere still take に, as in the points above.'
+        vi: 'Dùng khi nói đặt, đỗ, viết một thứ vào đâu. Chỗ thứ đó nằm lại đi với に, thứ được đặt, đỗ, viết đi với を.\nLưu ý:\n- に là chỗ thứ đó nằm lại sau khi làm xong, で là chỗ mình ở khi làm việc đó: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (tên nằm trên giấy), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở phòng họp).\n- Đỗ xe rồi để xe ở đó thì dùng に. Chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (dừng ở trước ngân hàng giúp tôi).\n- Nơi làm một việc vẫn dùng [で](n5-6: N で V).\n- [Vào, ngồi](n5-15: N に V) và [sống](n5-15: V-ています (state)) ở đâu vẫn dùng に.',
+        en: 'Use this to say that you put, park or write something somewhere. The place where it stays takes に, and the thing you put, park or write takes を.\nNotes:\n- に is where the thing stays after you finish, and で is where you are while you do it: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (the name ends up on the paper), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room).\n- When you park a car and leave it there, use に. When you only stop for a moment, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (please stop in front of the bank).\n- The place where you do something still takes [で](n5-6: N で V).\n- [Entering, sitting](n5-15: N に V) and [living](n5-15: V-ています (state)) somewhere still take に.'
       },
       examples: [
         {

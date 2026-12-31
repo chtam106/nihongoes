@@ -431,7 +431,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
           before: '{忘|わす}れない',
           answer: 'ように',
           after: '、メモします。',
-          distractors: ['ために', 'のに', 'ことに'],
+          distractors: ['から', 'のに', 'ことに'],
           meaning: {
             vi: 'Tôi ghi chú lại để khỏi quên.',
             en: "I take notes so I won't forget."
@@ -463,8 +463,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'So that ~, so as not to ~'
       },
       explanation: {
-        vi: 'Dùng khi làm một việc nhằm đạt được một kết quả mình mong, giống "để ...". Câu là V1 ように、V2: làm V2 để được như V1. V1 ở một trong hai dạng:\n- Thể nguyên dạng của [động từ khả năng](n4-27: V-potential) ({泳|およ}げる) hoặc của わかる, {見|み}える, {聞|き}こえる, なる, ... Đây là những việc mình không tự quyết định được bằng ý muốn, chỉ mong nó thành ra như vậy: {字|じ}が よく {見|み}えるように、{前|まえ}に {座|すわ}ります (ngồi lên phía trước để nhìn rõ chữ).\n- Thể ない, khi muốn nói "để không ...". Với thể ない thì động từ nào cũng dùng được: {遅|おく}れないように、{早|はや}く {家|いえ}を {出|で}ます (ra khỏi nhà sớm để không bị trễ).\nLưu ý: nếu V1 là việc mình chủ động làm (mua nhà, đi học) thì không dùng ように mà dùng [ために](n4-42: V-dict / N の ＋ ために、〜) (bạn sẽ học sau). Cũng khác với [V (bỏ ます) に {行|い}きます](n5-13: Place へ V / N に {行|い}きます), mẫu nói đi đâu để làm một việc.',
-        en: 'Use this when you do something to get a result you hope for, like "so that ...". The sentence is V1 ように、V2: do V2 so that V1 comes true. V1 takes one of two forms:\n- The dictionary form of a [potential verb](n4-27: V-potential) ({泳|およ}げる) or of わかる, {見|み}える, {聞|き}こえる, なる, ... These are things you cannot make happen just by wanting them. You can only hope they turn out that way: {字|じ}が よく {見|み}えるように、{前|まえ}に {座|すわ}ります (I sit at the front so that I can see the letters clearly).\n- The ない form, to say "so that ... not". With the ない form any verb can be used: {遅|おく}れないように、{早|はや}く {家|いえ}を {出|で}ます (I leave home early so that I won\'t be late).\nNote: if V1 is something you do on purpose (buy a house, go to school), use [ために](n4-42: V-dict / N の ＋ ために、〜) instead of ように (you will learn it later). It also differs from [V (without ます) に {行|い}きます](n5-13: Place へ V / N に {行|い}きます), which says you go somewhere to do something.'
+        vi: 'Dùng khi làm một việc nhằm đạt được một kết quả mình mong, giống "để ...". Câu là V1 ように、V2: làm V2 để được như V1. V1 ở một trong hai dạng:\n- Thể nguyên dạng của [động từ khả năng](n4-27: V-potential) ({泳|およ}げる) hoặc của わかる, {見|み}える, {聞|き}こえる, なる, ... Đây là những việc mình không tự quyết định được bằng ý muốn, chỉ mong nó thành ra như vậy. Ví dụ: {字|じ}が よく {見|み}えるように、{前|まえ}に {座|すわ}ります (ngồi lên phía trước để nhìn rõ chữ).\n- Thể ない, khi muốn nói "để không ...". Với thể ない thì động từ nào cũng dùng được. Ví dụ: {遅|おく}れないように、{早|はや}く {家|いえ}を {出|で}ます (ra khỏi nhà sớm để không bị trễ).\nLưu ý: nếu V1 là việc mình chủ động làm (mua nhà, đi học) thì không dùng ように mà dùng [ために](n4-42: V-dict / N の ＋ ために、〜) (bạn sẽ học sau). Cũng khác với [V (bỏ ます) に {行|い}きます](n5-13: Place へ V / N に {行|い}きます), mẫu nói đi đâu để làm một việc.',
+        en: 'Use this when you do something to get a result you hope for, like "so that ...". The sentence is V1 ように、V2: do V2 so that V1 comes true. V1 takes one of two forms:\n- The dictionary form of a [potential verb](n4-27: V-potential) ({泳|およ}げる) or of わかる, {見|み}える, {聞|き}こえる, なる, ... These are things you cannot make happen just by wanting them. You can only hope they turn out that way. For example: {字|じ}が よく {見|み}えるように、{前|まえ}に {座|すわ}ります (I sit at the front so that I can see the letters clearly).\n- The ない form, to say "so that ... not". With the ない form any verb can be used. For example: {遅|おく}れないように、{早|はや}く {家|いえ}を {出|で}ます (I leave home early so that I won\'t be late).\nNote: if V1 is something you do on purpose (buy a house, go to school), use [ために](n4-42: V-dict / N の ＋ ために、〜) instead of ように (you will learn it later). It also differs from [V (without ます) に {行|い}きます](n5-13: Place へ V / N に {行|い}きます), which says you go somewhere to do something.'
       },
       examples: [
         {
@@ -489,7 +489,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
         {
           ja: '{日|に}{本|ほん}{語|ご}が{話|はな}せるようになりました。',
           meaning: {
-            vi: 'Tôi đã nói được tiếng Nhật.',
+            vi: 'Tôi đã nói được tiếng Nhật rồi.',
             en: 'I can speak Japanese now.'
           }
         },
@@ -519,7 +519,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
           after: '。',
           distractors: ['いました', 'ありました', 'でした'],
           meaning: {
-            vi: 'Từ khi sang Nhật, tôi đã thành thói quen ăn sáng mỗi ngày.',
+            vi: 'Từ khi sang Nhật, tôi bắt đầu ăn sáng mỗi ngày.',
             en: "Since coming to Japan, I've started eating breakfast every morning."
           }
         },
@@ -662,8 +662,8 @@ export const n4Lesson36: Lesson<Bilingual> = {
         en: 'Trying to do, trying not to do'
       },
       explanation: {
-        vi: 'Thể nguyên dạng hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- 〜ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- 〜ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn 〜て ください / 〜ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với ように なります ở điểm trên: します là mình cố gắng, なります là kết quả đã thay đổi.',
-        en: 'Dictionary form or ない form + ように します: make an effort to do (or not to do) something.\n- 〜ように して います: something you are trying to keep doing regularly, like a habit.\n- 〜ように して ください: ask the listener to try to do (or avoid doing) something. It is softer and more polite than 〜て ください / 〜ないで ください. Do not use it for something you want done on the spot, like passing the salt.\nDo not mix it up with ように なります in the point above: します is your effort, なります is the change that results.'
+        vi: 'Thể nguyên dạng hoặc thể ない + ように します: cố gắng làm (hoặc không làm) một việc.\n- 〜ように して います: nói việc mình đang cố gắng giữ đều đặn, như một thói quen.\n- 〜ように して ください: nhờ người nghe cố gắng làm (hoặc tránh làm), nhẹ và lịch sự hơn 〜て ください / 〜ないで ください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.\nĐừng nhầm với [ように なります](n4-36: V-dict ＋ ように なります): します là mình cố gắng, なります là kết quả đã thay đổi.',
+        en: 'Dictionary form or ない form + ように します: make an effort to do (or not to do) something.\n- 〜ように して います: something you are trying to keep doing regularly, like a habit.\n- 〜ように して ください: ask the listener to try to do (or avoid doing) something. It is softer and more polite than 〜て ください / 〜ないで ください. Do not use it for something you want done on the spot, like passing the salt.\nDo not mix it up with [ように なります](n4-36: V-dict ＋ ように なります): します is your effort, なります is the change that results.'
       },
       examples: [
         {

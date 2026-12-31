@@ -548,8 +548,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể khả năng nghĩa là "làm được", cùng nghĩa với [thể nguyên dạng + ことが できます](n5-18: N が できます / V-ことが できます) nhưng gọn và hay dùng hơn khi nói chuyện. Dùng khi một người có năng lực làm việc đó, hoặc khi hoàn cảnh cho phép.\n[Xem cách chia thể khả năng ở đây](/guides/verb-forms#potential).\nLưu ý:\n- を đổi thành が: {日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます.\n- Các trợ từ khác giữ nguyên, kể cả [を chỉ nơi đi qua](n5-23: N を V (movement)): {空|そら}を {飛|と}べます.\n- わかります tự nó đã nghĩa là "hiểu được" nên không nói わかれます.\n- [いただけませんか](n4-26: V-て いただけませんか) chính là thể khả năng của いただきます.',
-        en: 'The potential form means "can do". It means the same as [the dictionary form + ことが できます](n5-18: N が できます / V-ことが できます), but it is shorter and more common in conversation. Use it when someone has the ability to do something, or when the situation allows it.\n[See how to make the potential form here](/guides/verb-forms#potential).\nNote:\n- を becomes が: {日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます.\n- Other particles stay the same, including the [を that marks a place you pass through](n5-23: N を V (movement)): {空|そら}を {飛|と}べます.\n- わかります already means "can understand", so わかれます is not used.\n- [いただけませんか](n4-26: V-て いただけませんか) is in fact the potential form of いただきます.'
+        vi: 'Thể khả năng nghĩa là "làm được", cùng nghĩa với [thể nguyên dạng + ことが できます](n5-18: N が できます / V-ことが できます) nhưng gọn và hay dùng hơn khi nói chuyện. Dùng khi một người có năng lực làm việc đó, hoặc khi hoàn cảnh cho phép.\n[Xem cách chia thể khả năng ở đây](/guides/verb-forms#potential).\nLưu ý:\n- を đổi thành が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます).\n- Các trợ từ khác giữ nguyên, kể cả [を chỉ nơi đi qua](n5-23: N を V (movement)): {空|そら}を {飛|と}べます.\n- わかります tự nó đã nghĩa là "hiểu được" nên không nói わかれます.\n- [いただけませんか](n4-26: V-て いただけませんか) chính là thể khả năng của いただきます.',
+        en: 'The potential form means "can do". It means the same as [the dictionary form + ことが できます](n5-18: N が できます / V-ことが できます), but it is shorter and more common in conversation. Use it when someone has the ability to do something, or when the situation allows it.\n[See how to make the potential form here](/guides/verb-forms#potential).\nNote:\n- を becomes が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます).\n- Other particles stay the same, including the [を that marks a place you pass through](n5-23: N を V (movement)): {空|そら}を {飛|と}べます.\n- わかります already means "can understand", so わかれます is not used.\n- [いただけませんか](n4-26: V-て いただけませんか) is in fact the potential form of いただきます.'
       },
 
       examples: [
@@ -899,8 +899,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         en: 'Only ~ (and that is little)'
       },
       explanation: {
-        vi: 'Dùng để nói "chỉ ... thôi" với ý ít, không đủ, ít hơn mình mong. Sau しか, động từ ở dạng phủ định ({１人|ひとり}しか {来|き}ません), nhưng câu vẫn nghĩa là "chỉ", không phải "không".\nCách ghép:\n- しか thay chỗ が và を: ローマ{字|じ}が {書|か}けます → ローマ{字|じ}しか {書|か}けません.\n- Với các trợ từ khác thì しか đứng sau trợ từ đó (にしか, でしか).\nLưu ý: [だけ](n5-11: N / Quantity だけ) cũng là "chỉ", nhưng động từ vẫn khẳng định và không có ý chê ít: ローマ{字|じ}だけ {書|か}けます.',
-        en: 'Use this to say "only ..." with the feeling that it is little, not enough, or less than you hoped for. After しか, the verb is negative ({１人|ひとり}しか {来|き}ません), but the sentence still means "only", not "not".\nHow to attach it:\n- しか takes the place of が and を: ローマ{字|じ}が {書|か}けます → ローマ{字|じ}しか {書|か}けません.\n- With other particles, しか comes after the particle (にしか, でしか).\nNote: [だけ](n5-11: N / Quantity だけ) also means "only", but the verb stays affirmative and there is no feeling that it is too little: ローマ{字|じ}だけ {書|か}けます.'
+        vi: 'Dùng để nói "chỉ ... thôi" với ý ít, không đủ, ít hơn mình mong. Sau しか, động từ ở dạng phủ định ({１人|ひとり}しか {来|き}ません), nhưng câu vẫn nghĩa là "chỉ", không phải "không".\nCách ghép:\n- しか thay chỗ が và を (ローマ{字|じ}が {書|か}けます → ローマ{字|じ}しか {書|か}けません).\n- Với các trợ từ khác thì しか đứng sau trợ từ đó (にしか, でしか).\nLưu ý: [だけ](n5-11: N / Quantity だけ) cũng là "chỉ", nhưng động từ vẫn khẳng định và không có ý chê ít (ローマ{字|じ}だけ {書|か}けます).',
+        en: 'Use this to say "only ..." with the feeling that it is little, not enough, or less than you hoped for. After しか, the verb is negative ({１人|ひとり}しか {来|き}ません), but the sentence still means "only", not "not".\nHow to attach it:\n- しか takes the place of が and を (ローマ{字|じ}が {書|か}けます → ローマ{字|じ}しか {書|か}けません).\n- With other particles, しか comes after the particle (にしか, でしか).\nNote: [だけ](n5-11: N / Quantity だけ) also means "only", but the verb stays affirmative and there is no feeling that it is too little (ローマ{字|じ}だけ {書|か}けます).'
       },
       examples: [
         {
@@ -977,10 +977,10 @@ export const n4Lesson27: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{平|へい}{日|じつ}は{忙|いそが}しいですが、{週|しゅう}{末|まつ}は',
-          answer: '{暇|ひま}です',
-          after: '。',
-          distractors: ['{暇|ひま}じゃありません', '{忙|いそが}しいです', 'にぎやかです'],
+          before: '{平|へい}{日|じつ}',
+          answer: 'は',
+          after: '{忙|いそが}しいですが、{週|しゅう}{末|まつ}は{暇|ひま}です。',
+          distractors: ['も', 'を', 'で'],
           meaning: {
             vi: 'Ngày thường thì tôi bận, còn cuối tuần thì rảnh.',
             en: "I'm busy on weekdays, but I'm free on weekends."
@@ -1070,8 +1070,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         en: 'Adding は after a particle for emphasis'
       },
       explanation: {
-        vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは. Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Bạn đã gặp cách này ở {日|に}{本|ほん}では. Riêng が và を thì は thay luôn.',
-        en: 'To make a noun that already has a particle the topic, or to stress it in contrast with other places or times, put は after the particle: に → には, で → では, から → からは. The particle keeps its meaning, and は only adds the idea of "as for this one". You have already seen this in {日|に}{本|ほん}では. With が and を, は simply replaces them.'
+        vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは (riêng が và を thì は thay luôn). Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Bạn đã gặp cách này ở {日|に}{本|ほん}では.',
+        en: 'To make a noun that already has a particle the topic, or to stress it in contrast with other places or times, put は after the particle: に → には, で → では, から → からは (with が and を, は simply replaces them). The particle keeps its meaning, and は only adds the idea of "as for this one". You have already seen this in {日|に}{本|ほん}では.'
       },
 
       examples: [

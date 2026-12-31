@@ -572,8 +572,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         en: 'Just did'
       },
       explanation: {
-        vi: 'Việc xảy ra chưa lâu theo cảm nhận của người nói. Thời gian thật dài hay ngắn không quan trọng: việc từ tháng trước hay năm ngoái vẫn dùng được, miễn là người nói thấy còn mới.\nKhác với V-た ところです (điểm 1): mẫu đó chỉ dùng khi việc vừa xong đúng lúc này.\nばかり nối với phần sau giống danh từ: ばかりなので (mới ... nên), ばかりなのに (mới ... vậy mà).',
-        en: "Something happened not long ago in the speaker's mind. How much time has really passed does not matter: it can be last month or even last year, as long as it still feels recent to the speaker.\nThis differs from V-た ところです (point 1), which is only for something finished at this very moment.\nばかり connects to what follows like a noun: ばかりなので (only just ..., so), ばかりなのに (only just ..., and yet)."
+        vi: 'Việc xảy ra chưa lâu theo cảm nhận của người nói. Thời gian thật dài hay ngắn không quan trọng: việc từ tháng trước hay năm ngoái vẫn dùng được, miễn là người nói thấy còn mới.\nKhác với [V-た ところです](n4-46: V-る / V-ている / V-た ＋ ところです): mẫu đó chỉ dùng khi việc vừa xong đúng lúc này.\nばかり nối với phần sau giống danh từ: ばかりなので (mới ... nên), ばかりなのに (mới ... vậy mà).',
+        en: "Something happened not long ago in the speaker's mind. How much time has really passed does not matter: it can be last month or even last year, as long as it still feels recent to the speaker.\nThis differs from [V-た ところです](n4-46: V-る / V-ている / V-た ＋ ところです), which is only for something finished at this very moment.\nばかり connects to what follows like a noun: ばかりなので (only just ..., so), ばかりなのに (only just ..., and yet)."
       },
       examples: [
         {

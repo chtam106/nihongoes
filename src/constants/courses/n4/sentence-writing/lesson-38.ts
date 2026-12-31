@@ -74,8 +74,8 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh/Chị có biết trưởng phòng sắp chuyển công tác không? ...Không, tôi không biết. (nghe hỏi mới biết)',
-            en: "Do you know that the department manager is being transferred? ...No, I didn't know."
+            vi: 'Anh/Chị có biết trưởng phòng sắp chuyển công tác không? ...Không, giờ tôi mới biết đấy.',
+            en: "Do you know that the department manager is being transferred? ...No, I didn't know that."
           },
           ja: '{部|ぶ}{長|ちょう}が{転|てん}{勤|きん}するのを{知|し}っていますか？……いいえ、{知|し}りませんでした。'
         }

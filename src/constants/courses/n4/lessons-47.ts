@@ -345,7 +345,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
           after: 'そうです。',
           distractors: ['{寒|さむ}くなろう', '{寒|さむ}くなります', '{寒|さむ}くなって'],
           meaning: {
-            vi: 'Theo dự báo thời tiết thì nghe nói ngày mai trời trở lạnh.',
+            vi: 'Theo dự báo thời tiết thì ngày mai trời trở lạnh.',
             en: 'According to the weather forecast, it will get cold tomorrow.'
           }
         },
@@ -466,8 +466,8 @@ export const n4Lesson47: Lesson<Bilingual> = {
         en: 'It seems ~'
       },
       explanation: {
-        vi: 'Người nói đoán dựa vào điều mình thấy, nghe hoặc cảm nhận được: "hình như". Hay đi với どうも, cho biết người nói không dám khẳng định chắc.\n- Động từ: thể thường (いる ようです, {降|ふ}った ようです).\n- Tính từ い: giữ nguyên ({寒|さむ}い ようです).\n- Tính từ な: giữ な ({好|す}きな ようです).\n- Danh từ: thêm の ({事|じ}{故|こ}の ようです).\n- Tính từ な, danh từ ở quá khứ hoặc phủ định: thể thường ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nSo với hai mẫu そうです:\n- {忙|いそが}しい ようです: đoán từ tình huống, ví dụ gọi mãi không được nên nghĩ là đang bận.\n- [{忙|いそが}しそうです](n4-43: V-ます そうです / Adj そうです): chỉ tả vẻ bề ngoài, trông có vẻ bận.\n- {忙|いそが}しい そうです (điểm 1): nghe người khác nói là bận.',
-        en: 'The speaker makes a guess from what they see, hear or sense: "it seems". It often goes with どうも, which shows that the speaker cannot say so for certain.\n- Verbs: plain form (いる ようです, {降|ふ}った ようです).\n- い-adjectives: no change ({寒|さむ}い ようです).\n- な-adjectives: keep な ({好|す}きな ようです).\n- Nouns: add の ({事|じ}{故|こ}の ようです).\n- な-adjectives and nouns in the past or negative: plain form ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nCompared with the two そうです patterns:\n- {忙|いそが}しい ようです: a guess from the situation. For example, you keep calling and get no answer, so you think the person is busy.\n- [{忙|いそが}しそうです](n4-43: V-ます そうです / Adj そうです): only describes how the person looks: they look busy.\n- {忙|いそが}しい そうです (point 1): you heard from someone that the person is busy.'
+        vi: 'Người nói đoán dựa vào điều mình thấy, nghe hoặc cảm nhận được: "hình như". Hay đi với どうも, cho biết người nói không dám khẳng định chắc.\n- Động từ: thể thường (いる ようです, {降|ふ}った ようです).\n- Tính từ い: giữ nguyên ({寒|さむ}い ようです).\n- Tính từ な: giữ な ({好|す}きな ようです).\n- Danh từ: thêm の ({事|じ}{故|こ}の ようです).\n- Tính từ な, danh từ ở quá khứ hoặc phủ định: thể thường ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nSo với hai mẫu そうです:\n- {忙|いそが}しい ようです: đoán từ tình huống, ví dụ gọi mãi không được nên nghĩ là đang bận.\n- [{忙|いそが}しそうです](n4-43: V-ます そうです / Adj そうです): chỉ tả vẻ bề ngoài, trông có vẻ bận.\n- [{忙|いそが}しい そうです](n4-47: Plain form ＋ そうです): nghe người khác nói là bận.',
+        en: 'The speaker makes a guess from what they see, hear or sense: "it seems". It often goes with どうも, which shows that the speaker cannot say so for certain.\n- Verbs: plain form (いる ようです, {降|ふ}った ようです).\n- い-adjectives: no change ({寒|さむ}い ようです).\n- な-adjectives: keep な ({好|す}きな ようです).\n- Nouns: add の ({事|じ}{故|こ}の ようです).\n- な-adjectives and nouns in the past or negative: plain form ({好|す}きだった ようです, {事|じ}{故|こ}じゃない ようです).\nCompared with the two そうです patterns:\n- {忙|いそが}しい ようです: a guess from the situation. For example, you keep calling and get no answer, so you think the person is busy.\n- [{忙|いそが}しそうです](n4-43: V-ます そうです / Adj そうです): only describes how the person looks: they look busy.\n- [{忙|いそが}しい そうです](n4-47: Plain form ＋ そうです): you heard from someone that the person is busy.'
       },
       examples: [
         {

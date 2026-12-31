@@ -604,8 +604,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Kết quả tất yếu (〜と)',
-        en: 'What always follows (〜と)'
+        vi: 'Kết quả tất yếu',
+        en: 'An inevitable result'
       },
       explanation: {
         vi: 'A と、B: hễ A thì B. B là kết quả lần nào cũng xảy ra khi có A, như chuyện máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng 〜たいです, 〜ましょう, 〜て ください).\nA là động từ thể nguyên dạng, hoặc thể ない: この ボタンを {押|お}さないと、{動|うご}きません (không bấm nút này thì máy không chạy).\nKhác với mẫu này, [〜ないと](n5-21: V-ないと) đứng cuối câu, không có vế sau, là "phải ...".',
@@ -690,8 +690,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'What you notice'
       },
       explanation: {
-        vi: 'Bạn đã học [が](n5-14: N が V) dùng cho điều mình vừa nhận ra (N が V, và cả {荷|に}{物|もつ}が {重|おも}いですね). Bài này dùng cùng cách đó cho điều mình cảm thấy qua tai, tay, mắt: tiếng to hay nhỏ, nước nóng hay lạnh, màu vừa đổi. Thứ mình cảm thấy đi với が: テレビの {音|おと}が {小|ちい}さいですね (tiếng tivi nhỏ nhỉ).\nLưu ý: cũng như khi học [N が V](n5-14: N が V), khi nói tiếp về một thứ đang được nhắc đến thì dùng は. テレビの {音|おと}は {小|ちい}さいです là đang nói về tiếng tivi, không phải báo điều vừa nhận thấy.',
-        en: "You have learned that [が](n5-14: N が V) is used for something you have just noticed (N が V, and also {荷|に}{物|もつ}が {重|おも}いですね). This lesson uses it in the same way for what you sense with your ears, hands or eyes: whether a sound is loud or soft, whether water is hot or cold, a color that has just changed. The thing you sense takes が: テレビの {音|おと}が {小|ちい}さいですね (the TV is quiet, isn't it?).\nNote: as with [N が V](n5-14: N が V), when you go on talking about something already being discussed, use は. テレビの {音|おと}は {小|ちい}さいです talks about the sound of the TV. It does not report something you have just noticed."
+        vi: 'Bạn đã học [が](n5-14: N が V) dùng cho điều mình vừa nhận ra (N が V, và cả {荷|に}{物|もつ}が {重|おも}いですね). Bài này dùng cùng cách đó cho điều mình cảm thấy qua tai, tay, mắt: tiếng to hay nhỏ, nước nóng hay lạnh, màu vừa đổi. Thứ mình cảm thấy đi với が. Ví dụ: テレビの {音|おと}が {小|ちい}さいですね (tiếng tivi nhỏ nhỉ).\nLưu ý: cũng như khi học [N が V](n5-14: N が V), khi nói tiếp về một thứ đang được nhắc đến thì dùng は. テレビの {音|おと}は {小|ちい}さいです là đang nói về tiếng tivi, không phải báo điều vừa nhận thấy.',
+        en: "You have learned that [が](n5-14: N が V) is used for something you have just noticed (N が V, and also {荷|に}{物|もつ}が {重|おも}いですね). This lesson uses it in the same way for what you sense with your ears, hands or eyes: whether a sound is loud or soft, whether water is hot or cold, a color that has just changed. The thing you sense takes が. For example: テレビの {音|おと}が {小|ちい}さいですね (the TV is quiet, isn't it?).\nNote: as with [N が V](n5-14: N が V), when you go on talking about something already being discussed, use は. テレビの {音|おと}は {小|ちい}さいです talks about the sound of the TV. It does not report something you have just noticed."
       },
 
       examples: [
@@ -773,8 +773,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'Place you move through'
       },
       explanation: {
-        vi: 'Dùng để nói nơi mình đi qua khi đi dạo, đi bộ, băng qua hay rẽ. Nơi đó đi với を. Hay gặp với {散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります. Tiếng Việt không có một chữ cố định ứng với を này.\nLưu ý:\n- を này không phải "cái bị tác động" như trong ごはんを {食|た}べます.\n- Nơi mình làm một việc, không phải đi qua, thì vẫn dùng で: {公|こう}{園|えん}で {遊|あそ}びます.',
-        en: 'Use this for the place you go through when you take a walk, walk, cross a road or turn a corner. That place takes を. It is common with {散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります and {曲|ま}がります. English uses different words here ("along", "through", "across"), not one fixed word.\nNote:\n- This を does not mark the thing you act on, as it does in ごはんを {食|た}べます.\n- For a place where you do something, rather than pass through, still use で: {公|こう}{園|えん}で {遊|あそ}びます.'
+        vi: 'Dùng để nói nơi mình đi qua khi đi dạo, đi bộ, băng qua hay rẽ. Nơi đó đi với を. Hay gặp với {散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります. Tiếng Việt không có một chữ cố định ứng với を này.\nLưu ý:\n- を này không phải "cái bị tác động" như trong ごはんを {食|た}べます.\n- Nơi mình làm một việc, không phải đi qua, thì vẫn dùng [で](n5-6: N で V) ({公|こう}{園|えん}で {遊|あそ}びます).',
+        en: 'Use this for the place you go through when you take a walk, walk, cross a road or turn a corner. That place takes を. It is common with {散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります and {曲|ま}がります. English uses different words here ("along", "through", "across"), not one fixed word.\nNote:\n- This を does not mark the thing you act on, as it does in ごはんを {食|た}べます.\n- For a place where you do something, rather than pass through, still use [で](n5-6: N で V) ({公|こう}{園|えん}で {遊|あそ}びます).'
       },
 
       examples: [

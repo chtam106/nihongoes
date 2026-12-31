@@ -627,8 +627,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể mệnh lệnh bắt người nghe làm gì đó, thể cấm chỉ không cho người nghe làm. Hai thể này nghe rất gắt, gắt hơn [V-ないで ください](n5-17: V-ないで ください) và [V-ては いけません](n5-15: V-ては いけません), phần lớn do nam giới dùng.\nỞ cuối câu, chúng chỉ dùng khi:\n- Nam giới nói với người ít tuổi hơn, cấp dưới, hoặc bố nói với con.\n- Bạn bè nam thân thiết nói với nhau, thường thêm よ cho nhẹ bớt.\n- Lúc gấp, không kịp nói lịch sự: động đất, hỏa hoạn, chỉ đạo công việc ở xưởng.\n- Hô khẩu lệnh trong giờ tập thể thao.\n- Cổ vũ thi đấu. Lúc này nữ giới cũng dùng.\n- Biển báo, khẩu hiệu.\n[Xem cách chia thể mệnh lệnh ở đây](/guides/verb-forms#imperative). [Xem cách chia thể cấm chỉ ở đây](/guides/verb-forms#prohibitive).\nLưu ý: động từ chỉ trạng thái như ある, できる, わかる không có thể mệnh lệnh.',
-        en: 'The imperative form orders the listener to do something, and the prohibitive form tells the listener not to do it. Both sound very harsh, harsher than [V-ないで ください](n5-17: V-ないで ください) and [V-ては いけません](n5-15: V-ては いけません), and they are mostly used by men.\nAt the end of a sentence, they are used only in these cases:\n- A man speaking to someone younger or lower in rank, or a father to his child.\n- Close male friends talking to each other, often adding よ to soften it.\n- Emergencies, when there is no time to be polite: an earthquake, a fire, directing work in a factory.\n- Calling out commands during sports training.\n- Cheering at a game. Women use them here too.\n- Signs and slogans.\n[See how to make the imperative form here](/guides/verb-forms#imperative). [See how to make the prohibitive form here](/guides/verb-forms#prohibitive).\nNote: verbs that show a state, such as ある, できる and わかる, have no imperative form.'
+        vi: 'Thể mệnh lệnh bắt người nghe làm gì đó, thể cấm chỉ không cho người nghe làm. Hai thể này nghe rất gắt, gắt hơn [V-ないで ください](n5-17: V-ないで ください) và [V-ては いけません](n5-15: V-ては いけません), phần lớn do nam giới dùng.\nTrừ khi thuật lại lời người khác, chúng chỉ dùng khi:\n- Nam giới nói với người ít tuổi hơn, cấp dưới, hoặc bố nói với con.\n- Bạn bè nam thân thiết nói với nhau, thường thêm よ cho nhẹ bớt.\n- Lúc gấp, không kịp nói lịch sự: động đất, hỏa hoạn, chỉ đạo công việc ở xưởng.\n- Hô khẩu lệnh trong giờ tập thể thao.\n- Cổ vũ thi đấu. Lúc này nữ giới cũng dùng.\n- Biển báo, khẩu hiệu.\n[Xem cách chia thể mệnh lệnh ở đây](/guides/verb-forms#imperative). [Xem cách chia thể cấm chỉ ở đây](/guides/verb-forms#prohibitive).\nLưu ý: động từ chỉ trạng thái như ある, できる, わかる không có thể mệnh lệnh.',
+        en: 'The imperative form orders the listener to do something, and the prohibitive form tells the listener not to do it. Both sound very harsh, harsher than [V-ないで ください](n5-17: V-ないで ください) and [V-ては いけません](n5-15: V-ては いけません), and they are mostly used by men.\nExcept when you are quoting someone, they are used only in these cases:\n- A man speaking to someone younger or lower in rank, or a father to his child.\n- Close male friends talking to each other, often adding よ to soften it.\n- Emergencies, when there is no time to be polite: an earthquake, a fire, directing work in a factory.\n- Calling out commands during sports training.\n- Cheering at a game. Women use them here too.\n- Signs and slogans.\n[See how to make the imperative form here](/guides/verb-forms#imperative). [See how to make the prohibitive form here](/guides/verb-forms#prohibitive).\nNote: verbs that show a state, such as ある, できる and わかる, have no imperative form.'
       },
       examples: [
         {
@@ -716,8 +716,8 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Soft command'
       },
       explanation: {
-        vi: 'Bỏ ます rồi thêm なさい. Bố mẹ dùng để bảo con, thầy cô dùng để bảo học sinh, và mẫu này cũng hay gặp trong đề bài. Nghe nhẹ hơn thể mệnh lệnh nên nữ giới thường dùng mẫu này hơn, nhưng vẫn không dùng với người trên.',
-        en: 'Drop ます and add なさい. Parents use it with their children and teachers with their students, and it is also common in test instructions. It sounds softer than the imperative form, so women tend to use it instead, but it is still not used with people above you.'
+        vi: 'Dùng để bảo người dưới làm gì: bố mẹ bảo con, thầy cô bảo học sinh. Mẫu này cũng hay gặp trong đề bài. Cách ghép: bỏ ます rồi thêm なさい ({起|お}きます → {起|お}きなさい).\nNghe nhẹ hơn [thể mệnh lệnh](n4-33: Imperative / Prohibitive) nên nữ giới thường dùng mẫu này hơn, nhưng vẫn không dùng với người trên.',
+        en: 'Use it to tell someone below you to do something: parents to their children, teachers to their students. It is also common in test instructions. To form it, drop ます and add なさい ({起|お}きます → {起|お}きなさい).\nIt sounds softer than [the imperative form](n4-33: Imperative / Prohibitive), so women tend to use it instead, but it is still not used with people above you.'
       },
       examples: [
         {
@@ -1108,14 +1108,14 @@ export const n4Lesson33: Lesson<Bilingual> = {
         en: 'Asking someone to pass on a message'
       },
       explanation: {
-        vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và [V-て いただけませんか](n4-26: V-て いただけませんか). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống 〜と {言|い}って いました.',
-        en: 'A polite way to ask the listener to pass on a message, made from {伝|つた}えます and [V-て いただけませんか](n4-26: V-て いただけませんか). The person who gets the message takes に. Before と comes either the exact words in 「」 or the main point in the plain form, as with 〜と {言|い}って いました.'
+        vi: 'Dùng khi lịch sự nhờ người nghe nhắn lại cho người khác, ghép từ {伝|つた}えます và [V-て いただけませんか](n4-26: V-て いただけませんか). Người nhận lời nhắn đi với に. Trước と là nguyên văn trong 「」 hoặc ý chính ở thể thường, giống [〜と {言|い}って いました](n4-33: 「〜」/ Plain form ＋ と {言|い}って いました).',
+        en: 'A polite way to ask the listener to pass on a message, made from {伝|つた}えます and [V-て いただけませんか](n4-26: V-て いただけませんか). The person who gets the message takes に. Before と comes either the exact words in 「」 or the main point in the plain form, as with [〜と {言|い}って いました](n4-33: 「〜」/ Plain form ＋ と {言|い}って いました).'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Nhận lời thì nói わかりました. {伝|つた}えて おきます, hoặc nhắc lại nội dung để kiểm tra. Không giúp được thì nói すみません、ちょっと……',
-          en: "To agree, say わかりました. {伝|つた}えて おきます, or repeat the message to check it. If you can't help, say すみません、ちょっと……"
+          vi: 'Nhận lời thì nói わかりました hoặc {伝|つた}えて おきます (tôi sẽ nhắn lại), và có thể nhắc lại nội dung để kiểm tra. Không giúp được thì nói すみません、ちょっと……',
+          en: "To agree, say わかりました or {伝|つた}えて おきます (I'll pass it on), and you may repeat the message to check it. If you can't help, say すみません、ちょっと……"
         },
         examples: [
           {
