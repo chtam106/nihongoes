@@ -797,8 +797,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Mới có, làm xong',
-        en: 'Newly made, finished'
+        vi: 'Xây xong, làm xong',
+        en: 'Newly built, finished'
       },
       explanation: {
         vi: 'Ngoài nghĩa "có thể", できます còn dùng khi một thứ mới xuất hiện (cửa hàng, con đường, tòa nhà mới xây xong) hoặc khi làm xong một thứ (bữa ăn, đồ giặt). Thứ mới có hoặc làm xong đi với が, nơi chốn đi với に.',
@@ -975,26 +975,6 @@ export const n4Lesson27: Lesson<Bilingual> = {
             vi: 'Rượu vang thì tôi uống, còn bia thì không.',
             en: "I drink wine, but I don't drink beer."
           }
-        },
-        {
-          before: '{平|へい}{日|じつ}',
-          answer: 'は',
-          after: '{忙|いそが}しいですが、{週|しゅう}{末|まつ}は{暇|ひま}です。',
-          distractors: ['も', 'を', 'で'],
-          meaning: {
-            vi: 'Ngày thường thì tôi bận, còn cuối tuần thì rảnh.',
-            en: "I'm busy on weekdays, but I'm free on weekends."
-          }
-        },
-        {
-          before: '{肉|にく}は{食|た}べます',
-          answer: 'が',
-          after: '、{魚|さかな}は{食|た}べません。',
-          distractors: ['から', 'と', 'も'],
-          meaning: {
-            vi: 'Thịt thì tôi ăn, nhưng cá thì không.',
-            en: "I eat meat, but I don't eat fish."
-          }
         }
       ],
       title: {
@@ -1002,8 +982,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
         en: 'Contrast with は'
       },
       explanation: {
-        vi: 'Khi đặt hai thứ cạnh nhau để so sánh trái ngược (cái này thì ..., còn cái kia thì ...), đánh dấu cả hai bằng は. は này thay chỗ が và を (ワインを {飲|の}みます → ワインは {飲|の}みます). Hai vế thường nối bằng が ("nhưng").\nBạn đã học cách đổi [を thành は](n5-17: Topic は (を→は)) và [が thành は](n4-26: N は), và đã so hai thứ với {好|す}きです, {嫌|きら}いです. Cách so này còn dùng được với các động từ khác, và với từ chỉ thời gian như {平|へい}{日|じつ}, {週|しゅう}{末|まつ}.',
-        en: 'When you put two things side by side to contrast them (this one ..., but that one ...), mark both with は. This は replaces が and を (ワインを {飲|の}みます → ワインは {飲|の}みます). The two parts are usually joined with が ("but").\nYou have learned to change [を to は](n5-17: Topic は (を→は)) and [が to は](n4-26: N は), and you have compared two things with {好|す}きです and {嫌|きら}いです. You can make the same contrast with other verbs, and with time words such as {平|へい}{日|じつ} and {週|しゅう}{末|まつ}.'
+        vi: 'Khi đặt hai thứ cạnh nhau để so sánh trái ngược (cái này thì ..., còn cái kia thì ...), đánh dấu cả hai bằng は. は này thay chỗ が và を (ワインを {飲|の}みます → ワインは {飲|の}みます). Hai vế thường nối bằng が ("nhưng").\nHai thứ đem so có thể là đồ vật (ワイン, ビール) hoặc thời gian ({平|へい}{日|じつ}, {週|しゅう}{末|まつ}), cuối câu là động từ hay tính từ đều được.',
+        en: 'When you put two things side by side to contrast them (this one ..., but that one ...), mark both with は. This は replaces が and を (ワインを {飲|の}みます → ワインは {飲|の}みます). The two parts are usually joined with が ("but").\nThe two things can be objects (ワイン, ビール) or times ({平|へい}{日|じつ}, {週|しゅう}{末|まつ}), and the sentence can end in a verb or an adjective.'
       },
       examples: [
         {
@@ -1020,81 +1000,73 @@ export const n4Lesson27: Lesson<Bilingual> = {
             en: "I'm busy on weekdays, but I'm free on weekends."
           }
         }
-      ]
-    },
-    {
-      pattern: 'N では / N には',
-      flashcardSentences: [
-        {
-          ja: '{私|わたし}の{町|まち}には{大|おお}きい{病|びょう}{院|いん}がありません。',
-          meaning: {
-            vi: 'Ở thị trấn của tôi không có bệnh viện lớn.',
-            en: 'There is no big hospital in my town.'
-          }
-        }
       ],
-      clozes: [
+      parts: [
         {
-          before: '{天|てん}{気|き}のいい{日|ひ}',
-          answer: 'には',
-          after: '{海|うみ}が{見|み}えるんです。',
-          distractors: ['では', 'からは', 'を'],
-          meaning: {
-            vi: 'Ngày đẹp trời thì nhìn thấy biển.',
-            en: 'On days with nice weather, you can see the sea.'
-          }
-        },
-        {
-          before: 'ここ',
-          answer: 'からは',
-          after: '{東|とう}{京|きょう}スカイツリーが{見|み}えません。',
-          distractors: ['には', 'では', 'へは'],
-          meaning: {
-            vi: 'Từ đây không nhìn thấy Tokyo Skytree.',
-            en: "You can't see Tokyo Skytree from here."
-          }
-        },
-        {
-          before: 'このマンション',
-          answer: 'では',
-          after: '{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
-          distractors: ['には', 'からは', 'へは'],
-          meaning: {
-            vi: 'Ở chung cư này chỉ nuôi được mấy con như chim, cá nhỏ.',
-            en: 'In this apartment building, you can only keep pets like birds and small fish.'
-          }
-        }
-      ],
-      title: {
-        vi: 'Nhấn mạnh với は sau trợ từ',
-        en: 'Adding は after a particle for emphasis'
-      },
-      explanation: {
-        vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは (riêng が và を thì は thay luôn). Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Bạn đã gặp cách này ở {日|に}{本|ほん}では.',
-        en: 'To make a noun that already has a particle the topic, or to stress it in contrast with other places or times, put は after the particle: に → には, で → では, から → からは (with が and を, は simply replaces them). The particle keeps its meaning, and は only adds the idea of "as for this one". You have already seen this in {日|に}{本|ほん}では.'
-      },
+          pattern: 'N では / N には',
+          flashcardSentences: [
+            {
+              ja: '{私|わたし}の{町|まち}には{大|おお}きい{病|びょう}{院|いん}がありません。',
+              meaning: {
+                vi: 'Ở thị trấn của tôi không có bệnh viện lớn.',
+                en: 'There is no big hospital in my town.'
+              }
+            }
+          ],
+          clozes: [
+            {
+              before: '{天|てん}{気|き}のいい{日|ひ}',
+              answer: 'には',
+              after: '{海|うみ}が{見|み}えるんです。',
+              distractors: ['では', 'からは', 'を'],
+              meaning: {
+                vi: 'Ngày đẹp trời thì nhìn thấy biển.',
+                en: 'On days with nice weather, you can see the sea.'
+              }
+            },
+            {
+              before: 'このマンション',
+              answer: 'では',
+              after: '{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
+              distractors: ['には', 'からは', 'へは'],
+              meaning: {
+                vi: 'Ở chung cư này chỉ nuôi được mấy con như chim, cá nhỏ.',
+                en: 'In this apartment building, you can only keep pets like birds and small fish.'
+              }
+            }
+          ],
+          title: {
+            vi: 'Nhấn mạnh với は sau trợ từ',
+            en: 'Adding は after a particle for emphasis'
+          },
+          explanation: {
+            vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは (riêng が và を thì は thay luôn). Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Bạn đã gặp cách này ở {日|に}{本|ほん}では.',
+            en: 'To make a noun that already has a particle the topic, or to stress it in contrast with other places or times, put は after the particle: に → には, で → では, から → からは (with が and を, は simply replaces them). The particle keeps its meaning, and は only adds the idea of "as for this one". You have already seen this in {日|に}{本|ほん}では.'
+          },
 
-      examples: [
-        {
-          ja: '{天|てん}{気|き}のいい{日|ひ}には{海|うみ}が{見|み}えるんです。',
-          meaning: {
-            vi: 'Ngày đẹp trời thì nhìn thấy biển.',
-            en: 'On days with nice weather, you can see the sea.'
-          }
-        },
-        {
-          ja: 'ここからは{東|とう}{京|きょう}スカイツリーが{見|み}えません。',
-          meaning: {
-            vi: 'Từ đây không nhìn thấy Tokyo Skytree.',
-            en: "You can't see Tokyo Skytree from here."
-          }
-        },
-        {
-          ja: 'このマンションでは{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
-          meaning: {
-            vi: 'Ở chung cư này chỉ nuôi được mấy con như chim, cá nhỏ.',
-            en: 'In this apartment building, you can only keep pets like birds and small fish.'
-          }
+          examples: [
+            {
+              ja: '{天|てん}{気|き}のいい{日|ひ}には{海|うみ}が{見|み}えるんです。',
+              meaning: {
+                vi: 'Ngày đẹp trời thì nhìn thấy biển.',
+                en: 'On days with nice weather, you can see the sea.'
+              }
+            },
+            {
+              ja: 'ここからは{東|とう}{京|きょう}スカイツリーが{見|み}えません。',
+              meaning: {
+                vi: 'Từ đây không nhìn thấy Tokyo Skytree.',
+                en: "You can't see Tokyo Skytree from here."
+              }
+            },
+            {
+              ja: 'このマンションでは{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
+              meaning: {
+                vi: 'Ở chung cư này chỉ nuôi được mấy con như chim, cá nhỏ.',
+                en: 'In this apartment building, you can only keep pets like birds and small fish.'
+              }
+            }
+          ]
         }
       ]
     }

@@ -740,8 +740,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Guessing: probably ~'
       },
       explanation: {
-        vi: 'Bạn đã học [でしょう](n5-21: Plain form ＋ でしょう): lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này. Không dùng でしょう cho việc do chính mình quyết định. Đoán về việc của chính mình thì dùng [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います). Ví dụ: {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います (chắc tối nay tôi ở nhà).\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
-        en: "You have learned [でしょう](n5-21: Plain form ＋ でしょう): with a rising tone it asks for confirmation, and with a falling tone it makes a guess. Here we look at the second use more closely: the speaker thinks something is probably true or will probably happen, but does not state it as a fact. Weather forecasts often use this pattern. Do not use でしょう for something you decide yourself. For a guess about your own actions, use [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います). For example: {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います (I think I'll be at home tonight).\n- Verbs, い-adjectives: plain form ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nIt often goes with たぶん (probably) or きっと (surely)."
+        vi: 'Đây là cách dùng xuống giọng của [でしょう](n5-21: Plain form ＋ でしょう): người nói đoán một việc chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này.\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).\nKhông dùng でしょう cho việc do chính mình quyết định: khi đó dùng [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います). Ví dụ: {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います (chắc tối nay tôi ở nhà).',
+        en: "This is the falling-tone use of [でしょう](n5-21: Plain form ＋ でしょう): the speaker thinks something is probably true or will probably happen, but does not state it as a fact. Weather forecasts often use this pattern.\n- Verbs, い-adjectives: plain form ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nIt often goes with たぶん (probably) or きっと (surely).\nDo not use でしょう for something you decide yourself: use [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います) instead. For example: {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います (I think I'll be at home tonight)."
       },
       examples: [
         {
@@ -754,8 +754,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'でしょうか hỏi ý người nghe về điều mà có thể họ cũng không biết chắc, nên nghe nhẹ hơn ですか. Trả lời: ええ、〜でしょう hoặc いいえ、〜ないでしょう.',
-          en: 'でしょうか asks what the listener thinks about something they may not know for sure either, so it sounds softer than ですか. To answer: ええ、〜でしょう or いいえ、〜ないでしょう.'
+          vi: 'でしょうか hỏi nhẹ hơn ですか, không đòi người nghe trả lời chắc chắn. Trả lời: ええ、〜でしょう hoặc いいえ、〜ないでしょう.',
+          en: 'でしょうか is a softer question than ですか: it does not ask the listener for a sure answer. To answer: ええ、〜でしょう or いいえ、〜ないでしょう.'
         },
         examples: [
           {
@@ -1093,8 +1093,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Something ~'
       },
       explanation: {
-        vi: 'Dùng khi chưa biết rõ đó là gì, ở đâu, là ai, nhưng muốn nói nó như thế nào. Tính từ đứng sau [{何|なに}か](n5-13: どこか / {何|なに}か) và phải có danh từ đi kèm:\n- {何|なに}か 〜こと: chuyện gì đó ...\n- {何|なに}か 〜もの: thứ gì đó ...\n- どこか 〜ところ: chỗ nào đó ...\n- だれか 〜{人|ひと}: ai đó ...\n- いつか 〜とき: lúc nào đó ...\nLưu ý: tính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと), không nói {心|しん}{配|ぱい}な {何|なに}か.',
-        en: "Use this when you don't know exactly what, where or who something is, but want to say what it is like. The adjective goes after [{何|なに}か](n5-13: どこか / {何|なに}か), and a noun must follow it:\n- {何|なに}か 〜こと: something ... (a matter, an event)\n- {何|なに}か 〜もの: something ... (an object)\n- どこか 〜ところ: somewhere ...\n- だれか 〜{人|ひと}: someone ...\n- いつか 〜とき: sometime ...\nNote: な-adjectives keep な ({何|なに}か {心|しん}{配|ぱい}な こと). Do not say {心|しん}{配|ぱい}な {何|なに}か."
+        vi: 'Dùng khi chưa biết rõ đó là gì, ở đâu, là ai, nhưng muốn nói nó như thế nào. Thứ tự: [{何|なに}か](n5-13: どこか / {何|なに}か) (hoặc どこか, だれか, いつか) + tính từ + danh từ (こと, もの, ところ, {人|ひと}, とき):\n- {何|なに}か 〜こと: chuyện gì đó ...\n- {何|なに}か 〜もの: thứ gì đó ...\n- どこか 〜ところ: chỗ nào đó ...\n- だれか 〜{人|ひと}: ai đó ...\n- いつか 〜とき: lúc nào đó ...\nLưu ý: tính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと), không nói {心|しん}{配|ぱい}な {何|なに}か.',
+        en: "Use this when you don't know exactly what, where or who something is, but want to say what it is like. The order is [{何|なに}か](n5-13: どこか / {何|なに}か) (or どこか, だれか, いつか) + adjective + noun (こと, もの, ところ, {人|ひと}, とき):\n- {何|なに}か 〜こと: something ... (a matter, an event)\n- {何|なに}か 〜もの: something ... (an object)\n- どこか 〜ところ: somewhere ...\n- だれか 〜{人|ひと}: someone ...\n- いつか 〜とき: sometime ...\nNote: な-adjectives keep な ({何|なに}か {心|しん}{配|ぱい}な こと). Do not say {心|しん}{配|ぱい}な {何|なに}か."
       },
       examples: [
         {

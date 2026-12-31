@@ -1166,8 +1166,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね ở đây là lời nói trong lúc nghĩ câu trả lời ("ừm..."). Khác với [そうですね](n5-5: そうですね) dùng để đồng ý.',
-          en: 'Answer with an adjective or a short sentence. そうですね here is what you say while you think of your answer ("well..."). It is different from [そうですね](n5-5: そうですね), which shows agreement.'
+          vi: 'Trả lời bằng tính từ hoặc câu ngắn. Trước khi trả lời, người ta hay nói そうですね (ừm...) để có thời gian nghĩ, khác với [そうですね](n5-5: そうですね) dùng để đồng ý.',
+          en: 'Answer with an adjective or a short sentence. Before answering, people often say そうですね (well...) to give themselves time to think. This is different from [そうですね](n5-5: そうですね), which shows agreement.'
         },
         examples: [
           {

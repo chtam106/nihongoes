@@ -261,6 +261,42 @@ export function openChatGpt(text: string, options: ChatGptOptions) {
   openOutsideUrl(chatGptUrl(text, options));
 }
 
+/** What a grammar point's card shows, as plain text, for the ChatGPT prompt to compare. */
+export type GrammarPointAsk = { pattern: string; title?: string; explanation?: string };
+
+/**
+ * ChatGPT prompt for a whole grammar point (the pattern on a lesson card, not one sentence):
+ * the card's title and explanation go in as notes to check, then it asks for what the card lacks.
+ */
+export function grammarPointAsk(point: GrammarPointAsk, locale: Locale) {
+  const vi = locale === 'vi';
+  const facts = [
+    point.title && (vi ? `- Tên: ${point.title}` : `- Name: ${point.title}`),
+    point.explanation &&
+      (vi ? `- Giải thích: ${point.explanation}` : `- Explanation: ${point.explanation}`)
+  ].filter(Boolean);
+  const notes =
+    facts.length === 0
+      ? ''
+      : vi
+        ? `Tài liệu của tôi ghi:\n${facts.join('\n')}\nHãy so sánh với kiến thức của bạn: chỗ nào đúng, chỗ nào sai hoặc còn thiếu thì chỉ ra và sửa lại.\n`
+        : `My notes say:\n${facts.join('\n')}\nCompare this with what you know: say what is right, and point out and correct anything wrong or missing.\n`;
+  const ask = vi
+    ? `${notes ? 'Sau đó giải thích' : 'Giải thích'} cấu trúc, cách chia, sắc thái, vài câu ví dụ kèm bản dịch, và cách phân biệt với các mẫu gần giống.`
+    : `${notes ? 'Then explain' : 'Explain'} its structure, how to form it, its nuance, a few example sentences with translations, and how it differs from similar patterns.`;
+
+  return vi
+    ? `Mẫu ngữ pháp tiếng Nhật: ${point.pattern}\n${notes}${ask}`
+    : `Japanese grammar pattern: ${point.pattern}\n${notes}${ask}`;
+}
+
+/** Copies the grammar point prompt, then opens ChatGPT with it, like `openChatGpt`. */
+export function openChatGptGrammarPoint(point: GrammarPointAsk, locale: Locale) {
+  const prompt = grammarPointAsk(point, locale);
+  copyBeforeLeaving(prompt);
+  openOutsideUrl(`https://chatgpt.com/?prompt=${encodeURIComponent(prompt)}`);
+}
+
 type AskKind = 'word' | 'grammar' | 'kanji' | 'radical' | 'kana';
 
 /**

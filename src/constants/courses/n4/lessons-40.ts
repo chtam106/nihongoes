@@ -779,8 +779,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Adjectives as nouns'
       },
       explanation: {
-        vi: 'Thêm さ vào tính từ để thành danh từ chỉ kích thước, mức độ, giống thêm "độ" trong tiếng Việt. Dùng để đo, hỏi hoặc so sánh.\n- Tính từ い: bỏ い, thêm さ ({高|たか}い → {高|たか}さ, {大|おお}きい → {大|おお}きさ).\n- Tính từ な: bỏ な, thêm さ ({便|べん}{利|り} → {便|べん}{利|り}さ).\nLưu ý: いい thành よさ.',
-        en: 'Add さ to an adjective to make a noun of size or degree, like "high" → "height" in English. Use it to measure, ask about or compare things.\n- い-adjective: drop い and add さ ({高|たか}い → {高|たか}さ, {大|おお}きい → {大|おお}きさ).\n- な-adjective: drop な and add さ ({便|べん}{利|り} → {便|べん}{利|り}さ).\nNote: いい becomes よさ.'
+        vi: 'Thêm さ vào tính từ để thành danh từ chỉ kích thước, mức độ, giống thêm "độ" trong tiếng Việt. Dùng để đo, hỏi hoặc so sánh.\n- Tính từ い: bỏ い, thêm さ ({高|たか}い → {高|たか}さ, {大|おお}きい → {大|おお}きさ, riêng いい → よさ).\n- Tính từ な: bỏ な, thêm さ ({便|べん}{利|り} → {便|べん}{利|り}さ).',
+        en: 'Add さ to an adjective to make a noun of size or degree, like "high" → "height" in English. Use it to measure, ask about or compare things.\n- い-adjective: drop い and add さ ({高|たか}い → {高|たか}さ, {大|おお}きい → {大|おお}きさ, but いい → よさ).\n- な-adjective: drop な and add さ ({便|べん}{利|り} → {便|べん}{利|り}さ).'
       },
       examples: [
         {
@@ -868,8 +868,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Asking gently, politely'
       },
       explanation: {
-        vi: 'Dùng để hỏi nhẹ nhàng, lịch sự hơn ですか, ますか: đặt [でしょう](n4-32: Plain form ＋ でしょう) vào câu hỏi, thành 〜でしょうか. Cách hỏi này không đòi người nghe trả lời chắc chắn.\n- Động từ, tính từ い: thể thường ({来|く}るでしょうか, {安|やす}いでしょうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}でしょうか, いつでしょうか).',
-        en: 'Use this to ask softly, more politely than with ですか or ますか: put [でしょう](n4-32: Plain form ＋ でしょう) in a question, making 〜でしょうか. This way of asking does not press the listener for a definite answer.\n- Verbs, い-adjectives: plain form ({来|く}るでしょうか, {安|やす}いでしょうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}でしょうか, いつでしょうか).'
+        vi: 'Dùng để hỏi nhẹ nhàng, lịch sự hơn ですか, ますか: đặt [でしょう](n4-32: Plain form ＋ でしょう) vào câu hỏi, thành 〜でしょうか. Cách hỏi này không đòi người nghe trả lời chắc chắn, vì có khi họ cũng không biết chắc.\n- Động từ, tính từ い: thể thường ({来|く}るでしょうか, {安|やす}いでしょうか).\n- Tính từ な, danh từ: thể thường, bỏ だ ({元|げん}{気|き}でしょうか, いつでしょうか).',
+        en: 'Use this to ask softly, more politely than with ですか or ますか: put [でしょう](n4-32: Plain form ＋ でしょう) in a question, making 〜でしょうか. This way of asking does not press the listener for a definite answer, since they may not know for sure either.\n- Verbs, い-adjectives: plain form ({来|く}るでしょうか, {安|やす}いでしょうか).\n- な-adjectives, nouns: plain form without だ ({元|げん}{気|き}でしょうか, いつでしょうか).'
       },
       examples: [],
       answers: {

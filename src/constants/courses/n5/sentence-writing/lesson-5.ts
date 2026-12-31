@@ -83,25 +83,6 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'いつ',
-      items: [
-        {
-          prompt: {
-            vi: 'Sinh nhật anh/chị là khi nào? ...Ngày 3 tháng 3.',
-            en: 'When is your birthday? ...It is March 3rd.'
-          },
-          ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{３|さん}{月|がつ}{３日|みっか}です。'
-        },
-        {
-          prompt: {
-            vi: 'Anh/Chị đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.',
-            en: 'When did you come to Japan? ...I came in April last year.'
-          },
-          ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{４月|しがつ}に{来|き}ました。'
-        }
-      ]
-    },
-    {
       pattern: 'Time words',
       items: [
         {
@@ -117,6 +98,25 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'I went to Tokyo last month.'
           },
           ja: '{先|せん}{月|げつ}{東|とう}{京|きょう}へ{行|い}きました。'
+        }
+      ]
+    },
+    {
+      pattern: 'いつ',
+      items: [
+        {
+          prompt: {
+            vi: 'Sinh nhật anh/chị là khi nào? ...Ngày 3 tháng 3.',
+            en: 'When is your birthday? ...It is March 3rd.'
+          },
+          ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{３|さん}{月|がつ}{３日|みっか}です。'
+        },
+        {
+          prompt: {
+            vi: 'Anh/Chị đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.',
+            en: 'When did you come to Japan? ...I came in April last year.'
+          },
+          ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{４月|しがつ}に{来|き}ました。'
         }
       ]
     },

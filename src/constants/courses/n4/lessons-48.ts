@@ -332,8 +332,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Thể sai khiến',
-        en: 'Causative form'
+        vi: 'Bắt hoặc cho ai làm gì',
+        en: 'Making or letting someone do something'
       },
       explanation: {
         vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, cấp trên với cấp dưới, ... Dựa vào ngữ cảnh để biết là bắt hay cho phép.\n[Xem cách chia thể sai khiến ở đây](/guides/verb-forms#causative).\nLưu ý:\n- Không dùng thể này để nói người trên hoặc bạn bè làm gì cho mình. Với người trên thì dùng [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります), với bạn bè thì dùng [V-て もらいます](n5-24: V-て もらいます).\n- Đừng nhầm với [thể bị động](n4-37: N1 は N2 に V-passive): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',

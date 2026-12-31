@@ -1,6 +1,16 @@
-import { rubyParts } from '@/utils/ruby-text.ts';
+import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
+import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined';
 import type { ReactNode } from 'react';
-import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
+import {
+  Box,
+  Card,
+  CardContent,
+  IconButton,
+  Link,
+  Stack,
+  Tooltip,
+  Typography
+} from '@mui/material';
 import { AppLink } from '@/components/app-link';
 import { useNewTabOnDesktop } from '@/components/app-link/use-new-tab.ts';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
@@ -22,6 +32,8 @@ import { SpeakableSurface } from '@/components/speakable-surface';
 import { DialoguePlayButton } from '@/components/dialogue-play-button';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
+import { useTranslation } from '@/i18n/use-translation.ts';
+import { openChatGptGrammarPoint } from '@/features/flashcards/study-menu.ts';
 import { useTranslationShown, useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
@@ -185,12 +197,19 @@ const GRAMMAR_SUBLABEL_SX = {
   lineHeight: 1.4
 } as const;
 
+/** Plain text of a title or explanation for ChatGPT: no furigana markup, a link keeps only its label. */
+function askPlain(markup: string) {
+  return rubyPlain(markup).replace(/\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)/g, '$1');
+}
+
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
 export function GrammarPointCard({ point, number, afterTitle }: GrammarPointCardProps) {
   // Pattern, title and explanations carry their furigana as ruby markup.
   const pattern = rubyParts(point.pattern);
   const newTab = useNewTabOnDesktop();
-  const patternText = localizeGrammarPattern(pattern.jp, usePageLocale());
+  const locale = usePageLocale();
+  const { t } = useTranslation();
+  const patternText = localizeGrammarPattern(pattern.jp, locale);
   const title = point.title ? rubyParts(point.title) : undefined;
   const showTitle = title !== undefined && !isGrammarTitleRedundant(patternText, title.jp);
 
@@ -259,6 +278,29 @@ export function GrammarPointCard({ point, number, afterTitle }: GrammarPointCard
                 }}
               />
             </Box>
+            <Tooltip title={t('flashcards.chatGptHint')}>
+              <IconButton
+                size="small"
+                aria-label={t('flashcards.contextChatGpt')}
+                onClick={() =>
+                  openChatGptGrammarPoint(
+                    {
+                      pattern: patternText,
+                      title: title?.jp,
+                      explanation: askPlain(point.explanation)
+                    },
+                    locale
+                  )
+                }
+                sx={{
+                  flex: '0 0 auto',
+                  alignSelf: 'center',
+                  my: -0.5
+                }}
+              >
+                <AutoAwesomeOutlined fontSize="small" />
+              </IconButton>
+            </Tooltip>
           </Box>
           {showTitle && title && (
             <GrammarHighlightedText

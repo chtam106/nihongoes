@@ -10,8 +10,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
     en: 'Even though I studied, I forgot'
   },
   focus: {
-    vi: 'Hướng dẫn trong tình huống với 〜場合は và nêu sự tương phản giữa kỳ vọng và kết quả với 〜のに.',
-    en: 'Give instructions for a certain situation with 〜場合は, and show the contrast between what you expected and what happened with 〜のに.'
+    vi: 'Nói "trong trường hợp ..." với 〜場合は, và "... thế mà ..." với 〜のに.',
+    en: 'Say "in case of ..." with 〜場合は, and "... and yet ..." with 〜のに.'
   },
   vocab: [
     {

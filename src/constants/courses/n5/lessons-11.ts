@@ -791,8 +791,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         en: 'Counters'
       },
       explanation: {
-        vi: 'Dùng khi nói số lượng. Tiếng Nhật ghép số với một từ chỉ đơn vị (gọi là đơn vị đếm), chọn theo thứ được đếm. Người, máy móc, vật mỏng có đơn vị riêng (bên dưới). Đồ vật không có đơn vị riêng (táo, trứng, ghế, ...) thì đếm bằng つ.\n- Đồ vật không có đơn vị riêng, từ 1 đến 10 đọc riêng, phải học thuộc: ひとつ (１), ふたつ (２), みっつ (３), よっつ (４), いつつ (５), むっつ (６), ななつ (７), やっつ (８), ここのつ (９), とお (１０). Từ 11 trở lên dùng số thường, không thêm つ.\n- Người: ひとり, ふたり, từ 3 người trở lên là số + にん.\n- Máy móc và xe: số + だい.\n- Vật mỏng (giấy, tem, áo sơ mi, ...): số + まい. Tem đếm bằng まい, không bằng つ: {切|きっ}{手|て}を {３|さん}{枚|まい}.\n- Số lần: số + かい.\n- Khoảng thời gian: số + {年|ねん} (năm), {時|じ}{間|かん} (tiếng), {週|しゅう}{間|かん} (tuần), か{月|げつ} (tháng), {日|にち} (ngày). Cách hỏi "mất bao lâu" là [どのくらい](n5-11: どのくらい / 〜ぐらい / かかります), cách hỏi "mấy cái, mấy người" là [いくつ, {何|なん} + đơn vị đếm](n5-11: いくつ / {何|なん} + Counter).\nVị trí: số + đơn vị đếm đứng sau cụm danh từ + を (hay が), ngay trước động từ, không có trợ từ đi kèm: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: {２|に}{回|かい} {映|えい}{画|が}を {見|み}ます (xem phim 2 lần).\nCách đọc khác số thường (ngoài dãy つ ở trên):\n- Người: {４人|よにん} (よにん).\n- Số lần: {１回|いっかい} (いっかい), {６回|ろっかい} (ろっかい), {８回|はっかい} (はっかい), {１０回|じゅっかい} (じゅっかい).\n- Số năm, số giờ: {４年|よねん} (よねん), {４時|よじ}{間|かん} (よじかん), {９時|くじ}{間|かん} (くじかん).\n- Số tuần: {１週|いっしゅう}{間|かん} (いっしゅうかん), {８週|はっしゅう}{間|かん} (はっしゅうかん), {１０週|じゅっしゅう}{間|かん} (じゅっしゅうかん).\n- Số tháng: {１|いっ}か{月|げつ} (いっかげつ), {６|ろっ}か{月|げつ} (ろっかげつ), ８か{月|げつ} (はちかげつ hoặc はっかげつ), {１０|じゅっ}か{月|げつ} (じゅっかげつ).\n- Số ngày: mọi số ngày đọc như ngày trong lịch, ví dụ {２日|ふつか} (ふつか), {３日|みっか} (みっか), {７日|なのか} (なのか). Riêng một ngày là {１日|いちにち} (いちにち), không đọc ついたち.\n- Với だい và まい, số đọc như thường, ４ là よん, ７ là なな: {４台|よんだい}, {７枚|ななまい}.',
-        en: 'Use these to say how many. Japanese puts a number together with a small word for the unit, called a counter, chosen by what you count (a bit like "sheets" in "two sheets of paper"). People, machines and thin things have their own counters (below). Things with no counter of their own (apples, eggs, chairs, ...) are counted with つ.\n- Things with no counter of their own: from 1 to 10 they have special readings that you have to learn by heart: ひとつ (１), ふたつ (２), みっつ (３), よっつ (４), いつつ (５), むっつ (６), ななつ (７), やっつ (８), ここのつ (９), とお (１０). From 11 up, use the ordinary numbers without つ.\n- People: ひとり, ふたり, and from 3 people up, number + にん.\n- Machines and vehicles: number + だい.\n- Thin, flat things (paper, stamps, shirts, ...): number + まい. Stamps are counted with まい, not つ: {切|きっ}{手|て}を {３|さん}{枚|まい}.\n- Number of times: number + かい.\n- Lengths of time: number + {年|ねん} (years), {時|じ}{間|かん} (hours), {週|しゅう}{間|かん} (weeks), か{月|げつ} (months), {日|にち} (days). To ask "how long does it take", use [どのくらい](n5-11: どのくらい / 〜ぐらい / かかります), and to ask "how many things, how many people", use [いくつ or {何|なん} + a counter](n5-11: いくつ / {何|なん} + Counter).\nPosition: the number + counter goes after the noun + を (or が), right before the verb, with no particle of its own: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the whole noun + を: {２|に}{回|かい} {映|えい}{画|が}を {見|み}ます (watch a movie twice).\nReadings that differ from the ordinary numbers (besides the つ series above):\n- People: {４人|よにん} (よにん).\n- Times: {１回|いっかい} (いっかい), {６回|ろっかい} (ろっかい), {８回|はっかい} (はっかい), {１０回|じゅっかい} (じゅっかい).\n- Years and hours: {４年|よねん} (よねん), {４時|よじ}{間|かん} (よじかん), {９時|くじ}{間|かん} (くじかん).\n- Weeks: {１週|いっしゅう}{間|かん} (いっしゅうかん), {８週|はっしゅう}{間|かん} (はっしゅうかん), {１０週|じゅっしゅう}{間|かん} (じゅっしゅうかん).\n- Months: {１|いっ}か{月|げつ} (いっかげつ), {６|ろっ}か{月|げつ} (ろっかげつ), ８か{月|げつ} (はちかげつ or はっかげつ), {１０|じゅっ}か{月|げつ} (じゅっかげつ).\n- Days: every number of days is read like the dates on a calendar, for example {２日|ふつか} (ふつか), {３日|みっか} (みっか), {７日|なのか} (なのか). But one day is {１日|いちにち} (いちにち), not ついたち.\n- With だい and まい, the numbers are read as usual, with ４ as よん and ７ as なな: {４台|よんだい}, {７枚|ななまい}.'
+        vi: 'Dùng khi nói số lượng. Tiếng Nhật ghép số với một từ chỉ đơn vị (gọi là đơn vị đếm), chọn theo thứ được đếm. Người, máy móc, vật mỏng có đơn vị riêng (bên dưới). Đồ vật không có đơn vị riêng (táo, trứng, ghế, ...) thì đếm bằng つ.\n- Đồ vật không có đơn vị riêng, từ 1 đến 10 đọc riêng, phải học thuộc: ひとつ (１), ふたつ (２), みっつ (３), よっつ (４), いつつ (５), むっつ (６), ななつ (７), やっつ (８), ここのつ (９), とお (１０). Từ 11 trở lên dùng số thường, không thêm つ.\n- Người: ひとり, ふたり, từ 3 người trở lên là số + にん.\n- Máy móc và xe: số + だい.\n- Vật mỏng (giấy, tem, áo sơ mi, ...): số + まい. Tem đếm bằng まい, không bằng つ: {切|きっ}{手|て}を {３|さん}{枚|まい}.\n- Số lần: số + かい.\n- Khoảng thời gian: số + {年|ねん} (năm), {時|じ}{間|かん} (tiếng), {週|しゅう}{間|かん} (tuần), か{月|げつ} (tháng), {日|にち} (ngày).\nVị trí: số + đơn vị đếm đứng sau cụm danh từ + を (hay が), ngay trước động từ, không có trợ từ đi kèm: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: {２|に}{回|かい} {映|えい}{画|が}を {見|み}ます (xem phim 2 lần).',
+        en: 'Use these to say how many. Japanese puts a number together with a small word for the unit, called a counter, chosen by what you count (a bit like "sheets" in "two sheets of paper"). People, machines and thin things have their own counters (below). Things with no counter of their own (apples, eggs, chairs, ...) are counted with つ.\n- Things with no counter of their own: from 1 to 10 they have special readings that you have to learn by heart: ひとつ (１), ふたつ (２), みっつ (３), よっつ (４), いつつ (５), むっつ (６), ななつ (７), やっつ (８), ここのつ (９), とお (１０). From 11 up, use the ordinary numbers without つ.\n- People: ひとり, ふたり, and from 3 people up, number + にん.\n- Machines and vehicles: number + だい.\n- Thin, flat things (paper, stamps, shirts, ...): number + まい. Stamps are counted with まい, not つ: {切|きっ}{手|て}を {３|さん}{枚|まい}.\n- Number of times: number + かい.\n- Lengths of time: number + {年|ねん} (years), {時|じ}{間|かん} (hours), {週|しゅう}{間|かん} (weeks), か{月|げつ} (months), {日|にち} (days).\nPosition: the number + counter goes after the noun + を (or が), right before the verb, with no particle of its own: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the whole noun + を: {２|に}{回|かい} {映|えい}{画|が}を {見|み}ます (watch a movie twice).'
       },
       examples: [
         {
@@ -822,6 +822,44 @@ export const n5Lesson11: Lesson<Bilingual> = {
             vi: 'Tôi có 2 con.',
             en: 'I have two children.'
           }
+        }
+      ],
+      parts: [
+        {
+          pattern: '{４人|よにん} / {１回|いっかい} / {３日|みっか}',
+          flashcardSentences: [
+            {
+              ja: '{毎|まい}{日|にち}{４時|よじ}{間|かん}{勉|べん}{強|きょう}します。',
+              meaning: {
+                vi: 'Ngày nào tôi cũng học 4 tiếng.',
+                en: 'I study for four hours every day.'
+              }
+            }
+          ],
+          title: {
+            vi: 'Cách đọc khác số thường',
+            en: 'Readings that differ from the ordinary numbers'
+          },
+          explanation: {
+            vi: 'Số đi với đơn vị đếm có khi đọc khác số thường (ngoài dãy ひとつ … とお):\n- Người: {４人|よにん} (よにん).\n- Số lần: {１回|いっかい} (いっかい), {６回|ろっかい} (ろっかい), {８回|はっかい} (はっかい), {１０回|じゅっかい} (じゅっかい).\n- Số năm, số giờ: {４年|よねん} (よねん), {４時|よじ}{間|かん} (よじかん), {９時|くじ}{間|かん} (くじかん).\n- Số tuần: {１週|いっしゅう}{間|かん} (いっしゅうかん), {８週|はっしゅう}{間|かん} (はっしゅうかん), {１０週|じゅっしゅう}{間|かん} (じゅっしゅうかん).\n- Số tháng: {１|いっ}か{月|げつ} (いっかげつ), {６|ろっ}か{月|げつ} (ろっかげつ), ８か{月|げつ} (はちかげつ hoặc はっかげつ), {１０|じゅっ}か{月|げつ} (じゅっかげつ).\n- Số ngày: mọi số ngày đọc như ngày trong lịch, ví dụ {２日|ふつか} (ふつか), {３日|みっか} (みっか), {７日|なのか} (なのか). Riêng một ngày là {１日|いちにち} (いちにち), không đọc ついたち.\n- Với だい và まい, số đọc như thường, ４ là よん, ７ là なな: {４台|よんだい}, {７枚|ななまい}.',
+            en: 'Some numbers are read differently before a counter (besides the ひとつ … とお series):\n- People: {４人|よにん} (よにん).\n- Times: {１回|いっかい} (いっかい), {６回|ろっかい} (ろっかい), {８回|はっかい} (はっかい), {１０回|じゅっかい} (じゅっかい).\n- Years and hours: {４年|よねん} (よねん), {４時|よじ}{間|かん} (よじかん), {９時|くじ}{間|かん} (くじかん).\n- Weeks: {１週|いっしゅう}{間|かん} (いっしゅうかん), {８週|はっしゅう}{間|かん} (はっしゅうかん), {１０週|じゅっしゅう}{間|かん} (じゅっしゅうかん).\n- Months: {１|いっ}か{月|げつ} (いっかげつ), {６|ろっ}か{月|げつ} (ろっかげつ), ８か{月|げつ} (はちかげつ or はっかげつ), {１０|じゅっ}か{月|げつ} (じゅっかげつ).\n- Days: every number of days is read like the dates on a calendar, for example {２日|ふつか} (ふつか), {３日|みっか} (みっか), {７日|なのか} (なのか). But one day is {１日|いちにち} (いちにち), not ついたち.\n- With だい and まい, the numbers are read as usual, with ４ as よん and ７ as なな: {４台|よんだい}, {７枚|ななまい}.'
+          },
+          examples: [
+            {
+              ja: '{教|きょう}{室|しつ}に{学|がく}{生|せい}が{４人|よにん}います。',
+              meaning: {
+                vi: 'Trong phòng học có 4 sinh viên.',
+                en: 'There are four students in the classroom.'
+              }
+            },
+            {
+              ja: 'この{本|ほん}を{６回|ろっかい}{読|よ}みました。',
+              meaning: {
+                vi: 'Tôi đã đọc quyển sách này 6 lần.',
+                en: 'I have read this book six times.'
+              }
+            }
+          ]
         }
       ]
     },
@@ -1015,12 +1053,12 @@ export const n5Lesson11: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi mất bao lâu, bao nhiêu',
-        en: 'Asking how long, how much'
+        vi: 'Mất bao lâu, tốn bao nhiêu',
+        en: 'How long it takes, how much it costs'
       },
       explanation: {
-        vi: 'Dùng để hỏi và nói một việc mất bao lâu, tốn bao nhiêu.\n- どのくらい: bao lâu, bao nhiêu.\n- かかります: mất, tốn (thời gian hay tiền).\n- 〜ぐらい: đứng sau số lượng, nghĩa là "khoảng".\nLưu ý:\n- どのくらい かかりますか hỏi được cả thời gian lẫn số tiền phải bỏ ra cho một việc. Giá của một món đồ thì hỏi bằng いくら.\n- Nói việc kéo dài bao lâu thì sau khoảng thời gian không thêm に: {３|さん}{年|ねん} {勉|べん}{強|きょう}しました. Còn nói bao nhiêu lần trong một khoảng thời gian thì có に ({１週|いっしゅう}{間|かん}に {２|に}{回|かい}), xem [tần suất](n5-11: Period に Number {回|かい}).\n- Khoảng thời gian có thể đứng trước cả cụm danh từ + を: {２|に}{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します (học tiếng Nhật 2 tiếng).',
-        en: 'Use these to ask and say how long something takes or how much it costs.\n- どのくらい: how long, how much.\n- かかります: to take (time) or to cost (money).\n- 〜ぐらい: after an amount, it means "about".\nNotes:\n- どのくらい かかりますか can ask about both the time and the money something takes. For the price of an item, ask with いくら.\n- To say how long something lasts, do not add に after the length of time: {３|さん}{年|ねん} {勉|べん}{強|きょう}しました. To say how many times within a period, use に ({１週|いっしゅう}{間|かん}に {２|に}{回|かい}), see [saying how often](n5-11: Period に Number {回|かい}).\n- A length of time can also go before the whole noun + を: {２|に}{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します (study Japanese for 2 hours).'
+        vi: 'Dùng để hỏi và nói một việc mất bao lâu, tốn bao nhiêu.\n- どのくらい: bao lâu, bao nhiêu.\n- かかります: mất, tốn (thời gian hay tiền).\n- 〜ぐらい: đứng sau số lượng, nghĩa là "khoảng".\nLưu ý:\n- どのくらい かかりますか hỏi được cả thời gian lẫn số tiền phải bỏ ra cho một việc. Giá của một món đồ thì hỏi bằng いくら.\n- Nói việc kéo dài bao lâu thì sau khoảng thời gian không thêm に: {３|さん}{年|ねん} {勉|べん}{強|きょう}しました. Còn nói bao nhiêu lần trong một khoảng thời gian thì có に ({１週|いっしゅう}{間|かん}に {２|に}{回|かい}), xem [tần suất](n5-11: Period に Number {回|かい}).',
+        en: 'Use these to ask and say how long something takes or how much it costs.\n- どのくらい: how long, how much.\n- かかります: to take (time) or to cost (money).\n- 〜ぐらい: after an amount, it means "about".\nNotes:\n- どのくらい かかりますか can ask about both the time and the money something takes. For the price of an item, ask with いくら.\n- To say how long something lasts, do not add に after the length of time: {３|さん}{年|ねん} {勉|べん}{強|きょう}しました. To say how many times within a period, use に ({１週|いっしゅう}{間|かん}に {２|に}{回|かい}), see [saying how often](n5-11: Period に Number {回|かい}).'
       },
       examples: [
         {
