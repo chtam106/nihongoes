@@ -600,8 +600,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、[V-ては いけません](n5-15: V-ては いけません) thì mạnh, nêu quy định, do giáo viên hay người quản lý nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.',
-          en: 'To say yes: はい、いいです or ええ、いいですよ. To say no: すみません、ちょっと…… is the soft refusal, and the most common one. You can also say sorry and then give a reason or another way. いいえ、[V-ては いけません](n5-15: V-ては いけません) is strong: it states a rule and is said by a teacher or a person in charge. To a customer or someone above you it sounds like an order. Do not answer いいえ、よくないです.'
+          vi: '- Đồng ý: はい、いいです hoặc ええ、いいですよ.\n- Từ chối mềm (hay dùng nhất): すみません、ちょっと……, hoặc xin lỗi rồi nêu lý do, cách khác.\n- Cấm: いいえ、[V-ては いけません](n5-15: V-ては いけません). Câu này mạnh, dùng khi nêu quy định, như giáo viên hay người quản lý nói. Nói với khách hay người trên thì nghe như ra lệnh.\nKhông trả lời いいえ、よくないです.',
+          en: '- Yes: はい、いいです or ええ、いいですよ.\n- Soft refusal (the most common): すみません、ちょっと……, or say sorry and give a reason or another way.\n- Forbidding: いいえ、[V-ては いけません](n5-15: V-ては いけません). This is strong, used to state a rule, as a teacher or a person in charge would. To a customer or someone above you it sounds like an order.\nDo not answer いいえ、よくないです.'
         },
         examples: [
           {
@@ -705,8 +705,8 @@ export const n5Lesson15: Lesson<Bilingual> = {
         en: 'Not allowed'
       },
       explanation: {
-        vi: 'Thể て + は いけません ({吸|す}って → {吸|す}っては いけません) nói không được phép làm gì. Thường dùng khi nêu quy định, nội quy, hoặc khi thầy cô, bố mẹ nhắc. Nói ngắn: だめです.',
-        en: 'The て form + は いけません ({吸|す}って → {吸|す}っては いけません) says that something is not allowed. It is mostly used to state rules, or when teachers and parents correct children. A short way to say it: だめです.'
+        vi: 'Thể て + は いけません ({吸|す}って → {吸|す}っては いけません) nói không được phép làm gì. Thường dùng khi nêu quy định, nội quy, hoặc khi thầy cô, bố mẹ nhắc. Nói ngắn: だめです (không được).',
+        en: 'The て form + は いけません ({吸|す}って → {吸|す}っては いけません) says that something is not allowed. It is mostly used to state rules, or when teachers and parents correct children. A short way to say it: だめです (not allowed).'
       },
 
       examples: [
@@ -735,6 +735,10 @@ export const n5Lesson15: Lesson<Bilingual> = {
     },
     {
       pattern: 'V-ています (state)',
+      title: {
+        vi: 'Trạng thái còn lại',
+        en: 'A state that remains'
+      },
       flashcardSentences: [
         {
           ja: '{姉|あね}は{結|けっ}{婚|こん}しています。',
@@ -745,16 +749,6 @@ export const n5Lesson15: Lesson<Bilingual> = {
         }
       ],
       clozes: [
-        {
-          before: '{私|わたし}はその{人|ひと}を',
-          answer: '{知|し}っています',
-          after: '。',
-          distractors: ['{知|し}ります', '{知|し}りています', '{知|し}っていません'],
-          meaning: {
-            vi: 'Tôi biết người đó.',
-            en: 'I know that person.'
-          }
-        },
         {
           before: '「その{人|ひと}を{知|し}っていますか？」「すみません、',
           answer: '{知|し}りません',
@@ -857,87 +851,73 @@ export const n5Lesson15: Lesson<Bilingual> = {
             }
           }
         ]
-      }
-    },
-    {
-      pattern: 'V-ています (occupation)',
-      flashcardSentences: [
-        {
-          ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
-          meaning: {
-            vi: 'Anh trai tôi làm việc ở ngân hàng.',
-            en: 'My older brother works at a bank.'
-          }
-        }
-      ],
-      clozes: [
-        {
-          before: '{兄|あに}は{銀|ぎん}{行|こう}で',
-          answer: '{働|はたら}いています',
-          after: '。',
-          distractors: [
-            '{働|はたら}きています',
-            '{働|はたら}いてください',
-            '{働|はたら}いていません'
-          ],
-          meaning: {
-            vi: 'Anh trai tôi làm việc ở ngân hàng.',
-            en: 'My older brother works at a bank.'
-          }
-        },
-        {
-          before: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を',
-          answer: '{作|つく}っています',
-          after: '。',
-          distractors: ['{作|つく}りています', '{作|つく}ってください', '{作|つく}っていません'],
-          meaning: {
-            vi: 'Bố tôi may quần áo ở nhà máy.',
-            en: 'My father makes clothes at a factory.'
-          }
-        },
-        {
-          before: 'リンさんは{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}し',
-          answer: 'ています',
-          after: '。',
-          distractors: ['てください', 'ていません', 'ましょう'],
-          meaning: {
-            vi: 'Chị Lin nghiên cứu kinh tế ở trường đại học.',
-            en: 'Ms. Lin does research in economics at a university.'
-          }
-        }
-      ],
-      explanation: {
-        vi: 'V-ています cũng dùng để nói nghề nghiệp, tức việc mình làm hằng ngày chứ không phải việc đang làm lúc nói, thường kèm nơi làm việc. Cũng dùng cho việc lặp lại đều đặn trong thời gian dài: cửa hàng bán gì, công ty làm ra gì, ai đang học ở đâu.',
-        en: 'V-ています is also used to say what someone does for a living, meaning their everyday work, not what they are doing at the moment, often with the place where they work. It also covers things that happen regularly over a long time: what a shop sells, what a company makes, where someone is studying.'
       },
-      examples: [
+      parts: [
         {
-          ja: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を{作|つく}っています。',
-          meaning: {
-            vi: 'Bố tôi may quần áo ở nhà máy.',
-            en: 'My father makes clothes at a factory.'
-          }
-        },
-        {
-          ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
-          meaning: {
-            vi: 'Anh trai tôi làm việc ở ngân hàng.',
-            en: 'My older brother works at a bank.'
-          }
-        },
-        {
-          ja: 'リンさんは{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}しています。',
-          meaning: {
-            vi: 'Chị Lin nghiên cứu kinh tế ở trường đại học.',
-            en: 'Ms. Lin does research in economics at a university.'
-          }
-        },
-        {
-          ja: 'あのスーパーでナンプラーを{売|う}っています。',
-          meaning: {
-            vi: 'Siêu thị kia có bán nước mắm.',
-            en: 'That supermarket sells fish sauce.'
-          }
+          pattern: 'V-ています (occupation)',
+          title: {
+            vi: 'Nghề nghiệp, việc lặp lại đều đặn',
+            en: 'Jobs and regular activities'
+          },
+          flashcardSentences: [
+            {
+              ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
+              meaning: {
+                vi: 'Anh trai tôi làm việc ở ngân hàng.',
+                en: 'My older brother works at a bank.'
+              }
+            }
+          ],
+          clozes: [
+            {
+              before: '{兄|あに}は{銀|ぎん}{行|こう}で',
+              answer: '{働|はたら}いています',
+              after: '。',
+              distractors: [
+                '{働|はたら}きています',
+                '{働|はたら}いてください',
+                '{働|はたら}いていません'
+              ],
+              meaning: {
+                vi: 'Anh trai tôi làm việc ở ngân hàng.',
+                en: 'My older brother works at a bank.'
+              }
+            }
+          ],
+          explanation: {
+            vi: 'V-ています cũng dùng để nói nghề nghiệp, tức việc mình làm hằng ngày chứ không phải việc đang làm lúc nói, thường kèm nơi làm việc. Cũng dùng cho việc lặp lại đều đặn trong thời gian dài: cửa hàng bán gì, công ty làm ra gì, ai đang học ở đâu.',
+            en: 'V-ています is also used to say what someone does for a living, meaning their everyday work, not what they are doing at the moment, often with the place where they work. It also covers things that happen regularly over a long time: what a shop sells, what a company makes, where someone is studying.'
+          },
+          examples: [
+            {
+              ja: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を{作|つく}っています。',
+              meaning: {
+                vi: 'Bố tôi may quần áo ở nhà máy.',
+                en: 'My father makes clothes at a factory.'
+              }
+            },
+            {
+              ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
+              meaning: {
+                vi: 'Anh trai tôi làm việc ở ngân hàng.',
+                en: 'My older brother works at a bank.'
+              }
+            },
+            {
+              ja: 'リンさんは{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}しています。',
+              meaning: {
+                vi: 'Chị Lin nghiên cứu kinh tế ở trường đại học.',
+                en: 'Ms. Lin does research in economics at a university.'
+              }
+            },
+            {
+              ja: 'あのスーパーでナンプラーを{売|う}っています。',
+              meaning: {
+                vi: 'Siêu thị kia có bán nước mắm.',
+                en: 'That supermarket sells fish sauce.'
+              }
+            }
+          ]
         }
       ]
     },
@@ -961,16 +941,6 @@ export const n5Lesson15: Lesson<Bilingual> = {
           meaning: {
             vi: 'Tôi vào quán cà phê.',
             en: 'I go into the cafe.'
-          }
-        },
-        {
-          before: 'ここ',
-          answer: 'に',
-          after: '{座|すわ}ります。',
-          distractors: ['を', 'で', 'が'],
-          meaning: {
-            vi: 'Tôi ngồi ở đây.',
-            en: 'I sit here.'
           }
         },
         {
@@ -1014,80 +984,62 @@ export const n5Lesson15: Lesson<Bilingual> = {
             en: 'Please go into the meeting room.'
           }
         }
-      ]
-    },
-    {
-      pattern: 'N1 に N2 を V',
-      flashcardSentences: [
-        {
-          ja: 'ここに{名|な}{前|まえ}を{書|か}いてください。',
-          meaning: {
-            vi: 'Anh/Chị viết tên vào đây nhé.',
-            en: 'Please write your name here.'
-          }
-        }
       ],
-      clozes: [
+      parts: [
         {
-          before: 'ここに{車|くるま}',
-          answer: 'を',
-          after: '{止|と}めてください。',
-          distractors: ['が', 'に', 'で'],
-          meaning: {
-            vi: 'Anh/Chị đỗ xe ở đây nhé.',
-            en: 'Please park the car here.'
-          }
-        },
-        {
-          before: 'この{紙|かみ}',
-          answer: 'に',
-          after: '{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
-          distractors: ['で', 'を', 'が'],
-          meaning: {
-            vi: 'Anh/Chị viết tên và địa chỉ vào tờ giấy này nhé.',
-            en: 'Please write your name and address on this paper.'
-          }
-        },
-        {
-          before: '{机|つくえ}の{上|うえ}',
-          answer: 'に',
-          after: '{資|し}{料|りょう}を{置|お}いてください。',
-          distractors: ['で', 'を', 'が'],
-          meaning: {
-            vi: 'Anh/Chị để tài liệu lên bàn nhé.',
-            en: 'Please put the materials on the desk.'
-          }
-        }
-      ],
-      title: {
-        vi: 'Đặt, để vào đâu',
-        en: 'Where you put something'
-      },
-      explanation: {
-        vi: 'Dùng khi nói đặt, đỗ, viết một thứ vào đâu. Chỗ thứ đó nằm lại đi với に, thứ được đặt, đỗ, viết đi với を.\nLưu ý:\n- に là chỗ thứ đó nằm lại sau khi làm xong, で là chỗ mình ở khi làm việc đó: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (tên nằm trên giấy), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở phòng họp).\n- Đỗ xe rồi để xe ở đó thì dùng に. Chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (dừng ở trước ngân hàng giúp tôi).\n- Nơi làm một việc vẫn dùng [で](n5-6: N で V).\n- [Vào, ngồi](n5-15: N に V) và [sống](n5-15: V-ています (state)) ở đâu vẫn dùng に.',
-        en: 'Use this to say that you put, park or write something somewhere. The place where it stays takes に, and the thing you put, park or write takes を.\nNotes:\n- に is where the thing stays after you finish, and で is where you are while you do it: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (the name ends up on the paper), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room).\n- When you park a car and leave it there, use に. When you only stop for a moment, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (please stop in front of the bank).\n- The place where you do something still takes [で](n5-6: N で V).\n- [Entering, sitting](n5-15: N に V) and [living](n5-15: V-ています (state)) somewhere still take に.'
-      },
-      examples: [
-        {
-          ja: 'ここに{車|くるま}を{止|と}めてください。',
-          meaning: {
-            vi: 'Anh/Chị đỗ xe ở đây nhé.',
-            en: 'Please park the car here.'
-          }
-        },
-        {
-          ja: 'この{紙|かみ}に{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
-          meaning: {
-            vi: 'Anh/Chị viết tên và địa chỉ vào tờ giấy này nhé.',
-            en: 'Please write your name and address on this paper.'
-          }
-        },
-        {
-          ja: '{机|つくえ}の{上|うえ}に{資|し}{料|りょう}を{置|お}いてください。',
-          meaning: {
-            vi: 'Anh/Chị để tài liệu lên bàn nhé.',
-            en: 'Please put the materials on the desk.'
-          }
+          pattern: 'N1 に N2 を V',
+          flashcardSentences: [
+            {
+              ja: 'ここに{名|な}{前|まえ}を{書|か}いてください。',
+              meaning: {
+                vi: 'Anh/Chị viết tên vào đây nhé.',
+                en: 'Please write your name here.'
+              }
+            }
+          ],
+          clozes: [
+            {
+              before: 'この{紙|かみ}',
+              answer: 'に',
+              after: '{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
+              distractors: ['で', 'を', 'が'],
+              meaning: {
+                vi: 'Anh/Chị viết tên và địa chỉ vào tờ giấy này nhé.',
+                en: 'Please write your name and address on this paper.'
+              }
+            }
+          ],
+          title: {
+            vi: 'Đặt, để vào đâu',
+            en: 'Where you put something'
+          },
+          explanation: {
+            vi: 'Dùng khi nói đặt, đỗ, viết một thứ vào đâu. Chỗ thứ đó nằm lại đi với に, thứ được đặt, đỗ, viết đi với を.\nLưu ý:\n- に là chỗ thứ đó nằm lại sau khi làm xong, で là chỗ mình ở khi làm việc đó: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (tên nằm trên giấy), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở phòng họp).\n- Đỗ xe rồi để xe ở đó thì dùng に. Chỉ dừng xe một lát, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (dừng ở trước ngân hàng giúp tôi).',
+            en: 'Use this to say that you put, park or write something somewhere. The place where it stays takes に, and the thing you put, park or write takes を.\nNotes:\n- に is where the thing stays after you finish, and で is where you are while you do it: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (the name ends up on the paper), {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while you are in the meeting room).\n- When you park a car and leave it there, use に. When you only stop for a moment, as in a taxi, use で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください (please stop in front of the bank).'
+          },
+          examples: [
+            {
+              ja: 'ここに{車|くるま}を{止|と}めてください。',
+              meaning: {
+                vi: 'Anh/Chị đỗ xe ở đây nhé.',
+                en: 'Please park the car here.'
+              }
+            },
+            {
+              ja: 'この{紙|かみ}に{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
+              meaning: {
+                vi: 'Anh/Chị viết tên và địa chỉ vào tờ giấy này nhé.',
+                en: 'Please write your name and address on this paper.'
+              }
+            },
+            {
+              ja: '{机|つくえ}の{上|うえ}に{資|し}{料|りょう}を{置|お}いてください。',
+              meaning: {
+                vi: 'Anh/Chị để tài liệu lên bàn nhé.',
+                en: 'Please put the materials on the desk.'
+              }
+            }
+          ]
         }
       ]
     }

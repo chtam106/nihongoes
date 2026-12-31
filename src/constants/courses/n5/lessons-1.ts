@@ -1820,8 +1820,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
         en: 'も (also, too)'
       },
       explanation: {
-        vi: 'Dùng khi điều vừa nói về một người hay vật cũng đúng với một người khác. も đứng ở chỗ của は và nghĩa là "cũng".\nLưu ý: khi trả lời "không" cho câu hỏi có も thì đổi も lại thành は, vì "cũng" không còn đúng nữa.\nVí dụ: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.',
-        en: 'Use this when what you just said about one person or thing is also true of another. も takes the place of は and means "also" or "too".\nNote: when you answer "no" to a question with も, change も back to は, because "also" is no longer true.\nExample: マリアさんも {学|がく}{生|せい}ですか → いいえ、マリアさんは {学|がく}{生|せい}じゃありません.'
+        vi: 'も là trợ từ mang nghĩa "cũng", dùng để biểu thị rằng người, vật, sự việc hoặc đặc điểm được đề cập có điểm tương đồng với thông tin đã nói trước đó. も thường thay thế は, đứng sau thành phần muốn nhấn mạnh là "cũng".',
+        en: 'も is a particle meaning "also" or "too". It shows that the person, thing, event or quality mentioned shares something with what was said before. も usually replaces は, and comes right after the part you want to mark with "also".'
       },
       examples: [
         {
@@ -2107,8 +2107,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
       },
 
       explanation: {
-        vi: 'Dùng {何|なん}{歳|さい} để hỏi tuổi. おいくつ là cách nói lịch sự.',
-        en: 'Use {何|なん}{歳|さい} to ask how old someone is. おいくつ is the polite way to ask.'
+        vi: 'Dùng {何|なん}{歳|さい} để hỏi tuổi. おいくつ là cách hỏi lịch sự hơn {何|なん}{歳|さい}.',
+        en: 'Use {何|なん}{歳|さい} to ask how old someone is. おいくつ is a more polite way to ask than {何|なん}{歳|さい}.'
       },
 
       examples: [],

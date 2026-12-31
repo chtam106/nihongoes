@@ -838,8 +838,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Past tense (い-adjectives)'
       },
       explanation: {
-        vi: 'Dùng khi nói về chuyện đã qua mà cuối câu là tính từ い. Bỏ い cuối rồi thêm:\n- Khẳng định: かったです.\n- Phủ định: くなかったです.\nLưu ý:\n- Không dùng でした với tính từ い: không nói {暑|あつ}いでした.\n- Riêng いい thì chữ い đầu đổi thành よ: よかったです, よくなかったです.\n- {少|すく}ない (ít) tận cùng là ない nhưng là tính từ い, không phải dạng phủ định. Nó chia như trên: {少|すく}なかったです, {少|すく}なくなかったです.\n- {多|おお}い (nhiều) và {少|すく}ない thường không đứng một mình ngay trước danh từ: không nói {多|おお}い {人|ひと}, mà nói {人|ひと}が {多|おお}いです.',
-        en: 'Use this to talk about the past when the sentence ends in an い-adjective. Drop the final い, then add:\n- Affirmative: かったです.\n- Negative: くなかったです.\nNotes:\n- Do not use でした with an い-adjective: not {暑|あつ}いでした.\n- With いい, the first い changes to よ: よかったです, よくなかったです.\n- {少|すく}ない (few) ends in ない but is an い-adjective, not a negative form. It changes as above: {少|すく}なかったです, {少|すく}なくなかったです.\n- {多|おお}い (many) and {少|すく}ない are not usually used on their own right before a noun: not {多|おお}い {人|ひと}, but {人|ひと}が {多|おお}いです.'
+        vi: 'Dùng khi nói về chuyện đã qua mà cuối câu là tính từ い. Bỏ い cuối rồi thêm:\n- Khẳng định: かったです.\n- Phủ định: くなかったです.\nLưu ý:\n- Không dùng でした với tính từ い: không nói {暑|あつ}いでした.\n- Riêng いい thì chữ い đầu đổi thành よ: よかったです, よくなかったです.\n- {少|すく}ない (ít) tận cùng là ない nhưng là tính từ い, không phải dạng phủ định. Nó chia như trên: {少|すく}なかったです, {少|すく}なくなかったです.',
+        en: 'Use this to talk about the past when the sentence ends in an い-adjective. Drop the final い, then add:\n- Affirmative: かったです.\n- Negative: くなかったです.\nNotes:\n- Do not use でした with an い-adjective: not {暑|あつ}いでした.\n- With いい, the first い changes to よ: よかったです, よくなかったです.\n- {少|すく}ない (few) ends in ない but is an い-adjective, not a negative form. It changes as above: {少|すく}なかったです, {少|すく}なくなかったです.'
       },
 
       examples: [
@@ -941,8 +941,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Comparing two things'
       },
       explanation: {
-        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2). Tính từ thì nói về N1, chủ đề của câu. より đã mang nghĩa "hơn", tính từ giữ nguyên dạng. Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.',
-        en: 'N1 は N2 より adjective: N1 is more (adjective) than N2. より goes right after the thing you compare against (N2), and the adjective describes N1, the topic. The adjective itself does not change: there is no ending like "-er" and no word like "more". For "much more", put ずっと before the adjective.'
+        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng sau N2 (cái đem ra so) và đã mang nghĩa "hơn", nên tính từ giữ nguyên. Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.\nLưu ý: {多|おお}い (nhiều) và {少|すく}ない thường không đứng một mình ngay trước danh từ: không nói {多|おお}い {人|ひと}, mà nói {人|ひと}が {多|おお}いです.',
+        en: 'N1 は N2 より adjective: N1 is more (adjective) than N2. より goes after the thing you compare against and already means "than", so the adjective does not change: no ending like "-er" and no word like "more". For "much more", put ずっと before the adjective.\nNote: {多|おお}い (many) and {少|すく}ない are not usually used on their own right before a noun: not {多|おお}い {人|ひと}, but {人|ひと}が {多|おお}いです.'
       },
       examples: [
         {
@@ -969,8 +969,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Đúng thì đáp はい, rồi nhắc lại tính từ. Không đúng thì nói bên kia hơn: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (Không, Osaka lạnh hơn), xem [N の ほうが](n5-12: N1 と N2 と どちらが / N の ほうが).',
-          en: 'If it is true, say はい and repeat the adjective. If not, say that it is the other one: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (No, Osaka is colder). See [N の ほうが](n5-12: N1 と N2 と どちらが / N の ほうが).'
+          vi: 'Đúng thì đáp はい, rồi nhắc lại tính từ. Không đúng thì nói bên kia hơn bằng [N の ほうが](n5-12: N1 と N2 と どちらが / N の ほうが): いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (Không, Osaka lạnh hơn).',
+          en: 'If it is true, say はい and repeat the adjective. If not, say that it is the other one with [N の ほうが](n5-12: N1 と N2 と どちらが / N の ほうが): いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (No, Osaka is colder).'
         },
         examples: [
           {
@@ -1057,14 +1057,14 @@ export const n5Lesson12: Lesson<Bilingual> = {
         en: 'Which of the two'
       },
       explanation: {
-        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. So sánh gì cũng dùng どちら: người, vật, nơi chốn hay thời gian ({春|はる}と {秋|あき}と どちらが {好|す}きですか). [どちら](n5-3: N は どこ / どちら ですか) khi hỏi nơi chốn là cách hỏi lịch sự "ở đâu, phía nào", còn ở đây là "cái nào trong hai". Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.',
-        en: 'To ask which of two is more ...: N1 と N2 と どちらが adjective ですか. どちら works for any comparison: people, things, places or times ({春|はる}と {秋|あき}と どちらが {好|す}きですか). When you ask about places, [どちら](n5-3: N は どこ / どちら ですか) is a polite way to say "where, which way", but here it means "which of the two". When it is clear which two things you are comparing, just ask どちらが.'
+        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. So sánh gì cũng dùng どちら: người, vật, nơi chốn hay thời gian ({春|はる}と {秋|あき}と どちらが {好|す}きですか). Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.',
+        en: 'To ask which of two is more ...: N1 と N2 と どちらが adjective ですか. どちら works for any comparison: people, things, places or times ({春|はる}と {秋|あき}と どちらが {好|す}きですか). When it is clear which two things you are comparing, just ask どちらが.'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng N の ほうが tính từ です. Nếu cả hai như nhau thì dùng どちらも. ほう vốn nghĩa là "phía": サッカーの ほう là "phía bóng đá", tức là chọn bóng đá trong hai môn.',
-          en: 'Answer with N の ほうが adjective です. If both are the same, use どちらも. ほう originally means "side": サッカーの ほう is "the soccer side", so you are choosing soccer out of the two.'
+          vi: 'Trả lời bằng N の ほうが tính từ です. Nếu cả hai như nhau thì đáp どちらも + tính từ です (cái nào cũng ...). ほう vốn nghĩa là "phía": サッカーの ほう là "phía bóng đá", tức là chọn bóng đá trong hai môn.',
+          en: 'Answer with N の ほうが adjective です. If both are the same, answer どちらも + adjective です (both are ...). ほう originally means "side": サッカーの ほう is "the soccer side", so you are choosing soccer out of the two.'
         },
         examples: [
           {

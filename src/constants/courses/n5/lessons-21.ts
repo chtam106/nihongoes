@@ -1020,16 +1020,6 @@ export const n5Lesson21: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{大|だい}{学|がく}',
-          answer: 'で',
-          after: '{試|し}{合|あい}があります。',
-          distractors: ['に', 'を', 'へ'],
-          meaning: {
-            vi: 'Ở trường đại học có trận đấu.',
-            en: "There's a match at the university."
-          }
-        },
-        {
           before: '{日|にち}{曜|よう}{日|び}、{公|こう}{園|えん}でお{祭|まつ}りが',
           answer: 'あります',
           after: '。',
@@ -1045,8 +1035,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Where an event takes place'
       },
       explanation: {
-        vi: 'Sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng [に](n5-10: Place に N が あります / います). Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).',
-        en: "The event N2 takes place at N1. Use で to say where an event (a party, a meeting, a festival, a match) takes place, and [に](n5-10: Place に N が あります / います) to say where a person, an animal or a thing is. For example: {家|うち}で パーティーが あります (there's a party at my house), {家|うち}に {犬|いぬ}が います (we have a dog at home)."
+        vi: 'Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng [に](n5-10: Place に N が あります / います). Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).',
+        en: "Use で to say where an event (a party, a meeting, a festival, a match) takes place, and [に](n5-10: Place に N が あります / います) to say where a person, an animal or a thing is. For example: {家|うち}で パーティーが あります (there's a party at my house), {家|うち}に {犬|いぬ}が います (we have a dog at home)."
       },
 
       examples: [
@@ -1057,69 +1047,51 @@ export const n5Lesson21: Lesson<Bilingual> = {
             en: "There's a party at Yuki's house tomorrow."
           }
         }
-      ]
-    },
-    {
-      pattern: 'N で (situation)',
-      flashcardSentences: [
-        {
-          ja: '{会|かい}{議|ぎ}で{何|なに}も{言|い}いませんでした。',
-          meaning: {
-            vi: 'Trong cuộc họp, tôi không nói gì cả.',
-            en: "I didn't say anything at the meeting."
-          }
-        }
       ],
-      clozes: [
+      parts: [
         {
-          before: 'スピーチ',
-          answer: 'で',
-          after: '{夢|ゆめ}の{話|はなし}をしました。',
-          distractors: ['に', 'を', 'が'],
-          meaning: {
-            vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.',
-            en: 'In my speech, I talked about my dream.'
-          }
-        },
-        {
-          before: 'きのうの{試|し}{合|あい}',
-          answer: 'で',
-          after: '{負|ま}けました。',
-          distractors: ['を', 'が', 'へ'],
-          meaning: {
-            vi: 'Chúng tôi thua trong trận đấu hôm qua.',
-            en: "We lost yesterday's match."
-          }
-        },
-        {
-          before: '{会|かい}{議|ぎ}',
-          answer: 'で',
-          after: '{意|い}{見|けん}を{言|い}いました。',
-          distractors: ['に', 'を', 'が'],
-          meaning: {
-            vi: 'Tôi đã nêu ý kiến trong cuộc họp.',
-            en: 'I gave my opinion at the meeting.'
-          }
-        }
-      ],
-      explanation: {
-        vi: 'Dùng để nói một việc xảy ra trong một dịp, một sự kiện (cuộc họp, bài phát biểu, trận đấu), giống "trong ..." của tiếng Việt. で đứng ngay sau tên dịp đó.\nCách ghép giống [で](n5-6: N で V) chỉ nơi chốn (デパートで {靴|くつ}を {買|か}います), chỉ khác là danh từ trước で là một dịp chứ không phải một nơi.',
-        en: 'Use this to say that something happens on an occasion or at an event (a meeting, a speech, a match), like "at ..." or "in ..." in English. で comes right after the name of the occasion.\nIt is attached the same way as the [で](n5-6: N で V) for a place (デパートで {靴|くつ}を {買|か}います). The only difference is that the noun before で is an occasion, not a place.'
-      },
-      examples: [
-        {
-          ja: 'スピーチで{夢|ゆめ}の{話|はなし}をしました。',
-          meaning: {
-            vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.',
-            en: 'In my speech, I talked about my dream.'
-          }
-        },
-        {
-          ja: 'きのうの{試|し}{合|あい}で{負|ま}けました。',
-          meaning: {
-            vi: 'Chúng tôi thua trong trận đấu hôm qua.',
-            en: "We lost yesterday's match."
-          }
+          pattern: 'N で (situation)',
+          flashcardSentences: [
+            {
+              ja: '{会|かい}{議|ぎ}で{何|なに}も{言|い}いませんでした。',
+              meaning: {
+                vi: 'Trong cuộc họp, tôi không nói gì cả.',
+                en: "I didn't say anything at the meeting."
+              }
+            }
+          ],
+          clozes: [
+            {
+              before: 'きのうの{試|し}{合|あい}',
+              answer: 'で',
+              after: '{負|ま}けました。',
+              distractors: ['を', 'が', 'へ'],
+              meaning: {
+                vi: 'Chúng tôi thua trong trận đấu hôm qua.',
+                en: "We lost yesterday's match."
+              }
+            }
+          ],
+          explanation: {
+            vi: 'Dùng để nói một việc xảy ra trong một dịp, một sự kiện (cuộc họp, bài phát biểu, trận đấu), giống "trong ..." của tiếng Việt. で đứng ngay sau tên dịp đó.',
+            en: 'Use this to say that something happens on an occasion or at an event (a meeting, a speech, a match), like "at ..." or "in ..." in English. で comes right after the name of the occasion.'
+          },
+          examples: [
+            {
+              ja: 'スピーチで{夢|ゆめ}の{話|はなし}をしました。',
+              meaning: {
+                vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.',
+                en: 'In my speech, I talked about my dream.'
+              }
+            },
+            {
+              ja: 'きのうの{試|し}{合|あい}で{負|ま}けました。',
+              meaning: {
+                vi: 'Chúng tôi thua trong trận đấu hôm qua.',
+                en: "We lost yesterday's match."
+              }
+            }
+          ]
         }
       ]
     },

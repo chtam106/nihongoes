@@ -787,8 +787,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Have to ~'
       },
       explanation: {
-        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない → {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Mẫu này làm từ thể ない và kết thúc bằng ません, nhưng câu không có nghĩa phủ định. Cách nói khác cùng nghĩa: V-ないと いけません.',
-        en: 'V-なければ なりません means that you have to do something. Take the ない form, drop the final い and add ければ なりません. For example: {書|か}かない → {書|か}かなければ なりません (have to write). Literally it means "if you don\'t do it, it won\'t do". The pattern is built on the ない form and ends in ません, but the sentence is not negative. Another way to say the same thing is V-ないと いけません.'
+        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない → {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được", tức là phải làm. Cách nói khác cùng nghĩa: V-ないと いけません.',
+        en: 'V-なければ なりません means that you have to do something. Take the ない form, drop the final い and add ければ なりません. For example: {書|か}かない → {書|か}かなければ なりません (have to write). Literally it means "if you don\'t do it, it won\'t do", that is, you have to. Another way to say the same thing is V-ないと いけません.'
       },
 
       examples: [
@@ -927,8 +927,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Được hỏi 〜なければ なりませんか (có phải làm không?): phải làm thì はい、〜なければ なりません, không cần thì いいえ、〜なくても いいです.\nĐược hỏi 〜なくても いいですか (không làm có được không?): được thì はい、〜なくても いいです, không được thì いいえ、〜なければ なりません.',
-          en: "When you are asked 〜なければ なりませんか (do I have to?): say はい、〜なければ なりません if it has to be done, or いいえ、〜なくても いいです if it doesn't.\nWhen you are asked 〜なくても いいですか (is it OK if I don't?): say はい、〜なくても いいです if that is OK, or いいえ、〜なければ なりません if it isn't."
+          vi: 'Được hỏi 〜なくても いいですか (không làm có được không?): được thì はい、〜なくても いいです, không được thì いいえ、〜なければ なりません.',
+          en: "When you are asked 〜なくても いいですか (is it OK if I don't?): say はい、〜なくても いいです if that is OK, or いいえ、〜なければ なりません if it isn't."
         },
         examples: [
           {

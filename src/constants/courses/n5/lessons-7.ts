@@ -1538,8 +1538,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Already done (もう)'
       },
       explanation: {
-        vi: 'もう nghĩa là "đã, rồi", đi với dạng quá khứ ました để nói một việc đến lúc này đã làm xong. Riêng もう đứng trước số lượng thì nghĩa là "thêm": もう {一|いっ}{杯|ぱい} (thêm một ly, {一|いっ}{杯|ぱい} là "một ly").',
-        en: 'もう means "already" and goes with the past form ました to say that an action is finished by now. In a question, English usually says "yet" instead: もう 〜ましたか is "Have you ... yet?". Before an amount, もう means "more" instead: もう {一|いっ}{杯|ぱい} (one more cup; {一|いっ}{杯|ぱい} is "one cup").'
+        vi: 'もう nghĩa là "đã, rồi", đi với dạng quá khứ ました để nói một việc đến lúc này đã làm xong.\nLưu ý: もう đứng trước số lượng thì nghĩa là "thêm", như もう {一|いっ}{杯|ぱい} (thêm một ly).',
+        en: 'もう means "already" and goes with the past form ました to say that an action is finished by now. In a question, English usually says "yet" instead: もう 〜ましたか is "Have you ... yet?".\nNote: before an amount, もう means "more", as in もう {一|いっ}{杯|ぱい} (one more cup).'
       },
       examples: [
         {
@@ -1559,8 +1559,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó nghĩa là đã không làm, chứ không phải là chưa làm. Ở bài này まだ chỉ dùng trong まだです.',
-          en: 'Answer a もう〜ましたか question with はい、もう〜ました, or with いいえ、まだです when it is not done yet. Do not answer with ませんでした: that means you did not do it, not that you have not done it yet. In this lesson まだ is used only in まだです.'
+          vi: 'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó nghĩa là đã không làm, chứ không phải là chưa làm.',
+          en: 'Answer a もう〜ましたか question with はい、もう〜ました, or with いいえ、まだです when it is not done yet. Do not answer with ませんでした: that means you did not do it, not that you have not done it yet.'
         },
         examples: [
           {

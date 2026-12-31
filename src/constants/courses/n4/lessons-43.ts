@@ -547,8 +547,8 @@ export const n4Lesson43: Lesson<Bilingual> = {
         en: 'Asking an equal for help'
       },
       explanation: {
-        vi: 'V-て くれませんか là lời nhờ lịch sự hơn [〜て ください](n5-14: V-て ください), nhưng không bằng [〜て いただけませんか](n4-26: V-て いただけませんか) và [〜て くださいませんか](n4-41: 〜て くださいませんか).\nDùng với người ngang hàng (bạn bè, đồng nghiệp) hoặc người dưới mình.',
-        en: 'V-て くれませんか is a more polite request than [〜て ください](n5-14: V-て ください), but less polite than [〜て いただけませんか](n4-26: V-て いただけませんか) and [〜て くださいませんか](n4-41: 〜て くださいませんか).\nUse it with your equals (friends, coworkers) or with people below you.'
+        vi: 'Các cách nhờ, xếp từ thân mật đến lịch sự: V-て, [〜て ください](n5-14: V-て ください), V-て くれませんか, [〜て くださいませんか](n4-41: 〜て くださいませんか), [〜て いただけませんか](n4-26: V-て いただけませんか).\nV-て くれませんか dùng với người ngang hàng (bạn bè, đồng nghiệp) hoặc người dưới mình.',
+        en: 'Ways to ask a favor, from casual to polite: V-て, [〜て ください](n5-14: V-て ください), V-て くれませんか, [〜て くださいませんか](n4-41: 〜て くださいませんか), [〜て いただけませんか](n4-26: V-て いただけませんか).\nUse V-て くれませんか with your equals (friends, coworkers) or with people below you.'
       },
       examples: [],
       answers: {

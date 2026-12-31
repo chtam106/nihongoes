@@ -811,8 +811,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Wanting to do something'
       },
       explanation: {
-        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng để nói mong muốn của mình hoặc hỏi người nghe.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói [〜ませんか](n5-6: V ませんか) hoặc [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.',
-        en: 'Drop ます and add たい to say that you want to do something. The object can take を or が. It conjugates like an い-adjective: {食|た}べたいです (want to eat) → {食|た}べたくないです (do not want to eat). Use it about yourself or to ask the listener.\nWhen you invite someone or offer something, do not ask 〜たいですか or {欲|ほ}しいですか. Say [〜ませんか](n5-6: V ませんか) or [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.'
+        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng để nói mong muốn của mình hoặc hỏi người nghe, không dùng để nói mong muốn của người thứ ba.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói [〜ませんか](n5-6: V ませんか) hoặc [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.',
+        en: 'Drop ます and add たい to say that you want to do something. The object can take を or が. It conjugates like an い-adjective: {食|た}べたいです (want to eat) → {食|た}べたくないです (do not want to eat). Use it about yourself or to ask the listener, not to say what a third person wants.\nWhen you invite someone or offer something, do not ask 〜たいですか or {欲|ほ}しいですか. Say [〜ませんか](n5-6: V ませんか) or [いかがですか](n5-8: N は どう ですか): コーヒーを {飲|の}みませんか.'
       },
 
       examples: [
@@ -929,8 +929,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Going somewhere to do something'
       },
       explanation: {
-        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với động từ có dạng danh từ + します như {買|か}い{物|もの}します, {食|しょく}{事|じ}します, {散|さん}{歩|ぽ}します, bỏ します, giữ danh từ ({買|か}い{物|もの}に). Nếu trước đó có を thì đổi を thành の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
-        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに). With verbs made of a noun + します, such as {買|か}い{物|もの}します, {食|しょく}{事|じ}します and {散|さん}{歩|ぽ}します, drop します and keep the noun ({買|か}い{物|もの}に). If there is an を before it, change を to の: {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます.\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
+        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに).\n- Động từ dạng danh từ + します ({買|か}い{物|もの}します, {食|しょく}{事|じ}します, {散|さん}{歩|ぽ}します): bỏ します, giữ danh từ ({買|か}い{物|もの}に).\n- Trước đó có N を: đổi を thành の ({日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます).\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem lễ hội, đi nghe hòa nhạc, ...\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).',
+        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verbs: drop ます and add に ({見|み}ます → {見|み}に).\n- Nouns: add に (スキーに).\n- Verbs made of a noun + します ({買|か}い{物|もの}します, {食|しょく}{事|じ}します, {散|さん}{歩|ぽ}します): drop します and keep the noun ({買|か}い{物|もの}に).\n- With an N を before it: change を to の ({日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します → {日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}に {行|い}きます).\n- Nouns for events (お{祭|まつ}り, コンサート): adding に means going to see the festival, going to hear the concert, ...\nTo ask about the purpose: {何|なに}を しに {行|い}きますか (what are you going there to do?).'
       },
 
       examples: [
@@ -1062,8 +1062,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Somewhere, something'
       },
       explanation: {
-        vi: 'Dùng khi không biết hoặc không cần nói rõ là nơi nào, thứ gì: どこか là "đâu đó", {何|なに}か là "gì đó". Trợ từ へ và を sau chúng thường được lược bỏ.\nCâu hỏi có どこか khác câu hỏi có どこ:\n- どこか {行|い}きましたか hỏi có đi đâu không, nên trả lời có hoặc không: はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました hoặc いいえ、どこへも {行|い}きませんでした (không đi đâu cả).\n- どこへ {行|い}きましたか hỏi đã đi đâu, phải trả lời bằng tên một nơi.\nLưu ý: trong {冬|ふゆ}{休|やす}みは どこか {行|い}きましたか (nghỉ đông có đi đâu không?), は không thuộc mẫu どこか. Nó đi sau từ chỉ thời gian để lấy lúc đó làm chủ đề của câu.',
-        en: 'Use these when you don\'t know or don\'t need to say exactly where or what: どこか means "somewhere", {何|なに}か means "something". The particles へ and を after them are usually left out. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nA question with どこか is different from one with どこ:\n- どこか {行|い}きましたか asks whether you went anywhere, so the answer is yes or no: はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました or いいえ、どこへも {行|い}きませんでした (I didn\'t go anywhere).\n- どこへ {行|い}きましたか asks where you went, so you must answer with the name of a place.\nNote: in {冬|ふゆ}{休|やす}みは どこか {行|い}きましたか (did you go anywhere over the winter vacation?), the は is not part of the どこか pattern. It comes after the time word to make that time the topic of the sentence.'
+        vi: 'Dùng khi không biết hoặc không cần nói rõ là nơi nào, thứ gì: どこか là "đâu đó", {何|なに}か là "gì đó". Trợ từ へ và を sau chúng thường được lược bỏ.\nCâu hỏi có どこか khác câu hỏi có どこ:\n- どこか {行|い}きましたか hỏi có đi đâu không, nên trả lời có hoặc không: はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました hoặc いいえ、どこへも {行|い}きませんでした (không đi đâu cả).\n- どこへ {行|い}きましたか hỏi đã đi đâu, phải trả lời bằng tên một nơi.',
+        en: 'Use these when you don\'t know or don\'t need to say exactly where or what: どこか means "somewhere", {何|なに}か means "something". The particles へ and を after them are usually left out. In a question, English often says "anywhere" or "anything" for these words, but "not ... anywhere" and "not ... anything" are どこへも and {何|なに}も.\nA question with どこか is different from one with どこ:\n- どこか {行|い}きましたか asks whether you went anywhere, so the answer is yes or no: はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました or いいえ、どこへも {行|い}きませんでした (I didn\'t go anywhere).\n- どこへ {行|い}きましたか asks where you went, so you must answer with the name of a place.'
       },
 
       examples: [
@@ -1154,8 +1154,8 @@ export const n5Lesson13: Lesson<Bilingual> = {
         en: 'Polite prefix ご'
       },
       explanation: {
-        vi: 'Gắn ご trước một số từ để nói lịch sự về người nghe hoặc những gì của họ: ご{注|ちゅう}{文|もん} (món anh/chị gọi), ご{家|か}{族|ぞく} (gia đình anh/chị). Có từ lại dùng お: お{国|くに}, お{仕|し}{事|ごと}. Từ nào đi với ご hay お thì học theo từng từ, và không dùng khi nói về tên, gia đình, công việc của chính mình. Những từ luôn có sẵn お hay ご như お{茶|ちゃ}, お{金|かね}, ごはん thì ai cũng dùng được.',
-        en: 'Add ご before certain words to speak politely about the listener or what belongs to them: ご{注|ちゅう}{文|もん} (your order), ご{家|か}{族|ぞく} (your family). Other words take お: お{国|くに}, お{仕|し}{事|ごと}. Learn word by word which one takes ご and which takes お, and do not use them for your own name, family or work. Words that always come with お or ご, like お{茶|ちゃ}, お{金|かね} and ごはん, can be used by anyone.'
+        vi: 'ご giống [お](n5-2: お〜) nhưng đi với một số từ khác: ご{注|ちゅう}{文|もん} (món anh/chị gọi), ご{家|か}{族|ぞく} (gia đình anh/chị). Từ nào đi với ご, từ nào đi với お (お{国|くに}, お{仕|し}{事|ごと}) thì học theo từng từ.\nNhư お, không dùng ご cho thứ của mình: gia đình mình chỉ nói {家|か}{族|ぞく}.',
+        en: 'ご works like [お](n5-2: お〜) but goes with other words: ご{注|ちゅう}{文|もん} (your order), ご{家|か}{族|ぞく} (your family). Learn word by word which words take ご and which take お (お{国|くに}, お{仕|し}{事|ごと}).\nLike お, ご is not used for your own things: your own family is just {家|か}{族|ぞく}.'
       },
 
       examples: [],

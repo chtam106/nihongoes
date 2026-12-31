@@ -426,8 +426,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể ý định là dạng thân mật của [V-ましょう](n5-6: V ましょう), dùng để rủ bạn bè, người nhà cùng làm, giống "... thôi". [Xem cách chia thể ý định ở đây](/guides/verb-forms#volitional).\nThêm か ở cuối thì thành dạng thân mật của V-ましょうか: [đề nghị làm giúp người nghe](n5-14: V-ましょうか) hoặc [rủ cùng làm](n5-22: V-ましょうか (together)).\nLưu ý: [câu hỏi thân mật](n5-20: Plain form ＋ ？ (casual question)) thường bỏ か, nhưng ở đây phải giữ か, vì bỏ か thì không còn là câu hỏi.',
-        en: 'The volitional form is the casual form of [V-ましょう](n5-6: V ましょう). Use it with friends or family to suggest doing something together, like "let\'s ...". [See how to make the volitional form here](/guides/verb-forms#volitional).\nAdd か at the end and it becomes the casual form of V-ましょうか: [offering to do something for the listener](n5-14: V-ましょうか) or [suggesting doing something together](n5-22: V-ましょうか (together)).\nNote: [casual questions](n5-20: Plain form ＋ ？ (casual question)) usually drop か, but here you must keep it, because without か it is no longer a question.'
+        vi: 'Thể ý định là dạng thân mật của [V-ましょう](n5-6: V ましょう), dùng để rủ bạn bè, người nhà cùng làm, giống "... thôi". Khác với [V-ない？](n5-20: V-ない？ / Plain form ＋ の？ / V-て (casual)): V-ない？ hỏi ý người nghe, như 〜ませんか, còn thể ý định thì rủ dứt khoát, như 〜ましょう. [Xem cách chia thể ý định ở đây](/guides/verb-forms#volitional).\nThêm か ở cuối thì thành dạng thân mật của V-ましょうか: [đề nghị làm giúp người nghe](n5-14: V-ましょうか) hoặc [rủ cùng làm](n5-22: V-ましょうか (together)).\nLưu ý: [câu hỏi thân mật](n5-20: Plain form ＋ ？ (casual question)) thường bỏ か, nhưng ở đây phải giữ か, vì bỏ か thì không còn là câu hỏi.',
+        en: 'The volitional form is the casual form of [V-ましょう](n5-6: V ましょう). Use it with friends or family to suggest doing something together, like "let\'s ...". Unlike [V-ない？](n5-20: V-ない？ / Plain form ＋ の？ / V-て (casual)), which asks what the listener wants, like 〜ませんか, the volitional form proposes it outright, like 〜ましょう. [See how to make the volitional form here](/guides/verb-forms#volitional).\nAdd か at the end and it becomes the casual form of V-ましょうか: [offering to do something for the listener](n5-14: V-ましょうか) or [suggesting doing something together](n5-22: V-ましょうか (together)).\nNote: [casual questions](n5-20: Plain form ＋ ？ (casual question)) usually drop か, but here you must keep it, because without か it is no longer a question.'
       },
       examples: [
         {
@@ -540,8 +540,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'An intention you already have'
       },
       explanation: {
-        vi: 'Thể ý định + と {思|おも}っています nói ý định đã có từ trước và bây giờ vẫn giữ. と {思|おも}います cũng nói ý định của người nói, thường là điều vừa quyết định lúc nói.\nNói ý định của người khác thì chỉ dùng と {思|おも}っています.',
-        en: "The volitional form + と {思|おも}っています is for an intention you have had for some time and still have now. と {思|おも}います also expresses your intention, usually one you have just decided on as you speak.\nTo talk about someone else's intention, use only と {思|おも}っています."
+        vi: 'Thể ý định + と {思|おも}っています nói ý định đã có từ trước và bây giờ vẫn giữ. Còn thể ý định + と {思|おも}います thường nói điều vừa quyết định ngay lúc nói.\nNói ý định của người khác thì chỉ dùng と {思|おも}っています.',
+        en: "The volitional form + と {思|おも}っています is for an intention you have had for some time and still have now. The volitional form + と {思|おも}います, on the other hand, is usually for something you have just decided as you speak.\nTo talk about someone else's intention, use only と {思|おも}っています."
       },
       examples: [
         {
@@ -783,8 +783,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
         en: 'Not yet done'
       },
       explanation: {
-        vi: 'まだ + V-て いません: đến bây giờ việc đó vẫn chưa xảy ra hoặc chưa làm xong. まだ đi với câu khẳng định thì nghĩa là ["vẫn còn"](n4-30: まだ ＋ affirmative), đi với phủ định thì nghĩa là "vẫn chưa".',
-        en: 'まだ + V-て いません: something has not happened or has not been done up to now. With an affirmative sentence まだ means ["still"](n4-30: まだ ＋ affirmative), and with a negative it means "not yet".'
+        vi: 'まだ + V-て いません: đến bây giờ việc đó vẫn chưa xảy ra hoặc chưa làm xong. Ở đây まだ đi với phủ định nên nghĩa là "vẫn chưa". Đi với câu khẳng định thì まだ nghĩa là ["vẫn còn"](n4-30: まだ ＋ affirmative).',
+        en: 'まだ + V-て いません: something has not happened or has not been done up to now. Here まだ goes with a negative, so it means "not yet". With an affirmative sentence まだ means ["still"](n4-30: まだ ＋ affirmative).'
       },
       examples: [
         {

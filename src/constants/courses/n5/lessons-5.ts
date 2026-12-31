@@ -1274,186 +1274,186 @@ export const n5Lesson5: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'いつ',
+      pattern: 'Time words',
       flashcardSentences: [
         {
-          ja: 'いつ{国|くに}へ{帰|かえ}りますか？',
+          ja: '{去|きょ}{年|ねん}の{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
           meaning: {
-            vi: 'Khi nào anh/chị về nước?',
-            en: 'When are you going back to your country?'
+            vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
+            en: 'I came to Japan in April last year.'
           }
         },
         {
-          ja: '{５|ご}{月|がつ}{３日|みっか}です。',
+          ja: '{先|せん}{週|しゅう}{京|きょう}{都|と}へ{行|い}きました。',
           meaning: {
-            vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật anh/chị là khi nào?")',
-            en: 'It\'s May 3rd. (answer to "When is your birthday?")'
-          }
-        },
-        {
-          ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
-          meaning: {
-            vi: 'Sinh nhật anh/chị là khi nào?',
-            en: 'When is your birthday?'
+            vi: 'Tuần trước tôi đi Kyoto.',
+            en: 'I went to Kyoto last week.'
           }
         }
       ],
       clozes: [
         {
-          before: '{誕|たん}{生|じょう}{日|び}は',
-          answer: 'いつ',
-          after: 'ですか？',
-          distractors: ['どこ', 'だれ', '{何|なん}'],
+          before: '{去|きょ}{年|ねん}',
+          answer: 'の',
+          after: '{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+          distractors: ['に', 'へ', 'と'],
           meaning: {
-            vi: 'Sinh nhật anh/chị là khi nào?',
-            en: 'When is your birthday?'
+            vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
+            en: 'I came to Japan in April last year.'
+          }
+        },
+        {
+          before: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}',
+          answer: 'に',
+          after: '{日|に}{本|ほん}へ{来|き}ました。',
+          distractors: ['の', 'へ', 'と'],
+          meaning: {
+            vi: 'Tôi đến Nhật ngày 25 tháng 3.',
+            en: 'I came to Japan on March 25th.'
           }
         }
       ],
       title: {
-        vi: 'Hỏi khi nào',
-        en: 'Asking when'
+        vi: 'Cách nói ngày tháng',
+        en: 'Saying dates and times'
       },
       explanation: {
-        vi: 'Dùng いつ để hỏi một việc xảy ra khi nào. Đặt いつ vào chỗ của từ chỉ thời gian trong câu, và không thêm に sau nó.\n- Hỏi khi nào làm một việc: いつ + động từ.\n- Hỏi ngày của một sự kiện: N は いつですか.\nLưu ý: いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể hơn thì dùng {何|なん}{時|じ} (mấy giờ), {何|なん}{曜|よう}{日|び} (thứ mấy), {何|なん}{月|がつ}{何|なん}{日|にち} (ngày mấy tháng mấy).',
-        en: 'Use いつ to ask when something happens. Put いつ where the time word would go in the sentence, and do not add に after it.\n- To ask when someone does something: いつ + verb.\n- To ask the date of an event: N は いつですか.\nNote: いつ asks "when" in general. To ask for something more exact, use {何|なん}{時|じ} (what time), {何|なん}{曜|よう}{日|び} (what day of the week) or {何|なん}{月|がつ}{何|なん}{日|にち} (what date).'
+        vi: 'Dùng để nói một việc xảy ra lúc nào.\nThêm に hay không cũng theo quy tắc ở [N (thời gian) に V](n5-4: N (time) に V):\n- Có に: ngày, tháng, năm nói bằng số ({３|さん}{月|がつ}に, {２０２５|にせんにじゅうご}{年|ねん}に).\n- Không có に: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今年|ことし} (năm nay) và các từ khác lấy bây giờ làm mốc.\nGhép hai mốc thời gian: mốc lớn đứng trước, mốc nhỏ đứng sau, ngược với tiếng Việt.\n- Thường nối hai mốc bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}.\n- Năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}.\n- あした hay {毎|まい}{朝|あさ} (mỗi sáng) đứng trước giờ thì cũng đi liền, không có の: あした {６|ろく}{時|じ}に.\nLưu ý về cách đọc:\n- Tháng 4, 7, 9 đọc là {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ. 4 năm đọc là {４年|よねん} よねん.\n- Ngày 1 đến 10, 14, 20, 24 có cách đọc riêng, như trong phần từ vựng. Các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
+        en: 'Use this to say when something happens.\nWhether に is used follows the same rule as in [N (time) に V](n5-4: N (time) に V):\n- With に: dates, months and years said with numbers ({３|さん}{月|がつ}に, {２０２５|にせんにじゅうご}{年|ねん}に).\n- Without に: {先|せん}{週|しゅう} (last week), {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今年|ことし} (this year) and other words measured from now.\nPutting two time words together: the larger unit comes first, then the smaller one.\n- Usually join the two with の: {去|きょ}{年|ねん}の {４月|しがつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}.\n- Years, months and days written in numbers simply follow each other, with no の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}.\n- A clock time after あした or {毎|まい}{朝|あさ} (every morning) also follows directly, with no の: あした {６|ろく}{時|じ}に.\nNote on readings:\n- April, July and September are {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ. Four years is {４年|よねん} よねん.\n- The 1st to the 10th, the 14th, the 20th and the 24th have their own readings, as in the vocabulary list. The other days are number + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.'
       },
 
-      examples: [],
-      answers: {
-        explanation: {
-          vi: 'Trả lời bằng từ chỉ thời gian, đặt đúng vào chỗ của いつ. Có thêm に sau từ đó hay không thì xem [cách nói ngày tháng](n5-5: Time words).',
-          en: 'Answer with a time word, put right where いつ was. To know whether to add に after it, see [how to say dates and times](n5-5: Time words).'
-        },
-
-        examples: [
-          {
-            ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？',
-            meaning: {
-              vi: 'Chị đến Nhật khi nào?',
-              en: 'When did you come to Japan?'
-            },
-
-            dialogueGroup: 'qa-5-5-1',
-            speaker: {
-              name: '山田',
-              gender: 'male'
-            }
-          },
-          {
-            ja: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に{来|き}ました。',
-            meaning: {
-              vi: 'Tôi đến ngày 25 tháng 3.',
-              en: 'I came on March 25th.'
-            },
-
-            dialogueGroup: 'qa-5-5-1',
-            speaker: {
-              name: 'マリア',
-              gender: 'female'
-            }
-          },
-          {
-            ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
-            meaning: {
-              vi: 'Sinh nhật anh là khi nào?',
-              en: 'When is your birthday?'
-            },
-
-            dialogueGroup: 'qa-5-5-2',
-            speaker: {
-              name: 'ユキ',
-              gender: 'female'
-            }
-          },
-          {
-            ja: '{６|ろく}{月|がつ}{１３|じゅうさん}{日|にち}です。',
-            meaning: {
-              vi: 'Ngày 13 tháng 6.',
-              en: "It's June 13th."
-            },
-
-            dialogueGroup: 'qa-5-5-2',
-            speaker: {
-              name: 'ミラー',
-              gender: 'male'
-            }
+      examples: [
+        {
+          ja: '{去|きょ}{年|ねん}の{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+          meaning: {
+            vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
+            en: 'I came to Japan in April last year.'
           }
-        ]
-      },
+        },
+        {
+          ja: '{先|せん}{週|しゅう}{京|きょう}{都|と}へ{行|い}きました。',
+          meaning: {
+            vi: 'Tuần trước tôi đi Kyoto.',
+            en: 'I went to Kyoto last week.'
+          }
+        },
+        {
+          ja: 'あした{６|ろく}{時|じ}に{起|お}きます。',
+          meaning: {
+            vi: 'Ngày mai tôi dậy lúc 6 giờ.',
+            en: "I'll get up at 6 tomorrow."
+          }
+        }
+      ],
       parts: [
         {
-          pattern: 'Time words',
+          pattern: 'いつ',
           flashcardSentences: [
             {
-              ja: '{去|きょ}{年|ねん}の{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+              ja: 'いつ{国|くに}へ{帰|かえ}りますか？',
               meaning: {
-                vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
-                en: 'I came to Japan in April last year.'
+                vi: 'Khi nào anh/chị về nước?',
+                en: 'When are you going back to your country?'
               }
             },
             {
-              ja: '{先|せん}{週|しゅう}{京|きょう}{都|と}へ{行|い}きました。',
+              ja: '{５|ご}{月|がつ}{３日|みっか}です。',
               meaning: {
-                vi: 'Tuần trước tôi đi Kyoto.',
-                en: 'I went to Kyoto last week.'
+                vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật anh/chị là khi nào?")',
+                en: 'It\'s May 3rd. (answer to "When is your birthday?")'
+              }
+            },
+            {
+              ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
+              meaning: {
+                vi: 'Sinh nhật anh/chị là khi nào?',
+                en: 'When is your birthday?'
               }
             }
           ],
           clozes: [
             {
-              before: '{去|きょ}{年|ねん}',
-              answer: 'の',
-              after: '{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
-              distractors: ['に', 'へ', 'と'],
+              before: '{誕|たん}{生|じょう}{日|び}は',
+              answer: 'いつ',
+              after: 'ですか？',
+              distractors: ['どこ', 'だれ', '{何|なん}'],
               meaning: {
-                vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
-                en: 'I came to Japan in April last year.'
-              }
-            },
-            {
-              before: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}',
-              answer: 'に',
-              after: '{日|に}{本|ほん}へ{来|き}ました。',
-              distractors: ['の', 'へ', 'と'],
-              meaning: {
-                vi: 'Tôi đến Nhật ngày 25 tháng 3.',
-                en: 'I came to Japan on March 25th.'
+                vi: 'Sinh nhật anh/chị là khi nào?',
+                en: 'When is your birthday?'
               }
             }
           ],
           title: {
-            vi: 'Cách nói ngày tháng',
-            en: 'Saying dates and times'
+            vi: 'Hỏi khi nào',
+            en: 'Asking when'
           },
           explanation: {
-            vi: 'Dùng để nói một việc xảy ra lúc nào. Đó cũng là cách trả lời câu hỏi いつ (khi nào).\nCó thêm に trước động từ hay không:\n- Ngày, tháng, năm, giờ nói bằng số: thêm [に](n5-4: N (time) に V).\n- Thứ trong tuần ({金|きん}{曜|よう}{日|び}, ...): thêm hay bỏ [に](n5-4: N (time) に V) đều được.\n- Từ chỉ thời gian so với bây giờ, như きのう, あした: không thêm に. Gồm {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今年|ことし} (năm nay), ...\nGhép hai mốc thời gian: mốc lớn đứng trước, mốc nhỏ đứng sau, ngược với tiếng Việt.\n- Thường nối hai mốc bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}.\n- Năm, tháng, ngày viết bằng số thì đi liền nhau, không có の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}.\n- あした hay {毎|まい}{朝|あさ} (mỗi sáng) đứng trước giờ thì cũng đi liền, không có の: あした {６|ろく}{時|じ}に.\nLưu ý về cách đọc:\n- Tháng 4, 7, 9 đọc là {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ. 4 năm đọc là {４年|よねん} よねん.\n- Ngày 1 đến 10, 14, 20, 24 có cách đọc riêng, như trong phần từ vựng. Các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
-            en: 'Use this to say when something happens. It is also how you answer a question with いつ (when).\nWith or without に before the verb:\n- A date, month, year or clock time given in numbers: add [に](n5-4: N (time) に V).\n- Days of the week ({金|きん}{曜|よう}{日|び}, ...): you can add [に](n5-4: N (time) に V) or leave it out.\n- Time words that count from now, like きのう and あした: no に. These include {先|せん}{週|しゅう} (last week), {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今年|ことし} (this year), ...\nPutting two time words together: the larger unit comes first, then the smaller one.\n- Usually join the two with の: {去|きょ}{年|ねん}の {４月|しがつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}.\n- Years, months and days written in numbers simply follow each other, with no の: {３|さん}{月|がつ}{２５|にじゅうご}{日|にち}.\n- A clock time after あした or {毎|まい}{朝|あさ} (every morning) also follows directly, with no の: あした {６|ろく}{時|じ}に.\nNote on readings:\n- April, July and September are {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ. Four years is {４年|よねん} よねん.\n- The 1st to the 10th, the 14th, the 20th and the 24th have their own readings, as in the vocabulary list. The other days are number + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.'
+            vi: 'Dùng いつ để hỏi một việc xảy ra khi nào. Đặt いつ vào chỗ của từ chỉ thời gian trong câu, và không thêm に sau nó.\n- Hỏi khi nào làm một việc: いつ + động từ.\n- Hỏi ngày của một sự kiện: N は いつですか.\nLưu ý: いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể hơn thì dùng {何|なん}{時|じ} (mấy giờ), {何|なん}{曜|よう}{日|び} (thứ mấy), {何|なん}{月|がつ}{何|なん}{日|にち} (ngày mấy tháng mấy).',
+            en: 'Use いつ to ask when something happens. Put いつ where the time word would go in the sentence, and do not add に after it.\n- To ask when someone does something: いつ + verb.\n- To ask the date of an event: N は いつですか.\nNote: いつ asks "when" in general. To ask for something more exact, use {何|なん}{時|じ} (what time), {何|なん}{曜|よう}{日|び} (what day of the week) or {何|なん}{月|がつ}{何|なん}{日|にち} (what date).'
           },
 
-          examples: [
-            {
-              ja: '{去|きょ}{年|ねん}の{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
-              meaning: {
-                vi: 'Tôi đến Nhật vào tháng 4 năm ngoái.',
-                en: 'I came to Japan in April last year.'
-              }
+          examples: [],
+          answers: {
+            explanation: {
+              vi: 'Trả lời bằng từ chỉ thời gian, đặt đúng vào chỗ của いつ.',
+              en: 'Answer with a time word, put right where いつ was.'
             },
-            {
-              ja: '{先|せん}{週|しゅう}{京|きょう}{都|と}へ{行|い}きました。',
-              meaning: {
-                vi: 'Tuần trước tôi đi Kyoto.',
-                en: 'I went to Kyoto last week.'
+
+            examples: [
+              {
+                ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？',
+                meaning: {
+                  vi: 'Chị đến Nhật khi nào?',
+                  en: 'When did you come to Japan?'
+                },
+
+                dialogueGroup: 'qa-5-5-1',
+                speaker: {
+                  name: '山田',
+                  gender: 'male'
+                }
+              },
+              {
+                ja: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に{来|き}ました。',
+                meaning: {
+                  vi: 'Tôi đến ngày 25 tháng 3.',
+                  en: 'I came on March 25th.'
+                },
+
+                dialogueGroup: 'qa-5-5-1',
+                speaker: {
+                  name: 'マリア',
+                  gender: 'female'
+                }
+              },
+              {
+                ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
+                meaning: {
+                  vi: 'Sinh nhật anh là khi nào?',
+                  en: 'When is your birthday?'
+                },
+
+                dialogueGroup: 'qa-5-5-2',
+                speaker: {
+                  name: 'ユキ',
+                  gender: 'female'
+                }
+              },
+              {
+                ja: '{６|ろく}{月|がつ}{１３|じゅうさん}{日|にち}です。',
+                meaning: {
+                  vi: 'Ngày 13 tháng 6.',
+                  en: "It's June 13th."
+                },
+
+                dialogueGroup: 'qa-5-5-2',
+                speaker: {
+                  name: 'ミラー',
+                  gender: 'male'
+                }
               }
-            },
-            {
-              ja: 'あした{６|ろく}{時|じ}に{起|お}きます。',
-              meaning: {
-                vi: 'Ngày mai tôi dậy lúc 6 giờ.',
-                en: "I'll get up at 6 tomorrow."
-              }
-            }
-          ]
+            ]
+          }
         }
       ]
     },

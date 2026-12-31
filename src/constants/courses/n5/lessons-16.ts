@@ -970,12 +970,12 @@ export const n5Lesson16: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Sau khi ~',
-        en: 'After doing ~'
+        vi: 'Làm xong ~ rồi mới ~',
+        en: 'Finish ~, then ~'
       },
       explanation: {
-        vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2. Mẫu này nhấn mạnh thứ tự hơn [て đơn thuần](n5-16: V1-て、V2-て、V3). Kể chuyện đã qua thì chỉ động từ cuối câu đổi sang 〜ました. V1 luôn ở thể て. から này đi sau thể て, nghĩa là "sau khi". Còn [から](n5-9: 〜から、〜) đứng sau です, ます nghĩa là "vì".\nKhi V1 do một người hay vật khác với người làm V2, người hay vật đó đi với が. Ví dụ: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (xong việc rồi tôi mới chạy bộ).',
-        en: 'V1-てから、V2: finish V1, then do V2. This pattern stresses the order more than [て alone](n5-16: V1-て、V2-て、V3). When you talk about the past, only the last verb changes to 〜ました. V1 is always in the て form. This から comes after the て form and means "after". The [から](n5-9: 〜から、〜) that comes after です or ます means "because".\nWhen V1 is done by a different person or thing from the one doing V2, that person or thing takes が. For example: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (I go jogging once work is over).'
+        vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2, nhấn mạnh thứ tự hơn [て đơn thuần](n5-16: V1-て、V2-て、V3). から này đi sau thể て, nghĩa là "sau khi". [から](n5-9: 〜から、〜) sau です, ます nghĩa là "vì", còn [から](n5-4: N1 から N2 まで) sau nơi chốn, giờ nghĩa là "từ".\nKhi V1 do một người hay vật khác với người làm V2, người hay vật đó đi với が. Ví dụ: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (xong việc rồi tôi mới chạy bộ).',
+        en: 'V1-てから、V2: finish V1, then do V2, stressing the order more than [て alone](n5-16: V1-て、V2-て、V3). This から comes after the て form and means "after". The [から](n5-9: 〜から、〜) after です or ます means "because", and [から](n5-4: N1 から N2 まで) after a place or a time means "from".\nWhen V1 is done by a different person or thing from the one doing V2, that person or thing takes が. For example: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (I go jogging once work is over).'
       },
       examples: [
         {
@@ -1139,8 +1139,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Leaving a place, getting off'
       },
       explanation: {
-        vi: 'Dùng cho việc ra khỏi một nơi hoặc xuống khỏi xe. Với {出|で}ます (ra khỏi) và {降|お}ります (xuống xe), thứ mình rời khỏi (nhà, phòng, tàu, xe buýt) đi với を.\nLưu ý:\n- Ga hay bến mà mình xuống thì đi với で, vì đó là chỗ diễn ra việc xuống xe. Thứ mình rời khỏi là chiếc tàu: {梅|うめ}{田|だ}で {電|でん}{車|しゃ}を {降|お}ります.\n- Chiều ngược lại, lên xe hay vào một nơi, thì dùng に: {電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります.',
-        en: 'Use this for leaving a place or getting off a vehicle. With {出|で}ます (to leave) and {降|お}ります (to get off), the thing you leave (a house, a room, a train, a bus) takes を.\nNotes:\n- The station or stop where you get off takes で, because that is where the getting off happens. What you leave is the train: {梅|うめ}{田|だ}で {電|でん}{車|しゃ}を {降|お}ります.\n- For the opposite direction, getting on or going into a place, use に: {電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります.'
+        vi: 'Dùng cho việc ra khỏi một nơi hoặc xuống khỏi xe. Với {出|で}ます (ra khỏi) và {降|お}ります (xuống xe), thứ mình rời khỏi (nhà, phòng, tàu, xe buýt) đi với を.\nLưu ý:\n- Ga, bến mình xuống đi với で, còn xe mình rời khỏi đi với を: {梅|うめ}{田|だ}で {電|でん}{車|しゃ}を {降|お}ります.\n- Chiều ngược lại, lên xe hay vào một nơi, thì dùng に: {電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります.',
+        en: 'Use this for leaving a place or getting off a vehicle. With {出|で}ます (to leave) and {降|お}ります (to get off), the thing you leave (a house, a room, a train, a bus) takes を.\nNotes:\n- The station or stop where you get off takes で, and the vehicle you leave takes を: {梅|うめ}{田|だ}で {電|でん}{車|しゃ}を {降|お}ります.\n- For the opposite direction, getting on or going into a place, use に: {電|でん}{車|しゃ}に {乗|の}ります, {部屋|へや}に {入|はい}ります.'
       },
       examples: [
         {
@@ -1355,8 +1355,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Asking which one'
       },
       explanation: {
-        vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの phải có danh từ theo sau (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng [どちら](n5-12: N1 と N2 と どちらが / N の ほうが).',
-        en: 'Both ask "which one" when you choose from three or more. どの needs a noun after it (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は. To choose between two things, use [どちら](n5-12: N1 と N2 と どちらが / N の ほうが).'
+        vi: 'どの và どれ đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの luôn có danh từ theo sau, như この (どの バスですか). どれ đứng một mình, như これ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng [どちら](n5-12: N1 と N2 と どちらが / N の ほうが).',
+        en: 'どの and どれ both ask "which one" when you choose from three or more. どの always has a noun after it, like この (どの バスですか). どれ stands alone, like これ (どれですか). As the subject of a question they take が, not は. To choose between two things, use [どちら](n5-12: N1 と N2 と どちらが / N の ほうが).'
       },
       examples: [],
       answers: {

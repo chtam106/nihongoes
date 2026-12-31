@@ -674,8 +674,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'There is, there are'
       },
       explanation: {
-        vi: 'Dùng あります cho đồ vật, cây cối, địa điểm. Dùng います cho người và động vật. Cả hai nghĩa là "có". [あります](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) (có xe hơi, có thời gian) cũng là từ này.\nCâu phủ định hay dùng は: {猫|ねこ}は いません (mèo thì không có). Dùng が cũng đúng, như お{金|かね}が ありません.',
-        en: 'Use あります for things, plants and places. Use います for people and animals. Both mean "there is" or "there are". The [あります](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) of "have a car" or "have time" is the same verb.\nNegative sentences often use は: {猫|ねこ}は いません (there is no cat). が is also correct, as in お{金|かね}が ありません.'
+        vi: 'Dùng あります cho đồ vật, cây cối, địa điểm. Dùng います cho người và động vật. Cả hai nghĩa là "có". Đây cũng là あります trong [N が あります](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) (có xe hơi, có thời gian).\nCâu phủ định hay dùng は: {猫|ねこ}は いません (mèo thì không có). Dùng が cũng đúng, như お{金|かね}が ありません.',
+        en: 'Use あります for things, plants and places. Use います for people and animals. Both mean "there is" or "there are". This is the same あります as in [N が あります](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) (have a car, have time).\nNegative sentences often use は: {猫|ねこ}は いません (there is no cat). が is also correct, as in お{金|かね}が ありません.'
       },
       examples: [
         {
@@ -919,8 +919,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'Where something is'
       },
       explanation: {
-        vi: 'Khi đã biết đang nói về vật nào, người nào thì đặt は sau vật hoặc người đó, rồi nói nơi chốn kèm に. [Nơi chốn に N が](n5-10: Place に N が あります / います) cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.',
-        en: 'When it is already clear which thing or person you mean, mark it with は and give the place with に. [Place に N が](n5-10: Place に N が あります / います) tells you what is there, while "N は place に" tells you where N is.'
+        vi: 'Khi đã biết đang nói về vật nào, người nào thì đặt は sau vật hoặc người đó, rồi nói nơi chốn kèm に. [Nơi chốn に N が](n5-10: Place に N が あります / います) cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.\nLưu ý: "N は nơi chốn です" cùng nghĩa với "N は nơi chốn に あります / います". Trước です không có に: {千|ち}{葉|ば}{県|けん}です, không nói {千|ち}{葉|ば}{県|けん}に です.',
+        en: 'When it is already clear which thing or person you mean, mark it with は and give the place with に. [Place に N が](n5-10: Place に N が あります / います) tells you what is there, while "N は place に" tells you where N is.\nNote: "N は place です" means the same as "N は place に あります / います". Do not put に before です: say {千|ち}{葉|ば}{県|けん}です, not {千|ち}{葉|ば}{県|けん}に です.'
       },
       examples: [
         {
@@ -940,8 +940,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng [〜は どこですか](n5-3: N は どこ / どちら ですか). Khi nói vị trí, "N は nơi chốn です" và "N は nơi chốn に あります / います" cùng một nghĩa, dùng câu nào cũng được. Trước です không có に: {千|ち}{葉|ば}{県|けん}です, không nói {千|ち}{葉|ば}{県|けん}に です.',
-          en: 'Ask where something is with どこに ありますか / いますか. You can also ask with [〜は どこですか](n5-3: N は どこ / どちら ですか). To say where something is, "N は place です" and "N は place に あります / います" mean the same, so you can use either one. Do not put に before です: say {千|ち}{葉|ば}{県|けん}です, not {千|ち}{葉|ば}{県|けん}に です.'
+          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng [〜は どこですか](n5-3: N は どこ / どちら ですか).',
+          en: 'Ask where something is with どこに ありますか / いますか. You can also ask with [〜は どこですか](n5-3: N は どこ / どちら ですか).'
         },
         examples: [
           {
@@ -1162,8 +1162,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Dùng khi có người hỏi mình về một thứ: mình nhắc lại tên thứ đó rồi thêm ですか trước khi trả lời, để chắc là mình nghe đúng, giống "... à?". Đọc xuống giọng ở ですか rồi nói tiếp luôn câu trả lời, không chờ người kia đáp.\nLưu ý: còn một mẫu [N ですか](n5-6: N ですか) khác, như {京|きょう}{都|と}ですか. Hai mẫu đọc giống nhau. Ở mẫu đó, mình nhắc lại một điều mới nghe người kia kể. Ở đây, mình nhắc lại thứ người kia vừa hỏi, rồi mới trả lời.',
-        en: 'Use this when someone asks you about something: repeat its name and add ですか before you answer, to make sure you heard right, the way English echoes "The bank?". Your voice goes down on ですか, and you go straight on to your answer without waiting for a reply.\nNote: there is another [N ですか](n5-6: N ですか) pattern, as in {京|きょう}{都|と}ですか. The two sound the same. In that one, you repeat something new the other person has just told you. Here, you repeat what the other person has just asked about, then answer.'
+        vi: 'Dùng khi có người hỏi mình về một thứ: mình nhắc lại tên thứ đó rồi thêm ですか trước khi trả lời, để chắc là mình nghe đúng, giống "... à?". Đọc xuống giọng ở ですか rồi nói tiếp luôn câu trả lời, không chờ người kia đáp.\nLưu ý: [N ですか](n5-6: N ですか) nhắc lại điều mới nghe người kia kể, còn ở đây mình nhắc lại thứ người kia vừa hỏi rồi trả lời luôn.',
+        en: 'Use this when someone asks you about something: repeat its name and add ですか before you answer, to make sure you heard right, the way English echoes "The bank?". Your voice goes down on ですか, and you go straight on to your answer without waiting for a reply.\nNote: unlike [N ですか](n5-6: N ですか), which repeats something new you have just been told, here you repeat what the other person has just asked about and answer right away.'
       },
       examples: [],
       answers: {

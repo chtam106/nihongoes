@@ -941,8 +941,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Adverbs of degree and quantity'
       },
       explanation: {
-        vi: 'Sáu từ này cho biết mức độ hoặc số lượng. Chúng đứng trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ.\n- よく: "rõ" (よく わかります) hoặc "hay, thường" (よく {行|い}きます). Dùng được cả trong câu phủ định: よく わかりません (không hiểu rõ).\n- だいたい: "đại khái". Dùng trong câu khẳng định.\n- たくさん: "nhiều", chỉ số lượng.\n- {少|すこ}し: "một chút, một ít, hơi". Dùng trong câu khẳng định.\n- あまり: "không ... lắm". Chỉ đi với dạng phủ định của động từ và tính từ.\n- {全|ぜん}{然|ぜん}: "không ... chút nào". Chỉ đi với dạng phủ định của động từ và tính từ.\nLưu ý:\n- {少|すこ}し, あまり, {全|ぜん}{然|ぜん} nói được cả mức độ ({少|すこ}し わかります) và số lượng ({少|すこ}し あります).\n- Trong câu phủ định, よく mang nghĩa "rõ, kỹ", không mang nghĩa "hay, thường". Muốn nói không hay làm gì thì dùng あまり: あまり {行|い}きません.',
-        en: 'These six words show degree or amount. They come before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also come before an adjective.\n- よく: "well" (よく わかります) or "often" (よく {行|い}きます). It also works in negative sentences: よく わかりません (do not understand well).\n- だいたい: "mostly, roughly". Used in affirmative sentences.\n- たくさん: "a lot", for amounts.\n- {少|すこ}し: "a little, a bit". Used in affirmative sentences.\n- あまり: "not very, not much". Only with the negative form of verbs and adjectives.\n- {全|ぜん}{然|ぜん}: "not at all". Only with the negative form of verbs and adjectives.\nNote:\n- {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can show both degree ({少|すこ}し わかります) and amount ({少|すこ}し あります).\n- In a negative sentence, よく means "well, carefully", not "often". To say you do not do something often, use あまり: あまり {行|い}きません.'
+        vi: 'Sáu từ này cho biết mức độ hoặc số lượng. Chúng đứng trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ.\n- よく: "rõ" (よく わかります) hoặc "hay, thường" (よく {行|い}きます). Trong câu phủ định chỉ còn nghĩa "rõ" (よく わかりません: không hiểu rõ). Muốn nói không hay làm gì thì dùng あまり (あまり {行|い}きません).\n- だいたい: "đại khái". Dùng trong câu khẳng định.\n- たくさん: "nhiều", chỉ số lượng.\n- {少|すこ}し: "một chút, một ít, hơi". Dùng trong câu khẳng định.\n- あまり: "không ... lắm". Chỉ đi với dạng phủ định của động từ và tính từ.\n- {全|ぜん}{然|ぜん}: "không ... chút nào". Chỉ đi với dạng phủ định của động từ và tính từ.\nLưu ý: {少|すこ}し, あまり, {全|ぜん}{然|ぜん} nói được cả mức độ ({少|すこ}し わかります) và số lượng ({少|すこ}し あります).',
+        en: 'These six words show degree or amount. They come before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also come before an adjective.\n- よく: "well" (よく わかります) or "often" (よく {行|い}きます). In a negative sentence it can only mean "well" (よく わかりません: do not understand well). To say you do not do something often, use あまり (あまり {行|い}きません).\n- だいたい: "mostly, roughly". Used in affirmative sentences.\n- たくさん: "a lot", for amounts.\n- {少|すこ}し: "a little, a bit". Used in affirmative sentences.\n- あまり: "not very, not much". Only with the negative form of verbs and adjectives.\n- {全|ぜん}{然|ぜん}: "not at all". Only with the negative form of verbs and adjectives.\nNote: {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can show both degree ({少|すこ}し わかります) and amount ({少|すこ}し あります).'
       },
 
       examples: [
@@ -1159,8 +1159,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Asking why'
       },
       explanation: {
-        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì 〜ませんか chỉ để hỏi "tại sao không ...?", không phải [lời mời](n5-6: V ませんか).',
-        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, 〜ませんか only asks for the reason someone does not do something. It is not an [invitation](n5-6: V ませんか).'
+        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. どうして + 〜ませんか nghĩa là "sao (bạn) không ...?", không phải [lời mời](n5-6: V ませんか).',
+        en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. どうして + 〜ませんか asks why someone does not do something. It is not an [invitation](n5-6: V ませんか).'
       },
       examples: [],
       answers: {
