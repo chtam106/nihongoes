@@ -24,6 +24,25 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
+      pattern: '{４人|よにん} / {１回|いっかい} / {３日|みっか}',
+      items: [
+        {
+          prompt: {
+            vi: 'Tôi đã đi Nhật 1 lần.',
+            en: 'I went to Japan one time.'
+          },
+          ja: '{日|に}{本|ほん}へ{１回|いっかい}{行|い}きました。'
+        },
+        {
+          prompt: {
+            vi: 'Tôi đã nghỉ 3 ngày.',
+            en: 'I took three days off.'
+          },
+          ja: '{３日|みっか}{休|やす}みました。'
+        }
+      ]
+    },
+    {
       pattern: 'いくつ / {何|なん} + Counter',
 
       items: [

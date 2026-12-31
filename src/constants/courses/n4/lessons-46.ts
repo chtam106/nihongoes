@@ -392,7 +392,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
   ],
   grammar: [
     {
-      pattern: 'V-る / V-ている / V-た ＋ ところです',
+      pattern: 'V-dict / V-ている / V-た ＋ ところです',
       flashcardSentences: [
         {
           ja: '{今|いま}ご{飯|はん}を{食|た}べているところです。',
@@ -572,8 +572,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         en: 'Just did'
       },
       explanation: {
-        vi: 'Việc xảy ra chưa lâu theo cảm nhận của người nói. Thời gian thật dài hay ngắn không quan trọng: việc từ tháng trước hay năm ngoái vẫn dùng được, miễn là người nói thấy còn mới.\nKhác với [V-た ところです](n4-46: V-る / V-ている / V-た ＋ ところです): mẫu đó chỉ dùng khi việc vừa xong đúng lúc này.\nばかり nối với phần sau giống danh từ: ばかりなので (mới ... nên), ばかりなのに (mới ... vậy mà).',
-        en: "Something happened not long ago in the speaker's mind. How much time has really passed does not matter: it can be last month or even last year, as long as it still feels recent to the speaker.\nThis differs from [V-た ところです](n4-46: V-る / V-ている / V-た ＋ ところです), which is only for something finished at this very moment.\nばかり connects to what follows like a noun: ばかりなので (only just ..., so), ばかりなのに (only just ..., and yet)."
+        vi: 'Việc xảy ra chưa lâu theo cảm nhận của người nói. Thời gian thật dài hay ngắn không quan trọng: việc từ tháng trước hay năm ngoái vẫn dùng được, miễn là người nói thấy còn mới.\nKhác với [V-た ところです](n4-46: V-dict / V-ている / V-た ＋ ところです): mẫu đó chỉ dùng khi việc vừa xong đúng lúc này.\nばかり nối với phần sau giống danh từ: ばかりなので (mới ... nên), ばかりなのに (mới ... vậy mà).',
+        en: "Something happened not long ago in the speaker's mind. How much time has really passed does not matter: it can be last month or even last year, as long as it still feels recent to the speaker.\nThis differs from [V-た ところです](n4-46: V-dict / V-ている / V-た ＋ ところです), which is only for something finished at this very moment.\nばかり connects to what follows like a noun: ばかりなので (only just ..., so), ばかりなのに (only just ..., and yet)."
       },
       examples: [
         {
@@ -655,8 +655,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
         en: 'Should be (with good reason)'
       },
       explanation: {
-        vi: 'Người nói tin chắc một điều vì có căn cứ (đã nghe báo trước, đã xem lịch, ...): "chắc chắn là". Khác với [でしょう](n4-32: Plain form ＋ でしょう) chỉ là phỏng đoán, はずです phải có lý do rõ ràng.\n- Động từ: thể thường ({来|く}る はずです, {飲|の}まない はずです).\n- Tính từ い: giữ nguyên ({忙|いそが}しい はずです).\n- Tính từ な: giữ な ({上手|じょうず}な はずです).\n- Danh từ: thêm の ({留|る}{守|す}の はずです).\n- Tính từ な và danh từ ở dạng phủ định hoặc quá khứ: thể thường ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nKhông dùng はずです cho việc mình tự quyết định. "Ngày mai tôi chắc chắn sẽ đi" là あした {必|かなら}ず {行|い}きます, không nói {行|い}く はずです.\nはずでした, はずだったんですが: đáng lẽ là vậy, nhưng thực tế lại khác.\nMuốn nói "không thể nào có chuyện đó" thì dùng はずが ありません.',
-        en: 'The speaker is sure of something because there is a reason (they were told in advance, they checked the schedule, ...): "should be". Unlike [でしょう](n4-32: Plain form ＋ でしょう), which is only a guess, はずです needs a clear reason.\n- Verbs: plain form ({来|く}る はずです, {飲|の}まない はずです).\n- い-adjectives: no change ({忙|いそが}しい はずです).\n- な-adjectives: keep な ({上手|じょうず}な はずです).\n- Nouns: add の ({留|る}{守|す}の はずです).\n- な-adjectives and nouns in the negative or the past: plain form ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nDo not use はずです for something you decide yourself. "I will definitely go tomorrow" is あした {必|かなら}ず {行|い}きます, not {行|い}く はずです.\nはずでした, はずだったんですが: it was supposed to be so, but things turned out differently.\nTo say "there is no way that ~", use はずが ありません.'
+        vi: 'Người nói tin chắc một điều vì có căn cứ (đã nghe báo trước, đã xem lịch, ...): "chắc chắn là". Khác với [でしょう](n4-32: Plain form ＋ でしょう) chỉ là phỏng đoán, はずです phải có lý do rõ ràng.\n- Động từ: thể thường ({来|く}る はずです, {飲|の}まない はずです).\n- Tính từ い: giữ nguyên ({忙|いそが}しい はずです).\n- Tính từ な: giữ な ({上手|じょうず}な はずです).\n- Danh từ: thêm の ({留|る}{守|す}の はずです).\n- Tính từ な và danh từ ở dạng phủ định hoặc quá khứ: thể thường ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nKhông dùng はずです cho việc mình tự quyết định. "Ngày mai tôi chắc chắn sẽ đi" là あした {必|かなら}ず {行|い}きます, không nói {行|い}く はずです.\nDạng quá khứ はずでした, はずだったんですが: đáng lẽ là vậy, nhưng thực tế lại khác.\nMuốn nói "không thể nào có chuyện đó" thì dùng はずが ありません.',
+        en: 'The speaker is sure of something because there is a reason (they were told in advance, they checked the schedule, ...): "should be". Unlike [でしょう](n4-32: Plain form ＋ でしょう), which is only a guess, はずです needs a clear reason.\n- Verbs: plain form ({来|く}る はずです, {飲|の}まない はずです).\n- い-adjectives: no change ({忙|いそが}しい はずです).\n- な-adjectives: keep な ({上手|じょうず}な はずです).\n- Nouns: add の ({留|る}{守|す}の はずです).\n- な-adjectives and nouns in the negative or the past: plain form ({上手|じょうず}じゃない はずです, {留|る}{守|す}だった はずです).\nDo not use はずです for something you decide yourself. "I will definitely go tomorrow" is あした {必|かなら}ず {行|い}きます, not {行|い}く はずです.\nThe past form はずでした, はずだったんですが: it was supposed to be so, but things turned out differently.\nTo say "there is no way that ~", use はずが ありません.'
       },
       examples: [
         {

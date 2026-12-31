@@ -833,8 +833,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         en: 'Before, ago'
       },
       explanation: {
-        vi: 'Dùng khi nói làm việc này trước một việc khác, giống "trước khi". A {前|まえ}に、B: B làm trước, A làm sau. Chuyện đã qua hay chưa thì nhìn động từ cuối câu.\nPhần đứng trước {前|まえ}に:\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua.\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" ({１|いち}{時|じ}{間|かん} {前|まえ}に).',
-        en: 'Use this to say that you do one thing before another, like "before". A {前|まえ}に、B: B happens first, and A happens after it. To tell whether it has already happened, look at the verb at the end of the sentence.\nWhat comes before {前|まえ}に:\n- Verb: the dictionary form, even when you talk about the past.\n- Noun for an activity or event: add の ({食|しょく}{事|じ}の {前|まえ}に).\n- Length of time: no の, and it means "ago" ({１|いち}{時|じ}{間|かん} {前|まえ}に).'
+        vi: 'A {前|まえ}に、B: làm B trước khi A, tức là B xảy ra trước. Chuyện đã qua hay chưa thì nhìn động từ cuối câu.\nPhần đứng trước {前|まえ}に:\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua.\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" ({１|いち}{時|じ}{間|かん} {前|まえ}に).',
+        en: 'A {前|まえ}に、B: before A, B. In other words, B happens before A. To tell whether it has already happened, look at the verb at the end of the sentence.\nWhat comes before {前|まえ}に:\n- Verb: the dictionary form, even when you talk about the past.\n- Noun for an activity or event: add の ({食|しょく}{事|じ}の {前|まえ}に).\n- Length of time: no の, and it means "ago" ({１|いち}{時|じ}{間|かん} {前|まえ}に).'
       },
 
       examples: [
@@ -916,8 +916,8 @@ export const n5Lesson18: Lesson<Bilingual> = {
         en: "Just can't ~"
       },
       explanation: {
-        vi: 'Dùng khi một việc khó làm được, hoặc chờ mãi mà không xảy ra. Ở cả hai nghĩa này, なかなか đi với động từ phủ định. Đi với câu khẳng định thì なかなか lại nghĩa là "khá" (なかなか おいしいです).\nLưu ý: {日|に}{本|ほん}では trong câu ví dụ không thuộc mẫu なかなか. Đó là {日|に}{本|ほん}で thêm は để lấy nơi chốn làm chủ đề của câu.',
-        en: 'Use this when something is hard to do, or when you wait and wait and it does not happen. In both meanings, なかなか goes with a negative verb. In an affirmative sentence, なかなか means "quite" instead (なかなか おいしいです).\nNote: {日|に}{本|ほん}では in the example is not part of the なかなか pattern. It is {日|に}{本|ほん}で plus は, which makes the place the topic of the sentence.'
+        vi: 'Dùng khi một việc khó làm được, hoặc chờ mãi mà không xảy ra. Ở cả hai nghĩa này, なかなか đi với động từ phủ định. Đi với câu khẳng định thì なかなか lại nghĩa là "khá" (なかなか おいしいです).',
+        en: 'Use this when something is hard to do, or when you wait and wait and it does not happen. In both meanings, なかなか goes with a negative verb. In an affirmative sentence, なかなか means "quite" instead (なかなか おいしいです).'
       },
       examples: [
         {

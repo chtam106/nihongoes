@@ -10,8 +10,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
     en: 'The company president will be here soon'
   },
   focus: {
-    vi: 'Kính trọng hành động của người khác bằng V-られます, お〜になります, động từ kính ngữ riêng, お／ご〜ください và tiền tố お／ご, dùng kính ngữ ở thể thường, và nói lịch sự hơn với 〜まして, 〜ますので.',
-    en: 'Show respect for what other people do with V-られます, お〜になります, verbs with their own respectful form, お／ご〜ください and the prefixes お／ご, use respectful verbs in the plain form, and speak more politely with 〜まして and 〜ますので.'
+    vi: 'Tỏ kính trọng việc người khác làm bằng V-られます, お〜になります, động từ kính ngữ riêng và お／ご〜ください, và nói lịch sự hơn với 〜まして, 〜ますので.',
+    en: 'Show respect for what other people do with V-られます, お〜になります, verbs with their own respectful form and お／ご〜ください, and speak more politely with 〜まして and 〜ますので.'
   },
   vocab: [
     {
@@ -407,8 +407,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Passive form as respectful language'
       },
       explanation: {
-        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình hay của người nhà mình. [Khiêm nhường ngữ](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) sẽ học ở bài sau.\nCách thứ nhất là dùng động từ giống hệt thể bị động, rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\n[Xem cách chia thể bị động ở đây](/guides/verb-forms#passive).\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
-        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you or your own family do. [Humble language](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) comes later.\nThe first way is a verb form that looks exactly like the passive form and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\n[See how to make the passive form here](/guides/verb-forms#passive).\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
+        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình hay của người nhà mình. [Khiêm nhường ngữ](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) sẽ học ở bài sau.\nDùng dạng động từ giống hệt thể bị động, rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\n[Xem cách chia thể bị động ở đây](/guides/verb-forms#passive).\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
+        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you or your own family do. [Humble language](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) comes later.\nUse a verb form that looks exactly like the passive form and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\n[See how to make the passive form here](/guides/verb-forms#passive).\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
       },
 
       examples: [
@@ -508,8 +508,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'More respectful than V-られます'
       },
       explanation: {
-        vi: 'Dùng khi nói về việc làm của người mình kính trọng (cấp trên, thầy cô, khách). Nghĩa của động từ không đổi. Cách nói này kính trọng hơn V-られます.\nCách ghép: bỏ ます, thêm お ở trước và になります ở sau ({帰|かえ}ります → お{帰|かえ}りになります).\nLưu ý: không dùng mẫu này với:\n- Động từ chỉ có một chữ kana trước ます: みます, ねます, ...\n- Động từ nhóm III: します → なさいます, {来|き}ます → いらっしゃいます.\n- Động từ có [dạng kính ngữ riêng](n4-49: Special honorific verbs), như {行|い}きます → いらっしゃいます.',
-        en: 'Use it when you talk about what someone you respect (a boss, a teacher, a customer) does. The meaning of the verb does not change. This is more respectful than V-られます.\nHow to make it: drop ます, then add お before and になります after ({帰|かえ}ります → お{帰|かえ}りになります).\nNote: do not use this pattern with:\n- Verbs with only one kana before ます: みます, ねます, ...\n- Group 3 verbs: します → なさいます, {来|き}ます → いらっしゃいます.\n- Verbs that have [their own respectful form](n4-49: Special honorific verbs), such as {行|い}きます → いらっしゃいます.'
+        vi: 'Dùng khi nói về việc làm của người mình kính trọng (cấp trên, thầy cô, khách). Nghĩa của động từ không đổi. Cách nói này kính trọng hơn V-られます.\nCách ghép: bỏ ます, thêm お ở trước và になります ở sau ({帰|かえ}ります → お{帰|かえ}りになります).\nLưu ý: không dùng mẫu này với động từ chỉ có một chữ kana trước ます (みます, ねます, ...). Động từ nhóm III và động từ có [dạng kính ngữ riêng](n4-49: Special honorific verbs) thì dùng từ riêng: します → なさいます, {来|き}ます, {行|い}きます → いらっしゃいます.',
+        en: 'Use it when you talk about what someone you respect (a boss, a teacher, a customer) does. The meaning of the verb does not change. This is more respectful than V-られます.\nHow to make it: drop ます, then add お before and になります after ({帰|かえ}ります → お{帰|かえ}りになります).\nNote: do not use this pattern with verbs that have only one kana before ます (みます, ねます, ...). Group 3 verbs and verbs that have [their own respectful form](n4-49: Special honorific verbs) use that word instead: します → なさいます, {来|き}ます and {行|い}きます → いらっしゃいます.'
       },
 
       examples: [
@@ -1024,8 +1024,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'A more polite V-て'
       },
       explanation: {
-        vi: 'Muốn nói lịch sự hơn thì đổi V-て ở giữa câu thành V-まして: bỏ ます rồi thêm まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nNghĩa vẫn như V-て, hay gặp nhất khi [nêu nguyên nhân](n4-39: V-て / V-なくて / い-adj くて / な-adj で / N で) để giải thích hoặc xin lỗi.\nChữ て nằm trong một mẫu khác thì không đổi:\nSai: {待|ま}ちましてください\nĐúng: {待|ま}ってください',
-        en: 'To be more polite, change V-て in the middle of a sentence to V-まして: drop ます and add まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nThe meaning is the same as V-て. It is most common when you [give a cause](n4-39: V-て / V-なくて / い-adj くて / な-adj で / N で) to explain something or apologize.\nA て that is part of another pattern does not change:\nWrong: {待|ま}ちましてください\nRight: {待|ま}ってください'
+        vi: 'Muốn nói lịch sự hơn thì đổi V-て ở giữa câu thành V-まして: bỏ ます rồi thêm まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nNghĩa vẫn như V-て, hay gặp nhất khi [nêu nguyên nhân](n4-39: V-て / V-なくて / い-adj くて / な-adj で / N で) để giải thích hoặc xin lỗi.\nChỉ đổi て dùng để nối câu. て nằm trong mẫu khác (như 〜て ください) thì giữ nguyên, không đổi thành まして:\nSai: {待|ま}ちましてください\nĐúng: {待|ま}ってください',
+        en: 'To be more polite, change V-て in the middle of a sentence to V-まして: drop ます and add まして ({出|だ}します → {出|だ}しまして, {込|こ}んでいます → {込|こ}んでいまして).\nThe meaning is the same as V-て. It is most common when you [give a cause](n4-39: V-て / V-なくて / い-adj くて / な-adj で / N で) to explain something or apologize.\nOnly a て that joins two clauses changes. A て that is part of another pattern (such as 〜て ください) stays as it is and does not become まして:\nWrong: {待|ま}ちましてください\nRight: {待|ま}ってください'
       },
       examples: [
         {

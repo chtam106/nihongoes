@@ -10,8 +10,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
     en: 'The more you practice, the better you get'
   },
   focus: {
-    vi: 'Diễn tả điều kiện với thể ば, tiếp lời về một chủ đề với N なら, hỏi lịch sự "có ... không ạ?" với 〜は ありませんか, hỏi nên làm gì với từ để hỏi + V-ば いいですか, và nói "càng... càng..." với 〜ば 〜ほど.',
-    en: 'State conditions with the ば form, pick up a topic with N なら, ask politely whether there is something with 〜は ありませんか, ask what to do with question word + V-ば いいですか, and say "the more..., the more..." with 〜ば 〜ほど.'
+    vi: 'Nói "nếu" với thể ば, tiếp lời với N なら, hỏi lịch sự "có ... không ạ?", xin lời khuyên và nói "càng ... càng ...".',
+    en: 'Say "if" with the ば form, pick up a topic with N なら, ask politely "is there ...?", ask for advice, and say "the more ..., the more ...".'
   },
   vocab: [
     {
@@ -536,8 +536,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
             en: 'Replying: "in that case, ..."'
           },
           explanation: {
-            vi: 'Dùng khi đáp lại điều người kia vừa nói hoặc tình huống trước mắt: lấy điều đó làm điều kiện rồi nêu ý kiến hay lời khuyên của mình, giống "nếu vậy thì ...".\nCách ghép giống [V-ば](n4-35: V-ば):\n- Động từ và tính từ い: dùng thể ば, như ボールペンが なければ.\n- Tính từ な và danh từ: dùng なら, như {無|む}{理|り}なら ({無|む}{理|り}: quá sức, là tính từ な).\nLưu ý: khi B là lời nhờ, A thường là một tình trạng (ない, わかりません, {無|む}{理|り}, ...). Khi nào được dùng ば thì xem [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).',
-            en: 'Use this to reply to what the other person just said, or to the situation in front of you: you take that as the condition and give your opinion or advice, like "in that case, ...".\nIt is formed as in [V-ば](n4-35: V-ば):\n- Verbs and い-adjectives: the ば form, like ボールペンが なければ.\n- な-adjectives and nouns: なら, like {無|む}{理|り}なら ({無|む}{理|り}: too much, impossible, a な-adjective).\nNote: when B is a request, A is usually a state (ない, わかりません, {無|む}{理|り}, ...). For when ば can be used, see [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).'
+            vi: 'Dùng khi đáp lại điều người kia vừa nói hoặc tình huống trước mắt: lấy điều đó làm điều kiện rồi nêu ý kiến hay lời khuyên của mình, giống "nếu vậy thì ...".\nCách ghép giống [V-ば](n4-35: V-ば): động từ, tính từ い dùng thể ば (ボールペンが なければ), còn tính từ な, danh từ dùng なら ({無|む}{理|り}なら).\nLưu ý: khi B là lời nhờ, A thường là một tình trạng (ない, わかりません, {無|む}{理|り}, ...). Khi nào được dùng ば thì xem [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).',
+            en: 'Use this to reply to what the other person just said, or to the situation in front of you: you take that as the condition and give your opinion or advice, like "in that case, ...".\nIt is formed as in [V-ば](n4-35: V-ば): verbs and い-adjectives take the ば form (ボールペンが なければ), while な-adjectives and nouns take なら ({無|む}{理|り}なら).\nNote: when B is a request, A is usually a state (ない, わかりません, {無|む}{理|り}, ...). For when ば can be used, see [〜ば / 〜と / 〜たら](n4-35: 〜ば / 〜と / 〜たら).'
           },
           examples: [
             {
@@ -566,10 +566,6 @@ export const n4Lesson35: Lesson<Bilingual> = {
             }
           ],
           answers: {
-            explanation: {
-              vi: 'Thầy cô không đáp có hay không, mà đoán học trò lo không nộp kịp, lấy điều đó làm điều kiện ({無|む}{理|り}なら: nếu không kịp) rồi khuyên.',
-              en: 'The teacher does not answer yes or no, but guesses the student is worried about not finishing in time, takes that as the condition ({無|む}{理|り}なら: if you cannot manage that) and gives advice.'
-            },
             examples: [
               {
                 ja: 'あしたまでにレポートを{出|だ}さなければなりませんか？',
@@ -614,8 +610,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
             en: 'Choosing 〜ば, 〜と or 〜たら'
           },
           explanation: {
-            vi: 'Tiếng Nhật có ba mẫu cho "nếu A thì B": 〜ば, [〜と](n5-23: V (dictionary form) ＋ と) và [〜たら](n5-25: V-たら). Nhiều câu dùng mẫu nào cũng được.\nKhông dùng ば khi có đủ hai điều: vế sau là lời nhờ, mệnh lệnh, ý định hay mong muốn (〜て ください, 〜たいです, ...), và cả hai vế do cùng một người làm.\nVế sau ở dạng 〜ます là ý định khi đó là việc người nói định làm ({私|わたし}も {行|い}きます). Việc tự xảy ra ({窓|まど}が {開|あ}きます, {雨|あめ}が {降|ふ}ります) hay việc của người khác ({田|た}{中|なか}さんが {来|き}ます) thì chỉ là kể việc.\nKhi có đủ hai điều thì dùng たら:\n- Lời nhờ: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください (nếu đến Tokyo thì hãy liên lạc với tôi). Người đến Tokyo và người liên lạc đều là người nghe, nên không nói {東|とう}{京|きょう}へ {来|く}れば.\n- Ý định, mong muốn: {日|に}{本|ほん}へ {行|い}ったら、{富|ふ}{士|じ}{山|さん}に {登|のぼ}りたいです (nếu đi Nhật thì tôi muốn leo núi Phú Sĩ). Người đi Nhật và người muốn leo núi đều là tôi, nên không nói {日|に}{本|ほん}へ {行|い}けば.\nCác trường hợp sau thì dùng ば được:\n- Vế sau chỉ kể một việc sẽ xảy ra, không phải lời nhờ hay ý định: ボタンを {押|お}せば、{窓|まど}が {開|あ}きます (nhấn nút thì cửa sổ mở).\n- Hai vế do hai người khác nhau làm: {彼|かれ}が {行|い}けば、{私|わたし}も {行|い}きます (anh ấy đi thì tôi cũng đi). Anh ấy đi, còn tôi là người có ý định.\n- Vế trước là một tình trạng, không phải việc ai làm: あります, います, わかります, [thể khả năng](n4-27: V-potential), tính từ い (〜ければ), tính từ な và danh từ (〜なら, dạng điều kiện ば của hai loại từ này): あした {都|つ}{合|ごう}が よければ、{来|き}て ください (ngày mai nếu tiện thì anh/chị đến nhé).\n- Vế trước ở thể ない: "không dùng", "không đi" là không làm gì cả, nên cũng tính như một tình trạng: {使|つか}わなければ、{返|かえ}して ください (nếu không dùng thì hãy trả lại).\nBa mẫu khác nhau như sau:\n- 〜と: hễ A thì lần nào cũng B, như máy móc, đường đi, việc tự nhiên. Vế sau không thể là ý định hay lời nhờ.\n- 〜ば: nhấn vào điều kiện, cần có A thì mới có B. Hay dùng khi hỏi hay chỉ cách làm: どうすれば いいですか (tôi nên làm thế nào?). Câu ボタンを {押|お}せば ở trên dùng と cũng được.\n- 〜たら: dùng rộng nhất, vế sau là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện hơn là khi viết.\nKhông chắc thì cứ dùng たら.',
-            en: 'Japanese has three patterns for "if A, then B": 〜ば, [〜と](n5-23: V (dictionary form) ＋ と) and [〜たら](n5-25: V-たら). Many sentences can use any of them.\nDo not use ば when both of these are true: the second part is a request, an order, an intention or a wish (〜て ください, 〜たいです, ...), and the same person does both parts.\nA second part in the 〜ます form is an intention when it is something the speaker plans to do ({私|わたし}も {行|い}きます). Something that happens by itself ({窓|まど}が {開|あ}きます, {雨|あめ}が {降|ふ}ります) or something another person does ({田|た}{中|なか}さんが {来|き}ます) is just a statement.\nWhen both are true, use たら:\n- A request: {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください (if you come to Tokyo, please contact me). The person who comes to Tokyo and the person who makes contact are both the listener, so do not say {東|とう}{京|きょう}へ {来|く}れば.\n- An intention or a wish: {日|に}{本|ほん}へ {行|い}ったら、{富|ふ}{士|じ}{山|さん}に {登|のぼ}りたいです (if I go to Japan, I want to climb Mt. Fuji). The person who goes to Japan and the person who wants to climb are both me, so do not say {日|に}{本|ほん}へ {行|い}けば.\nIn these cases ば is fine:\n- The second part only tells what will happen, not a request or an intention: ボタンを {押|お}せば、{窓|まど}が {開|あ}きます (if you press the button, the window opens).\n- Two different people do the two parts: {彼|かれ}が {行|い}けば、{私|わたし}も {行|い}きます (if he goes, I\'ll go too). He is the one who goes, and I am the one with the intention.\n- The first part is a state, not something someone does: あります, います, わかります, [the potential form](n4-27: V-potential), い-adjectives (〜ければ), な-adjectives and nouns (〜なら, the ば conditional of these two): あした {都|つ}{合|ごう}が よければ、{来|き}て ください (please come tomorrow if it\'s convenient for you).\n- The first part is in the ない form: "not using" or "not going" means doing nothing, so it also counts as a state: {使|つか}わなければ、{返|かえ}して ください (if you\'re not using it, please give it back).\nHow the three differ:\n- 〜と: whenever A happens, B always follows, as with machines, directions or nature. The second part cannot be an intention or a request.\n- 〜ば: stresses the condition: B needs A. Common when asking or explaining how to do something: どうすれば いいですか (what should I do?). The ボタンを {押|お}せば sentence above also works with と.\n- 〜たら: the widest use. The second part can be an intention or a request. It is more common in conversation than in writing.\nIf you are not sure, use たら.'
+            vi: 'Ba mẫu 〜ば, [〜と](n5-23: V (dictionary form) ＋ と), [〜たら](n5-25: V-たら) đều nói "nếu A thì B", nhiều câu dùng mẫu nào cũng được. Không chắc thì dùng たら.\n- 〜と: hễ A thì lần nào cũng B (máy móc, đường đi, việc tự nhiên). Vế sau không thể là ý định hay lời nhờ.\n- 〜ば: nhấn vào điều kiện, cần có A thì mới có B. Hay dùng khi hỏi, chỉ cách làm (どうすれば いいですか: tôi nên làm thế nào?).\n- 〜たら: dùng rộng nhất, vế sau là ý định hay lời nhờ đều được. Hay dùng khi nói chuyện.\nKhông dùng ば khi có đủ ba điều: vế sau là lời nhờ, ý định hay mong muốn, cả hai vế do cùng một người làm, và vế trước là một hành động. Ví dụ: nói {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください (nếu đến Tokyo thì hãy liên lạc với tôi), không nói {東|とう}{京|きょう}へ {来|く}れば. Hai vế do hai người khác nhau làm thì vẫn dùng ば được: {彼|かれ}が {行|い}けば、{私|わたし}も {行|い}きます (anh ấy đi thì tôi cũng đi).\nVế trước là một tình trạng (あります, わかります, [thể khả năng](n4-27: V-potential), tính từ, danh từ, thể ない) thì vẫn dùng ば. Ví dụ: あした {都|つ}{合|ごう}が よければ、{来|き}て ください (ngày mai nếu tiện thì anh/chị đến nhé).',
+            en: '〜ば, [〜と](n5-23: V (dictionary form) ＋ と) and [〜たら](n5-25: V-たら) all say "if A, then B", and many sentences can use any of them. If you are not sure, use たら.\n- 〜と: whenever A happens, B always follows (machines, directions, nature). The second part cannot be an intention or a request.\n- 〜ば: stresses the condition: B needs A. Common when asking or explaining how to do something (どうすれば いいですか: what should I do?).\n- 〜たら: the widest use. The second part can be an intention or a request. Common in conversation.\nDo not use ば when all three are true: the second part is a request, an intention or a wish, the same person does both parts, and the first part is an action. For example, say {東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください (if you come to Tokyo, please contact me), not {東|とう}{京|きょう}へ {来|く}れば. When two different people do the two parts, ば is still fine: {彼|かれ}が {行|い}けば、{私|わたし}も {行|い}きます (if he goes, I\'ll go too).\nWhen the first part is a state (あります, わかります, [the potential form](n4-27: V-potential), adjectives, nouns, the ない form), ば is still fine. For example: あした {都|つ}{合|ごう}が よければ、{来|き}て ください (please come tomorrow if it\'s convenient for you).'
           },
           examples: [
             {
@@ -909,12 +905,12 @@ export const n4Lesson35: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Xin lời khuyên',
-        en: 'Asking for advice'
+        vi: 'Xin lời khuyên, trang trọng hơn',
+        en: 'Asking for advice, more formally'
       },
       explanation: {
-        vi: 'Dùng khi không biết phải làm thế nào và xin người nghe lời khuyên hoặc chỉ dẫn, giống "tôi nên ...?".\nCách ghép: từ để hỏi + thể ば + いいですか. Từ để hỏi (trên dòng mẫu ghi là {疑|ぎ}{問|もん}{詞|し}) là どこ, いつ, だれ, {何|なに}, どう, ...\nLưu ý: nghĩa giống [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか), nhưng nghe hơi trang trọng hơn.',
-        en: 'Use this when you don\'t know what to do and ask the listener for advice or instructions, like "what should I ...?".\nHow to form it: question word + ば form + いいですか. The question word ({疑|ぎ}{問|もん}{詞|し} in the pattern line) is どこ, いつ, だれ, {何|なに}, どう, ...\nNote: it means the same as [〜たら いいですか](n4-26: Question word ＋ V-たら いいですか), but it sounds a little more formal.'
+        vi: 'Giống [Từ để hỏi ＋ V-たら いいですか](n4-26: Question word ＋ V-たら いいですか) nhưng dùng thể ば, nghe hơi trang trọng hơn.',
+        en: 'Like [Question word ＋ V-たら いいですか](n4-26: Question word ＋ V-たら いいですか), but with the ば form, and it sounds a little more formal.'
       },
       examples: [],
       answers: {

@@ -10,8 +10,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
     en: 'I left my umbrella on the train'
   },
   focus: {
-    vi: 'Tả trạng thái kết quả với V-ています, việc đã xong hẳn hoặc đáng tiếc với V-てしまいました, nơi đến với に, nhắc lại điều vừa nói với それ/その/そう, báo tìm thấy với ありました, và どこかで/どこかに.',
-    en: 'Describe resulting states with V-ています, things completely finished or regretted with V-てしまいました, destinations with に, refer back to what was just said with それ/その/そう, say you found something with ありました, and use どこかで/どこかに.'
+    vi: 'Nói đồ vật đang ở tình trạng nào, việc lỡ xảy ra hay đã làm xong hẳn, và báo tìm thấy đồ.',
+    en: 'Say what state things are in, that something happened by accident or is completely done, and that you found something.'
   },
   vocab: [
     {
@@ -685,8 +685,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         en: 'Completely done, or regret'
       },
       explanation: {
-        vi: 'V-て しまいます có hai nghĩa:\n- Làm xong hẳn, làm hết. V-て しまいました là đã xong hẳn, V-て しまいます là sẽ làm xong hẳn, hay đi với [までに](n5-17: N までに V). [もう V ました](n5-7: もう V ました) chỉ nói đã làm rồi, còn mẫu này nhấn mạnh là xong hết, không còn gì.\n- Tiếc nuối, hoặc lỡ xảy ra ngoài ý muốn, giống "mất rồi", "lỡ". Nghĩa này thường dùng V-て しまいました.\nNghĩa nào thì nhìn vào việc được nói tới: làm bài tập là xong, đánh rơi ví là tiếc.\nKhi giải thích chuyện vừa xảy ra thì dùng V-て しまったんです ([んです](n4-26: Plain form ＋ んです)).',
-        en: 'V-て しまいます has two meanings:\n- To finish something completely. V-て しまいました means it is completely done, and V-て しまいます means you will get it completely done, often with [までに](n5-17: N までに V). [もう V ました](n5-7: もう V ました) only says that you have already done it, while this pattern stresses that it is all finished, with nothing left.\n- Regret, or something that happened by accident, like "Oh no, I ..." or "I accidentally ..." in English. This meaning usually takes V-て しまいました.\nThe action itself tells you which meaning it is: doing homework is something you finish, and dropping your wallet is something you regret.\nTo explain what has just happened, use V-て しまったんです ([んです](n4-26: Plain form ＋ んです)).'
+        vi: 'V-て しまいます có hai nghĩa:\n- Làm xong hẳn, làm hết. V-て しまいました là đã xong hẳn, V-て しまいます là sẽ làm xong hẳn, hay đi với [までに](n5-17: N までに V). [もう V ました](n5-7: もう V ました) chỉ nói đã làm rồi, còn mẫu này nhấn mạnh là xong hết, không còn gì.\n- Tiếc nuối, hoặc lỡ xảy ra ngoài ý muốn, giống "mất rồi", "lỡ". Nghĩa này thường dùng V-て しまいました.\nNghĩa nào thì nhìn vào việc được nói tới: làm bài tập là xong, đánh rơi ví là tiếc.\nKhi giải thích chuyện vừa xảy ra thì dùng V-て しまった[んです](n4-26: Plain form ＋ んです).',
+        en: 'V-て しまいます has two meanings:\n- To finish something completely. V-て しまいました means it is completely done, and V-て しまいます means you will get it completely done, often with [までに](n5-17: N までに V). [もう V ました](n5-7: もう V ました) only says that you have already done it, while this pattern stresses that it is all finished, with nothing left.\n- Regret, or something that happened by accident, like "Oh no, I ..." or "I accidentally ..." in English. This meaning usually takes V-て しまいました.\nThe action itself tells you which meaning it is: doing homework is something you finish, and dropping your wallet is something you regret.\nTo explain what has just happened, use V-て しまった[んです](n4-26: Plain form ＋ んです).'
       },
       examples: [
         {
@@ -1122,8 +1122,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
         en: 'Somewhere'
       },
       explanation: {
-        vi: 'Bạn đã biết là sau [どこか và {何|なに}か](n5-13: どこか / {何|なに}か) có thể bỏ へ và を. で và に thì tùy nghĩa:\n- どこかで: nơi một việc xảy ra (đánh rơi, gặp, nghỉ). Phải giữ で.\n- どこかに đi với động từ đi lại ({行|い}きます, {来|き}ます, {帰|かえ}ります): に chỉ nơi đến, bỏ được, như bỏ へ (どこかに {行|い}きます → どこか {行|い}きます).\n- どこかに đi với động từ khác (あります, {置|お}きます, {忘|わす}れます, ...): に chỉ nơi có vật, nơi để vật. Phải giữ に.\nCách nhận nhanh: に nào thay được bằng へ thì bỏ được.',
-        en: 'You know that へ and を can be left out after [どこか and {何|なに}か](n5-13: どこか / {何|なに}か). With で and に, it depends on the meaning:\n- どこかで: the place where something happens (dropping something, meeting, resting). で must stay.\n- どこかに with a verb of going ({行|い}きます, {来|き}ます, {帰|かえ}ります): に marks the destination and can be left out, like へ (どこかに {行|い}きます → どこか {行|い}きます).\n- どこかに with other verbs (あります, {置|お}きます, {忘|わす}れます, ...): に marks where something is or where it is put. に must stay.\nA quick check: a に that can be replaced with へ can be left out.'
+        vi: 'Sau [どこか, {何|なに}か](n5-13: どこか / {何|なに}か) có thể bỏ へ và を. Còn で và に:\n- で (nơi một việc xảy ra: どこかで {落|お}としました) thì giữ.\n- に chỉ nơi đến, thay được bằng へ (どこかに {行|い}きます → どこか {行|い}きます) thì bỏ được.\n- に chỉ nơi có vật, nơi để vật (どこかに {置|お}きました) thì giữ.',
+        en: 'After [どこか and {何|なに}か](n5-13: どこか / {何|なに}か), へ and を can be left out. As for で and に:\n- で (the place where something happens: どこかで {落|お}としました) stays.\n- に that marks a destination and can be replaced with へ (どこかに {行|い}きます → どこか {行|い}きます) can be left out.\n- に that marks where something is or is put (どこかに {置|お}きました) stays.'
       },
       examples: [
         {

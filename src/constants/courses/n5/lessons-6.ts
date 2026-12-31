@@ -66,8 +66,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
       word: '{書|か}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'viết, vẽ',
-        en: 'to write, draw'
+        vi: 'viết, vẽ (nghĩa "vẽ" thường viết bằng hiragana: かきます)',
+        en: 'to write, draw (when it means "draw", usually written in hiragana: かきます)'
       }
     },
     {
@@ -696,8 +696,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'The object with を'
       },
       explanation: {
-        vi: 'Dùng để chỉ thứ mà hành động nhắm tới, như ăn gì, đọc gì, mua gì. Thứ chịu tác động của hành động đứng trước, có を ngay sau. Động từ đứng cuối câu, ngược với tiếng Việt. を không dịch ra tiếng Việt.\nCách ghép: danh từ + を + động từ.\nLưu ý:\n- を đọc là "o". Chữ を chỉ dùng để viết từ này.\n- {会|あ}います (gặp) không đi với を mà đi với に chỉ người mình gặp: {友|とも}{達|だち}に {会|あ}います.\n- かきます nghĩa "vẽ" có chữ Hán riêng ({描|か}きます), khác {書|か}きます (viết). Ở trình độ sơ cấp, từ này thường viết bằng hiragana: かきます.',
-        en: 'Use this to mark what the action is aimed at: what you eat, read, buy. The thing the action is done to comes first, with を right after it. The verb ends the sentence, unlike English ("read a book"). を has no English word of its own.\nPattern: noun + を + verb.\nNote:\n- を is read "o". The character を is used only to write this word.\n- {会|あ}います (to meet) does not take を. It takes に, which marks the person you meet: {友|とも}{達|だち}に {会|あ}います.\n- かきます meaning "to draw" has its own kanji ({描|か}きます), different from {書|か}きます (to write). At beginner level it is usually written in hiragana: かきます.'
+        vi: 'Dùng để chỉ thứ mà hành động nhắm tới, như ăn gì, đọc gì, mua gì. Thứ chịu tác động của hành động đứng trước, có を ngay sau. Động từ đứng cuối câu, ngược với tiếng Việt. を không dịch ra tiếng Việt.\nCách ghép: danh từ + を + động từ.\nLưu ý:\n- を đọc là "o". Chữ を chỉ dùng để viết từ này.\n- {会|あ}います (gặp) không đi với を mà đi với に chỉ người mình gặp: {友|とも}{達|だち}に {会|あ}います.',
+        en: 'Use this to mark what the action is aimed at: what you eat, read, buy. The thing the action is done to comes first, with を right after it. The verb ends the sentence, unlike English ("read a book"). を has no English word of its own.\nPattern: noun + を + verb.\nNote:\n- を is read "o". The character を is used only to write this word.\n- {会|あ}います (to meet) does not take を. It takes に, which marks the person you meet: {友|とも}{達|だち}に {会|あ}います.'
       },
       examples: [
         {
@@ -999,8 +999,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'When to read なん and when なに'
       },
       explanation: {
-        vi: 'なん và なに là cùng một từ, nghĩa là "gì". Cách đọc đổi theo từ đứng ngay sau.\n- Đọc なん khi đứng trước です, で, の, と, và trước từ chỉ đơn vị đếm (từ đi sau con số): {何|なん}{時|じ} (mấy giờ), {何|なん}{番|ばん} (số mấy).\n- Các trường hợp khác thường đọc なに, như khi đứng trước を và も.\nLưu ý: muốn hỏi "bằng gì" (phương tiện, công cụ) thì nói なんで, đúng như quy tắc trên. Nhưng なんで còn có nghĩa là "tại sao", nên cũng có thể nói なにで để người nghe khỏi nhầm.',
-        en: 'なん and なに are the same word, meaning "what". The reading depends on the word right after it.\n- Read なん before です, で, の, と, and before counters (words that come after a number): {何|なん}{時|じ} (what time), {何|なん}{番|ばん} (what number).\n- Elsewhere it is usually なに, for example before を and も.\nNote: to ask "by what" (transport, a tool), say なんで, as the rule above says. But なんで also means "why", so you can also say なにで to avoid confusion.'
+        vi: 'なん và なに là cùng một từ, nghĩa là "gì". Cách đọc đổi theo từ đứng ngay sau.\n- Đọc なん khi đứng trước です, で, の, と, và trước từ chỉ đơn vị đếm (từ đi sau con số): {何|なん}{時|じ} (mấy giờ), {何|なん}{番|ばん} (số mấy).\n- Các trường hợp khác thường đọc なに, như khi đứng trước を và も.',
+        en: 'なん and なに are the same word, meaning "what". The reading depends on the word right after it.\n- Read なん before です, で, の, と, and before counters (words that come after a number): {何|なん}{時|じ} (what time), {何|なん}{番|ばん} (what number).\n- Elsewhere it is usually なに, for example before を and も.'
       },
       examples: [],
       answers: {
@@ -1356,8 +1356,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Suggesting with ましょう'
       },
       explanation: {
-        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. [ませんか](n5-6: V ませんか) để người nghe tự quyết định, còn ましょう dùng khi nghĩ người nghe cũng đồng ý, hoặc để chốt việc cùng làm.',
-        en: 'ましょう means "let\'s": it actively suggests doing something together, and it is also used to accept an invitation. [ませんか](n5-6: V ませんか) leaves the decision to the listener, while ましょう is for when you think the listener will agree, or to settle a plan you are making together.'
+        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. [ませんか](n5-6: V ませんか) để người nghe tự quyết định, còn ましょう chốt luôn việc cùng làm, khi nghĩ người nghe cũng đồng ý.',
+        en: 'ましょう means "let\'s": it actively suggests doing something together, and it is also used to accept an invitation. [ませんか](n5-6: V ませんか) leaves the decision to the listener, while ましょう settles the plan right away, when you think the listener will agree.'
       },
       examples: [
         {

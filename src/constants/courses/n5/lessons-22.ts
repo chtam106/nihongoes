@@ -483,16 +483,6 @@ export const n5Lesson22: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{家|や}{賃|ちん}が',
-          answer: '{高|たか}い',
-          after: 'アパートは{借|か}りません。',
-          distractors: ['{高|たか}いな', '{高|たか}いの', '{高|たか}くて'],
-          meaning: {
-            vi: 'Tôi không thuê căn hộ có giá thuê cao.',
-            en: "I won't rent an apartment with high rent."
-          }
-        },
-        {
           before: '{親|しん}{切|せつ}',
           answer: 'な',
           after: '{人|ひと}が{好|す}きです。',
@@ -548,130 +538,112 @@ export const n5Lesson22: Lesson<Bilingual> = {
             en: 'I have a 10-year-old child.'
           }
         }
-      ]
-    },
-    {
-      pattern: 'Relative clause (plain form ＋ N)',
-      flashcardSentences: [
-        {
-          ja: 'これは{駅|えき}の{前|まえ}にある{店|みせ}で{買|か}いました。',
-          meaning: {
-            vi: 'Cái này tôi mua ở cửa hàng trước nhà ga.',
-            en: 'I bought this at the shop in front of the station.'
-          }
-        },
-        {
-          ja: '{兄|あに}が{書|か}いた{本|ほん}を{読|よ}みました。',
-          meaning: {
-            vi: 'Tôi đã đọc quyển sách anh trai tôi viết.',
-            en: 'I read the book my older brother wrote.'
-          }
-        }
       ],
-      clozes: [
+      parts: [
         {
-          before: '{私|わたし}',
-          answer: 'が',
-          after: '{生|う}まれた{町|まち}は{小|ちい}さいです。',
-          distractors: ['を', 'で', 'は'],
-          meaning: {
-            vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.',
-            en: 'The town where I was born is small.'
-          }
-        },
-        {
-          before: 'ミラーさんが',
-          answer: '{撮|と}った',
-          after: '{写|しゃ}{真|しん}を{見|み}ました。',
-          distractors: ['{撮|と}りた', '{撮|と}ったの', '{撮|と}りました'],
-          meaning: {
-            vi: 'Tôi đã xem những bức ảnh anh Miller chụp.',
-            en: 'I looked at the photos Mr. Miller took.'
-          }
-        },
-        {
-          before: '{和|わ}{室|しつ}',
-          answer: 'の',
-          after: 'あるアパートを{見|み}せてください。',
-          distractors: ['を', 'で', 'に'],
-          meaning: {
-            vi: 'Cho tôi xem căn hộ có phòng kiểu Nhật.',
-            en: 'Please show me an apartment that has a Japanese-style room.'
-          }
-        }
-      ],
-      title: {
-        vi: 'Cả một câu đứng trước danh từ',
-        en: 'A whole sentence before a noun'
-      },
-      explanation: {
-        vi: 'Dùng một câu để nói rõ đó là người nào, vật nào, nơi nào. Tiếng Việt đặt phần tả sau danh từ, tiếng Nhật đặt cả câu tả, ở thể thường, ngay trước danh từ.\nVí dụ: ミラーさんが {写|しゃ}{真|しん}を {撮|と}りました → ミラーさんが {撮|と}った {写|しゃ}{真|しん} (bức ảnh anh Miller chụp).\nCả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước が, を, に, へ, で.\nLưu ý:\n- Chủ ngữ của câu tả dùng が, không dùng は: {私|わたし}が {生|う}まれた {町|まち}.\n- Khi が đứng ngay trước động từ hay tính từ thì có thể đổi thành の, nghĩa không đổi: {和|わ}{室|しつ}が ある アパート = {和|わ}{室|しつ}の ある アパート.\n- Nếu giữa が và động từ còn có N を thì phải giữ が: {私|わたし}が ケーキを {買|か}った {店|みせ} (tiệm tôi mua bánh). Đổi thành の sẽ ra {私|わたし}の ケーキ (bánh của tôi).',
-        en: 'Use a sentence to say clearly which person, thing or place you mean. English puts the description after the noun, but Japanese puts the whole describing sentence, in the plain form, right before the noun.\nFor example: ミラーさんが {写|しゃ}{真|しん}を {撮|と}りました → ミラーさんが {撮|と}った {写|しゃ}{真|しん} (the photo Mr. Miller took).\nThe whole phrase works like an ordinary noun: it can be the topic, or come before が, を, に, へ, で.\nNote:\n- The subject of the describing sentence takes が, not は: {私|わたし}が {生|う}まれた {町|まち}.\n- When が comes right before the verb or adjective, you can change it to の with no change in meaning: {和|わ}{室|しつ}が ある アパート = {和|わ}{室|しつ}の ある アパート.\n- If there is an N を between が and the verb, you must keep が: {私|わたし}が ケーキを {買|か}った {店|みせ} (the shop where I bought the cake). With の, it would read {私|わたし}の ケーキ (my cake).'
-      },
-
-      examples: [
-        {
-          ja: 'ここは{私|わたし}が{住|す}んでいるアパートです。',
-          meaning: {
-            vi: 'Đây là căn hộ tôi đang ở.',
-            en: 'This is the apartment where I live.'
-          }
-        },
-        {
-          ja: '{和|わ}{室|しつ}のあるアパートを{見|み}せてください。',
-          meaning: {
-            vi: 'Cho tôi xem căn hộ có phòng kiểu Nhật.',
-            en: 'Please show me an apartment that has a Japanese-style room.'
-          }
-        },
-        {
-          ja: '{私|わたし}が{生|う}まれた{町|まち}は{小|ちい}さいです。',
-          meaning: {
-            vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.',
-            en: 'The town where I was born is small.'
-          }
-        },
-        {
-          ja: 'ミラーさんが{撮|と}った{写|しゃ}{真|しん}を{見|み}ました。',
-          meaning: {
-            vi: 'Tôi đã xem những bức ảnh anh Miller chụp.',
-            en: 'I looked at the photos Mr. Miller took.'
-          }
-        }
-      ],
-      answers: {
-        explanation: {
-          vi: 'Hỏi một người không biết tên là ai: tả người đó bằng một câu đặt trước {人|ひと}, rồi thêm は だれですか. Trả lời bằng tên.',
-          en: 'To ask who someone is when you do not know their name, describe the person with a sentence before {人|ひと}, then add は だれですか. Answer with the name.'
-        },
-        examples: [
-          {
-            ja: '{帽|ぼう}{子|し}をかぶっている{人|ひと}はだれですか？',
-            meaning: {
-              vi: 'Người đội mũ là ai?',
-              en: 'Who is the person wearing a hat?'
+          pattern: 'Relative clause (plain form ＋ N)',
+          flashcardSentences: [
+            {
+              ja: 'これは{駅|えき}の{前|まえ}にある{店|みせ}で{買|か}いました。',
+              meaning: {
+                vi: 'Cái này tôi mua ở cửa hàng trước nhà ga.',
+                en: 'I bought this at the shop in front of the station.'
+              }
             },
-
-            dialogueGroup: 'qa-22-2-1',
-            speaker: {
-              name: 'トム',
-              gender: 'male'
+            {
+              ja: '{兄|あに}が{書|か}いた{本|ほん}を{読|よ}みました。',
+              meaning: {
+                vi: 'Tôi đã đọc quyển sách anh trai tôi viết.',
+                en: 'I read the book my older brother wrote.'
+              }
             }
+          ],
+          clozes: [
+            {
+              before: '{私|わたし}',
+              answer: 'が',
+              after: '{生|う}まれた{町|まち}は{小|ちい}さいです。',
+              distractors: ['を', 'で', 'は'],
+              meaning: {
+                vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.',
+                en: 'The town where I was born is small.'
+              }
+            }
+          ],
+          title: {
+            vi: 'Cả một câu đứng trước danh từ',
+            en: 'A whole sentence before a noun'
           },
-          {
-            ja: 'カリナさんです。',
-            meaning: {
-              vi: 'Là chị Karina.',
-              en: "That's Karina."
+          explanation: {
+            vi: 'Cả một câu (ở thể thường) cũng có thể đứng trước danh từ để nói rõ người nào, vật nào, nơi nào.\nVí dụ: ミラーさんが {写|しゃ}{真|しん}を {撮|と}りました → ミラーさんが {撮|と}った {写|しゃ}{真|しん} (bức ảnh anh Miller chụp).\nCả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước が, を, に, へ, で.\nLưu ý:\n- Chủ ngữ của câu tả dùng が, không dùng は: {私|わたし}が {生|う}まれた {町|まち}.\n- Khi が đứng ngay trước động từ hay tính từ thì có thể đổi thành の, nghĩa không đổi: {和|わ}{室|しつ}が ある アパート = {和|わ}{室|しつ}の ある アパート.\n- Nếu giữa が và động từ còn có N を thì phải giữ が: {私|わたし}が ケーキを {買|か}った {店|みせ} (tiệm tôi mua bánh). Đổi thành の sẽ ra {私|わたし}の ケーキ (bánh của tôi).',
+            en: 'A whole sentence (in the plain form) can also come before a noun to say which person, thing or place you mean.\nFor example: ミラーさんが {写|しゃ}{真|しん}を {撮|と}りました → ミラーさんが {撮|と}った {写|しゃ}{真|しん} (the photo Mr. Miller took).\nThe whole phrase works like an ordinary noun: it can be the topic, or come before が, を, に, へ, で.\nNote:\n- The subject of the describing sentence takes が, not は: {私|わたし}が {生|う}まれた {町|まち}.\n- When が comes right before the verb or adjective, you can change it to の with no change in meaning: {和|わ}{室|しつ}が ある アパート = {和|わ}{室|しつ}の ある アパート.\n- If there is an N を between が and the verb, you must keep が: {私|わたし}が ケーキを {買|か}った {店|みせ} (the shop where I bought the cake). With の, it would read {私|わたし}の ケーキ (my cake).'
+          },
+
+          examples: [
+            {
+              ja: 'ここは{私|わたし}が{住|す}んでいるアパートです。',
+              meaning: {
+                vi: 'Đây là căn hộ tôi đang ở.',
+                en: 'This is the apartment where I live.'
+              }
             },
-            dialogueGroup: 'qa-22-2-1',
-            speaker: {
-              name: '佐藤',
-              gender: 'female'
+            {
+              ja: '{和|わ}{室|しつ}のあるアパートを{見|み}せてください。',
+              meaning: {
+                vi: 'Cho tôi xem căn hộ có phòng kiểu Nhật.',
+                en: 'Please show me an apartment that has a Japanese-style room.'
+              }
+            },
+            {
+              ja: '{私|わたし}が{生|う}まれた{町|まち}は{小|ちい}さいです。',
+              meaning: {
+                vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.',
+                en: 'The town where I was born is small.'
+              }
+            },
+            {
+              ja: 'ミラーさんが{撮|と}った{写|しゃ}{真|しん}を{見|み}ました。',
+              meaning: {
+                vi: 'Tôi đã xem những bức ảnh anh Miller chụp.',
+                en: 'I looked at the photos Mr. Miller took.'
+              }
             }
+          ],
+          answers: {
+            explanation: {
+              vi: 'Hỏi một người không biết tên là ai: tả người đó bằng một câu đặt trước {人|ひと}, rồi thêm は だれですか. Trả lời bằng tên.',
+              en: 'To ask who someone is when you do not know their name, describe the person with a sentence before {人|ひと}, then add は だれですか. Answer with the name.'
+            },
+            examples: [
+              {
+                ja: '{帽|ぼう}{子|し}をかぶっている{人|ひと}はだれですか？',
+                meaning: {
+                  vi: 'Người đội mũ là ai?',
+                  en: 'Who is the person wearing a hat?'
+                },
+
+                dialogueGroup: 'qa-22-2-1',
+                speaker: {
+                  name: 'トム',
+                  gender: 'male'
+                }
+              },
+              {
+                ja: 'カリナさんです。',
+                meaning: {
+                  vi: 'Là chị Karina.',
+                  en: "That's Karina."
+                },
+                dialogueGroup: 'qa-22-2-1',
+                speaker: {
+                  name: '佐藤',
+                  gender: 'female'
+                }
+              }
+            ]
           }
-        ]
-      }
+        }
+      ]
     },
     {
       pattern: 'V (dictionary form) ＋ {時|じ}{間|かん}／{約|やく}{束|そく}／{用|よう}{事|じ}',
