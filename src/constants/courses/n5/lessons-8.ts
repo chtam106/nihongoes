@@ -770,8 +770,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'Adjectives at the end of a sentence'
       },
       explanation: {
-        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: tính từ な bỏ な rồi thêm じゃ ありません (văn viết, trang trọng: では ありません), tính từ い bỏ い cuối rồi thêm くないです (いい → よくないです). きれい và {有|ゆう}{名|めい} có âm い ở cuối nhưng là tính từ な: きれいじゃ ありません, きれいな {花|はな}.',
-        en: 'Before です, い-adjectives keep い and な-adjectives drop な. To make them negative, drop the な of a な-adjective and add じゃ ありません (では ありません in formal writing), or drop the final い of an い-adjective and add くないです (いい → よくないです). きれい and {有|ゆう}{名|めい} end in an い sound but are な-adjectives: きれいじゃ ありません, きれいな {花|はな}.'
+        vi: 'Dùng để nói một người, một vật hay một nơi thế nào: cao, tốt bụng, yên tĩnh, ... Thứ được tả đứng trước は, tính từ đứng trước です. Câu tiếng Việt tương ứng không có chữ "là".\nTiếng Nhật có hai loại tính từ. Tính từ い kết thúc bằng い, như {高|たか}い. Tính từ な có thêm な khi đứng trước danh từ, phần từ vựng ghi kèm [な], như {親|しん}{切|せつ} [な].\n- Tính từ い: giữ い trước です. Phủ định thì bỏ い cuối rồi thêm くないです: おもしろくないです. Riêng いいです → よくないです.\n- Tính từ な: bỏ な trước です. Phủ định thì thêm じゃ ありません: {静|しず}かじゃ ありません. Văn viết, trang trọng thì dùng では ありません.\nLưu ý: きれい (đẹp) và {有|ゆう}{名|めい} (nổi tiếng) có âm い ở cuối nhưng là tính từ な: きれいじゃ ありません, きれいな {花|はな}.',
+        en: 'Use this to say what a person, a thing or a place is like: tall, kind, quiet, ... The thing described comes before は, and the adjective comes before です.\nJapanese has two kinds of adjectives. い-adjectives end in い, like {高|たか}い. な-adjectives take な before a noun, and the vocabulary list marks them with [な], like {親|しん}{切|せつ} [な].\n- い-adjectives: keep い before です. For the negative, drop the final い and add くないです: おもしろくないです. The one exception: いいです → よくないです.\n- な-adjectives: drop な before です. For the negative, add じゃ ありません: {静|しず}かじゃ ありません. In writing or formal speech, use では ありません.\nNote: きれい (pretty) and {有|ゆう}{名|めい} (famous) end in an い sound but are な-adjectives: きれいじゃ ありません, きれいな {花|はな}.'
       },
       examples: [
         {
@@ -914,8 +914,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Đặt tính từ ngay trước danh từ. Tính từ な giữ な, tính từ い giữ い, không thêm trợ từ.',
-        en: 'Put the adjective right before the noun. な-adjectives keep な and い-adjectives keep い, with no particle in between.'
+        vi: 'Dùng khi tính từ tả cho danh từ. Tính từ đứng ngay trước danh từ, ngược với tiếng Việt.\nCách ghép: không thêm từ nào khác (như の) vào giữa tính từ và danh từ.\n- Tính từ い: giữ い ({高|たか}い {山|やま}).\n- Tính từ な: giữ な (きれいな {花|はな}).',
+        en: 'Use this when an adjective describes a noun. The adjective comes right before the noun.\nPattern: put nothing else (such as の) between the adjective and the noun.\n- い-adjectives: keep い ({高|たか}い {山|やま}).\n- な-adjectives: keep な (きれいな {花|はな}).'
       },
       examples: [
         {
@@ -996,8 +996,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'Two contrasting ideas (が)'
       },
       explanation: {
-        vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng". Khi dùng tính từ để nhận xét cùng một thứ thì thường một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.',
-        en: 'が connects two sentences with contrasting ideas and means "but". When you use adjectives to comment on one thing, one side usually gives a good point and the other a bad point. This が comes after a whole sentence (after です or ます). The が in lesson 9 comes right after a noun and is a different particle.'
+        vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng". Khi dùng tính từ để nhận xét cùng một thứ thì thường một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn [が](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) đứng ngay sau danh từ là một trợ từ khác.',
+        en: 'が joins two sentences with contrasting ideas and means "but". When you use adjectives to comment on one thing, one side usually gives a good point and the other a bad point. This が comes after a whole sentence (after です or ます). The [が](n5-9: N が あります / わかります / {好|す}きです / {嫌|きら}いです / {上手|じょうず}です / {下手|へた}です) that comes right after a noun is a different particle.'
       },
       examples: [
         {
@@ -1160,14 +1160,14 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'Asking how something is (どう)'
       },
       explanation: {
-        vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp. いかがですか là cách nói lịch sự của どうですか ("thế nào?"). Khi mời ai ăn uống hoặc rủ ai làm gì, câu này là lời mời ("... nhé?"): もう {一|いっ}{杯|ぱい} いかがですか. Muốn từ chối đồ ăn thức uống thì đáp いいえ、けっこうです (đủ rồi). Từ chối lời rủ thì nói ちょっと…… (bài 6).',
-        en: 'どう asks for someone\'s impression or opinion of something they have experienced, a place they have been to, or a person they have met. いかがですか is the polite way to say どうですか ("how is it?"). When you offer food or drink or invite someone, the same phrase becomes an offer ("would you like ...?"): もう {一|いっ}{杯|ぱい} いかがですか. To turn down food or drink, say いいえ、けっこうです (no, I\'m fine). To turn down an invitation, say ちょっと…… (lesson 6).'
+        vi: 'Dùng どうですか để hỏi cảm nhận, ý kiến của người nghe về điều họ đã trải nghiệm, nơi đã đến, người đã gặp, giống "... thế nào?". いかがですか cùng nghĩa nhưng lịch sự hơn.\nいかがですか còn dùng để mời ai ăn uống hoặc rủ ai làm gì. Lúc đó nó là lời mời, không hỏi cảm nhận: もう {一|いっ}{杯|ぱい} いかがですか (anh/chị dùng thêm một ly nữa nhé?).\nLưu ý: được mời đồ ăn thức uống mà muốn từ chối thì đáp いいえ、けっこうです (không, tôi đủ rồi). Được rủ làm gì thì nói ちょっと…….',
+        en: 'Use どうですか to ask for the listener\'s impression or opinion of something they have experienced, a place they have been to or a person they have met, like "How is ...?". いかがですか means the same but is more polite.\nいかがですか is also used to offer food or drink, or to invite someone to do something. Then it is an offer, not a question about impressions: もう {一|いっ}{杯|ぱい} いかがですか (would you like another glass?).\nNote: to turn down food or drink you are offered, say いいえ、けっこうです (no, thank you). To turn down an invitation, say ちょっと…….'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね ở đây là lời nói trong lúc nghĩ câu trả lời ("ừm..."). Ở bài 5, そうですね là lời đồng ý.',
-          en: 'Answer with an adjective or a short sentence. You can say そうですね while you think about your answer ("well..."). In lesson 5, そうですね was used to agree.'
+          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね ở đây là lời nói trong lúc nghĩ câu trả lời ("ừm..."). Khác với [そうですね](n5-5: そうですね) dùng để đồng ý.',
+          en: 'Answer with an adjective or a short sentence. そうですね here is what you say while you think of your answer ("well..."). It is different from [そうですね](n5-5: そうですね), which shows agreement.'
         },
         examples: [
           {
@@ -1280,8 +1280,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'What kind of (どんな)'
       },
       explanation: {
-        vi: 'どんな hỏi người, nơi chốn hoặc đồ vật như thế nào (tính chất, trạng thái). Nó đứng ngay trước danh từ.',
-        en: 'どんな asks what a person, place or thing is like (its nature or state). It comes right before the noun.'
+        vi: 'Dùng khi muốn người kia tả một người, một nơi hay một vật (N1) mà mình chưa biết rõ. N2 là loại của N1, và どんな luôn đứng ngay trước N2: {奈|な}{良|ら}は どんな {町|まち}ですか (Nara là thành phố như thế nào?).\nTrả lời bằng tính từ + N2: {古|ふる}い {町|まち}です.\nLưu ý: どうですか ở điểm ngay trước không có danh từ theo sau, và câu trả lời chỉ cần tính từ. Còn どんな thì phải có danh từ theo sau, và câu trả lời nhắc lại danh từ đó.',
+        en: 'Use this when you want the other person to describe a person, a place or a thing (N1) that you do not know well. N2 is the kind of thing N1 is, and どんな always comes right before N2: {奈|な}{良|ら}は どんな {町|まち}ですか (what kind of town is Nara?).\nAnswer with an adjective + N2: {古|ふる}い {町|まち}です.\nNote: どうですか in the point just before has no noun after it, and the answer needs only an adjective. どんな must have a noun after it, and the answer repeats that noun.'
       },
       examples: [],
       answers: {

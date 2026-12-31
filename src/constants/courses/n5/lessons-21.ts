@@ -653,8 +653,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Opinions and guesses'
       },
       explanation: {
-        vi: 'Thể thường (bài 20) + と{思|おも}います nói điều mình đoán hoặc ý kiến của mình.\n- Động từ, tính từ い: thêm thẳng と{思|おも}います, không thêm だ.\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Ý phủ định: chia phủ định ở vế trước と ({来|こ}ないと {思|おも}います), không phủ định {思|おも}います.\nCâu kết thúc bằng と{思|おも}います là ý của người nói, không dùng để kể người khác nghĩ gì. Kể ý của người khác thì dùng と{思|おも}って います.',
-        en: 'Plain form (Lesson 20) + と{思|おも}います says what you guess or what your opinion is.\n- Verbs and い-adjectives: add と{思|おも}います directly, with no だ.\n- な-adjectives and nouns: keep だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Negative ideas: make the part before と negative ({来|こ}ないと {思|おも}います), not {思|おも}います. English often says "I don\'t think he\'ll come", but Japanese says "I think he won\'t come".\nA sentence ending in と{思|おも}います gives the speaker\'s own idea. It is not used to tell what someone else thinks. For that, use と{思|おも}って います.'
+        vi: '[Thể thường](n5-20: Plain forms (V / Adj / N だ)) + と{思|おも}います nói điều mình đoán hoặc ý kiến của mình.\n- Động từ, tính từ い: thêm thẳng と{思|おも}います, không thêm だ.\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Ý phủ định: chia phủ định ở vế trước と ({来|こ}ないと {思|おも}います), không phủ định {思|おも}います.\nCâu kết thúc bằng と{思|おも}います là ý của người nói, không dùng để kể người khác nghĩ gì. Kể ý của người khác thì dùng と{思|おも}って います.',
+        en: '[The plain form](n5-20: Plain forms (V / Adj / N だ)) + と{思|おも}います gives your guess or your opinion.\n- Verbs and い-adjectives: add と{思|おも}います directly, with no だ.\n- な-adjectives and nouns: keep だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Negative ideas: make the part before と negative ({来|こ}ないと {思|おも}います), not {思|おも}います. English often says "I don\'t think he\'ll come", but Japanese says "I think he won\'t come".\nA sentence ending in と{思|おも}います gives the speaker\'s own idea. It is not used to tell what someone else thinks. For that, use と{思|おも}って います.'
       },
 
       examples: [
@@ -812,8 +812,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Reporting what someone said'
       },
       explanation: {
-        vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います. Phần trích dẫn giữ thì của lúc nói: anh ấy bảo là sẽ đi thì nói {行|い}くと {言|い}いました, không đổi thành {行|い}った. Người nghe lời nói đó thì thêm に.',
-        en: 'To quote someone\'s exact words, use 「...」と{言|い}います. To report the main idea, use the plain form + と{言|い}います. The reported part keeps the tense used at the time of speaking: "he said he would go" is {行|い}くと {言|い}いました, not {行|い}った. Mark the person who was told with に.'
+        vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います.\nPhần trước と giữ đúng dạng lúc người đó nói, không đổi sang dạng quá khứ theo {言|い}いました: anh ấy bảo "sẽ đi" thì viết {行|い}くと {言|い}いました, không đổi thành {行|い}った.\nNgười được nghe lời nói đó đi với に: {母|はは}に 〜と {言|い}いました (nói với mẹ là ...).',
+        en: 'To quote someone\'s exact words, use 「...」と{言|い}います. To report the main idea, use the plain form + と{言|い}います.\nThe part before と keeps the form used at the time of speaking. It does not change to the past to match {言|い}いました: if he said "I\'ll go", write {行|い}くと {言|い}いました, not {行|い}った.\nThe person who hears the words takes に: {母|はは}に 〜と {言|い}いました (told my mother that ...).'
       },
 
       examples: [
@@ -1103,8 +1103,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'N で cho biết việc gì đó xảy ra trong tình huống hay dịp nào: trong cuộc họp, trong bài phát biểu, trong trận đấu.',
-        en: 'N で tells you on what occasion something happens: at a meeting, in a speech, in a match.'
+        vi: 'Dùng để nói một việc xảy ra trong một dịp, một sự kiện (cuộc họp, bài phát biểu, trận đấu), giống "trong ..." của tiếng Việt. で đứng ngay sau tên dịp đó.\nCách ghép giống [で](n5-6: N で V) chỉ nơi chốn (デパートで {靴|くつ}を {買|か}います), chỉ khác là danh từ trước で là một dịp chứ không phải một nơi.',
+        en: 'Use this to say that something happens on an occasion or at an event (a meeting, a speech, a match), like "at ..." or "in ..." in English. で comes right after the name of the occasion.\nIt is attached the same way as the [で](n5-6: N で V) for a place (デパートで {靴|くつ}を {買|か}います). The only difference is that the noun before で is an occasion, not a place.'
       },
       examples: [
         {
@@ -1275,8 +1275,8 @@ export const n5Lesson21: Lesson<Bilingual> = {
         en: 'Have to ~'
       },
       explanation: {
-        vi: 'Lấy thể ない rồi thêm と. Đây là cách nói tắt của V-ないと いけません, bỏ phần いけません. Nghĩa gần giống V-なければ なりません (bài 17), hay dùng khi nói chuyện, chẳng hạn để báo mình phải đi.',
-        en: 'Take the ない form and add と. It is short for V-ないと いけません, with いけません left out. It means almost the same as V-なければ なりません (Lesson 17) and is common in conversation, for example to say that you have to leave.'
+        vi: 'Lấy thể ない rồi thêm と. Đây là cách nói tắt của V-ないと いけません, bỏ phần いけません. Nghĩa gần giống [V-なければ なりません](n5-17: V-なければ なりません), hay dùng khi nói chuyện, chẳng hạn để báo mình phải đi.',
+        en: 'Take the ない form and add と. It is short for V-ないと いけません, with いけません left out. It means almost the same as [V-なければ なりません](n5-17: V-なければ なりません) and is common in conversation, for example to say that you have to leave.'
       },
       examples: [
         {

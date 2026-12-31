@@ -553,143 +553,9 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Having something done to you'
       },
       explanation: {
-        vi: 'Khi ai làm gì với mình, nói từ phía mình: mình đi với は (thường lược), người làm đi với に. Tùy việc tốt hay xấu mà dịch là "được" hay "bị". Người làm cũng có thể là con vật hay xe cộ. Việc được nhờ, được hỏi vẫn đi với を: {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました.\nCách chia xem bảng bên dưới. Chia xong, động từ này đổi dạng như nhóm II ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nĐộng từ nhóm II và {来|き}ます có thể bị động giống hệt thể khả năng (bài 27), nên nhìn trợ từ và ngữ cảnh để phân biệt.',
-        en: 'When someone does something to you, say it from your side: you take は (often left out), and the one who does it takes に. It works for good things and bad things alike. The one who does it can also be an animal or a vehicle. What you are asked to do, or asked about, still takes を: {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました.\nSee the tables below for how to make it. The new verb then conjugates like a Group 2 verb ({書|か}かれる, {書|か}かれない, {書|か}かれて).\nThe passive of Group 2 verbs and {来|き}ます looks exactly like the potential form (Lesson 27), so use the particles and the context to tell them apart.'
+        vi: 'Dùng khi ai đó làm gì với mình và mình kể lại từ phía mình. Mình đi với は (thường lược), người làm đi với に, động từ ở thể bị động. Tùy việc tốt hay xấu mà dịch là "được" hay "bị". Người làm cũng có thể là con vật hay xe cộ.\n[Xem cách chia thể bị động ở đây](/guides/verb-forms#passive).\nLưu ý:\n- Câu bị động vẫn có thể có を. Đổi sang bị động thì người chịu việc lên đầu câu đi với は, người làm đi với に, thứ đang đi với を vẫn giữ を.\nVí dụ: {母|はは}は {私|わたし}に {買|か}い{物|もの}を {頼|たの}みました (mẹ nhờ tôi mua đồ) → {私|わたし}は {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました (tôi được mẹ nhờ mua đồ).\n- Với động từ nhóm II và {来|き}ます, thể bị động giống hệt [thể khả năng](n4-27: V-potential), như {見|み}られます. Nhìn trợ từ và ngữ cảnh để phân biệt.',
+        en: 'Use this when someone does something to you and you tell it from your side. You take は (often left out), the one who does it takes に, and the verb is in the passive form. It works for good things and bad things alike. The one who does it can also be an animal or a vehicle.\n[See how to make the passive form here](/guides/verb-forms#passive).\nNote:\n- A passive sentence can still have を. In the passive, the person the action happens to moves to the front with は, the one who does it takes に, and whatever took を keeps を.\nExample: {母|はは}は {私|わたし}に {買|か}い{物|もの}を {頼|たの}みました (my mother asked me to do the shopping) → {私|わたし}は {母|はは}に {買|か}い{物|もの}を {頼|たの}まれました (I was asked by my mother to do the shopping).\n- For Group 2 verbs and {来|き}ます, the passive form looks exactly like [the potential form](n4-27: V-potential), as in {見|み}られます. Use the particles and the context to tell them apart.'
       },
-      formTables: [
-        {
-          title: {
-            vi: 'Nhóm I',
-            en: 'Group 1'
-          },
-          summary: {
-            vi: 'Đổi âm trước ます từ hàng い sang hàng あ rồi thêm れます. Riêng い đổi thành わ.',
-            en: 'Change the sound before ます from the い row to the あ row, then add れます. The exception is い, which becomes わ.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'いいます',
-                en: 'いいます'
-              },
-              polite: { ja: '{言|い}われます' },
-              plain: { ja: '{言|い}われる' }
-            },
-            {
-              label: {
-                vi: 'かきます',
-                en: 'かきます'
-              },
-              polite: { ja: '{書|か}かれます' },
-              plain: { ja: '{書|か}かれる' }
-            },
-            {
-              label: {
-                vi: 'こわします',
-                en: 'こわします'
-              },
-              polite: { ja: '{壊|こわ}されます' },
-              plain: { ja: '{壊|こわ}される' }
-            },
-            {
-              label: {
-                vi: 'まちます',
-                en: 'まちます'
-              },
-              polite: { ja: '{待|ま}たれます' },
-              plain: { ja: '{待|ま}たれる' }
-            },
-            {
-              label: {
-                vi: 'よびます',
-                en: 'よびます'
-              },
-              polite: { ja: '{呼|よ}ばれます' },
-              plain: { ja: '{呼|よ}ばれる' }
-            },
-            {
-              label: {
-                vi: 'ふみます',
-                en: 'ふみます'
-              },
-              polite: { ja: '{踏|ふ}まれます' },
-              plain: { ja: '{踏|ふ}まれる' }
-            },
-            {
-              label: {
-                vi: 'しかります',
-                en: 'しかります'
-              },
-              polite: { ja: 'しかられます' },
-              plain: { ja: 'しかられる' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm II',
-            en: 'Group 2'
-          },
-          summary: {
-            vi: 'Bỏ ます, thêm られます.',
-            en: 'Drop ます and add られます.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'ほめます',
-                en: 'ほめます'
-              },
-              polite: { ja: '{褒|ほ}められます' },
-              plain: { ja: '{褒|ほ}められる' }
-            },
-            {
-              label: {
-                vi: 'しらべます',
-                en: 'しらべます'
-              },
-              polite: { ja: '{調|しら}べられます' },
-              plain: { ja: '{調|しら}べられる' }
-            },
-            {
-              label: {
-                vi: 'みます',
-                en: 'みます'
-              },
-              polite: { ja: '{見|み}られます' },
-              plain: { ja: '{見|み}られる' }
-            }
-          ]
-        },
-        {
-          title: {
-            vi: 'Nhóm III',
-            en: 'Group 3'
-          },
-          summary: {
-            vi: 'Học thuộc.',
-            en: 'Learn these by heart.'
-          },
-          rows: [
-            {
-              label: {
-                vi: 'きます',
-                en: 'きます'
-              },
-              polite: { ja: '{来|こ}られます' },
-              plain: { ja: '{来|こ}られる' }
-            },
-            {
-              label: {
-                vi: 'します',
-                en: 'します'
-              },
-              polite: { ja: 'されます' },
-              plain: { ja: 'される' }
-            }
-          ]
-        }
-      ],
       examples: [
         {
           ja: '{母|はは}に{買|か}い{物|もの}を{頼|たの}まれました。',
@@ -762,8 +628,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Something done to your belongings'
       },
       explanation: {
-        vi: 'Người khác làm gì đó với đồ vật hay bộ phận cơ thể của mình, và thường là mình thấy phiền: mình đi với は (thường lược), người làm đi với に, đồ vật đi với を. Người làm cũng có thể là con vật.\n- Chủ đề là người bị phiền, không phải đồ vật.\nSai: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nĐúng: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- Khi được giúp và thấy biết ơn thì không dùng mẫu này, mà dùng V-て もらいます (bài 24). Ví dụ: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- Riêng {褒|ほ}めます thì không có ý phiền: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (tranh của tôi được thầy khen).',
-        en: 'Someone does something to your belongings or to a part of your body, and it usually bothers you: you take は (often left out), the one who does it takes に, and the thing takes を. The one who does it can also be an animal.\n- The topic is the person who is bothered, not the thing.\nWrong: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nRight: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- When someone helps you and you are grateful, do not use this pattern. Use V-て もらいます (Lesson 24) instead. Example: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- {褒|ほ}めます is different, since it does not bother you: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (the teacher praised my picture).'
+        vi: 'Người khác làm gì đó với đồ vật hay bộ phận cơ thể của mình, và thường là mình thấy phiền: mình đi với は (thường lược), người làm đi với に, đồ vật đi với を. Người làm cũng có thể là con vật.\n- Chủ đề là người bị phiền, không phải đồ vật.\nSai: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nĐúng: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- Khi được giúp và thấy biết ơn thì không dùng mẫu này, mà dùng [V-て もらいます](n5-24: V-て もらいます). Ví dụ: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- Riêng {褒|ほ}めます thì không có ý phiền: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (tranh của tôi được thầy khen).',
+        en: 'Someone does something to your belongings or to a part of your body, and it usually bothers you: you take は (often left out), the one who does it takes に, and the thing takes を. The one who does it can also be an animal.\n- The topic is the person who is bothered, not the thing.\nWrong: {私|わたし}の パソコンは {弟|おとうと}に {壊|こわ}されました.\nRight: {私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました.\n- When someone helps you and you are grateful, do not use this pattern. Use [V-て もらいます](n5-24: V-て もらいます) instead. Example: {友|とも}{達|だち}に {自|じ}{転|てん}{車|しゃ}を {修|しゅう}{理|り}して もらいました.\n- {褒|ほ}めます is different, since it does not bother you: {先|せん}{生|せい}に {絵|え}を {褒|ほ}められました (the teacher praised my picture).'
       },
       examples: [
         {
@@ -830,8 +696,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Passive without naming the doer'
       },
       explanation: {
-        vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Sự vật hay sự việc đi với が (báo tin mới) hoặc は (khi đang nói về nó). Hay gặp khi nói về sự kiện, công trình, sản phẩm. Việc đang diễn ra rộng rãi hoặc lặp lại thường xuyên thì dùng 〜て います ({読|よ}まれて います).',
-        en: 'Use the passive when only the event matters and there is no need to say who did it. The thing or event takes が (when it is news) or は (when you are already talking about it). It is common when talking about events, buildings and products. For something that many people are doing or that happens again and again, use 〜て います ({読|よ}まれて います).'
+        vi: 'Dùng khi kể một việc xảy ra với một vật hay sự việc mà không cần nói ai làm. Hay gặp khi nói về sự kiện, công trình, sản phẩm.\nSự vật hay sự việc đi với が khi báo một tin mới, đi với は khi đang nói về nó.\nViệc diễn ra rộng rãi hoặc lặp lại thường xuyên thì dùng 〜て います ({読|よ}まれて います).',
+        en: 'Use this to tell about something that happens to a thing or an event, with no need to say who did it. It is common when talking about events, buildings and products.\nThe thing or event takes が when it is news, and は when you are already talking about it.\nFor something that happens widely or again and again, use 〜て います ({読|よ}まれて います).'
       },
       examples: [
         {
@@ -913,8 +779,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'Materials, ingredients'
       },
       explanation: {
-        vi: 'から chỉ nguyên liệu bị biến đổi khi làm ra sản phẩm. で chỉ vật liệu vẫn nhìn thấy được trong sản phẩm.\nNói chung về cách một thứ được làm ra thì hay dùng bị động つくられます. {造|つく}ります đọc và nghĩa như {作|つく}ります, thường viết khi nói về rượu bia, nhà cửa, tàu thuyền, ...',
-        en: 'から marks a raw material that changes when the product is made. で marks a material you can still see in the product.\nTo say how something is made in general, the passive つくられます is common. {造|つく}ります is read the same and means the same as {作|つく}ります. It is often the spelling for alcohol, houses, ships, ...'
+        vi: 'Dùng khi nói một thứ được làm ra từ gì, bằng gì. Nguyên liệu hay vật liệu đi với から hoặc で, rồi đến {作|つく}ります:\n- N から ("làm từ N"): N đã biến đổi hẳn, nhìn sản phẩm không còn thấy N.\n- N で ("làm bằng N"): N vẫn nhìn thấy trong sản phẩm.\nLưu ý:\n- Khi nói chung một thứ được làm ra thế nào, không nói ai làm, thì hay dùng thể bị động つくられます.\n- {造|つく}ります đọc và nghĩa như {作|つく}ります, thường dùng khi nói về rượu bia, nhà cửa, tàu thuyền, ...',
+        en: 'Use this to say what something is made from or made of. The raw material takes から or で, then comes {作|つく}ります:\n- N から ("made from N"): N has changed completely, and you can no longer see it in the product.\n- N で ("made of N"): you can still see N in the product.\nNote:\n- To say how something is made in general, without saying who makes it, the passive つくられます is common.\n- {造|つく}ります is read the same and means the same as {作|つく}ります. It is often used for alcohol, houses, ships, ...'
       },
       examples: [
         {
@@ -989,8 +855,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'N1 tells what N2 is'
       },
       explanation: {
-        vi: 'N1 và N2 là cùng một thứ hoặc cùng một người: N1 cho biết N2 là gì. {原|げん}{料|りょう}の {麦|むぎ} là "lúa mạch, thứ dùng làm nguyên liệu".\nKhác với の chỉ sở hữu (bài 2): {私|わたし}の {犬|いぬ} là con chó của tôi, còn ペットの {犬|いぬ} là con chó nuôi làm thú cưng, không phải chó của thú cưng.',
-        en: 'N1 and N2 are the same thing or the same person: N1 tells what N2 is. {原|げん}{料|りょう}の {麦|むぎ} is "barley, which is the raw material".\nThis is not the の that shows an owner (Lesson 2): {私|わたし}の {犬|いぬ} is my dog, but ペットの {犬|いぬ} is a dog kept as a pet, not a dog that belongs to a pet.'
+        vi: 'N1 và N2 là cùng một thứ hoặc cùng một người: N1 cho biết N2 là gì. {原|げん}{料|りょう}の {麦|むぎ} là "lúa mạch, thứ dùng làm nguyên liệu".\nKhác với [の chỉ sở hữu](n5-2: N1 の N2): {私|わたし}の {犬|いぬ} là con chó của tôi, còn ペットの {犬|いぬ} là con chó nuôi làm thú cưng, không phải chó của thú cưng.',
+        en: 'N1 and N2 are the same thing or the same person: N1 tells what N2 is. {原|げん}{料|りょう}の {麦|むぎ} is "barley, which is the raw material".\nThis is not [the の that shows an owner](n5-2: N1 の N2): {私|わたし}の {犬|いぬ} is my dog, but ペットの {犬|いぬ} is a dog kept as a pet, not a dog that belongs to a pet.'
       },
       examples: [
         {
@@ -1057,8 +923,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
         en: 'In there, on it, ~'
       },
       explanation: {
-        vi: 'この, その, あの đứng trước từ chỉ vị trí ({上|うえ}, {下|した}, {中|なか}, {隣|となり}, {近|ちか}く, ...) để khỏi nhắc lại đồ vật hay nơi vừa nói tới. Ví dụ: chỉ vào một tòa nhà rồi nói あの {中|なか}, tức là あの {建|たて}{物|もの}の {中|なか} (bên trong tòa nhà kia).\nLần đầu nói tới đồ vật thì vẫn dùng N の + từ chỉ vị trí (bài 10).',
-        en: 'この, その and あの go before a position word ({上|うえ}, {下|した}, {中|なか}, {隣|となり}, {近|ちか}く, ...) so that you do not have to repeat the thing or place just mentioned. Example: point at a building and say あの {中|なか}, which means あの {建|たて}{物|もの}の {中|なか} (inside that building over there).\nWhen you mention the thing for the first time, still use N の + position word (Lesson 10).'
+        vi: 'この, その, あの đứng trước từ chỉ vị trí ({上|うえ}, {下|した}, {中|なか}, {隣|となり}, {近|ちか}く, ...) để khỏi nhắc lại đồ vật hay nơi vừa nói tới. Ví dụ: chỉ vào một tòa nhà rồi nói あの {中|なか}, tức là あの {建|たて}{物|もの}の {中|なか} (bên trong tòa nhà kia).\nLần đầu nói tới đồ vật thì vẫn dùng [N の + từ chỉ vị trí](n5-10: N1 の N2 (position)).',
+        en: 'この, その and あの go before a position word ({上|うえ}, {下|した}, {中|なか}, {隣|となり}, {近|ちか}く, ...) so that you do not have to repeat the thing or place just mentioned. Example: point at a building and say あの {中|なか}, which means あの {建|たて}{物|もの}の {中|なか} (inside that building over there).\nWhen you mention the thing for the first time, still use [N の + position word](n5-10: N1 の N2 (position)).'
       },
       examples: [
         {

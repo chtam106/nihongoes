@@ -2,6 +2,7 @@ import { rubyParts } from '@/utils/ruby-text.ts';
 import type { ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { AppLink } from '@/components/app-link';
+import { useNewTabOnDesktop } from '@/components/app-link/use-new-tab.ts';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { miniDialogueVoices } from '@/constants/voicevox.ts';
@@ -10,6 +11,7 @@ import {
   dialogueJapaneseTypographySx
 } from '@/components/dialogue-line-layout';
 import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
+import { GrammarExplanation } from '@/components/grammar-explanation';
 import { GrammarFormTables } from '@/components/grammar-form-table';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
@@ -170,8 +172,8 @@ function ExampleList({ examples }: ExampleListProps) {
 
 type GrammarPointCardProps = {
   point: GrammarPoint;
-  /** 1-based position of this grammar point within the lesson. Leave out to show no number. */
-  index?: number;
+  /** The point's number in its lesson (`3`, or `3.2` for a part of a split point). Leave out to show none. */
+  number?: string;
   /** Shown right under the pattern and title (the modal's link to the lesson). */
   afterTitle?: ReactNode;
 };
@@ -184,15 +186,12 @@ const GRAMMAR_SUBLABEL_SX = {
 } as const;
 
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
-export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
+export function GrammarPointCard({ point, number, afterTitle }: GrammarPointCardProps) {
   // Pattern, title and explanations carry their furigana as ruby markup.
   const pattern = rubyParts(point.pattern);
+  const newTab = useNewTabOnDesktop();
   const patternText = localizeGrammarPattern(pattern.jp, usePageLocale());
   const title = point.title ? rubyParts(point.title) : undefined;
-  const explanation = rubyParts(point.explanation);
-  const answersExplanation = point.answers?.explanation
-    ? rubyParts(point.answers.explanation)
-    : undefined;
   const showTitle = title !== undefined && !isGrammarTitleRedundant(patternText, title.jp);
 
   return (
@@ -219,7 +218,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
               }
             ]}
           >
-            {index !== undefined && (
+            {number !== undefined && (
               <Box
                 component="span"
                 aria-hidden
@@ -231,7 +230,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
                   fontVariantNumeric: 'tabular-nums'
                 }}
               >
-                {index}.
+                {number.includes('.') ? number : `${number}.`}
               </Box>
             )}
             <Box
@@ -274,10 +273,8 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           )}
           {afterTitle && <Box sx={{ mt: 0.5 }}>{afterTitle}</Box>}
         </Box>
-        <GrammarHighlightedText
-          text={explanation.jp}
-          ruby={explanation.ruby}
-          keepSpaces
+        <GrammarExplanation
+          text={point.explanation}
           variant="body2"
           color="text.secondary"
           // `\n` in an explanation starts a new line (one line per word class).
@@ -294,7 +291,13 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
         )}
         {point.link && (
           <Typography variant="body2" sx={{ mb: point.examples.length > 0 ? 1.5 : 0 }}>
-            <Link component={AppLink} to={point.link.href} color="primary" underline="hover">
+            <Link
+              component={AppLink}
+              to={point.link.href}
+              {...newTab(point.link.href)}
+              color="primary"
+              underline="hover"
+            >
               {point.link.label} →
             </Link>
           </Typography>
@@ -304,11 +307,9 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
 
         {point.answers && (
           <Box sx={{ mt: point.examples.length > 0 ? 2 : 0 }}>
-            {answersExplanation && (
-              <GrammarHighlightedText
-                text={answersExplanation.jp}
-                ruby={answersExplanation.ruby}
-                keepSpaces
+            {point.answers.explanation && (
+              <GrammarExplanation
+                text={point.answers.explanation}
                 variant="body2"
                 color="text.secondary"
                 sx={{

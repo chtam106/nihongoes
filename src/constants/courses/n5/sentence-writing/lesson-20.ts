@@ -23,6 +23,25 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
+      pattern: 'Plain form ＋ ？ (casual question)',
+      items: [
+        {
+          prompt: {
+            vi: 'Thứ bảy cậu có rảnh không? (nói thân mật)',
+            en: 'Are you free on Saturday? (casual)'
+          },
+          ja: '{土|ど}{曜|よう}{日|び}、{暇|ひま}？'
+        },
+        {
+          prompt: {
+            vi: 'Không, tớ không xem. (nói thân mật, đáp câu "Hôm qua cậu có xem tivi không?")',
+            en: 'No, I didn\'t. (casual, answering "Did you watch TV yesterday?")'
+          },
+          ja: 'ううん、{見|み}なかった。'
+        }
+      ]
+    },
+    {
       pattern: 'Particle omission',
       items: [
         {

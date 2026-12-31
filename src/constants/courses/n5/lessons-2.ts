@@ -1025,15 +1025,15 @@ export const n5Lesson2: Lesson<Bilingual> = {
       },
 
       explanation: {
-        vi: '{何|なん} (なん) nghĩa là "gì, cái gì". Đặt vào vị trí danh từ chưa biết để hỏi đó là gì.',
-        en: '{何|なん} (なん) means "what". Put it in the place of the noun you do not know to ask what something is.'
+        vi: 'Dùng {何|なん} (gì, cái gì) để hỏi một vật là gì. Đặt {何|なん} vào chỗ của danh từ mình chưa biết.',
+        en: 'Use {何|なん} (what) to ask what something is. Put {何|なん} in the place of the noun you do not know.'
       },
 
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng tên của vật đó: 〜です. Chọn từ theo vị trí của chính mình nên thường phải đổi: hỏi これ thì đáp それ, hỏi それ thì đáp これ, hỏi あれ thì vẫn đáp あれ. Nếu vật ở gần cả hai người thì cả hai cùng dùng これ. この, その, あの cũng đổi như vậy.',
-          en: 'Answer with the name of the thing: 〜です. Choose the word by where you yourself are, so it often changes: asked with これ, answer with それ; asked with それ, answer with これ; asked with あれ, still answer with あれ. If the thing is near both of you, both of you say これ. この, その and あの change in the same way.'
+          vi: 'Trả lời bằng tên của vật + です. Câu đầy đủ có これ, それ hoặc あれ ở đầu: それは {手|て}{帳|ちょう}です. Câu gọn thì bỏ phần đầu: {手|て}{帳|ちょう}です.\nNgười trả lời chọn これ, それ, あれ theo vị trí của chính mình, nên từ đó thường khác với từ trong câu hỏi:\n- Hỏi これ (vật gần người hỏi) thì đáp それ.\n- Hỏi それ (vật gần người trả lời) thì đáp これ.\n- Hỏi あれ (vật xa cả hai người) thì vẫn đáp あれ.\n- Vật gần cả hai người thì cả hai cùng dùng これ.\nこの, その, あの cũng đổi như vậy.',
+          en: 'Answer with the name of the thing + です. A full answer starts with これ, それ or あれ: それは {手|て}{帳|ちょう}です. A short answer leaves that part out: {手|て}{帳|ちょう}です.\nThe person answering chooses これ, それ or あれ by where they themselves are, so the word is often different from the one in the question:\n- Asked with これ (near the asker), answer with それ.\n- Asked with それ (near the person answering), answer with これ.\n- Asked with あれ (far from both), still answer with あれ.\n- If the thing is near both people, both say これ.\nこの, その and あの change in the same way.'
         },
         examples: [
           {
@@ -1269,8 +1269,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'Choosing between options'
       },
       explanation: {
-        vi: 'Đặt hai hay nhiều câu hỏi có か liền nhau để người nghe chọn một.',
-        en: 'Put two or more questions ending in か one after the other to let the listener choose one. There is no word for "or".'
+        vi: 'Dùng khi muốn người nghe chọn một trong hai hay nhiều phương án, giống "A hay B?". Mẫu này không có từ nào ứng với chữ "hay": chỉ cần đặt liền nhau các câu hỏi có か, mỗi câu một phương án.',
+        en: 'Use this to let the listener choose one of two or more options, like "A or B?". This pattern has no word for "or": just put questions ending in か one after the other, one for each option.'
       },
       examples: [],
       answers: {
@@ -1356,8 +1356,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'Polite prefix お'
       },
       explanation: {
-        vi: 'お đứng trước danh từ để lịch sự hơn, như お{名|な}{前|まえ} (tên của bạn). Không phải danh từ nào cũng thêm được (không nói おかばん, おテレビ), nên hãy học theo từng từ. Có từ thường được nói kèm お, như お{土産|みやげ}.',
-        en: 'お goes before a noun to make it more polite, as in お{名|な}{前|まえ} (your name). You cannot add it to every noun (おかばん and おテレビ are not said), so learn it word by word. Some words are usually said with お, like お{土産|みやげ}.'
+        vi: 'お thêm vào trước một số danh từ để nói cho lịch sự khi nói về thứ của người nghe. Thứ của chính mình thì không thêm お: tên mình chỉ nói {名|な}{前|まえ}. Vì vậy nghe お{名|な}{前|まえ} là hiểu đó là tên của người nghe, dù bản thân お không có nghĩa "của bạn".\nLưu ý:\n- Không phải danh từ nào cũng thêm được, nên học theo từng từ: không nói おかばん, おテレビ.\n- Một số từ gần như lúc nào cũng có お, kể cả khi là đồ của mình, như お{土産|みやげ} (quà).',
+        en: 'Put お before some nouns to speak politely about something that belongs to the listener. Do not add お to your own things: your own name is just {名|な}{前|まえ}. So when you hear お{名|な}{前|まえ}, you know it is the listener\'s name, even though お itself does not mean "your".\nNote:\n- You cannot add it to every noun, so learn it word by word: おかばん and おテレビ are not said.\n- Some words almost always have お, even for your own things, like お{土産|みやげ} (souvenir).'
       },
 
       examples: [
@@ -1418,8 +1418,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
         en: 'Responding to new information'
       },
       explanation: {
-        vi: 'そうですか cho biết mình vừa nghe được thông tin mới và đã hiểu. Đọc xuống giọng, khác với câu hỏi có か.',
-        en: 'そうですか shows that you have just heard something new and understood it. Your voice goes down at the end, unlike in a question with か.'
+        vi: 'Dùng để đáp lại khi vừa nghe một điều mình chưa biết, giống "Vậy à.". Tuy có か ở cuối nhưng đây không phải câu hỏi, nên đọc xuống giọng.',
+        en: 'Use this to respond when you have just heard something you did not know, like "Oh, I see." It ends in か, but it is not a question, so your voice goes down.'
       },
       examples: [],
       answers: {

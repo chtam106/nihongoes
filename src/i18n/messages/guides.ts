@@ -12,14 +12,6 @@ export const guides = {
       vi: 'Thể',
       en: 'Form'
     },
-    chartHint: {
-      vi: 'Bấm ô có dấu ? để xem dạng chia, bấm lần nữa để che lại.',
-      en: 'Click or tap a ? to see the form, and again to hide it.'
-    },
-    lessonColumn: {
-      vi: 'Học ở',
-      en: 'Taught in'
-    },
     rowName: {
       vi: 'hàng {row}',
       en: '{row} row'

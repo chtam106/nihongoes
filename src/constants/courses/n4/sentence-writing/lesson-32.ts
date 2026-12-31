@@ -61,7 +61,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting<Bilingual> = {
       ]
     },
     {
-      pattern: 'V-ます ＋ ましょう',
+      pattern: 'V-ましょう',
       items: [
         {
           prompt: {

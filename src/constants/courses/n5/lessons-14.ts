@@ -676,10 +676,10 @@ export const n5Lesson14: Lesson<Bilingual> = {
         en: 'Change the verb to the て form and add ください to ask for something or give an instruction politely. Even with ください it can still sound like an order, so when you ask someone for a favor, start with すみませんが. This pattern is also used to invite someone to do something: どうぞ、{座|すわ}って ください (Please have a seat).'
       },
       link: {
-        href: `${routes.practice.verbs.te}#guide`,
+        href: `${routes.guides.verbForms}#te`,
         label: {
           vi: 'Xem cách đổi từ thể ます sang thể て',
-          en: 'How to change the ます form to the て form'
+          en: 'See how to change the ます form to the て form'
         }
       },
       examples: [
@@ -1043,8 +1043,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         en: 'What you see or have just noticed'
       },
       explanation: {
-        vi: 'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は. Ví dụ: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. Trả lời câu hỏi về người đó cũng dùng は. Ví dụ: いいえ、ミラーさんは いません.',
-        en: 'Use が to say what you see right now or have just noticed. The most common case is the weather: {雨|あめ}が {降|ふ}って います. Noticing that some luggage is heavy ({荷|に}{物|もつ}が {重|おも}いですね) or that someone is missing (ミラーさんが いませんね) works the same way. When you go on talking about a person or thing that has already come up, use は. For example: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. An answer to a question about that person also takes は. For example: いいえ、ミラーさんは いません.'
+        vi: 'Dùng khi nói ra điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là khi nói về thời tiết. Người hay vật mình thấy đi với が, vì cả câu là tin mới: trước đó chưa ai nhắc đến nó.\nSau が thường là động từ. Điều mình nhận ra là một tính chất thì sau が là tính từ: {荷|に}{物|もつ}が {重|おも}いですね (hành lý nặng nhỉ).\nLưu ý: người hay vật đã được nhắc đến thì vẫn dùng は như các bài trước, như khi hai người đang nói về họ, hay khi trả lời câu hỏi về họ.\nVí dụ: ミラーさんは いますか → いいえ、ミラーさんは いません.',
+        en: "Use this to say what you see or have just noticed, most often about the weather. The person or thing you see takes が, because the whole sentence is new information: nobody has mentioned it before.\nAfter が there is usually a verb. When what you notice is a quality, an adjective comes after が: {荷|に}{物|もつ}が {重|おも}いですね (this luggage is heavy, isn't it?).\nNote: a person or thing that has already come up still takes は, as in earlier lessons, for example when two people are talking about them, or when you answer a question about them.\nExample: ミラーさんは いますか → いいえ、ミラーさんは いません."
       },
       examples: [
         {

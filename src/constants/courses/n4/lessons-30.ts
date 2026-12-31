@@ -549,8 +549,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         en: 'Done and left that way'
       },
       explanation: {
-        vi: 'V-て あります tả trạng thái hiện tại, là kết quả của việc ai đó đã chủ ý làm từ trước. Động từ là ngoại động từ (động từ đi với を), nhưng đồ vật trong mẫu này đi với が.\n- N1 (nơi chốn) に N2 (đồ vật) が V-て あります: nói ở đó có gì.\n- N2 (đồ vật) は N1 (nơi chốn) に V-て あります: đồ vật đã là chủ đề, nói nó ở đâu. Không cần nói nơi chốn thì bỏ N1 に.\nSo sánh: {窓|まど}が {閉|し}まって います chỉ nói cửa sổ đang đóng. {窓|まど}が {閉|し}めて あります còn cho biết có người đã đóng nó vì một mục đích nào đó. Khi tả trạng thái như vậy, nội động từ ({閉|し}まります) đi với V-て います (bài 29), ngoại động từ ({閉|し}めます) đi với V-て あります.\nしまって あります là động từ しまいます (cất vào) ghép với あります, không phải V-て しまいます ở bài 29.',
-        en: 'V-て あります describes a present state that is the result of something someone did earlier on purpose. The verb is a transitive verb (one that takes を), but in this pattern the thing takes が.\n- N1 (place) に N2 (thing) が V-て あります: says what is there.\n- N2 (thing) は N1 (place) に V-て あります: the thing is already the topic, and you say where it is. If the place does not matter, leave out N1 に.\nCompare: {窓|まど}が {閉|し}まって います only says that the window is closed. {窓|まど}が {閉|し}めて あります also tells you that someone closed it for some purpose. To describe such states, intransitive verbs ({閉|し}まります) go with V-て います (Lesson 29), and transitive verbs ({閉|し}めます) go with V-て あります.\nしまって あります is the verb しまいます (to put away) plus あります, not the V-て しまいます of Lesson 29.'
+        vi: 'Dùng để tả tình trạng bây giờ của một thứ, do có người đã cố ý làm từ trước, giống "đã ... sẵn". Có hai cách xếp câu:\n- Nói ở chỗ đó có gì: N1 (nơi chốn) に N2 (đồ vật) が V-て あります.\n- Nói về đồ vật đang được nhắc đến: N2 は N1 に V-て あります. Không cần nói nơi chốn thì bỏ N1 に.\nLưu ý:\n- Động từ trong mẫu là ngoại động từ (đi với を), nhưng ở mẫu này đồ vật đi với が.\n- So với [V-て います](n4-29: V-ています (resulting state)): {窓|まど}が {閉|し}まって います chỉ nói cửa sổ đang đóng, {窓|まど}が {閉|し}めて あります còn cho biết có người đã đóng nó vì một mục đích nào đó. Khi tả tình trạng của đồ vật (đồ vật đi với が), nội động từ dùng dạng V-て います, còn ngoại động từ dùng dạng V-て あります.\n- しまって あります là động từ しまいます (cất vào) ghép với あります, không phải [V-て しまいます](n4-29: V-て しまいました / しまいます).',
+        en: 'Use this to describe the present state of something that someone deliberately left that way earlier, like "has been ..." in "A note has been left on the desk". There are two ways to build the sentence:\n- To say what there is in a place: N1 (place) に N2 (thing) が V-て あります.\n- To talk about a thing that is already being discussed: N2 は N1 に V-て あります. If you do not need to say the place, leave out N1 に.\nNote:\n- The verb in this pattern is a transitive verb (one that takes を), but here the thing takes が.\n- Compare with [V-て います](n4-29: V-ています (resulting state)): {窓|まど}が {閉|し}まって います only says that the window is closed. {窓|まど}が {閉|し}めて あります also tells you that someone closed it for some purpose. To describe the state of a thing (with the thing taking が), intransitive verbs use V-て います, and transitive verbs use V-て あります.\n- しまって あります is the verb しまいます (to put away) plus あります, not [V-て しまいます](n4-29: V-て しまいました / しまいます).'
       },
       examples: [
         {
@@ -666,8 +666,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         en: 'Doing ahead of time, leaving as it is'
       },
       explanation: {
-        vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます (để nguyên như thế) và この ままに して おきます (để nguyên thế này). {窓|まど}を {開|あ}けて おきます cũng có thể là cứ để cửa sổ mở.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhác với V-て しまいます (bài 29): V-て しまいます nhấn mạnh làm cho xong hết, V-て おきます nhấn mạnh làm trước để chuẩn bị.\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.',
-        en: 'V-て おきます has three uses:\n- To finish something necessary before a certain time.\n- After using something, to do what is needed for the next time, or to deal with something for the time being.\n- To leave something in its present state, often in その ままに して おきます (leave it as it is) and この ままに して おきます (leave it like this). {窓|まど}を {開|あ}けて おきます can also mean leaving the window open.\nV-て おきます is about the action you do in advance ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります is about the state after it is done ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nIt is also different from V-て しまいます (Lesson 29): V-て しまいます stresses getting something completely finished, and V-て おきます stresses doing it ahead of time to be ready.\nIn conversation, 〜て おきます is shortened to 〜ときます, and 〜で おきます to 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
+        vi: 'Dùng khi cố ý làm trước một việc, hoặc cố ý để yên một thứ, vì nghĩ đến việc sắp tới, giống "làm sẵn". Có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong một thứ thì dọn, cất lại để lần sau dùng tiếp. Cũng dùng khi tạm xử lý một việc trước đã.\n- Để nguyên tình trạng đang có. Hay gặp ở この ままに して おきます, その ままに して おきます (để nguyên như vậy). {窓|まど}を {開|あ}けて おきます cũng có thể nghĩa là "cứ để cửa sổ mở".\nLưu ý:\n- V-て おきます nói hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます), V-て あります nói tình trạng sau khi đã làm ({切|きっ}{符|ぷ}は もう {買|か}って あります).\n- [V-て しまいます](n4-29: V-て しまいました / しまいます) nhấn mạnh làm cho xong hết, V-て おきます nhấn mạnh làm trước để chuẩn bị.\n- Khi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.',
+        en: 'Use this when you do something in advance on purpose, or leave something as it is on purpose, with what comes next in mind, like "do ... ahead of time". It has three uses:\n- To finish something necessary before a certain time.\n- After using something, to tidy it up or put it away so it is ready for next time. It is also used for dealing with something for the time being.\n- To leave something in its present state. It is often seen in この ままに して おきます and その ままに して おきます (leave it as it is). {窓|まど}を {開|あ}けて おきます can also mean "leave the window open".\nNote:\n- V-て おきます is about the action you do in advance ({切|きっ}{符|ぷ}を {買|か}って おきます), and V-て あります is about the state after it is done ({切|きっ}{符|ぷ}は もう {買|か}って あります).\n- [V-て しまいます](n4-29: V-て しまいました / しまいます) stresses getting something completely finished, while V-て おきます stresses doing it ahead of time to be ready.\n- In conversation, 〜て おきます is shortened to 〜ときます, and 〜で おきます to 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
       },
       examples: [
         {
@@ -694,8 +694,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Muốn hỏi nên làm gì để chuẩn bị, dùng V-て おいたら いいですか (V-たら いいですか: bài 26). Trả lời bằng V-て おいて ください.',
-          en: 'To ask what you should do to prepare, use V-て おいたら いいですか (V-たら いいですか: Lesson 26). Answer with V-て おいて ください.'
+          vi: 'Muốn hỏi nên làm gì để chuẩn bị, dùng V-て おいたら いいですか (dựa trên mẫu [V-たら いいですか](n4-26: Question word ＋ V-たら いいですか)). Trả lời bằng V-て おいて ください.',
+          en: 'To ask what you should do to prepare, use V-て おいたら いいですか (based on [V-たら いいですか](n4-26: Question word ＋ V-たら いいですか)). Answer with V-て おいて ください.'
         },
         examples: [
           {
@@ -773,8 +773,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         en: 'Still'
       },
       explanation: {
-        vi: 'まだ + câu khẳng định (thường là V-て います, V-て あります) nghĩa là "vẫn", "vẫn còn": việc hay trạng thái đó vẫn đang tiếp diễn. Cách dùng này khác với いいえ、まだです (bài 7), nghĩa là "chưa". {起|お}きて います nghĩa là "đang thức".',
-        en: 'まだ + an affirmative sentence (usually V-て います or V-て あります) means "still": the action or state is still going on. This is different from いいえ、まだです (Lesson 7), which means "not yet". {起|お}きて います means "to be awake".'
+        vi: 'Dùng khi một việc hay trạng thái vẫn đang tiếp diễn, giống "vẫn còn". まだ đi với câu khẳng định, thường có V-て います hoặc V-て あります.\nLưu ý:\n- Khác với [いいえ、まだです](n5-7: もう V ました), nghĩa là "chưa".\n- {起|お}きて います nghĩa là "đang thức", nên まだ {起|お}きて います là "vẫn còn thức".',
+        en: 'Use this when an action or state is still going on, like "still". まだ goes with an affirmative sentence, usually with V-て います or V-て あります.\nNote:\n- It is different from [いいえ、まだです](n5-7: もう V ました), which means "not yet".\n- {起|お}きて います means "to be awake", so まだ {起|お}きて います means "still awake".'
       },
       examples: [
         {
@@ -869,8 +869,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         en: 'Giving a few examples'
       },
       explanation: {
-        vi: 'とか kể vài ví dụ trong số nhiều thứ, giống や (bài 10). とか hay dùng khi nói chuyện hơn, và đứng được cả sau danh từ cuối cùng, còn や thì không: テニスや サッカー, nhưng テニスとか サッカーとか. Trợ từ が, を đứng sau とか cuối cùng, を hay được bỏ khi nói chuyện.',
-        en: 'とか gives a few examples out of many, like や (Lesson 10). とか is more common in conversation, and unlike や it can also come after the last noun: テニスや サッカー, but テニスとか サッカーとか. The particles が and を come after the last とか, and を is often dropped in conversation.'
+        vi: 'とか kể vài ví dụ trong số nhiều thứ, giống [trợ từ や](n5-10: N1 や N2 [など]). とか hay dùng khi nói chuyện hơn, và đứng được cả sau danh từ cuối cùng, còn や thì không: テニスや サッカー, nhưng テニスとか サッカーとか. Trợ từ が, を đứng sau とか cuối cùng, を hay được bỏ khi nói chuyện.',
+        en: 'とか gives a few examples out of many, like [the particle や](n5-10: N1 や N2 [など]). とか is more common in conversation, and unlike や it can also come after the last noun: テニスや サッカー, but テニスとか サッカーとか. The particles が and を come after the last とか, and を is often dropped in conversation.'
       },
       examples: [
         {
@@ -961,8 +961,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Danh từ đã có trợ từ vẫn thêm được も, nghĩa là "cũng" (も: bài 1):\n- が và を bị bỏ: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から, まで giữ nguyên, も đứng ngay sau: にも, でも, とも, からも, までも.\n- へ giữ hay bỏ đều được: どこへも hoặc どこも.\nĐi với từ để hỏi và động từ phủ định thì nghĩa là "không ... cả" (bài 5): だれにも, どこへも.\nでも ở đây là で + も (スーパーでも: ở siêu thị cũng), khác với N でも nghĩa là "N hay gì đó" (bài 21).',
-        en: 'You can add も, meaning "too, also" (も: Lesson 1), to a noun that already has a particle:\n- が and を are dropped: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から and まで stay, and も comes right after them: にも, でも, とも, からも, までも.\n- へ can stay or be dropped: どこへも or どこも.\nWith a question word and a negative verb, it means "not ... any" (Lesson 5): だれにも (not to anyone), どこへも (not anywhere).\nThis でも is で + も (スーパーでも: at supermarkets too), and it is different from N でも meaning "N or something" (Lesson 21).'
+        vi: 'Dùng để nói "cũng" cho danh từ đang đi với một trợ từ khác. Bạn đã học [trợ từ も](n5-1: N も) dùng thay cho は. Với trợ từ khác thì thêm も như sau:\n- が và を bị bỏ, chỉ còn も: コーヒーを → コーヒーも.\n- に, で, と, から, まで giữ nguyên, も đứng ngay sau: にも, でも, とも, からも, までも. Nghĩa của trợ từ vẫn giữ, chỉ thêm "cũng".\n- へ giữ hay bỏ đều được: どこへも hoặc どこも.\nLưu ý:\n- Đi với từ để hỏi và động từ phủ định thì nghĩa là ["không ... cả"](n5-5: どこ [へ] も {行|い}きません): だれにも {会|あ}いません, どこへも {行|い}きません.\n- でも ở đây là で + も, khác với [N でも](n5-21: N でも V) nghĩa là "N hay gì đó".',
+        en: 'Use this to say "too, also" for a noun that already has another particle. You have learned [the particle も](n5-1: N も) used in place of は. With other particles, add も like this:\n- が and を are dropped, leaving only も: コーヒーを → コーヒーも.\n- に, で, と, から and まで stay, and も comes right after them: にも, でも, とも, からも, までも. The particle keeps its meaning, and も only adds "too".\n- へ can stay or be dropped: どこへも or どこも.\nNote:\n- With a question word and a negative verb, it means ["not ... anyone" or "not ... anywhere"](n5-5: どこ [へ] も {行|い}きません): だれにも {会|あ}いません, どこへも {行|い}きません.\n- This でも is で + も, which is different from [N でも](n5-21: N でも V), meaning "N or something".'
       },
       examples: [
         {

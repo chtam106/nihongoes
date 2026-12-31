@@ -522,8 +522,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         en: 'Purpose: in order to ~'
       },
       explanation: {
-        vi: 'V thể nguyên dạng hoặc N の ＋ ために nói mục đích: "để ~".\nN の ために còn có nghĩa "vì N, cho N", tức là vì lợi ích của N: {家|か}{族|ぞく}の ために (vì gia đình).\nKhác với ように (bài 36):\n- Trước ために là việc mình chủ ý làm: {店|みせ}を {持|も}つ ために (để mở cửa hàng, đó là mục tiêu mình đặt ra).\n- Trước ように là điều mình không tự quyết được, nên hay dùng thể khả năng hoặc thể ない: {店|みせ}が {持|も}てる ように (để có được cửa hàng, mình mong đến lúc đó).\nなります dùng được với cả hai: {弁|べん}{護|ご}{士|し}に なる ために (để trở thành luật sư), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (để giỏi tiếng Nhật).',
-        en: 'V (dictionary form) or N の ＋ ために gives a purpose: "in order to ~".\nN の ために can also mean "for N", for the good of N: {家|か}{族|ぞく}の ために (for my family).\nHow it differs from ように (Lesson 36):\n- Before ために comes something you do on purpose: {店|みせ}を {持|も}つ ために (to open a shop, a goal you set yourself).\n- Before ように comes something you cannot simply decide, so it is often the potential form or the ない form: {店|みせ}が {持|も}てる ように (so that I can have a shop, a situation you hope to reach).\nなります works with both: {弁|べん}{護|ご}{士|し}に なる ために (to become a lawyer), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (so that my Japanese gets better).'
+        vi: 'V thể nguyên dạng hoặc N の ＋ ために nói mục đích: "để ~".\nN の ために còn có nghĩa "vì N, cho N", tức là vì lợi ích của N: {家|か}{族|ぞく}の ために (vì gia đình).\nKhác với [ように](n4-36: V-dict / V-ない ＋ ように、V):\n- Trước ために là việc mình chủ ý làm: {店|みせ}を {持|も}つ ために (để mở cửa hàng, đó là mục tiêu mình đặt ra).\n- Trước ように là điều mình không tự quyết được, nên hay dùng thể khả năng hoặc thể ない: {店|みせ}が {持|も}てる ように (để có được cửa hàng, mình mong đến lúc đó).\nなります dùng được với cả hai: {弁|べん}{護|ご}{士|し}に なる ために (để trở thành luật sư), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (để giỏi tiếng Nhật).',
+        en: 'V (dictionary form) or N の ＋ ために gives a purpose: "in order to ~".\nN の ために can also mean "for N", for the good of N: {家|か}{族|ぞく}の ために (for my family).\nHow it differs from [ように](n4-36: V-dict / V-ない ＋ ように、V):\n- Before ために comes something you do on purpose: {店|みせ}を {持|も}つ ために (to open a shop, a goal you set yourself).\n- Before ように comes something you cannot simply decide, so it is often the potential form or the ない form: {店|みせ}が {持|も}てる ように (so that I can have a shop, a situation you hope to reach).\nなります works with both: {弁|べん}{護|ご}{士|し}に なる ために (to become a lawyer), {日|に}{本|ほん}{語|ご}が {上手|じょうず}に なる ように (so that my Japanese gets better).'
       },
 
       examples: [
@@ -651,8 +651,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         en: 'What something is good for'
       },
       explanation: {
-        vi: 'V thể nguyên dạng の hoặc N, rồi thêm に. Mẫu này nói một vật dùng để làm gì, tốt hay tiện cho việc gì, hoặc một việc tốn bao nhiêu thời gian, tiền bạc.\nHay đi với: {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます, {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nKhác với ために: ために nói mình làm một việc để đạt mục đích gì, còn mẫu này nói về công dụng, sự tiện lợi hoặc thời gian, tiền bạc phải bỏ ra.',
-        en: 'V (dictionary form) の, or N, followed by に. This pattern says what something is used for, what it is good or handy for, or how much time or money something takes.\nIt often comes with: {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます, {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nHow it differs from ために: ために says you do something to reach a goal, while this pattern is about what something is used for, how handy it is, or the time and money it takes.'
+        vi: 'Dùng khi nói một vật dùng để làm gì, tốt hay tiện cho việc gì, hoặc làm một việc thì tốn bao nhiêu thời gian, tiền bạc. Việc đó đứng trước に:\n- Động từ: thể nguyên dạng + の rồi mới thêm に ({切|き}るのに).\n- Danh từ: thêm thẳng に, không có の ({旅|りょ}{行|こう}に).\nSau に thường là {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます (có ích), {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nLưu ý: khác với ために. ために nói mình làm một việc để đạt mục đích gì, còn mẫu này nói về công dụng, sự tiện lợi hoặc thời gian, tiền bạc phải bỏ ra.',
+        en: 'Use it to say what something is used for, what it is good or handy for, or how much time or money doing something takes. That action comes before に:\n- Verbs: the dictionary form + の, then に ({切|き}るのに).\n- Nouns: add に directly, without の ({旅|りょ}{行|こう}に).\nAfter に you often find {使|つか}います, いいです, {便|べん}{利|り}です, {必|ひつ}{要|よう}です, {役|やく}に {立|た}ちます (to be useful), {時|じ}{間|かん}が かかります, お{金|かね}が かかります.\nNote: it differs from ために. ために says you do something to reach a goal, while this pattern is about what something is used for, how handy it is, or the time and money it takes.'
       },
 
       examples: [
@@ -884,8 +884,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
         en: 'Who made it'
       },
       explanation: {
-        vi: 'Khi câu bị động nói về việc sáng tác, phát minh, phát hiện ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), người làm ra đi với によって, không dùng に như ở bài 37.',
-        en: 'When a passive sentence is about writing, inventing or discovering something ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), the person who did it takes によって, not に as in Lesson 37.'
+        vi: 'Khi câu bị động nói về việc sáng tác, phát minh, phát hiện ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), người làm ra đi với によって, không dùng に như trong [câu bị động thông thường](n4-37: N1 は N2 に V-passive).',
+        en: 'When a passive sentence is about writing, inventing or discovering something ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, ...), the person who did it takes によって, not に as in [an ordinary passive sentence](n4-37: N1 は N2 に V-passive).'
       },
 
       examples: [

@@ -696,8 +696,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'The object with を'
       },
       explanation: {
-        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Ngược với tiếng Việt, tân ngữ + を đứng trước, động từ đứng cuối câu. Riêng {会|あ}います đi với に, không đi với を: {友|とも}{達|だち}に {会|あ}います (gặp một người bạn). に chỉ người mình gặp. Trợ từ を đọc là "o", và chữ を chỉ dùng để viết trợ từ này. Khi {書|か}きます nghĩa là "vẽ" thì viết bằng hiragana: かきます.',
-        en: 'を marks the direct object of a transitive verb: the thing the action is done to. In English the object follows the verb ("read a book"). In Japanese the object + を comes first, and the verb ends the sentence. {会|あ}います is different: it takes に, not を: {友|とも}{達|だち}に {会|あ}います (to meet a friend). に marks the person you meet. The particle を is read "o", and the character を is used only to write this particle. When {書|か}きます means "to draw", it is written in hiragana: かきます.'
+        vi: 'Dùng để chỉ thứ mà hành động nhắm tới, như ăn gì, đọc gì, mua gì. Thứ chịu tác động của hành động đứng trước, có を ngay sau. Động từ đứng cuối câu, ngược với tiếng Việt. を không dịch ra tiếng Việt.\nCách ghép: danh từ + を + động từ.\nLưu ý:\n- を đọc là "o". Chữ を chỉ dùng để viết từ này.\n- {会|あ}います (gặp) không đi với を mà đi với に chỉ người mình gặp: {友|とも}{達|だち}に {会|あ}います.\n- かきます nghĩa "vẽ" có chữ Hán riêng ({描|か}きます), khác {書|か}きます (viết). Ở trình độ sơ cấp, từ này thường viết bằng hiragana: かきます.',
+        en: 'Use this to mark what the action is aimed at: what you eat, read, buy. The thing the action is done to comes first, with を right after it. The verb ends the sentence, unlike English ("read a book"). を has no English word of its own.\nPattern: noun + を + verb.\nNote:\n- を is read "o". The character を is used only to write this word.\n- {会|あ}います (to meet) does not take を. It takes に, which marks the person you meet: {友|とも}{達|だち}に {会|あ}います.\n- かきます meaning "to draw" has its own kanji ({描|か}きます), different from {書|か}きます (to write). At beginner level it is usually written in hiragana: かきます.'
       },
       examples: [
         {
@@ -864,15 +864,15 @@ export const n5Lesson6: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Dùng {何|なに}を để hỏi ai đó làm gì. Thời của câu nằm ở します: しますか cho tương lai hoặc thói quen, しましたか cho quá khứ.',
-        en: 'Use {何|なに}を to ask what someone does. します shows the tense: しますか for the future or a habit, しましたか for the past.'
+        vi: 'Dùng {何|なに}を để hỏi ai đó làm gì. Đuôi động từ cho biết lúc nào: しますか hỏi việc sẽ làm hoặc thường làm, しましたか hỏi việc đã làm.',
+        en: 'Use {何|なに}を to ask what someone does. The verb ending tells you when: しますか asks about something someone will do or usually does, しましたか about something they did.'
       },
 
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng cách nêu hành động, giữ đúng thời của câu hỏi. Muốn nói không làm gì cả thì dùng {何|なに}も + động từ phủ định.',
-          en: 'Answer by saying the action, in the same tense as the question. To say "nothing at all", use {何|なに}も + a negative verb.'
+          vi: 'Trả lời bằng cách nêu hành động, giữ đuôi của câu hỏi: しますか → 〜ます, しましたか → 〜ました. Muốn nói không làm gì cả thì dùng {何|なに}も + động từ phủ định.',
+          en: 'Answer by saying the action, keeping the ending of the question: しますか → 〜ます, しましたか → 〜ました. To say you do nothing at all, use {何|なに}も + a negative verb.'
         },
 
         examples: [
@@ -999,8 +999,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'When to read なん and when なに'
       },
       explanation: {
-        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Các trường hợp khác thường đọc なに, như khi đứng trước を và も. Muốn hỏi "bằng gì" (phương tiện, công cụ) thì dùng なんで. Cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".',
-        en: 'なん and なに are the same word. Read it なん before です, で, の, と and before counters ({何|なん}{時|じ}, {何|なん}{番|ばん}). Elsewhere it is usually なに, for example before を and も. To ask what transport or tool someone uses, say なんで. You can also say なにで, so that it is not confused with the なんで that means "why".'
+        vi: 'なん và なに là cùng một từ, nghĩa là "gì". Cách đọc đổi theo từ đứng ngay sau.\n- Đọc なん khi đứng trước です, で, の, と, và trước từ chỉ đơn vị đếm (từ đi sau con số): {何|なん}{時|じ} (mấy giờ), {何|なん}{番|ばん} (số mấy).\n- Các trường hợp khác thường đọc なに, như khi đứng trước を và も.\nLưu ý: muốn hỏi "bằng gì" (phương tiện, công cụ) thì nói なんで, đúng như quy tắc trên. Nhưng なんで còn có nghĩa là "tại sao", nên cũng có thể nói なにで để người nghe khỏi nhầm.',
+        en: 'なん and なに are the same word, meaning "what". The reading depends on the word right after it.\n- Read なん before です, で, の, と, and before counters (words that come after a number): {何|なん}{時|じ} (what time), {何|なん}{番|ばん} (what number).\n- Elsewhere it is usually なに, for example before を and も.\nNote: to ask "by what" (transport, a tool), say なんで, as the rule above says. But なんで also means "why", so you can also say なにで to avoid confusion.'
       },
       examples: [],
       answers: {
@@ -1118,8 +1118,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Where an action takes place (で)'
       },
       explanation: {
-        vi: 'で sau danh từ chỉ địa điểm cho biết hành động diễn ra ở đâu. Cách dùng này khác với bài 5: ở đó で chỉ phương tiện đi lại.',
-        en: 'で after a place noun shows where an action takes place. This is a different use from lesson 5, where で marked the means of transport.'
+        vi: 'で sau danh từ chỉ địa điểm cho biết hành động diễn ra ở đâu. Cách dùng này khác với [で](n5-5: N で {行|い}きます / {来|き}ます / {帰|かえ}ります) chỉ phương tiện đi lại.',
+        en: 'で after a place noun shows where an action takes place. This is a different use from [で](n5-5: N で {行|い}きます / {来|き}ます / {帰|かえ}ります), which marks the means of transport.'
       },
       examples: [
         {
@@ -1246,14 +1246,14 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Inviting with ませんか'
       },
       explanation: {
-        vi: 'Câu hỏi phủ định với ませんか dùng để mời hoặc đề nghị người nghe làm việc gì. Dạng phủ định để người nghe tự quyết định, nên nghe lịch sự.',
-        en: 'A negative question with ませんか invites the listener to do something or suggests it. The negative form leaves the decision to the listener, so it sounds polite. In English this is "Would you like to...?" or "Why don\'t we...?".'
+        vi: 'Dùng để mời hoặc rủ người nghe cùng làm việc gì với mình. Hỏi bằng dạng phủ định là để người nghe tự quyết định, nên nghe lịch sự.\nCách ghép: đổi ます thành ませんか (します → しませんか).',
+        en: 'Use this to invite the listener to do something with you. Asking in the negative leaves the decision to the listener, so it sounds polite. In English this is "Would you like to...?" or "Why don\'t we...?".\nPattern: change ます to ませんか (します → しませんか).'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Nhận lời bằng ええ kèm いいですね hoặc dạng ましょう. Muốn từ chối nhẹ nhàng thì bỏ lửng すみません、ちょっと…… thay vì từ chối thẳng. ちょっと vốn nghĩa là "một chút", nói lửng như vậy là ngụ ý không tiện.',
-          en: 'To accept, say ええ with いいですね or a ましょう form. To turn an invitation down gently, leave the sentence unfinished with すみません、ちょっと…… instead of saying no directly. ちょっと itself means "a little", and trailing off like this hints that it is not convenient.'
+          vi: 'Nhận lời thì nói ええ、いいですね (ừ, hay đấy), hoặc ええ rồi đổi ます thành ましょう (cùng ... nhé): ええ、しましょう.\nTừ chối thì nói lửng すみません、ちょっと…… (xin lỗi, hơi khó...), không từ chối thẳng. ちょっと vốn nghĩa là "một chút", nói lửng như vậy là ngụ ý không tiện.',
+          en: 'To accept, say ええ、いいですね (sure, sounds good), or ええ and change ます to ましょう (let\'s ...): ええ、しましょう.\nTo decline, trail off with すみません、ちょっと…… (sorry, it\'s a bit...) instead of saying no directly. ちょっと itself means "a little", and trailing off like this hints that it is not convenient.'
         },
         examples: [
           {
@@ -1432,8 +1432,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Repeating new information with か'
       },
       explanation: {
-        vi: 'か ở cuối câu còn cho thấy người nói vừa nghe được điều mình chưa biết. Nhắc lại thông tin mới rồi thêm か, cùng ý với そうですか ở bài 2. Đọc xuống giọng như そうですか, vì đây không phải câu hỏi chờ trả lời.',
-        en: 'か at the end of a sentence can also show that you have just taken in something you did not know. Repeat the new information and add か, in the same spirit as そうですか in lesson 2. English echoes a word the same way ("Kyoto?"), but in Japanese your voice goes down as with そうですか: this is not a question that needs an answer.'
+        vi: 'Dùng khi vừa nghe một điều mình chưa biết: nhắc lại danh từ vừa nghe rồi thêm ですか, giống "... à".\nか ở đây không dùng để hỏi. Nó cho thấy người nói vừa nghe được điều mới, cùng ý với [そうですか](n5-2: そうですか) (vậy à).\nLưu ý: câu hỏi thật 〜ですか đọc lên giọng và chờ người kia trả lời. Câu nhắc lại này đọc xuống giọng như そうですか và không chờ trả lời.',
+        en: 'Use this when you have just heard something you did not know: repeat the noun you heard and add ですか, the way English echoes a word ("Kyoto?").\nThe か here does not ask anything. It shows that you have just taken in something new, the same idea as [そうですか](n5-2: そうですか) (I see).\nNote: a real question 〜ですか goes up at the end and waits for an answer. This echo goes down like そうですか and does not wait for an answer.'
       },
       examples: [
         {

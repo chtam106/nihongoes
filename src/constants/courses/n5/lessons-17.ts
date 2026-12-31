@@ -634,7 +634,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'The ない form is the casual negative, used with friends and family. In polite speech you still use 〜ません. The ない form is also the base for the patterns 〜ないで ください, 〜なければ なりません and 〜なくても いいです in this lesson.'
       },
       link: {
-        href: `${routes.practice.verbs.nai}#guide`,
+        href: `${routes.guides.verbForms}#nai`,
         label: {
           vi: 'Xem cách đổi từ thể ます sang thể ない',
           en: 'See how to change the ます form to the ない form'
@@ -1004,8 +1004,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Đưa thứ được nói tới lên đầu câu và thay を bằng は. Tiếng Việt thường dịch bằng "thì". Mẫu này hay dùng khi so sánh hai thứ đối lập.',
-        en: 'Move the thing you are talking about to the front of the sentence and replace を with は. It is a little like saying "as for ~" in English. This pattern is often used to contrast two things.'
+        vi: 'Dùng khi muốn nói riêng về một thứ, nhất là khi đem nó so với thứ khác, giống "... thì" trong tiếng Việt.\nCách đổi: bỏ を, đặt は vào chỗ đó. Thứ đi với は như vậy gọi là chủ đề, tức điều mà câu nói về.\nVí dụ: {肉|にく}を {食|た}べます → {肉|にく}は {食|た}べます.\n{肉|にく}を {食|た}べます chỉ kể việc ăn thịt. {肉|にく}は {食|た}べます ngầm ý "thịt thì ăn, còn thứ khác thì chưa chắc", như khi được hỏi ăn thịt, ăn cá được không.\nCâu đã có {私|わたし}は thì {肉|にく}は đứng ngay sau nó, đúng chỗ của {肉|にく}を: {私|わたし}は {肉|にく}は {食|た}べます. Một câu có hai は vẫn được, nhưng khi đã rõ là ai thì thường bỏ {私|わたし}は.\nKhông có gì để so thì は dùng cho thứ cả hai người đã biết, đang nói tới. Ví dụ: người kia mang tài liệu đến, mình chỉ chỗ để: {資|し}{料|りょう}を ここに {置|お}いて ください → {資|し}{料|りょう}は ここに {置|お}いて ください.',
+        en: 'Use this to talk about one thing in particular, especially to set it against other things, a bit like "as for ..." in English.\nHow to change it: drop を and put は in its place. The thing marked with は like this is called the topic, meaning what the sentence is about.\nExample: {肉|にく}を {食|た}べます → {肉|にく}は {食|た}べます.\n{肉|にく}を {食|た}べます just says that you eat meat. {肉|にく}は {食|た}べます implies "meat, yes, I eat; other things, I\'m not so sure", as when someone asks whether you can eat meat and fish.\nIf the sentence already has {私|わたし}は, {肉|にく}は comes right after it, where {肉|にく}を was: {私|わたし}は {肉|にく}は {食|た}べます. A sentence with two は is fine, but when it is clear who you mean, {私|わたし}は is usually left out.\nWhen there is nothing to compare, は marks something both speakers already know and are talking about. For example, someone brings over some documents and you show them where to put them: {資|し}{料|りょう}を ここに {置|お}いて ください → {資|し}{料|りょう}は ここに {置|お}いて ください.'
       },
       examples: [
         {

@@ -465,8 +465,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'When ~'
       },
       explanation: {
-        vi: 'A とき、B: khi A thì B. Trước とき dùng dạng giống như trước danh từ (bài 22):\n- Động từ: thể thường ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- Tính từ い: giữ nguyên ({若|わか}い とき).\n- Tính từ な: giữ な ({暇|ひま}な とき).\n- Danh từ: thêm の ({子|こ}どもの とき).\nĐộng từ trước とき không theo thì của cuối câu, mà cho biết việc nào xong trước:\n- Thể nguyên dạng: lúc B xảy ra thì A chưa xong ({行|い}く とき: chưa đến nơi).\n- Thể た: lúc B xảy ra thì A đã xong ({行|い}った とき: đã đến nơi).\nTính từ và danh từ cũng không theo thì của cuối câu: kể chuyện đã qua vẫn dùng {若|わか}い とき, {子|こ}どもの とき.',
-        en: 'A とき、B: when A, B. Before とき, use the same forms as before a noun (Lesson 22):\n- Verbs: plain form ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- い-adjectives: no change ({若|わか}い とき).\n- な-adjectives: keep な ({暇|ひま}な とき).\n- Nouns: add の ({子|こ}どもの とき).\nThe verb before とき does not follow the tense at the end of the sentence. It tells you which action is finished first:\n- Dictionary form: A is not finished yet when B happens ({行|い}く とき: you have not arrived yet).\n- た form: A is already finished when B happens ({行|い}った とき: you have already arrived).\nAdjectives and nouns do not follow the tense at the end of the sentence either. English says "when I was young", but Japanese keeps {若|わか}い とき and {子|こ}どもの とき even for the past.'
+        vi: 'Dùng để nói một việc xảy ra vào lúc nào, giống "khi ...". A とき、B: khi A thì B.\nTrước とき dùng dạng giống như khi [đứng trước danh từ](n5-22: Plain form ＋ N):\n- Động từ: thể thường ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- Tính từ い: giữ nguyên ({若|わか}い とき).\n- Tính từ な: giữ な ({暇|ひま}な とき).\n- Danh từ: thêm の ({子|こ}どもの とき).\nĐộng từ trước とき không đổi theo động từ cuối câu (vế B): B ở dạng quá khứ (〜ました) mà trước とき vẫn có thể là thể nguyên dạng. Chọn thể nào là tùy A đã xong chưa vào lúc B xảy ra:\n- Thể nguyên dạng: A chưa xong.\n- Thể た: A đã xong.\nVí dụ: {日|に}{本|ほん}へ {行|い}く とき、かばんを {買|か}いました (mua lúc chưa đến Nhật). {日|に}{本|ほん}へ {行|い}った とき、かばんを {買|か}いました (mua ở Nhật).\nTính từ và danh từ trước とき cũng không đổi theo vế B: kể chuyện đã qua vẫn dùng {若|わか}い とき, {子|こ}どもの とき.',
+        en: 'Use this to say when something happens, like "when ...". A とき、B: when A, B.\nBefore とき, use the same forms as [before a noun](n5-22: Plain form ＋ N):\n- Verbs: plain form ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- い-adjectives: no change ({若|わか}い とき).\n- な-adjectives: keep な ({暇|ひま}な とき).\n- Nouns: add の ({子|こ}どもの とき).\nThe verb before とき does not follow the verb at the end of the sentence (part B): B can be in the past (〜ました) while the verb before とき is still in the dictionary form. Which form you choose depends on whether A is finished when B happens:\n- Dictionary form: A is not finished yet.\n- た form: A is already finished.\nFor example: {日|に}{本|ほん}へ {行|い}く とき、かばんを {買|か}いました (bought before getting to Japan). {日|に}{本|ほん}へ {行|い}った とき、かばんを {買|か}いました (bought in Japan).\nAdjectives and nouns before とき do not follow part B either: even when talking about the past, you still say {若|わか}い とき and {子|こ}どもの とき, where English says "when I was young" or "when I was a child".'
       },
 
       examples: [
@@ -608,8 +608,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'What always follows (〜と)'
       },
       explanation: {
-        vi: 'A と、B: hễ A thì B. A là động từ thể nguyên dạng, hoặc thể ない (この ボタンを {押|お}さないと、{動|うご}きません: không bấm nút này thì máy không chạy). Còn 〜ないと đứng cuối câu, không có vế sau, thì là "phải ..." (bài 21). B là điều lần nào cũng xảy ra: máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng 〜たいです, 〜ましょう, 〜て ください).',
-        en: 'A と、B: whenever A happens, B follows. A is a verb in the dictionary form or the ない form (この ボタンを {押|お}さないと、{動|うご}きません: if you don\'t press this button, the machine doesn\'t run). When 〜ないと comes at the end of a sentence with nothing after it, it means "must ..." (Lesson 21). B is something that happens every time: machines, directions, weather, seasons. So B cannot be a plan, an invitation or a request (no 〜たいです, 〜ましょう or 〜て ください).'
+        vi: 'A と、B: hễ A thì B. B là kết quả lần nào cũng xảy ra khi có A, như chuyện máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng 〜たいです, 〜ましょう, 〜て ください).\nA là động từ thể nguyên dạng, hoặc thể ない: この ボタンを {押|お}さないと、{動|うご}きません (không bấm nút này thì máy không chạy).\nKhác với mẫu này, [〜ないと](n5-21: V-ないと) đứng cuối câu, không có vế sau, là "phải ...".',
+        en: 'A と、B: whenever A, B. B is a result that happens every time A happens, as with machines, directions, weather and seasons. So B is not a plan, an invitation or a request (no 〜たいです, 〜ましょう or 〜て ください).\nA is a verb in the dictionary form or the ない form: この ボタンを {押|お}さないと、{動|うご}きません (if you don\'t press this button, the machine doesn\'t run).\nUnlike this pattern, [〜ないと](n5-21: V-ないと) comes at the end of the sentence with nothing after it, and means "must ...".'
       },
       examples: [
         {
@@ -690,8 +690,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'What you notice'
       },
       explanation: {
-        vi: 'Ở bài 14, が dùng khi kể lại đúng điều mình thấy hay nghe được ({雨|あめ}が {降|ふ}って います). Câu tính từ cũng vậy: khi chỉ nói lại điều mình đang thấy, đang nghe, đang chạm vào, chủ ngữ dùng が ({音|おと}が {小|ちい}さいです: tiếng nhỏ).',
-        en: 'In Lesson 14, が was used to report just what you see or hear ({雨|あめ}が {降|ふ}って います). Adjective sentences work the same way: when you simply report what you are seeing, hearing or touching, the subject takes が ({音|おと}が {小|ちい}さいです: the sound is low).'
+        vi: 'Bạn đã học [が](n5-14: N が V) dùng cho điều mình vừa nhận ra (N が V, và cả {荷|に}{物|もつ}が {重|おも}いですね). Bài này dùng cùng cách đó cho điều mình cảm thấy qua tai, tay, mắt: tiếng to hay nhỏ, nước nóng hay lạnh, màu vừa đổi. Thứ mình cảm thấy đi với が: テレビの {音|おと}が {小|ちい}さいですね (tiếng tivi nhỏ nhỉ).\nLưu ý: cũng như khi học [N が V](n5-14: N が V), khi nói tiếp về một thứ đang được nhắc đến thì dùng は. テレビの {音|おと}は {小|ちい}さいです là đang nói về tiếng tivi, không phải báo điều vừa nhận thấy.',
+        en: "You have learned that [が](n5-14: N が V) is used for something you have just noticed (N が V, and also {荷|に}{物|もつ}が {重|おも}いですね). This lesson uses it in the same way for what you sense with your ears, hands or eyes: whether a sound is loud or soft, whether water is hot or cold, a color that has just changed. The thing you sense takes が: テレビの {音|おと}が {小|ちい}さいですね (the TV is quiet, isn't it?).\nNote: as with [N が V](n5-14: N が V), when you go on talking about something already being discussed, use は. テレビの {音|おと}は {小|ちい}さいです talks about the sound of the TV. It does not report something you have just noticed."
       },
 
       examples: [
@@ -773,8 +773,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
         en: 'Place you move through'
       },
       explanation: {
-        vi: '{散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります dùng を cho nơi mình đi qua ({公|こう}{園|えん}を {散|さん}{歩|ぽ}します, {交|こう}{差|さ}{点|てん}を {右|みぎ}へ {曲|ま}がります). を ở đây không phải là "cái bị tác động" như trong ごはんを {食|た}べます. Nơi mình làm một việc gì đó, chứ không phải đi qua, thì vẫn dùng で ({公|こう}{園|えん}で {遊|あそ}びます).',
-        en: '{散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります and {曲|ま}がります take を for the place you go through ({公|こう}{園|えん}を {散|さん}{歩|ぽ}します, {交|こう}{差|さ}{点|てん}を {右|みぎ}へ {曲|ま}がります). This を does not mark the thing you act on, as it does in ごはんを {食|た}べます. For a place where you do something, rather than pass through, still use で ({公|こう}{園|えん}で {遊|あそ}びます).'
+        vi: 'Dùng để nói nơi mình đi qua khi đi dạo, đi bộ, băng qua hay rẽ. Nơi đó đi với を. Hay gặp với {散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります. Tiếng Việt không có một chữ cố định ứng với を này.\nLưu ý:\n- を này không phải "cái bị tác động" như trong ごはんを {食|た}べます.\n- Nơi mình làm một việc, không phải đi qua, thì vẫn dùng で: {公|こう}{園|えん}で {遊|あそ}びます.',
+        en: 'Use this for the place you go through when you take a walk, walk, cross a road or turn a corner. That place takes を. It is common with {散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります and {曲|ま}がります. English uses different words here ("along", "through", "across"), not one fixed word.\nNote:\n- This を does not mark the thing you act on, as it does in ごはんを {食|た}べます.\n- For a place where you do something, rather than pass through, still use で: {公|こう}{園|えん}で {遊|あそ}びます.'
       },
 
       examples: [

@@ -23,6 +23,7 @@ import {
   flashcardCollectionPath,
   lessonGrammarPath,
   grammarPointAnchor,
+  grammarPointNumbers,
   lessonPath,
   lessonReadingPath,
   lessonSentencesPath,
@@ -445,6 +446,7 @@ type GrammarSectionProps = {
 
 function GrammarSection({ lesson }: GrammarSectionProps) {
   const { t } = useTranslation();
+  const numbers = grammarPointNumbers(lesson.grammar);
 
   if (lesson.grammar.length === 0) {
     return null;
@@ -466,8 +468,12 @@ function GrammarSection({ lesson }: GrammarSectionProps) {
 
       <Stack spacing={2}>
         {lesson.grammar.map((point, index) => (
-          <Box key={point.pattern} id={grammarPointAnchor(index)} sx={GRAMMAR_POINT_ANCHOR_SX}>
-            <GrammarPointCard point={point} index={index + 1} />
+          <Box
+            key={point.pattern}
+            id={grammarPointAnchor(lesson.grammar, index)}
+            sx={GRAMMAR_POINT_ANCHOR_SX}
+          >
+            <GrammarPointCard point={point} number={numbers[index]} />
           </Box>
         ))}
       </Stack>

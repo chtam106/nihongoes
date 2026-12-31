@@ -1,6 +1,7 @@
 import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
+import type { GrammarFormTable } from '@/types/course.ts';
 
 export type VerbFormId =
   | 'masu'
@@ -78,6 +79,8 @@ export type VerbForm<T = string> = {
   /** A form with a practice page: its rules come from that page's guide, not from `formulas`. */
   practice?: 'te' | 'nai' | 'dictionary';
   formulas?: VerbFormFormulas<T>;
+  /** Tables of other word classes in this form (the ば form of adjectives and nouns). */
+  tables?: GrammarFormTable<T>[];
   notes?: T[];
   patterns?: VerbFormPattern<T>[];
 };
@@ -128,10 +131,8 @@ export type VerbFormsGuide<T = string> = {
     title: T;
   };
   plain: Section<T> & {
-    /** The grammar point whose first table is shown. */
-    lesson: number;
-    pattern: string;
-    more: T;
+    /** The plain forms of verbs, adjectives and nouns: lesson 20 links here instead of holding them. */
+    tables: GrammarFormTable<T>[];
   };
   forms: VerbForm<T>[];
 };
@@ -319,15 +320,203 @@ const verbFormsGuide: VerbFormsGuide<Bilingual> = {
       en: 'What is the plain form?'
     },
     intro: {
-      vi: 'Thể thường ({普|ふ}{通|つう}{形|けい}) là tên chung của bốn dạng: thể nguyên dạng ({書|か}く), thể ない ({書|か}かない), thể た ({書|か}いた) và quá khứ của thể ない ({書|か}かなかった). Thể nguyên dạng chỉ là một trong bốn dạng đó. Trong bảng dưới đây, thể thường là cột Thân mật. Cột Lịch sự là các dạng ます tương ứng, không phải thể thường, chỉ đặt cạnh để so sánh. Thể thường đứng cuối câu khi nói thân mật. Kể cả trong câu lịch sự, nó cũng đứng trước と{思|おも}います, とき, ので, ...',
-      en: 'The plain form ({普|ふ}{通|つう}{形|けい}) is the shared name of four forms: the dictionary form ({書|か}く), the ない form ({書|か}かない), the た form ({書|か}いた) and the past of the ない form ({書|か}かなかった). The dictionary form is only one of the four. In the table below, the plain form is the Plain column. The Polite column shows the matching ます forms, which are not plain forms, only for comparison. In casual speech, sentences end in the plain form. Even in polite sentences, it comes before と{思|おも}います, とき, ので and so on.'
+      vi: 'Thể thường ({普|ふ}{通|つう}{形|けい}) là tên chung của bốn dạng: thể nguyên dạng ({書|か}く), thể ない ({書|か}かない), thể た ({書|か}いた) và quá khứ của thể ない ({書|か}かなかった). Thể nguyên dạng chỉ là một trong bốn dạng đó. Trong các bảng dưới đây, thể thường là cột Thân mật. Cột Lịch sự là các dạng ます tương ứng, không phải thể thường, chỉ đặt cạnh để so sánh. Thể thường đứng cuối câu khi nói thân mật. Kể cả trong câu lịch sự, nó cũng đứng trước と{思|おも}います, とき, ので, ...',
+      en: 'The plain form ({普|ふ}{通|つう}{形|けい}) is the shared name of four forms: the dictionary form ({書|か}く), the ない form ({書|か}かない), the た form ({書|か}いた) and the past of the ない form ({書|か}かなかった). The dictionary form is only one of the four. In the tables below, the plain form is the Plain column. The Polite column shows the matching ます forms, which are not plain forms, only for comparison. In casual speech, sentences end in the plain form. Even in polite sentences, it comes before と{思|おも}います, とき, ので and so on.'
     },
-    lesson: 20,
-    pattern: 'Plain forms (V / Adj / N だ)',
-    more: {
-      vi: 'Thể thường của tính từ và danh từ',
-      en: 'The plain forms of adjectives and nouns'
-    }
+    tables: [
+      {
+        title: {
+          vi: 'Động từ',
+          en: 'Verbs'
+        },
+        summary: {
+          vi: 'Khẳng định dùng thể nguyên dạng, phủ định dùng thể ない, quá khứ dùng thể た. Quá khứ phủ định thì đổi ない thành なかった. Riêng あります có phủ định là ない, không nói あらない.',
+          en: 'Affirmative: the dictionary form. Negative: the ない form. Past: the た form. Past negative: change ない to なかった. One exception: the negative of あります is ない, not あらない.'
+        },
+        rows: [
+          {
+            label: {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            polite: { ja: '{書|か}きます' },
+            plain: { ja: '{書|か}く' }
+          },
+          {
+            label: {
+              vi: 'Phủ định',
+              en: 'Negative'
+            },
+            polite: { ja: '{書|か}きません' },
+            plain: { ja: '{書|か}かない' }
+          },
+          {
+            label: {
+              vi: 'Quá khứ',
+              en: 'Past'
+            },
+            polite: { ja: '{書|か}きました' },
+            plain: { ja: '{書|か}いた' }
+          },
+          {
+            label: {
+              vi: 'Quá khứ phủ định',
+              en: 'Past negative'
+            },
+            polite: { ja: '{書|か}きませんでした' },
+            plain: { ja: '{書|か}かなかった' }
+          }
+        ]
+      },
+      {
+        title: {
+          vi: 'Tính từ い',
+          en: 'い-adjectives'
+        },
+        summary: {
+          vi: 'Bỏ です. Phủ định thì đổi い cuối thành くない, quá khứ thành かった, quá khứ phủ định thành くなかった. Riêng いい đổi thành よくない, よかった, よくなかった. 〜たい và {欲|ほ}しい cũng đổi như vậy.',
+          en: 'Drop です. Change the final い to くない for the negative, to かった for the past, and to くなかった for the past negative. The exception is いい, which becomes よくない, よかった, よくなかった. 〜たい and {欲|ほ}しい change like other い-adjectives.'
+        },
+        rows: [
+          {
+            label: {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            polite: { ja: '{高|たか}いです' },
+            plain: { ja: '{高|たか}い' }
+          },
+          {
+            label: {
+              vi: 'Phủ định',
+              en: 'Negative'
+            },
+            polite: { ja: '{高|たか}くないです' },
+            plain: { ja: '{高|たか}くない' }
+          },
+          {
+            label: {
+              vi: 'Quá khứ',
+              en: 'Past'
+            },
+            polite: { ja: '{高|たか}かったです' },
+            plain: { ja: '{高|たか}かった' }
+          },
+          {
+            label: {
+              vi: 'Quá khứ phủ định',
+              en: 'Past negative'
+            },
+            polite: { ja: '{高|たか}くなかったです' },
+            plain: { ja: '{高|たか}くなかった' }
+          }
+        ]
+      },
+      {
+        title: {
+          vi: 'Tính từ な',
+          en: 'な-adjectives'
+        },
+        summary: {
+          vi: 'Đổi です thành だ, じゃありません thành じゃない, でした thành だった, じゃありませんでした thành じゃなかった.',
+          en: 'Change です to だ, じゃありません to じゃない, でした to だった, and じゃありませんでした to じゃなかった.'
+        },
+        rows: [
+          {
+            label: {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            polite: { ja: '{暇|ひま}です' },
+            plain: { ja: '{暇|ひま}だ' }
+          },
+          {
+            label: {
+              vi: 'Phủ định',
+              en: 'Negative'
+            },
+            polite: { ja: '{暇|ひま}じゃありません' },
+            plain: { ja: '{暇|ひま}じゃない' }
+          },
+          {
+            label: {
+              vi: 'Quá khứ',
+              en: 'Past'
+            },
+            polite: { ja: '{暇|ひま}でした' },
+            plain: { ja: '{暇|ひま}だった' }
+          },
+          {
+            label: {
+              vi: 'Quá khứ phủ định',
+              en: 'Past negative'
+            },
+            polite: { ja: '{暇|ひま}じゃありませんでした' },
+            plain: { ja: '{暇|ひま}じゃなかった' }
+          }
+        ]
+      },
+      {
+        title: {
+          vi: 'Danh từ',
+          en: 'Nouns'
+        },
+        summary: {
+          vi: 'Đổi giống tính từ な.',
+          en: 'They change the same way as な-adjectives.'
+        },
+        rows: [
+          {
+            label: {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            polite: {
+              ja: '{学|がく}{生|せい}です'
+            },
+            plain: {
+              ja: '{学|がく}{生|せい}だ'
+            }
+          },
+          {
+            label: {
+              vi: 'Phủ định',
+              en: 'Negative'
+            },
+            polite: {
+              ja: '{学|がく}{生|せい}じゃありません'
+            },
+            plain: {
+              ja: '{学|がく}{生|せい}じゃない'
+            }
+          },
+          {
+            label: {
+              vi: 'Quá khứ',
+              en: 'Past'
+            },
+            polite: {
+              ja: '{学|がく}{生|せい}でした'
+            },
+            plain: {
+              ja: '{学|がく}{生|せい}だった'
+            }
+          },
+          {
+            label: {
+              vi: 'Quá khứ phủ định',
+              en: 'Past negative'
+            },
+            polite: {
+              ja: '{学|がく}{生|せい}じゃありませんでした'
+            },
+            plain: {
+              ja: '{学|がく}{生|せい}じゃなかった'
+            }
+          }
+        ]
+      }
+    ]
   },
   forms: [
     {
@@ -1088,6 +1277,106 @@ const verbFormsGuide: VerbFormsGuide<Bilingual> = {
           en: 'drop ます, add れば'
         }
       },
+      tables: [
+        {
+          title: {
+            vi: 'Tính từ い',
+            en: 'い-adjectives'
+          },
+          summary: {
+            vi: 'Bỏ い, thêm ければ. Phủ định: đổi い thành くなければ. Riêng いい thành よければ, よくなければ.',
+            en: 'Drop い and add ければ. Negative: change い to くなければ. Only いい becomes よければ, よくなければ.'
+          },
+          columns: [
+            {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            {
+              vi: 'Phủ định',
+              en: 'Negative'
+            }
+          ],
+          rows: [
+            {
+              label: {
+                vi: 'たかい',
+                en: 'たかい'
+              },
+              polite: { ja: '{高|たか}ければ' },
+              plain: { ja: '{高|たか}くなければ' }
+            },
+            {
+              label: {
+                vi: 'いい',
+                en: 'いい'
+              },
+              polite: { ja: 'よければ' },
+              plain: { ja: 'よくなければ' }
+            }
+          ]
+        },
+        {
+          title: {
+            vi: 'Tính từ な',
+            en: 'な-adjectives'
+          },
+          summary: {
+            vi: 'Bỏ な, thêm なら. Phủ định: thêm じゃなければ.',
+            en: 'Drop な and add なら. Negative: add じゃなければ.'
+          },
+          columns: [
+            {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            {
+              vi: 'Phủ định',
+              en: 'Negative'
+            }
+          ],
+          rows: [
+            {
+              label: {
+                vi: 'ひま [な]',
+                en: 'ひま [な]'
+              },
+              polite: { ja: '{暇|ひま}なら' },
+              plain: { ja: '{暇|ひま}じゃなければ' }
+            }
+          ]
+        },
+        {
+          title: {
+            vi: 'Danh từ',
+            en: 'Nouns'
+          },
+          summary: {
+            vi: 'Thêm なら. Phủ định: thêm じゃなければ.',
+            en: 'Add なら. Negative: add じゃなければ.'
+          },
+          columns: [
+            {
+              vi: 'Khẳng định',
+              en: 'Affirmative'
+            },
+            {
+              vi: 'Phủ định',
+              en: 'Negative'
+            }
+          ],
+          rows: [
+            {
+              label: {
+                vi: 'あめ',
+                en: 'あめ'
+              },
+              polite: { ja: '{雨|あめ}なら' },
+              plain: { ja: '{雨|あめ}じゃなければ' }
+            }
+          ]
+        }
+      ],
       notes: [
         {
           vi: 'Phủ định: lấy thể ない, bỏ い, thêm ければ ({書|か}かない → {書|か}かなければ). Mẫu 〜なければ なりません của bài 17 chính là dạng này.',
@@ -1096,10 +1385,6 @@ const verbFormsGuide: VerbFormsGuide<Bilingual> = {
         {
           vi: 'Vế sau của 〜ば thường không nói ý định, mong muốn hay lời nhờ. Muốn nói những điều đó thì dùng 〜たら ({東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください, không nói {来|く}れば). Cũng có trường hợp vẫn dùng được 〜ば, xem ở bài 35.',
           en: 'The clause after 〜ば does not usually express an intention, a wish or a request. For those, use 〜たら ({東|とう}{京|きょう}へ {来|き}たら、{連|れん}{絡|らく}して ください, not {来|く}れば). In some cases 〜ば is still possible, see Lesson 35.'
-        },
-        {
-          vi: 'Tính từ và danh từ cũng chia được sang thể điều kiện, xem bảng ở bài 35.',
-          en: 'Adjectives and nouns have a conditional form too. Lesson 35 has their tables.'
         }
       ],
       patterns: [

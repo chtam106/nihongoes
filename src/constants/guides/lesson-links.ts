@@ -40,7 +40,7 @@ export function grammarPointLink(
   return {
     label: localizeGrammarPattern(jp, locale),
     ruby,
-    href: `${lessonHref(lessonNumber)}#${grammarPointAnchor(index)}`,
+    href: `${lessonHref(lessonNumber)}#${grammarPointAnchor(lesson.grammar, index)}`,
     point: lesson.grammar[index]
   };
 }

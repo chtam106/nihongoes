@@ -707,8 +707,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'After ~'
       },
       explanation: {
-        vi: 'A あとで、B: A xảy ra trước, B xảy ra sau. Ngược với まえに (bài 18).\n- Động từ: luôn ở thể た, kể cả khi nói việc sắp làm ({食|た}べた あとで).\n- Danh từ: thêm の ({仕|し}{事|ごと}の あとで).\nKhác V-てから (bài 16): V-てから coi A là việc cần xong trước, hoặc là bước chuẩn bị cho B. あとで chỉ nói rõ việc nào trước, việc nào sau, A không cần là bước chuẩn bị cho B.',
-        en: 'A あとで、B: A happens first, then B. It is the opposite of まえに (Lesson 18).\n- Verb: always the た form, even for something you are about to do ({食|た}べた あとで).\n- Noun: add の ({仕|し}{事|ごと}の あとで).\nHow it differs from V-てから (Lesson 16): V-てから treats A as something that has to be finished first, or as a step that prepares for B. あとで only makes clear which comes first and which comes after, and A need not prepare for B.'
+        vi: 'A あとで、B: A xảy ra trước, B xảy ra sau. Ngược với [まえに](n5-18: V / N の / time {前|まえ}に).\n- Động từ: luôn ở thể た, kể cả khi nói việc sắp làm ({食|た}べた あとで).\n- Danh từ: thêm の ({仕|し}{事|ごと}の あとで).\nSo với [V-てから](n5-16: V1-てから、V2): cả hai đều nói A trước, B sau.\n- V-てから: làm xong A rồi mới làm B, nhấn mạnh thứ tự. Danh từ không đi với てから.\n- あとで: chỉ nói B xảy ra vào lúc nào đó sau A, và B có thể là việc ngoài dự tính ({新|あたら}しいのを {買|か}った あとで、{時計|とけい}が {見|み}つかりました: mua cái mới rồi thì lại tìm thấy đồng hồ).\nKể việc mình làm lần lượt thì dùng mẫu nào cũng được: {食|た}べた あとで {散|さん}{歩|ぽ}します, {食|た}べてから {散|さん}{歩|ぽ}します.',
+        en: 'A あとで、B: A happens first, then B. It is the opposite of [まえに](n5-18: V / N の / time {前|まえ}に).\n- Verb: always the た form, even for something you are about to do ({食|た}べた あとで).\n- Noun: add の ({仕|し}{事|ごと}の あとで).\nCompared with [V-てから](n5-16: V1-てから、V2): both say A comes first and B after.\n- V-てから: B is done only once A is finished, stressing the order. Nouns do not go with てから.\n- あとで: only says B happens some time after A, and B can be something unexpected ({新|あたら}しいのを {買|か}った あとで、{時計|とけい}が {見|み}つかりました: after I bought a new one, I found my watch).\nWhen you tell what you do one after another, either pattern works: {食|た}べた あとで {散|さん}{歩|ぽ}します, {食|た}べてから {散|さん}{歩|ぽ}します.'
       },
       examples: [
         {
@@ -810,8 +810,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'Accompanying action'
       },
       explanation: {
-        vi: 'V1-て V2: làm V2 kèm theo việc V1 hoặc trong trạng thái V1. V1 cho biết làm V2 như thế nào.\nNgười làm V1 và V2 là một.\n- Khác V1-て、V2-て (bài 16): mẫu đó kể các việc nối tiếp nhau.\n- Khác V-ながら (bài 28): ở mẫu đó hai việc cùng kéo dài một lúc. Ở đây V1 thường chỉ làm một lần rồi giữ nguyên trong lúc làm V2 ({傘|かさ}を {持|も}って {出|で}かけます: mang ô theo khi ra ngoài).',
-        en: 'V1-て V2: do V2 with the action V1, or in the state of V1. V1 tells how V2 is done.\nThe same person does V1 and V2.\n- Unlike V1-て、V2-て (Lesson 16), which lists actions one after another.\n- Unlike V-ながら (Lesson 28), where both actions go on at the same time. Here V1 is usually done once and then stays that way during V2 ({傘|かさ}を {持|も}って {出|で}かけます: go out with an umbrella).'
+        vi: 'Dùng để nói làm một việc theo cách nào. Câu là V1-て V2: V2 là việc chính. V1 là việc làm trước rồi giữ nguyên trong lúc làm V2, nên nó cho biết V2 được làm ra sao. Người làm V1 và V2 là một.\nVí dụ: {傘|かさ}を {持|も}って {出|で}かけます (mang ô theo khi ra ngoài).\nLưu ý:\n- Khác [V1-て、V2-て](n5-16: V1-て、V2-て、V3): mẫu đó kể các việc nối tiếp nhau, xong việc này mới đến việc kia. Ở đây V1 là cách làm V2, không phải một việc riêng.\n- Khác [V-ながら](n4-28: V-ながら V): ở mẫu đó hai việc cùng kéo dài một lúc. Ở đây V1 làm xong rồi giữ nguyên trạng thái đó trong lúc làm V2.',
+        en: 'Use this to say how an action is done. The sentence is V1-て V2: V2 is the main action. V1 is done first and then kept as it is while doing V2, so it tells how V2 is done. The same person does V1 and V2.\nExample: {傘|かさ}を {持|も}って {出|で}かけます (go out with an umbrella).\nNote:\n- Unlike [V1-て、V2-て](n5-16: V1-て、V2-て、V3): that pattern lists actions one after another, each finished before the next. Here V1 is the way V2 is done, not a separate action.\n- Unlike [V-ながら](n4-28: V-ながら V): there, both actions go on at the same time. Here V1 is finished and then stays that way while you do V2.'
       },
       examples: [
         {
@@ -885,8 +885,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
         en: 'Without doing ~, ~'
       },
       explanation: {
-        vi: 'V1-ないで V2: lấy thể ない rồi thêm で (つけない → つけないで). Người làm V1 và V2 là một.\nMẫu này có hai nghĩa:\n- Làm V2 mà không làm V1, ngược với V1-て V2: しょうゆを つけないで {食|た}べます (ăn mà không chấm xì dầu).\n- Không làm V1 mà làm V2. Hai việc không thể làm cùng lúc nên chọn V2: どこも {行|い}かないで、{家|うち}で {休|やす}みます (không đi đâu mà nghỉ ở nhà).',
-        en: 'V1-ないで V2: take the ない form and add で (つけない → つけないで). The same person does V1 and V2.\nThis pattern has two meanings:\n- Do V2 without doing V1, the opposite of V1-て V2: しょうゆを つけないで {食|た}べます (eat it without dipping it in soy sauce).\n- Do V2 instead of V1. The two cannot be done at the same time, so you choose V2: どこも {行|い}かないで、{家|うち}で {休|やす}みます (stay home and rest instead of going anywhere).'
+        vi: 'Dùng khi làm một việc mà không làm một việc khác. V1 ở thể ない thêm で, V2 đứng sau. Người làm V1 và V2 là một. Mẫu này có hai nghĩa:\n- "V2 mà không V1": tả cách làm V2. V1 là việc thường làm kèm khi làm V2, nhưng lần này không làm. Ngược với V1-て V2. Ví dụ: しょうゆを つけないで {食|た}べます (ăn mà không chấm xì dầu).\n- "Thay vì V1 thì V2": V1 và V2 là hai việc không làm cùng lúc được, nên bỏ V1 và chọn V2. Ví dụ: エレベーターに {乗|の}らないで、{階|かい}{段|だん}を {使|つか}います (không đi thang máy mà đi cầu thang bộ).',
+        en: 'Use this when you do one thing without doing another. V1 takes the ない form plus で, and V2 comes after it. The same person does V1 and V2. This pattern has two meanings:\n- "V2 without V1": it tells how V2 is done. V1 is something usually done along with V2, but not this time. It is the opposite of V1-て V2. Example: しょうゆを つけないで {食|た}べます (eat it without dipping it in soy sauce).\n- "V2 instead of V1": V1 and V2 cannot be done at the same time, so you drop V1 and choose V2. Example: エレベーターに {乗|の}らないで、{階|かい}{段|だん}を {使|つか}います (take the stairs instead of the elevator).'
       },
       examples: [
         {

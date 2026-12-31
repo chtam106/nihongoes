@@ -474,8 +474,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Doing something for someone'
       },
       explanation: {
-        vi: 'A は B に (hoặc を, の) V-て あげます: A làm V giúp B. Người làm là chủ đề. Khi người được giúp là tôi thì không dùng mẫu này mà dùng V-て くれます (điểm 4). Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nDùng mẫu này khi nói với người trên thì dễ bị hiểu là kể công. Khi đó nên dùng 〜ましょうか.',
-        en: 'A は B に (or を, の) V-て あげます: A does V for B. The person who helps is the topic. When you are the one who is helped, do not use this pattern. Use V-て くれます (point 4). The particle for the person who is helped stays the same as in the sentence without あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nIf you say this to someone above you, it can sound as if you want credit for the favor. Use 〜ましょうか instead.'
+        vi: 'Dùng khi mình, hoặc ai đó, làm một việc giúp người khác, giống "làm ... cho ...". A は B に (hoặc を, の) V-て あげます: A làm V giúp B.\nNgười được giúp đi với に, を hay の là tùy động từ: giữ nguyên trợ từ của câu thường, chỉ đổi động từ sang V-て あげます.\n- Người nhận: に ({妹|いもうと}に {本|ほん}を {読|よ}んで あげます).\n- Người được đưa, được tiễn: を ({友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます).\n- Đồ của người đó: の ({友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます).\nLưu ý:\n- Người được giúp là tôi thì không dùng mẫu này mà dùng V-て くれます (điểm 4).\n- Nói mẫu này với người trên thì dễ bị hiểu là kể công. Khi đó nên dùng 〜ましょうか.',
+        en: 'Use this when you, or someone else, do something to help another person, like "do ... for ...". A は B に (or を, の) V-て あげます: A does V for B.\nWhether the person who is helped takes に, を or の depends on the verb: keep the particle of the ordinary sentence and only change the verb to V-て あげます.\n- The receiver: に ({妹|いもうと}に {本|ほん}を {読|よ}んで あげます).\n- The person you take or see off: を ({友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます).\n- Something that belongs to that person: の ({友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます).\nNote:\n- When the person who is helped is you, do not use this pattern. Use V-て くれます (point 4).\n- Said to someone above you, this pattern can sound as if you want credit for the favor. In that case, use 〜ましょうか instead.'
       },
       examples: [
         {
@@ -543,8 +543,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Having someone do something for you'
       },
       explanation: {
-        vi: 'A は B に V-て もらいます: A được B làm V giúp, hoặc A nhờ B làm V. Người thật sự làm V là B, đi với に. A là người được giúp, làm chủ đề. Khi A là tôi thì {私|わたし}は thường được lược đi.',
-        en: 'A は B に V-て もらいます: B does V for A, or A has B do V. The person who actually does V is B, marked with に. A is the person who is helped, and is the topic. When A is me, {私|わたし}は is usually left out.'
+        vi: 'Dùng khi kể rằng có người làm một việc giúp mình. Câu kể từ phía người được giúp, và cho thấy người đó coi việc ấy là được giúp, thấy biết ơn.\nA は B に V-て もらいます: A được B làm V giúp.\n- A là người được giúp, làm chủ đề. A là tôi thì {私|わたし}は thường được lược đi.\n- B là người làm V, đi với に.\nLưu ý:\n- Đây là câu kể lại việc cho người khác nghe, không phải lời cảm ơn nói với B.\n- Câu không cho biết mình có mở lời nhờ hay B tự làm, nên tiếng Việt tùy tình huống mà dịch "được B làm giúp" hay "nhờ B làm".',
+        en: 'Use this to tell that someone did something to help you. The sentence is told from the side of the person who is helped, and it shows that this person sees it as a favor and is grateful.\nA は B に V-て もらいます: B does V for A.\n- A is the person who is helped, and is the topic. When A is the speaker, {私|わたし}は is usually left out.\n- B is the person who does V, and takes に.\nNote:\n- This sentence tells someone else what happened. It is not a thank-you said to B.\n- The sentence does not show whether you asked B or B offered, so depending on the situation, English says "B did ... for me" or "I had B do ...".'
       },
       examples: [
         {
@@ -625,8 +625,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Someone does something for me'
       },
       explanation: {
-        vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が (hoặc は khi đang nói về người đó), người nhận là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi.\nTrợ từ chỉ người được giúp giữ như câu không có くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (cho tôi xem ảnh).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (dẫn tôi ra ga).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (giúp tôi chuyển nhà).',
-        en: 'B が {私|わたし}に V-て くれます: B does V for me. It describes the same event as V-て もらいます, but from the side of the person who helps. For example: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (my older brother lent me a book). The person who helps takes が (or は when you are already talking about them). The receiver is me or someone on my side, so {私|わたし}に is usually left out.\nThe particle for the person who is helped stays the same as in the sentence without くれます:\n- {私|わたし}に {写|しゃ}{真|しん}を {見|み}せて くれます (shows me photos).\n- {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます (takes me to the station).\n- {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます (helps me move).'
+        vi: 'Dùng khi kể người khác làm một việc giúp mình. B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng người giúp làm chủ ngữ.\nVí dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách).\nNgười giúp đi với が (hoặc は khi đang nói về người đó). Người được giúp là tôi hoặc người phía tôi (người nhà tôi, ...), nên {私|わたし}に thường được lược đi.\nTrợ từ chỉ người được giúp giữ như câu không có くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.',
+        en: 'Use this to tell that someone else did something to help you. B が {私|わたし}に V-て くれます: B does V for me. It is the same event as V-て もらいます, but the person who helps is the subject.\nFor example: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (my older brother lent me a book).\nThe person who helps takes が (or は when you are talking about that person). The person who is helped is me or someone on my side (my family, ...), so {私|わたし}に is usually left out.\nThe particle for the person who is helped stays the same as in the sentence without くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {駅|えき}へ {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.'
       },
 
       examples: [
@@ -647,8 +647,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi ai đã giúp thì dùng だれが. Trả lời bằng tên người đó với が. Trong câu hỏi này, người được giúp là người nghe hoặc người phía họ.',
-          en: "To ask who helped, use だれが. Answer with the person's name and が. In this question, the person who was helped is the listener or someone on their side."
+          vi: 'Hỏi ai đã giúp người nghe: だれが + V-て くれましたか. Người được giúp ở đây là người mình đang hỏi (hoặc người nhà của họ), không phải mình.\nTrả lời: tên người giúp + が + V-て くれました. Lúc này người được giúp là người trả lời.',
+          en: "To ask who helped the listener: だれが + V-て くれましたか. Here the person who was helped is the one you are asking (or their family), not you.\nAnswer: the helper's name + が + V-て くれました. Now the person who was helped is the one answering."
         },
         examples: [
           {
@@ -733,8 +733,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
         en: 'Making the thing the topic'
       },
       explanation: {
-        vi: 'Như ở bài 17, tân ngữ của câu có thể đưa lên làm chủ đề với は. Khi đó người làm hành động đi với が. Ví dụ: この {時計|とけい}は {父|ちち}が くれました (từ câu {父|ちち}が この {時計|とけい}を くれました). Khi cả hai người đã biết đang nói về cái gì thì phần N1 は thường được lược đi.',
-        en: 'As in Lesson 17, the object of a sentence can become the topic with は. The person who does the action then takes が. For example: この {時計|とけい}は {父|ちち}が くれました (from {父|ちち}が この {時計|とけい}を くれました). When both people already know what they are talking about, the N1 は part is usually left out.'
+        vi: 'Dùng khi đang nói về một món đồ và muốn cho biết ai đã cho, đã làm ra hay đã chụp nó. Món đồ lên đầu câu với は, người làm đi với が.\nVí dụ: {父|ちち}が この {時計|とけい}を くれました → この {時計|とけい}は {父|ちち}が くれました (cái đồng hồ này là bố tôi cho).\nBạn đã học cách [đổi を thành は](n5-17: Topic は (を→は)). Điểm mới ở đây: món đồ với は đứng lên đầu câu, trước người làm (〜が), vì nó là điều đang nói tới.\nLưu ý: khi cả hai người đã biết đang nói về cái gì thì món đồ đi với は thường được lược đi: {母|はは}が {作|つく}って くれました, không cần nói この セーターは.',
+        en: 'Use this when you are talking about an object and want to say who gave it, made it or took it. The object comes first with は, and the person who did it takes が.\nFor example: {父|ちち}が この {時計|とけい}を くれました → この {時計|とけい}は {父|ちち}が くれました (my father gave me this watch).\nYou have learned how to [change を to は](n5-17: Topic は (を→は)). What is new here: the object with は comes at the start of the sentence, before the person who did it (〜が), because it is what you are talking about.\nNote: when both people already know what is being talked about, the object with は is usually left out: {母|はは}が {作|つく}って くれました, with no need to say この セーターは.'
       },
 
       examples: [

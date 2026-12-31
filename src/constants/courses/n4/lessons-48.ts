@@ -336,8 +336,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Causative form'
       },
       explanation: {
-        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, anh chị với em, cấp trên với cấp dưới, ... Phải dựa vào ngữ cảnh để biết là bắt hay cho phép.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).\nSau khi đổi, động từ chia tiếp như nhóm II: かかせます → かかせる, かかせない, かかせて.\nKhông dùng thể này để kể việc người khác giúp mình. Người trên giúp thì dùng V-て いただきます (bài 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (Tôi được trưởng phòng giải thích cho). Bạn bè hoặc người dưới giúp thì dùng V-て もらいます (bài 24).\nĐừng nhầm với thể bị động (bài 37): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
-        en: 'Used when someone makes or lets a person below them do something: parents with children, older with younger brothers and sisters, a boss with staff. The context tells you whether it means make or let.\n- Group 1: change the sound before ます from the い row to the あ row, then add せます (かきます → かかせます). The sound い itself becomes わ (かいます → かわせます).\n- Group 2: drop ます and add させます (たべます → たべさせます).\n- Group 3: します → させます, {来|き}ます → {来|こ}させます (read こさせます).\nThe new verb then conjugates like a Group 2 verb: かかせます → かかせる, かかせない, かかせて.\nDo not use this form to say that someone helped you. When someone above you helps, use V-て いただきます (Lesson 41): {部|ぶ}{長|ちょう}に {説|せつ}{明|めい}して いただきました (The department manager explained it to me). When a friend or someone below you helps, use V-て もらいます (Lesson 24).\nDo not mix it up with the passive form (Lesson 37): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
+        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, cấp trên với cấp dưới, ... Dựa vào ngữ cảnh để biết là bắt hay cho phép.\n[Xem cách chia thể sai khiến ở đây](/guides/verb-forms#causative).\nLưu ý:\n- Không dùng thể này để kể việc người khác giúp mình. Người trên giúp thì dùng [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります), bạn bè hoặc người dưới giúp thì dùng [V-て もらいます](n5-24: V-て もらいます).\n- Đừng nhầm với [thể bị động](n4-37: N1 は N2 に V-passive): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
+        en: 'Used when someone above makes or lets someone below them do something: parents with children, a boss with staff, ... The context tells you whether it means make or let.\n[See how to make the causative form here](/guides/verb-forms#causative).\nNote:\n- Do not use this form to say that someone helped you. When someone above you helps, use [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります). When a friend or someone below you helps, use [V-て もらいます](n5-24: V-て もらいます).\n- Do not mix it up with [the passive form](n4-37: N1 は N2 に V-passive): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
       },
 
       examples: [
@@ -401,8 +401,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Người bị bắt hoặc được cho phép làm đi với を hay に, tùy động từ:\n- Nội động từ: người + を.\n- Ngoại động từ: người + に, tân ngữ + を.\n- Nội động từ có nơi đi qua + を ({道|みち}を {歩|ある}きます): người + に, để câu không có hai を.',
-        en: 'The person who is made or allowed to act takes を or に, depending on the verb:\n- Intransitive verb: person + を.\n- Transitive verb: person + に, object + を.\n- Intransitive verb with a place passed through + を ({道|みち}を {歩|ある}きます): person + に, so that the sentence does not have two を.'
+        vi: 'Trong câu sai khiến, người bị bắt hoặc được cho làm đi với を hay に, tùy động từ:\n- Nội động từ (không có を, như {立|た}ちます, {行|い}きます): người + を ({先|せん}{生|せい}は {学|がく}{生|せい}を {立|た}たせました, thầy giáo bắt học sinh đứng dậy).\n- Ngoại động từ (có を, như {言|い}います, {食|た}べます): người + に, を vẫn đi với thứ chịu tác động ({生|せい}{徒|と}に {意|い}{見|けん}を {言|い}わせました).\n- Nội động từ có nơi đi qua + を ({道|みち}を {歩|ある}きます): người + に, để câu không có hai を.',
+        en: 'In a causative sentence, the person who is made or allowed to act takes を or に, depending on the verb:\n- Intransitive verbs (no を, such as {立|た}ちます, {行|い}きます): person + を ({先|せん}{生|せい}は {学|がく}{生|せい}を {立|た}たせました, the teacher made the students stand up).\n- Transitive verbs (with を, such as {言|い}います, {食|た}べます): person + に, and を stays with the thing acted on ({生|せい}{徒|と}に {意|い}{見|けん}を {言|い}わせました).\n- Intransitive verbs with a place passed through + を ({道|みち}を {歩|ある}きます): person + に, so that the sentence does not have two を.'
       },
       examples: [
         {
@@ -476,8 +476,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Asking permission very politely'
       },
       explanation: {
-        vi: 'Dùng để xin phép người nghe cho mình làm gì, một cách rất lịch sự.\n- V-て いただけませんか (bài 26): nhờ người nghe làm.\n- V-させて いただけませんか: người nói xin được làm.\nV-ても いいですか (bài 15) cũng là xin phép nhưng không lịch sự bằng.',
-        en: 'A very polite way to ask the listener for permission to do something yourself.\n- V-て いただけませんか (Lesson 26): you ask the listener to do it.\n- V-させて いただけませんか: you ask to be allowed to do it.\nV-ても いいですか (Lesson 15) also asks for permission, but it is less polite.'
+        vi: 'Dùng để xin phép người nghe cho mình làm gì, một cách rất lịch sự.\n- [V-て いただけませんか](n4-26: V-て いただけませんか): nhờ người nghe làm.\n- V-させて いただけませんか: người nói xin được làm.\n[V-ても いいですか](n5-15: V-ても いいですか / V-ても いいです) cũng là xin phép nhưng không lịch sự bằng.',
+        en: 'A very polite way to ask the listener for permission to do something yourself.\n- [V-て いただけませんか](n4-26: V-て いただけませんか): you ask the listener to do it.\n- V-させて いただけませんか: you ask to be allowed to do it.\n[V-ても いいですか](n5-15: V-ても いいですか / V-ても いいです) also asks for permission, but it is less polite.'
       },
       examples: [],
       answers: {
