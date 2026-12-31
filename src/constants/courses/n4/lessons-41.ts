@@ -696,8 +696,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         en: 'Favors with people above or below you'
       },
       explanation: {
-        vi: 'いただきます, くださいます, やります cũng đứng sau thể て để nói việc làm giúp, thay cho [V-て もらいます](n5-24: V-て もらいます), [V-て くれます](n5-24: V-て くれます), [V-て あげます](n5-24: V-て あげます):\n- V-て いただきます: tôi được người trên làm giúp. Người làm đi với に.\n- V-て くださいます: người trên làm giúp tôi. Người làm đi với が.\n- V-て やります: tôi làm giúp người dưới hoặc con vật. Với người thì nay hay dùng V-て あげます.\nCùng một việc nói được hai cách: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (trưởng phòng đã sửa báo cáo giúp tôi).',
-        en: 'いただきます, くださいます and やります also follow the て form to talk about favors, instead of [V-て もらいます](n5-24: V-て もらいます), [V-て くれます](n5-24: V-て くれます) and [V-て あげます](n5-24: V-て あげます):\n- V-て いただきます: I receive a favor from someone above me (they do something for me). The person who does it takes に.\n- V-て くださいます: someone above me does something for me. The person who does it takes が.\n- V-て やります: I do something for someone below me or for an animal. For people, V-て あげます is common now.\nYou can say the same thing in two ways: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (the department manager corrected my report for me).'
+        vi: 'いただきます, くださいます, やります cũng đứng sau thể て để nói việc làm giúp, thay cho [V-て もらいます](n5-24: V-て もらいます), [V-て くれます](n5-24: V-て くれます), [V-て あげます](n5-24: V-て あげます):\n- V-て いただきます: tôi được người trên làm giúp. Người làm đi với に.\n- V-て くださいます: người trên làm giúp tôi. Người làm đi với が.\n- V-て やります: tôi làm giúp người dưới hoặc con vật. Với người thì nay hay dùng V-て あげます.\nCùng một việc nói được hai cách. Ví dụ: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (trưởng phòng đã sửa báo cáo giúp tôi).',
+        en: 'いただきます, くださいます and やります also follow the て form to talk about favors, instead of [V-て もらいます](n5-24: V-て もらいます), [V-て くれます](n5-24: V-て くれます) and [V-て あげます](n5-24: V-て あげます):\n- V-て いただきます: I receive a favor from someone above me (they do something for me). The person who does it takes に.\n- V-て くださいます: someone above me does something for me. The person who does it takes が.\n- V-て やります: I do something for someone below me or for an animal. For people, V-て あげます is common now.\nYou can say the same thing in two ways. For example: {部|ぶ}{長|ちょう}が レポートを {直|なお}して くださいました = {部|ぶ}{長|ちょう}に レポートを {直|なお}して いただきました (the department manager corrected my report for me).'
       },
       examples: [
         {
@@ -763,10 +763,10 @@ export const n4Lesson41: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{荷|に}{物|もつ}が{重|おも}い',
-          answer: 'んですが',
-          after: '、ちょっと{手|て}{伝|つだ}ってくださいませんか？',
-          distractors: ['んですか', 'のに', 'ように'],
+          before: '{荷|に}{物|もつ}が{重|おも}いんですが、ちょっと{手|て}{伝|つだ}って',
+          answer: 'くださいませんか',
+          after: '？',
+          distractors: ['ください', 'くださいましたか', 'くれましたか'],
           meaning: {
             vi: 'Hành lý nặng quá, anh/chị giúp tôi một chút được không ạ?',
             en: 'My luggage is heavy. Could you help me a little, please?'
@@ -778,8 +778,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
         en: 'Asking politely'
       },
       explanation: {
-        vi: 'Dùng để nhờ người nghe làm giúp. Mức lịch sự tăng dần: [〜て ください](n5-14: V-て ください), 〜て くださいませんか, [〜て いただけませんか](n4-26: V-て いただけませんか).\nTrước lời nhờ hay nói lý do bằng 〜んですが.',
-        en: 'Use it to ask the listener to do something for you. From less to more polite: [〜て ください](n5-14: V-て ください), 〜て くださいませんか, [〜て いただけませんか](n4-26: V-て いただけませんか).\nThe reason often comes before the request, with 〜んですが.'
+        vi: 'Dùng để nhờ người nghe làm giúp. Mức lịch sự tăng dần: [〜て ください](n5-14: V-て ください), 〜て くださいませんか, [〜て いただけませんか](n4-26: V-て いただけませんか).\nTrước lời nhờ hay nói lý do bằng [〜んですが](n4-26: Plain form ＋ んですが).',
+        en: 'Use it to ask the listener to do something for you. From less to more polite: [〜て ください](n5-14: V-て ください), 〜て くださいませんか, [〜て いただけませんか](n4-26: V-て いただけませんか).\nThe reason often comes before the request, with [〜んですが](n4-26: Plain form ＋ んですが).'
       },
       examples: [],
       answers: {
@@ -838,20 +838,20 @@ export const n4Lesson41: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}',
-          answer: 'の',
-          after: 'お{土産|みやげ}に{人|にん}{形|ぎょう}を{買|か}いました。',
-          distractors: ['に', 'を', 'な'],
+          before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}のお{土産|みやげ}',
+          answer: 'に',
+          after: '{人|にん}{形|ぎょう}を{買|か}いました。',
+          distractors: ['へ', 'を', 'が'],
           meaning: {
             vi: 'Tôi mua búp bê làm quà trong chuyến du lịch Hokkaido.',
             en: 'I bought a doll as a souvenir of my trip to Hokkaido.'
           }
         },
         {
-          before: '{父|ちち}の{誕|たん}{生|じょう}{日|び}のプレゼントにネクタイ',
-          answer: 'を',
-          after: 'あげました。',
-          distractors: ['が', 'に', 'で'],
+          before: '{父|ちち}の{誕|たん}{生|じょう}{日|び}のプレゼント',
+          answer: 'に',
+          after: 'ネクタイをあげました。',
+          distractors: ['へ', 'が', 'を'],
           meaning: {
             vi: 'Tôi đã tặng bố cà vạt làm quà sinh nhật.',
             en: 'I gave my father a tie as a birthday present.'

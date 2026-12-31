@@ -407,8 +407,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Passive form as respectful language'
       },
       explanation: {
-        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình hay của người nhà mình. [Khiêm nhường ngữ](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) sẽ học ở bài sau.\nCách thứ nhất là dùng động từ giống hệt [thể bị động](n4-37: N1 は N2 に V-passive), rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
-        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you or your own family do. [Humble language](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) comes later.\nThe first way is a verb form that looks exactly like [the passive form](n4-37: N1 は N2 に V-passive) and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
+        vi: 'Kính ngữ ({敬|けい}{語|ご}) là cách nói tỏ lòng kính trọng. Dùng khi nói với người trên, người không quen hoặc chưa thân, khi nói về người trên, và ở nơi trang trọng.\nBài này học tôn kính ngữ ({尊|そん}{敬|けい}{語|ご}), để kính trọng người làm hành động, nên không dùng cho việc của mình hay của người nhà mình. [Khiêm nhường ngữ](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) sẽ học ở bài sau.\nCách thứ nhất là dùng động từ giống hệt thể bị động, rồi chia tiếp như nhóm II: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\n[Xem cách chia thể bị động ở đây](/guides/verb-forms#passive).\nKhác với câu bị động, chủ ngữ ở đây chính là người làm: {先|せん}{生|せい}は {書|か}かれます là "thầy viết".',
+        en: 'Honorific language ({敬|けい}{語|ご}) shows respect. Use it when you talk to people above you, people you do not know or are not close to, when you talk about people above you, and in formal situations.\nThis lesson covers respectful language ({尊|そん}{敬|けい}{語|ご}), which shows respect for the person who does the action, so never use it for what you or your own family do. [Humble language](n4-50: お／ご 〜 します (kenjougo I)) ({謙|けん}{譲|じょう}{語|ご}) comes later.\nThe first way is a verb form that looks exactly like the passive form and conjugates like a Group 2 verb: {書|か}かれます, {書|か}かれる, {書|か}かれない, {書|か}かれて.\n[See how to make the passive form here](/guides/verb-forms#passive).\nUnlike in a passive sentence, the subject is the person who does the action: {先|せん}{生|せい}は {書|か}かれます is "the teacher writes".'
       },
 
       examples: [
@@ -508,8 +508,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'More respectful than V-られます'
       },
       explanation: {
-        vi: 'Dùng khi nói về việc làm của người mình kính trọng (cấp trên, thầy cô, khách). Nghĩa của động từ không đổi. Cách nói này kính trọng hơn V-られます.\nCách ghép: bỏ ます, thêm お ở trước và になります ở sau ({帰|かえ}ります → お{帰|かえ}りになります).\nLưu ý: không dùng mẫu này với:\n- Động từ chỉ có một chữ kana trước ます: みます, ねます, ...\n- Động từ nhóm III: します → なさいます, {来|き}ます → いらっしゃいます (xem điểm sau).\n- Động từ có dạng kính ngữ riêng, như {行|い}きます → いらっしゃいます (xem điểm sau).',
-        en: 'Use it when you talk about what someone you respect (a boss, a teacher, a customer) does. The meaning of the verb does not change. This is more respectful than V-られます.\nHow to make it: drop ます, then add お before and になります after ({帰|かえ}ります → お{帰|かえ}りになります).\nNote: do not use this pattern with:\n- Verbs with only one kana before ます: みます, ねます, ...\n- Group 3 verbs: します → なさいます, {来|き}ます → いらっしゃいます (see the next point).\n- Verbs that have their own respectful form, such as {行|い}きます → いらっしゃいます (see the next point).'
+        vi: 'Dùng khi nói về việc làm của người mình kính trọng (cấp trên, thầy cô, khách). Nghĩa của động từ không đổi. Cách nói này kính trọng hơn V-られます.\nCách ghép: bỏ ます, thêm お ở trước và になります ở sau ({帰|かえ}ります → お{帰|かえ}りになります).\nLưu ý: không dùng mẫu này với:\n- Động từ chỉ có một chữ kana trước ます: みます, ねます, ...\n- Động từ nhóm III: します → なさいます, {来|き}ます → いらっしゃいます.\n- Động từ có [dạng kính ngữ riêng](n4-49: Special honorific verbs), như {行|い}きます → いらっしゃいます.',
+        en: 'Use it when you talk about what someone you respect (a boss, a teacher, a customer) does. The meaning of the verb does not change. This is more respectful than V-られます.\nHow to make it: drop ます, then add お before and になります after ({帰|かえ}ります → お{帰|かえ}りになります).\nNote: do not use this pattern with:\n- Verbs with only one kana before ます: みます, ねます, ...\n- Group 3 verbs: します → なさいます, {来|き}ます → いらっしゃいます.\n- Verbs that have [their own respectful form](n4-49: Special honorific verbs), such as {行|い}きます → いらっしゃいます.'
       },
 
       examples: [
@@ -580,7 +580,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           before: 'ワット{先|せん}{生|せい}は{研|けん}{究|きゅう}{室|しつ}に',
           answer: 'いらっしゃいます',
           after: '。',
-          distractors: ['おります', 'まいります', 'ございます'],
+          distractors: ['おります', 'いらっしゃります', 'ございます'],
           meaning: {
             vi: 'Thầy Watt đang ở phòng nghiên cứu. (kính ngữ)',
             en: 'Professor Watt is in his research office. (respectful)'
@@ -590,7 +590,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           before: 'どうぞ',
           answer: '{召|め}し{上|あ}がって',
           after: 'ください。',
-          distractors: ['いただいて', '{申|もう}し{上|あ}げて', '{差|さ}し{上|あ}げて'],
+          distractors: ['いただいて', 'いらっしゃって', '{差|さ}し{上|あ}げて'],
           meaning: {
             vi: 'Xin mời dùng ạ. (kính ngữ)',
             en: 'Please help yourself. (respectful)'
@@ -600,7 +600,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
           before: 'お{名|な}{前|まえ}は{何|なん}と',
           answer: 'おっしゃいますか',
           after: '？',
-          distractors: ['{申|もう}しますか', '{申|もう}し{上|あ}げますか', 'いたしますか'],
+          distractors: ['お{言|い}いになりますか', 'おっしゃりますか', 'なさいますか'],
           meaning: {
             vi: 'Quý danh của anh/chị là gì ạ? (kính ngữ)',
             en: 'May I ask your name? (respectful)'
@@ -747,8 +747,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
         en: 'Polite invitations and instructions'
       },
       explanation: {
-        vi: 'Dùng để mời, hướng dẫn hoặc nhờ, kính trọng hơn [〜てください](n5-14: V-て ください):\n- Nhóm I, II: お + động từ bỏ ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Nhóm III (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). Riêng {電|でん}{話|わ}します dùng お: お{電|でん}{話|わ}ください.\nĐộng từ chỉ có một âm tiết trước ます (みます, ねます, ...) không dùng mẫu này.\nĐộng từ có dạng kính ngữ riêng thì lấy thể て của dạng đó + ください: {召|め}し{上|あ}がってください, いらっしゃってください. Riêng ご{覧|らん}になってください hay nói gọn là ご{覧|らん}ください.',
-        en: 'Use it to invite someone to do something, to give instructions or to make a request. It is more respectful than [〜てください](n5-14: V-て ください):\n- Groups 1 and 2: お + the verb without ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Group 3 (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). {電|でん}{話|わ}します takes お: お{電|でん}{話|わ}ください.\nVerbs with only one syllable before ます (みます, ねます, ...) do not take this pattern.\nVerbs with their own respectful form use the て form of that respectful verb + ください: {召|め}し{上|あ}がってください, いらっしゃってください. ご{覧|らん}になってください is often shortened to ご{覧|らん}ください.'
+        vi: 'Dùng để mời, hướng dẫn hoặc nhờ, kính trọng hơn [〜てください](n5-14: V-て ください):\n- Nhóm I, II: お + động từ bỏ ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Nhóm III (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). Riêng {電|でん}{話|わ}します dùng お: お{電|でん}{話|わ}ください.\nĐộng từ chỉ có một chữ kana trước ます (みます, ねます, ...) không dùng mẫu này.\nĐộng từ có dạng kính ngữ riêng thì lấy thể て của dạng đó + ください: {召|め}し{上|あ}がってください, いらっしゃってください. Riêng ご{覧|らん}になってください hay nói gọn là ご{覧|らん}ください.',
+        en: 'Use it to invite someone to do something, to give instructions or to make a request. It is more respectful than [〜てください](n5-14: V-て ください):\n- Groups 1 and 2: お + the verb without ます + ください ({待|ま}ちます → お{待|ま}ちください).\n- Group 3 (N + します): ご + N + ください ({注|ちゅう}{意|い}します → ご{注|ちゅう}{意|い}ください). {電|でん}{話|わ}します takes お: お{電|でん}{話|わ}ください.\nVerbs with only one kana before ます (みます, ねます, ...) do not take this pattern.\nVerbs with their own respectful form use the て form of that respectful verb + ください: {召|め}し{上|あ}がってください, いらっしゃってください. ご{覧|らん}になってください is often shortened to ご{覧|らん}ください.'
       },
 
       examples: [

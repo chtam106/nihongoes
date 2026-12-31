@@ -937,11 +937,11 @@ export const n5Lesson12: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'So sánh hơn (より)',
-        en: 'Comparing two things (より)'
+        vi: 'So sánh hơn',
+        en: 'Comparing two things'
       },
       explanation: {
-        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2). Tính từ thì nói về N1, chủ đề của câu. Tính từ giữ nguyên dạng, không cần thêm từ "hơn". Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.',
+        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2). Tính từ thì nói về N1, chủ đề của câu. より đã mang nghĩa "hơn", tính từ giữ nguyên dạng. Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.',
         en: 'N1 は N2 より adjective: N1 is more (adjective) than N2. より goes right after the thing you compare against (N2), and the adjective describes N1, the topic. The adjective itself does not change: there is no ending like "-er" and no word like "more". For "much more", put ずっと before the adjective.'
       },
       examples: [
@@ -969,8 +969,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Đúng thì đáp はい, rồi nhắc lại tính từ. Không đúng thì nói bên kia hơn: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (Không, Osaka lạnh hơn), xem mẫu ngay dưới.',
-          en: 'If it is true, say はい and repeat the adjective. If not, say that it is the other one: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (No, Osaka is colder). See the next pattern below.'
+          vi: 'Đúng thì đáp はい, rồi nhắc lại tính từ. Không đúng thì nói bên kia hơn: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (Không, Osaka lạnh hơn), xem [N の ほうが](n5-12: N1 と N2 と どちらが / N の ほうが).',
+          en: 'If it is true, say はい and repeat the adjective. If not, say that it is the other one: いいえ、{大|おお}{阪|さか}の ほうが {寒|さむ}いです (No, Osaka is colder). See [N の ほうが](n5-12: N1 と N2 と どちらが / N の ほうが).'
         },
         examples: [
           {
@@ -1053,8 +1053,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Hỏi cái nào hơn (どちら)',
-        en: 'Asking which one is more... (どちら)'
+        vi: 'Chọn một trong hai',
+        en: 'Which of the two'
       },
       explanation: {
         vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. So sánh gì cũng dùng どちら: người, vật, nơi chốn hay thời gian ({春|はる}と {秋|あき}と どちらが {好|す}きですか). [どちら](n5-3: N は どこ / どちら ですか) khi hỏi nơi chốn là cách hỏi lịch sự "ở đâu, phía nào", còn ở đây là "cái nào trong hai". Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.',
@@ -1174,8 +1174,8 @@ export const n5Lesson12: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'So sánh nhất (いちばん)',
-        en: 'The most, the best (いちばん)'
+        vi: 'So sánh nhất',
+        en: 'The most, the best'
       },
       explanation: {
         vi: 'Dùng khi chọn ra một thứ đứng đầu trong ba thứ trở lên. いちばん nghĩa là "nhất", đứng ngay trước tính từ.\nNhóm để chọn được nêu trước, rồi thêm で hoặc の {中|なか}で (trong số, {中|なか} là "bên trong").\nHỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Sau từ để hỏi dùng が, không dùng は, như [{何|なに}が ありますか](n5-10: Place に N が あります / います).\nKhi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか (trong sushi, tempura và sukiyaki, bạn thích món nào nhất?).',

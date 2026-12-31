@@ -1252,8 +1252,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Nhận lời thì nói ええ、いいですね (ừ, hay đấy), hoặc ええ rồi đổi ます thành ましょう (cùng ... nhé): ええ、しましょう.\nTừ chối thì nói lửng すみません、ちょっと…… (xin lỗi, hơi khó...), không từ chối thẳng. ちょっと vốn nghĩa là "một chút", nói lửng như vậy là ngụ ý không tiện.',
-          en: 'To accept, say ええ、いいですね (sure, sounds good), or ええ and change ます to ましょう (let\'s ...): ええ、しましょう.\nTo decline, trail off with すみません、ちょっと…… (sorry, it\'s a bit...) instead of saying no directly. ちょっと itself means "a little", and trailing off like this hints that it is not convenient.'
+          vi: 'Nhận lời thì nói ええ、いいですね (ừ, hay đấy), hoặc ええ rồi đổi ます thành [ましょう](n5-6: V ましょう) (cùng ... nhé): ええ、しましょう.\nTừ chối thì nói lửng すみません、ちょっと…… (xin lỗi, hơi khó...), không từ chối thẳng. ちょっと vốn nghĩa là "một chút", nói lửng như vậy là ngụ ý không tiện.',
+          en: 'To accept, say ええ、いいですね (sure, sounds good), or ええ and change ます to [ましょう](n5-6: V ましょう) (let\'s ...): ええ、しましょう.\nTo decline, trail off with すみません、ちょっと…… (sorry, it\'s a bit...) instead of saying no directly. ちょっと itself means "a little", and trailing off like this hints that it is not convenient.'
         },
         examples: [
           {
@@ -1356,8 +1356,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Suggesting with ましょう'
       },
       explanation: {
-        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. ませんか để người nghe tự quyết định, còn ましょう dùng khi nghĩ người nghe cũng đồng ý, hoặc để chốt việc cùng làm.',
-        en: 'ましょう means "let\'s": it actively suggests doing something together, and it is also used to accept an invitation. ませんか leaves the decision to the listener, while ましょう is for when you think the listener will agree, or to settle a plan you are making together.'
+        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. [ませんか](n5-6: V ませんか) để người nghe tự quyết định, còn ましょう dùng khi nghĩ người nghe cũng đồng ý, hoặc để chốt việc cùng làm.',
+        en: 'ましょう means "let\'s": it actively suggests doing something together, and it is also used to accept an invitation. [ませんか](n5-6: V ませんか) leaves the decision to the listener, while ましょう is for when you think the listener will agree, or to settle a plan you are making together.'
       },
       examples: [
         {

@@ -738,8 +738,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'A series of actions'
       },
       explanation: {
-        vi: 'Nối các việc theo thứ tự xảy ra: đổi động từ sang [thể て](n5-14: V-て ください), thêm dấu phẩy rồi nói việc tiếp theo. Chỉ động từ cuối cho biết thì (ます, ました). と chỉ nối danh từ, không dùng để nối các việc. {歩|ある}いて (đi bộ) cũng là thể て, của động từ {歩|ある}きます.',
-        en: 'Link actions in the order they happen: change the verb to [the て form](n5-14: V-て ください), add a comma, then say the next action. Only the last verb shows the tense (ます, ました). と only links nouns, so do not use it to link actions. {歩|ある}いて (on foot) is a て form too, from the verb {歩|ある}きます.'
+        vi: 'Nối các việc theo thứ tự xảy ra: đổi động từ sang [thể て](/guides/verb-forms#te), thêm dấu phẩy rồi nói việc tiếp theo. Chỉ động từ cuối cho biết thì (ます, ました). [と](n5-4: N1 と N2) chỉ nối danh từ, không dùng để nối các việc. {歩|ある}いて (đi bộ) cũng là thể て, của động từ {歩|ある}きます.',
+        en: 'Link actions in the order they happen: change the verb to [the て form](/guides/verb-forms#te), add a comma, then say the next action. Only the last verb shows the tense (ます, ました). [と](n5-4: N1 と N2) only links nouns, so do not use it to link actions. {歩|ある}いて (on foot) is a て form too, from the verb {歩|ある}きます.'
       },
       examples: [
         {
@@ -813,8 +813,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Linking い-adjectives'
       },
       explanation: {
-        vi: 'Bỏ い cuối của tính từ い rồi thêm くて ({広|ひろ}い → {広|ひろ}くて). Riêng いい đổi thành よくて. Chỉ tính từ cuối mang đuôi câu (です, でした). Mẫu này nối hai ý cùng chiều (cùng khen hoặc cùng chê). Hai ý trái nhau thì dùng が. Ví dụ: {広|ひろ}いですが、{古|ふる}いです (rộng nhưng cũ).',
-        en: "Drop the final い of an い-adjective and add くて ({広|ひろ}い → {広|ひろ}くて). いい is the exception: it becomes よくて. Only the last adjective carries the ending (です, でした). This pattern links two points that go the same way (both good or both bad). For two opposite points, use が. For example: {広|ひろ}いですが、{古|ふる}いです (it's spacious, but old)."
+        vi: 'Dùng để nối hai lời nhận xét cùng chiều (cùng khen hoặc cùng chê) bằng tính từ い. Bỏ い cuối của tính từ rồi thêm くて ({広|ひろ}い → {広|ひろ}くて). Riêng いい đổi thành よくて. Chỉ tính từ cuối mang đuôi câu (です, でした). Hai ý trái nhau thì dùng [が](n5-8: A が、 B). Ví dụ: {広|ひろ}いですが、{古|ふる}いです (rộng nhưng cũ).',
+        en: "Use this to link two comments made with い-adjectives that go the same way (both good or both bad). Drop the final い of the adjective and add くて ({広|ひろ}い → {広|ひろ}くて). いい is the exception: it becomes よくて. Only the last adjective carries the ending (です, でした). For two opposite points, use [が](n5-8: A が、 B). For example: {広|ひろ}いですが、{古|ふる}いです (it's spacious, but old)."
       },
       examples: [
         {
@@ -895,8 +895,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Linking nouns and な-adjectives'
       },
       explanation: {
-        vi: 'Dùng khi nói liền hai điều về cùng một người hay vật trong một câu, mà điều thứ nhất là tính từ な hoặc danh từ. Đổi です của câu thứ nhất thành で rồi nói tiếp câu thứ hai. Chỉ vế cuối cho biết thì (です, でした).\n- Tính từ な: bỏ な rồi thêm で ({静|しず}か [な] → {静|しず}かで).\n- Danh từ: thêm で ngay sau danh từ, nói A là gì rồi kể thêm một điều về A.\nVí dụ: この {町|まち}は {静|しず}かです + きれいです → この {町|まち}は {静|しず}かで、きれいです.\nLưu ý:\n- きれい cũng là tính từ な nên nối thành きれいで, không phải きれくて.\n- Khi nối hai lời nhận xét bằng tính từ, hai ý phải cùng chiều (cùng khen hoặc cùng chê), giống くて ở điểm trước. Nối sau danh từ thì chỉ là kể thêm, không cần xét khen hay chê.\n- で này khác [と](n5-4: N1 と N2): と ghép hai danh từ thành một cụm ({土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}), còn で nối hai câu nói về cùng một người, vật.',
-        en: 'Use this to say two things in a row about the same person or thing in one sentence, when the first is a な-adjective or a noun. Change the です of the first sentence to で, then say the second. Only the last part shows the tense (です, でした).\n- な-adjective: drop な and add で ({静|しず}か [な] → {静|しず}かで).\n- Noun: add で right after the noun, to say what A is and then add one more thing about A.\nExample: この {町|まち}は {静|しず}かです + きれいです → この {町|まち}は {静|しず}かで、きれいです.\nNotes:\n- きれい is a な-adjective too, so it becomes きれいで, not きれくて.\n- When you link two comments made with adjectives, they must go the same way (both praise or both criticism), like くて in the previous point. After a noun you are just adding information, so praise or criticism does not matter.\n- This で is different from [と](n5-4: N1 と N2): と joins two nouns into one phrase ({土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}), while で links two sentences about the same person or thing.'
+        vi: 'Dùng khi nói liền hai điều về cùng một người hay vật trong một câu, mà điều thứ nhất là tính từ な hoặc danh từ. Đổi です của câu thứ nhất thành で rồi nói tiếp câu thứ hai. Chỉ vế cuối cho biết thì (です, でした).\n- Tính từ な: bỏ な rồi thêm で ({静|しず}か [な] → {静|しず}かで).\n- Danh từ: thêm で ngay sau danh từ, nói người hay vật đó là gì rồi kể thêm một điều nữa về nó.\nVí dụ: この {町|まち}は {静|しず}かです + きれいです → この {町|まち}は {静|しず}かで、きれいです.\nLưu ý:\n- きれい cũng là tính từ な nên nối thành きれいで, không phải きれくて.\n- Khi nối hai lời nhận xét bằng tính từ, hai ý phải cùng chiều (cùng khen hoặc cùng chê), giống [くて](n5-16: い-adj-くて、い-adj). Nối sau danh từ thì chỉ là kể thêm, không cần xét khen hay chê.\n- で này khác [と](n5-4: N1 と N2): と ghép hai danh từ thành một cụm ({土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}), còn で nối hai câu nói về cùng một người, vật.',
+        en: 'Use this to say two things in a row about the same person or thing in one sentence, when the first is a な-adjective or a noun. Change the です of the first sentence to で, then say the second. Only the last part shows the tense (です, でした).\n- な-adjective: drop な and add で ({静|しず}か [な] → {静|しず}かで).\n- Noun: add で right after the noun, to say what the person or thing is and then add one more thing about it.\nExample: この {町|まち}は {静|しず}かです + きれいです → この {町|まち}は {静|しず}かで、きれいです.\nNotes:\n- きれい is a な-adjective too, so it becomes きれいで, not きれくて.\n- When you link two comments made with adjectives, they must go the same way (both praise or both criticism), like [くて](n5-16: い-adj-くて、い-adj). After a noun you are just adding information, so praise or criticism does not matter.\n- This で is different from [と](n5-4: N1 と N2): と joins two nouns into one phrase ({土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}), while で links two sentences about the same person or thing.'
       },
       examples: [
         {
@@ -945,13 +945,13 @@ export const n5Lesson16: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{大|だい}{学|がく}を{出|で}',
-          answer: 'てから',
-          after: '、この{会|かい}{社|しゃ}で{働|はたら}いています。',
-          distractors: ['から', 'ますから', 'てまで'],
+          before: '{仕|し}{事|ごと}',
+          answer: 'が',
+          after: '{終|お}わってから、ジョギングをします。',
+          distractors: ['の', 'で', 'に'],
           meaning: {
-            vi: 'Sau khi tốt nghiệp đại học, tôi làm việc ở công ty này.',
-            en: 'Since graduating from university, I have worked at this company.'
+            vi: 'Sau khi tan làm, tôi đi chạy bộ.',
+            en: 'After work is over, I go jogging.'
           }
         },
         {
@@ -974,8 +974,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'After doing ~'
       },
       explanation: {
-        vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2. Mẫu này nhấn mạnh thứ tự hơn て đơn thuần. Kể chuyện đã qua thì chỉ động từ cuối câu đổi sang 〜ました. V1 luôn ở thể て. から này đi sau thể て, nghĩa là "sau khi". Còn [から](n5-9: 〜から、〜) đứng sau です, ます nghĩa là "vì".\nKhi V1 do một người hay vật khác với người làm V2, người hay vật đó đi với が: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (xong việc rồi tôi mới chạy bộ).',
-        en: 'V1-てから、V2: finish V1, then do V2. This pattern stresses the order more than て alone. When you talk about the past, only the last verb changes to 〜ました. V1 is always in the て form. This から comes after the て form and means "after". The [から](n5-9: 〜から、〜) that comes after です or ます means "because".\nWhen V1 is done by a different person or thing from the one doing V2, that person or thing takes が: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (I go jogging once work is over).'
+        vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2. Mẫu này nhấn mạnh thứ tự hơn [て đơn thuần](n5-16: V1-て、V2-て、V3). Kể chuyện đã qua thì chỉ động từ cuối câu đổi sang 〜ました. V1 luôn ở thể て. から này đi sau thể て, nghĩa là "sau khi". Còn [から](n5-9: 〜から、〜) đứng sau です, ます nghĩa là "vì".\nKhi V1 do một người hay vật khác với người làm V2, người hay vật đó đi với が. Ví dụ: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (xong việc rồi tôi mới chạy bộ).',
+        en: 'V1-てから、V2: finish V1, then do V2. This pattern stresses the order more than [て alone](n5-16: V1-て、V2-て、V3). When you talk about the past, only the last verb changes to 〜ました. V1 is always in the て form. This から comes after the て form and means "after". The [から](n5-9: 〜から、〜) that comes after です or ます means "because".\nWhen V1 is done by a different person or thing from the one doing V2, that person or thing takes が. For example: {仕|し}{事|ごと}が {終|お}わってから、ジョギングを します (I go jogging once work is over).'
       },
       examples: [
         {
@@ -1227,8 +1227,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Có hai cách trả lời.\n- Việc chỉ cần một thứ hay một chỗ để làm: nói thứ đó hoặc chỗ đó, thêm で (["bằng"](n5-7: N で V) hoặc ["ở"](n5-6: N で V)), rồi nhắc lại động từ. Biết làm bằng gì, ở đâu là đã biết cách làm. Ví dụ: hỏi お{金|かね}を どうやって {下|お}ろしますか (rút tiền bằng cách nào?), đáp {ATM|エーティーエム}で {下|お}ろします (rút ở máy ATM).\n- Việc gồm nhiều bước: kể lần lượt từng bước, nối bằng thể て (mẫu V1-て、V2-て、V3 ở bài này).',
-          en: 'There are two ways to answer.\n- For a task that only needs one thing or one place: say that thing or place, add で (["with"](n5-7: N で V) or ["at"](n5-6: N で V)), then repeat the verb. Knowing what you do it with, or where, already tells you how it is done. For example, to お{金|かね}を どうやって {下|お}ろしますか (how do I take out money?), answer {ATM|エーティーエム}で {下|お}ろします (at an ATM).\n- For a task with several steps: give the steps one by one, linked with the て form (the V1-て、V2-て、V3 pattern in this lesson).'
+          vi: 'Có hai cách trả lời.\n- Việc chỉ cần một thứ hay một chỗ để làm: nói thứ đó hoặc chỗ đó, thêm で (["bằng"](n5-7: N で V) hoặc ["ở"](n5-6: N で V)), rồi nhắc lại động từ. Biết làm bằng gì, ở đâu là đã biết cách làm. Ví dụ: hỏi お{金|かね}を どうやって {下|お}ろしますか (rút tiền bằng cách nào?), đáp {ATM|エーティーエム}で {下|お}ろします (rút ở máy ATM).\n- Việc gồm nhiều bước: kể lần lượt từng bước, nối bằng thể て ([V1-て、V2-て、V3](n5-16: V1-て、V2-て、V3)).',
+          en: 'There are two ways to answer.\n- For a task that only needs one thing or one place: say that thing or place, add で (["with"](n5-7: N で V) or ["at"](n5-6: N で V)), then repeat the verb. Knowing what you do it with, or where, already tells you how it is done. For example, to お{金|かね}を どうやって {下|お}ろしますか (how do I take out money?), answer {ATM|エーティーエム}で {下|お}ろします (at an ATM).\n- For a task with several steps: give the steps one by one, linked with the て form ([V1-て、V2-て、V3](n5-16: V1-て、V2-て、V3)).'
         },
         examples: [
           {
@@ -1355,8 +1355,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
         en: 'Asking which one'
       },
       explanation: {
-        vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの phải có danh từ theo sau (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng どちら.',
-        en: 'Both ask "which one" when you choose from three or more. どの needs a noun after it (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は. To choose between two things, use どちら.'
+        vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの phải có danh từ theo sau (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng [どちら](n5-12: N1 と N2 と どちらが / N の ほうが).',
+        en: 'Both ask "which one" when you choose from three or more. どの needs a noun after it (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は. To choose between two things, use [どちら](n5-12: N1 と N2 と どちらが / N の ほうが).'
       },
       examples: [],
       answers: {

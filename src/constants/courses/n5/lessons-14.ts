@@ -672,8 +672,8 @@ export const n5Lesson14: Lesson<Bilingual> = {
         en: 'Asking or telling someone to do something'
       },
       explanation: {
-        vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng すみませんが. Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).',
-        en: 'Change the verb to the て form and add ください to ask for something or give an instruction politely. Even with ください it can still sound like an order, so when you ask someone for a favor, start with すみませんが. This pattern is also used to invite someone to do something: どうぞ、{座|すわ}って ください (Please have a seat).'
+        vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng [すみませんが](n5-14: すみませんが). Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).',
+        en: 'Change the verb to the て form and add ください to ask for something or give an instruction politely. Even with ください it can still sound like an order, so when you ask someone for a favor, start with [すみませんが](n5-14: すみませんが). This pattern is also used to invite someone to do something: どうぞ、{座|すわ}って ください (Please have a seat).'
       },
       link: {
         href: `${routes.guides.verbForms}#te`,
@@ -929,14 +929,14 @@ export const n5Lesson14: Lesson<Bilingual> = {
         en: 'Offering to help'
       },
       explanation: {
-        vi: 'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- V-ましょう: chúng ta cùng làm.\n- V-ませんか: mời bạn cùng làm với tôi.',
-        en: "Drop ます and add ましょうか ({持|も}ちます → {持|も}ちましょうか) to offer to do something for the listener.\n- V-ましょうか here: I will do it for you.\n- V-ましょう: let's do it together.\n- V-ませんか: I am inviting you to do it with me."
+        vi: 'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- [V-ましょう](n5-6: V ましょう): chúng ta cùng làm.\n- [V-ませんか](n5-6: V ませんか): mời bạn cùng làm với tôi.',
+        en: "Drop ます and add ましょうか ({持|も}ちます → {持|も}ちましょうか) to offer to do something for the listener.\n- V-ましょうか here: I will do it for you.\n- [V-ましょう](n5-6: V ましょう): let's do it together.\n- [V-ませんか](n5-6: V ませんか): I am inviting you to do it with me."
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Nhận lời thì nói お{願|ねが}いします, từ chối lịch sự thì nói いいえ、けっこうです. Muốn nói rõ hơn thì dùng V-て ください: ええ、{少|すこ}し {開|あ}けて ください (Vâng, anh/chị mở một chút thôi).',
-          en: 'To accept, say お{願|ねが}いします. To refuse politely, say いいえ、けっこうです. To be more exact, use V-て ください: ええ、{少|すこ}し {開|あ}けて ください (Yes, please open it a little).'
+          vi: 'Nhận lời thì nói お{願|ねが}いします, từ chối lịch sự thì nói いいえ、けっこうです. Muốn nói rõ cần giúp thế nào thì dùng [V-て ください](n5-14: V-て ください). Ví dụ: ええ、{少|すこ}し {開|あ}けて ください (Vâng, anh/chị mở một chút thôi).',
+          en: 'To accept, say お{願|ねが}いします. To refuse politely, say いいえ、けっこうです. To say how you want the help, use [V-て ください](n5-14: V-て ください). For example: ええ、{少|すこ}し {開|あ}けて ください (Yes, please open it a little).'
         },
 
         examples: [
@@ -1018,13 +1018,13 @@ export const n5Lesson14: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{雪|ゆき}',
+          before: '{荷|に}{物|もつ}',
           answer: 'が',
-          after: '{降|ふ}っています。',
+          after: '{重|おも}いですね。',
           distractors: ['を', 'に', 'で'],
           meaning: {
-            vi: 'Tuyết đang rơi.',
-            en: "It's snowing."
+            vi: 'Hành lý nặng nhỉ.',
+            en: "Your luggage is heavy, isn't it?"
           }
         },
         {

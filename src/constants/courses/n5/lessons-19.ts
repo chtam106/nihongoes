@@ -428,8 +428,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         }
       ],
       explanation: {
-        vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng 〜ました. Thể た còn dùng để tạo các mẫu たことが あります và たり trong bài này.\nCách đổi giống hệt [thể て](n5-14: V-て ください), chỉ đổi て thành た, で thành だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.',
-        en: 'The た form is the casual way to talk about the past, used with friends and family. In polite speech you still use 〜ました. The た form is also used to make the patterns たことが あります and たり in this lesson.\nMake it exactly like [the て form](n5-14: V-て ください), but change て to た and で to だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
+        vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng 〜ました. Thể た còn dùng để tạo các mẫu [たことが あります](n5-19: V-た ことが あります) và [たり](n5-19: V-たり、V-たり します) trong bài này.\nCách đổi giống hệt [thể て](/guides/verb-forms#te), chỉ đổi て thành た, で thành だ ({書|か}いて → {書|か}いた, {飲|の}んで → {飲|の}んだ, {食|た}べて → {食|た}べた, {来|き}て → {来|き}た, して → した).',
+        en: 'The た form is the casual way to talk about the past, used with friends and family. In polite speech you still use 〜ました. The た form is also used to make the patterns [たことが あります](n5-19: V-た ことが あります) and [たり](n5-19: V-たり、V-たり します) in this lesson.\nMake it exactly like [the て form](/guides/verb-forms#te), but change て to た and で to だ ({書|か}いて → {書|か}いた, {飲|の}んで → {飲|の}んだ, {食|た}べて → {食|た}べた, {来|き}て → {来|き}た, して → した).'
       },
 
       link: {
@@ -660,8 +660,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
         en: 'Giving a few activities as examples'
       },
       explanation: {
-        vi: 'V-たり、V-たり します kể ra hai, ba việc làm ví dụ, ngoài ra còn việc khác, không theo thứ tự nào. Kể vài danh từ làm ví dụ thì dùng [や](n5-10: N1 や N2 [など]), còn kể vài việc làm thì dùng mẫu này. Lấy thể た thêm り cho mọi động từ, kể cả động từ cuối, rồi kết thúc bằng します. Chỉ します ở cuối đổi theo thời gian: chuyện đã qua thì nói たり しました.\nCòn nối bằng [thể て](n5-16: V1-て、V2-て、V3) là kể các việc theo thứ tự xảy ra. Không dùng たり cho việc ai cũng làm mỗi ngày như thức dậy, đi ngủ.',
-        en: 'V-たり、V-たり します gives two or three actions as examples, in no special order. There are other things you do too. To give a few nouns as examples, use [や](n5-10: N1 や N2 [など]). To give a few actions, use this pattern. Add り to the た form of every verb, including the last one, and end with します. Only the final します changes with the tense: for the past, say たり しました.\nJoining verbs with [the て form](n5-16: V1-て、V2-て、V3) is different: it lists actions in the order they happen. Do not use たり for things everyone does every day, such as getting up or going to bed.'
+        vi: 'V-たり、V-たり します kể ra hai, ba việc làm ví dụ, ngoài ra còn việc khác, không theo thứ tự nào. Kể vài danh từ làm ví dụ thì dùng [や](n5-10: N1 や N2 [など]), còn kể vài việc làm thì dùng mẫu này. Lấy thể た thêm り cho mọi động từ, kể cả động từ cuối, rồi kết thúc bằng します. Chỉ します ở cuối đổi theo thời gian: chuyện đã qua thì nói たり しました.\nCòn [nối bằng thể て](n5-16: V1-て、V2-て、V3) là kể các việc theo thứ tự xảy ra. Không dùng たり cho việc ai cũng làm mỗi ngày như thức dậy, đi ngủ.',
+        en: 'V-たり、V-たり します gives two or three actions as examples, in no special order. There are other things you do too. To give a few nouns as examples, use [や](n5-10: N1 や N2 [など]). To give a few actions, use this pattern. Add り to the た form of every verb, including the last one, and end with します. Only the final します changes with the tense: for the past, say たり しました.\n[Joining verbs with the て form](n5-16: V1-て、V2-て、V3) is different: it lists actions in the order they happen. Do not use たり for things everyone does every day, such as getting up or going to bed.'
       },
       examples: [
         {

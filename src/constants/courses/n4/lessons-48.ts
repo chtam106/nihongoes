@@ -336,8 +336,8 @@ export const n4Lesson48: Lesson<Bilingual> = {
         en: 'Causative form'
       },
       explanation: {
-        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, cấp trên với cấp dưới, ... Dựa vào ngữ cảnh để biết là bắt hay cho phép.\n[Xem cách chia thể sai khiến ở đây](/guides/verb-forms#causative).\nLưu ý:\n- Không dùng thể này để kể việc người khác giúp mình. Người trên giúp thì dùng [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります), bạn bè hoặc người dưới giúp thì dùng [V-て もらいます](n5-24: V-て もらいます).\n- Đừng nhầm với [thể bị động](n4-37: N1 は N2 に V-passive): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
-        en: 'Used when someone above makes or lets someone below them do something: parents with children, a boss with staff, ... The context tells you whether it means make or let.\n[See how to make the causative form here](/guides/verb-forms#causative).\nNote:\n- Do not use this form to say that someone helped you. When someone above you helps, use [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります). When a friend or someone below you helps, use [V-て もらいます](n5-24: V-て もらいます).\n- Do not mix it up with [the passive form](n4-37: N1 は N2 に V-passive): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
+        vi: 'Dùng khi người trên bắt hoặc cho phép người dưới làm gì: bố mẹ với con, cấp trên với cấp dưới, ... Dựa vào ngữ cảnh để biết là bắt hay cho phép.\n[Xem cách chia thể sai khiến ở đây](/guides/verb-forms#causative).\nLưu ý:\n- Không dùng thể này để nói người trên hoặc bạn bè làm gì cho mình. Với người trên thì dùng [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります), với bạn bè thì dùng [V-て もらいます](n5-24: V-て もらいます).\n- Đừng nhầm với [thể bị động](n4-37: N1 は N2 に V-passive): {食|た}べられます là bị ăn, còn {食|た}べさせます là bắt ăn hoặc cho ăn.',
+        en: 'Used when someone above makes or lets someone below them do something: parents with children, a boss with staff, ... The context tells you whether it means make or let.\n[See how to make the causative form here](/guides/verb-forms#causative).\nNote:\n- Do not use this form to say that someone above you or a friend does something for you. With someone above you, use [V-て いただきます](n4-41: 〜て いただきます / 〜て くださいます / 〜て やります); with a friend, use [V-て もらいます](n5-24: V-て もらいます).\n- Do not mix it up with [the passive form](n4-37: N1 は N2 に V-passive): {食|た}べられます means to be eaten, while {食|た}べさせます means to make or let someone eat.'
       },
 
       examples: [
@@ -456,7 +456,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
           after: 'いただけませんか？',
           distractors: ['{帰|かえ}られて', '{帰|かえ}らせられて', '{帰|かえ}させて'],
           meaning: {
-            vi: 'Tôi có đám cưới của bạn nên cho tôi về sớm được không ạ?',
+            vi: 'Tôi phải đi dự đám cưới của một người bạn nên cho tôi về sớm được không ạ?',
             en: "I have a friend's wedding, so could you let me leave early?"
           }
         },
@@ -510,7 +510,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
           {
             ja: '{友|とも}{達|だち}の{結|けっ}{婚|こん}{式|しき}があるので、{早|はや}く{帰|かえ}らせていただけませんか？',
             meaning: {
-              vi: 'Tôi phải đi dự đám cưới của một người bạn nên cho phép tôi về sớm có được không?',
+              vi: 'Tôi phải đi dự đám cưới của một người bạn nên cho tôi về sớm được không ạ?',
               en: "I have a friend's wedding, so could you let me leave early?"
             },
 

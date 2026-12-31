@@ -740,8 +740,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Guessing: probably ~'
       },
       explanation: {
-        vi: 'Bạn đã học [でしょう](n5-21: Plain form ＋ でしょう): lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này. Không dùng でしょう cho việc do chính mình quyết định. Muốn nói "Chắc tối nay tôi ở nhà" thì dùng [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
-        en: 'You have learned [でしょう](n5-21: Plain form ＋ でしょう): with a rising tone it asks for confirmation, and with a falling tone it makes a guess. Here we look at the second use more closely: the speaker thinks something is probably true or will probably happen, but does not state it as a fact. Weather forecasts often use this pattern. Do not use でしょう for something you decide yourself. To say "I will probably be at home tonight", use [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います): {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います.\n- Verbs, い-adjectives: plain form ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nIt often goes with たぶん (probably) or きっと (surely).'
+        vi: 'Bạn đã học [でしょう](n5-21: Plain form ＋ でしょう): lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này. Không dùng でしょう cho việc do chính mình quyết định. Đoán về việc của chính mình thì dùng [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います). Ví dụ: {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います (chắc tối nay tôi ở nhà).\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
+        en: "You have learned [でしょう](n5-21: Plain form ＋ でしょう): with a rising tone it asks for confirmation, and with a falling tone it makes a guess. Here we look at the second use more closely: the speaker thinks something is probably true or will probably happen, but does not state it as a fact. Weather forecasts often use this pattern. Do not use でしょう for something you decide yourself. For a guess about your own actions, use [と {思|おも}います](n5-21: Plain form ＋ と{思|おも}います). For example: {今|こん}{晩|ばん}は {家|うち}に いると {思|おも}います (I think I'll be at home tonight).\n- Verbs, い-adjectives: plain form ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nIt often goes with たぶん (probably) or きっと (surely)."
       },
       examples: [
         {
@@ -837,8 +837,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
         en: 'Maybe, might'
       },
       explanation: {
-        vi: 'Nghĩa là "có thể", "biết đâu": người nói thấy có khả năng, dù chỉ một chút, nên kém chắc chắn hơn でしょう. Cách ghép giống でしょう:\n- Động từ, tính từ い: thể thường ({降|ふ}るかもしれません, {寒|さむ}いかもしれません).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}かもしれません, {雨|あめ}かもしれません).',
-        en: 'Means "might" or "maybe": the speaker sees a chance, even a small one, so it is less certain than でしょう. It is attached the same way as でしょう:\n- Verbs, い-adjectives: plain form ({降|ふ}るかもしれません, {寒|さむ}いかもしれません).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}かもしれません, {雨|あめ}かもしれません).'
+        vi: 'Nghĩa là "có thể", "biết đâu": người nói thấy có khả năng, dù chỉ một chút, nên kém chắc chắn hơn [でしょう](n4-32: Plain form ＋ でしょう). Cách ghép giống でしょう:\n- Động từ, tính từ い: thể thường ({降|ふ}るかもしれません, {寒|さむ}いかもしれません).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}かもしれません, {雨|あめ}かもしれません).',
+        en: 'Means "might" or "maybe": the speaker sees a chance, even a small one, so it is less certain than [でしょう](n4-32: Plain form ＋ でしょう). It is attached the same way as でしょう:\n- Verbs, い-adjectives: plain form ({降|ふ}るかもしれません, {寒|さむ}いかもしれません).\n- な-adjectives, nouns: plain form without だ ({暇|ひま}かもしれません, {雨|あめ}かもしれません).'
       },
       examples: [
         {
@@ -1046,7 +1046,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       }
     },
     {
-      pattern: 'なにか ＋ Adj ＋ こと',
+      pattern: '{何|なに}か ＋ Adj ＋ こと',
       flashcardSentences: [
         {
           ja: '{何|なに}か{楽|たの}しいことがありましたか？',

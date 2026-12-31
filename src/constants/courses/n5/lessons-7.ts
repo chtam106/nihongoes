@@ -1351,8 +1351,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Giving to someone (に)'
       },
       explanation: {
-        vi: 'Dùng để nói cho, tặng, cho mượn, dạy, gửi ... một thứ gì đó cho người khác. Người nhận đi với に.\nCác động từ dùng theo mẫu này: あげます (cho, tặng), {貸|か}します (cho mượn), {教|おし}えます (dạy), {送|おく}ります (gửi), {書|か}きます (viết thư), かけます (gọi điện). Thứ được chuyển tới người nhận có thể là đồ vật, thông tin hoặc kỹ năng.\nLưu ý: khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.',
-        en: 'Use this to say you give, lend, teach, send ... something to another person. The person who receives it takes に.\nVerbs that follow this pattern: あげます (give), {貸|か}します (lend), {教|おし}えます (teach), {送|おく}ります (send), {書|か}きます (write a letter), かけます (make a phone call). What passes to the receiver can be an object, information or a skill.\nNote: when someone gives something to you, use もらいます (next point), not あげます.'
+        vi: 'Dùng để nói cho, tặng, cho mượn, dạy, gửi ... một thứ gì đó cho người khác. Người nhận đi với に.\nCác động từ dùng theo mẫu này: あげます (cho, tặng), {貸|か}します (cho mượn), {教|おし}えます (dạy), {送|おく}ります (gửi), {書|か}きます (viết thư), かけます (gọi điện). Thứ được chuyển tới người nhận có thể là đồ vật, thông tin hoặc kỹ năng.\nLưu ý: khi người khác cho mình thì không dùng あげます, mà nói mình nhận bằng [もらいます](n5-7: N1 に / から N2 を もらいます).',
+        en: 'Use this to say you give, lend, teach, send ... something to another person. The person who receives it takes に.\nVerbs that follow this pattern: あげます (give), {貸|か}します (lend), {教|おし}えます (teach), {送|おく}ります (send), {書|か}きます (write a letter), かけます (make a phone call). What passes to the receiver can be an object, information or a skill.\nNote: when someone gives something to you, do not use あげます. Say it from your side, as the receiver, with [もらいます](n5-7: N1 に / から N2 を もらいます).'
       },
 
       examples: [
@@ -1434,8 +1434,8 @@ export const n5Lesson7: Lesson<Bilingual> = {
         en: 'Receiving from someone'
       },
       explanation: {
-        vi: 'Dùng để nói mình nhận, mượn, học ... một thứ gì đó từ người khác. Người cho đi với に hoặc から. Người nhận là chủ đề, đi với は, và khi người nhận là tôi thì thường lược {私|わたし}は.\nCác động từ dùng theo mẫu này: もらいます (nhận, được cho), {借|か}ります (mượn, vay), {習|なら}います (học).\nLưu ý:\n- Khi bên cho là một tổ chức (công ty, trường học, ngân hàng) thì dùng から, không dùng に.\n- Khi mình cho người khác thì dùng あげます, không dùng もらいます.',
-        en: 'Use this to say you receive, borrow, learn ... something from another person. The giver takes に or から. The receiver is the topic and takes は, and when the receiver is "I", {私|わたし}は is usually left out.\nVerbs that follow this pattern: もらいます (receive, be given), {借|か}ります (borrow), {習|なら}います (learn).\nNote:\n- When the giver is an organization (a company, a school, a bank), use から, not に.\n- When you give something to someone, use あげます, not もらいます.'
+        vi: 'Dùng để nói mình nhận, mượn, học ... một thứ gì đó từ người khác. Người cho đi với に hoặc から. Người nhận là chủ đề, đi với は, và khi người nhận là tôi thì thường lược {私|わたし}は.\nCác động từ dùng theo mẫu này: もらいます (nhận, được cho), {借|か}ります (mượn, vay), {習|なら}います (học).\nLưu ý:\n- Khi bên cho là một tổ chức (công ty, trường học, ngân hàng) thì dùng から, không dùng に.\n- Khi mình cho người khác thì dùng [あげます](n5-7: N1 に N2 を あげます), không dùng もらいます.',
+        en: 'Use this to say you receive, borrow, learn ... something from another person. The giver takes に or から. The receiver is the topic and takes は, and when the receiver is "I", {私|わたし}は is usually left out.\nVerbs that follow this pattern: もらいます (receive, be given), {借|か}ります (borrow), {習|なら}います (learn).\nNote:\n- When the giver is an organization (a company, a school, a bank), use から, not に.\n- When you give something to someone, use [あげます](n5-7: N1 に N2 を あげます), not もらいます.'
       },
 
       examples: [

@@ -679,8 +679,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
         en: 'Trying something out'
       },
       explanation: {
-        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao".\nV-て みたいです: muốn thử làm V, nghe nhẹ nhàng hơn V-たいです.',
-        en: 'V-て みます: do V to see what it is like or how it turns out. It does not mean "try hard to do something difficult" but "do it and see".\nV-て みたいです: would like to try doing V. It sounds softer than V-たいです.'
+        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao".\nV-て みたいです: muốn thử làm V, nghe nhẹ nhàng hơn [V-たいです](n5-13: V-stem + たい).',
+        en: 'V-て みます: do V to see what it is like or how it turns out. It does not mean "try hard to do something difficult" but "do it and see".\nV-て みたいです: would like to try doing V. It sounds softer than [V-たいです](n5-13: V-stem + たい).'
       },
       examples: [
         {
@@ -700,8 +700,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       ],
       answers: {
         explanation: {
-          vi: 'Xin thử một món đồ thì hỏi V-て みても いいですか. Đồng ý thì đáp はい、どうぞ.',
-          en: 'To ask if you may try something, say V-て みても いいですか. To agree, answer はい、どうぞ.'
+          vi: 'Xin thử một món đồ thì hỏi V-て みても いいですか. Đồng ý thì đáp はい、どうぞ. Từ chối thì đáp すみません、ちょっと…….',
+          en: 'To ask if you may try something, say V-て みても いいですか. To agree, answer はい、どうぞ. To say no, answer すみません、ちょっと…….'
         },
         examples: [
           {
@@ -749,7 +749,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
           after: 'はどうやって{測|はか}るか、{知|し}っていますか？',
           distractors: ['{高|たか}い', '{高|たか}く', '{高|たか}いさ'],
           meaning: {
-            vi: 'Bạn có biết người ta đo độ cao của núi bằng cách nào không?',
+            vi: 'Anh/Chị có biết người ta đo độ cao của núi bằng cách nào không?',
             en: 'Do you know how the height of a mountain is measured?'
           }
         },
