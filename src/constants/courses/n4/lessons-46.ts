@@ -238,7 +238,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: 'どちら{様|さま}でしょうか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Ai đấy ạ?',
+        vi: 'Xin hỏi ai đấy ạ?',
         en: 'May I ask who this is?'
       }
     },

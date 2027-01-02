@@ -234,7 +234,7 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: '{池|いけ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ao, hồ',
+        vi: 'ao, hồ nhỏ',
         en: 'pond'
       }
     },

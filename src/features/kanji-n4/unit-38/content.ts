@@ -45,7 +45,7 @@ const words = {
   howManyBooks: w(
     '{何|なん}{冊|さつ}',
     'mấy quyển, bao nhiêu quyển (sách, vở, ...)',
-    'how many (books, notebooks, etc.)'
+    'how many (books, notebooks, ...)'
   ),
   laboratory: w(
     '{研|けん}{究|きゅう}{室|しつ}',

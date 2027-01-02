@@ -43,7 +43,7 @@ export const n5Lesson24: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đưa, tiễn (人を〜: đưa ai ra ga, về nhà, ...)',
-        en: 'to see off, to take home (人を〜: take someone to the station, home, ...)'
+        en: 'to see off, to take home (人を〜: to take someone to the station, home, ...)'
       }
     },
     {
@@ -90,8 +90,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       word: 'おじいさん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ông (của người khác), cụ ông',
-        en: "grandfather (someone else's); elderly man"
+        vi: 'ông (của người khác), ông cụ',
+        en: "grandfather (someone else's), elderly man"
       }
     },
     {
@@ -106,8 +106,8 @@ export const n5Lesson24: Lesson<Bilingual> = {
       word: 'おばあさん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bà (của người khác), cụ bà',
-        en: "grandmother (someone else's); elderly woman"
+        vi: 'bà (của người khác), bà cụ',
+        en: "grandmother (someone else's), elderly woman"
       }
     },
     {

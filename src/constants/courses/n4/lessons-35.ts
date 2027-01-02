@@ -18,24 +18,24 @@ export const n4Lesson35: Lesson<Bilingual> = {
       word: '{咲|さ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nở [花が〜: hoa]',
-        en: 'to bloom [花が〜: flowers]'
+        vi: 'nở [花が〜: hoa nở]',
+        en: 'to bloom [花が〜: flowers bloom]'
       }
     },
     {
       word: '{変|か}わります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đổi, thay đổi [色が〜: màu]',
-        en: 'to change [色が〜: a color]'
+        vi: 'đổi, thay đổi [色が〜: đổi màu]',
+        en: 'to change [色が〜: a color changes]'
       }
     },
     {
       word: '{付|つ}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đánh [丸を〜: dấu tròn]',
-        en: 'to mark with [丸を〜: a circle]'
+        vi: 'đánh [丸を〜: đánh dấu tròn]',
+        en: 'to mark with [丸を〜: to mark with a circle]'
       }
     },
     {
@@ -43,8 +43,8 @@ export const n4Lesson35: Lesson<Bilingual> = {
       reading: 'なおります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'khỏi [病気が〜: bệnh] / được sửa xong [故障が〜: chỗ hỏng]',
-        en: 'to get better [病気が〜: an illness] / to be fixed [故障が〜: a breakdown]'
+        vi: 'khỏi [病気が〜: khỏi bệnh] / được sửa xong [故障が〜: chỗ hỏng được sửa xong]',
+        en: 'to get better [病気が〜: an illness gets better] / to be fixed [故障が〜: a breakdown is fixed]'
       }
     },
     {

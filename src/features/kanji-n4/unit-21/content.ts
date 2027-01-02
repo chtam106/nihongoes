@@ -69,8 +69,16 @@ const words = {
   hospital: w('{病|びょう}{院|いん}', 'bệnh viện', 'hospital'),
   strong: w('{強|つよ}い', 'mạnh, khỏe (có sức lực)', 'strong'),
   study: w('{勉|べん}{強|きょう}します', 'học, học bài (nói chung)', 'to study (in general)'),
-  olderSister: w('{姉|あね}', 'chị gái (của tôi)', 'older sister (my own)'),
-  youngerSister: w('{妹|いもうと}', 'em gái (của tôi)', 'younger sister (my own)'),
+  olderSister: w(
+    '{姉|あね}',
+    'chị gái (của tôi, không dùng để nói về chị gái của người khác)',
+    "older sister (my own, not for someone else's older sister)"
+  ),
+  youngerSister: w(
+    '{妹|いもうと}',
+    'em gái (của tôi, không dùng để nói về em gái của người khác)',
+    "younger sister (my own, not for someone else's younger sister)"
+  ),
   like: w('{好|す}き [な]', 'thích', 'to like, favorite'),
   meaning: w('{意|い}{味|み}', 'nghĩa, ý nghĩa', 'meaning'),
   hold: w('{持|も}ちます', 'mang, cầm', 'to hold, to carry'),
@@ -106,7 +114,11 @@ const words = {
   drink: w('{飲|の}みます', 'uống', 'to drink'),
   library: w('{図|と}{書|しょ}{館|かん}', 'thư viện', 'library'),
   station: w('{駅|えき}', 'ga, nhà ga', 'train station'),
-  car: w('{自|じ}{動|どう}{車|しゃ}', 'ô tô, xe hơi (cách nói trang trọng)', 'automobile (formal)'),
+  car: w(
+    '{自|じ}{動|どう}{車|しゃ}',
+    'ô tô, xe hơi (cách nói trang trọng)',
+    'automobile, car (formal)'
+  ),
   cut: w('{切|き}ります', 'cắt', 'to cut'),
   north: w('{北|きた}', 'phía bắc, hướng bắc', 'north'),
   town: w('{町|まち}', 'thị trấn, thị xã, thành phố', 'town, city'),

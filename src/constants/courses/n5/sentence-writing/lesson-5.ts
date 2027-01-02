@@ -162,7 +162,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Ừ nhỉ. (đồng ý, đồng cảm)',
+        vi: 'Đúng vậy nhỉ. (đồng ý, đồng cảm)',
         en: "That's true. / Right. (agreeing, sharing a feeling)"
       },
       ja: 'そうですね。'
@@ -176,7 +176,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Không có chi. (lịch sự, đáp lời cảm ơn)',
+        vi: 'Không có gì. (lịch sự, đáp lời cảm ơn)',
         en: "You're welcome. (a polite reply to thanks)"
       },
       ja: 'どういたしまして。'

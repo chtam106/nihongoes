@@ -19,7 +19,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'hỏi (先生に〜: hỏi thầy/cô), cùng từ với 聞きます "nghe"',
-        en: 'to ask (先生に〜: ask a teacher), the same word as 聞きます "to listen"'
+        en: 'to ask (先生に〜: to ask a teacher), the same word as 聞きます "to listen"'
       }
     },
     {
@@ -51,7 +51,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'chạm, sờ (機械に〜: chạm vào máy)',
-        en: 'to touch (機械に〜: touch a machine)'
+        en: 'to touch (機械に〜: to touch a machine)'
       }
     },
     {
@@ -67,7 +67,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đi bộ (道を〜: đi trên đường)',
-        en: 'to walk (道を〜: walk along a road)'
+        en: 'to walk (道を〜: to walk along a road)'
       }
     },
     {
@@ -75,7 +75,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'băng qua (橋を〜: qua cầu)',
-        en: 'to cross (橋を〜: cross a bridge)'
+        en: 'to cross (橋を〜: to cross a bridge)'
       }
     },
     {
@@ -83,7 +83,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'rẽ, quẹo (右へ〜: rẽ phải)',
-        en: 'to turn, to make a turn (右へ〜: turn right)'
+        en: 'to turn, to make a turn (右へ〜: to turn right)'
       }
     },
     {
@@ -98,7 +98,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       word: '{電|でん}{気|き}{屋|や}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cửa hàng điện máy',
+        vi: 'cửa hàng đồ điện',
         en: 'electronics store'
       }
     },
@@ -202,7 +202,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
       word: '〜{目|め}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'thứ ... (chỉ thứ tự, 二つ目: cái thứ hai)',
+        vi: 'thứ ~ (chỉ thứ tự, 二つ目: cái thứ hai)',
         en: 'number ~, the ~th (order; 二つ目: the second one)'
       }
     },
@@ -252,7 +252,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
     {
       id: 'conv-lesson23-appliance',
       title: {
-        vi: 'Ở cửa hàng điện máy',
+        vi: 'Ở cửa hàng đồ điện',
         en: 'At the electronics store'
       },
       summary: {

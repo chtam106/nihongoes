@@ -19,7 +19,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'mặc (áo sơ mi, áo khoác, com lê, ...) (シャツを〜: mặc áo sơ mi)',
-        en: 'to put on, to wear (a shirt, a coat, a suit, ...) (シャツを〜: put on a shirt)'
+        en: 'to put on, to wear (a shirt, a coat, a suit, ...) (シャツを〜: to put on a shirt)'
       }
     },
     {
@@ -27,7 +27,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đi (giày, tất, ...), mặc (quần, váy, ...) (靴を〜: đi giày)',
-        en: 'to put on, to wear (shoes, socks, pants, a skirt, ...) (靴を〜: put on shoes)'
+        en: 'to put on, to wear (shoes, socks, pants, a skirt, ...) (靴を〜: to put on shoes)'
       }
     },
     {
@@ -50,7 +50,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       word: 'します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đeo (cà vạt: ネクタイを〜)',
+        vi: 'thắt (cà vạt: ネクタイを〜)',
         en: 'to put on, to wear (a tie: ネクタイを〜)'
       }
     },

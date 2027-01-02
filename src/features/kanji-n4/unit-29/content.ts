@@ -38,10 +38,10 @@ export type Unit29Picture<T = string> = {
 export type Unit29Content<T = string> = UnitContent<T> & { picture: Unit29Picture<T> };
 
 const words = {
-  number: w('{番|ばん}{号|ごう}', 'số (điện thoại, phòng, ...)', 'number (phone, room, etc.)'),
+  number: w('{番|ばん}{号|ごう}', 'số (điện thoại, phòng, ...)', 'number (phone, room, ...)'),
   phoneNumber: w('{電|でん}{話|わ}{番|ばん}{号|ごう}', 'số điện thoại', 'phone number'),
   address: w('{住|じゅう}{所|しょ}', 'địa chỉ', 'address'),
-  bag: w('{袋|ふくろ}', 'túi, bao (giấy, ni lông, ...)', 'bag (paper, plastic, etc.)'),
+  bag: w('{袋|ふくろ}', 'túi, bao (giấy, ni lông, ...)', 'bag (paper, plastic, ...)'),
   lostThing: w('{忘|わす}れ{物|もの}', 'đồ bỏ quên', 'thing left behind'),
   forget: w('{忘|わす}れます', 'quên, để quên', 'to forget, to leave behind'),
   drop: w('{落|お}とします', 'làm rơi, đánh rơi', 'to drop, to lose'),

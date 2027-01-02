@@ -18,8 +18,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{磨|みが}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đánh, chải [歯を〜: răng], đánh bóng (giày, ...)',
-        en: 'to brush [歯を〜: teeth], to polish (shoes, ...)'
+        vi: 'đánh, chải [歯を〜: đánh răng], đánh bóng (giày, ...)',
+        en: 'to brush [歯を〜: to brush your teeth], to polish (shoes, ...)'
       }
     },
     {
@@ -42,24 +42,24 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{気|き}がつきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhận ra, để ý thấy [忘れ物に〜: có đồ để quên]',
-        en: 'to notice, to realize [忘れ物に〜: something was left behind]'
+        vi: 'nhận ra, để ý thấy [忘れ物に〜: nhận ra có đồ để quên]',
+        en: 'to notice, to realize [忘れ物に〜: to notice something left behind]'
       }
     },
     {
       word: 'つけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chấm [しょうゆを〜: xì dầu]',
-        en: 'to dip in [しょうゆを〜: soy sauce]'
+        vi: 'chấm [しょうゆを〜: chấm xì dầu]',
+        en: 'to dip in [しょうゆを〜: to dip in soy sauce]'
       }
     },
     {
       word: '{見|み}つかります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'được tìm thấy [かぎが〜: chìa khóa]',
-        en: 'to be found [かぎが〜: a key]'
+        vi: 'được tìm thấy [かぎが〜: tìm thấy chìa khóa]',
+        en: 'to be found [かぎが〜: a key is found]'
       }
     },
     {
@@ -74,8 +74,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{差|さ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'che [かさを〜: ô]',
-        en: 'to put up, to hold up [かさを〜: an umbrella]'
+        vi: 'che [かさを〜: che ô]',
+        en: 'to put up, to hold up [かさを〜: to put up an umbrella]'
       }
     },
     {
@@ -404,8 +404,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{経|た}ちます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trôi qua [時間が〜: thời gian]',
-        en: 'to pass [時間が〜: time]'
+        vi: 'trôi qua [時間が〜: thời gian trôi qua]',
+        en: 'to pass [時間が〜: time passes]'
       }
     }
   ],
@@ -422,7 +422,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: 'いかがですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Như thế nào ạ?',
+        vi: 'Anh/Chị thấy thế nào ạ?',
         en: 'How is it? (polite)'
       }
     }

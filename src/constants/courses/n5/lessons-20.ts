@@ -19,7 +19,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'cần (ビザが〜: cần visa)',
-        en: 'to need (ビザが〜: need a visa)'
+        en: 'to need (ビザが〜: to need a visa)'
       }
     },
     {
@@ -58,8 +58,8 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: '〜{君|くん}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'cậu ~, anh ~ (gắn sau tên nam giới ngang hàng hoặc nhỏ tuổi hơn, thân mật hơn 〜さん)',
-        en: '(suffix added after the name of a boy or man your age or younger, more casual than 〜さん)'
+        vi: 'cậu ~, em ~ (gắn sau tên con trai, nam ngang hàng hoặc nhỏ tuổi hơn, thân mật hơn 〜さん)',
+        en: '~ (friendly suffix after the name of a boy, or a man your age or younger, more casual than 〜さん)'
       }
     },
     {
@@ -1120,7 +1120,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
           partOfSpeech: 'noun',
           meaning: {
             vi: 'bác sĩ (bệnh nhân gọi bác sĩ như vậy)',
-            en: 'doctor (what a patient calls a doctor)'
+            en: 'doctor (what patients call their doctor)'
           }
         }
       ]

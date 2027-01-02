@@ -82,7 +82,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: '{毎|まい}{週|しゅう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hàng tuần',
+        vi: 'mỗi tuần',
         en: 'every week'
       }
     },
@@ -90,7 +90,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: '{毎|まい}{月|つき}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hàng tháng',
+        vi: 'mỗi tháng',
         en: 'every month'
       }
     },
@@ -98,7 +98,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: '{毎|まい}{年|とし}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hàng năm (cũng đọc là まいねん)',
+        vi: 'mỗi năm (cũng đọc là まいねん)',
         en: 'every year (also read まいねん)'
       }
     },
@@ -155,7 +155,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: 'できるだけ',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'trong khả năng có thể',
+        vi: 'hết mức có thể',
         en: 'as much as possible'
       }
     },
@@ -269,7 +269,7 @@ export const n4Lesson36: Lesson<Bilingual> = {
       word: '{運|はこ}びます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'vận chuyển',
+        vi: 'mang, khiêng, chở (đồ)',
         en: 'to transport, to carry'
       }
     },

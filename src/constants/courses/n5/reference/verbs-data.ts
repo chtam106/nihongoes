@@ -868,8 +868,8 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'かぶった',
     meaning: {
-      vi: 'đội (mũ, v.v.)',
-      en: 'wear (a hat, etc.)'
+      vi: 'đội (mũ, ...)',
+      en: 'wear (a hat, ...)'
     },
     lesson: 22
   },
@@ -1148,8 +1148,8 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'ぬいだ',
     meaning: {
-      vi: 'cởi (quần áo, giày, v.v.)',
-      en: 'take off (clothes, shoes, etc.)'
+      vi: 'cởi (quần áo, giày, ...)',
+      en: 'take off (clothes, shoes, ...)'
     },
     lesson: 17
   },
@@ -1238,8 +1238,8 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'はいた',
     meaning: {
-      vi: 'đi, mặc (giày, quần âu, v.v.)',
-      en: 'wear (shoes, pants, etc.)'
+      vi: 'đi, mặc (giày, quần âu, ...)',
+      en: 'wear (shoes, pants, ...)'
     },
     lesson: 22
   },
@@ -1278,7 +1278,7 @@ export const n5VerbGroup1Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'ひいた',
     meaning: {
-      vi: 'chơi (nhạc cụ, pianô, v.v.)',
+      vi: 'chơi (nhạc cụ, pianô, ...)',
       en: 'play (an instrument)'
     },
     lesson: 18
@@ -1942,8 +1942,8 @@ export const n5VerbGroup2Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'きた',
     meaning: {
-      vi: 'mặc (áo sơ mi, v.v.)',
-      en: 'wear (a shirt, etc.)'
+      vi: 'mặc (áo sơ mi, ...)',
+      en: 'wear (a shirt, ...)'
     },
     lesson: 22
   },
@@ -2516,7 +2516,7 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'した',
     meaning: {
-      vi: 'đeo [cà vạt]',
+      vi: 'thắt [cà vạt]',
       en: 'wear [a necktie]'
     },
     lesson: 22
@@ -2596,7 +2596,7 @@ export const n5VerbGroup3Nai: VerbNaiRow<Bilingual>[] = [
     nai: 'ない',
     ta: 'せんたくした',
     meaning: {
-      vi: 'giặt (áo quần)',
+      vi: 'giặt (quần áo)',
       en: 'do laundry'
     },
     lesson: 19

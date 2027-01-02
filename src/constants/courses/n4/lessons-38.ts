@@ -42,32 +42,32 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{入|い}れます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bật [電源を〜: nguồn điện]',
-        en: 'to turn on [電源を〜: the power]'
+        vi: 'bật [電源を〜: bật nguồn]',
+        en: 'to turn on [電源を〜: to turn on the power]'
       }
     },
     {
       word: '{切|き}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tắt [電源を〜: nguồn điện]',
-        en: 'to turn off [電源を〜: the power]'
+        vi: 'tắt [電源を〜: tắt nguồn]',
+        en: 'to turn off [電源を〜: to turn off the power]'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'khóa [かぎを〜: ổ khóa, cửa]',
-        en: 'to lock [かぎを〜: a lock, a door]'
+        vi: 'khóa [かぎを〜: khóa cửa]',
+        en: 'to lock [かぎを〜: to lock a door]'
       }
     },
     {
       word: 'つきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nói dối [うそを〜]',
-        en: 'to tell a lie [うそを〜]'
+        vi: 'nói (dối) [うそを〜: nói dối]',
+        en: 'to tell (a lie) [うそを〜: to tell a lie]'
       }
     },
     {
@@ -75,7 +75,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'tâm trạng sảng khoái, tốt',
+        vi: 'dễ chịu, sảng khoái',
         en: 'to feel good, to feel refreshed'
       }
     },
@@ -126,7 +126,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{中|ちゅう}{学|がっ}{校|こう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'trường trung học cơ sở',
+        vi: 'trường cấp hai',
         en: 'junior high school'
       }
     },
@@ -182,7 +182,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: 'おととし',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'năm kia',
+        vi: 'năm kia (hai năm trước)',
         en: 'the year before last'
       }
     },
@@ -206,7 +206,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: 'きちんと',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'ngay ngắn',
+        vi: 'gọn gàng, đàng hoàng, đúng cách',
         en: 'neatly'
       }
     },
@@ -255,8 +255,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{押|お}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đóng [はんこを〜: con dấu]',
-        en: 'to stamp [はんこを〜: a seal]'
+        vi: 'đóng [はんこを〜: đóng dấu]',
+        en: 'to stamp [はんこを〜: to stamp your seal]'
       }
     },
     {
@@ -264,7 +264,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'sinh đôi',
+        vi: 'cặp sinh đôi',
         en: 'twins'
       }
     },
@@ -272,7 +272,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{姉|し}{妹|まい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chị em',
+        vi: 'chị em gái',
         en: 'sisters'
       }
     },
@@ -304,7 +304,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: 'おとなしい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'ngoan ngoãn',
+        vi: 'hiền, trầm tính, ít nói',
         en: 'quiet, well-behaved'
       }
     },
@@ -312,7 +312,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{優|やさ}しい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'hiền lành',
+        vi: 'hiền lành, tốt bụng',
         en: 'kind, gentle'
       }
     },

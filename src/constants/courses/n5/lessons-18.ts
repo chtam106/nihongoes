@@ -28,7 +28,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'rửa, giặt (手を〜: rửa tay)',
-        en: "to wash (手を〜: wash one's hands)"
+        en: "to wash (手を〜: to wash one's hands)"
       }
     },
     {
@@ -36,7 +36,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'chơi, đánh (đàn) (ピアノを〜: chơi đàn piano)',
-        en: 'to play (a piano, a guitar, ...) (ピアノを〜: play the piano)'
+        en: 'to play (a piano, a guitar, ...) (ピアノを〜: to play the piano)'
       }
     },
     {
@@ -44,7 +44,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'hát (歌を〜: hát một bài hát)',
-        en: 'to sing (歌を〜: sing a song)'
+        en: 'to sing (歌を〜: to sing a song)'
       }
     },
     {
@@ -52,7 +52,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'sưu tầm, thu thập (切手を〜: sưu tầm tem)',
-        en: 'to collect, to gather (切手を〜: collect stamps)'
+        en: 'to collect, to gather (切手を〜: to collect stamps)'
       }
     },
     {
@@ -68,7 +68,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đổi (tiền) (円に〜: đổi sang yên)',
-        en: 'to exchange (money) (円に〜: change into yen)'
+        en: 'to exchange (money) (円に〜: to change into yen)'
       }
     },
     {
@@ -84,7 +84,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đặt trước (ホテルを〜: đặt khách sạn)',
-        en: 'to reserve, to book (ホテルを〜: book a hotel)'
+        en: 'to reserve, to book (ホテルを〜: to book a hotel)'
       }
     },
     {
@@ -139,7 +139,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       word: '{課|か}{長|ちょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'tổ trưởng',
+        vi: 'trưởng nhóm (dưới trưởng phòng)',
         en: 'section chief'
       }
     },

@@ -98,8 +98,8 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{私|わたくし}',
       partOfSpeech: 'pronoun',
       meaning: {
-        vi: 'tôi (khiêm nhường ngữ của わたし)',
-        en: 'I, me (humble form of わたし)'
+        vi: 'tôi (trang trọng hơn わたし)',
+        en: 'I, me (more formal than わたし)'
       }
     },
     {
@@ -163,7 +163,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'hồi hộp',
+        vi: 'hồi hộp, căng thẳng',
         en: 'to be nervous'
       }
     },
@@ -243,7 +243,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{生|い}かします',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'phát huy',
+        vi: 'tận dụng, phát huy (kinh nghiệm, kiến thức, ...)',
         en: 'to make good use of'
       }
     }

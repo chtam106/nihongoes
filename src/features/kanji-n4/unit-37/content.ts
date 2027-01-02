@@ -51,9 +51,9 @@ const words = {
   gold: w('{金|きん}', 'vàng (kim loại quý)', 'gold (the metal)'),
   golden: w('{金|きん}{色|いろ}', 'màu vàng kim, màu vàng óng', 'gold (the color)'),
   realThing: w('{本|ほん}{物|もの}', 'đồ thật, hàng thật', 'the real thing'),
-  call: w('{呼|よ}びます', 'gọi (người, xe taxi, ...)', 'to call (a person, a taxi, etc.)'),
+  call: w('{呼|よ}びます', 'gọi (người, xe taxi, ...)', 'to call (a person, a taxi, ...)'),
   request: w('{頼|たの}みます', 'nhờ (ai làm việc gì)', 'to ask (someone to do something)'),
-  warn: w('{注|ちゅう}{意|い}します', 'nhắc nhở; chú ý', 'to warn, to tell off; to be careful'),
+  warn: w('{注|ちゅう}{意|い}します', 'nhắc nhở; chú ý', 'to warn, to caution; to be careful'),
   invite: w('{招|しょう}{待|たい}します', 'mời (trang trọng)', 'to invite (formal)'),
   tough: w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough'),
   makeDirty: w('{汚|よご}します', 'làm bẩn', 'to make dirty'),
@@ -808,7 +808,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['いけ'],
     on: ['ち'],
     words: [words.pond],
-    extraWords: [w('{電|でん}{池|ち}', 'cục pin', 'battery')]
+    extraWords: [w('{電|でん}{池|ち}', 'pin (viên pin)', 'battery')]
   },
   {
     char: '石',
@@ -879,7 +879,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['まね'],
     on: ['しょう'],
     words: [words.invite],
-    extraWords: [w('{招|まね}きます', 'mời; vẫy lại', 'to invite; to beckon')]
+    extraWords: [w('{招|まね}きます', 'mời; vẫy tay gọi', 'to invite; to beckon')]
   }
 ];
 

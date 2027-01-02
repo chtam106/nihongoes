@@ -35,7 +35,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'bán (車を〜: bán xe hơi)',
-        en: 'to sell (車を〜: sell cars)'
+        en: 'to sell (車を〜: to sell cars)'
       }
     },
     {
@@ -67,7 +67,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'nhớ ra, nhớ lại (名前を〜: nhớ ra tên)',
-        en: 'to remember, to recall (名前を〜: recall a name)'
+        en: 'to remember, to recall (名前を〜: to recall a name)'
       }
     },
     {
@@ -163,7 +163,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{高|こう}{校|こう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'trường trung học phổ thông',
+        vi: 'trường cấp ba',
         en: 'high school'
       }
     },

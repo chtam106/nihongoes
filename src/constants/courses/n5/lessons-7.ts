@@ -12,8 +12,8 @@ const GRANDPARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{祖|そ}{父|ふ}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'ông của tôi',
-          en: 'my grandfather'
+          vi: 'ông (của tôi, không dùng để nói về ông của người khác)',
+          en: "grandfather (my own, not for someone else's grandfather)"
         }
       },
       {
@@ -36,8 +36,8 @@ const GRANDPARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{祖|そ}{母|ぼ}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'bà của tôi',
-          en: 'my grandmother'
+          vi: 'bà (của tôi, không dùng để nói về bà của người khác)',
+          en: "grandmother (my own, not for someone else's grandmother)"
         }
       },
       {
@@ -60,8 +60,8 @@ const GRANDPARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{祖|そ}{父|ふ}{母|ぼ}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'ông bà của tôi',
-          en: 'my grandparents'
+          vi: 'ông bà (của tôi, không dùng để nói về ông bà của người khác)',
+          en: "grandparents (my own, not for someone else's grandparents)"
         }
       }
     ]
@@ -80,8 +80,8 @@ const PARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{父|ちち}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'bố (khi nói về bố mình)',
-          en: 'father (when talking about your own)'
+          vi: 'bố (của tôi, không dùng để nói về bố của người khác)',
+          en: "father (my own, not for someone else's father)"
         }
       },
       {
@@ -104,8 +104,8 @@ const PARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{母|はは}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'mẹ (khi nói về mẹ mình)',
-          en: 'mother (when talking about your own)'
+          vi: 'mẹ (của tôi, không dùng để nói về mẹ của người khác)',
+          en: "mother (my own, not for someone else's mother)"
         }
       },
       {
@@ -131,8 +131,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{両|りょう}{親|しん}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'bố mẹ tôi',
-          en: 'my parents'
+          vi: 'bố mẹ (của tôi, không dùng để nói về bố mẹ của người khác)',
+          en: "parents (my own, not for someone else's parents)"
         }
       },
       {
@@ -155,8 +155,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{兄|あに}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'anh trai tôi',
-          en: 'my older brother'
+          vi: 'anh trai (của tôi, không dùng để nói về anh trai của người khác)',
+          en: "older brother (my own, not for someone else's older brother)"
         }
       },
       {
@@ -179,8 +179,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{姉|あね}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'chị gái tôi',
-          en: 'my older sister'
+          vi: 'chị gái (của tôi, không dùng để nói về chị gái của người khác)',
+          en: "older sister (my own, not for someone else's older sister)"
         }
       },
       {
@@ -203,8 +203,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{弟|おとうと}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'em trai tôi',
-          en: 'my younger brother'
+          vi: 'em trai (của tôi, không dùng để nói về em trai của người khác)',
+          en: "younger brother (my own, not for someone else's younger brother)"
         }
       },
       {
@@ -227,8 +227,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{妹|いもうと}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'em gái tôi',
-          en: 'my younger sister'
+          vi: 'em gái (của tôi, không dùng để nói về em gái của người khác)',
+          en: "younger sister (my own, not for someone else's younger sister)"
         }
       },
       {
@@ -251,8 +251,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{兄|きょう}{弟|だい}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'anh chị em tôi',
-          en: 'my brothers and sisters'
+          vi: 'anh chị em',
+          en: 'brothers and sisters'
         }
       },
       {
@@ -275,8 +275,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{夫|おっと}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'chồng tôi',
-          en: 'my husband'
+          vi: 'chồng (của tôi, không dùng để nói về chồng của người khác)',
+          en: "husband (my own, not for someone else's husband)"
         }
       },
       {
@@ -299,8 +299,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{妻|つま}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'vợ tôi',
-          en: 'my wife'
+          vi: 'vợ (của tôi, không dùng để nói về vợ của người khác)',
+          en: "wife (my own, not for someone else's wife)"
         }
       },
       {
@@ -332,7 +332,7 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         partOfSpeech: 'noun',
         meaning: {
           vi: 'vợ chồng (của người khác)',
-          en: "married couple (someone else's family)"
+          en: "married couple (someone else's)"
         }
       }
     ]
@@ -347,8 +347,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{息|むす}{子|こ}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'con trai tôi',
-          en: 'my son'
+          vi: 'con trai (của tôi, không dùng để nói về con trai của người khác)',
+          en: "son (my own, not for someone else's son)"
         }
       },
       {
@@ -371,8 +371,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{娘|むすめ}',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'con gái tôi',
-          en: 'my daughter'
+          vi: 'con gái (của tôi, không dùng để nói về con gái của người khác)',
+          en: "daughter (my own, not for someone else's daughter)"
         }
       },
       {
@@ -395,8 +395,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: '{子|こ}ども',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'con của tôi',
-          en: 'my child, my children'
+          vi: 'con cái; trẻ em',
+          en: 'child, children'
         }
       },
       {
@@ -676,16 +676,16 @@ export const n5Lesson7: Lesson<Bilingual> = {
       word: '{父|ちち}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bố (khi nói về bố mình)',
-        en: 'father (when talking about your own)'
+        vi: 'bố (của tôi, không dùng để nói về bố của người khác)',
+        en: "father (my own, not for someone else's father)"
       }
     },
     {
       word: '{母|はは}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'mẹ (khi nói về mẹ mình)',
-        en: 'mother (when talking about your own)'
+        vi: 'mẹ (của tôi, không dùng để nói về mẹ của người khác)',
+        en: "mother (my own, not for someone else's mother)"
       }
     },
     {

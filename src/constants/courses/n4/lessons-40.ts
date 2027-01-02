@@ -255,7 +255,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm vật dài (bút, ô, chai, ...; đọc ほん, ぽん hoặc ぼん tùy số)',
-        en: '(counter for long objects; read ほん, ぽん or ぼん depending on the number)'
+        en: 'counter for long objects (pens, umbrellas, bottles, ...; read ほん, ぽん or ぼん depending on the number)'
       }
     },
     {
@@ -263,14 +263,14 @@ export const n4Lesson40: Lesson<Bilingual> = {
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'đơn vị đếm cốc, ly đồ uống (đọc はい, ぱい hoặc ばい tùy số)',
-        en: '~ cups, ~ glasses (of a drink; read はい, ぱい or ばい depending on the number)'
+        en: 'counter for cups and glasses of a drink (read はい, ぱい or ばい depending on the number)'
       }
     },
     {
       word: '〜センチ',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'xăng ti mét',
+        vi: '~ centimeter (cm)',
         en: '~ centimeters'
       }
     },
@@ -278,7 +278,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '〜ミリ',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'mi li mét',
+        vi: '~ millimeter (mm)',
         en: '~ millimeters'
       }
     },
@@ -326,7 +326,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{様|よう}{子|す}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bộ dạng, tình hình',
+        vi: 'dáng vẻ, tình hình',
         en: 'appearance, situation'
       }
     },

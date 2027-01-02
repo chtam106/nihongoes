@@ -434,7 +434,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     answer: '組み立てて',
     word: w(
       '{組|く}み{立|た}てて',
-      'lắp ráp (dạng て của 組み立てます)',
+      'lắp ráp (thể て của 組み立てます)',
       'put together (て form of 組み立てます)'
     ),
     why: b(

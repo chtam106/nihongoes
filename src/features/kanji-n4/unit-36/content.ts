@@ -467,7 +467,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     answer: '戻して',
     word: w(
       '{戻|もど}して',
-      'để lại chỗ cũ (dạng て của 戻します)',
+      'để lại chỗ cũ (thể て của 戻します)',
       'put back (て form of 戻します)'
     ),
     why: b(
@@ -513,7 +513,7 @@ const readingQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'この{歌|か}{手|しゅ}は{学|がく}{生|せい}に__人気__があります。',
     choices: ['にんき', 'じんき', 'ひとき'],
     answer: 'にんき',
-    word: w('{人|にん}{気|き}', 'sự yêu thích của nhiều người', 'popularity'),
+    word: w('{人|にん}{気|き}', 'sự được yêu thích, sự nổi tiếng', 'popularity'),
     why: b('Ca sĩ này được sinh viên yêu thích.', 'This singer is popular with students.')
   },
   {

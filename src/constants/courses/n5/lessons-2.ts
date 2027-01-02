@@ -287,7 +287,7 @@ export const n5Lesson2: Lesson<Bilingual> = {
 
       meaning: {
         vi: 'ô tô, xe hơi (cách nói trang trọng)',
-        en: 'automobile, car (the formal word)'
+        en: 'automobile, car (formal)'
       }
     },
     {

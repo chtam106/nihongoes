@@ -67,7 +67,7 @@ const words = {
   input: w('{入|にゅう}{力|りょく}します', 'nhập vào (máy tính)', 'to enter (into a computer)'),
   attach: w('{付|つ}けます', 'gắn, đánh (dấu)', 'to attach, to put (a mark)'),
   correct: w('{正|ただ}しい', 'đúng, chính xác', 'correct, right'),
-  chance: w('{機|き}{会|かい}', 'cơ hội, dịp', 'chance, opportunity'),
+  chance: w('{機|き}{会|かい}', 'cơ hội, dịp', 'opportunity, occasion'),
   reception: w('{受|うけ}{付|つけ}', 'quầy lễ tân', 'reception desk')
 };
 

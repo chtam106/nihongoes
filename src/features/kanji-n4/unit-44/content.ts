@@ -549,7 +549,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Có đứa trẻ đang khóc trên đường.', 'A child is crying in the street.'),
     choices: ['ないて', 'きいて', 'さいて'],
     answer: 'ないて',
-    word: w('{泣|な}いて', 'khóc (thể て)', 'crying (the て form)')
+    word: w('{泣|な}いて', 'khóc (thể て của 泣きます)', 'cry (て form of 泣きます)')
   },
   {
     ja: 'その{話|はなし}を{聞|き}いて、みんなが__笑いました__。',

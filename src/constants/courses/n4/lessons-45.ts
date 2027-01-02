@@ -124,8 +124,8 @@ export const n4Lesson45: Lesson<Bilingual> = {
       word: 'コース',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'course - đường chạy marathon',
-        en: 'course (marathon route)'
+        vi: 'course - đường đua, lộ trình (chạy marathon, ...)',
+        en: 'course, route (a marathon route, ...)'
       }
     },
     {

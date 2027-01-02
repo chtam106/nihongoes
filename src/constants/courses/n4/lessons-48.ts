@@ -43,7 +43,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       word: '{塾|じゅく}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lò luyện thi, nơi học thêm',
+        vi: 'trung tâm luyện thi, lớp học thêm',
         en: 'cram school, place for extra lessons'
       }
     },
@@ -124,7 +124,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
       word: 'その{次|つぎ}',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'cái kế tiếp sau đó (trong một thứ tự)',
+        vi: 'tiếp sau đó, cái sau đó nữa',
         en: 'the one after that (in an order)'
       }
     },
@@ -232,7 +232,7 @@ export const n4Lesson48: Lesson<Bilingual> = {
           speakerId: 'miller',
           ja: '{来|らい}{月|げつ}の{７日|なのか}から、{１０日|とおか}{間|かん}{休|やす}ませていただけませんか？',
           meaning: {
-            vi: 'Từ ngày mồng 7 tháng sau, cho tôi xin phép nghỉ 10 ngày có được không ạ?',
+            vi: 'Từ ngày mùng 7 tháng sau, cho tôi xin phép nghỉ 10 ngày có được không ạ?',
             en: 'Could you let me take 10 days off, starting on the 7th of next month?'
           }
         },
