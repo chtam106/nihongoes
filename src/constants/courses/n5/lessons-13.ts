@@ -35,7 +35,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đón (友達を〜: đón bạn bè)',
-        en: 'to pick up, to go to meet (友達を〜: pick up a friend)'
+        en: 'to pick up, to go to meet (友達を〜: to pick up a friend)'
       }
     },
     {
@@ -76,7 +76,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đi dạo (公園を〜: dạo ở công viên)',
-        en: 'to take a walk (公園を〜: walk in the park)'
+        en: 'to take a walk (公園を〜: to walk in the park)'
       }
     },
     {

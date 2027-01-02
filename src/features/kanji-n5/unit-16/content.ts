@@ -61,7 +61,7 @@ const words = {
   automobile: w(
     '{自|じ}{動|どう}{車|しゃ}',
     'ô tô, xe hơi (cách nói trang trọng)',
-    'automobile (formal)'
+    'automobile, car (formal)'
   ),
   animal: w('{動|どう}{物|ぶつ}', 'động vật', 'animal'),
   same: w('{同|おな}じ', 'giống nhau, cùng một', 'the same'),

@@ -522,7 +522,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: '「すみません、ペンを（　　）ください。」「はい、どうぞ。」',
     choices: ['借りて', '貸して', '切って'],
     answer: '貸して',
-    word: w('{貸|か}してください', 'cho tôi mượn với', 'please lend me'),
+    word: w('{貸|か}してください', 'cho tôi mượn với', 'please lend it to me'),
     why: b(
       '"Xin lỗi, cho tôi mượn cây bút." - "Vâng, mời anh/chị." Nhờ người kia cho mượn thì dùng 貸して.',
       '"Excuse me, could you lend me a pen?" - "Yes, here you are." You ask the other person to lend, so it is 貸して.'

@@ -559,7 +559,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'まだ{結|けっ}{婚|こん}{式|しき}の{日|ひ}を（　　）めていません。',
     choices: ['洗', '決', '汚'],
     answer: '決',
-    word: w('{決|き}めて', 'quyết định (thể て)', 'to decide (て-form)'),
+    word: w('{決|き}めて', 'quyết định (thể て của 決めます)', 'decide (て form of 決めます)'),
     why: b('Tôi vẫn chưa chọn ngày cưới.', "I haven't decided on the day of the wedding yet.")
   },
   {
@@ -799,7 +799,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['き'],
     words: [words.airplane],
-    extraWords: [w('{機|き}{会|かい}', 'cơ hội, dịp', 'chance, opportunity')]
+    extraWords: [w('{機|き}{会|かい}', 'cơ hội, dịp', 'opportunity, occasion')]
   },
   {
     char: '将',

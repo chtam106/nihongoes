@@ -1035,8 +1035,8 @@ export const n5Lesson1: Lesson<Bilingual> = {
       speech: 'くん',
 
       meaning: {
-        vi: 'bé ~, cậu ~, ... (hậu tố thân mật, nhất là với bé trai)',
-        en: 'little ~, young ~, ... (friendly suffix, especially for boys)'
+        vi: 'cậu ~, em ~ (gắn sau tên con trai, nam ngang hàng hoặc nhỏ tuổi hơn, thân mật hơn 〜さん)',
+        en: '~ (friendly suffix after the name of a boy, or a man your age or younger, more casual than 〜さん)'
       }
     },
     {

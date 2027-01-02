@@ -18,16 +18,16 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{答|こた}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trả lời [質問に〜: câu hỏi]',
-        en: 'to answer [質問に〜: a question]'
+        vi: 'trả lời [質問に〜: trả lời câu hỏi]',
+        en: 'to answer [質問に〜: to answer a question]'
       }
     },
     {
       word: '{通|とお}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đi qua [道を〜: đường]',
-        en: 'to go through, to pass along [道を〜: a road]'
+        vi: 'đi qua [道を〜: đi qua con đường]',
+        en: 'to go through, to pass along [道を〜: to go along a road]'
       }
     },
     {
@@ -77,7 +77,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'béo ra',
+        vi: 'béo lên, tăng cân',
         en: 'to gain weight'
       }
     },
@@ -166,7 +166,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{火|か}{事|じ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hỏa hoạn',
+        vi: 'vụ cháy, hỏa hoạn',
         en: 'fire (the disaster)'
       }
     },
@@ -182,7 +182,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: 'ハイキング',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hiking - dã ngoại',
+        vi: 'hiking - đi bộ đường dài (ở núi, đồi, ...)',
         en: 'hiking'
       }
     },
@@ -311,8 +311,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{合|あ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'hợp, phù hợp [生活に〜: với cuộc sống]',
-        en: 'to suit, to go well with [生活に〜: a way of life]'
+        vi: 'hợp, phù hợp [生活に〜: hợp với cuộc sống]',
+        en: 'to suit, to go well with [生活に〜: to suit a way of life]'
       }
     },
     {
@@ -327,8 +327,8 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{成|せい}{人|じん}{式|しき}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lễ thành nhân',
-        en: 'Coming of Age ceremony'
+        vi: 'lễ trưởng thành',
+        en: 'coming-of-age ceremony'
       }
     },
     {
@@ -361,7 +361,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: '{伺|うかが}います。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi sẽ đến chỗ anh/chị ạ. (cách nói khiêm nhường của 行きます)',
+        vi: 'Tôi sẽ đến chỗ anh/chị ạ. (khiêm nhường ngữ của 行きます)',
         en: "I'll come to see you. (the humble way to say 行きます)"
       }
     }

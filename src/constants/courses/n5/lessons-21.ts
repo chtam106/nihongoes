@@ -44,7 +44,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'thắng (試合に〜: thắng trận đấu)',
-        en: 'to win (試合に〜: win a match)'
+        en: 'to win (試合に〜: to win a match)'
       }
     },
     {
@@ -52,7 +52,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'thua (試合に〜: thua trận đấu)',
-        en: 'to lose, to be beaten (試合に〜: lose a match)'
+        en: 'to lose, to be beaten (試合に〜: to lose a match)'
       }
     },
     {
@@ -85,7 +85,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'bỏ, nghỉ hẳn (会社を〜: nghỉ việc ở công ty)',
-        en: "to quit (会社を〜: quit one's job at a company)"
+        en: "to quit (会社を〜: to quit one's job at a company)"
       }
     },
     {
@@ -93,7 +93,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'cẩn thận, chú ý (車に〜: coi chừng xe)',
-        en: 'to be careful, to watch out (車に〜: watch out for cars)'
+        en: 'to be careful, to watch out (車に〜: to watch out for cars)'
       }
     },
     {
@@ -157,7 +157,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'ô tô, xe hơi (cách nói trang trọng)',
-        en: 'car, automobile (formal)'
+        en: 'automobile, car (formal)'
       }
     },
     {
@@ -253,7 +253,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'trận đấu (〜を します: thi đấu)',
-        en: 'match, game (〜を します: play a match)'
+        en: 'match, game (〜を します: to play a match)'
       }
     },
     {
@@ -261,7 +261,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'việc làm thêm (〜を します: làm thêm)',
-        en: 'part-time job (〜を します: work part-time)'
+        en: 'part-time job (〜を します: to work part-time)'
       }
     },
     {
@@ -364,7 +364,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: 'そんなに',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'không ... đến thế, không ... đến mức đó (dùng với phủ định)',
+        vi: 'không ~ đến thế, không ~ đến mức đó (dùng với phủ định)',
         en: 'not so ~, not that ~ (used with a negative)'
       }
     },

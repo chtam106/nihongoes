@@ -19,7 +19,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'lên, đi (tàu, xe) (電車に〜: lên tàu điện)',
-        en: 'to get on, to ride (電車に〜: get on a train)'
+        en: 'to get on, to ride (電車に〜: to get on a train)'
       }
     },
     {
@@ -27,7 +27,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'xuống (tàu, xe) (電車を〜: xuống tàu điện)',
-        en: 'to get off (電車を〜: get off a train)'
+        en: 'to get off (電車を〜: to get off a train)'
       }
     },
     {
@@ -43,7 +43,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'tắm (シャワーを〜: tắm vòi sen)',
-        en: 'to take (a shower) (シャワーを〜: take a shower)'
+        en: 'to take (a shower) (シャワーを〜: to take a shower)'
       }
     },
     {
@@ -51,7 +51,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'cho vào, bỏ vào (カードを〜: cho thẻ vào)',
-        en: 'to put in, to insert (カードを〜: insert a card)'
+        en: 'to put in, to insert (カードを〜: to insert a card)'
       }
     },
     {
@@ -59,7 +59,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'lấy ra, đưa ra (カードを〜: lấy thẻ ra); gửi (手紙を〜: gửi thư)',
-        en: 'to take out (カードを〜: take out a card); to send (手紙を〜: send a letter)'
+        en: 'to take out (カードを〜: to take out a card); to send (手紙を〜: to send a letter)'
       }
     },
     {
@@ -67,7 +67,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'rút (お金を〜: rút tiền)',
-        en: 'to withdraw (money) (お金を〜: withdraw money)'
+        en: 'to withdraw (money) (お金を〜: to withdraw money)'
       }
     },
     {
@@ -75,7 +75,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'vào học (大学に〜: vào đại học)',
-        en: 'to enter (a school) (大学に〜: enter a university)'
+        en: 'to enter (a school) (大学に〜: to enter a university)'
       }
     },
     {
@@ -83,7 +83,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'tốt nghiệp, ra trường (大学を〜: tốt nghiệp đại học)',
-        en: 'to graduate (大学を〜: graduate from a university)'
+        en: 'to graduate (大学を〜: to graduate from a university)'
       }
     },
     {
@@ -91,7 +91,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ấn, bấm (ボタンを〜: bấm nút)',
-        en: 'to push, to press (ボタンを〜: press a button)'
+        en: 'to push, to press (ボタンを〜: to press a button)'
       }
     },
     {
@@ -99,7 +99,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'uống (rượu bia) (お酒を〜: uống rượu)',
-        en: 'to drink (alcohol) (お酒を〜: drink alcohol)'
+        en: 'to drink (alcohol) (お酒を〜: to drink alcohol)'
       }
     },
     {
@@ -107,7 +107,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'bắt đầu (仕事を〜: bắt đầu làm việc)',
-        en: 'to begin, to start (仕事を〜: start work)'
+        en: 'to begin, to start (仕事を〜: to start work)'
       }
     },
     {
@@ -115,7 +115,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'tham quan, đi xem để tìm hiểu (工場を〜: tham quan nhà máy)',
-        en: 'to tour, to visit in order to learn about it (工場を〜: tour a factory)'
+        en: 'to tour, to visit in order to learn about it (工場を〜: to tour a factory)'
       }
     },
     {
@@ -123,7 +123,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'gọi điện thoại (友達に〜: gọi cho bạn bè)',
-        en: 'to call (on the phone) (友達に〜: call a friend)'
+        en: 'to call (on the phone) (友達に〜: to call a friend)'
       }
     },
     {
@@ -276,7 +276,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       meaningPartOfSpeech: 'verb',
       meaning: {
         vi: 'jogging - chạy bộ (〜を します: đi chạy bộ)',
-        en: 'jogging (〜を します: go jogging)'
+        en: 'jogging (〜を します: to go jogging)'
       }
     },
     {
@@ -284,7 +284,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'shower - vòi sen (シャワーを 浴びます: tắm vòi sen)',
-        en: 'shower (シャワーを 浴びます: take a shower)'
+        en: 'shower (シャワーを 浴びます: to take a shower)'
       }
     },
     {
@@ -316,7 +316,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'số ~ (xe buýt, ...)',
-        en: 'number ~ (bus, etc.)'
+        en: 'number ~ (bus, ...)'
       }
     },
     {

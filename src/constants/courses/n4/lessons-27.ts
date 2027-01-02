@@ -26,24 +26,24 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{走|はし}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'chạy [道を〜: trên đường]',
-        en: 'to run [道を〜: along the road]'
+        vi: 'chạy [道を〜: chạy trên đường]',
+        en: 'to run [道を〜: to run along the road]'
       }
     },
     {
       word: '{見|み}えます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhìn thấy (tự lọt vào mắt) [山が〜: núi]',
-        en: 'to be visible, can be seen (comes into view by itself) [山が〜: mountains]'
+        vi: 'nhìn thấy (tự lọt vào mắt) [山が〜: nhìn thấy núi]',
+        en: 'to be visible, can be seen (comes into view by itself) [山が〜: mountains are visible]'
       }
     },
     {
       word: '{聞|き}こえます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nghe thấy (tự lọt vào tai) [音が〜: âm thanh]',
-        en: 'to be audible, can be heard (reaches your ears by itself) [音が〜: a sound]'
+        vi: 'nghe thấy (tự lọt vào tai) [音が〜: nghe thấy âm thanh]',
+        en: 'to be audible, can be heard (reaches your ears by itself) [音が〜: a sound can be heard]'
       }
     },
     {
@@ -58,8 +58,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{開|ひら}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mở, tổ chức [教室を〜: lớp học]',
-        en: 'to open, to hold [教室を〜: a class]'
+        vi: 'mở, tổ chức [教室を〜: mở lớp học]',
+        en: 'to open, to hold [教室を〜: to hold a class]'
       }
     },
     {
@@ -245,7 +245,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{子|こ}どもたち',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bọn trẻ, các em',
+        vi: 'bọn trẻ, các em nhỏ',
         en: 'children, kids'
       }
     },
@@ -303,8 +303,8 @@ export const n4Lesson27: Lesson<Bilingual> = {
       word: '{付|つ}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'gắn, đính [ポケットを〜: túi]',
-        en: 'to attach [ポケットを〜: a pocket]'
+        vi: 'gắn, đính [ポケットを〜: gắn túi]',
+        en: 'to attach [ポケットを〜: to attach a pocket]'
       }
     },
     {

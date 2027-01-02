@@ -391,7 +391,11 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'わたしの（　　）は{学|がく}{生|せい}です。',
     choices: ['味', '妹', '好'],
     answer: '妹',
-    word: w('{妹|いもうと}', 'em gái (của tôi)', 'younger sister (my own)'),
+    word: w(
+      '{妹|いもうと}',
+      'em gái (của tôi, không dùng để nói về em gái của người khác)',
+      "younger sister (my own, not for someone else's younger sister)"
+    ),
     why: b(
       'Em gái tôi là sinh viên. Bên trái là 女.',
       'My younger sister is a student. The left side is 女.'
@@ -629,7 +633,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['しつ'],
     words: [words.classroom],
     extraWords: [
-      w('{病|びょう}{室|しつ}', 'phòng bệnh', 'hospital room'),
+      w('{病|びょう}{室|しつ}', 'phòng bệnh (căn phòng)', 'hospital room'),
       w('{会|かい}{議|ぎ}{室|しつ}', 'phòng họp', 'meeting room'),
       w('{和|わ}{室|しつ}', 'phòng kiểu Nhật', 'Japanese-style room')
     ]

@@ -26,8 +26,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: '{見|み}つけます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tìm thấy, tìm ra [仕事を〜: việc làm]',
-        en: 'to find [仕事を〜: a job]'
+        vi: 'tìm thấy, tìm ra [仕事を〜: tìm được việc làm]',
+        en: 'to find [仕事を〜: to find a job]'
       }
     },
     {

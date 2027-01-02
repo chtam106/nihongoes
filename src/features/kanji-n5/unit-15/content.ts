@@ -52,7 +52,7 @@ const words = {
   northAmerica: w('{北|きた}アメリカ', 'Bắc Mỹ', 'North America'),
   tokyo: w('{東|とう}{京|きょう}', 'Tokyo', 'Tokyo'),
   kyoto: w('{京|きょう}{都|と}', 'Kyoto', 'Kyoto'),
-  night: w('{夜|よる}', 'buổi tối, ban đêm', 'night, evening'),
+  night: w('{夜|よる}', 'đêm, buổi đêm', 'night'),
   saturdayNight: w('{土|ど}{曜|よう}{日|び}の{夜|よる}', 'tối thứ bảy', 'Saturday night'),
   putIn: w('{入|い}れます', 'cho vào, bỏ vào', 'to put in, to insert'),
   withdraw: w('お{金|かね}を{下|お}ろします', 'rút tiền', 'to withdraw money'),
@@ -607,7 +607,7 @@ const meaningChoice = {
   south: b('phía nam', 'south'),
   north: b('phía bắc', 'north'),
   capital: b('kinh đô, thủ đô', 'capital city'),
-  night: b('buổi tối, đêm', 'night'),
+  night: b('đêm, buổi đêm', 'night'),
   reason: b('lý lẽ, sắp xếp', 'reason, order'),
   mouth: b('miệng, chỗ ra vào', 'mouth, opening'),
   eye: b('mắt', 'eye'),
@@ -849,7 +849,7 @@ const unit15Content: Unit15Content<Bilingual> = {
     night: [
       {
         word: '{夜|よる}',
-        meaning: b('buổi tối', 'night')
+        meaning: b('đêm, buổi đêm', 'night')
       },
       {
         word: '{中|ちゅう}{国|ごく}{料|りょう}{理|り}',

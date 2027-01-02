@@ -154,7 +154,7 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{楽|たの}しみ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'niềm vui',
+        vi: 'niềm vui, điều mong chờ',
         en: 'pleasure, something to look forward to'
       }
     },

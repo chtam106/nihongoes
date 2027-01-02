@@ -52,7 +52,11 @@ const words = {
     'ông ~, bà ~, anh ~, chị ~, ... (rất lịch sự, với khách hàng, trong thư)',
     'Mr. ~, Ms. ~ (very polite, to customers and in letters)'
   ),
-  wife: w('{妻|つま}', 'vợ (của mình)', '(my) wife'),
+  wife: w(
+    '{妻|つま}',
+    'vợ (của tôi, không dùng để nói về vợ của người khác)',
+    "wife (my own, not for someone else's wife)"
+  ),
   primeMinister: w('{首|しゅ}{相|しょう}', 'thủ tướng', 'prime minister'),
   tired: w('{疲|つか}れます', 'mệt', 'to get tired'),
   work: w(
@@ -851,7 +855,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['きん'],
     words: [words.work],
     extraWords: [
-      w('{転|てん}{勤|きん}します', 'chuyển nơi làm việc', 'to be transferred (to another office)')
+      w(
+        '{転|てん}{勤|きん}します',
+        'chuyển công tác (theo lệnh công ty)',
+        'to be transferred (to another office)'
+      )
     ]
   },
   {
@@ -895,7 +903,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.excuse],
     extraWords: [
       w('お{礼|れい}', 'lời cảm ơn, quà cảm ơn', 'thanks, a thank-you gift'),
-      w('{失|しつ}{礼|れい} [な]', 'thất lễ, vô lễ', 'rude')
+      w('{失|しつ}{礼|れい} [な]', 'bất lịch sự, vô lễ', 'rude')
     ]
   }
 ];

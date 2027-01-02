@@ -40,13 +40,21 @@ const words = {
   below: w('{下|した}', 'phía dưới, bên dưới', 'under, below'),
   onDesk: w('{机|つくえ}の{上|うえ}', 'trên bàn (học, làm việc)', 'on the desk'),
   underBed: w('ベッドの{下|した}', 'dưới gầm giường', 'under the bed'),
-  myFather: w('{父|ちち}', 'bố (khi nói về bố mình)', 'my father'),
+  myFather: w(
+    '{父|ちち}',
+    'bố (của tôi, không dùng để nói về bố của người khác)',
+    "father (my own, not for someone else's father)"
+  ),
   father: w(
     'お{父|とう}さん',
     'bố (bố người khác, hoặc khi gọi bố mình)',
     "father (someone else's, or when you call your own)"
   ),
-  myMother: w('{母|はは}', 'mẹ (khi nói về mẹ mình)', 'my mother'),
+  myMother: w(
+    '{母|はは}',
+    'mẹ (của tôi, không dùng để nói về mẹ của người khác)',
+    "mother (my own, not for someone else's mother)"
+  ),
   mother: w(
     'お{母|かあ}さん',
     'mẹ (mẹ người khác, hoặc khi gọi mẹ mình)',
@@ -64,7 +72,11 @@ const words = {
   favoriteThing: w('{好|す}きな{物|もの}', 'món mình thích, thứ mình thích', 'something you like'),
   tree: w('{木|き}', 'cây, gỗ', 'tree, wood'),
   bigTree: w('{大|おお}きい{木|き}', 'cây to', 'big tree'),
-  myHusband: w('{主|しゅ}{人|じん}', 'chồng tôi', 'my husband'),
+  myHusband: w(
+    '{主|しゅ}{人|じん}',
+    'chồng (của tôi, không dùng để nói về chồng của người khác)',
+    "husband (my own, not for someone else's husband)"
+  ),
   husband: w('ご{主|しゅ}{人|じん}', 'chồng (của người khác)', "husband (someone else's)"),
   meat: w('{肉|にく}', 'thịt', 'meat'),
   fish: w('{魚|さかな}', 'cá', 'fish'),

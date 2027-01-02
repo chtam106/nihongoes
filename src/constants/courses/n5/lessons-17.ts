@@ -20,7 +20,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ghi nhớ, học thuộc (漢字を〜: học thuộc chữ Hán)',
-        en: 'to memorize, to learn by heart (漢字を〜: memorize kanji)'
+        en: 'to memorize, to learn by heart (漢字を〜: to memorize kanji)'
       }
     },
     {
@@ -28,7 +28,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'quên (名前を〜: quên tên)',
-        en: 'to forget (名前を〜: forget a name)'
+        en: 'to forget (名前を〜: to forget a name)'
       }
     },
     {
@@ -36,7 +36,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'làm mất (鍵を〜: làm mất chìa khóa)',
-        en: 'to lose (something) (鍵を〜: lose a key)'
+        en: 'to lose (something) (鍵を〜: to lose a key)'
       }
     },
     {
@@ -44,7 +44,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'nộp (レポートを〜: nộp báo cáo); cùng một từ với "lấy ra, đưa ra"',
-        en: 'to hand in, to submit (レポートを〜: submit a report); the same word as "to take out"'
+        en: 'to hand in, to submit (レポートを〜: to submit a report); the same word as "to take out"'
       }
     },
     {
@@ -52,7 +52,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'trả (tiền), thanh toán (お金を〜: trả tiền)',
-        en: 'to pay (お金を〜: pay money)'
+        en: 'to pay (お金を〜: to pay money)'
       }
     },
     {
@@ -60,7 +60,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'trả lại (本を〜: trả sách)',
-        en: 'to return, to give back (本を〜: return a book)'
+        en: 'to return, to give back (本を〜: to return a book)'
       }
     },
     {
@@ -76,7 +76,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'cởi (quần áo, giày, ...) (靴を〜: cởi giày)',
-        en: 'to take off (clothes, shoes, ...) (靴を〜: take off shoes)'
+        en: 'to take off (clothes, shoes, ...) (靴を〜: to take off shoes)'
       }
     },
     {
@@ -100,7 +100,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'lo lắng (động từ, 家族を〜: lo cho gia đình)',
-        en: "to worry (verb, 家族を〜: worry about one's family)"
+        en: "to worry (verb, 家族を〜: to worry about one's family)"
       }
     },
     {
@@ -124,7 +124,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'uống (thuốc) (薬を〜: uống thuốc)',
-        en: 'to take (medicine) (薬を〜: take medicine; the same verb as "to drink")'
+        en: 'to take (medicine) (薬を〜: to take medicine; the same verb as "to drink")'
       }
     },
     {
@@ -132,7 +132,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'vào (bồn tắm) (お風呂に〜: tắm bồn)',
-        en: 'to get in (the bath) (お風呂に〜: take a bath)'
+        en: 'to get in (the bath) (お風呂に〜: to take a bath)'
       }
     },
     {
@@ -205,7 +205,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'cơn sốt (熱が あります: bị sốt)',
-        en: 'fever (熱が あります: have a fever)'
+        en: 'fever (熱が あります: to have a fever)'
       }
     },
     {
@@ -253,7 +253,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'bác sĩ (cách gọi khi đi khám)',
-        en: 'doctor (what you call the doctor at a clinic)'
+        en: 'doctor (what patients call their doctor)'
       }
     },
     {
@@ -457,7 +457,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Handing in a report'
       },
       summary: {
-        vi: 'Anh Miller hỏi tổ trưởng về hạn nộp báo cáo và việc làm thêm giờ.',
+        vi: 'Anh Miller hỏi trưởng nhóm về hạn nộp báo cáo và việc làm thêm giờ.',
         en: 'Mr. Miller asks his section chief about a report deadline and working overtime.'
       },
       speakers: [

@@ -53,7 +53,7 @@ const words = {
   ),
   yearEndParty: w('{忘|ぼう}{年|ねん}{会|かい}', 'tiệc cuối năm, tiệc tất niên', 'year-end party'),
   afterParty: w('{二|に}{次|じ}{会|かい}', 'tăng hai (đi tiếp sau bữa tiệc)', 'after-party'),
-  flight: w('〜{便|びん}', 'chuyến (bay) số ~', 'flight (number)'),
+  flight: w('〜{便|びん}', 'chuyến (bay) số ~', 'flight ~ (number)'),
   check: w('{確|たし}かめます', 'kiểm tra lại cho chắc', 'to check, to make sure'),
   remain: w('{残|のこ}ります', 'còn lại, thừa lại', 'to be left, to remain'),
   count: w('{数|かぞ}えます', 'đếm', 'to count'),
@@ -436,7 +436,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{冷|れい}{蔵|ぞう}{庫|こ}にジュースがまだ（　　）います。',
     choices: ['数えて', '残って', '確かめて'],
     answer: '残って',
-    word: w('{残|のこ}って', 'còn lại', 'left, remaining'),
+    word: w('{残|のこ}って', 'còn lại (thể て của 残ります)', 'remain (て form of 残ります)'),
     why: b(
       'Trong tủ lạnh vẫn còn nước hoa quả.',
       'There is still some juice left in the refrigerator.'
@@ -456,7 +456,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{教|きょう}{室|しつ}に{学|がく}{生|せい}が{何|なん}{人|にん}いるか、（　　）ください。',
     choices: ['数えて', '残って', '合って'],
     answer: '数えて',
-    word: w('{数|かぞ}えて', 'đếm', 'count'),
+    word: w('{数|かぞ}えて', 'đếm (thể て của 数えます)', 'count (て form of 数えます)'),
     why: b(
       'Hãy đếm xem trong phòng học có bao nhiêu sinh viên.',
       'Please count how many students are in the classroom.'
@@ -628,7 +628,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Còn thừa một cái bánh kem.', 'One piece of cake was left.'),
     choices: ['もどりました', 'のこりました', 'とまりました'],
     answer: 'のこりました',
-    word: w('{残|のこ}りました', 'đã còn lại, đã thừa lại', 'was left')
+    word: w('{残|のこ}りました', 'còn thừa lại', 'was left over')
   },
   {
     ja: '{会|かい}{議|ぎ}の{時|じ}{間|かん}を__確かめます__。',

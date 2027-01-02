@@ -47,7 +47,7 @@ const words = {
   nextMonth: w('{来|らい}{月|げつ}', 'tháng sau', 'next month'),
   lastYear: w('{去|きょ}{年|ねん}', 'năm ngoái', 'last year'),
   thisYear: w('{今年|ことし}', 'năm nay', 'this year'),
-  nextYear: w('{来|らい}{年|ねん}', 'sang năm', 'next year'),
+  nextYear: w('{来|らい}{年|ねん}', 'năm sau', 'next year'),
   everyYear: w('{毎|まい}{年|とし}', 'mỗi năm', 'every year'),
   station: w('{駅|えき}', 'ga, nhà ga', 'train station'),
   tokyoStation: w('{東|とう}{京|きょう}{駅|えき}', 'ga Tokyo', 'Tokyo Station'),
@@ -783,7 +783,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['しゃ'],
     words: [words.car, words.train, words.bicycle],
     extraWords: [
-      w('{自|じ}{動|どう}{車|しゃ}', 'ô tô, xe hơi (cách nói trang trọng)', 'automobile (formal)')
+      w(
+        '{自|じ}{動|どう}{車|しゃ}',
+        'ô tô, xe hơi (cách nói trang trọng)',
+        'automobile, car (formal)'
+      )
     ]
   },
   {
@@ -842,7 +846,7 @@ const unit5Content: Unit5Content<Bilingual> = {
       {
         word: '{来|らい}{年|ねん}',
         fromNow: 1,
-        meaning: b('sang năm', 'next year')
+        meaning: b('năm sau', 'next year')
       }
     ],
     openingNote: b(

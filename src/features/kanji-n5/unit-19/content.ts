@@ -50,15 +50,27 @@ export type Unit19Scene<T = string> = {
 const words = {
   house: w('{家|いえ}', 'ngôi nhà', 'house'),
   family: w('{家|か}{族|ぞく}', 'gia đình', 'family'),
-  myWife: w('{家|か}{内|ない}', 'vợ tôi', 'my wife'),
+  myWife: w(
+    '{家|か}{内|ない}',
+    'vợ (của tôi, cách nói khiêm tốn, không dùng để nói về vợ của người khác)',
+    "wife (my own, humble, not for someone else's wife)"
+  ),
   wife: w('{奥|おく}さん', 'vợ (của người khác)', "wife (someone else's)"),
-  olderBrother: w('{兄|あに}', 'anh trai (của tôi)', 'older brother (my own)'),
+  olderBrother: w(
+    '{兄|あに}',
+    'anh trai (của tôi, không dùng để nói về anh trai của người khác)',
+    "older brother (my own, not for someone else's older brother)"
+  ),
   olderBrotherOther: w(
     'お{兄|にい}さん',
     'anh trai (của người khác)',
     "older brother (someone else's)"
   ),
-  youngerBrother: w('{弟|おとうと}', 'em trai (của tôi)', 'younger brother (my own)'),
+  youngerBrother: w(
+    '{弟|おとうと}',
+    'em trai (của tôi, không dùng để nói về em trai của người khác)',
+    "younger brother (my own, not for someone else's younger brother)"
+  ),
   youngerBrotherOther: w(
     '{弟|おとうと}さん',
     'em trai (của người khác)',
@@ -70,13 +82,21 @@ const words = {
     'nhà có 3 anh chị em',
     'three children in the family'
   ),
-  olderSister: w('{姉|あね}', 'chị gái (của tôi)', 'older sister (my own)'),
+  olderSister: w(
+    '{姉|あね}',
+    'chị gái (của tôi, không dùng để nói về chị gái của người khác)',
+    "older sister (my own, not for someone else's older sister)"
+  ),
   olderSisterOther: w(
     'お{姉|ねえ}さん',
     'chị gái (của người khác)',
     "older sister (someone else's)"
   ),
-  youngerSister: w('{妹|いもうと}', 'em gái (của tôi)', 'younger sister (my own)'),
+  youngerSister: w(
+    '{妹|いもうと}',
+    'em gái (của tôi, không dùng để nói về em gái của người khác)',
+    "younger sister (my own, not for someone else's younger sister)"
+  ),
   youngerSisterOther: w(
     '{妹|いもうと}さん',
     'em gái (của người khác)',

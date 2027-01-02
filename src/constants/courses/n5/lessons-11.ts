@@ -242,8 +242,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{両|りょう}{親|しん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bố mẹ (của tôi)',
-        en: 'parents (my own)'
+        vi: 'bố mẹ (của tôi, không dùng để nói về bố mẹ của người khác)',
+        en: "parents (my own, not for someone else's parents)"
       }
     },
     {
@@ -258,8 +258,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{兄|あに}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'anh trai (của tôi)',
-        en: 'older brother (my own)'
+        vi: 'anh trai (của tôi, không dùng để nói về anh trai của người khác)',
+        en: "older brother (my own, not for someone else's older brother)"
       }
     },
     {
@@ -274,8 +274,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{姉|あね}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chị gái (của tôi)',
-        en: 'older sister (my own)'
+        vi: 'chị gái (của tôi, không dùng để nói về chị gái của người khác)',
+        en: "older sister (my own, not for someone else's older sister)"
       }
     },
     {
@@ -290,8 +290,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{弟|おとうと}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'em trai (của tôi)',
-        en: 'younger brother (my own)'
+        vi: 'em trai (của tôi, không dùng để nói về em trai của người khác)',
+        en: "younger brother (my own, not for someone else's younger brother)"
       }
     },
     {
@@ -306,8 +306,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{妹|いもうと}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'em gái (của tôi)',
-        en: 'younger sister (my own)'
+        vi: 'em gái (của tôi, không dùng để nói về em gái của người khác)',
+        en: "younger sister (my own, not for someone else's younger sister)"
       }
     },
     {

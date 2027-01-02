@@ -49,7 +49,7 @@ const words = {
   eager: w('{熱|ねっ}{心|しん} [な]', 'nhiệt tình, hăng hái', 'eager, enthusiastic'),
   experience: w('{経|けい}{験|けん}', 'kinh nghiệm', 'experience'),
   kitchen: w('{台|だい}{所|どころ}', 'nhà bếp', 'kitchen'),
-  popular: w('{人|にん}{気|き}', 'sự yêu thích của nhiều người', 'popularity'),
+  popular: w('{人|にん}{気|き}', 'sự được yêu thích, sự nổi tiếng', 'popularity'),
   taste: w('{味|あじ}', 'vị, mùi vị', 'taste, flavor'),
   sellWell: w('{売|う}れます', 'bán được, bán chạy', 'to sell (well)'),
   scenery: w('{景|け}{色|しき}', 'phong cảnh', 'scenery, view'),
@@ -816,7 +816,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['あつ'],
     on: ['ねつ', 'ねっ'],
     words: [words.fever, words.eager],
-    extraWords: [w('{熱|あつ}い', 'nóng (đồ vật, đồ ăn uống)', 'hot (to the touch)')]
+    extraWords: [w('{熱|あつ}い', 'nóng (đồ vật, đồ ăn uống)', 'hot (things, food and drinks)')]
   },
   {
     char: '心',

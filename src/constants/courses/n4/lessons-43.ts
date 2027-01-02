@@ -58,7 +58,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: 'とれます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bị đứt, rời ra [ボタンが〜: cúc áo bị đứt]',
+        vi: 'rời ra, long ra [ボタンが〜: cúc áo long ra]',
         en: 'to come off [ボタンが〜: a button comes off]'
       }
     },
@@ -98,7 +98,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: '{楽|らく} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'nhàn, nhàn nhã',
+        vi: 'nhàn, thoải mái (không vất vả)',
         en: 'easy, comfortable (little effort or stress)'
       }
     },
@@ -106,7 +106,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: 'うまい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'ngon, giỏi',
+        vi: 'ngon; giỏi',
         en: 'delicious; good at something'
       }
     },
@@ -114,7 +114,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: 'まずい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'dở, tệ',
+        vi: 'không ngon, dở (đồ ăn); tệ',
         en: 'bad-tasting, bad'
       }
     },
@@ -138,7 +138,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: 'パンフレット',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'pamphlet - tờ rơi quảng cáo',
+        vi: 'pamphlet - tờ giới thiệu, cuốn giới thiệu mỏng',
         en: 'pamphlet, brochure'
       }
     },
@@ -171,7 +171,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'drive - lái xe ô tô (theo sở thích)',
+        vi: 'drive - lái xe đi chơi',
         en: 'drive (for pleasure)'
       }
     },
@@ -195,7 +195,7 @@ export const n4Lesson43: Lesson<Bilingual> = {
       word: '{知|し}り{合|あ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'quen biết',
+        vi: 'quen nhau, làm quen',
         en: 'to get to know (someone)'
       }
     }

@@ -251,7 +251,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{来|らい}{年|ねん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'sang năm',
+        vi: 'năm sau',
         en: 'next year'
       }
     },
@@ -293,7 +293,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{一日|ついたち}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 1 (1 ngày thì đọc là いちにち)',
+        vi: 'ngày mùng 1 (1 ngày thì đọc là いちにち)',
         en: 'the 1st of the month ("one day" is read いちにち)'
       }
     },
@@ -301,7 +301,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{二|ふつ}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 2, 2 ngày',
+        vi: 'ngày mùng 2, 2 ngày',
         en: 'the 2nd; 2 days'
       }
     },
@@ -309,7 +309,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{三|みっ}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 3, 3 ngày',
+        vi: 'ngày mùng 3, 3 ngày',
         en: 'the 3rd; 3 days'
       }
     },
@@ -317,7 +317,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{四|よっ}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 4, 4 ngày',
+        vi: 'ngày mùng 4, 4 ngày',
         en: 'the 4th; 4 days'
       }
     },
@@ -325,7 +325,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{五|いつ}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 5, 5 ngày',
+        vi: 'ngày mùng 5, 5 ngày',
         en: 'the 5th; 5 days'
       }
     },
@@ -333,7 +333,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{六|むい}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 6, 6 ngày',
+        vi: 'ngày mùng 6, 6 ngày',
         en: 'the 6th; 6 days'
       }
     },
@@ -341,7 +341,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{七|なの}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 7, 7 ngày',
+        vi: 'ngày mùng 7, 7 ngày',
         en: 'the 7th; 7 days'
       }
     },
@@ -349,7 +349,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{八|よう}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 8, 8 ngày',
+        vi: 'ngày mùng 8, 8 ngày',
         en: 'the 8th; 8 days'
       }
     },
@@ -357,7 +357,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{九|ここの}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 9, 9 ngày',
+        vi: 'ngày mùng 9, 9 ngày',
         en: 'the 9th; 9 days'
       }
     },
@@ -365,7 +365,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: '{十|とお}{日|か}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ngày mồng 10, 10 ngày',
+        vi: 'ngày mùng 10, 10 ngày',
         en: 'the 10th; 10 days'
       }
     },
@@ -474,7 +474,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: 'そうですね。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Ừ nhỉ. (đồng ý, đồng cảm)',
+        vi: 'Đúng vậy nhỉ. (đồng ý, đồng cảm)',
         en: "That's true. / Right. (agreeing, sharing a feeling)"
       }
     },
@@ -490,7 +490,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       word: 'どういたしまして。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Không có chi. (lịch sự, đáp lời cảm ơn)',
+        vi: 'Không có gì. (lịch sự, đáp lời cảm ơn)',
         en: "You're welcome. (a polite reply to thanks)"
       }
     }
@@ -620,7 +620,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           speakerId: 'alex',
           ja: '{９月|くがつ}{１日|ついたち}です。',
           meaning: {
-            vi: 'Ngày mồng 1 tháng 9.',
+            vi: 'Ngày mùng 1 tháng 9.',
             en: 'September 1st.'
           }
         },
@@ -1641,7 +1641,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
           ja: '{元|がん}{日|じつ}',
 
           meaning: {
-            vi: 'Ngày mồng 1 Tết Dương lịch',
+            vi: 'Ngày mùng 1 Tết Dương lịch',
             en: "New Year's Day"
           }
         },

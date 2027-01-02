@@ -213,7 +213,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: 'ローマ{字|じ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chữ La Mã',
+        vi: 'chữ romaji (chữ cái Latinh)',
         en: 'romaji (the Latin alphabet)'
       }
     },
@@ -277,8 +277,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{夫|おっと}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chồng tôi (cũng nói しゅじん)',
-        en: 'my husband (also しゅじん)'
+        vi: 'chồng (của tôi, không dùng để nói về chồng của người khác; cũng nói しゅじん)',
+        en: "husband (my own, not for someone else's husband; also しゅじん)"
       }
     },
     {
@@ -293,8 +293,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{妻|つま}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vợ tôi (cũng nói かない)',
-        en: 'my wife (also かない)'
+        vi: 'vợ (của tôi, không dùng để nói về vợ của người khác; cũng nói かない)',
+        en: "wife (my own, not for someone else's wife; also かない)"
       }
     },
     {

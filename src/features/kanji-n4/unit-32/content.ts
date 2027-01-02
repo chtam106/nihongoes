@@ -512,7 +512,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{日|にち}{曜|よう}{日|び}のデパートは{人|ひと}が{多|おお}いです。とても（　　）います。',
     choices: ['冷やして', '勝って', '込んで'],
     answer: '込んで',
-    word: w('{込|こ}んで', 'đông (thể て)', 'to get crowded (て-form)'),
+    word: w('{込|こ}んで', 'đông (thể て của 込みます)', 'get crowded (て form of 込みます)'),
     why: b(
       'Cửa hàng bách hóa vào chủ nhật có nhiều người. Rất đông.',
       'There are a lot of people in department stores on Sundays. They are very crowded.'
@@ -522,7 +522,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{先|せん}{週|しゅう}からずっと{雨|あめ}が（　　）います。',
     choices: ['続いて', '遊んで', '間に合って'],
     answer: '続いて',
-    word: w('{続|つづ}いて', 'kéo dài (thể て)', 'to go on (て-form)'),
+    word: w('{続|つづ}いて', 'kéo dài (thể て của 続きます)', 'go on (て form of 続きます)'),
     why: b('Trời mưa suốt từ tuần trước.', 'It has been raining since last week.')
   },
   {
@@ -536,7 +536,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'パーティーの{前|まえ}に、ビールを（　　）おきます。',
     choices: ['冷やして', '勝って', '込んで'],
     answer: '冷やして',
-    word: w('{冷|ひ}やして', 'làm lạnh (thể て)', 'to chill (て-form)'),
+    word: w('{冷|ひ}やして', 'làm lạnh (thể て của 冷やします)', 'chill (て form of 冷やします)'),
     why: b('Trước bữa tiệc tôi ướp lạnh sẵn bia.', 'I chill the beer before the party.')
   }
 ];

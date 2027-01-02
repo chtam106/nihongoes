@@ -473,7 +473,7 @@ const formQuestions: TaskQuestion<Bilingual>[] = [
     ja: '__明るくて__、いい{部屋|へや}です',
     choices: ['あかくて', 'あかるて', 'あかるくて'],
     answer: 'あかるくて',
-    word: w('{明|あか}るくて', 'sáng và ...', 'bright and ...'),
+    word: w('{明|あか}るくて', 'sáng và ~', 'bright and ~'),
     why: b(
       '明 đọc là あか, sau đó đọc cả るくて. あかくて là của 赤い (màu đỏ).',
       '明 is あか, then read るくて in full. あかくて comes from 赤い (red).'

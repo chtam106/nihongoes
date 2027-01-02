@@ -571,7 +571,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{朝|あさ}から（　　）も{食|た}べていません。',
     choices: ['伺', '何', '使'],
     answer: '何',
-    word: w('{何|なに}も', 'không ... gì (đi với phủ định)', '(not) anything'),
+    word: w('{何|なに}も', 'không ~ gì (đi với phủ định)', '(not) anything'),
     why: b('Từ sáng đến giờ tôi chưa ăn gì.', "I haven't eaten anything since morning.")
   },
   {

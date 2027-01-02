@@ -43,7 +43,7 @@ const words = {
   passThrough: w(
     '{通|とお}ります',
     'đi qua (đường, cầu, ...)',
-    'to pass, to go along (a road, etc.)'
+    'to pass, to go along (a road, ...)'
   ),
   narrow: w('{狭|せま}い', 'hẹp, chật', 'narrow, small (of a space)'),
   electricityBill: w('{電|でん}{気|き}{代|だい}', 'tiền điện', 'electricity bill'),
@@ -494,7 +494,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{犬|いぬ}が（　　）、とても{悲|かな}しいです。',
     choices: ['死んで', '死にて', '死って'],
     answer: '死んで',
-    word: w('{死|し}んで', 'chết (dạng て của 死にます)', 'dying (て form of 死にます)'),
+    word: w('{死|し}んで', 'chết (thể て của 死にます)', 'die (て form of 死にます)'),
     why: b('Con chó của tôi chết nên tôi rất buồn.', 'My dog died, and I am very sad.')
   }
 ];
@@ -581,7 +581,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'すみません、かさを（　　）してください。',
     choices: ['代', '負', '貸'],
     answer: '貸',
-    word: w('{貸|か}して', 'cho mượn', 'lend'),
+    word: w('{貸|か}して', 'cho mượn (thể て của 貸します)', 'lend (て form of 貸します)'),
     why: b(
       'Xin lỗi, cho tôi mượn cái ô. 貸 là 代 thêm 貝 ở dưới.',
       'Excuse me, please lend me an umbrella. 貸 is 代 with 貝 below it.'
