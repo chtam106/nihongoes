@@ -48,7 +48,7 @@ const words = {
   tokyo: w('{東|とう}{京|きょう}', 'Tokyo', 'Tokyo'),
   thatPerson: w('あの{方|かた}', 'vị kia (lịch sự)', 'that person (over there; polite)'),
   stand: w('{立|た}ちます', 'đứng, đứng dậy', 'to stand, to stand up'),
-  night: w('{夜|よる}', 'buổi tối, ban đêm', 'night, evening'),
+  night: w('{夜|よる}', 'đêm, buổi đêm', 'night'),
   sixthDay: w('{六|むい}{日|か}', 'ngày mùng 6', 'the sixth (day of the month)'),
   today: w('{今日|きょう}', 'hôm nay', 'today'),
   eat: w('{食|た}べます', 'ăn', 'to eat'),
@@ -63,7 +63,11 @@ const words = {
   tea: w('お{茶|ちゃ}', 'trà, trà xanh', 'tea, green tea'),
   flower: w('{花|はな}', 'hoa', 'flower'),
   front: w('{前|まえ}', 'phía trước, đằng trước', 'in front'),
-  olderBrother: w('{兄|あに}', 'anh trai (của tôi)', 'older brother (my own)'),
+  olderBrother: w(
+    '{兄|あに}',
+    'anh trai (của tôi, không dùng để nói về anh trai của người khác)',
+    "older brother (my own, not for someone else's older brother)"
+  ),
   foot: w('{足|あし}', 'chân', 'leg, foot'),
   bankEmployee: w('{銀|ぎん}{行|こう}{員|いん}', 'nhân viên ngân hàng', 'bank employee'),
   lastYear: w('{去|きょ}{年|ねん}', 'năm ngoái', 'last year'),
@@ -127,7 +131,11 @@ const words = {
   study: w('{勉|べん}{強|きょう}します', 'học, học bài (nói chung)', 'to study (in general)'),
   map: w('{地|ち}{図|ず}', 'bản đồ', 'map'),
   country: w('{国|くに}', 'đất nước', 'country'),
-  myWife: w('{家|か}{内|ない}', 'vợ tôi', 'my wife'),
+  myWife: w(
+    '{家|か}{内|ない}',
+    'vợ (của tôi, cách nói khiêm tốn, không dùng để nói về vợ của người khác)',
+    "wife (my own, humble, not for someone else's wife)"
+  ),
   meat: w('{肉|にく}', 'thịt', 'meat'),
   thousandYen: w('{１,０００|せん}{円|えん}', '1.000 yên', '1,000 yen'),
   same: w('{同|おな}じ', 'giống nhau, cùng một', 'the same'),

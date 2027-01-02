@@ -45,7 +45,7 @@ const words = {
   kun: w(
     '〜{君|くん}',
     'cậu ~, em ~ (gắn sau tên con trai, thân mật)',
-    "friendly ending put after a boy's name"
+    "~ (friendly suffix after a boy's name)"
   ),
   milk: w('{牛|ぎゅう}{乳|にゅう}', 'sữa bò (để uống)', 'milk (to drink)'),
   judo: w('{柔|じゅう}{道|どう}', 'judo', 'judo'),

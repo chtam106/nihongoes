@@ -188,7 +188,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: 'いつでも',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'bất cứ lúc nào, lúc nào cũng được (tùy chọn)',
+        vi: 'bất cứ lúc nào, lúc nào cũng được',
         en: 'anytime, whenever you like'
       }
     },

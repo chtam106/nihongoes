@@ -41,7 +41,7 @@ const words = {
   cold: w('{寒|さむ}い', 'lạnh, rét (thời tiết)', 'cold (weather)'),
   warm: w('{暖|あたた}かい', 'ấm (thời tiết, căn phòng, ...)', 'warm (weather, a room, ...)'),
   strange: w('{変|へん} [な]', 'lạ, kỳ quặc', 'strange, odd'),
-  easy: w('{楽|らく} [な]', 'nhàn, nhàn nhã', 'easy, not tiring'),
+  easy: w('{楽|らく} [な]', 'nhàn, thoải mái (không vất vả)', 'easy, comfortable (not tiring)'),
   depart: w('{出|しゅっ}{発|ぱつ}します', 'xuất phát', 'to depart, to set off'),
   bloom: w('{咲|さ}きます', 'nở (hoa)', 'to bloom'),
   goOut: w(

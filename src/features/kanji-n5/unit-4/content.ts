@@ -78,7 +78,7 @@ const words = {
   what: w('{何|なん}', 'gì, cái gì', 'what'),
   nothing: w(
     '{何|なに}も',
-    'không ... gì (đi với động từ phủ định)',
+    'không ~ gì (đi với động từ phủ định)',
     'nothing (with a negative verb)'
   ),
   whatTime: w('{何|なん}{時|じ}', 'mấy giờ', 'what time'),
@@ -358,7 +358,7 @@ const groupsB: WordGroup<Bilingual>[] = [
         '何 is read なん before です, で, の or a unit such as 時, 月, 日 and 曜日: 何ですか (なんですか), 何の本 (なんのほん), 何曜日 (なんようび).'
       ),
       b(
-        'Đứng trước も, chữ 何 đọc là なに: 何も (なにも) nghĩa là "không ... gì", đi với động từ phủ định.',
+        'Đứng trước も, chữ 何 đọc là なに: 何も (なにも) nghĩa là "không ~ gì", đi với động từ phủ định.',
         'Before も, 何 is read なに: 何も (なにも) means "nothing" and goes with a negative verb.'
       )
     ]

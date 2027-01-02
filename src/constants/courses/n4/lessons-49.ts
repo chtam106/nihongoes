@@ -18,16 +18,16 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '{勤|つと}めます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm việc [会社に〜: ở công ty] (khác 働きます: 会社で働きます)',
-        en: 'to work [会社に〜: at a company] (unlike 働きます: 会社で働きます)'
+        vi: 'làm việc [会社に〜: làm việc ở công ty] (khác 働きます: 会社で働きます)',
+        en: 'to work [会社に〜: to work at a company] (unlike 働きます: 会社で働きます)'
       }
     },
     {
       word: '{掛|か}けます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ngồi xuống [いすに〜: ghế] (chỉ ngồi lên ghế, lịch sự hơn すわります)',
-        en: 'to sit down [いすに〜: on a chair] (only on a seat, more polite than すわります)'
+        vi: 'ngồi xuống [いすに〜: ngồi xuống ghế] (chỉ ngồi lên ghế, lịch sự hơn すわります)',
+        en: 'to sit down [いすに〜: to sit down on a chair] (only on a seat, more polite than すわります)'
       }
     },
     {
@@ -99,7 +99,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: 'バス{停|てい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bến xe buýt',
+        vi: 'trạm xe buýt, điểm dừng xe buýt',
         en: 'bus stop'
       }
     },
@@ -1135,7 +1135,7 @@ export const n4Lesson49: Lesson<Bilingual> = {
             en: 'New Year'
           },
           note: {
-            vi: 'Mọi người đi chùa hay đền thờ. Bưu thiếp chúc mừng năm mới đến vào mồng 1.',
+            vi: 'Mọi người đi chùa hay đền thờ. Bưu thiếp chúc mừng năm mới đến vào mùng 1.',
             en: "People visit temples or shrines. New Year's cards arrive on January 1."
           }
         },

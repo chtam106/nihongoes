@@ -45,9 +45,21 @@ const words = {
     'quà (mua khi đi xa về, hoặc mang khi đến thăm nhà)',
     'souvenir, a gift you bring'
   ),
-  grandmother: w('{祖|そ}{母|ぼ}', 'bà (của mình)', 'my grandmother'),
-  daughter: w('{娘|むすめ}', 'con gái (của mình)', 'my daughter'),
-  son: w('{息|むす}{子|こ}', 'con trai (của mình)', 'my son'),
+  grandmother: w(
+    '{祖|そ}{母|ぼ}',
+    'bà (của tôi, không dùng để nói về bà của người khác)',
+    "grandmother (my own, not for someone else's grandmother)"
+  ),
+  daughter: w(
+    '{娘|むすめ}',
+    'con gái (của tôi, không dùng để nói về con gái của người khác)',
+    "daughter (my own, not for someone else's daughter)"
+  ),
+  son: w(
+    '{息|むす}{子|こ}',
+    'con trai (của tôi, không dùng để nói về con trai của người khác)',
+    "son (my own, not for someone else's son)"
+  ),
   postcard: w('{絵|え}はがき', 'bưu thiếp tranh, bưu thiếp ảnh', 'picture postcard'),
   pictureBook: w('{絵|え}{本|ほん}', 'sách tranh', 'picture book'),
   gloves: w('{手|て}{袋|ぶくろ}', 'găng tay', 'gloves'),
@@ -854,7 +866,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['そ'],
     words: [words.grandmother],
-    extraWords: [w('{祖|そ}{父|ふ}', 'ông (của mình)', 'my grandfather')]
+    extraWords: [
+      w(
+        '{祖|そ}{父|ふ}',
+        'ông (của tôi, không dùng để nói về ông của người khác)',
+        "grandfather (my own, not for someone else's grandfather)"
+      )
+    ]
   },
   {
     char: '娘',

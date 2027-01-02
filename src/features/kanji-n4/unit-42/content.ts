@@ -37,7 +37,11 @@ const words = {
   culture: w('{文|ぶん}{化|か}', 'văn hóa', 'culture'),
   society: w('{社|しゃ}{会|かい}', 'xã hội', 'society'),
   education: w('{教|きょう}{育|いく}', 'giáo dục', 'education'),
-  parents: w('{両|りょう}{親|しん}', 'bố mẹ (của mình)', 'my parents'),
+  parents: w(
+    '{両|りょう}{親|しん}',
+    'bố mẹ (của tôi, không dùng để nói về bố mẹ của người khác)',
+    "parents (my own, not for someone else's parents)"
+  ),
   musician: w(
     '{音|おん}{楽|がく}{家|か}',
     'nhạc sĩ, người hoạt động trong lĩnh vực âm nhạc',

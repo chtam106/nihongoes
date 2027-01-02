@@ -43,7 +43,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ném [ボールを〜: ném bóng]',
-        en: 'to throw [ボールを〜: a ball]'
+        en: 'to throw [ボールを〜: to throw a ball]'
       }
     },
     {
@@ -59,7 +59,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'bắt đầu [式が〜: buổi lễ bắt đầu]',
-        en: 'to begin, to start [式が〜: a ceremony]'
+        en: 'to begin, to start [式が〜: a ceremony begins]'
       }
     },
     {
@@ -67,7 +67,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'dự, tham dự [会議に〜: dự họp]',
-        en: 'to attend [会議に〜: a meeting]'
+        en: 'to attend [会議に〜: to attend a meeting]'
       }
     },
     {
@@ -83,7 +83,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'chú ý (trang trọng hơn 気をつけます) [車に〜: chú ý xe cộ]',
-        en: 'to watch out, to pay attention (more formal than 気をつけます) [車に〜: for cars]'
+        en: 'to watch out, to pay attention (more formal than 気をつけます) [車に〜: to watch out for cars]'
       }
     },
     {
@@ -91,7 +91,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'rời khỏi (chỗ ngồi) [席を〜: rời chỗ]',
-        en: 'to leave, to step away from (a seat) [席を〜: your seat or desk]'
+        en: 'to leave, to step away from (a seat) [席を〜: to leave your seat or desk]'
       }
     },
     {
@@ -99,7 +99,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'trở lại, quay về [席に〜: về chỗ ngồi]',
-        en: 'to return, to go back [席に〜: to your seat]'
+        en: 'to return, to go back [席に〜: to go back to your seat]'
       }
     },
     {
@@ -332,7 +332,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'xảy ra [地震が〜: xảy ra động đất]',
-        en: 'to happen, to occur [地震が〜: an earthquake]'
+        en: 'to happen, to occur [地震が〜: an earthquake happens]'
       }
     },
     {

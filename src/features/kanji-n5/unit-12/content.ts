@@ -535,7 +535,7 @@ const readingQuestions: TaskQuestion<Bilingual>[] = [
     ja: '__立って__',
     choices: ['たって', 'まって', 'うって'],
     answer: 'たって',
-    word: w('{立|た}って', 'thể て của 立ちます (đứng)', 'て form of 立ちます (to stand)'),
+    word: w('{立|た}って', 'đứng (thể て của 立ちます)', 'stand (て form of 立ちます)'),
     why: b(
       '立って là たって (đứng), 待って là まって (đợi), 売って là うって (bán).',
       '立って is たって (stand), 待って is まって (wait) and 売って is うって (sell).'
@@ -559,11 +559,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Hãy dừng ở trước bưu điện.', 'Please stop in front of the post office.'),
     choices: ['しめて', 'ためて', 'とめて'],
     answer: 'とめて',
-    word: w(
-      '{止|と}めて',
-      'thể て của 止めます (dừng, đỗ)',
-      'て form of 止めます (to stop, to park)'
-    )
+    word: w('{止|と}めて', 'dừng, đỗ (thể て của 止めます)', 'stop, park (て form of 止めます)')
   },
   {
     ja: 'きのうは{６|ろく}{時|じ}に{会|かい}{社|しゃ}を__出ました__。',
@@ -584,14 +580,14 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Cho sữa vào cà phê giúp tôi.', 'Please put milk in the coffee.'),
     choices: ['はいれて', 'だれて', 'いれて'],
     answer: 'いれて',
-    word: w('{入|い}れて', 'thể て của 入れます (cho vào)', 'て form of 入れます (to put in)')
+    word: w('{入|い}れて', 'cho vào (thể て của 入れます)', 'put in (て form of 入れます)')
   },
   {
     ja: 'かばんから{本|ほん}を__出して__ください。',
     meaning: b('Hãy lấy sách từ trong cặp ra.', 'Please take the book out of your bag.'),
     choices: ['でして', 'だして', 'かして'],
     answer: 'だして',
-    word: w('{出|だ}して', 'thể て của 出します (lấy ra)', 'て form of 出します (to take out)')
+    word: w('{出|だ}して', 'lấy ra (thể て của 出します)', 'take out (て form of 出します)')
   },
   {
     ja: '{日|にち}{曜|よう}{日|び}はどこも__出かけません__。',

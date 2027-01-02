@@ -625,7 +625,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     ),
     choices: ['にゅういんして', 'にゅうえんして', 'いりいんして'],
     answer: 'にゅういんして',
-    word: w('{入|にゅう}{院|いん}して', 'nhập viện', 'going into the hospital')
+    word: w(
+      '{入|にゅう}{院|いん}して',
+      'nhập viện (thể て của 入院します)',
+      'go into the hospital (て form of 入院します)'
+    )
   }
 ];
 
@@ -903,7 +907,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['しつ', 'しっ'],
     words: [words.fail],
-    extraWords: [w('{失|しつ}{礼|れい} [な]', 'bất lịch sự', 'rude')]
+    extraWords: [w('{失|しつ}{礼|れい} [な]', 'bất lịch sự, vô lễ', 'rude')]
   },
   {
     char: '敗',

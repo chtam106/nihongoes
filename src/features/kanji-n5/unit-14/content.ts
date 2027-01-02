@@ -50,7 +50,11 @@ const words = {
   illness: w('{病|びょう}{気|き}', 'bệnh, việc bị ốm', 'illness, being sick'),
   kind: w('{親|しん}{切|せつ} [な]', 'tốt bụng, chu đáo', 'kind, considerate'),
   kindPerson: w('{親|しん}{切|せつ}な{人|ひと}', 'người tốt bụng', 'a kind person'),
-  parents: w('{両|りょう}{親|しん}', 'bố mẹ (của tôi)', 'parents (my own)'),
+  parents: w(
+    '{両|りょう}{親|しん}',
+    'bố mẹ (của tôi, không dùng để nói về bố mẹ của người khác)',
+    "parents (my own, not for someone else's parents)"
+  ),
   goOut: w('{出|で}かけます', 'ra ngoài, đi khỏi nhà', 'to go out, to leave home'),
   famous: w('{有|ゆう}{名|めい} [な]', 'nổi tiếng', 'famous'),
   famousTemple: w('{有|ゆう}{名|めい}なお{寺|てら}', 'ngôi chùa nổi tiếng', 'a famous temple'),

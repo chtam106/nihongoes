@@ -18,7 +18,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: 'いただきます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhận (khiêm nhường của もらいます)',
+        vi: 'nhận (khiêm nhường ngữ của もらいます)',
         en: 'to receive (humble form of もらいます)'
       }
     },
@@ -141,7 +141,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: 'えさ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'thức ăn (cho vật)',
+        vi: 'thức ăn cho vật nuôi, mồi',
         en: 'food (for animals)'
       }
     },
@@ -237,24 +237,24 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{祖|そ}{父|ふ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ông (của mình)',
-        en: '(my) grandfather'
+        vi: 'ông (của tôi, không dùng để nói về ông của người khác)',
+        en: "grandfather (my own, not for someone else's grandfather)"
       }
     },
     {
       word: '{祖|そ}{母|ぼ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bà (của mình)',
-        en: '(my) grandmother'
+        vi: 'bà (của tôi, không dùng để nói về bà của người khác)',
+        en: "grandmother (my own, not for someone else's grandmother)"
       }
     },
     {
       word: '{孫|まご}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cháu nội, cháu ngoại (của mình)',
-        en: '(my) grandchild'
+        vi: 'cháu nội, cháu ngoại (của tôi, không dùng để nói về cháu của người khác)',
+        en: "grandchild (my own, not for someone else's grandchild)"
       }
     },
     {
@@ -269,8 +269,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: 'おじ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chú, cậu, bác trai, ... (của mình)',
-        en: '(my) uncle'
+        vi: 'chú, cậu, bác trai, ... (của tôi, không dùng để nói về chú, bác của người khác)',
+        en: "uncle (my own, not for someone else's uncle)"
       }
     },
     {
@@ -285,8 +285,8 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: 'おば',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cô, dì, bác gái, ... (của mình)',
-        en: '(my) aunt'
+        vi: 'cô, dì, bác gái, ... (của tôi, không dùng để nói về cô, dì của người khác)',
+        en: "aunt (my own, not for someone else's aunt)"
       }
     },
     {

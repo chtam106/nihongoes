@@ -50,8 +50,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{通|かよ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'theo học, đi đều đặn đến một nơi [大学に〜: đại học]',
-        en: 'to attend, to go to a place regularly [大学に〜: university]'
+        vi: 'theo học, đi đều đặn đến một nơi [大学に〜: theo học đại học]',
+        en: 'to attend, to go to a place regularly [大学に〜: to attend university]'
       }
     },
     {
@@ -139,7 +139,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'được yêu thích [学生に 〜が あります: được sinh viên yêu thích]',
+        vi: 'sự được yêu thích, sự nổi tiếng [学生に 〜が あります: được sinh viên yêu thích]',
         en: 'popularity [学生に 〜が あります: to be popular with students]'
       }
     },
@@ -211,7 +211,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: 'ゲーム',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'trò chơi, game',
+        vi: 'game - trò chơi (điện tử, ...)',
         en: 'game'
       }
     },
@@ -275,8 +275,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{息|むす}{子|こ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'con trai (của mình)',
-        en: 'son (your own)'
+        vi: 'con trai (của tôi, không dùng để nói về con trai của người khác)',
+        en: "son (my own, not for someone else's son)"
       }
     },
     {
@@ -291,8 +291,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{娘|むすめ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'con gái (của mình)',
-        en: 'daughter (your own)'
+        vi: 'con gái (của tôi, không dùng để nói về con gái của người khác)',
+        en: "daughter (my own, not for someone else's daughter)"
       }
     },
     {
@@ -371,8 +371,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{参|さん}{加|か}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tham gia [イベントに〜: sự kiện]',
-        en: 'to take part, to participate [イベントに〜: in an event]'
+        vi: 'tham gia [イベントに〜: tham gia sự kiện]',
+        en: 'to take part, to participate [イベントに〜: to take part in an event]'
       }
     },
     {

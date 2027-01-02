@@ -21,7 +21,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'leo, lên (山に〜: leo núi)',
-        en: 'to climb, to go up (山に〜: climb a mountain)'
+        en: 'to climb, to go up (山に〜: to climb a mountain)'
       }
     },
     {
@@ -29,7 +29,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ở lại, nghỉ lại qua đêm (ホテルに〜: ở khách sạn)',
-        en: 'to stay (overnight) (ホテルに〜: stay at a hotel)'
+        en: 'to stay (overnight) (ホテルに〜: to stay at a hotel)'
       }
     },
     {
@@ -44,7 +44,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       word: '{洗|せん}{濯|たく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'giặt (áo quần)',
+        vi: 'giặt (quần áo)',
         en: 'to do the laundry, to wash (clothes)'
       }
     },
@@ -93,7 +93,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'golf - gôn (〜を します: chơi gôn)',
-        en: 'golf (〜を します: play golf)'
+        en: 'golf (〜を します: to play golf)'
       }
     },
     {
@@ -101,7 +101,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'vật Sumo (〜を します: đấu vật Sumo)',
-        en: 'sumo wrestling (〜を します: do sumo)'
+        en: 'sumo wrestling (〜を します: to do sumo)'
       }
     },
     {
@@ -109,7 +109,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'trà đạo (〜を します: làm trà đạo, cũng là từ chỉ trà để uống)',
-        en: 'tea ceremony (〜を します: do the tea ceremony; also the word for the tea you drink)'
+        en: 'tea ceremony (〜を します: to do the tea ceremony; also the word for the tea you drink)'
       }
     },
     {
@@ -173,7 +173,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'diet - việc ăn kiêng, việc giảm cân (〜を します: ăn kiêng, giảm cân)',
-        en: 'diet, effort to lose weight (〜を します: go on a diet, try to lose weight)'
+        en: 'diet, effort to lose weight (〜を します: to go on a diet, to try to lose weight)'
       }
     },
     {

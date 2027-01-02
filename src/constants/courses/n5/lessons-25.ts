@@ -27,7 +27,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đến nơi, tới nơi (駅に〜: đến ga)',
-        en: 'to arrive (駅に〜: arrive at the station)'
+        en: 'to arrive (駅に〜: to arrive at the station)'
       }
     },
     {
@@ -51,7 +51,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'vùng quê, nông thôn; quê nhà (田舎へ帰ります: về quê)',
-        en: "the countryside, a rural area; one's hometown (田舎へ帰ります: go back to one's hometown)"
+        en: "the countryside, a rural area; one's hometown (田舎へ帰ります: to go back to one's hometown)"
       }
     },
     {
@@ -91,7 +91,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'thời gian rảnh (暇が あります: có thời gian rảnh)',
-        en: 'free time (暇が あります: have free time)'
+        en: 'free time (暇が あります: to have free time)'
       }
     },
     {

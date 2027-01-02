@@ -836,7 +836,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.inconvenient],
     extraWords: [
       w('{不|ふ}{安|あん} [な]', 'bất an, lo lắng', 'uneasy, anxious'),
-      w('{不|ふ}{足|そく}', 'sự thiếu', 'shortage')
+      w('{不|ふ}{足|そく}', 'sự thiếu hụt', 'shortage')
     ]
   }
 ];

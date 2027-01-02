@@ -241,7 +241,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'party - tiệc (〜を します: tổ chức tiệc)',
-        en: 'party (〜を します: hold a party)'
+        en: 'party (〜を します: to hold a party)'
       }
     },
     {
@@ -321,7 +321,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'nghệ thuật cắm hoa (〜を します: cắm hoa)',
-        en: 'flower arranging, ikebana (〜を します: do flower arranging)'
+        en: 'flower arranging, ikebana (〜を します: to do flower arranging)'
       }
     },
     {

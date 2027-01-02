@@ -84,7 +84,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'giúp, phụ giúp (仕事を〜: phụ giúp công việc)',
-        en: 'to help, to give a hand (仕事を〜: help with work)'
+        en: 'to help, to give a hand (仕事を〜: to help with work)'
       }
     },
     {
@@ -116,7 +116,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'dừng, đỗ (車を〜: đỗ xe)',
-        en: 'to stop, to park (車を〜: park a car)'
+        en: 'to stop, to park (車を〜: to park a car)'
       }
     },
     {
@@ -124,7 +124,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'cho xem, đưa ra cho xem (友達に 写真を〜: cho bạn bè xem ảnh)',
-        en: 'to show (友達に 写真を〜: show a friend a photo)'
+        en: 'to show (友達に 写真を〜: to show a friend a photo)'
       }
     },
     {
@@ -132,7 +132,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'cho biết, chỉ cho (住所を〜: cho biết địa chỉ)',
-        en: 'to tell, to show how (住所を〜: tell someone an address)'
+        en: 'to tell, to show how (住所を〜: to tell someone an address)'
       }
     },
     {
@@ -140,7 +140,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ngồi (椅子に〜: ngồi ghế)',
-        en: 'to sit down (椅子に〜: sit on a chair)'
+        en: 'to sit down (椅子に〜: to sit on a chair)'
       }
     },
     {
@@ -156,7 +156,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'vào (喫茶店に〜: vào quán cà phê)',
-        en: 'to enter, to go into (喫茶店に〜: go into a cafe)'
+        en: 'to enter, to go into (喫茶店に〜: to go into a cafe)'
       }
     },
     {
@@ -164,7 +164,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ra, ra khỏi (喫茶店を〜: ra khỏi quán cà phê)',
-        en: 'to leave, to go out of (喫茶店を〜: leave a cafe)'
+        en: 'to leave, to go out of (喫茶店を〜: to leave a cafe)'
       }
     },
     {

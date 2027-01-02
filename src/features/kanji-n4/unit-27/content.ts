@@ -49,8 +49,8 @@ const words = {
   wave: w('{波|なみ}', 'sóng (biển, nước)', 'wave'),
   weekend: w('{週|しゅう}{末|まつ}', 'cuối tuần', 'weekend'),
   fireworks: w('{花|はな}{火|び}', 'pháo hoa', 'fireworks'),
-  seen: w('{見|み}えます', 'nhìn thấy (tự lọt vào mắt)', 'can be seen, to be visible'),
-  heard: w('{聞|き}こえます', 'nghe thấy (tự lọt vào tai)', 'can be heard'),
+  seen: w('{見|み}えます', 'nhìn thấy (tự lọt vào mắt)', 'to be visible (can be seen)'),
+  heard: w('{聞|き}こえます', 'nghe thấy (tự lọt vào tai)', 'to be audible (can be heard)'),
   sit: w('{座|すわ}ります', 'ngồi', 'to sit'),
   run: w('{走|はし}ります', 'chạy', 'to run'),
   climb: w('{登|のぼ}ります', 'leo, trèo', 'to climb'),
@@ -65,7 +65,7 @@ const words = {
   openShop: w(
     '{開|ひら}きます',
     'mở, tổ chức (cửa hàng, lớp học, ...)',
-    'to open, to start (a shop, a class, ...)'
+    'to open, to hold (a shop, a class, ...)'
   ),
   build: w('{建|た}てます', 'xây dựng, xây (nhà)', 'to build (a house)')
 };
@@ -131,7 +131,7 @@ const tablesA: SummaryTable<Bilingual>[] = [
       ],
       [
         { ja: '{見|み}えます' },
-        b('nhìn thấy (tự lọt vào mắt)', 'can be seen'),
+        b('nhìn thấy (tự lọt vào mắt)', 'to be visible (can be seen)'),
         { ja: '{山|やま}が{見|み}えます' }
       ],
       [
@@ -141,7 +141,7 @@ const tablesA: SummaryTable<Bilingual>[] = [
       ],
       [
         { ja: '{聞|き}こえます' },
-        b('nghe thấy (tự lọt vào tai)', 'can be heard'),
+        b('nghe thấy (tự lọt vào tai)', 'to be audible (can be heard)'),
         { ja: '{音|おと}が{聞|き}こえます' }
       ]
     ]

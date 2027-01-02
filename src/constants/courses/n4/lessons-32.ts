@@ -34,24 +34,24 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{失|しっ}{敗|ぱい}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'thất bại, trượt [試験に〜: kỳ thi]',
-        en: 'to fail [試験に〜: an exam]'
+        vi: 'thất bại, trượt [試験に〜: thi trượt]',
+        en: 'to fail [試験に〜: to fail an exam]'
       }
     },
     {
       word: '{合|ごう}{格|かく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đỗ [試験に〜: kỳ thi]',
-        en: 'to pass [試験に〜: an exam]'
+        vi: 'đỗ [試験に〜: thi đỗ]',
+        en: 'to pass [試験に〜: to pass an exam]'
       }
     },
     {
       word: 'やみます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'tạnh [雨が〜: mưa]',
-        en: 'to stop [雨が〜: rain]'
+        vi: 'tạnh [雨が〜: mưa tạnh]',
+        en: 'to stop [雨が〜: the rain stops]'
       }
     },
     {
@@ -75,8 +75,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{続|つづ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'kéo dài [熱が〜: sốt]',
-        en: 'to continue, to last [熱が〜: a fever]'
+        vi: 'kéo dài [熱が〜: sốt kéo dài]',
+        en: 'to continue, to last [熱が〜: a fever lasts]'
       }
     },
     {
@@ -100,8 +100,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'đông [道が〜: đường]',
-        en: 'to get crowded [道が〜: a road]'
+        vi: 'đông [道が〜: đường đông]',
+        en: 'to get crowded [道が〜: the road gets crowded]'
       }
     },
     {
@@ -109,16 +109,16 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'vắng [道が〜: đường]',
-        en: 'to become empty, to be uncrowded [道が〜: a road]'
+        vi: 'vắng [道が〜: đường vắng]',
+        en: 'to become empty, to be uncrowded [道が〜: the road is empty]'
       }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'ra thi đấu, dự (tiệc) [試合に〜: trận đấu, パーティーに〜: tiệc]',
-        en: 'to take part in, to attend [試合に〜: a match, パーティーに〜: a party]'
+        vi: 'ra thi đấu, dự (tiệc) [試合に〜: ra thi đấu, パーティーに〜: dự tiệc]',
+        en: 'to take part in, to attend [試合に〜: to play in a match, パーティーに〜: to attend a party]'
       }
     },
     {
@@ -429,8 +429,8 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{当|あ}たります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'trúng [宝くじが〜: xổ số]',
-        en: 'to win [宝くじが〜: the lottery]'
+        vi: 'trúng [宝くじが〜: trúng xổ số]',
+        en: 'to win [宝くじが〜: to win the lottery]'
       }
     },
     {

@@ -134,7 +134,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'suffix',
       meaning: {
         vi: 'rưỡi (30 phút, đứng sau số giờ)',
-        en: 'half past (30 minutes, added after the hour)'
+        en: 'half past (30 minutes; in Japanese it comes after the hour: １０時半)'
       }
     },
     {
@@ -158,7 +158,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'sáng (trước 12 giờ trưa, thường đứng trước số giờ)',
-        en: 'a.m. (before noon, usually said before the hour)'
+        en: 'a.m. (before noon; in Japanese it usually comes before the hour: 午前９時)'
       }
     },
     {
@@ -166,7 +166,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'chiều, tối (sau 12 giờ trưa, thường đứng trước số giờ)',
-        en: 'p.m. (after noon, usually said before the hour)'
+        en: 'p.m. (after noon; in Japanese it usually comes before the hour: 午後３時)'
       }
     },
     {

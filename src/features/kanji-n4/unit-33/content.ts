@@ -549,7 +549,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{木|き}{村|むら}さんに、パーティーは{６|ろく}{時|じ}からだと（　　）ください。',
     choices: ['触って', '伝えて', '曲がって'],
     answer: '伝えて',
-    word: w('{伝|つた}えて', 'nhắn lại (dạng て của 伝えます)', 'pass on (て form of 伝えます)'),
+    word: w('{伝|つた}えて', 'nhắn lại (thể て của 伝えます)', 'pass on (て form of 伝えます)'),
     why: b(
       'Hãy nhắn chị Kimura là bữa tiệc bắt đầu từ 6 giờ.',
       'Please tell Ms. Kimura that the party starts at 6.'
@@ -583,7 +583,11 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{田|た}{中|なか}さんは{今|いま}、{席|せき}を（　　）います。',
     choices: ['戻って', '外して', '触って'],
     answer: '外して',
-    word: w('{外|はず}して', 'rời chỗ (dạng て của 外します)', 'leaving (て form of 外します)'),
+    word: w(
+      '{外|はず}して',
+      'rời chỗ (thể て của 外します)',
+      "leave one's seat (て form of 外します)"
+    ),
     why: b(
       'Bây giờ anh Tanaka không có ở chỗ. 戻ります đi với に, không đi với を.',
       'Mr. Tanaka is away from his desk now. 戻ります takes に, not を.'
@@ -628,7 +632,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'あの{角|かど}を（　　）がってください。',
     choices: ['田', '曲', '画'],
     answer: '曲',
-    word: w('{曲|ま}がって', 'rẽ (dạng て của 曲がります)', 'turn (て form of 曲がります)'),
+    word: w('{曲|ま}がって', 'rẽ (thể て của 曲がります)', 'turn (て form of 曲がります)'),
     why: b('Hãy rẽ ở góc đường kia.', 'Please turn at that corner.')
   }
 ];

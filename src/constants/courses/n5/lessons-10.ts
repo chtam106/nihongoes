@@ -123,7 +123,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       word: '{電|でん}{池|ち}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'pin',
+        vi: 'pin (viên pin)',
         en: 'battery'
       }
     },
