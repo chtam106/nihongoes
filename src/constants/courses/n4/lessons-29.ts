@@ -84,7 +84,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'bẩn [服が〜: quần áo bẩn]',
+        vi: 'bị bẩn [服が〜: quần áo bị bẩn]',
         en: 'to get dirty [服が〜: clothes get dirty]'
       }
     },
@@ -181,7 +181,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'cốc, ly',
-        en: 'glass, cup (for drinking)'
+        en: 'cup, drinking glass'
       }
     },
     {
@@ -236,8 +236,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{交|こう}{番|ばん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bốt cảnh sát, đồn cảnh sát nhỏ (trong khu phố, gần ga, ...)',
-        en: 'police box, small police station (in a neighborhood, near a station, ...)'
+        vi: 'bốt cảnh sát (đồn nhỏ trong khu phố, gần ga, ...)',
+        en: 'police box (a small police station in a neighborhood, near a station, ...)'
       }
     },
     {
@@ -324,8 +324,8 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: '{針|はり}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'kim đồng hồ',
-        en: 'hand (of a clock)'
+        vi: 'kim (kim đồng hồ, kim khâu, ...)',
+        en: 'needle, hand (of a clock), ...'
       }
     },
     {
@@ -382,7 +382,7 @@ export const n4Lesson29: Lesson<Bilingual> = {
       word: 'レポーター',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'reporter - phóng viên',
+        vi: 'reporter - phóng viên (đưa tin tại chỗ, trên tivi)',
         en: 'reporter'
       }
     }

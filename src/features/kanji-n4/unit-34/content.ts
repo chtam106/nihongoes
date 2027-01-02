@@ -45,7 +45,7 @@ const words = {
   ),
   assemble: w('{組|く}み{立|た}てます', 'lắp ráp', 'to assemble, to put together'),
   furniture: w('{家|か}{具|ぐ}', 'đồ nội thất', 'furniture'),
-  manual: w('{説|せつ}{明|めい}{書|しょ}', 'sách hướng dẫn', 'instruction manual'),
+  manual: w('{説|せつ}{明|めい}{書|しょ}', 'sách hướng dẫn sử dụng', 'instruction manual'),
   diagram: w('{図|ず}', 'hình vẽ minh họa', 'diagram, figure'),
   tooth: w('{歯|は}', 'răng', 'tooth'),
   dentist: w('{歯|は}{医|い}{者|しゃ}', 'nha sĩ, phòng khám nha khoa', "dentist, dentist's office"),
@@ -56,7 +56,11 @@ const words = {
   shower: w('{浴|あ}びます', 'tắm (vòi sen)', 'to take (a shower)'),
   dance: w('{踊|おど}ります', 'nhảy múa', 'to dance'),
   ask: w('{質|しつ}{問|もん}します', 'hỏi, đặt câu hỏi', 'to ask a question'),
-  beFound: w('{見|み}つかります', 'được tìm thấy (đồ, việc làm, ...)', 'to be found'),
+  beFound: w(
+    '{見|み}つかります',
+    'được tìm thấy (đồ, việc làm, ...)',
+    'to be found (a thing, a job, ...)'
+  ),
   turn: w('{回|まわ}します', 'xoay, vặn', 'to turn, to rotate'),
   times: w('〜{回|かい}', 'đơn vị đếm số lần', 'counter for times'),
   next: w('{次|つぎ}に', 'tiếp theo (bước sau)', 'next (the following step)'),
@@ -865,7 +869,7 @@ const unit34Content: Unit34Content<Bilingual> = {
       },
       {
         word: '{説|せつ}{明|めい}{書|しょ}',
-        meaning: b('sách hướng dẫn', 'instruction manual')
+        meaning: b('sách hướng dẫn sử dụng', 'instruction manual')
       },
       {
         word: '{茶|さ}{道|どう}',

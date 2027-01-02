@@ -134,7 +134,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
       meaningPartOfSpeech: 'verb',
       meaning: {
         vi: 'start - xuất phát (cuộc đua, cuộc thi chạy, ...)',
-        en: 'start (of a race)'
+        en: 'start (of a race, a running contest, ...)'
       }
     },
     {
@@ -213,7 +213,7 @@ export const n4Lesson45: Lesson<Bilingual> = {
       word: '{薬|やっ}{局|きょく}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'hiệu thuốc, quầy thuốc',
+        vi: 'nhà thuốc (có dược sĩ, bán cả thuốc theo đơn)',
         en: 'pharmacy'
       }
     }

@@ -111,7 +111,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'cứng',
-        en: 'hard'
+        en: 'hard (not soft)'
       }
     },
     {
@@ -183,7 +183,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'hiking - đi bộ đường dài (ở núi, đồi, ...)',
-        en: 'hiking'
+        en: 'hiking (in the mountains, the hills, ...)'
       }
     },
     {
@@ -287,7 +287,7 @@ export const n4Lesson39: Lesson<Bilingual> = {
       word: 'また',
       partOfSpeech: 'conjunction',
       meaning: {
-        vi: 'hơn nữa, ngoài ra (nối thêm một ý, hay dùng khi viết)',
+        vi: 'hơn nữa, ngoài ra (nối thêm một ý, thường dùng khi viết)',
         en: 'moreover, also (adds another point, common in writing)'
       }
     },

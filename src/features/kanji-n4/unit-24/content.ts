@@ -38,7 +38,7 @@ export type Unit24Scene<T = string> = {
 export type Unit24Content<T = string> = UnitContent<T> & { picture: Unit24Picture<T> };
 
 const words = {
-  exam: w('{試|し}{験|けん}', 'bài thi, kỳ thi', 'exam, test'),
+  exam: w('{試|し}{験|けん}', 'kỳ thi, bài thi', 'exam'),
   problem: w('{問|もん}{題|だい}', 'câu hỏi, vấn đề', 'question, problem'),
   answer: w('{答|こた}え', 'câu trả lời', 'answer'),
   ear: w('{耳|みみ}', 'tai', 'ear'),
@@ -748,7 +748,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['はじ'],
     on: [],
     words: [words.start],
-    extraWords: [w('{始|はじ}まります', 'bắt đầu (việc tự bắt đầu)', 'to start (something starts)')]
+    extraWords: [
+      w(
+        '{始|はじ}まります',
+        'bắt đầu (cuộc họp, giờ học, ...)',
+        'to begin (a meeting, a class, ...)'
+      )
+    ]
   },
   {
     char: '集',

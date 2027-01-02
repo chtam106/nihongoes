@@ -844,7 +844,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['こう'],
     words: [words.traffic],
-    extraWords: [w('{交|こう}{番|ばん}', 'bốt cảnh sát, đồn cảnh sát nhỏ', 'police box')]
+    extraWords: [
+      w(
+        '{交|こう}{番|ばん}',
+        'bốt cảnh sát (đồn nhỏ trong khu phố, gần ga, ...)',
+        'police box (a small police station in a neighborhood, near a station, ...)'
+      )
+    ]
   },
   {
     char: '代',

@@ -40,7 +40,7 @@ const words = {
   shoes: w('{靴|くつ}', 'giày', 'shoes'),
   convenience: w('{都|つ}{合|ごう}', 'sự thuận tiện (về thời gian)', 'convenience (of a time)'),
   reply: w('{返|へん}{事|じ}', 'lời hồi đáp, trả lời', 'reply, answer'),
-  front: w('{表|おもて}', 'mặt phải, mặt trước', 'front, right side'),
+  front: w('{表|おもて}', 'mặt phải, mặt trước', 'front side, the side meant to be seen'),
   present: w(
     '{発|はっ}{表|ぴょう}します',
     'phát biểu, thuyết trình; công bố',
@@ -832,7 +832,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.convenience],
     extraWords: [
       w('{京|きょう}{都|と}', 'Kyoto', 'Kyoto'),
-      w('{都|と}{会|かい}', 'thành phố lớn, đô thị', 'city')
+      w('{都|と}{会|かい}', 'thành phố lớn, đô thị', 'big city, urban area')
     ]
   },
   {

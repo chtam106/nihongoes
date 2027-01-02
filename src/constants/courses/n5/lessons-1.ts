@@ -14,7 +14,7 @@ const BASE_ROWS: ReferenceCompareRow<Bilingual>[] = [
         partOfSpeech: 'noun',
         meaning: {
           vi: 'zero - số 0',
-          en: '0'
+          en: 'zero (0)'
         }
       }
     ],

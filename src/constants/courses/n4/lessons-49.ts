@@ -107,8 +107,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '{奥|おく}{様|さま}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vợ của người khác (kính ngữ của おくさん)',
-        en: "someone else's wife (respectful form of おくさん)"
+        vi: 'vợ (của người khác, kính ngữ của おくさん)',
+        en: "wife (someone else's, respectful form of おくさん)"
       }
     },
     {
@@ -219,8 +219,8 @@ export const n4Lesson49: Lesson<Bilingual> = {
       word: '〜{年|ねん}〜{組|くみ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lớp ~ khối ~ (５年２組: lớp 2 khối 5)',
-        en: 'Class ~ in grade ~ (５年２組: Class 2 in fifth grade)'
+        vi: 'khối ~, lớp ~ (５年２組: khối 5, lớp 2)',
+        en: 'grade ~, class ~ (５年２組: grade 5, class 2)'
       }
     },
     {

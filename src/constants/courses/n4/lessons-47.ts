@@ -43,7 +43,7 @@ export const n4Lesson47: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'có (tiếng, mùi, vị, ...) [音が〜: có tiếng động, においが〜: có mùi]',
-        en: 'to be heard, smelled, tasted, ... [音が〜: there is a sound, においが〜: there is a smell]'
+        en: 'there is (a sound, a smell, a taste, ...) [音が〜: there is a sound, においが〜: there is a smell]'
       }
     },
     {

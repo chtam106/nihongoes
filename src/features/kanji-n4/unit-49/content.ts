@@ -44,18 +44,18 @@ const words = {
   ),
   yourWife: w(
     '{奥|おく}{様|さま}',
-    'phu nhân, vợ (của người mình kính trọng)',
-    'wife (of someone you show respect to)'
+    'vợ (của người khác, kính ngữ của おくさん)',
+    "wife (someone else's, respectful form of おくさん)"
   ),
   sama: w(
     '〜{様|さま}',
     'ông ~, bà ~, anh ~, chị ~, ... (rất lịch sự, với khách hàng, trong thư)',
-    'Mr. ~, Ms. ~ (very polite, to customers and in letters)'
+    'Mr. ~, Ms. ~, ... (very polite, to customers and in letters)'
   ),
   wife: w(
     '{妻|つま}',
-    'vợ (của tôi, không dùng để nói về vợ của người khác)',
-    "wife (my own, not for someone else's wife)"
+    'vợ (thường nói về vợ mình; nói lịch sự về vợ của người khác thì dùng おくさん)',
+    "wife (usually your own; おくさん for someone else's, politely)"
   ),
   primeMinister: w('{首|しゅ}{相|しょう}', 'thủ tướng', 'prime minister'),
   tired: w('{疲|つか}れます', 'mệt', 'to get tired'),
@@ -66,7 +66,7 @@ const words = {
   ),
   class: w(
     '〜{年|ねん}〜{組|くみ}',
-    'lớp ~ của khối ~ (５年２組: khối 5, lớp 2)',
+    'khối ~, lớp ~ (５年２組: khối 5, lớp 2)',
     'grade ~, class ~ (５年２組: grade 5, class 2)'
   ),
   stay: w('{泊|と}まります', 'trọ lại, ở qua đêm', 'to stay overnight'),

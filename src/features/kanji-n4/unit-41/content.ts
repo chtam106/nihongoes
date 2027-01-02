@@ -47,18 +47,18 @@ const words = {
   ),
   grandmother: w(
     '{祖|そ}{母|ぼ}',
-    'bà (của tôi, không dùng để nói về bà của người khác)',
-    "grandmother (my own, not for someone else's grandmother)"
+    'bà (của tôi, dùng khi nói với người ngoài)',
+    'grandmother (your own)'
   ),
   daughter: w(
     '{娘|むすめ}',
-    'con gái (của tôi, không dùng để nói về con gái của người khác)',
-    "daughter (my own, not for someone else's daughter)"
+    'con gái (thường nói về con gái mình; nói lịch sự về con gái của người khác thì dùng むすめさん)',
+    "daughter (usually your own; むすめさん for someone else's, politely)"
   ),
   son: w(
     '{息|むす}{子|こ}',
-    'con trai (của tôi, không dùng để nói về con trai của người khác)',
-    "son (my own, not for someone else's son)"
+    'con trai (thường nói về con trai mình; nói lịch sự về con trai của người khác thì dùng むすこさん)',
+    "son (usually your own; むすこさん for someone else's, politely)"
   ),
   postcard: w('{絵|え}はがき', 'bưu thiếp tranh, bưu thiếp ảnh', 'picture postcard'),
   pictureBook: w('{絵|え}{本|ほん}', 'sách tranh', 'picture book'),
@@ -68,7 +68,7 @@ const words = {
   grammar: w('{文|ぶん}{法|ぽう}', 'ngữ pháp', 'grammar'),
   pronunciation: w('{発|はつ}{音|おん}', 'phát âm', 'pronunciation'),
   homework: w('{宿|しゅく}{題|だい}', 'bài tập về nhà', 'homework'),
-  method: w('{方|ほう}{法|ほう}', 'phương pháp, cách làm', 'method, way'),
+  method: w('{方|ほう}{法|ほう}', 'phương pháp, cách thức', 'method, way'),
   fix: w(
     '{直|なお}します',
     'sửa (đồ hỏng, lỗi sai)',
@@ -84,8 +84,8 @@ const words = {
   ikebana: w('{生|い}け{花|ばな}', 'nghệ thuật cắm hoa', 'ikebana, the art of arranging flowers'),
   raise: w(
     '{上|あ}げます',
-    'tăng (lương, giá, nhiệt độ, ...)',
-    'to raise (pay, a price, a temperature)'
+    'tăng, nâng lên (値段を〜: tăng giá)',
+    'to raise (値段を〜: to raise prices)'
   )
 };
 
@@ -867,11 +867,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['そ'],
     words: [words.grandmother],
     extraWords: [
-      w(
-        '{祖|そ}{父|ふ}',
-        'ông (của tôi, không dùng để nói về ông của người khác)',
-        "grandfather (my own, not for someone else's grandfather)"
-      )
+      w('{祖|そ}{父|ふ}', 'ông (của tôi, dùng khi nói với người ngoài)', 'grandfather (your own)')
     ]
   },
   {

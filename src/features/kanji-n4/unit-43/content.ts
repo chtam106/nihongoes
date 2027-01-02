@@ -36,7 +36,7 @@ export type Unit43Content<T = string> = UnitContent<T> & { picture: Unit43Pictur
 const words = {
   rice: w('{米|こめ}', 'gạo', 'rice (uncooked)'),
   dictionary: w('{辞|じ}{書|しょ}', 'từ điển', 'dictionary'),
-  ticket: w('{切|きっ}{符|ぷ}', 'vé tàu xe', 'ticket (for a train, a bus, ...)'),
+  ticket: w('{切|きっ}{符|ぷ}', 'vé (tàu, xe buýt, ...)', 'ticket (for a train, a bus, ...)'),
   hot: w('{暑|あつ}い', 'nóng (thời tiết)', 'hot (weather)'),
   cold: w('{寒|さむ}い', 'lạnh, rét (thời tiết)', 'cold (weather)'),
   warm: w('{暖|あたた}かい', 'ấm (thời tiết, căn phòng, ...)', 'warm (weather, a room, ...)'),
@@ -46,8 +46,8 @@ const words = {
   bloom: w('{咲|さ}きます', 'nở (hoa)', 'to bloom'),
   goOut: w(
     '{消|き}えます',
-    'tắt (lửa, đèn, ...), biến mất',
-    'to go out (a fire, a light), to disappear'
+    'tắt đi, biến mất (電気が〜: đèn tắt)',
+    'to go out, to disappear (電気が〜: a light goes off)'
   ),
   increase: w('{増|ふ}えます', 'tăng lên, nhiều lên', 'to increase, to grow in number'),
   meet: w('{迎|むか}えます', 'đón', 'to welcome, to pick up (a person)'),
@@ -57,15 +57,11 @@ const words = {
     'counter for flat, thin things (paper, tickets, shirts, ...)'
   ),
   fire: w('{火|ひ}', 'lửa', 'fire, flame'),
-  rise: w(
-    '{上|あ}がります',
-    'tăng, lên cao (giá, nhiệt độ, ...)',
-    'to rise, to go up (a price, a temperature)'
-  ),
+  rise: w('{上|あ}がります', 'tăng lên (値段が〜: giá tăng)', 'to go up (値段が〜: prices go up)'),
   drop: w(
     '{下|さ}がります',
-    'giảm, hạ (giá, nhiệt độ, ...)',
-    'to go down (a price, a temperature)'
+    'giảm xuống (値段が〜: giá giảm)',
+    'to go down (値段が〜: prices go down)'
   ),
   fall: w('{落|お}ちます', 'rơi, rụng', 'to fall, to drop')
 };
@@ -519,7 +515,7 @@ const readingTask: TaskQuestion<Bilingual>[] = [
     ja: '__変__わります',
     choices: ['へん', 'お', 'か'],
     answer: 'か',
-    word: w('{変|か}わります', 'thay đổi', 'to change'),
+    word: w('{変|か}わります', 'thay đổi, đổi khác', 'to change (by itself)'),
     why: b('Có わります đứng sau thì 変 đọc là か.', 'With わります after it, 変 is read か.')
   },
   {
@@ -546,7 +542,11 @@ const readingTask: TaskQuestion<Bilingual>[] = [
     ja: '__上__げます',
     choices: ['うえ', 'さ', 'あ'],
     answer: 'あ',
-    word: w('{上|あ}げます', 'tăng (lương, giá, ...)', 'to raise (pay, a price, ...)'),
+    word: w(
+      '{上|あ}げます',
+      'tăng, nâng lên (値段を〜: tăng giá)',
+      'to raise (値段を〜: to raise prices)'
+    ),
     why: b(
       '上 đọc là あ trong cả 上げます và 上がります.',
       '上 is read あ in both 上げます and 上がります.'
@@ -608,7 +608,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Mẹ đã ra ga đón tôi.', 'My mother came to the station to pick me up.'),
     choices: ['むかえ', 'つたえ', 'おぼえ'],
     answer: 'むかえ',
-    word: w('{迎|むか}え', 'việc đón', 'picking someone up')
+    word: w('{迎|むか}え', 'việc đón (người)', 'picking someone up')
   },
   {
     ja: '{冬|ふゆ}の{朝|あさ}は__寒い__です。',

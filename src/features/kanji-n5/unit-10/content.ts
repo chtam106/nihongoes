@@ -37,7 +37,7 @@ const words = {
   chineseTea: w('{中|ちゅう}{国|ごく}のお{茶|ちゃ}', 'trà Trung Quốc', 'Chinese tea'),
   blackTea: w('{紅|こう}{茶|ちゃ}', 'trà đen', 'black tea'),
   alcohol: w('お{酒|さけ}', 'rượu, rượu gạo Nhật Bản', 'alcohol, sake (Japanese rice wine)'),
-  japaneseAlcohol: w('{日|に}{本|ほん}のお{酒|さけ}', 'rượu Nhật Bản', 'Japanese alcohol'),
+  japaneseAlcohol: w('{日|に}{本|ほん}のお{酒|さけ}', 'rượu Nhật Bản', 'Japanese sake'),
   photo: w('{写|しゃ}{真|しん}', 'ảnh chụp', 'photograph'),
   tripPhoto: w('{旅|りょ}{行|こう}の{写|しゃ}{真|しん}', 'ảnh du lịch', 'travel photo'),
   paper: w('{紙|かみ}', 'giấy', 'paper'),

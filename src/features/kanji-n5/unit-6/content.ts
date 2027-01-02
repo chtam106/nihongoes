@@ -42,7 +42,11 @@ export type PicturePair<T = string> = {
 export type MenuRow<T = string> = { size: string; price: string; meaning: T };
 
 const words = {
-  high: w('{高|たか}い', 'cao (núi, tòa nhà, ...); đắt', 'high, tall; expensive'),
+  high: w(
+    '{高|たか}い',
+    'cao (núi, tòa nhà, ...); đắt',
+    'high, tall (mountains, buildings, ...); expensive'
+  ),
   cheap: w('{安|やす}い', 'rẻ', 'cheap'),
   big: w('{大|おお}きい', 'to, lớn', 'big'),
   small: w('{小|ちい}さい', 'nhỏ, bé', 'small'),

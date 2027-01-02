@@ -39,9 +39,17 @@ export type Unit33Content<T = string> = UnitContent<T> & { picture: Unit33Pictur
 
 const words = {
   seat: w('{席|せき}', 'chỗ ngồi, ghế ngồi', 'seat'),
-  attend: w('{出|しゅっ}{席|せき}します', 'dự, tham dự (cuộc họp, buổi tiệc, ...)', 'to attend'),
-  luggage: w('{荷|に}{物|もつ}', 'hành lý, kiện hàng', 'luggage, baggage, parcel'),
-  danger: w('{危|き}{険|けん}', 'nguy hiểm (hay ghi trên biển báo)', 'danger (often on signs)'),
+  attend: w(
+    '{出|しゅっ}{席|せき}します',
+    'dự, tham dự (cuộc họp, buổi tiệc, ...)',
+    'to attend (a meeting, a party, ...)'
+  ),
+  luggage: w(
+    '{荷|に}{物|もつ}',
+    'hành lý, đồ đạc (mang theo, gửi đi, ...)',
+    'luggage, belongings, package (to carry, to send, ...)'
+  ),
+  danger: w('{危|き}{険|けん}', 'nguy hiểm (thường ghi trên biển báo)', 'danger (often on signs)'),
   noEntry: w('{立|たち}{入|いり}{禁|きん}{止|し}', 'cấm vào', 'No Entry'),
   noUse: w('{使|し}{用|よう}{禁|きん}{止|し}', 'cấm sử dụng', 'Do Not Use'),
   entrance: w('{入|いり}{口|ぐち}', 'lối vào', 'entrance'),
@@ -60,7 +68,11 @@ const words = {
     'rời chỗ, không có ở chỗ',
     "to be away from one's desk"
   ),
-  begin: w('{始|はじ}まります', 'bắt đầu (cuộc họp, giờ học, ...)', 'to begin (a meeting, a class)')
+  begin: w(
+    '{始|はじ}まります',
+    'bắt đầu (cuộc họp, giờ học, ...)',
+    'to begin (a meeting, a class, ...)'
+  )
 };
 
 const groupsA: WordGroup<Bilingual>[] = [
@@ -518,7 +530,11 @@ const signQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'その{犬|いぬ}は{危|あぶ}ない！（　　）！',
     choices: ['触って', '触るな', '触ります'],
     answer: '触るな',
-    word: w('{触|さわ}るな', 'đừng sờ (dạng cấm của 触ります)', 'do not touch (from 触ります)'),
+    word: w(
+      '{触|さわ}るな',
+      'đừng sờ (dạng cấm của 触ります)',
+      'do not touch (prohibitive form of 触ります)'
+    ),
     why: b('Con chó đó nguy hiểm! Đừng sờ!', "That dog is dangerous! Don't touch it!")
   }
 ];
@@ -569,11 +585,7 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{危|あぶ}ないですから、この{機|き}{械|かい}に（　　）ください。',
     choices: ['戻らないで', '曲がらないで', '触らないで'],
     answer: '触らないで',
-    word: w(
-      '{触|さわ}らないで',
-      'đừng chạm vào (từ 触ります)',
-      'without touching, do not touch (from 触ります)'
-    ),
+    word: w('{触|さわ}らないで', 'đừng chạm vào (từ 触ります)', 'do not touch (from 触ります)'),
     why: b(
       'Nguy hiểm nên đừng chạm vào máy này.',
       "It's dangerous, so please don't touch this machine."
@@ -585,8 +597,8 @@ const verbQuestions: TaskQuestion<Bilingual>[] = [
     answer: '外して',
     word: w(
       '{外|はず}して',
-      'rời chỗ (thể て của 外します)',
-      "leave one's seat (て form of 外します)"
+      'tháo ra; rời (chỗ) (thể て của 外します)',
+      'take off; leave (a seat) (て form of 外します)'
     ),
     why: b(
       'Bây giờ anh Tanaka không có ở chỗ. 戻ります đi với に, không đi với を.',
@@ -601,7 +613,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'あした、{漢|かん}{字|じ}の{試|し}（　　）があります。',
     choices: ['険', '駅', '験'],
     answer: '験',
-    word: w('{試|し}{験|けん}', 'kỳ thi, bài thi', 'exam, test'),
+    word: w('{試|し}{験|けん}', 'kỳ thi, bài thi', 'exam'),
     why: b(
       'Ngày mai có bài thi chữ Hán. Bên trái là 馬 (con ngựa).',
       'There is a kanji test tomorrow. The left side is 馬 (horse).'
@@ -869,7 +881,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['あぶ'],
     on: ['き'],
     words: [words.danger],
-    extraWords: [w('{危|あぶ}ない', 'nguy hiểm', 'dangerous (in everyday speech)')]
+    extraWords: [
+      w('{危|あぶ}ない', 'nguy hiểm (cách nói thường ngày)', 'dangerous (everyday word)')
+    ]
   },
   {
     char: '険',

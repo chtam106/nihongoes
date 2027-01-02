@@ -207,7 +207,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaning: {
         vi: 'gọn gàng, đàng hoàng, đúng cách',
-        en: 'neatly'
+        en: 'neatly, properly'
       }
     },
     {
@@ -312,8 +312,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: '{優|やさ}しい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'hiền lành, tốt bụng',
-        en: 'kind, gentle'
+        vi: 'hiền lành, dịu dàng (tính cách)',
+        en: 'gentle, kind-hearted'
       }
     },
     {
@@ -337,8 +337,8 @@ export const n4Lesson38: Lesson<Bilingual> = {
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'tính cách mạnh mẽ',
-        en: 'strong-willed'
+        vi: 'cứng cỏi, không chịu thua (tính cách)',
+        en: 'strong-willed, unyielding'
       }
     },
     {
@@ -361,7 +361,7 @@ export const n4Lesson38: Lesson<Bilingual> = {
       word: 'しかた',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cách làm',
+        vi: 'cách làm (một việc gì đó)',
         en: 'way of doing'
       }
     }

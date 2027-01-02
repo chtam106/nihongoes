@@ -139,7 +139,7 @@ export const n5Lesson18: Lesson<Bilingual> = {
       word: '{課|か}{長|ちょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'trưởng nhóm (dưới trưởng phòng)',
+        vi: 'trưởng ban, trưởng bộ phận (dưới trưởng phòng)',
         en: 'section chief'
       }
     },

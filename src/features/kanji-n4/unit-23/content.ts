@@ -67,7 +67,11 @@ const words = {
   big: w('{大|おお}きい', 'to, lớn', 'big'),
   university: w('{大|だい}{学|がく}', 'trường đại học', 'university'),
   cut: w('{切|き}ります', 'cắt', 'to cut'),
-  kind: w('{親|しん}{切|せつ} [な]', 'tốt bụng, chu đáo', 'kind, considerate'),
+  kind: w(
+    '{親|しん}{切|せつ} [な]',
+    'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
+    'kind, considerate (not used for your own family)'
+  ),
   think: w('{思|おも}います', 'nghĩ, thấy (nêu ý kiến)', 'to think (to have an opinion)'),
   takeOut: w('{出|だ}します', 'lấy ra, đưa ra', 'to take out'),
   leave: w('{出|で}ます', 'ra, ra khỏi', 'to leave, to go out of'),

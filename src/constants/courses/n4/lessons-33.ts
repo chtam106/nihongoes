@@ -139,7 +139,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'chỗ ngồi (trong lớp, trong phòng họp, trên tàu, ...)',
-        en: 'seat'
+        en: 'seat (in a classroom, a meeting room, on a train, ...)'
       }
     },
     {
@@ -179,7 +179,7 @@ export const n4Lesson33: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'nguy hiểm (hay ghi trên biển báo)',
+        vi: 'nguy hiểm (thường ghi trên biển báo)',
         en: 'danger (often written on signs)'
       }
     },

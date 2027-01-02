@@ -34,7 +34,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{招|しょう}{待|たい}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mời (trang trọng)',
+        vi: 'mời (đến tiệc, lễ cưới, ...; trang trọng)',
         en: 'to invite (formal)'
       }
     },
@@ -155,7 +155,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'dầu mỏ',
-        en: 'oil, petroleum'
+        en: 'petroleum, crude oil'
       }
     },
     {
@@ -309,7 +309,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '〜キロ',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: '~ kilôgam, ~ kilômét',
+        vi: '~ kilogram, ~ kilometer (kg, km)',
         en: '~ kilograms, ~ kilometers'
       }
     },
@@ -317,7 +317,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{美|うつく}しい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đẹp (trang trọng hơn きれい, hay dùng khi viết)',
+        vi: 'đẹp (trang trọng hơn きれい, thường dùng khi viết)',
         en: 'beautiful (more formal than きれい, common in writing)'
       }
     },
@@ -365,7 +365,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: '{仲|なか}{間|ま}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bạn (cùng nhóm, cùng làm, ...)',
+        vi: 'đồng đội, bạn cùng nhóm',
         en: 'fellow, companion (in the same group, at work, ...)'
       }
     },
@@ -373,7 +373,7 @@ export const n4Lesson37: Lesson<Bilingual> = {
       word: 'しかし',
       partOfSpeech: 'conjunction',
       meaning: {
-        vi: 'nhưng, tuy nhiên (trang trọng, hay dùng khi viết)',
+        vi: 'nhưng, tuy nhiên (trang trọng, thường dùng khi viết)',
         en: 'but, however (formal, common in writing)'
       }
     },
@@ -390,8 +390,8 @@ export const n4Lesson37: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'chăm chỉ, gắng hết sức',
-        en: "hard, with all one's effort"
+        vi: 'hết sức, dốc sức (làm việc gì)',
+        en: "with all one's effort, as hard as one can"
       }
     },
     {

@@ -65,7 +65,7 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Thành thật xin lỗi ạ. (rất trang trọng, hay nói với khách)',
+        vi: 'Thành thật xin lỗi ạ. (rất trang trọng, thường nói với khách)',
         en: "I'm very sorry. (formal)"
       },
       ja: '{申|もう}し{訳|わけ}ありません。'

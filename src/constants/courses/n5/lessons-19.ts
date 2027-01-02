@@ -36,8 +36,8 @@ export const n5Lesson19: Lesson<Bilingual> = {
       word: '{掃|そう}{除|じ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'dọn dẹp, dọn vệ sinh (căn phòng)',
-        en: 'to clean (a room)'
+        vi: 'dọn dẹp, dọn vệ sinh (phòng, nhà, ...)',
+        en: 'to clean (a room, a house, ...)'
       }
     },
     {

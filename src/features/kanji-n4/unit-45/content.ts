@@ -57,7 +57,7 @@ const words = {
   cancelled: w(
     '{中|ちゅう}{止|し}',
     'việc hủy bỏ (sự kiện, chuyến đi, ...)',
-    'cancellation (of an event, a trip)'
+    'cancellation (of an event, a trip, ...)'
   ),
   pity: w('{残|ざん}{念|ねん}です', 'thật đáng tiếc', 'it is a pity, that is too bad'),
   suddenly: w('{急|きゅう}に', 'đột nhiên', 'suddenly'),
@@ -831,7 +831,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.wind],
     extraWords: [
       w('{強|きょう}{風|ふう}', 'gió mạnh', 'strong wind'),
-      w('{風|ふう}{景|けい}', 'phong cảnh', 'scenery')
+      w(
+        '{風|ふう}{景|けい}',
+        'phong cảnh (thường dùng khi viết, vẽ)',
+        'scenery, landscape (often in writing or painting)'
+      )
     ]
   },
   {

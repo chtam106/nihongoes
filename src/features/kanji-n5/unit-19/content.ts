@@ -52,24 +52,24 @@ const words = {
   family: w('{家|か}{族|ぞく}', 'gia đình', 'family'),
   myWife: w(
     '{家|か}{内|ない}',
-    'vợ (của tôi, cách nói khiêm tốn, không dùng để nói về vợ của người khác)',
-    "wife (my own, humble, not for someone else's wife)"
+    'vợ (của tôi, cách nói khiêm tốn, dùng khi nói với người ngoài)',
+    'wife (your own, humble)'
   ),
   wife: w('{奥|おく}さん', 'vợ (của người khác)', "wife (someone else's)"),
   olderBrother: w(
     '{兄|あに}',
-    'anh trai (của tôi, không dùng để nói về anh trai của người khác)',
-    "older brother (my own, not for someone else's older brother)"
+    'anh trai (của tôi, dùng khi nói với người ngoài)',
+    'older brother (your own)'
   ),
   olderBrotherOther: w(
     'お{兄|にい}さん',
-    'anh trai (của người khác)',
-    "older brother (someone else's)"
+    'anh trai (của người khác, hoặc khi gọi anh trai mình)',
+    "older brother (someone else's, or when speaking to your own)"
   ),
   youngerBrother: w(
     '{弟|おとうと}',
-    'em trai (của tôi, không dùng để nói về em trai của người khác)',
-    "younger brother (my own, not for someone else's younger brother)"
+    'em trai (của tôi, dùng khi nói với người ngoài)',
+    'younger brother (your own)'
   ),
   youngerBrotherOther: w(
     '{弟|おとうと}さん',
@@ -84,18 +84,18 @@ const words = {
   ),
   olderSister: w(
     '{姉|あね}',
-    'chị gái (của tôi, không dùng để nói về chị gái của người khác)',
-    "older sister (my own, not for someone else's older sister)"
+    'chị gái (của tôi, dùng khi nói với người ngoài)',
+    'older sister (your own)'
   ),
   olderSisterOther: w(
     'お{姉|ねえ}さん',
-    'chị gái (của người khác)',
-    "older sister (someone else's)"
+    'chị gái (của người khác, hoặc khi gọi chị gái mình)',
+    "older sister (someone else's, or when speaking to your own)"
   ),
   youngerSister: w(
     '{妹|いもうと}',
-    'em gái (của tôi, không dùng để nói về em gái của người khác)',
-    "younger sister (my own, not for someone else's younger sister)"
+    'em gái (của tôi, dùng khi nói với người ngoài)',
+    'younger sister (your own)'
   ),
   youngerSisterOther: w(
     '{妹|いもうと}さん',
@@ -786,7 +786,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['けい'],
     words: [words.watch],
-    extraWords: [w('{計|けい}{画|かく}', 'kế hoạch', 'plan')]
+    extraWords: [
+      w('{計|けい}{画|かく}', 'kế hoạch (vạch ra chi tiết)', 'plan (worked out in detail)')
+    ]
   }
 ];
 
