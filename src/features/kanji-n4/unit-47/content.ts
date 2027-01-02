@@ -53,16 +53,20 @@ const words = {
   office: w('{事|じ}{務|む}{所|しょ}', 'văn phòng', 'office'),
   policeBox: w(
     '{交|こう}{番|ばん}',
-    'bốt cảnh sát (đồn nhỏ trong khu phố)',
-    'police box (small neighborhood station)'
+    'bốt cảnh sát (đồn nhỏ trong khu phố, gần ga, ...)',
+    'police box (a small police station in a neighborhood, near a station, ...)'
   ),
-  blow: w('{吹|ふ}きます', 'thổi (gió, kèn, ...)', 'to blow (wind, a wind instrument)'),
+  blow: w('{吹|ふ}きます', 'thổi (gió, kèn, ...)', 'to blow (wind, a wind instrument, ...)'),
   scary: w('{怖|こわ}い', 'đáng sợ; sợ', 'scary; afraid'),
-  fail: w('{失|しっ}{敗|ぱい}します', 'thất bại, làm hỏng', 'to fail, to make a mistake'),
+  fail: w(
+    '{失|しっ}{敗|ぱい}します',
+    'thất bại, làm không thành (việc gì)',
+    'to fail, to make a mistake'
+  ),
   partner: w(
     '{相|あい}{手|て}',
     'đối phương (người mình nói chuyện, thi đấu, kết hôn cùng, ...)',
-    'the other person (you talk to, play against, marry)'
+    'the other person (you talk to, play against, marry, ...)'
   ),
   engaged: w('{婚|こん}{約|やく}します', 'đính hôn', 'to get engaged'),
   part: w('{別|わか}れます', 'chia tay', 'to part, to break up'),
@@ -584,7 +588,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Món ăn đầu tiên tôi nấu bị hỏng.', 'The first dish I cooked was a failure.'),
     choices: ['しつはいしました', 'しっはいしました', 'しっぱいしました'],
     answer: 'しっぱいしました',
-    word: w('{失|しっ}{敗|ぱい}しました', 'đã thất bại, đã làm hỏng', 'failed')
+    word: w('{失|しっ}{敗|ぱい}しました', 'đã thất bại', 'failed')
   },
   {
     ja: 'きのう__怖い__{夢|ゆめ}を{見|み}ました。',
@@ -857,7 +861,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['じつ', 'じっ'],
     words: [words.experiment],
-    extraWords: [w('{実|じつ}は', 'thực ra, chuyện là', 'actually, the fact is')]
+    extraWords: [w('{実|じつ}は', 'thật ra, chuyện là', 'actually, the fact is')]
   },
   {
     char: '誌',
@@ -967,7 +971,10 @@ const unit47Content: Unit47Content<Bilingual> = {
       {
         id: 'police',
         word: '{交|こう}{番|ばん}',
-        meaning: b('bốt cảnh sát', 'police box')
+        meaning: b(
+          'bốt cảnh sát (đồn nhỏ trong khu phố, gần ga, ...)',
+          'police box (a small police station in a neighborhood, near a station, ...)'
+        )
       },
       {
         id: 'scary',

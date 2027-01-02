@@ -106,7 +106,7 @@ export const n5Lesson22: Lesson<Bilingual> = {
       word: 'よく',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'thường xuyên, hay (làm gì đó)',
+        vi: 'thường xuyên (làm gì đó)',
         en: 'often'
       }
     },

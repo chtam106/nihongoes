@@ -766,11 +766,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['し'],
     words: [words.stop, words.parkCar],
     extraWords: [
-      w(
-        '{止|と}まります',
-        'dừng lại (xe, tàu, ... dừng)',
-        'to come to a stop (a car, a train, ...)'
-      )
+      w('{止|と}まります', 'dừng lại (xe, tàu, ...)', 'to come to a stop (a car, a train, ...)')
     ]
   },
   {
@@ -825,7 +821,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['つく'],
     on: [],
     words: [words.make],
-    extraWords: [w('{作|つく}り{方|かた}', 'cách làm', 'how to make, way of making')]
+    extraWords: [
+      w(
+        '{作|つく}り{方|かた}',
+        'cách làm ra, cách nấu (món ăn, đồ vật)',
+        'how to make, way of making'
+      )
+    ]
   }
 ];
 

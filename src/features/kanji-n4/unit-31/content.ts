@@ -44,7 +44,11 @@ const words = {
   shrine: w('{神|じん}{社|じゃ}', 'đền thờ Thần đạo', 'Shinto shrine'),
   church: w('{教|きょう}{会|かい}', 'nhà thờ', 'church'),
   headOffice: w('{本|ほん}{社|しゃ}', 'trụ sở chính, tổng công ty', 'head office'),
-  graduateSchool: w('{大|だい}{学|がく}{院|いん}', 'cao học', 'graduate school'),
+  graduateSchool: w(
+    '{大|だい}{学|がく}{院|いん}',
+    'cao học, sau đại học (thạc sĩ, tiến sĩ)',
+    'graduate school'
+  ),
   holidays: w(
     '{連|れん}{休|きゅう}',
     'kỳ nghỉ dài (mấy ngày nghỉ liền nhau)',
@@ -62,7 +66,7 @@ const words = {
     'phía đầu, phần phía trước (sân ga, lớp học, ...)',
     'the front part (of a platform, a classroom, ...)'
   ),
-  plan: w('{予|よ}{定|てい}', 'dự định, kế hoạch', 'plan, schedule'),
+  plan: w('{予|よ}{定|てい}', 'dự định, lịch (việc đã định làm)', 'plans, schedule'),
   face: w('{顔|かお}', 'khuôn mặt', 'face'),
   takeExam: w('{受|う}けます', 'dự (thi)', 'to take (an exam)'),
   decide: w('{決|き}めます', 'quyết định', 'to decide'),
@@ -163,7 +167,10 @@ const companyTable: SummaryTable<Bilingual> = {
     [{ ja: '{本|ほん}{社|しゃ}' }, b('trụ sở chính', 'head office')],
     [{ ja: '{神|じん}{社|じゃ}' }, b('đền thờ Thần đạo', 'Shinto shrine')],
     [{ ja: '{病|びょう}{院|いん}' }, b('bệnh viện', 'hospital')],
-    [{ ja: '{大|だい}{学|がく}{院|いん}' }, b('cao học', 'graduate school')]
+    [
+      { ja: '{大|だい}{学|がく}{院|いん}' },
+      b('cao học, sau đại học (thạc sĩ, tiến sĩ)', 'graduate school')
+    ]
   ],
   notes: [
     b(

@@ -39,8 +39,8 @@ const words = {
   education: w('{教|きょう}{育|いく}', 'giáo dục', 'education'),
   parents: w(
     '{両|りょう}{親|しん}',
-    'bố mẹ (của tôi, không dùng để nói về bố mẹ của người khác)',
-    "parents (my own, not for someone else's parents)"
+    'bố mẹ (thường nói về bố mẹ mình; nói lịch sự về bố mẹ của người khác thì dùng ごりょうしん)',
+    "parents (usually your own; ごりょうしん for someone else's, politely)"
   ),
   musician: w(
     '{音|おん}{楽|がく}{家|か}',
@@ -53,7 +53,11 @@ const words = {
   boil: w('{沸|わ}かします', 'đun sôi', 'to boil (water)'),
   wrap: w('{包|つつ}みます', 'gói, bọc', 'to wrap'),
   pay: w('{払|はら}います', 'trả (tiền), thanh toán', 'to pay'),
-  all: w('{全|ぜん}{部|ぶ}', 'tất cả, toàn bộ (đồ vật, sự việc)', 'all, everything'),
+  all: w(
+    '{全|ぜん}{部|ぶ}',
+    'tất cả, toàn bộ (đồ vật, sự việc)',
+    'all, everything (things, matters)'
+  ),
   half: w('{半|はん}{分|ぶん}', 'một nửa', 'half'),
   giftEnvelope: w(
     'のし{袋|ぶくろ}',
@@ -875,7 +879,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.necessary],
     extraWords: [
       w('{要|い}ります', 'cần', 'to need'),
-      w('{重|じゅう}{要|よう} [な]', 'quan trọng', 'important')
+      w(
+        '{重|じゅう}{要|よう} [な]',
+        'quan trọng, trọng yếu (trang trọng, thường dùng khi viết)',
+        'important (formal)'
+      )
     ]
   },
   {

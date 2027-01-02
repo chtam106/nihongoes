@@ -35,7 +35,7 @@ export const n5Lesson5: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'về (nhà, nước, ...)',
-        en: 'to go back, return (home, to your country, ...)'
+        en: 'to go back, to return (home, to your country, ...)'
       }
     },
     {

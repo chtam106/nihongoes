@@ -50,16 +50,20 @@ const words = {
   experience: w('{経|けい}{験|けん}', 'kinh nghiệm', 'experience'),
   kitchen: w('{台|だい}{所|どころ}', 'nhà bếp', 'kitchen'),
   popular: w('{人|にん}{気|き}', 'sự được yêu thích, sự nổi tiếng', 'popularity'),
-  taste: w('{味|あじ}', 'vị, mùi vị', 'taste, flavor'),
+  taste: w('{味|あじ}', 'vị, hương vị', 'taste, flavor'),
   sellWell: w('{売|う}れます', 'bán được, bán chạy', 'to sell (well)'),
-  scenery: w('{景|け}{色|しき}', 'phong cảnh', 'scenery, view'),
+  scenery: w(
+    '{景|け}{色|しき}',
+    'cảnh, cảnh vật (nhìn thấy trước mắt)',
+    'view, scenery (what you see in front of you)'
+  ),
   color: w('{色|いろ}', 'màu sắc', 'color'),
   sleepy: w('{眠|ねむ}い', 'buồn ngủ', 'sleepy'),
   explain: w('{説|せつ}{明|めい}します', 'giải thích', 'to explain'),
   choose: w('{選|えら}びます', 'lựa, lựa chọn', 'to choose'),
   commute: w(
     '{通|かよ}います',
-    'theo học, đi đều đặn đến một nơi',
+    'theo học, đi đều đặn đến một nơi (trường, công ty, ...)',
     'to go regularly to (a school, an office, ...)'
   ),
   singer: w('{歌|か}{手|しゅ}', 'ca sĩ', 'singer'),
@@ -299,7 +303,7 @@ const tablesB: SummaryTable<Bilingual>[] = [
       [{ ja: '{人|にん}{形|ぎょう}' }, b('búp bê', 'doll')],
       [{ ja: '{手|て}{品|じな}' }, b('ảo thuật', 'magic trick')],
       [{ ja: '{冬|とう}{眠|みん}' }, b('ngủ đông', 'hibernation')],
-      [{ ja: '{説|せつ}{明|めい}{書|しょ}' }, b('sách hướng dẫn', 'instruction manual')],
+      [{ ja: '{説|せつ}{明|めい}{書|しょ}' }, b('sách hướng dẫn sử dụng', 'instruction manual')],
       [{ ja: '{選|せん}{手|しゅ}' }, b('vận động viên', 'athlete, player')],
       [
         { ja: '{通|つう}{学|がく}' },
@@ -825,7 +829,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['こころ'],
     on: ['しん'],
     words: [words.eager],
-    extraWords: [w('{心|こころ}', 'trái tim, tấm lòng', 'heart, mind')]
+    extraWords: [w('{心|こころ}', 'tấm lòng, tâm hồn', 'heart, mind')]
   },
   {
     char: '経',
@@ -901,7 +905,10 @@ const unit28Content: Unit28Content<Bilingual> = {
       },
       {
         word: '{景|け}{色|しき}',
-        meaning: b('phong cảnh', 'scenery')
+        meaning: b(
+          'cảnh, cảnh vật (nhìn thấy trước mắt)',
+          'view, scenery (what you see in front of you)'
+        )
       }
     ],
     mainNote: b(

@@ -104,7 +104,11 @@ const words = {
   student: w('{学|がく}{生|せい}', 'sinh viên, học sinh', 'student'),
   university: w('{大|だい}{学|がく}', 'trường đại học', 'university'),
   school: w('{学|がっ}{校|こう}', 'trường học', 'school'),
-  teacher: w('{先|せん}{生|せい}', 'thầy, cô, giáo viên', 'teacher'),
+  teacher: w(
+    '{先|せん}{生|せい}',
+    'thầy, cô, giáo viên (cách gọi kính trọng, không nói về mình)',
+    'teacher (respectful; not used for yourself)'
+  ),
   lastMonth: w('{先|せん}{月|げつ}', 'tháng trước', 'last month'),
   lastWeek: w('{先|せん}{週|しゅう}', 'tuần trước', 'last week'),
   company: w('{会|かい}{社|しゃ}', 'công ty', 'company'),

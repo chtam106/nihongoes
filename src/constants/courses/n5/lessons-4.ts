@@ -19,7 +19,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'dậy, thức dậy',
-        en: 'to get up, wake up'
+        en: 'to get up, to wake up'
       }
     },
     {
@@ -27,7 +27,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'ngủ, đi ngủ',
-        en: 'to sleep, go to bed'
+        en: 'to sleep, to go to bed'
       }
     },
     {
@@ -43,7 +43,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'nghỉ, nghỉ ngơi',
-        en: 'to rest, take time off'
+        en: 'to rest, to take time off'
       }
     },
     {
@@ -59,7 +59,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'kết thúc, xong (việc, giờ học, ...)',
-        en: 'to end, finish (work, a class, ...)'
+        en: 'to end, to finish (work, a class, ...)'
       }
     },
     {
@@ -277,8 +277,8 @@ export const n5Lesson4: Lesson<Bilingual> = {
       word: '{試|し}{験|けん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'kỳ thi, bài kiểm tra',
-        en: 'exam, test'
+        vi: 'kỳ thi, bài thi',
+        en: 'exam'
       }
     },
     {
@@ -440,7 +440,7 @@ export const n5Lesson4: Lesson<Bilingual> = {
       word: 'そちら',
       partOfSpeech: 'pronoun',
       meaning: {
-        vi: 'phía anh/chị, bên đó (lịch sự, hay dùng khi gọi điện)',
+        vi: 'phía anh/chị, bên đó (lịch sự, thường dùng khi gọi điện)',
         en: 'you, your side (polite, often used on the phone)'
       }
     }

@@ -100,7 +100,7 @@ export const n4Lesson35: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'khu gần nhà, hàng xóm',
-        en: 'neighborhood'
+        en: 'neighborhood, neighbors'
       }
     },
     {

@@ -57,15 +57,15 @@ const words = {
   repair: w('{修|しゅう}{理|り}します', 'sửa chữa', 'to repair'),
   please: w(
     'お{願|ねが}いします',
-    'nhờ (ai việc gì), xin nhờ',
+    'Nhờ anh/chị ạ. (nói khi nhờ ai làm gì)',
     'please (when you ask for something)'
   ),
   floor: w('〜{階|かい}', 'tầng ~', '~ floor'),
   meetingRoom: w('{会|かい}{議|ぎ}{室|しつ}', 'phòng họp', 'meeting room'),
   openShop: w(
     '{開|ひら}きます',
-    'mở, tổ chức (cửa hàng, lớp học, ...)',
-    'to open, to hold (a shop, a class, ...)'
+    'mở (cửa hàng mới, lớp học, ...), tổ chức (tiệc, ...)',
+    'to open (a new shop, a class, ...), to hold (a party, ...)'
   ),
   build: w('{建|た}てます', 'xây dựng, xây (nhà)', 'to build (a house)')
 };

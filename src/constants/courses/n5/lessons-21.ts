@@ -399,7 +399,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Lâu rồi không gặp nhỉ. (hơi trang trọng)',
-        en: 'Long time no see. (a little formal)'
+        en: "It's been a while. (a little formal)"
       }
     },
     {
@@ -407,7 +407,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Lâu lắm mới gặp nhỉ. (hay dùng nhất)',
-        en: "It's been a long time. (the most common)"
+        en: 'Long time no see. (the most common)'
       }
     },
     {

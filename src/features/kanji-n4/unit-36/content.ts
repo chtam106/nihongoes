@@ -54,7 +54,11 @@ const words = {
   ),
   pass: w('{過|す}ぎます', 'quá (giờ), đi qua (nơi nào đó)', 'to pass (a time, a place)'),
   differ: w('{違|ちが}います', 'khác, khác nhau', 'to be different'),
-  getUsedTo: w('{慣|な}れます', 'quen (công việc, cuộc sống mới, ...)', 'to get used to'),
+  getUsedTo: w(
+    '{慣|な}れます',
+    'quen (công việc, cuộc sống mới, ...)',
+    'to get used to (work, a new life, ...)'
+  ),
   surely: w('{必|かなら}ず', 'nhất định, thế nào cũng', 'without fail, be sure to'),
   putBack: w('{戻|もど}します', 'để lại chỗ cũ, trả về chỗ cũ', 'to put back')
 };
@@ -789,8 +793,12 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['き'],
     words: [words.diary],
     extraWords: [
-      w('{記|き}{者|しゃ}', 'phóng viên', 'journalist'),
-      w('{暗|あん}{記|き}します', 'học thuộc lòng', 'to learn by heart')
+      w('{記|き}{者|しゃ}', 'nhà báo, phóng viên', 'journalist'),
+      w(
+        '{暗|あん}{記|き}します',
+        'học thuộc lòng (để đọc lại nguyên văn)',
+        'to memorize word for word'
+      )
     ]
   },
   {
@@ -810,7 +818,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.atFirst],
     extraWords: [
       w('{初|はじ}めて', 'lần đầu tiên', 'for the first time'),
-      w('{最|さい}{初|しょ}に', 'đầu tiên, trước tiên', 'first of all')
+      w(
+        '{最|さい}{初|しょ}に',
+        'đầu tiên (đối lại với 最後に: cuối cùng)',
+        'first (as opposed to 最後に: last)'
+      )
     ]
   },
   {

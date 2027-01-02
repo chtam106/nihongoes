@@ -35,7 +35,7 @@ export const n5Lesson16: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đổi tàu, đổi xe (バスに〜: đổi sang xe buýt)',
-        en: 'to change, to transfer (trains, buses) (バスに〜: change to a bus)'
+        en: 'to change, to transfer (trains, buses) (バスに〜: to change to a bus)'
       }
     },
     {
@@ -395,8 +395,8 @@ export const n5Lesson16: Lesson<Bilingual> = {
       word: 'ボタン',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'nút bấm',
-        en: 'button'
+        vi: 'nút bấm; cúc áo',
+        en: 'button (to press; on clothes)'
       }
     }
   ],

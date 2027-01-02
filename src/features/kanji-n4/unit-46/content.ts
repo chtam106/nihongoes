@@ -51,21 +51,21 @@ const words = {
   ),
   arrive: w(
     '{届|とど}きます',
-    'đến nơi, được giao tới (hàng, thư, ...)',
-    'to be delivered, to reach (a parcel, a letter)'
+    'được giao đến, gửi tới (hàng, thư, ...)',
+    'to be delivered, to reach (a parcel, a letter, ...)'
   ),
   headFor: w('{向|む}かいます', 'đi về phía, hướng tới', 'to head for'),
-  dry: w('{乾|かわ}きます', 'khô (quần áo, không khí, ...)', 'to get dry (clothes, air)'),
+  dry: w('{乾|かわ}きます', 'khô (quần áo, không khí, ...)', 'to get dry (clothes, air, ...)'),
   grill: w('{焼|や}きます', 'nướng, đốt', 'to grill, to bake, to burn'),
   beGrilled: w(
     '{焼|や}けます',
     'chín (đồ nướng); cháy (nhà, rừng, ...)',
-    'to be done (grilled, baked); to burn down (a house, a forest)'
+    'to be done (grilled, baked); to burn down (a house, a forest, ...)'
   ),
   condition: w(
     '{具|ぐ}{合|あい}',
     'tình trạng (sức khỏe, máy móc, ...)',
-    'condition (of health, a machine)'
+    'condition (of health, a machine, ...)'
   ),
   beTidied: w(
     '{片|かた}づきます',
@@ -497,7 +497,7 @@ const pairQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{仕|し}{事|ごと}がやっと（　　）。',
     choices: ['片づけました', '渡しました', '片づきました'],
     answer: '片づきました',
-    word: w('{片|かた}づきました', 'đã xong', 'was finished'),
+    word: w('{片|かた}づきました', 'đã xong (công việc)', 'was finished'),
     why: b(
       'Công việc cuối cùng cũng xong. Có が nên dùng 片づきます.',
       'The work is finally done. が calls for 片づきます.'
@@ -527,7 +527,11 @@ const pairQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{信|しん}{号|ごう}が{青|あお}になってから、{道|みち}を（　　）。',
     choices: ['渡しました', '向かいました', '渡りました'],
     answer: '渡りました',
-    word: w('{渡|わた}りました', 'đã băng qua', 'crossed'),
+    word: w(
+      '{渡|わた}りました',
+      'đã băng qua (đường, cầu, ...)',
+      'crossed (a road, a bridge, ...)'
+    ),
     why: b(
       'Đèn chuyển xanh rồi tôi mới sang đường. Băng qua đường thì dùng 渡ります.',
       'I crossed the street after the light turned green. Crossing is 渡ります.'

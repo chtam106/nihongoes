@@ -58,8 +58,8 @@ export const n4Lesson42: Lesson<Bilingual> = {
       word: '{丈|じょう}{夫|ぶ} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'chắc chắn, bền (đồ vật)',
-        en: 'sturdy, durable (of things)'
+        vi: 'chắc chắn, bền (đồ vật); khỏe mạnh (cơ thể)',
+        en: 'sturdy, durable (of things); healthy, strong (of the body)'
       }
     },
     {

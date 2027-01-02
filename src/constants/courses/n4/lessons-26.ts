@@ -27,7 +27,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đến muộn, bị trễ (時間に〜: trễ giờ)',
-        en: 'to be late (時間に〜: be late for a set time)'
+        en: 'to be late (時間に〜: to be late for a set time)'
       }
     },
     {
@@ -35,7 +35,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'kịp giờ, đến kịp (会議に〜: kịp cuộc họp)',
-        en: 'to be in time, to make it (会議に〜: be in time for a meeting)'
+        en: 'to be in time, to make it (会議に〜: to be in time for a meeting)'
       }
     },
     {
@@ -117,7 +117,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'volunteer - tình nguyện viên; việc tình nguyện (〜を します: làm tình nguyện)',
-        en: 'volunteer; volunteer work (〜を します: do volunteer work)'
+        en: 'volunteer; volunteer work (〜を します: to do volunteer work)'
       }
     },
     {
@@ -164,8 +164,8 @@ export const n4Lesson26: Lesson<Bilingual> = {
       word: '{今|こん}{度|ど}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lần tới, sắp tới (今度の 日曜日: chủ nhật tới)',
-        en: 'next time, soon (今度の 日曜日: this coming Sunday)'
+        vi: 'lần tới, sắp tới; lần này (今度の 日曜日: chủ nhật tới)',
+        en: 'next time, this coming ...; this time (今度の 日曜日: this coming Sunday)'
       }
     },
     {
@@ -253,7 +253,7 @@ export const n4Lesson26: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'đổ (rác), đem rác ra chỗ thu gom (ごみを〜: đổ rác)',
-        en: 'to take out (the trash), to put out for collection (ごみを〜: take out the trash)'
+        en: 'to take out (the trash), to put out for collection (ごみを〜: to take out the trash)'
       }
     },
     {

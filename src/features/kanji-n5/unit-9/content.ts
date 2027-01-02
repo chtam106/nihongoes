@@ -39,17 +39,17 @@ const words = {
   wayOfWriting: w('{書|か}き{方|かた}', 'cách viết', 'way of writing, how to write'),
   read: w('{読|よ}みます', 'đọc', 'to read'),
   wayOfReading: w('{読|よ}み{方|かた}', 'cách đọc', 'way of reading, how to read'),
-  listen: w('{聞|き}きます', 'nghe', 'to listen, hear'),
+  listen: w('{聞|き}きます', 'nghe', 'to listen, to hear'),
   newspaper: w('{新|しん}{聞|ぶん}', 'tờ báo', 'newspaper'),
-  see: w('{見|み}ます', 'nhìn, xem', 'to look at, see, watch'),
+  see: w('{見|み}ます', 'nhìn, xem', 'to look at, to see, to watch'),
   phone: w('{電|でん}{話|わ}', 'điện thoại', 'telephone'),
   makeCall: w('{電|でん}{話|わ}をかけます', 'gọi điện thoại', 'to make a phone call'),
   buy: w('{買|か}います', 'mua', 'to buy'),
-  getUp: w('{起|お}きます', 'dậy, thức dậy', 'to get up, wake up'),
+  getUp: w('{起|お}きます', 'dậy, thức dậy', 'to get up, to wake up'),
   goBack: w(
     '{帰|かえ}ります',
     'về (nhà, nước, ...)',
-    'to go back, return (home, to your country, ...)'
+    'to go back, to return (home, to your country, ...)'
   ),
   friend: w('{友|とも}{達|だち}', 'bạn bè, người bạn', 'friend'),
   universityFriend: w(

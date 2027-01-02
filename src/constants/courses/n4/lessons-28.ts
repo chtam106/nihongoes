@@ -66,8 +66,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: 'まじめ [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'nghiêm túc, chăm chỉ',
-        en: 'serious, hardworking'
+        vi: 'nghiêm túc, đứng đắn (tính cách)',
+        en: 'serious, earnest'
       }
     },
     {
@@ -82,8 +82,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{偉|えら}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đáng khen, đáng khâm phục (vì chăm chỉ, cố gắng)',
-        en: 'admirable, praiseworthy (for working hard)'
+        vi: 'đáng khen, đáng khâm phục (vì chăm chỉ, cố gắng); có địa vị cao (偉い人: người có chức quyền)',
+        en: 'admirable, praiseworthy (for working hard); important, of high rank (偉い人: a person in a high position)'
       }
     },
     {
@@ -98,8 +98,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{景|け}{色|しき}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'phong cảnh',
-        en: 'scenery, view'
+        vi: 'cảnh, cảnh vật (nhìn thấy trước mắt)',
+        en: 'view, scenery (what you see in front of you)'
       }
     },
     {
@@ -163,7 +163,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{味|あじ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vị, mùi vị',
+        vi: 'vị, hương vị',
         en: 'taste, flavor'
       }
     },
@@ -212,7 +212,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'game - trò chơi (điện tử, ...)',
-        en: 'game'
+        en: 'game (video games, ...)'
       }
     },
     {
@@ -275,8 +275,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{息|むす}{子|こ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'con trai (của tôi, không dùng để nói về con trai của người khác)',
-        en: "son (my own, not for someone else's son)"
+        vi: 'con trai (thường nói về con trai mình; nói lịch sự về con trai của người khác thì dùng むすこさん)',
+        en: "son (usually your own; むすこさん for someone else's, politely)"
       }
     },
     {
@@ -291,8 +291,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{娘|むすめ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'con gái (của tôi, không dùng để nói về con gái của người khác)',
-        en: "daughter (my own, not for someone else's daughter)"
+        vi: 'con gái (thường nói về con gái mình; nói lịch sự về con gái của người khác thì dùng むすめさん)',
+        en: "daughter (usually your own; むすめさん for someone else's, politely)"
       }
     },
     {
@@ -331,7 +331,7 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: 'それに',
       partOfSpeech: 'conjunction',
       meaning: {
-        vi: 'hơn nữa, lại còn (thêm một ý cùng chiều, hay đi với 〜し)',
+        vi: 'hơn nữa, lại còn (thêm một ý cùng chiều, thường đi với 〜し)',
         en: 'besides, on top of that (adds a similar point, often used with 〜し)'
       }
     },
@@ -412,8 +412,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{誘|さそ}います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'mời, rủ',
-        en: 'to invite, to ask someone along'
+        vi: 'rủ (đi cùng), mời',
+        en: 'to ask someone along, to invite'
       }
     },
     {
@@ -428,8 +428,8 @@ export const n4Lesson28: Lesson<Bilingual> = {
       word: '{実|じつ}は',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'thực ra, chuyện là',
-        en: 'actually, the thing is'
+        vi: 'thật ra, chuyện là',
+        en: 'actually, the fact is'
       }
     }
   ],

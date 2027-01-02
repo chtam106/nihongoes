@@ -43,7 +43,11 @@ const words = {
   westernFood: w('{洋|よう}{食|しょく}', 'món ăn kiểu Tây', 'Western food'),
   thick: w('{厚|あつ}い', 'dày (sách, vải, ...)', 'thick (a book, cloth, ...)'),
   thin: w('{薄|うす}い', 'mỏng; nhạt, loãng', 'thin; weak (coffee), light (a color)'),
-  fat: w('{太|ふと}い', 'to, đậm (nét, sợi dây, thân cây, ...)', 'thick (a line, a rope, a tree)'),
+  fat: w(
+    '{太|ふと}い',
+    'to, đậm (nét, sợi dây, thân cây, ...)',
+    'bold, fat (a line, a rope, a tree, ...)'
+  ),
   quiet: w('{静|しず}か [な]', 'yên tĩnh', 'quiet'),
   cry: w('{泣|な}きます', 'khóc', 'to cry'),
   laugh: w('{笑|わら}います', 'cười', 'to laugh, to smile'),
@@ -754,7 +758,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: [],
     words: [words.medicine],
     extraWords: [
-      w('{薬|くすり}{屋|や}', 'hiệu thuốc', 'pharmacy'),
+      w('{薬|くすり}{屋|や}', 'hiệu thuốc (cách nói thường ngày)', 'drugstore'),
       w('{目|め}{薬|ぐすり}', 'thuốc nhỏ mắt', 'eye drops')
     ],
     note: b('Trong 目薬, くすり đọc thành ぐすり.', 'In 目薬, くすり becomes ぐすり.')
@@ -766,7 +770,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['よう'],
     words: [words.westernFood],
-    extraWords: [w('{洋|よう}{服|ふく}', 'quần áo kiểu Tây', 'Western-style clothes')]
+    extraWords: [
+      w(
+        '{洋|よう}{服|ふく}',
+        'quần áo kiểu Âu (khác với kimono)',
+        'Western-style clothes (as opposed to a kimono)'
+      )
+    ]
   },
   {
     char: '痛',

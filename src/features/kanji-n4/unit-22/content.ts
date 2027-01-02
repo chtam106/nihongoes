@@ -44,7 +44,11 @@ export type Unit22Scene<T = string> = {
 export type Unit22Content<T = string> = ReviewContent<T> & { picture: Unit22Picture<T> };
 
 const words = {
-  high: w('{高|たか}い', 'cao (núi, tòa nhà, ...); đắt', 'high, tall; expensive'),
+  high: w(
+    '{高|たか}い',
+    'cao (núi, tòa nhà, ...); đắt',
+    'high, tall (mountains, buildings, ...); expensive'
+  ),
   tokyo: w('{東|とう}{京|きょう}', 'Tokyo', 'Tokyo'),
   thatPerson: w('あの{方|かた}', 'vị kia (lịch sự)', 'that person (over there; polite)'),
   stand: w('{立|た}ちます', 'đứng, đứng dậy', 'to stand, to stand up'),
@@ -65,8 +69,8 @@ const words = {
   front: w('{前|まえ}', 'phía trước, đằng trước', 'in front'),
   olderBrother: w(
     '{兄|あに}',
-    'anh trai (của tôi, không dùng để nói về anh trai của người khác)',
-    "older brother (my own, not for someone else's older brother)"
+    'anh trai (của tôi, dùng khi nói với người ngoài)',
+    'older brother (your own)'
   ),
   foot: w('{足|あし}', 'chân', 'leg, foot'),
   bankEmployee: w('{銀|ぎん}{行|こう}{員|いん}', 'nhân viên ngân hàng', 'bank employee'),
@@ -95,7 +99,11 @@ const words = {
   arrive: w('{着|つ}きます', 'đến nơi, tới nơi', 'to arrive'),
   electricity: w('{電|でん}{気|き}', 'điện, đèn điện', 'electricity, electric light'),
   train: w('{電|でん}{車|しゃ}', 'tàu điện', 'train'),
-  teacher: w('{先|せん}{生|せい}', 'thầy, cô, giáo viên', 'teacher'),
+  teacher: w(
+    '{先|せん}{生|せい}',
+    'thầy, cô, giáo viên (cách gọi kính trọng, không nói về mình)',
+    'teacher (respectful; not used for yourself)'
+  ),
   well: w('{元|げん}{気|き} [な]', 'khỏe, khỏe mạnh', 'healthy, well'),
   sell: w('{売|う}ります', 'bán', 'to sell'),
   see: w('{見|み}ます', 'nhìn, xem', 'to look at, to see, to watch'),
@@ -133,8 +141,8 @@ const words = {
   country: w('{国|くに}', 'đất nước', 'country'),
   myWife: w(
     '{家|か}{内|ない}',
-    'vợ (của tôi, cách nói khiêm tốn, không dùng để nói về vợ của người khác)',
-    "wife (my own, humble, not for someone else's wife)"
+    'vợ (của tôi, cách nói khiêm tốn, dùng khi nói với người ngoài)',
+    'wife (your own, humble)'
   ),
   meat: w('{肉|にく}', 'thịt', 'meat'),
   thousandYen: w('{１,０００|せん}{円|えん}', '1.000 yên', '1,000 yen'),

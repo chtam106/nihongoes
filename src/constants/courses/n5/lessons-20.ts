@@ -50,7 +50,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: '{君|きみ}',
       partOfSpeech: 'pronoun',
       meaning: {
-        vi: 'cậu, em (thân mật, nam giới hay dùng với bạn hoặc người dưới)',
+        vi: 'cậu, em (thân mật, nam giới thường dùng với bạn hoặc người dưới)',
         en: 'you (casual, often used by men to friends or people below them)'
       }
     },
@@ -138,7 +138,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: 'そっち',
       partOfSpeech: 'pronoun',
       meaning: {
-        vi: 'phía đó, đằng đó (thân mật)',
+        vi: 'phía đó, đằng đó (gần bạn; thân mật)',
         en: 'that way (toward you; casual)'
       }
     },
@@ -146,7 +146,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
       word: 'あっち',
       partOfSpeech: 'pronoun',
       meaning: {
-        vi: 'phía kia, đằng kia (thân mật)',
+        vi: 'phía kia, đằng kia (xa cả hai; thân mật)',
         en: 'over that way (away from both of us; casual)'
       }
     },

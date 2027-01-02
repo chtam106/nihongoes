@@ -66,7 +66,7 @@ const words = {
   studyAbroad: w('{留|りゅう}{学|がく}します', 'du học', 'to study abroad'),
   freely: w('{自|じ}{由|ゆう}に', 'một cách tự do, theo ý mình', 'freely, as one likes'),
   help: w('{手|て}{伝|つだ}います', 'giúp (làm việc gì)', 'to help (with a task)'),
-  enjoy: w('{楽|たの}しみます', 'tận hưởng, vui với', 'to enjoy'),
+  enjoy: w('{楽|たの}しみます', 'tận hưởng', 'to enjoy'),
   actually: w('{実|じつ}は', 'thật ra, chuyện là', 'actually, the fact is')
 };
 
@@ -512,7 +512,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: '（　　）{後|ご}から{雨|あめ}が{降|ふ}るそうです。',
     choices: ['半', '牛', '午'],
     answer: '午',
-    word: w('{午|ご}{後|ご}', 'buổi chiều', 'afternoon'),
+    word: w('{午|ご}{後|ご}', 'chiều, tối (sau 12 giờ trưa)', 'p.m. (after noon)'),
     why: b('Nghe nói từ chiều trời sẽ mưa.', "I hear it's going to rain from the afternoon.")
   },
   {
@@ -550,7 +550,7 @@ const manyReadingsQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{引|ひ}き{出|だ}しに__靴下__をしまいました。',
     choices: ['くつか', 'くつげ', 'くつした'],
     answer: 'くつした',
-    word: w('{靴|くつ}{下|した}', 'tất (mang ở chân)', 'socks'),
+    word: w('{靴|くつ}{下|した}', 'tất, vớ', 'socks'),
     why: b('Tôi đã cất tất vào ngăn kéo.', 'I put my socks away in the drawer.')
   },
   {

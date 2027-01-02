@@ -463,7 +463,7 @@ const formQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{店|みせ}が__少なかった__です',
     choices: ['すくなかった', 'すこなかった', 'すくないかった'],
     answer: 'すくなかった',
-    word: w('{少|すく}なかった', 'ít (quá khứ)', 'were few'),
+    word: w('{少|すく}なかった', 'ít (quá khứ)', 'there were few (past of 少ない)'),
     why: b(
       'Trước ない, chữ 少 đọc là すく. Dạng quá khứ bỏ い, thêm かった.',
       'Before ない, 少 is read すく. For the past, drop い and add かった.'

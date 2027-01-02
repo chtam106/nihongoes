@@ -277,8 +277,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{夫|おっと}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chồng (của tôi, không dùng để nói về chồng của người khác; cũng nói しゅじん)',
-        en: "husband (my own, not for someone else's husband; also しゅじん)"
+        vi: 'chồng (thường nói về chồng mình; nói lịch sự về chồng của người khác thì dùng ごしゅじん; cũng nói しゅじん)',
+        en: "husband (usually your own; ごしゅじん for someone else's, politely; also しゅじん)"
       }
     },
     {
@@ -293,8 +293,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{妻|つま}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vợ (của tôi, không dùng để nói về vợ của người khác; cũng nói かない)',
-        en: "wife (my own, not for someone else's wife; also かない)"
+        vi: 'vợ (thường nói về vợ mình; nói lịch sự về vợ của người khác thì dùng おくさん; cũng nói かない)',
+        en: "wife (usually your own; おくさん for someone else's, politely; also かない)"
       }
     },
     {
@@ -334,8 +334,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{少|すこ}し',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'một chút, một ít (lượng nhỏ, dùng cả khi viết)',
-        en: 'a little, a few (a small amount; also used in writing)'
+        vi: 'một chút, một ít (lượng nhỏ, lịch sự hơn ちょっと)',
+        en: 'a little, a few (a small amount; more polite than ちょっと)'
       }
     },
     {

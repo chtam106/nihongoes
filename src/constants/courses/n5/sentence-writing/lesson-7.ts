@@ -158,7 +158,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
     {
       prompt: {
         vi: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)',
-        en: "Thank you, I'll have some. (said before eating or drinking)"
+        en: 'Thank you for the food. (said before eating or drinking)'
       },
       ja: 'いただきます。'
     },

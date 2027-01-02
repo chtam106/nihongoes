@@ -39,7 +39,7 @@ export type Unit30Content<T = string> = UnitContent<T> & { picture: Unit30Pictur
 
 const words = {
   plate: w('お{皿|さら}', 'cái đĩa (đựng thức ăn)', 'plate'),
-  corner: w('{隅|すみ}', 'góc (phòng, ngăn kéo, ...)', 'corner (of a room, a drawer)'),
+  corner: w('{隅|すみ}', 'góc (phòng, ngăn kéo, ...)', 'corner (of a room, a drawer, ...)'),
   desk: w('{机|つくえ}', 'bàn học, bàn làm việc', 'desk'),
   drawer: w('{引|ひ}き{出|だ}し', 'ngăn kéo', 'drawer'),
   box: w('{箱|はこ}', 'hộp, thùng', 'box'),
@@ -55,7 +55,11 @@ const words = {
     'chuẩn bị bài (trước giờ học)',
     'to prepare (for a lesson)'
   ),
-  book: w('{予|よ}{約|やく}します', 'đặt trước (phòng, vé, ...)', 'to book, to reserve'),
+  book: w(
+    '{予|よ}{約|やく}します',
+    'đặt trước (phòng, vé, ...)',
+    'to book, to reserve (a room, a ticket, ...)'
+  ),
   lineUp: w('{並|なら}べます', 'bày ra, xếp (thành hàng)', 'to line up, to arrange'),
   contact: w('{連|れん}{絡|らく}します', 'liên lạc', 'to contact, to get in touch'),
   notice: w('お{知|し}らせ', 'bản thông báo, tin thông báo', 'notice, announcement')
@@ -769,7 +773,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: [],
     words: [words.drawer],
     extraWords: [
-      w('{引|ひ}きます', 'kéo (cửa, dây, ...)', 'to pull (a door, a cord)'),
+      w('{引|ひ}きます', 'kéo (cửa, dây, ...)', 'to pull (a door, a cord, ...)'),
       w('{引|ひ}っ{越|こ}しします', 'chuyển nhà', 'to move (to a new home)')
     ]
   },
@@ -815,7 +819,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['よ'],
     words: [words.prepare, words.book],
-    extraWords: [w('{予|よ}{定|てい}', 'dự định, kế hoạch', 'plan, schedule')]
+    extraWords: [w('{予|よ}{定|てい}', 'dự định, lịch (việc đã định làm)', 'plans, schedule')]
   },
   {
     char: '約',

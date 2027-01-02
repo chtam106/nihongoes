@@ -103,7 +103,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'cay',
-        en: 'spicy, hot (food)'
+        en: 'spicy'
       }
     },
     {

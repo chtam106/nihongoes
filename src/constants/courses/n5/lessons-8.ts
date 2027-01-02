@@ -122,7 +122,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: '{古|ふる}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'cũ (đồ vật, nhà cửa, ...); cổ (thành phố, chùa, ...); không dùng cho tuổi người',
+        vi: 'cũ (đồ vật, nhà cửa, ...); cổ (thành phố, chùa, ...) (không dùng cho tuổi người)',
         en: "old (things, houses, cities, temples, ...; not used for a person's age)"
       }
     },

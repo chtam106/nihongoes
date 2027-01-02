@@ -195,8 +195,8 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: 'ベル',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bell - chuông cửa',
-        en: 'doorbell'
+        vi: 'bell - chuông (chuông cửa, chuông báo, ...)',
+        en: 'bell (a doorbell, an alarm, ...)'
       }
     },
     {
@@ -230,7 +230,7 @@ export const n4Lesson46: Lesson<Bilingual> = {
       word: '{申|もう}し{訳|わけ}ありません。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Thành thật xin lỗi ạ. (rất trang trọng, hay nói với khách)',
+        vi: 'Thành thật xin lỗi ạ. (rất trang trọng, thường nói với khách)',
         en: "I'm very sorry. (formal)"
       }
     },

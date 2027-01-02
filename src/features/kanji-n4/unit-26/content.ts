@@ -59,7 +59,11 @@ const words = {
   far: w('{遠|とお}い', 'xa', 'far'),
   age: w('〜{歳|さい}', '~ tuổi', '~ years old'),
   sportsDay: w('{運|うん}{動|どう}{会|かい}', 'hội thao, ngày hội thể thao', 'sports day'),
-  nextTime: w('{今|こん}{度|ど}', 'lần tới, sắp tới', 'next time, this coming ...'),
+  nextTime: w(
+    '{今|こん}{度|ど}',
+    'lần tới, sắp tới; lần này',
+    'next time, this coming ...; this time'
+  ),
   feelGood: w('{気|き}{分|ぶん}がいい', 'thấy dễ chịu trong người', 'to feel good')
 };
 

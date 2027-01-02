@@ -68,7 +68,7 @@ const words = {
   threeAfternoon: w('{午|ご}{後|ご}{３|さん}{時|じ}', '3 giờ chiều', '3 p.m.'),
   rest: w('{休|やす}み', 'ngày nghỉ, giờ nghỉ, kỳ nghỉ', 'day off, break, vacation'),
   lunchBreak: w('{昼|ひる}{休|やす}み', 'giờ nghỉ trưa', 'lunch break'),
-  toRest: w('{休|やす}みます', 'nghỉ, nghỉ ngơi', 'to rest, take time off'),
+  toRest: w('{休|やす}みます', 'nghỉ, nghỉ ngơi', 'to rest, to take time off'),
   everyDay: w('{毎|まい}{日|にち}', 'hàng ngày, mỗi ngày', 'every day'),
   everyMorning: w('{毎|まい}{朝|あさ}', 'mỗi sáng', 'every morning'),
   everyEvening: w('{毎|まい}{晩|ばん}', 'mỗi tối', 'every night, every evening'),

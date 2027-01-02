@@ -60,7 +60,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{到|とう}{着|ちゃく}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'đến nơi, tới nơi (trang trọng hơn 着きます, hay nói về máy bay, tàu)',
+        vi: 'đến nơi, tới nơi (trang trọng hơn 着きます, thường nói về máy bay, tàu)',
         en: 'to arrive (more formal than 着きます; often for planes and trains)'
       }
     },
@@ -302,8 +302,8 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: 'テスト',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'test - bài kiểm tra',
-        en: 'test'
+        vi: 'test - bài kiểm tra (ở lớp)',
+        en: 'test, quiz'
       }
     },
     {
@@ -407,7 +407,7 @@ export const n4Lesson40: Lesson<Bilingual> = {
       word: '{男|おとこ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'đàn ông (nói trống không, hay gặp trong tin vụ án; lịch sự thì nói 男の人)',
+        vi: 'đàn ông (nói trống không, thường gặp trong tin vụ án; lịch sự thì nói 男の人)',
         en: 'man (blunt, often used in crime news; 男の人 is more polite)'
       }
     },

@@ -172,7 +172,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'tiền thưởng (khi đoạt giải cuộc thi, ...)',
-        en: 'prize money'
+        en: 'prize money (for winning a contest, ...)'
       }
     },
     {
@@ -219,16 +219,16 @@ export const n4Lesson50: Lesson<Bilingual> = {
       word: '{感|かん}{謝|しゃ}します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'cảm ơn',
-        en: 'to thank, to be grateful'
+        vi: 'cảm ơn, biết ơn (trang trọng)',
+        en: 'to thank, to be grateful (formal)'
       }
     },
     {
       word: 'お{礼|れい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'lời cảm ơn',
-        en: 'thanks, words of thanks'
+        vi: 'lời cảm ơn, quà cảm ơn',
+        en: 'thanks, a thank-you gift'
       }
     },
     {
@@ -244,7 +244,7 @@ export const n4Lesson50: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'tận dụng, phát huy (kinh nghiệm, kiến thức, ...)',
-        en: 'to make good use of'
+        en: 'to make good use of (experience, knowledge, ...)'
       }
     }
   ],
