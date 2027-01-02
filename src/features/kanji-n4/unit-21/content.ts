@@ -71,13 +71,13 @@ const words = {
   study: w('{勉|べん}{強|きょう}します', 'học, học bài (nói chung)', 'to study (in general)'),
   olderSister: w(
     '{姉|あね}',
-    'chị gái (của tôi, không dùng để nói về chị gái của người khác)',
-    "older sister (my own, not for someone else's older sister)"
+    'chị gái (của tôi, dùng khi nói với người ngoài)',
+    'older sister (your own)'
   ),
   youngerSister: w(
     '{妹|いもうと}',
-    'em gái (của tôi, không dùng để nói về em gái của người khác)',
-    "younger sister (my own, not for someone else's younger sister)"
+    'em gái (của tôi, dùng khi nói với người ngoài)',
+    'younger sister (your own)'
   ),
   like: w('{好|す}き [な]', 'thích', 'to like, favorite'),
   meaning: w('{意|い}{味|み}', 'nghĩa, ý nghĩa', 'meaning'),
@@ -134,7 +134,7 @@ const words = {
   goHome: w(
     '{帰|かえ}ります',
     'về (nhà, nước, ...)',
-    'to go back, return (home, to your country, ...)'
+    'to go back, to return (home, to your country, ...)'
   )
 };
 

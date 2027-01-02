@@ -183,7 +183,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
       meaning: {
-        vi: 'ho [〜をします, 〜が出ます: ho]',
+        vi: 'cơn ho, tiếng ho [〜をします, 〜が出ます: ho]',
         en: 'cough [〜をします, 〜が出ます: to cough]'
       }
     },
@@ -296,7 +296,7 @@ export const n4Lesson32: Lesson<Bilingual> = {
       word: '{今|こん}{夜|や}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'đêm nay, tối nay (hay gặp trong tin tức, dự báo thời tiết)',
+        vi: 'đêm nay, tối nay (thường gặp trong tin tức, dự báo thời tiết)',
         en: 'tonight (common in news and weather forecasts)'
       }
     },

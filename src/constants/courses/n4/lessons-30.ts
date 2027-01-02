@@ -138,8 +138,8 @@ export const n4Lesson30: Lesson<Bilingual> = {
       word: '{予|よ}{定|てい}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'dự định, kế hoạch',
-        en: 'plan'
+        vi: 'dự định, lịch (việc đã định làm)',
+        en: 'plans, schedule'
       }
     },
     {

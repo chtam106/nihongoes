@@ -55,7 +55,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'phía đó (lịch sự)',
+        vi: 'phía đó (gần bạn; lịch sự)',
         en: 'that way (toward you; polite)'
       }
     },
@@ -64,7 +64,7 @@ export const n5Lesson3: Lesson<Bilingual> = {
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'noun',
       meaning: {
-        vi: 'phía kia (lịch sự)',
+        vi: 'phía kia (xa cả hai; lịch sự)',
         en: 'over that way (away from both of us; polite)'
       }
     },

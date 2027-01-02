@@ -106,7 +106,7 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '{説|せつ}{明|めい}{書|しょ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'sách hướng dẫn',
+        vi: 'sách hướng dẫn sử dụng',
         en: 'instruction manual'
       }
     },
@@ -299,8 +299,8 @@ export const n4Lesson34: Lesson<Bilingual> = {
       word: '〜{分|ぶん}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'phần ~ (lượng)',
-        en: 'portion for ~ (amount)'
+        vi: 'phần cho ~ (４人分: phần cho 4 người)',
+        en: 'portion for ~ (４人分: a portion for 4 people)'
       }
     },
     {

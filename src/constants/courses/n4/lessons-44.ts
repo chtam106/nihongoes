@@ -77,7 +77,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'đặc, đậm (đồ uống, vị, màu, ...)',
-        en: 'strong, thick, dark (drinks, taste, color, ...)'
+        en: 'strong, dark, rich (drinks, taste, color, ...)'
       }
     },
     {
@@ -101,7 +101,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'adjective',
       meaning: {
         vi: 'to, đậm (đường kẻ, nét chữ, sợi dây, ...)',
-        en: 'thick, bold (lines, handwriting, strings, ...)'
+        en: 'bold, fat (lines, handwriting, strings, ...)'
       }
     },
     {
@@ -213,7 +213,7 @@ export const n4Lesson44: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'adjective',
       meaning: {
-        vi: 'tốt, giỏi',
+        vi: 'giỏi, khéo, suôn sẻ (đi với động từ)',
         en: 'well, skillfully'
       }
     },

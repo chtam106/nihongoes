@@ -68,7 +68,7 @@ const words = {
   walk: w('{散|さん}{歩|ぽ}します', 'đi dạo', 'to take a walk'),
   baby: w('{赤|あか}ちゃん', 'em bé', 'baby'),
   habit: w('{習|しゅう}{慣|かん}', 'thói quen, tập quán', 'habit, custom'),
-  dangerous: w('{危|あぶ}ない', 'nguy hiểm', 'dangerous'),
+  dangerous: w('{危|あぶ}ない', 'nguy hiểm (cách nói thường ngày)', 'dangerous (everyday word)'),
   continue: w('{続|つづ}けます', 'tiếp tục (làm việc gì)', 'to continue, to keep doing'),
   change: w('{変|か}えます', 'thay đổi (việc gì)', 'to change (something)')
 };
@@ -454,7 +454,7 @@ const blankQuestions: TaskQuestion<Bilingual>[] = [
     ja: 'ノートを{３|さん}（　　）{買|か}いました。',
     choices: ['冊', '台', '歳'],
     answer: '冊',
-    word: w('{３|さん}{冊|さつ}', 'ba quyển', 'three (notebooks)'),
+    word: w('{３|さん}{冊|さつ}', 'ba quyển', 'three (books, notebooks, ...)'),
     why: b(
       'Tôi đã mua ba quyển vở. 台 đếm máy móc, xe cộ, 歳 đếm tuổi.',
       'I bought three notebooks. 台 counts machines and cars, 歳 counts years of age.'
@@ -637,7 +637,7 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     ),
     choices: ['じゅうさつ', 'とおさつ', 'じゅっさつ'],
     answer: 'じゅっさつ',
-    word: w('{１０冊|じゅっさつ}', 'mười quyển', 'ten (books)')
+    word: w('{１０冊|じゅっさつ}', 'mười quyển', 'ten (books, notebooks, ...)')
   },
   {
     ja: '{来|らい}{月|げつ}、{仕|し}{事|ごと}を__変えます__。',
@@ -852,7 +852,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['こう'],
     words: [words.factory],
-    extraWords: [w('{工|こう}{事|じ}', 'việc thi công, công trường', 'construction work')]
+    extraWords: [
+      w(
+        '{工|こう}{事|じ}',
+        'việc thi công, công trình (sửa đường, xây nhà, ...)',
+        'construction work (road repairs, building, ...)'
+      )
+    ]
   },
   {
     char: '製',

@@ -123,7 +123,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Tôi gửi tiền ạ. (khi đưa tiền thanh toán)',
+        vi: 'Tôi trả bằng tiền này ạ. (khi đưa tiền thanh toán)',
         en: 'Here you are. (said when you hand over money to pay)'
       },
       ja: 'これでお{願|ねが}いします。'

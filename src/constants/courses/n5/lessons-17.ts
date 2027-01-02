@@ -155,8 +155,8 @@ export const n5Lesson17: Lesson<Bilingual> = {
       word: '{危|あぶ}ない',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'nguy hiểm',
-        en: 'dangerous'
+        vi: 'nguy hiểm (cách nói thường ngày)',
+        en: 'dangerous (everyday word)'
       }
     },
     {
@@ -457,7 +457,7 @@ export const n5Lesson17: Lesson<Bilingual> = {
         en: 'Handing in a report'
       },
       summary: {
-        vi: 'Anh Miller hỏi trưởng nhóm về hạn nộp báo cáo và việc làm thêm giờ.',
+        vi: 'Anh Miller hỏi trưởng bộ phận về hạn nộp báo cáo và việc làm thêm giờ.',
         en: 'Mr. Miller asks his section chief about a report deadline and working overtime.'
       },
       speakers: [

@@ -59,7 +59,7 @@ export const n4Lesson27: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'mở, tổ chức [教室を〜: mở lớp học]',
-        en: 'to open, to hold [教室を〜: to hold a class]'
+        en: 'to open, to hold [教室を〜: to open a school (start classes)]'
       }
     },
     {

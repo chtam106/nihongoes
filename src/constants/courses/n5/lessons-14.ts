@@ -171,7 +171,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: '{降|ふ}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'rơi (mưa, tuyết) (雨が〜: mưa)',
+        vi: 'rơi (mưa, tuyết) (雨が〜: trời mưa)',
         en: 'to fall (rain, snow) (雨が〜: it rains)'
       }
     },
@@ -373,7 +373,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
       word: 'これでお{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi gửi tiền ạ. (khi đưa tiền thanh toán)',
+        vi: 'Tôi trả bằng tiền này ạ. (khi đưa tiền thanh toán)',
         en: 'Here you are. (said when you hand over money to pay)'
       }
     }

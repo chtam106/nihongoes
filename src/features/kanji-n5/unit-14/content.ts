@@ -48,12 +48,16 @@ const words = {
   electricity: w('{電|でん}{気|き}', 'điện, đèn điện', 'electricity, electric light'),
   weather: w('{天|てん}{気|き}', 'thời tiết', 'weather'),
   illness: w('{病|びょう}{気|き}', 'bệnh, việc bị ốm', 'illness, being sick'),
-  kind: w('{親|しん}{切|せつ} [な]', 'tốt bụng, chu đáo', 'kind, considerate'),
+  kind: w(
+    '{親|しん}{切|せつ} [な]',
+    'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
+    'kind, considerate (not used for your own family)'
+  ),
   kindPerson: w('{親|しん}{切|せつ}な{人|ひと}', 'người tốt bụng', 'a kind person'),
   parents: w(
     '{両|りょう}{親|しん}',
-    'bố mẹ (của tôi, không dùng để nói về bố mẹ của người khác)',
-    "parents (my own, not for someone else's parents)"
+    'bố mẹ (thường nói về bố mẹ mình; nói lịch sự về bố mẹ của người khác thì dùng ごりょうしん)',
+    "parents (usually your own; ごりょうしん for someone else's, politely)"
   ),
   goOut: w('{出|で}かけます', 'ra ngoài, đi khỏi nhà', 'to go out, to leave home'),
   famous: w('{有|ゆう}{名|めい} [な]', 'nổi tiếng', 'famous'),
@@ -503,7 +507,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     meaning: b('Người ở phòng bên cạnh rất tốt bụng.', 'The person in the next room is very kind.'),
     choices: ['たいせつ', 'しんせつ', 'しんきり'],
     answer: 'しんせつ',
-    word: w('{親|しん}{切|せつ}', 'tốt bụng, chu đáo', 'kind, considerate')
+    word: w(
+      '{親|しん}{切|せつ}',
+      'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
+      'kind, considerate (not used for your own family)'
+    )
   },
   {
     ja: 'この{歌|うた}はとても__有名__です。',
@@ -722,7 +730,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['おや'],
     on: ['しん'],
     words: [words.kind, words.parents],
-    extraWords: [w('{親|おや}', 'bố hoặc mẹ', 'parent')]
+    extraWords: [w('{親|おや}', 'bố mẹ, bố hoặc mẹ (nói chung)', 'parent, parents (in general)')]
   },
   {
     char: '有',

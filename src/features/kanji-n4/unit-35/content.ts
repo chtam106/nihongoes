@@ -47,11 +47,7 @@ const words = {
   hotWater: w('お{湯|ゆ}', 'nước nóng', 'hot water'),
   hot: w('{熱|あつ}い', 'nóng (đồ vật, đồ ăn uống)', 'hot (a thing, food, a drink)'),
   place: w('{所|ところ}', 'nơi, chỗ', 'place'),
-  neighborhood: w(
-    '{近|きん}{所|じょ}',
-    'hàng xóm, khu phố gần nhà',
-    "neighborhood, near one's home"
-  ),
+  neighborhood: w('{近|きん}{所|じょ}', 'khu gần nhà, hàng xóm', 'neighborhood, neighbors'),
   rooftop: w('{屋|おく}{上|じょう}', 'tầng thượng', 'rooftop'),
   nightBus: w('{夜|や}{行|こう}バス', 'xe buýt đêm', 'overnight bus'),
   longAgo: w('{昔|むかし}', 'ngày xưa', 'long ago, the old days'),
@@ -60,7 +56,7 @@ const words = {
   change: w('{変|か}わります', 'thay đổi, đổi khác', 'to change (by itself)'),
   exchange: w(
     '{換|か}えます',
-    'đổi (tiền, đồ lấy thứ khác)',
+    'đổi (tiền, đổi thứ này lấy thứ khác, ...)',
     'to exchange (money, one thing for another)'
   ),
   press: w('{押|お}します', 'ấn, bấm', 'to press, to push'),
@@ -958,7 +954,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['へん'],
     words: [words.change],
     extraWords: [
-      w('{変|か}えます', 'đổi, thay đổi (giờ hẹn, địa chỉ, ...)', 'to change (a time, an address)'),
+      w(
+        '{変|か}えます',
+        'đổi, thay đổi (giờ hẹn, địa chỉ, ...)',
+        'to change (a time, an address, ...)'
+      ),
       w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough')
     ]
   },
@@ -1017,7 +1017,7 @@ const unit35Content: Unit35Content<Bilingual> = {
       {
         id: 'change',
         word: '{変|か}わります',
-        meaning: b('thay đổi', 'to change')
+        meaning: b('thay đổi, đổi khác', 'to change (by itself)')
       },
       {
         id: 'press',

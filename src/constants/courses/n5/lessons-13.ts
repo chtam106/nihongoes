@@ -19,7 +19,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'chơi, đi chơi (chơi thể thao thì dùng します: サッカーを します)',
-        en: 'to play, have fun, hang out (for sports use します: サッカーを します)'
+        en: 'to play, to have fun, to hang out (for sports use します: サッカーを します)'
       }
     },
     {

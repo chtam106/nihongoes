@@ -146,7 +146,7 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: '{大|だい}{学|がく}{院|いん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cao học',
+        vi: 'cao học, sau đại học (thạc sĩ, tiến sĩ)',
         en: 'graduate school'
       }
     },
@@ -251,8 +251,8 @@ export const n4Lesson31: Lesson<Bilingual> = {
       word: '{閉|と}じます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nhắm (mắt)',
-        en: 'to close (your eyes)'
+        vi: 'nhắm (mắt), gập (sách, ô, ...)',
+        en: 'to close (your eyes, a book, an umbrella, ...)'
       }
     },
     {

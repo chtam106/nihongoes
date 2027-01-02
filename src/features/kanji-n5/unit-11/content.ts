@@ -708,7 +708,11 @@ const readingQuiz: WordQuestion<Bilingual>[] = [
     ),
     choices: ['しんせち', 'おやきり', 'しんせつ'],
     answer: 'しんせつ',
-    word: w('{親|しん}{切|せつ}', 'tốt bụng, chu đáo', 'kind, considerate')
+    word: w(
+      '{親|しん}{切|せつ}',
+      'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
+      'kind, considerate (not used for your own family)'
+    )
   }
 ];
 
@@ -855,7 +859,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['き', 'きっ'],
     on: ['せつ'],
     words: [words.cut, words.stamp, words.kind],
-    extraWords: [w('{切|きっ}{符|ぷ}', 'vé tàu xe', 'ticket (for a train, a bus, ...)')]
+    extraWords: [
+      w('{切|きっ}{符|ぷ}', 'vé (tàu, xe buýt, ...)', 'ticket (for a train, a bus, ...)')
+    ]
   },
   {
     char: '貸',

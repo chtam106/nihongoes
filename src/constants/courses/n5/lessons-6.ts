@@ -43,7 +43,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'nhìn, xem',
-        en: 'to look at, see, watch'
+        en: 'to look at, to see, to watch'
       }
     },
     {
@@ -51,7 +51,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'nghe',
-        en: 'to listen, hear'
+        en: 'to listen, to hear'
       }
     },
     {
@@ -67,7 +67,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'viết, vẽ (nghĩa "vẽ" thường viết bằng hiragana: かきます)',
-        en: 'to write, draw (when it means "draw", usually written in hiragana: かきます)'
+        en: 'to write, to draw (when it means "draw", usually written in hiragana: かきます)'
       }
     },
     {
@@ -91,7 +91,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       partOfSpeech: 'verb',
       meaning: {
         vi: 'làm, chơi (thể thao, ...)',
-        en: 'to do, play (a sport, ...)'
+        en: 'to do, to play (a sport, ...)'
       }
     },
     {
@@ -354,7 +354,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       word: 'ちょっと',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'một chút, một lát (hay dùng khi nói chuyện)',
+        vi: 'một chút, một lát (thường dùng khi nói chuyện)',
         en: 'a little, a moment (common in conversation)'
       }
     },
@@ -387,8 +387,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
       word: 'ええ',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'vâng, ừ (thân mật hơn はい)',
-        en: 'yes, yeah (less formal than はい)'
+        vi: 'vâng (nhẹ hơn はい một chút)',
+        en: 'yes (a little less formal than はい)'
       }
     }
   ],

@@ -781,7 +781,9 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['ど'],
     words: [words.once, words.never],
-    extraWords: [w('{今|こん}{度|ど}', 'lần này, lần tới', 'this time, next time')]
+    extraWords: [
+      w('{今|こん}{度|ど}', 'lần tới, sắp tới; lần này', 'next time, this coming ...; this time')
+    ]
   },
   {
     char: '服',

@@ -40,7 +40,7 @@ const words = {
   picture: w('{絵|え}', 'tranh, bức tranh', 'picture, painting'),
   temple: w('お{寺|てら}', 'chùa', 'Buddhist temple'),
   pond: w('{池|いけ}', 'cái ao, hồ nhỏ', 'pond'),
-  oil: w('{石|せき}{油|ゆ}', 'dầu mỏ', 'oil, petroleum'),
+  oil: w('{石|せき}{油|ゆ}', 'dầu mỏ', 'petroleum, crude oil'),
   rawMaterial: w(
     '{原|げん}{料|りょう}',
     'nguyên liệu thô (để sản xuất)',
@@ -54,7 +54,11 @@ const words = {
   call: w('{呼|よ}びます', 'gọi (người, xe taxi, ...)', 'to call (a person, a taxi, ...)'),
   request: w('{頼|たの}みます', 'nhờ (ai làm việc gì)', 'to ask (someone to do something)'),
   warn: w('{注|ちゅう}{意|い}します', 'nhắc nhở; chú ý', 'to warn, to caution; to be careful'),
-  invite: w('{招|しょう}{待|たい}します', 'mời (trang trọng)', 'to invite (formal)'),
+  invite: w(
+    '{招|しょう}{待|たい}します',
+    'mời (đến tiệc, lễ cưới, ...; trang trọng)',
+    'to invite (formal)'
+  ),
   tough: w('{大|たい}{変|へん} [な]', 'vất vả, khó khăn', 'hard, tough'),
   makeDirty: w('{汚|よご}します', 'làm bẩn', 'to make dirty'),
   hold: w('{行|おこな}います', 'tổ chức, tiến hành', 'to hold, to carry out'),
@@ -131,7 +135,11 @@ const aloneTable: SummaryTable<Bilingual> = {
   ],
   rows: [
     [{ ja: '{石|いし}' }, b('hòn đá', 'stone'), { ja: '{石|せき}{油|ゆ}' }],
-    [{ ja: '{油|あぶら}' }, b('dầu ăn, dầu mỡ', 'oil, cooking oil'), { ja: '{石|せき}{油|ゆ}' }],
+    [
+      { ja: '{油|あぶら}' },
+      b('dầu ăn, dầu mỡ', 'oil (for cooking, ...), grease'),
+      { ja: '{石|せき}{油|ゆ}' }
+    ],
     [{ ja: '{金|きん}' }, b('vàng', 'gold'), { ja: '{金|きん}{曜|よう}{日|び}' }],
     [{ ja: '{色|いろ}' }, b('màu sắc', 'color'), { ja: '{金|きん}{色|いろ}' }]
   ],
@@ -808,7 +816,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['いけ'],
     on: ['ち'],
     words: [words.pond],
-    extraWords: [w('{電|でん}{池|ち}', 'pin (viên pin)', 'battery')]
+    extraWords: [w('{電|でん}{池|ち}', 'pin (viên pin, cục pin, ...)', 'battery')]
   },
   {
     char: '石',
@@ -826,7 +834,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['あぶら'],
     on: ['ゆ'],
     words: [words.oil],
-    extraWords: [w('{油|あぶら}', 'dầu ăn, dầu mỡ', 'oil, cooking oil')]
+    extraWords: [w('{油|あぶら}', 'dầu ăn, dầu mỡ', 'oil (for cooking, ...), grease')]
   },
   {
     char: '原',
@@ -879,7 +887,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['まね'],
     on: ['しょう'],
     words: [words.invite],
-    extraWords: [w('{招|まね}きます', 'mời; vẫy tay gọi', 'to invite; to beckon')]
+    extraWords: [
+      w(
+        '{招|まね}きます',
+        'mời đến (nhà, ...); vẫy tay gọi',
+        "to invite (to one's place); to beckon"
+      )
+    ]
   }
 ];
 

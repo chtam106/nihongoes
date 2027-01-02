@@ -142,7 +142,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'thức ăn cho vật nuôi, mồi',
-        en: 'food (for animals)'
+        en: 'animal feed, bait'
       }
     },
     {
@@ -222,7 +222,7 @@ export const n4Lesson41: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'máy lạnh, điều hòa chiều lạnh',
-        en: 'air conditioner, cooling'
+        en: 'air conditioning (cooling)'
       }
     },
     {
@@ -237,24 +237,24 @@ export const n4Lesson41: Lesson<Bilingual> = {
       word: '{祖|そ}{父|ふ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'ông (của tôi, không dùng để nói về ông của người khác)',
-        en: "grandfather (my own, not for someone else's grandfather)"
+        vi: 'ông (của tôi, dùng khi nói với người ngoài)',
+        en: 'grandfather (your own)'
       }
     },
     {
       word: '{祖|そ}{母|ぼ}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bà (của tôi, không dùng để nói về bà của người khác)',
-        en: "grandmother (my own, not for someone else's grandmother)"
+        vi: 'bà (của tôi, dùng khi nói với người ngoài)',
+        en: 'grandmother (your own)'
       }
     },
     {
       word: '{孫|まご}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cháu nội, cháu ngoại (của tôi, không dùng để nói về cháu của người khác)',
-        en: "grandchild (my own, not for someone else's grandchild)"
+        vi: 'cháu nội, cháu ngoại (thường nói về cháu mình; nói lịch sự về cháu của người khác thì dùng おまごさん)',
+        en: "grandchild (usually your own; おまごさん for someone else's, politely)"
       }
     },
     {
@@ -262,39 +262,39 @@ export const n4Lesson41: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'cháu nội, cháu ngoại (của người khác)',
-        en: "(someone else's) grandchild"
+        en: "grandchild (someone else's)"
       }
     },
     {
       word: 'おじ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chú, cậu, bác trai, ... (của tôi, không dùng để nói về chú, bác của người khác)',
-        en: "uncle (my own, not for someone else's uncle)"
+        vi: 'chú, cậu, bác trai, ... (của tôi, dùng khi nói với người ngoài)',
+        en: 'uncle (your own)'
       }
     },
     {
       word: 'おじさん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chú, cậu, bác trai, ... (của người khác)',
-        en: "(someone else's) uncle"
+        vi: 'chú, cậu, bác trai, ... (của người khác); chú, bác (cách gọi người đàn ông trung niên)',
+        en: "uncle (someone else's); a middle-aged man"
       }
     },
     {
       word: 'おば',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cô, dì, bác gái, ... (của tôi, không dùng để nói về cô, dì của người khác)',
-        en: "aunt (my own, not for someone else's aunt)"
+        vi: 'cô, dì, bác gái, ... (của tôi, dùng khi nói với người ngoài)',
+        en: 'aunt (your own)'
       }
     },
     {
       word: 'おばさん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'cô, dì, bác gái, ... (của người khác)',
-        en: "(someone else's) aunt"
+        vi: 'cô, dì, bác gái, ... (của người khác); cô, bác (cách gọi người phụ nữ trung niên)',
+        en: "aunt (someone else's); a middle-aged woman"
       }
     },
     {

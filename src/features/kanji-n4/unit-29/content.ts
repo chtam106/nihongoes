@@ -45,7 +45,7 @@ const words = {
   lostThing: w('{忘|わす}れ{物|もの}', 'đồ bỏ quên', 'thing left behind'),
   forget: w('{忘|わす}れます', 'quên, để quên', 'to forget, to leave behind'),
   drop: w('{落|お}とします', 'làm rơi, đánh rơi', 'to drop, to lose'),
-  getDirty: w('{汚|よご}れます', 'bị bẩn (quần áo, xe, ...)', 'to get dirty'),
+  getDirty: w('{汚|よご}れます', 'bị bẩn (quần áo, xe, ...)', 'to get dirty (clothes, a car, ...)'),
   wash: w('{洗|あら}います', 'rửa, giặt', 'to wash'),
   stationWorker: w('{駅|えき}{員|いん}', 'nhân viên nhà ga', 'station employee'),
   attached: w('{付|つ}きます', 'có gắn, dính', 'to be attached, to stick'),
@@ -55,14 +55,18 @@ const words = {
   aroundHere: w('この{辺|へん}', 'quanh đây', 'around here'),
   rightSide: w('{右|みぎ}{側|がわ}', 'phía bên phải', 'right side'),
   windowSide: w('{窓|まど}{側|がわ}', 'phía cửa sổ', 'window side'),
-  open: w('{開|あ}きます', 'mở ra (cửa, cửa hàng, ...)', 'to open (by itself: a door, a shop)'),
+  open: w(
+    '{開|あ}きます',
+    'mở ra (ドアが〜: cửa mở ra)',
+    'to open (by itself) (ドアが〜: a door opens)'
+  ),
   close: w(
     '{閉|し}まります',
     'đóng lại (cửa, cửa hàng, ...)',
-    'to close (by itself: a door, a shop)'
+    'to close (by itself: a door, a shop, ...)'
   ),
-  stop: w('{止|と}まります', 'dừng lại (xe, đồng hồ, ...)', 'to stop (a car, a clock)'),
-  comeOff: w('{外|はず}れます', 'bung, tuột ra (cúc áo, ...)', 'to come off (a button)')
+  stop: w('{止|と}まります', 'dừng lại (xe, đồng hồ, ...)', 'to stop (a car, a clock, ...)'),
+  comeOff: w('{外|はず}れます', 'bung, tuột ra (cúc áo, ...)', 'to come off (a button, ...)')
 };
 
 const groupsA: WordGroup<Bilingual>[] = [
@@ -912,7 +916,13 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['と'],
     on: [],
     words: [words.take],
-    extraWords: [w('{取|と}り{替|か}えます', 'thay (pin, bóng đèn, ...)', 'to replace, to change')]
+    extraWords: [
+      w(
+        '{取|と}り{替|か}えます',
+        'thay (pin, bóng đèn, ...)',
+        'to replace, to change (batteries, a light bulb, ...)'
+      )
+    ]
   },
   {
     char: '辺',
@@ -969,7 +979,7 @@ const unit29Content: Unit29Content<Bilingual> = {
       {
         id: 'dirty',
         word: '{汚|よご}れます',
-        meaning: b('bị bẩn', 'to get dirty')
+        meaning: b('bị bẩn', 'to get dirty (clothes, a car, ...)')
       },
       {
         id: 'wash',

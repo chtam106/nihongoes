@@ -51,7 +51,7 @@ const words = {
   economy: w('{経|けい}{済|ざい}', 'kinh tế', 'economy'),
   match: w('{試|し}{合|あい}', 'trận đấu', 'match, game'),
   inTime: w('{間|ま}に{合|あ}います', 'kịp giờ, đến kịp', 'to be in time'),
-  crowded: w('{込|こ}みます', 'đông (đường, tàu, ...)', 'to get crowded'),
+  crowded: w('{込|こ}みます', 'đông (đường, tàu, ...)', 'to get crowded (a road, a train, ...)'),
   waterSupply: w('{水|すい}{道|どう}', 'nước máy', 'running water, water supply'),
   enough: w('{十|じゅう}{分|ぶん} [な]', 'đủ, đầy đủ', 'enough'),
   chill: w('{冷|ひ}やします', 'làm mát, làm lạnh', 'to chill, to cool'),
@@ -912,7 +912,11 @@ const lookup: LookupKanji<Bilingual>[] = [
     on: ['さい'],
     words: [words.recently],
     extraWords: [
-      w('{最|さい}{初|しょ}に', 'đầu tiên', 'first of all'),
+      w(
+        '{最|さい}{初|しょ}に',
+        'đầu tiên (đối lại với 最後に: cuối cùng)',
+        'first (as opposed to 最後に: last)'
+      ),
       w('{最|さい}{後|ご}に', 'cuối cùng', 'finally')
     ]
   },

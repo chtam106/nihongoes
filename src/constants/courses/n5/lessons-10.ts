@@ -123,7 +123,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       word: '{電|でん}{池|ち}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'pin (viên pin)',
+        vi: 'pin (viên pin, cục pin, ...)',
         en: 'battery'
       }
     },
@@ -156,7 +156,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'table - bàn (bàn ăn, bàn trà, ...)',
-        en: 'table'
+        en: 'table (a dining table, a coffee table, ...)'
       }
     },
     {

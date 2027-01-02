@@ -210,8 +210,8 @@ export const n5Lesson23: Lesson<Bilingual> = {
       word: '{寂|さび}しい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'buồn, cô đơn',
-        en: 'sad, lonely'
+        vi: 'cô đơn, buồn (vì vắng người)',
+        en: 'lonely'
       }
     },
     {

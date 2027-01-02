@@ -56,7 +56,7 @@ const words = {
     'đến thăm, hỏi, nghe (nói khiêm nhường về mình)',
     'to visit, to ask, to hear (humble, said of yourself)'
   ),
-  heart: w('{心|こころ}', 'trái tim, tấm lòng', 'heart, mind'),
+  heart: w('{心|こころ}', 'tấm lòng, tâm hồn', 'heart, mind'),
   monthAfterNext: w('さ{来|らい}{月|げつ}', 'tháng sau nữa', 'the month after next'),
   sayHumble: w(
     '{申|もう}します',
@@ -69,7 +69,11 @@ const words = {
     'to see, to look at (humble, said of yourself)'
   ),
   guide: w('{案|あん}{内|ない}します', 'hướng dẫn, dẫn đi xem', 'to show around, to show the way'),
-  arrive: w('{到|とう}{着|ちゃく}します', 'đến nơi, tới nơi', 'to arrive'),
+  arrive: w(
+    '{到|とう}{着|ちゃく}します',
+    'đến nơi, tới nơi (trang trọng hơn 着きます, thường nói về máy bay, tàu)',
+    'to arrive (more formal than 着きます; often for planes and trains)'
+  ),
   win: w('{優|ゆう}{勝|しょう}します', 'vô địch', 'to win the championship'),
   meetHumble: w(
     'お{目|め}にかかります',
@@ -78,7 +82,11 @@ const words = {
   ),
   everyone: w('{皆|みな}{様|さま}', 'quý vị', 'ladies and gentlemen, everyone (very polite)'),
   prepare: w('{用|よう}{意|い}します', 'chuẩn bị sẵn', 'to get ready, to prepare'),
-  first: w('{初|はじ}めに', 'trước hết, đầu tiên', 'first of all')
+  first: w(
+    '{初|はじ}めに',
+    'trước hết, đầu tiên (mở đầu buổi nói chuyện, buổi họp, ...)',
+    'first, to begin with (opening a talk, a meeting, ...)'
+  )
 };
 
 const groupsA: WordGroup<Bilingual>[] = [
@@ -149,7 +157,7 @@ const ceremonyTable: SummaryTable<Bilingual> = {
   columns: [b('Buổi lễ', 'Ceremony'), b('Nghĩa', 'Meaning')],
   rows: [
     [{ ja: '{入|にゅう}{学|がく}{式|しき}' }, b('lễ nhập học', 'school entrance ceremony')],
-    [{ ja: '{卒|そつ}{業|ぎょう}{式|しき}' }, b('lễ tốt nghiệp', 'graduation')],
+    [{ ja: '{卒|そつ}{業|ぎょう}{式|しき}' }, b('lễ tốt nghiệp', 'graduation ceremony')],
     [
       { ja: '{入|にゅう}{社|しゃ}{式|しき}' },
       b('lễ đón nhân viên mới vào công ty', 'welcome ceremony for new employees')
@@ -578,7 +586,7 @@ const lookAlikeQuestions: TaskQuestion<Bilingual>[] = [
     ja: '{隣|となり}のおばあさんは、とても（　　）しい{人|ひと}です。',
     choices: ['優', '億', '備'],
     answer: '優',
-    word: w('{優|やさ}しい', 'hiền lành, tốt bụng', 'kind, gentle'),
+    word: w('{優|やさ}しい', 'hiền lành, dịu dàng (tính cách)', 'gentle, kind-hearted'),
     why: b('Bà cụ nhà bên rất tốt bụng.', 'The old lady next door is a very kind person.')
   }
 ];
@@ -836,7 +844,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     words: [words.wedding],
     extraWords: [
       w('{入|にゅう}{学|がく}{式|しき}', 'lễ nhập học', 'school entrance ceremony'),
-      w('{卒|そつ}{業|ぎょう}{式|しき}', 'lễ tốt nghiệp', 'graduation')
+      w('{卒|そつ}{業|ぎょう}{式|しき}', 'lễ tốt nghiệp', 'graduation ceremony')
     ]
   },
   {
@@ -896,7 +904,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: ['やさ'],
     on: ['ゆう'],
     words: [words.win],
-    extraWords: [w('{優|やさ}しい', 'hiền lành, tốt bụng', 'kind, gentle')]
+    extraWords: [w('{優|やさ}しい', 'hiền lành, dịu dàng (tính cách)', 'gentle, kind-hearted')]
   }
 ];
 

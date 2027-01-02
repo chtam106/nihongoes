@@ -773,7 +773,7 @@ const lookup: LookupKanji<Bilingual>[] = [
     kun: [],
     on: ['せ'],
     words: [words.world],
-    extraWords: [w('{世|せ}{話|わ}をします', 'chăm sóc, giúp đỡ', 'to take care of, to help')]
+    extraWords: [w('{世|せ}{話|わ}をします', 'chăm sóc', 'to take care of')]
   },
   {
     char: '界',
